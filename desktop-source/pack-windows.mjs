@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { cp, mkdir, mkdtemp, readFile, rm, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,21 +10,42 @@ const project = path.dirname(desktop);
 const { version } = JSON.parse(await readFile(path.join(desktop, 'package.json'), 'utf8'));
 const artifacts = path.join(project, 'artifacts');
 const packedBackend = path.join(artifacts, 'backend-win-x64', 'OmniDesk.Backend.exe');
+const extraResources = process.env.OMNISLIV_EXTRA_RESOURCES ? path.resolve(process.env.OMNISLIV_EXTRA_RESOURCES) : null;
 await stat(packedBackend);
 await mkdir(artifacts, { recursive: true });
 const resources = await mkdtemp(path.join(artifacts, 'pack-resources-'));
 
-async function copyOptionalResources(source, backend) {
-  if (!source) return [];
-  const root = path.resolve(source);
+// Компонент виртуальной камеры лежит в vendor/ и попадает в сборку всегда.
+// Полный набор бинарников из дистрибутива OmniDesk можно подключить через OMNISLIV_EXTRA_RESOURCES.
+const CAMERA_DLLS = ['OmniDeskVCam.dll', 'OmniDeskVCam32.dll'];
+const cameraSources = [
+  extraResources && path.join(extraResources, 'backend'),
+  path.join(desktop, 'vendor', 'backend'),
+].filter(Boolean);
+
+async function copyCameraComponents(backend) {
+  for (const file of CAMERA_DLLS) {
+    const source = cameraSources.map((dir) => path.join(dir, file)).find((candidate) => existsSync(candidate));
+    if (!source) {
+      console.warn(`[pack] не найден ${file}: виртуальная камера не будет работать`);
+      continue;
+    }
+    await cp(source, path.join(backend, file));
+  }
+}
+
+async function copyOptionalResources(backend) {
+  if (!extraResources) return [];
   const extra = [];
-  for (const file of ['OmniDeskVCam.dll', 'OmniDeskVCam32.dll', 'runtimes']) {
-    const original = path.join(root, 'backend', file);
-    await cp(original, path.join(backend, file), { recursive: true });
+  const runtimes = path.join(extraResources, 'backend', 'runtimes');
+  if (existsSync(runtimes)) {
+    await cp(runtimes, path.join(backend, 'runtimes'), { recursive: true });
   }
   for (const folder of ['booster-core', 'mobile']) {
+    const original = path.join(extraResources, folder);
+    if (!existsSync(original)) continue;
     const target = path.join(resources, folder);
-    await cp(path.join(root, folder), target, { recursive: true });
+    await cp(original, target, { recursive: true });
     extra.push(target);
   }
   return extra;
@@ -33,7 +55,8 @@ try {
   const backend = path.join(resources, 'backend');
   await mkdir(backend);
   await cp(packedBackend, path.join(backend, 'OmniDesk.Backend.exe'));
-  const extra = await copyOptionalResources(process.env.OMNISLIV_EXTRA_RESOURCES, backend);
+  await copyCameraComponents(backend);
+  const extra = await copyOptionalResources(backend);
 
   const [output] = await packager({
     name: 'OmniSliv',
@@ -45,12 +68,23 @@ try {
     electronVersion: '45.6.1',
     icon: path.join(desktop, 'assets', 'icon.ico'),
     asar: { unpack: '**/*.{node,dll,exe}' },
-    ignore: [/^\/pack-windows\.mjs$/, /^\/electron\/(?:updater|server-config)\.js$/, /^\/renderer\/(?:js\/)?license\.(?:js|html)$/],
+    ignore: [
+      /^\/pack-windows\.mjs$/,
+      /^\/vendor\//,
+      /^\/electron\/(?:updater|server-config)\.js$/,
+      /^\/renderer\/(?:js\/)?license\.(?:js|html)$/,
+    ],
     extraResource: [backend, ...extra],
     overwrite: true,
   });
 
   const executable = path.join(output, 'OmniSliv.exe');
+  for (const file of CAMERA_DLLS) {
+    const bundled = path.join(output, 'resources', 'backend', file);
+    if (!existsSync(bundled)) {
+      console.warn(`[pack] в сборке нет ${file}: виртуальная камера будет показывать «не найден компонент»`);
+    }
+  }
   await flipFuses(executable, {
     version: FuseVersion.V1,
     [FuseV1Options.RunAsNode]: false,
