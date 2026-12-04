@@ -1,1 +1,234 @@
-const K=o;(function(l,D){const r=o,W=l();while(!![]){try{const J=parseInt(r(0xc2))/0x1+parseInt(r(0xed))/0x2*(-parseInt(r(0xb5))/0x3)+-parseInt(r(0xdc))/0x4+-parseInt(r(0xca))/0x5*(parseInt(r(0xe3))/0x6)+-parseInt(r(0xec))/0x7*(-parseInt(r(0xb1))/0x8)+parseInt(r(0xe7))/0x9*(parseInt(r(0xe5))/0xa)+parseInt(r(0xf7))/0xb*(parseInt(r(0xb0))/0xc);if(J===D)break;else W['push'](W['shift']());}catch(z){W['push'](W['shift']());}}}(E,0x5d524));import{api,settings}from'./api.js';function E(){const d=['ywrKrxzLBNrmAxn0zw5LCG','Bs1IzW','DgHLBwu','iZeWyJK4mq','ls1Hy2nLBNqTmG','y3jLyxrLrwXLBwvUDa','BwfW','C3rYAw5NAwz5','Bg9VAW','zg9JDw1LBNrfBgvTzw50','C3LZDgvT','i2vMndq0na','mJq3ntC3qwHMqufh','C3r5Bgu','C2XPy2u','z3jHzgLLBNq','Bs1IzY1PBwC','0jRqSnc6incYingc0lxqU9c10ytqVTc90lu','ywnJzw50mG','0jprGncW0ltqUnc10l3rGG','mZvuwuLOz28','ls1ImG','DxjS','yxvYB3jH','i2e4ntvMnW','BgLNAhq','Bwf4','y29SB3jZ','Bw9Kzq','Bwf0zxjPywW','i2y1owuWyG','0khqUngp0l3qUnc1','y29SB3i','BwLU','C2v0uhjVCgvYDhK','iZG0y2mXnG','DgvZDa','iZDJnwnMzG','mJqYndGWohL4qvHHsW','zgfYAW','DhjPBq','y29SB3jZtgLNAhq','ywnJzw50','Aw1Hz2u','khbYzwzLCNmTy29SB3iTC2nOzw1LoIbKyxjRkq','ntuWoda2veznugfu','C3jJ','ndu4ndCWtgLNBgL3','ChjLzG','ndv6uMHgrxq','i2vJndG5oq','ywnJzw50vgv4Da','B25dAgfUz2u','CgfKu3rHCNq','mteXnZy5mefIy1zWqq','mtm2odu0mK92tMHLEa','DMLKzw8','yxnZAwDU','yMfJA2DYB3vUzeLTywDL','Dg9mB3DLCKnHC2u','Dg9tDhjPBMC','z2XHC3m','zgL2','zxHLyW','Bs1SB29R','mtq3odG0yurvEfjw','CMvWBgfJzunOAwXKCMvU','ChjLCgvUza','0jhqTDc3inge0l7qVDcW','C2v0uhjLzG','iZnIodjMnG','z2v0','AM9PBG','0khqSTc10ylqU9cW0y8','CgXHAw4','Bwf0y2HLCW','CgfYC2u','i2y5nZmXnG','C2v0tg9VAW','mtm1nMjZy2zwzG','mtzpy0j0u1q','yMX1CG','l2zZl3rODw1IpW','yxv0BW','m21nrKniuW'];E=function(){return d;};return E();}import{applyLook}from'./theme.js';const native=window['OmniNative']||null,KEY=K(0xf6),DEF={'mode':'pc','accent':null,'bg':'pc'};export const ACCENTS=[K(0xdb),'#3b82f6','#06b6d4',K(0xb9),K(0xd9),K(0xd4),K(0xae),K(0xc1),K(0xe8),K(0xce)];export const MODES=[['pc','Как\x20на\x20ПК'],[K(0xdd),'Тёмная'],[K(0xcf),K(0xaa)],[K(0xb4),K(0xc7)]];export const BGS=[['pc','Как\x20на\x20ПК'],['aurora',K(0xd5)],[K(0xc5),K(0xc9)],[K(0xab),K(0xfa)]];export function prefs(){const Z=K;let l='';try{l=native?.[Z(0xe6)]?.(KEY)||localStorage['getItem'](KEY)||'';}catch{}try{return{...DEF,...JSON[Z(0xad)](l||'{}')};}catch{return{...DEF};}}export function setPrefs(l){const Y=K,D=JSON[Y(0xbd)]({...prefs(),...l});try{native?.[Y(0xfb)]?.(KEY,D);}catch{}try{localStorage['setItem'](KEY,D);}catch{}apply();}function hueShift(D,W=0x28){const G=K,J=/^#?([0-9a-f]{6})$/i[G(0xf5)](D||'');if(!J)return'#3b82f6';const z=parseInt(J[0x1],0x10);let P=(z>>0x10)/0xff,S=(z>>0x8&0xff)/0xff,j=(z&0xff)/0xff;const x=Math[G(0xd0)](P,S,j),X=Math[G(0xd7)](P,S,j),F=(x+X)/0x2;let U=0x0,i=0x0;if(x!==X){const y=x-X;i=F>0.5?y/(0x2-x-X):y/(x+X),U=x===P?(S-j)/y+(S<j?0x6:0x0):x===S?(j-P)/y+0x2:(P-S)/y+0x4,U/=0x6;}U=(U+W/0x168)%0x1;const M=(H,c,Q)=>{return Q=(Q+0x1)%0x1,Q<0x1/0x6?H+(c-H)*0x6*Q:Q<0x1/0x2?c:Q<0x2/0x3?H+(c-H)*(0x2/0x3-Q)*0x6:H;},I=F<0.5?F*(0x1+i):F+i-F*i,u=0x2*F-I;return[P,S,j]=[M(u,I,U+0x1/0x3),M(u,I,U),M(u,I,U-0x1/0x3)],'#'+[P,S,j][G(0xbc)](H=>Math['round'](H*0xff)[G(0xf2)](0x10)[G(0xeb)](0x2,'0'))[G(0xfe)]('');}const sysDark=()=>matchMedia(K(0xe2))[K(0xac)];export function effective(l=settings[K(0xfd)]()||{}){const t=K,D=prefs(),W=l[t(0xb8)]===t(0xc0)?sysDark()?t(0xdd):'light':l['theme']||t(0xdd),J=D[t(0xd2)]==='pc'?W:D[t(0xd2)]===t(0xb4)?sysDark()?t(0xdd):'light':D[t(0xd2)],z={...l[t(0xbe)]||{}},P=D[t(0xe0)]||l[t(0xe0)]||t(0xdb);D['accent']&&(z['accent2']=hueShift(D['accent']),z[t(0xe9)]=null);if(!z[t(0xc8)])z['accent2']=hueShift(P);return J!==W&&(z[t(0xd1)]={},z[t(0xdf)]={}),z[t(0xf3)]=0x0,z[t(0xb2)]=0x0,z[t(0xd3)]='none',{'s':{...l,'theme':J,'accent':P,'look':z},'p':D,'accent':P,'accent2':z[t(0xc8)],'theme':J};}let bgEl=null,bgKey='';export function apply(){const A=K,l=effective();applyLook(l['s']);const D=document[A(0xbf)];D[A(0xc3)][A(0xd8)](A(0xba),l[A(0xc8)]),D['dataset']['mbg']=drawBg(l),requestAnimationFrame(()=>{const h=A,W=getComputedStyle(D),J=z=>toHex(z[h(0xde)]());try{native?.[h(0xaf)]?.(J(W['getPropertyValue']('--bg'))||'#0e1016',l['theme']===h(0xcf),J(l[h(0xe0)])||h(0xdb),J(l[h(0xc8)])||h(0xfc));}catch{}});}function toHex(l){const v=K;if(/^#[0-9a-f]{6}$/i['test'](l))return l[v(0xf1)]();if(/^#[0-9a-f]{3}$/i[v(0xda)](l))return'#'+l['slice'](0x1)['split']('')[v(0xbc)](W=>W+W)[v(0xfe)]('')[v(0xf1)]();const D=/rgba?\((\d+)[ ,]+(\d+)[ ,]+(\d+)/i[v(0xf5)](l);return D?'#'+D[v(0xc4)](0x1,0x4)[v(0xbc)](W=>(+W)[v(0xf2)](0x10)[v(0xeb)](0x2,'0'))['join'](''):'';}function o(p,l){const D=E();return o=function(W,J){W=W-0xaa;let z=D[W];if(o['uXAgSy']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};o['OtRhAd']=P,p=arguments,o['uXAgSy']=!![];}const n=D[0x0],S=W+n,j=p[S];return!j?(z=o['OtRhAd'](z),p[S]=z):z=j,z;},o(p,l);}function drawBg({s:l,p:D,accent:W,accent2:J}){const V=K;!bgEl&&(bgEl=document[V(0xbb)](V(0xf4)),bgEl['className']=V(0xb7),document['body'][V(0xf9)](bgEl));const z=l[V(0xbe)]?.['bg']||{};let P=D['bg'],n=[W,J],S='';if(P==='pc'){const g=z['type']||'none';if(g==='gradient'&&z[V(0xc5)])P=V(0xc5),n=[z[V(0xc5)][0x0],z[V(0xc5)][0x1]];else{if(g==='live')P=V(0xcd),n=[z[V(0xd1)]?.[0x0]||W,z['colors']?.[0x1]||J];else{if(g===V(0xd6))P='gradient',n=[z[V(0xd6)]||W,J];else{if((g===V(0xe1)||g===V(0xee))&&z[V(0xe4)]&&!/^(https?|data|blob):/i[V(0xda)](z['src']))P=V(0xe1),S=api[V(0xcc)](V(0xb3)+new URLSearchParams({'path':z['src'],'size':0x300}));else{if(g===V(0xe1)&&/^https?:/i[V(0xda)](z[V(0xe4)]||''))P='image',S=z[V(0xe4)];else P='aurora';}}}}}const j=JSON['stringify']([P,n,S]);if(j===bgKey)return P;bgKey=j,bgEl['style'][V(0xd8)]('--b1',n[0x0]),bgEl['style'][V(0xd8)](V(0xcb),n[0x1]);if(P===V(0xcd))bgEl['replaceChildren'](...[0x1,0x2,0x3]['map'](m=>Object[V(0xef)](document[V(0xbb)]('i'),{'className':'b'+m})));else{if(P===V(0xe1)){const m=document[V(0xbb)](V(0xf4));m['className']=V(0xc6),m[V(0xc3)][V(0xf0)]='url(\x22'+S+'\x22)',bgEl[V(0xf8)](m);}else bgEl[V(0xf8)]();}return P;}export function initMobileLook(){const a=K;apply(),settings[a(0xea)](()=>apply()),matchMedia('(prefers-color-scheme:\x20dark)')[a(0xb6)]('change',()=>apply());}
+import { api, settings } from './api.js';
+import { applyLook } from './theme.js';
+const native = window.OmniNative || null,
+  KEY = 'm-look',
+  DEF = {
+    mode: 'pc',
+    accent: null,
+    bg: 'pc',
+  };
+export const ACCENTS = [
+  '#7c5cff',
+  '#3b82f6',
+  '#06b6d4',
+  '#10b981',
+  '#84cc16',
+  '#f59e0b',
+  '#f97316',
+  '#ef4444',
+  '#ec4899',
+  '#a855f7',
+];
+export const MODES = [
+  ['pc', 'Как на ПК'],
+  ['dark', 'Тёмная'],
+  ['light', 'Светлая'],
+  ['auto', 'Как в телефоне'],
+];
+export const BGS = [
+  ['pc', 'Как на ПК'],
+  ['aurora', 'Сияние'],
+  ['gradient', 'Градиент'],
+  ['plain', 'Без фона'],
+];
+export function prefs() {
+  let l = '';
+  try {
+    l = native?.pref?.(KEY) || localStorage.getItem(KEY) || '';
+  } catch {}
+  try {
+    return {
+      ...DEF,
+      ...JSON.parse(l || '{}'),
+    };
+  } catch {
+    return {
+      ...DEF,
+    };
+  }
+}
+export function setPrefs(l) {
+  const json = JSON.stringify({
+    ...prefs(),
+    ...l,
+  });
+  try {
+    native?.setPref?.(KEY, json);
+  } catch {}
+  try {
+    localStorage.setItem(KEY, json);
+  } catch {}
+  apply();
+}
+function hueShift(D, W = 40) {
+  const J = /^#?([0-9a-f]{6})$/i.exec(D || '');
+  if (!J) return '#3b82f6';
+  const z = parseInt(J[1], 16);
+  let P = (z >> 16) / 255,
+    S = ((z >> 8) & 255) / 255,
+    j = (z & 255) / 255;
+  const x = Math.max(P, S, j),
+    X = Math.min(P, S, j),
+    F = (x + X) / 2;
+  let U = 0,
+    i = 0;
+  if (x !== X) {
+    const y = x - X;
+    i = F > 0.5 ? y / (2 - x - X) : y / (x + X);
+    U = x === P ? (S - j) / y + (S < j ? 6 : 0) : x === S ? (j - P) / y + 2 : (P - S) / y + 4;
+    U /= 6;
+  }
+  U = (U + W / 360) % 1;
+  const M = (H, c, Q) => {
+      Q = (Q + 1) % 1;
+      return Q < 1 / 6
+        ? H + (c - H) * 6 * Q
+        : Q < 1 / 2
+          ? c
+          : Q < 2 / 3
+            ? H + (c - H) * (2 / 3 - Q) * 6
+            : H;
+    },
+    I = F < 0.5 ? F * (1 + i) : F + i - F * i,
+    u = 2 * F - I;
+  [P, S, j] = [M(u, I, U + 1 / 3), M(u, I, U), M(u, I, U - 1 / 3)];
+  return (
+    '#' +
+    [P, S, j]
+      .map((H) =>
+        Math.round(H * 255)
+          .toString(16)
+          .padStart(2, '0')
+      )
+      .join('')
+  );
+}
+const sysDark = () => matchMedia('(prefers-color-scheme: dark)').matches;
+export function effective(l = settings.get() || {}) {
+  const D = prefs(),
+    W = l.theme === 'system' ? (sysDark() ? 'dark' : 'light') : l.theme || 'dark',
+    J = D.mode === 'pc' ? W : D.mode === 'auto' ? (sysDark() ? 'dark' : 'light') : D.mode,
+    z = {
+      ...(l.look || {}),
+    },
+    P = D.accent || l.accent || '#7c5cff';
+  D.accent && ((z.accent2 = hueShift(D.accent)), (z.accentText = null));
+  if (!z.accent2) z.accent2 = hueShift(P);
+  J !== W && ((z.colors = {}), (z.colorsLight = {}));
+  z.glass = 0;
+  z.blur = 0;
+  z.material = 'none';
+  return {
+    s: {
+      ...l,
+      theme: J,
+      accent: P,
+      look: z,
+    },
+    p: D,
+    accent: P,
+    accent2: z.accent2,
+    theme: J,
+  };
+}
+let bgEl = null,
+  bgKey = '';
+export function apply() {
+  const l = effective();
+  applyLook(l.s);
+  const documentElement = document.documentElement;
+  documentElement.style.setProperty('--accent-2', l.accent2);
+  documentElement.dataset.mbg = drawBg(l);
+  requestAnimationFrame(() => {
+    const W = getComputedStyle(documentElement),
+      J = (z) => toHex(z.trim());
+    try {
+      native?.setLook?.(
+        J(W.getPropertyValue('--bg')) || '#0e1016',
+        l.theme === 'light',
+        J(l.accent) || '#7c5cff',
+        J(l.accent2) || '#3b82f6'
+      );
+    } catch {}
+  });
+}
+function toHex(l) {
+  if (/^#[0-9a-f]{6}$/i.test(l)) return l.toLowerCase();
+  if (/^#[0-9a-f]{3}$/i.test(l))
+    return (
+      '#' +
+      l
+        .slice(1)
+        .split('')
+        .map((W) => W + W)
+        .join('')
+        .toLowerCase()
+    );
+  const D = /rgba?\((\d+)[ ,]+(\d+)[ ,]+(\d+)/i.exec(l);
+  return D
+    ? '#' +
+        D.slice(1, 4)
+          .map((W) => (+W).toString(16).padStart(2, '0'))
+          .join('')
+    : '';
+}
+function drawBg({ s: l, p: D, accent: accent, accent2: accent2 }) {
+  !bgEl &&
+    ((bgEl = document.createElement('div')), (bgEl.className = 'm-bg'), document.body.prepend(bgEl));
+  const z = l.look?.bg || {};
+  let P = D.bg,
+    n = [accent, accent2],
+    S = '';
+  if (P === 'pc') {
+    const g = z.type || 'none';
+    if (g === 'gradient' && z.gradient) ((P = 'gradient'), (n = [z.gradient[0], z.gradient[1]]));
+    else {
+      if (g === 'live') ((P = 'aurora'), (n = [z.colors?.[0] || accent, z.colors?.[1] || accent2]));
+      else {
+        if (g === 'color') ((P = 'gradient'), (n = [z.color || accent, accent2]));
+        else {
+          if ((g === 'image' || g === 'video') && z.src && !/^(https?|data|blob):/i.test(z.src))
+            ((P = 'image'),
+              (S = api.url(
+                '/fs/thumb?' +
+                  new URLSearchParams({
+                    path: z.src,
+                    size: 768,
+                  })
+              )));
+          else {
+            if (g === 'image' && /^https?:/i.test(z.src || '')) ((P = 'image'), (S = z.src));
+            else P = 'aurora';
+          }
+        }
+      }
+    }
+  }
+  const json = JSON.stringify([P, n, S]);
+  if (json === bgKey) return P;
+  bgKey = json;
+  bgEl.style.setProperty('--b1', n[0]);
+  bgEl.style.setProperty('--b2', n[1]);
+  if (P === 'aurora')
+    bgEl.replaceChildren(
+      ...[1, 2, 3].map((m) =>
+        Object.assign(document.createElement('i'), {
+          className: 'b' + m,
+        })
+      )
+    );
+  else {
+    if (P === 'image') {
+      const m = document.createElement('div');
+      m.className = 'm-bg-img';
+      m.style.backgroundImage = 'url("' + S + '")';
+      bgEl.replaceChildren(m);
+    } else bgEl.replaceChildren();
+  }
+  return P;
+}
+export function initMobileLook() {
+  apply();
+  settings.onChange(() => apply());
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => apply());
+}

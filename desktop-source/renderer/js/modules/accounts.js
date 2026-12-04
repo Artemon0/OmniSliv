@@ -1,1 +1,2905 @@
-const pc=E;(function(o,l){const pH=E,D=o();while(!![]){try{const W=parseInt(pH(0x304))/0x1+parseInt(pH(0x312))/0x2*(-parseInt(pH(0xf6))/0x3)+-parseInt(pH(0x1af))/0x4*(-parseInt(pH(0x19a))/0x5)+parseInt(pH(0x1d0))/0x6+parseInt(pH(0x273))/0x7*(parseInt(pH(0x2cf))/0x8)+-parseInt(pH(0xb4))/0x9+-parseInt(pH(0x253))/0xa*(parseInt(pH(0x115))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x716eb));function E(o,l){const D=p();return E=function(W,J){W=W-0xac;let z=D[W];if(E['ippElw']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['zhJfYJ']=P,o=arguments,E['ippElw']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['zhJfYJ'](z),o[S]=z):z=j,z;},E(o,l);}import{api}from'../api.js';function p(){const EX=['DgXZ','0l/qVTc60ldqT9cW0l3rIYdrGTc+0lVrJnc60l4G0yhqTDga0llqUngb0ySSingb0llrJ9c30ldqVDc90yVqTsdrGsa','0ydqSngb0yhrI9c70lRqSa','0j7rGTc80lxrGTc40ylrJcdqUIdrG9c00ldqU9c10l3qUngo','z2HVC3qGB24TzgfUz2vY','0j/qVTgh0ylqVTcY0yVqTsdqV9ga0l7qS9ga0ldqVnc80yS','qxbWBgu','zgvS','nNb4','yxnZAwDU','CM93ihDYyxa','DMfSDwu','C3rLChm','zgvSzxrLza','y2HPCa','zgLT','otbWEa','0lVqVTcZ0lJqVq','D2fYBG','0khqTDga0llqUngbinc30ldqV9c+0ltqVTc30ydqUnc7inc90lxqVTcX0yVrH9c90yVqUsdqSTgf0l7qTc4G0j7rGTc60ydqVTc50ylqTsdqV9c+0yFrGTgdincYincX0ydqSngd0lFqTDga0luSinc/0l7qTngc0llqTDga0ltqUngc0luSingh0ylqVIdrJDgc0l4G0llrIYWG0lGG0l/qVTcY0ylqVTga0lJrGTc1ingh0lxrGnc10lCG0l/qSnga0ymG0lZqUnc90yprGI4','D2vIBg9NAw4','AunSB3vK','Bg9JywXLq29TCgfYzq','0j/qVTgh0ylqScdqV9c+0ltqUTc70y7rH9c10l3qSa','yNi6','yMfKz2u','0khqTDga0llqUngb','0yFqTDga0lxqTYa','mJuYnJm5mLjeDxfgvq','r29Vz2XL','DgLUEsbTDxrLza','AwnSB3vK','0jlqUTc70y7rH9c40ylqTsdqTnc+0yhrGTgd0l8G0l/qVTgh0ylqVTcY0yVqVcdqV9ga0l7qS9ga0ldqVnc80ldqVdOG0kdqSnc80lhqU9c10yaG0j/qVTgh0ylqScdIHPiG0j3qSngb0ylrGnc+0lNqUTc4iokgKIdqN9ga0l7qS9ga0ldqVnc80ySUincF0ldrGnc+0lVrJcdIGjqG0l7rGIdqV9c+0yFrGTgllG','z3vPzguTB24','0kpqTTc1ingd0ltqSnc70lJqUW','0jtqVTcX0ldqSTc40ylrJa','0lJqTYbqCM90B24GtwfPBcbcCMLKz2u','uhjVDg9Uie1HAwW','Bg9NlwLU','0khqUTga0yVrGTgm','ywnJlxrPChmGDgLUEsbTDxrLzcbTDc1Z','Aw1HCc5LEgfTCgXLlMnVBq','jMjVzhK9','0lVqVTcZ0lJqVsdqT9cW0yJqUnge0ydqVTcY0ldqVq','zgL2','yxbWzw5K','t3v0Bg9VAYaVieHVDg1HAwWG0l3qTsdqV9gd0yhqUTcW0lxrGG','l2fJy291BNrZl21HAwXIB3HLCY8','0khqV9c10yBqUncW0lVrJnc90yVqUsdqV9cW0ydqVTc70yWG0ltqU9gpinc/0l7rH9gc0l7qSTgl0yuG0l/rGnc+0lprGncW0lZqVcdqUnc3inc90ldrGDgc0ydqVTc10lOG0lhqTDc30l7qV9cW0yhqVDc+0yhrGTc4inc/0l7rH9gc0ySUincE0lhrI9gh0l3rI9c5inc/0ldrGnc+0lVrJcdqSDc+0lVrJngi0lJqVDgb0ylqSTc+inc/0l7rH9gcinc/0l4Gsu1bucdqVDc1inc/0ydqUnc90lJqVncW0y7rGI4','0kdqTDcZ0lJrGDgc0ydqSngg0lJrJZOG','0j/qVTgb0lxrIDc10l3qUnc5','Dg9KBW','DMLZAxrZ','DgLUEsbTDxrLzcbUB3DYyxa','0keGmtiG0lJrJTc90y8GmJaYnIbnywLSlNj1inc+0ylqUTga0yVqSTcW0lxrGIbjtufqinc00lVrJYdrGDgc0l7rGnc+0l3qVDc40yuG0l/rGnc+0lprGncW0lZqVcdrGTc+0lVrJnc60l4G0liG0ylqSnga0lJrHnc1ie1HAwWGu3bHy2uGWQVqTnc70y8G0ydqSncX0l7rGTglWRSUincr0lxqTYdqVDc10lpqVIdqUTc90l7qV9c60lGG0yhqVTc30ltqSnc90lJrJYdqV9cW0ydqVTc70y8G0lZqVTc20lxrGIdqVDc1incX0yVrGTgmlcdqScdqSTgf0l7qTcdqVTgc0lRqU9c+0l3rJ9c10ylrGDgplIdqKDc10yhqV9c70ldrGTc90l4G4Ocuingc0l7qU9gm0lRqVIdrGDcW0lNrGIdqUcdqV9ga0lJqU9c+0lBqTDc90lJqTsdqN9c+0yFrGTglie1HAwWU','0jlrHDc+0ltrIYdrH9c10ydqTDc3ingb0l7rHTgb0lxrGTc4inc4inc/0l7rH9gc0ym','0l/qSnga0l7qU9gminc/0ydqUnc70l7qTTc10l3qUngplcdqVDc1inc+0lhrI9gh0l3rI9c5','0j/qVTgh0ylqSa','z3jVDYbLBgXPChnPCW','0j7rGTc60ydrI9gc0yWG','C2vSzwn0','BwfPBc1ZzwfYy2G','0j/qVTc00lRqU9go0yFqUngc0yWG0l/qVTgh0ylrGW','lM0TAgvHza','0j3qTsdrG9c00ldqU9c+0yhrJcdqV9c+0ltqUTc70y7rH9c40ylrJa','inc/0lJrGDc10lWGWRCG0l/rGnc+0llqTDga0lxqVDc+ia','0j/qTDga0llqVTc1inc/0l7rJ9cY0lVqTDc90lJqTq','zM9YrwfJAa','ywnJlwCTyMfKz2u','0khqUTcW0l3qUnga0yprJUkaPG','Dgv4DgfYzwe','0jdqTnga0lxrGsdqV9c+0yFrGTgl','0l/qVTc70l3rI9c5incW0ltrGnc10yeG4Ocuig5HBwvaCMfTyMXLCI5YDq','C3f1yxjL','sNvZDerLBgv0zu1L','y29UBMvJDa','Ahr0Chm6lY9Hy2nVDw50lM1HAwWUCNuVDxnLCI8Ylxn0zxaTyxv0Ac9WyxnZD29YzhmV','BxqTCW','BgC6','y29Sig10','0jlqUTc70y7rH9c40ylqTsdqTnc+0yhrGTgd0l86incF0l7rH9gc0laGtwfPBc5YDsdIGlOG0j3qSngb0ylrGnc+0lNqUTc4iokaUIdqKTgb0luG0l3qSngb0ylrGnc+0lNqUTc4iokaUIaQkTcF0l7rH9gc0l7qSTgl0luG0l/rGnc+0lprGncW0lZqVnglkIOG4Ocuinga0ldqT9ga0lxrInc40ylqTsdqTnc+0yhrGTgd0l8G0lOG0y/rIDc40lRrGYdqUnc3inc/0l7rH9gc0l7qSTgl0yuG0lRqU9c40lxqVDgc0l7qSI4','odqWnJqYyNjHAgfm','kIRqOncW0lhqVTgh0ldrJYdqUnc70lGG0yprH9c10lhqVDcW0y8G0l/qVTgh0ylqScOQicHhB29NBguGv29YA3nWywnLlcbnAwnYB3nVzNqGmZy1lcdqR9c90ltqTDc60yeGmZyWinc00lVrJYdqSDc40lFqVDc10yhqScK6ieLnqvaG0lGG0l/qSnga0l7qU9c4inc/0ydqUnc70l7qTTc10l3qUnc5inc80l7qTTc10yiG0lFqSnc/0ydqTDgc0lJrGTgmincW0ltqVnc40l3qUngb0ylrGncW0ylqVTgaiokaLcdrGTc+0lpqTncWingb0l/rGnc+0yhqUngc0luG0lxqS9c+lG','0j/qVTgh0ylqScdqVDc1inc/0ydqUnc90y/qU9cWinc/0ldrGnc+0lVrJc4G0j3rG9c20lxqVsdqV9cW0ydqVTc70yWG0l/rGnc40lVqVTc20lxqVDc40y8SincWinc90luG0l7qSDgl0yFqVDgl0lKUincB0l7qS9c40l06ia','Ahr0Chm6lY9Hy2nVDw50lMfWCgXLlMnVBs9Hy2nVDw50l21HBMfNzq','0kpqTncW0lVqTDc90lJqTq','0jRqSnc6inc40yhqV9ga0ldqSTc40ylrJd8','icJrGnc10lpqUngb0ylrGncW0yBqUngpia','0j/rGnc40lVqVTc20lxqVDc40y8G0lGG0yhqSnc50ylrIW','z214','0khqVDcW0yFqSnc70laG0l3qTDc00ldqSTc90lJqTq','BM90zq','BgLZDa','0kdqSnc80lhqU9c10yaG0j/qVTgh0ylqScdIGlOG0j3qSngb0ylrGnc+0lNqUTc4iokaUIaQkTcF0ydqVTcZ0ydqSnc80lZrIYOQiokaLcdqSTc60lVrJTgh0lJrGTc1imkR0jtqVTgb0ylrG9c/inc6inc/0l7rH9gc0l7qSTc+0lZrGYdrJ9gj0lJqUTgdingbinc/0l7qVnc+0yNrJngoinc/0l7rH9gc0l7qSTgl0yuG0lRqU9c40lxqVDgc0l7qSSk7lIdqOncW0lZqSDc70lxrGcdqVnc+0lBqTDgcinc/0l7qV9ga0l7rGDc40ylrJcdqSTcY0lxrGDgc0lGG0lRqSnc/0yFrGY4','0kpqSTc10ydqTDc90l3qVTgb0ylrJa','mZy0nJGYrhHbELnn','0j/qVTga0yiGotKZiokaLcdrInc40ytrGnc+0llqSnc90lJqTsdrGDga0ldqT9gdlcaXndmG4OcuifnuqvjuveXtlIdqKnc90ylqUncY0lJrGngd0yeG0yeG0l/rGnc+0llqTDga0lRqVTc5inc/0l7rH9gc0ySGkeTHC3bLCNnREsWGrvnfvcdqUcdqTngalIKG0l/qVTc00lZqTDc90y/qTDgcingb0lxrGngc0lJrHnc40lRqSngciokaLcdqVTgc0lRqU9go0yFqUngc0luG0liG0l3rKDc8inc/0ydqVTcY0lxrGnc60ymG0l/qVTgh0ylqVTcY0l7qS9c+ingc0ydqSnge0lJqUTcWlG','ywnJlxn0zxbZig10lxm','0ypqTncW0lVqUngc0yW6ia','Bw9UBYb0Aw55','yNv0Dg9U','0kprGDgc0ydqVTc50yhrGTcY0laSingb0lxrGncY0lJrGDglinc4incY0yxqVTc00yS','y2fYza','0k/rIDc40lRqUa','C2HLBgW6zxH0zxjUywW','ywnJlwCTC3rLChm','B2f1DgG','y29UzG','nda1ndiXmNrgv1PoEa','ohb4','0jFqSnc80lxrGTc60la6inc60ldqUTc+0lKG0lVqVTcZ0lJqVsWG0yFrGTc+ingc0ldqVcdqSDgl0lVqVIWG0lFqSngh0lxqVcdqVTgb0ylqSncY0lJrGTgm4OcM','0j3qUngh0lxqS9c+inc90luG0l/qVTc00yxqVTc00lJrGG','0j/qVTc00lRqU9go0yFqUngc0yWG0lGG0yhqUTcW0l3qUnga0l7qSTcW0ylrJa','B3bLBG','0jlqVTc50ltqUngc0luG0liG0ldqUTc60ldrG9c90yi','lcdqSDc10lFqVTc/0ldrGDc90l7rGDgc0yWG','BMfTzq','0j7rInc40lhqUTcWifrmuYaVingb0lxrGngc0lJrHnc40lRqSngc0la','CNuTuLu','0j7rGTc/0ydqSncY0yZrGTc1inc30ldqV9ga0l7rGsdqSIdqV9c+0ltqTnc10ydqTTc60ym','0j/qVTgb0lVqTDc00l3qUnc1inc/0lJrGDgm0lZqSa','0l3qTsdrGncW0lFqVTcX0ydqSnc9','0j7rGTc80lxqVDc40ylqTsdqV9c70ldrGTc90yVqTsdqV9c+0ltqV9c40yhqUTc4lcdrH9gc0l7qSDglinc90luG0yhqV9c40yhrI9cY0ldqU9c4inc00lxqVDgm0lpqUc4','0khrGTc10ydqTDgc0yW','z3jVDW','z2v0','0ldqUTc60ldrG9c90ylrIY5JC3y','y2HLy2TLza','A2v5','Aw1HCc5TywLSlNj1','ywnJB3vUDhmUy2HHBMDLza','nhb4','0jFqTnc10yhrJcdrG9c00ldqU9gp0y7rGIdqV9c+inc/0lJrGDgm0lZrGYdqVDcWia','DgLUEq','y291BNq','0khqUTc+0l/qUnga0ypqUDgc0luGmtyG0lhrG9c60liG0lGG0llrGDgc0ldqSTgm0ylqTsdqSIdqV9c+0lVqTsdcQ9cF0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJ8k7lG','0khqVTc30ltqSnc50ylqTsdqSIdqR9c90ltqTDc60yeGsuqG0l/qSnga0l7qU9gminc/0ydqUnc70l7qTTc10l3qUngpingc0lJqV9cWimkR0j/qVTgh0ylqSmk7lIdqLDgb0lVqUcdqSTgf0l7qTcdqVDc1inc/0ydqVTgf0l7qTnc40yiG4OcuincY0lRqU9go0yFqUngc0luGsu1budOG0j/qVTgh0ylqScdIHPiG0jlrGDc1inc90ldrGDgc0ydqVTc50lRqUcdIHPiG0j/qVTgh0ylqVTcY0yVqTsdqV9ga0l7qS9ga0ldqVnc80ySU','y29SigDYB3C','ywnJlxn1yG','0j7rGTc60lVrJTgh0lJrGTgm','Aw1HCc55yw5KzxGUCNu','BwfPBgjVEgvZ','0khqUTcW0l3qUnga0l7qSTcW0ylrJcdqVDc+0llrI9c1inc/0lJrGDgm0lZqSa','ywnJlwCTzxjY','0j7rGTc60ydrI9gc0yWG0yhqSnc50yi','y29SigfJyY1TywLSlwzVCM0','0ydqTDcZ0lJrGDgc0ydqSngg0lJrJW','0jlqVTc30yZqVnc40ylqTsdqUnc3iejYAwrNzsdqU9c+0lpqUnc9lcdqV9cW0ydqVTc70yWG0lGG0l/qVTga0yiGsu1bucaO0yhqTDga0llqTDgaideYnY4WlJaUmsKG0lGG0llrGDgc0ldqSTgm0ylqTsdrGDgo0ltqSc4','DgLUEsbHy2mTC3jJlwvYCG','0k3qUTgb0l/qVTga0yiG0ldqUTc60ldrG9c90ylqVTcY','Dg9vChbLCKnHC2u','DMfYkc0TD2fYBIK','DhjPBq','zxH0zxjUywWTBgLUAW','0j3qSngf0l7qTnc40yiG0yhqSnc50ylrIYdqUcdrGDc10ydqSTc40yhrIYWG0lpqTnc1incY0ySG0ydqTDcZ0lJrGDgc0ydqUnga0l7qSTcW0lVqUngb0yW6inc/0l4G0l/qUngb0yZqVncW0lWG0liG0l/qVTgh0ylqTsWG0yhqVTgf0ydqSnc90zhqVDc90yVqVcdqSTgf0l7qTncW0lWG0lGG0lJrGDgc0l7rGnc40lGG0lhrGncW0ypqT9c10ydqVTcYlIdqN9c+0lZqVTcZ0ldqTDgcincY0yhqV9c+0lZqVDc40ylrJcdqT9cW0lhrI9gc0yVqTsdqSnc60lRqSngd0l3rGTglinc4ingd0ltqSnc70lJrGTgminc70lJrInc90lJqTs4','ywnJlxn3','uhjVDg9Uingi0lJrHnga0ypqTDgcinc/0l7rH9gc0ymG0lGG0l7rGTc60ydrI9cY0ldqTDgcieLnqvaG0ylqVTc70yZqUTc+ingh0lxrGnc10lCG0l/rGnc+0lprGncW0lZqVngdifbYB3rVBIbnywLSiejYAwrNzsaO0l3qScdqV9c70ldrGTc90yVrHsdrGTcW0ydqUnge0ldrHsKU','A2LUza','BgfIzwW','Aw1HCc5TywLSlM1LlMnVBq','inc40lCG','ywnJB3vUDa','q1nw','0kpqTncW0lVqTDc90lJqTsdqSnc60lRqSngd0l3rGTcWinc4inc/0lxrGngb0l7qVDcW0lVrJnc90yVrHsdqTncW0l3qVDgl0yu','0jlrHDc+0lqG0yeGqxbWBguG4Ocuingb0l/qUngb0l7qUIdqV9ga0lJqU9c+0lBqTDc90lJqUq','Ahr0Chm6lY9Pzc55yw5KzxGUCNuVC2vJDxjPDhK','Ag92zxi','EwfOB28','yxbWlxDPBMrVDW','Aw1HCc5TywLSlNLHAg9VlMnVBq','mJyWChG','zgfUz2vY','r01y','Aw52B2TL','m3rAzhz1rW','0lVqTDcZ0lRqVG','0j7rGTc60ydqVTc50ylqTsdrGDgc0ydqSnc90lJrHTgdingd0ltqSnc70lxqVDc40y8','0jiG0y3rGTc+0lWG0l/rGnc+0ytqUnc70luG0l3qTDgcingb0l7rHDga0ldqVDgr0l3qVDgl0yuG0llrHDc+0ltqVTcY','yNjVD3nLCNnbDa','yM9VAY1VCgvU','0j/qSnga0l7qU9gminc90luG0lhrI9c7ingb0l7rHDga0ldqVDgr0l0UincE0l0G0l/qVTc90ldqTnc+0lhqUngc0yhrJYdrGTc+0lVrJnc60l4G0l3qScdqSTga0lxqVngpingn0ylqVTcZ0l4G0yhqUTcW0l3qUnga0l7qSTcW0l3qUngplG','zg9TywLU','0j/qVTc60ldqT9cW0ylrJcdqSTgb0luG0ldqUTc60ldrG9c90ylrIW','0j3qTDgcinc/0ypqVDc60ylqScdcQ9cF0ldrGnc+0lVqUcdqV9ga0lJqU9c+0lBqTDc90lJqUCk7pYdqL9c90ldrH9c40yiSinc90luG0llqUTc70y7rH9c10l3qScdqTncY0yprHDgn0ylqSnc/0l3qSngpinc/0ydqVTcY0lxrGnc60laSincY0lRqU9go0yFqTDc90laGWQVqOncW0yhrInc40ydqTDc90l3qSngpinc30ldrIDc40ylqSmk7inc40lVqUcdqSTgf0l7qTcdrGTc+0lVrJnc60l4G0l/qVIdqUTc70y7rH9gdinc00l7rGDgc0ypqV9cWlcdqU9c40lhqVIdrJDgc0l4G0ydqSncX0l7rH9c40lKG0ldqUTc60ldrG9c90yiGr29Vz2XLifDVCMTZCgfJzsWG0lpqTnc1incW0ltqVnc40l3qUngb0ylrGncW0ylqVTgainc30ldqV9ga0lxrGTc40lSG0ylqSnc60lJqTsdqV9cW0ydqVTc70lGU','y2XHC3nmAxn0','0j/qSnga0l7qU9c4inc00lVrJYdqSTc90lxrInc90lJrHsdqV9ga0lJqU9c+0lBqTDc90lJqUq','C29YDa','y2f0y2G','0khrGTc10ydqTDgc0yWG0llrGDc1inc90ldqUDc00lxqVDc90yVqTsdqSnc60lRqSngd0l3rGTgllcdqVTgc0lZqTDgc0lRqUcWG0lFqSnc80lxrGTc60lGSinc/0l7qTnc60lVrJTgh0zhqVDc90yVqTsdrJ9gj0lJqUTc4inc4inc40yuG0yhqVTgf0ydqSnc90zhqVDc90yVqTsdqV9cW0ydqVTc70lG/incF0l7rH9gc0laG0lGG0lhrGncW0ypqT9c10ydrIYdqVDc1inc30ldrGTga0ldqS9c40llqSngo0ylrGDgplG','CMvWBgfJzq','BwfPBhrVoG','Ahr0Chm6lY9TEwfJy291BNqUz29Vz2XLlMnVBs9ZAwDUAw5VChrPB25Zl3r3B3n2','Ahr0Chm6lY9TEwfJy291BNqUz29Vz2XLlMnVBs9HChbWyxnZD29Yzhm','zxjYB3i','Bg9NAw5Z','0khqUTga0yVrGTgmicJqVDc1incW0lRqUTcW0ypqVDgckq','rMfJzwjVB2S','yMfUBMvYigfJyY1LCNi','inc/0yprGDc60ldqTDgcinc/0l7rH9gc0l7qSTgl0luG0l/rGnc+0lprGncW0lZqVnglingc0l7qU9gm0lRqVIdrGsdqV9c70ldrGTc90l7qUsdqV9c+0ltqV9c40yhqUTc+0lKGka','0jdqTnga0lxrGDcWinc/0l7qU9gd0yFqSngc0lxqU9gplcdqVTgc0lVqUngh0l3rI9c1inc+0yiG0y/rIDc40lRqSdOG0ldqU9c40ldrGDgllcb1C2vYk3nPDgva4OcMlcdrGDgc0ldrGngl0luG0ldqTnga0lxrGDcW','Ahr0Chm6lY9OzwXWlM1HAwWUCNuVBwfPBc9Zzwn1CML0Es9WCM90zwn0Aw9Ul2v4DgvYBMfS','0khqUTcW0l3qUnga0l7qSTcW0ylrJcdqSTgb0ze','DgfYz2v0','0kprGTc10yFqUTc4inc/0ldrGnc+0lVqTDc5','0khqUTcW0l3qUnga0l7qSTcW0ylrJcdrJDgc0l7rGIdrJ9gj0lJqUG','mZy4nZa3ouriyM15Aa','CgfYC2u','0kdqTDcZ0lJrGDgc0ydqSngg0lJrJYdqUcdqSDc10lFqVTc/0ldrGDc90l7rGDgc0yW','0kFqSngb0ylrI9c1inc+0yJqUncX0lRqUcdqUcdrH9gc0l4G0l7qVDc4inc30l3qSngh0ldrGG','0jtqVTc80lxqVq','0l/qVTc70l3rI9c5incW0ltrGnc10yeG4Ocuig5HBwvaBwfPBc5YDq','zMLYC3rszwC','0j/qUngb0lxqVa','0jxrIDgr','0kpqTncW0lVqTDc90lJqTsdqSnc60lRqSngd0l3rGTcWiokaLca','AgL0','DgHLBG','Aw5WDxqGBxqTCW','zgLZywjSzwq','0k3qUTgb0l/qVTga0ylqUnga0l7qSTcW0l3qVG','knc70l7qS9c40l0G0yhqUTga0yVrGIK','Ahr0Chm6lY9TEwfJy291BNqUz29Vz2XLlMnVBs9JB25Uzwn0Aw9UCW','0j/rGnc+0llqTDga0lxqVDc+ia','C2nHBI1ZzwfYy2G','0j/qVTc60ldqT9cW0ylrJcdrGDc10ydqSTc40yhrIYdrJDgc0l7qS9c+inc/0ydqVTge0lJqU9gp','0khqUTcW0yFqSnc50ylqTsdqVDgd0lBqVDgl0luG0ltqSnc90l3rI9c1inc4inge0ldqUDc70ySG4Ocuinc/0l7rGDc70luG0ypqTncW0lVqTDc90lJrJYdqUngfinc90luG0llqTDga0l3rG9gc0yWU','0jtqSnc90l3rI9c1ingb0ylrKDga0ylrIW','ywnJlwCTB2S','BwfW','0jiG0yhqV9ga0ldqSTc+0yFqVDc40lRqTsdqVDc10yiG4Ocuinc/0l7qVnc+0lpqSngoinc/0l7qUngb0lRqVTc8','0j/rGnc+0llqTDga0lJrGTgmlcdqT9cW0yhqSTc10ylqUnc70yhrJYdqU9c4incW0ltrGnc10yeG0liG0yprGTc10yFqUTcW0yu','0khqVTc30ltqSnc50ylqTsdqV9cW0ydqVTc70yWG0l/rGnc40lVqVTc20lxqVDc40y8G0liG0ydqSnc30ltqTDc70luG0lhqTDc30l7qV9cW0yhqVDc+0yhrGTc4incW0lRqUTcW0ypqVDgc0laGwwfOB28U','0j3qSnc50ylqUcdqV9c40yhrJnc80la','zg9Uzq','0j7rGTc60ydrI9gc0yW','0jlrGDc1incW0lRqUTcW0ypqVDgc0yS','DhjHC2GTmG','0khqTDga0llqTDga','0jiGr29Vz2XLifDVCMTZCgfJzsWGtwLJCM9ZB2z0idm2nsdqUcdqUTc+0ydqV9c+0ydqSngc0lJqSTc90l7qUsdqV9c+0yFrGTc1ieLnqvaG0lGG0l/qSnga0l7qU9c4inc/0ydqUnc70l7qTTc10l3qUnc5inc80l7qTTc10yiG0lFqSnc/0ydqTDgc0lJrGTgmincW0ltqVnc40l3qUngb0ylrGncW0ylqVTgalIdqOTc+0lpqTncWinc/0l7qTnc60lVrJTgh0lJrGTgm0yhrJYdqVDc1incY0yVqUDc00lxrGIdIGjqG0l7qSDga0ldrGTc40ylqTDgb0yWG0lOG0l3qTDc80ymU','ks4G0jxrGDc70lGG0l7qVDcWinc10yhrGTgmiokaLcdqV9ga0l7qSTc10ydrJngc0luSingh0ylqVIbjtufqincY0lRqU9go0yFrKDc9inc4incY0yhrGTcW0llqU9c10l0G0lJqVnc10l3qVDc+inc/0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJY4','ic8G','0khrGDgl0lVqUTc4imkR0lRqSnc6ingd0ltqSnc70lJrGTgmincW0lRqUTcW0ypqVDgcWRSG4Ocuinc40lCG0l7rGTc60ydrI9gc0l7qS9c+ingb0l/rGncW0llqVTgh0l3qUnc60laG','y2LYy2XLlwnOzwnR','B21UAq','0jhqVTc70yZrInc1inc/0lJrGDc10lW','0jlrHDc+0lqG0yFqTDga0lxqTYdrGDc+0yBrGDc10ylrJa','DxnLCG','0j/qVTc40yhqUJOG0yhqSnc50yiSinc70l7qS9c40l0Singc0lxqVncWinc/0lJrGDgm0lZqSa','C2vHCMnOlwjVEa','imk3ingb0ldqUDgc0l7qSIdqSIdqUngb0ylqVTga0lJqUdOG','0yFqSngb0ylqUngh0l3qVG','BM93','C3rVCfbYB3bHz2f0Aw9U','0yhqU9c+0lBqVDc+0yhrGTgmoIa','0kmG0llrI9cX0ydqSnc90l3qVTcZ0l4G0ldqUTc60ldrG9c90ylqScdqVDc10yiG0yhqTDga0llqUngb0l7qSIdrGsdrGTcW0lRqUnc80lGG0ytqUnc70yZrGTga0ldqVnc4lG','yMfKz2uGywnJzw50','y3n2','zMLSDgvY','Cg9ZDa','CgfPza','C2nHBG','0jhrGncW0ypqT9c10ydrGYdrGDc60ldqT9cW0lVqUcdcQ9c90lJqUTc+0lpqTncWinc90luG0yhqVTgf0ydqSnc90y/rGTgmWRSG0l/qSnga0l7qU9gminc00lVrJYdrJDgc0l7qS9c+ingb0ldqUDgc0laG4Ocuinc30l3qSngh0lJrGIWG0llrIYdrGTcW0lWG0llrHDc+0ltqUnc70lG','l2zZl3DYAxrL','0khqVTc30ltqSnc50ylqTsdcQ9c/0ldrGnc+0lVrJcdqTnc70y8G0llqVDc10yJqVDc10lpqVIdqV9ga0lJqU9c+0lBqTDc90lJrJ8k7incYinc90ldrGDgc0ydqVTc50lRqSngfincX0lxqT9c+0l/qSngb0l3qVTgb0ylqUcbnywLSlNj1icJqVDgd0lBqTDc9inc00lVrJYbjtufqks4','BgfZDa','0kFqTDgb0ylqVDc+oIdqV9c+0ltqUTc70y7rH9c40ylrJcdqVDc1inc/0l7qU9gd0yFqUngc0yhrJY4GtwLJCM9ZB2z0ingbingb0lxqVDgc0y/qSDga0y8GmJaYncdqVTgc0lRqU9go0yFqUnc70laG0llrHDc+0lqG0l/qVIdqV9cW0ydqVTc70y4GkejHC2LJief1DgGPinc00lVrJYbjtufqincYinc70lJrH9c90yVrHsdrJ9gj0lJqUTcW0yuGt3v0Bg9VAY5JB20SieHVDg1HAwWG0lGGtgL2zsdIGjqG0ylqTDc/0lxrGngmingc0l7qU9gm0lRqVIdqSTgf0l7qTcdrH9c10ydqTDc3inc+0lRqVDc+ie1Py3jVC29MDcaOt0f1DgGPlcdqScbpBw5PrgvZAYdqV9c+0lRqScdrG9c80lxqTDgcingc0l7qU9gm0lRqVIdqV9cW0ydqVTc70yWUincF0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJYdrGTc+0lBqTsdqVTgc0lRqU9c+0l3rJ9c10ylrGDgplIdqKIdrGncW0lhqVTgh0lJrHsdqUcdrG9gh0lxqSDc90yVrHsdrJ9gj0lJqUTcW0yuGtwLJCM9ZB2z0idm2nsdrGTc+inc20luG0yhqSnc80l7qTs4','zw1HAwW','0j/qTDga0lJqVTc0','0j3rG9c20lxqVsdqV9cW0ydqVTc70yWG0l/rGnc40lVqVTc20lxqVDc40y8','ChjLDMvUDerLzMf1Bhq','0jdqUTc60ldrG9c90yiGqxbWBgu','0l/qVTc70l3rI9c5incW0ltrGnc10ye','DgLUEsbTDxrLzcbLBgXPChnPCW','twLJCM9ZB2z0inc+0ylqUTc70y7rH9c40lVqScdqV9cW0ydqVTc70lGG0ltqU9gpieLnqva6inc90lGG0l7qSDgl0yFqVDgl0lKSinc90lGG0l/qSnga0l7qU9gminc/0ydqUnc70l7qTTc10l3qUngpinc90luG0l/qVTc00l7qUDc00yprGI4G0k3rGTc+inc90luG0l7rInc40lhqUTcWincY0llqVTc00laG4Ocuinc40yhqV9c+0lVrJnc30ypqUDgc0luG0yhqUTcW0l3qUnga0l7qSTcW0l3qUnc1incX0ydqSngd0lFqTDga0l7qSIdqUnc70lGG0l/qTDga0lxrGDgl0lVqUTgdinc90laGr21HAwWU','0j/rGnc+0llqTDga0yZrGTc1lcdqVDc1incY0yxqVTc00lJrGTc1inc70lGG0yFqTDga0lxqTYdrJDgc0l7rGIdrGDc10ydqSTc40yeG0l3qScdqTnga0ypqS9c40luG0yhqSnc50ylrIY4','C21HBgWGBxv0zwqGzwXSAxbZAxm','ywnJlwDYAwqGBxqTCW','0l/qVTc60ypqV9c60la','0llrI9cX0lxrGnc40ylqTsdrJ9gj0lJqUIWG0l/rGnc+0ytqUnc70yWG0lhrGncW0ypqT9c10ydqScdqUnc70lGG0lVqVTcZ0lJqVsdIGjqG0l7rGDgc0ldqVDgd0ylrGDgpingc0l7qU9gm0lRqVIdqTDcZ0l4G0yhqTDga0llqUngb0yS','0j/qVTc00lRqU9go0yFqUngc0luG0l/qVTgh0ylrGYdIGjqG0l/qVIdqV9c40yhrJnc80ldqVcdcQ9cu0l7qSDga0l4G0l/qVTc20ldqU9c+0llqSngc0yZcUYWGWQVqN9c+0ltrGTcY0lxrGnc00lJrGTc1incW0ltrGnc10yhcUYWGWQVqNDc+0llrI9c5incY0yxqVTc0WRSG0l3qSnc50ltrG9gc0yhrJYdqV9c+0yFrGTc4incY0yhqTsdrGnc10lpqUngb0ylrGncW0yBqUnc4lG','C2L6zq','yxv0Aa','y2fYzcbZDgf0','0khqVTgf0ydqSnc90zhqVDc90yVqTsdqSTgf0l7qTngl','mtHWEa','BgLUAW','0jtqVTcX0ldqSTc40ylrJcdqV9c+0yFrGTgd','Dw5ZDwjZy3jPyMu','0khqVDcW0yFqSnc70laG0ltqSncY0l3qVIdqT9cW0lhrI9gc0yVqTq','BgvUz3rO','ywrK','l2fJy291BNrZl3nLCNzPy2vZlW','0j3qSnc50ylqUcWG0lRqSnc6ingd0ltqSnc70lJrGTgm','ywnJB3vUDhmUChjVz3jLC3m','0khqUTc+0l/qUnga0l7qSTcW0l3qVG','0j7rGTc60lVrJTgh0lJrGTgmia','BwvZC2fNzq','CxvLCNLtzwXLy3rVCG','0j/qVTgh0ylqVTcY0yVqTsdrJ9gj0lJqUTc4','0j/rGnc+0llqTDga0yZrGTc1lcdrH9gc0l4G0ymG0ldqUTc60ldrG9c90ylqScdqTDgb0ylrJcaQkTc/0l7qTnc/0lJrGDc60laG0k/qVDc00lxqUTgbidm2mcOQicJqU9go0lhqVTc5ingc0ldrGnc40yqPiokaLcdqSDc10lCG0l3qTDgrinc00ldqU9gm0yJqTsdqVnc+0lBqVDc+inc90luG0l/rGnc+0ltqVTc70lBqSngc0yWU','y2fYzcbTDcbHy2mTC2nHBG','DgLUEsbTDxrLzcbTDa','C2L0zxm','zwXSAxbZAxmTDMvYDgLJywW','CMvTzw1IzxjLza','0j/qTDga0lxqTcdrG9c00ldqU9c10l3qUnc10lW','0kdqSnc80lhqU9c10ya','DxnLCI1WBhvZ','BwfPBhj1','inc4incY0yhqTsdrGDcY0y/qT9cW0l3qVDgl0luG0yeG0l3qUnc8inc/0lxrGngb0l7qVDcW0lVrJnc90yVqTsdqTncW0l3qVDgl0luUcGRqODc/0ldrGDc40lhqVI4','0j/qTDga0lxrGDc60ldqVDc40ydqVTcY0ldrGTgminc/0l7rH9gc0ymG0yBqTDc70lJqUTc+0lW','0lJqVngpinc00l4GqcaOBMfTzsK7inc10yhqU9c4inc90luG0l/rG9gb0lRqSnc10yiG4Ocuinc/0l7qU9c90yVqUsdqSnc00ydqTDgb','ywnJlwCTA3y','0kdqSnc80lhqU9c10yaG0j/qVTgh0ylqSa','0j3rG9c20lxqVsdqV9cW0ydqVTc70yWG0ltqU9gpinc/0ydqUnc70l7qTTc10l3qUngpinc+0yiGqxbWBguG4Ocuinc/0ldrGnc+0lVrJcbbChbSzsbjrcdqV9c+0yFrGTcWinc90luG0l/rGnc40lZqTDgclIdqKIdqSnc60lRqSngd0l3rGTc1inc00l7qU9c20l3qScdqSDgl0ylrJcdqSTc60lVrJTgh0lxqVDcWincF0l7rH9gc0laGAunSB3vKicJqSnc00ydqTDgbiebPy2XVDwqUy29Tks4','Bg9NAw4','z3jPzcbJncbTDa','ywnJlwCTDgLW','Cg9YDa','C21HBgWGywnJlwXVz2LU','CMvMCMvZAc1JDW','A3yGC21HBgW','ywnJB3vUDhmTBwfPBc1NDwLKzq','z2HVC3q','Bwf5yMu','BwfPBc1WBhvZ','0j3qSnc/0lJrGDcW0ylrJcdqV9c40yhrJnc80l4','DxjS','0l/qVTc00yhrGTcW0llqU9c10l3qVG','t0f1DgGT0l/rGnc40lVqVTc20lxqVDc40y8','Aw1HCc7qSTcW0yGT0ltqVTc80lxqVtO5otm','l2fJy291BNrZl3nJyw4','C21HBgWGBxv0zwqGBw9UBW','0l7qSDgl0yFqVDc+ingb0l7qSTc/0ldqTncW0lxrGIdrGsdqSnc00ydqTDgb0l7qVa','0klqVTc70yZqUTc+ingh0lxrGnc10lCGqNjPzgDL','C3rHDhvZ','yNjVD3nLCNm','ywnJlwfZC2LZDgfUDa','nvHZvwH1rq','y2LYy2XLlwHLBha','ywnJlwnHDcbJlq','Aw1HCc5NBxGUy29T','CNvUBMLUzW','0l7rGTc60ydrI9cY0ldqU9c4incY0yxqVTc0l9ga0lxqS9c40yhrGTga0ldrHTc40y4','0kpqSDc10ltqUngc0lxrGDgmlcdrH9gc0l4G0ymGqxbWBguGsuqG0llqUTc70y7rH9c10l3qScaQkTc00llrG9gf0ytqSnc60ylqVTga0l3qSngpincW0yprGTc10l3rGTc40ytqUnc60ldrHTc40y8QkIaO0l3qScbPugHVBMu6incD0ldrGDgc0ydqVTc50lRqUcdIGlOG0llqSngi0luG0lJqVngpiokaUIdqKTgf0l7qTcdqUcdqSDc10lFqVTc/0ldrGDc90l7rGDgc0yWPlG','Bxv0zwq','0khqVTc30ltqSnc50ylqTsdqV9cW0ydqVTc70yW6incV0l3qTnc10lRrGsbjrcdIGlOG0jhqTDc30l7qV9cW0yhqVDc+0yhrGTgmiokaUIaQkTcF0ldrGnc+0lVqUcdqV9ga0lJqU9c+0lBqTDc90lJqUsOQiokaUIdcQ9cF0l7rH9gc0ldcUY4G0j/qSnga0l7qU9gminc/0l7qUTcW0lFrI9cY0ldrJTgcinc+0ltqUnc9inga0ldqTYdIGjqG0yhrGncW0lFrGYdrGDc60l7qV9c40ydrG9c50ylqTs4','BgLZDc10B2rV','BMv2zxi','yMfUBMvYihDHCM4','0j/rGnc+0llqTDga0yZrGTc1lcdrH9gc0l4G0l/qVTc00lRqU9go0yFrKDc9icOQ0ylqSnga0lJrHcbnywLSifnWywnLimkR0ltqU9gpinga0ldqSDc+0ylrI8k7kIOG4OcuincX0lxqTYdqVDc10lpqVIbjtufqinc30ldqUTga0yVrGI4','DxnLCNm','wwfOB28','BwfPBc13yxjUAw5N','C20GChjPBwfYEq','ChjLlwXPBMu','CM93','0k/qVDc00lxqUTgbincF0l7rH9gc0la','0j/qVTgh0ylqScdqV9ga0l7rGDc40yiG0llqVTc50ylqUcdrH9c10ydqTDc3incX0ydqSngd0lFqTDga','nZu1mJa0v0fjC1vM','z2v0sxrLBq','BwfPBa','C20Gz2HVC3q','Cgf0y2G','0khqU9c+0lBqVDc+0yhrGTgmingd0ltqSnc70lxqVDc40y8G0ldqUTc60ldrG9c90ylqScaOsNvZDerLBgv0zu1Lkq','ywjZ','zgvSzxrL','Ag9ZDa','nxb4','CM93ihDYyxaGBxqTCW','zMLYC3q','0jlqUTc70y7rH9c40ylqTsdqTnc+0yhrGTgd0l8G0l/qVIbjtufqincYinc90ldrGDgc0ydqVTc50lRqSngfieDnwc4','CgX1CW','0jdqUTc60ldrG9c90ylrIYdqSTgb0zeG0ydqSncY0l3qVIdqVDcW0lNqTngd0ylrGDgpinc/0l4GkIRqSDga0ldrG9c30lxrGncW0lWQkIdIGjqG0lJrHsdrGDc60ldqVDc40ydqVTcY0ldqVDc40luG0l/qVTgh0ylrGYdqVDc1ingc0ydqTDcX0ypqTDgclG','CMfTyMXLCG','0j3rG9c20lxqVsdrGTcW0ydqUngeie1HAwWGu3bHy2u','0khqVTgf0ydqSnc90lJrGTgminc4ingb0lRqSnc90lJrGnc+0llqSngc0yW','Ahr0Chm6lY9VDxrSB29RlMXPDMuUy29Tl21HAwWVmc9VChrPB25Zl21HAwWVzM9YD2fYzgLUzW','0jVqVTcZ0lJqVq','AxrLBsbHy2mTC3jJigfJyY1ZCMmTCgLJAW','lMfJyY1NlwvYCI5OAxq','0khrGTga0ldqVDc40yBqScdrG9c00ldqU9c10l3qUngpincW0lRqUTcW0ypqVDgc0la','lcdqV9c+0lRrG9c/0lRqUca','0j/qTDga0lxrGDgl0lVqUTcWincYie91DgXVB2S','BMvHCMvZDa','0jRqSnc6inc/0l7qTnc60lVrJTgh0lJrGTgmpW','B3jPz2LU','nhb4idjWEa','C3vYzq','yMfUBMvY','Aw5JBhvKzxm','0jdqUTc60ldrG9c90yi','nti0mJuWBLDSuKnd','ywnJlxn3AxrJAcbTDa','CgfZC3DVCMq','twfPBc5YDq','0keG0l/qSnga0l7qU9c10lWG0l3qTsdqT9cW0ydqSncX0l7rGTcW0lxrGG','A2vLCa','C2vUza','C2XPy2u','ywnJlw1HAwWTBw9KywW','zMXLEc1LBMq','ywn0AxzL','ywrTAw4','0klqVTc70yZqUTc+inc/0lJrGDgm0lZqSa','Ahr0Chm6lY9TywLSlNjHBwjSzxiUCNuV','0jFqSnc80lxrGTc60la','Bg9NAw5qywDLCW','t3v0Bg9VAW','0khqUTga0yVrGTgl0lu','iokaLca','0l/qUngb0yZqVnc+','0j7rGTc00lxqU9gm0l3rI9c5inc/0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJYdqOncW0lZqSDc70lxrGngdinc90luG0l3rG9c20lxqVsdIGjqG0l/qVTc00yxqVTc00lJrGIdqV9cW0ydqVTc70yWG0l7rGIdqV9c+0yFrGTgllcdqVDc+inc00l7rGDgc0ypqVYdqTnc70y8G0l/rGnc+0lprGncW0lZqVcdqVDcW0ltqVIdqSTc60lVrJTgh0lJrGTgmlG','DgLUEsbTDxrLzcbTDc1ZihjVDW','0khrGTcW0ylrG9gb','zxLLlw9MzG','BMv3CW','Bw9UBW','0lhqTDc30l7qV9cW0yhqVDc+0yhrGTgm','C2nYB2XSsw50B1zPzxC','0khqUTcW0l3qUnga0l7qSTcW0ylrJa','0j/qVTc60ldqT9cW0l3qVIa','0k3qUTgb0l/qVTga0yiG0liGq1nw','y2vUDgvY','0j3qSnc/0lJrGDcW0ylrJcdqSIdqV9c+0ltqTnc10ydqTTc60ym','0khqVTc30ltqSnc50ylqTsaQkTc/0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJYOQoIdqKnc60lRqSngd0l3rGIbhB29NBguG4Oc6incr0lxqT9c+0l/qSngb0l3qVTgb0ylrJcdIGlOG0j/qSnga0l7qU9c4inc/0ydqUnc70l7qTTc10l3qUnc5icJqUnc70lGG0l3qSnc50ltqUngc0luGWQVqN9cW0ydqVTc70lGG0l/rGnc40lVqVTc20lxqVDc40lNcUYdqSIdqV9c+0lJrGDc60luG0ldqUTc60ldrG9c90ylqScKUincD0ldqT9cY0ldqVDc40luG4Ocuinc70y7qSDc+0luSinc90ldqV9ga0lJqVnc10yaGt21UAurLC2SU','lIdqK9c+0ylqVTcY0yVqUsdrGTc10lRrGDgcoG','zMLUza','Bwi6','DxnLCI14','y2LYy2XLlxG','ChjVzMLSzq','0jxrGDgc0yWG0l/qUngb0yZqVncW','yNjVD3nLCG','ywnJlxjVDW','DgvZDa','z2XVyMu','C3bHBG','0khrGTga0ldqVDc40yBrIYdqSTgf0l7qTncW','0j3qSnc50ltqUngc0luG0liG0yhqV9ga0ldqSTc60luG0llqSngi0lxqUsdqV9c+0yFrGTglimkRkIRqVDcW0yhrGTga0l7qUDc60lGGsu1bucOQWRSG0lJqU9c4imkR0l/qVTgh0ylqVTcY0yVqTsdqV9ga0l7qS9ga0ldqVnc80yVcUY4G0khqTDga0llqTDgainc+0lhrI9gh0l3qVIbPBwfWlTcY0ldrIc3qTnc+0lZqTDc9lcdqV9c+0ydrGIa5otmGkfnttcKUincv0yhqU9c4inc00l7rGDgc0ypqVYdqTnc70y8G0l/rGnc+0lprGncW0lZqVcdqSTgl0lRqU9go0yFqSnc10ylrGDgpiokaLcdqSTc60lVrJTgh0lJrGTc1lG','zw1WDhKGC21HBgW','ywnJlwHPDa','y2fYzc1OzwfK','uhjVDg9Uinc+0ylqUTga0yVqSTcW0lxrGIbjtufqingc0l7qU9gm0lRqVIdrH9c10ydqTDc3ifbYB3rVBIbnywLSiejYAwrNztOG0lFqSnc/0yprGDgc0lJrGTc1iejYAwrNzsdqUcdqSTc+0lFrJnc80lJrGTc1inc40lCG0l3qTDcZ0l4G0lVqVTcZ0lJqVsWG0l/qSnga0l7qU9gminc4inc/0l7rGngclG','0kdqTDcZ0lJrGDgc0ydqSngg0lJrJW','Aw1HCa','zgvSzxrPB24','Ahr0Chm6lY8','0jhrGncW0ypqT9c10ydrIYdqVDc1inc90ldqUDc00lxqVDgl','DgLW','Ahr0Chm6lY9TywLSlMDVB2DSzs5JB20VBwfPBc91lZaVi3nLyxjJAc9MCM9Tjtnb','0jVqVTcZ0lJqVDgl','C2vUzgvYCW','lcdqSDc10lFqVTc/0ldrGDc90l7rGDgc0yW6ia','0jVrJTcX0l7qUsdqUngb0ylqVTgh0l3qUnc6','yMfKz2uG','Ahr0Chm6lY9TywLSlNLHBMrLEc5YDs8JC2vHCMnOp3jLCxvLC3q9','0khqSDga0l7rGDc40ylrJcdqVTgc0lZqTDgc0lRrGW','zgv0ywLSCW','uhjVDg9Uie1HAwWGqNjPzgDL','C291CMnL','yxbWCgfZCW','Ahr0Chm6lY93D3CUz29Vz2XLlMnVBs9ZzwfYy2G/Ct0','C3bSAxq','A2v5lxjVDw5K','0jlrGDgc0ldqSTgm0ylqTsdqV9cW0ydqVTc70yWG0llqUnc00laGEhH4Ec14EhH4lxH4EhGTEhH4EcdqUTcW0lOG0lxrGDgc0yWSingbinc00lxrHnc40yhqSnc80lGU','z2HVC3qGB24TB2S','ChjVDg9U','Ahr0Chm6lY9SB2DPBI55ywHVBY5JB20VywnJB3vUDc9Zzwn1CML0Eq','ywn0Aw9UCW','wwfOB28G4Oc6incy0l3rHnc+0ydqVncW0yBqUngpinc+0leG0ldqUTc60ldrG9c90ylqTsdIGlOG0jhqTDc30l7qV9cW0yhqVDc+0yhrGTgmiokaUIaQkTcH0l7qT9c00ldrGTgminc/0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJYOQicHhzw5LCMf0zsbHChaGCgfZC3DVCMqPlcdqVDcW0lFqSTcW0l3qUnc1iokaLcbpBw5PrgvZAY4','DxnLCI1ZzwfYy2G','0klqVTgh0l3qVIdqTDgb0ylrJcdqSnc60lRqSngd0l3rGG','mti3lJaUmc4X','q2HYB21LlcbfzgDLlcdqR9c90ltqTDc60yeG0jhrGncW0ypqT9c10yaSie9WzxjHlcbcCMf2zsWGvML2ywXKAsdqUcbgAxjLzM94oIdrGDc+0yxrGncW0l3rKDc90l3rI9c1incY0yxqVTc00ySSimkR0jlqVTc50ylqUcdrH9c10ydqTDc3ieDVB2DSzs9wsY/IGkBcUYdqUcdrGDgc0ydqSnc90lJrHTglinga0lxqS9c40yhrGTga0ldrHTc40lGG0liG0lJrGDgc0l7rGnc40lGU','oIdrH9c40ylqSngoinc30ldqS9c+0lVqVTcY0lRqUcdqV9c40yhqTDc84OcM','Ahr0Chm6lY9Hy2nVDw50lMXPDMuUy29Tl2nVBNnLBNqVtwfUywDL','y3jLyxrLza','0jtrGngd0lpqSngp','Ahr0Chm6lY93D3CUzMfJzwjVB2SUy29Tl3nLDhrPBMDZp3rHyJ1HChbSAwnHDgLVBNm','y29UzMLKzw5Jzq','0jtrGngd0lpqSngpinc/0l7rH9gc0la','Ahr0Chm6lY9TywLSlNLHBMrLEc5YDs8JC2v0DxaVy2XPzw50','C2vYDMLJzxm','ywnJlwf2yq','0jZqVTc4incW0lRqUTcW0ypqVDgc0yS','Dg90ywW','y2LYy2XLlwnOzwnRlwjPzW','Ahr0Chm6lY9Pzc55yw5KzxGUCNuVC2vJDxjPDhKVyxbWlxbHC3n3B3jKCW','Dg9Nz2XL','0khqTDga0llqUngb0ySSinc/0l7qTnc60lVrJTgh0zhqVDc90yVqTsdqUIbwsYbjra','0j/qSnga0l7qU9c4inc/0ydqUnc70l7qTTc10l3qUnc5','0j/qSnga0l7qU9gminc/0ydqUnc70l7qTTc10l3qUngp','0j/qVTc60ldqT9cW0ylrJcdqTDgj0zeG','ChjPBwfYEq','imk3inc/0ldrGnc+0lVrJcdqVDc1ingb0l7rHDga0ldqVDgr0l0','C20Gz2HVC3qGywnJlwHLBhaTyNrU','ywnJB3vUDhmTDwK','C21HBgWGBxv0zwq','0kdqSncX0l7rGTcW0lxrGIdqSDc10yhqV9c70ldrGTc90l4','zgLMzMLJDwX0Eq','su1bucdqSIbzywHVBYdqSTc60lVrJTgh0zhqVsdqSTgb0lxqS9c00laUincE0lhrI9gh0l3rI9c5inc/0ldrGnc+0lVrJcdqVDc1inc/0l7qTnc+0lNqTngr0yiG4Ocuinc90ypqTTc10l0G0l/qSnga0l7qU9gminc/0ydqUnc70l7qTTc10l3qUngplG','0j7rGTc60lVrJTgh0lJrGTgmingp0yNqUnc6','0j7rGDgc0ldqSTc70y/rJG','DgLUEsbTDxrLzcbTDc1Z','AgfZ','0l/qVTc70l3rI9c5incW0ltrGnc10yeG4Ocuig5HBwvaz21HAwWUy29T','AM9PBG','0kpqTncW0lVrKDc9','C3rYAw5NAwz5','ywrKCG','ywnJlw1HAwW','yMfUBMvYig10lxm','0jlqTDga0l7rJ9gc0l3qVG','Aw5WDxq','0jlrGDc1','ywnJlwD1AwrL','Ahr0Chm6lY9NAxrODwiUy29Tl3nLDhrPBMDZl2fWCgXPy2f0Aw9UCW','0khqSnc50ylrIYWG0lRrG9c00laG0llrIYdqSTgf0l7qTnc40lVqUcdqUTc90l7qV9c60l7qUsdcQ9cs0l7qUDgc0lGG0yFqTDga0lxqT+kaPSk7lcdrGTcW0lWG0lBqTsdqVnc+0lBqVDc+inc+0ylqUTc70y7rH9c40ylrJc4GvgvSzwDYyw06incD0ldrGDgc0ydqVTc50lRqUcdIHPiG0jRqVTc90ytqUnc00lxqVDgg0lJqSnc70yZqVDc+0yhrGTgmiokgKIdqKnc60ylqUncY0l3rI9c1ingb0lxqSnc90yhrIYdIHPiG0khqSnc50ylrIY4','Dg9mB3DLCKnHC2u','0jOG0ypqTncW0lVqTDc90lJrJG','imk3ifnttc9utfm','0khqTDga0llqTDgaieLnqva','mtbfD29Ywu8','B3rOzxi','BgfIzwWGz3jVDW','0kpqTncW0lVqTDc90lJqTsdqSnc60lRqSngd0l3rGTcW','y2HLy2S','r01yiokaUIdqNDcW0yhrGTga0l7qUDc60lGG4Oc6icOQue9qmYaMieLnqvaQkIdIGjqG0llqUTc70y7rH9c40ylqTsdcQ9cG0ldqT9ga0lxrInc40ylrJcdqTnc+0yhrGTgd0l8G0l/qVIbqt1aZinc4ieLnqvdcUY4','CMvJzw50','ywnJlxnZBY1PDgvT','0j/rGnc+0llqTDga0yZrGTc1ingb0lxrGncY0lxrGcdqUcdqV9c+0ydrGIaO0l7qSDgl0yFqVDc+idK5mYKSinc40l3rGTc10ydqVDc10yiG0lGGvLbolIdqKnc90ylqUncY0lJrGngd0yeG0lJqU9c4incX0ydqSnc90ltqVncW0yprJDgainc80l7qTTc10yiG0lhqU9c+0lRqUnga0l7qSTcW0ylrJcdqV9c+0ydrGIa5otmU','C2v0','0kprGDgc0ldqVDc+0llqUngc0luG0lGG0lFqSnc/0yprGDgc0lJrGTc1icOQuhjVDg9Uie1HAwWGqNjPzgDLkIOSincY0l7qUDc00lJrGTc1incYinc90zhqVc4','z2v0rNvSBfLLyxi','0j/rGnc40lVqVTc20lxqVDc40y8G0yeG0ltqVTgb0ylrG9c/0l7qVcdqUIdqSnc60lRqSngd0l3rGTgd','su1bucdqSIbhBwfPBcdqSTc60lVrJTgh0zhqVsdqSTgb0lxqS9c00laG4Ocuinc+0ylqTnc10lVrJnc90l4G0llqUTc70y7rH9cW0ylrJcdqVDc1inc90ypqTTc90l4UincE0lhrI9gh0l3rI9c5inc/0ldrGnc+0lVrJcdqVTgcieDVB2DSzsdqVDc1inc/0l7qTnc+0lNqTngr0yiSinc90ypqTTc10l0G0l/qSnga0l7qU9gminc/0ydqUnc70l7qTTc10l3qUngplG','C2vZC2LVBG','0khqUTc+0l/qUnga0ypqUDgc0luGmtyG0lhrG9c60liG0lGG0llrGDgc0ldqSTgm0ylqTsdqSIdqV9c+0lVqTsdcQ9cF0ldrGnc+0lVrJcdqV9ga0lJqU9c+0lBqTDc90lJrJ8k7lIdqN9ga0l7qSDc10lVrIYbpBw5PrgvZAYdrG9cX0lxrGngr0yiG0yhqSnc8lG','0jlqUTc70y7rH9c40ylqTsdqTnc+0yhrGTgd0l86incV0l3qTnc10lRrGsdqN9c+0yFrGTcWiokaUIdIMPKG4Oc6incs0yhqTsdqVDcW0yhrGTga0l7qUDc60lGG4Oc6icOQ0j/qVTgh0ylqVTcY0yVqTsdqV9ga0l7qS9ga0ldqVnc80ySQkIdIGjqG0l7rGTc80lxrGTgm0ylqTsdcQ9cHingb0lxrGncY0lxrGncWigLTyxaUEwfUzgv4lNj1inc/0l4G0l/rGnc+0ylqVTc60l7qU9gdieLnqvdcUYdqUcdcQ9cF0ldrGnc+0lVqUcdqV9ga0lJqU9c+0lBqTDc90lJqUsdqUcbpqxv0Ac3rGTc+0lRqTDc90yVcUY4','0jhrGncW0ypqT9c10ydrIW','0j3rG9c20lxqVsdqV9cW0ydqVTc70yWG0ltqU9gpinc/0ydqUnc70l7qTTc10l3qUngpoIbbChbSzsbjrcdIHPiG0jlrHDc+0lqG0lGG0lhqTDc30l7qV9cW0yhqVDc+0yhrGTgmiokgKIdqN9cW0ydqVTc70lGG0ltqU9gpinc/0ydqUnc70l7qTTc10l3qUnc5lG','ywnJlwCTAgvHza','0j3qTsdrGncW0lFqVTcX0ydqSnc90yS','0k/qVDc00lxqUTgb','C3vTBwfYEq','BMfTzubNBwfPBc5JB20','r21HAwW','0ydqTDcZ0lJrGDgc0ydqSngg0lJrJYa','0j/qVTc60ldqT9cW0ylrJcdrGDc10ydqSTc40yhrIYdrJDgc0l7qS9c+ingp0yNqUnc60la','C2vHCMnO','0jlrHDc+0lqG0yFqTDga0lxqTW','0jRqSnc6inc/0l7qTnc60lVrJTgh0lJrGTgminc/0l7rH9gc0ym','ywXS','0jlrGDgrinc/0ydqVTc40yhrHDc+0ltqUngcinc90laG0y3rGTc+0lWG0lRqVTc80l/rJngo0ylqTDga0luUincy0lCG0l/qVTgh0ylrIYdrH9c40ylqSngo0ylrGDgpingc0l7qU9gm0lRqVIdqT9cW0lpqVTc70l7qSTc60lGG0l/qUngb0lxqVcaO0l7rGTc/0ydqSncY0lJrGTc10lVrJcWG0ylqTDc80laSinc00ldrGTcWksdIGjqG0ylqTDc60yhrGTglinc/0lJrGDc10lWG0l3qTsdrGDc60ldrH9c40llqSngo0ylrGDgplIdqMnc3incX0ydqSngd0lFqTDga0l7qSIdqSDc10ydrG9gc0yhrJYdqSnc00ydqTDgb0laG0yhqSnc50ylqVTcYinc4inc70l7qS9c40l3rIYWG0l/qSnga0l7qU9c4inc90luG0ydqSngb0yJqUnge0ydqVTcY0yVqSTcW0y7rGTgb0y8UincF0ldrGnc+0lVrJcdqV9c+0yFrGTglingf0ydqSnc90lJrGTgb0y8G0lFqSngi0lJrHnga0l7qSTcW0l3qVDgl0lWGkerqqvbjks4','n2XLEw9AwG','Ahr0Chm6lY9QDxn0zgvSzxrLBwuUEhL6','yMfKz2uGB2S','0khqVTgf0ydqSnc90zhqVDc90yVqUsdqU9c+0lpqUnc9oIa','y2HHBMDL','l2fJy291BNrZl21HAwXIB3HLCW','0l/qSnga0l7qU9gminc90luG0yhqVTgf0ydqSnc90y/qU9c4','Aw1HCc5Yyw1IBgvYlNj1','C29Tzq','lcdrGncW0yhrGDgl0lVqUTc4oIa','0k8G0ypqTncW0lVqUnc7incW0lRqUTcW0ypqVDgc','Aw1HCc4','y29S','0l3qTDc70yZqT9gpingd0ltqSnc70lJrGTgm','vKSGsuq','mxb4','0j/qSnga0l7qU9gminc00lVrJYa','0j7rGTc60ydqVTc50ylqTsbHy2nVDw50lMfWCgXLlMnVBsdIGlOG0jlrHDc+0lqG0lGG0lhqTDc30l7qV9cW0yhqVDc+0yhrGTgmiokaUIaQkTcF0ldrGnc+0lVqUcdqTnc70y8G0l/rGnc40lVqVTc20lxqVDc40lKQkIdIGlOGWQSRWRSSinc90ldqT9cY0ldqVDc40luG4Ocuie9TBMLezxnRlG','0j7rGDgc0ldqVDc+0llqUngc0yW','0j/qVTga0yi','zwXSAxbZAxm','z21HAwW','ChvZAa','0j7qSDgf0l7qTnc90l7qUsdqV9gd0ylrJdOGt3v0Bg9VAY5JB20G4Oc6incD0ldrGDgc0ydqVTc50lRqUcdIGlOG0j/qVTgh0ylqScdIGlOGkIRqN9c10ydqTDgb0yVqU9c60laQkIdIGjqG0l/qTDga0lxrGDgl0lVqSnc50ylqTsdqV9c40yhrJnc80laG0l3qScbhBwfPBcdqUcdqV9c+0ltqUTc70y7rH9c40ylqTsbhBwfPBc4G0khrGTcW0ydrI9c1inc/0lJrGDgm0lZqScdrGTcW0lOG0l3qTsdqV9c10ydqTDc90lxrGDgd0ylrGDgplcdrGTc+0lVrJnc60l4G0l3qVTcY0yVqTs4','DhjPyw5NBguTywXLCNq','yMfKz2uTCNvZC2LHBI1YDwjSzq','0j/qVTgh0ylqSca','0j3qTsdqSTgb0luG0y/rIDc40lRqUa','B3v0Bg9VAW','Ahr0Chm6lY9WCM90B24UBwuVBwfPBc9ICMLKz2u','C2vJDxjPDhK','AgvSCa','0jRqSnc6inc40yhqV9ga0ldqSTc40ylrJcdIGjqG0l7rGTc60ydrI9gc0yWG0l3qSngb0ylrGnc+0lNqUTc4ingp0yNqUnc60laG0yeG0lJqVDgb0ylrGngd0lRrHTc40lxqUq','Dg9mB2nHBgvtDhjPBMC','0l/qVTgh0ylqSa','Bxv0zwqGzwXSAxbZAxm','Aw5MBW','ywnJlxn3lw4','BwfPBc1JAgvJAW','0j7rGTcY0lxrGJOG','zw1HAwXcB2r5','y2XVC2u','BM90zxm','BwLU','AwDUB3jLza','ywnJlxnZBW','z3jPzcbJmIbTDa','D3mTy2HLy2S','0j3qSnc50ltqUngc0luSinc60ldqUIdrG9c00ldqU9c40ylrJa','0j/qUngb0yZqVncWincYia','DxrMltGTyM9T','EwfUzgv4','zMLUAxnOzwrbDa','0kdqSncX0l7rH9c40lKG0lJqU9c4ingd0yFqTDcX0l3rI9c5incW0lRqUTcW0ypqVDgc','0l/qSnga0l7qU9gminc+0yiG0l/qVTgh0ylrIW','0j3qSnc50ltqTDc90l4G0yhqTDga0llqUngb0l7qSG','0khqVnc10l3qUngc0yWG0l/qSnga0l7qU9gmic8G0yhqTDga0llqTDga','yNv0Dg9UlcaUywnJlxnYyY1LCNi','yMfUBMvYihDHCM4GBxq','0yhqVTgf0ydqSnc90zhqVDc90yVrHsdqSTgf0l7qTnc+0li6ia','CM93igfJyY1Hy3rZ','ywnJlxn0zxaTBG','0k/qVDc00lxqUTgbieLe','imk3ia'];p=function(){return EX;};return p();}import{h,clear,icon,btn,iconBtn,pageHead,guard,toast,toggle,seg,select,input,field,modal,confirmDialog,ctxMenu,copy,date,relTime,num,progress,empty}from'../ui.js';const PROVIDERS=[{'id':pc(0x288),'name':pc(0x26b),'rx':/^(gmail|googlemail)\.com$/,'host':'imap.gmail.com','port':0x3e1,'appUrl':pc(0x108),'help':'Google\x20не\x20пускает\x20по\x20обычному\x20паролю.\x20Включите\x20двухэтапную\x20аутентификацию,\x20создайте\x20пароль\x20приложения\x20(16\x20букв)\x20и\x20вставьте\x20его\x20сюда.','search':o=>pc(0x20a)+encodeURIComponent(o)},{'id':pc(0x2a6),'name':pc(0x1ad),'rx':/^(yandex\.(ru|com|by|kz|ua|com\.tr)|ya\.ru|narod\.ru)$/,'host':pc(0xd4),'port':0x3e1,'appUrl':pc(0x230),'help':pc(0xd0),'search':o=>pc(0x210)+encodeURIComponent(o)},{'id':pc(0x17c),'name':'Mail.ru','rx':/^(mail|inbox|list|bk|internet)\.ru$/,'host':pc(0xc9),'port':0x3e1,'appUrl':pc(0x2ff),'help':pc(0x14f),'search':o=>'https://e.mail.ru/search/?q_query='+encodeURIComponent(o)},{'id':'rambler','name':pc(0x181),'rx':/^(rambler|lenta|ro|autorambler|myrambler)\.ru$/,'host':pc(0x27a),'port':0x3e1,'help':pc(0x2d3)},{'id':pc(0x2d2),'name':pc(0x2c8),'rx':/^(icloud|me|mac)\.com$/,'host':pc(0xe7),'port':0x3e1,'appUrl':pc(0x307),'help':pc(0x265)},{'id':pc(0xef),'name':'Yahoo','rx':/^(yahoo\.[a-z.]+|ymail\.com)$/,'host':pc(0xf1),'port':0x3e1,'appUrl':pc(0x21c),'help':pc(0x12f)},{'id':pc(0x28f),'name':'Outlook\x20/\x20Hotmail','rx':/^(outlook|hotmail|live|msn)\.[a-z.]+$/,'host':'outlook.office365.com','port':0x3e1,'warn':'Microsoft\x20отключила\x20вход\x20по\x20паролю\x20для\x20IMAP\x20в\x20личных\x20ящиках\x20Outlook\x20и\x20Hotmail\x20—\x20подключиться,\x20скорее\x20всего,\x20не\x20получится.\x20Сервисы\x20из\x20браузеров\x20найдутся\x20всё\x20равно.'},{'id':pc(0x30c),'name':pc(0xf4),'rx':/^gmx\.[a-z.]+$/,'host':pc(0x19d),'port':0x3e1,'help':pc(0x1bb)},{'id':pc(0x21b),'name':pc(0x2d8),'rx':/^(proton\.me|protonmail\.com|pm\.me)$/,'host':pc(0x221),'port':0x477,'warn':pc(0x203)}],providerOf=o=>PROVIDERS[pc(0x1f3)](l=>l['rx'][pc(0x1fb)](String(o)[pc(0x217)]('@')[0x1]||''))||null,GUIDES={'gmail':{'status':'ok','badge':'Работает\x20бесплатно','note':pc(0x260),'steps':[['Включите\x20**двухэтапную\x20аутентификацию**:\x20Аккаунт\x20Google\x20›\x20Безопасность\x20›\x20Двухэтапная\x20аутентификация.\x20Без\x20неё\x20пароли\x20приложений\x20не\x20создаются.',pc(0x107),'Двухэтапная\x20аутентификация'],[pc(0x1f1),'https://myaccount.google.com/apppasswords','Пароли\x20приложений'],[pc(0x262)]],'login':pc(0x242),'tip':pc(0xff)},'yandex':{'status':pc(0x14b),'badge':'Нужна\x20подписка\x20Яндекс\x20360','note':'С\x2029\x20июня\x202026\x20Яндекс\x20пускает\x20почтовые\x20программы\x20по\x20IMAP\x20только\x20при\x20подписке\x20Яндекс\x20360.\x20Бесплатно\x20остались\x20лишь\x20сайт\x20и\x20приложение\x20Яндекс\x20Почты\x20—\x20без\x20подписки\x20вход\x20отклоняется\x20даже\x20с\x20верным\x20паролем.','steps':[[pc(0x173),'https://yandex.ru/support/mail/ya-360.html','Тарифы\x20Яндекс\x20360'],[pc(0x263),pc(0x22a),pc(0x2b8)],[pc(0x1a2),pc(0x230),pc(0x233)]],'login':'логин\x20до\x20@\x20(name)\x20или\x20полный\x20адрес'},'mailru':{'status':pc(0x14b),'badge':pc(0x1bf),'note':pc(0x2e9),'steps':[[pc(0x1a6)],[pc(0x303)],['Создайте\x20пароль:\x20Настройки\x20›\x20Безопасность\x20›\x20**Пароли\x20для\x20внешних\x20приложений**\x20›\x20Добавить.\x20Выберите\x20доступ\x20к\x20почте\x20(IMAP)\x20и\x20скопируйте\x20пароль.','https://account.mail.ru/user/2-step-auth/passwords/',pc(0x101)]],'login':pc(0x11a),'help':pc(0x110)},'outlook':{'status':'no','badge':pc(0x1d4),'note':pc(0x151),'steps':[[pc(0x1bd)],[pc(0x28a),pc(0x1c1),pc(0x1c7)]],'login':pc(0x157)},'icloud':{'status':'ok','badge':pc(0x23b),'note':pc(0x182),'steps':[[pc(0x1a0)],[pc(0x284),pc(0x307),pc(0x156)],[pc(0x219)]],'login':pc(0x17f)},'rambler':{'status':'ok','badge':pc(0x23b),'note':pc(0x1e4),'steps':[[pc(0x310),pc(0x1dd),'Рамблер\x20Почта'],['В\x20поле\x20«Пароль\x20приложения»\x20введите\x20**пароль\x20от\x20почты**.']],'login':pc(0x2fb)},'yahoo':{'status':'ok','badge':'Работает\x20бесплатно','note':pc(0x23d),'steps':[[pc(0x21e),'https://login.yahoo.com/myaccount/security/app-password','Пароль\x20приложения\x20Yahoo'],[pc(0xcf)]],'login':'полный\x20адрес\x20—\x20name@yahoo.com'},'gmx':{'status':'ok','badge':'Работает\x20бесплатно','steps':[[pc(0x258)],['Пароль\x20—\x20от\x20почты\x20(или\x20пароль\x20приложения,\x20если\x20включена\x20двухэтапная\x20проверка).']],'login':pc(0x157)},'proton':{'status':'no','badge':pc(0x196),'note':pc(0xe4),'steps':[[pc(0x25d),pc(0x290),pc(0x213)],[pc(0xdb)]],'login':pc(0x2d7)},'other':{'status':'','badge':pc(0x229),'steps':[[pc(0x1ff)],['Если\x20включена\x20двухэтапная\x20проверка\x20—\x20создайте\x20**пароль\x20приложения**\x20в\x20настройках\x20безопасности.\x20Без\x20неё\x20обычно\x20подходит\x20пароль\x20от\x20почты.'],[pc(0x305)]],'login':'обычно\x20полный\x20адрес'}},GUIDE_TABS=[['gmail',pc(0x26b)],['yandex',pc(0x268)],[pc(0x17c),pc(0x1d3)],[pc(0x28f),pc(0x1e0)],[pc(0x2d2),pc(0x2c8)],[pc(0x1be),pc(0x17a)],[pc(0xef),pc(0x1a8)],[pc(0x254),pc(0x226)]],MAIL_ERRORS=[['auth','Неверный\x20логин\x20или\x20пароль','Почта\x20не\x20приняла\x20пароль.\x20Чаще\x20всего\x20ввели\x20обычный\x20пароль\x20вместо\x20пароля\x20приложения,\x20захватили\x20лишний\x20символ\x20или\x20пароль\x20приложения\x20удалён.\x20Создайте\x20новый\x20пароль\x20приложения\x20и\x20вставьте\x20его\x20заново,\x20проверьте\x20логин.'],[pc(0x215),pc(0x154),'Ящик\x20защищён\x20двухэтапной\x20проверкой:\x20обычный\x20пароль\x20программам\x20не\x20подходит.\x20Создайте\x20пароль\x20приложения\x20по\x20шагам\x20выше.'],[pc(0x205),'IMAP\x20выключен\x20или\x20закрыт','Доступ\x20для\x20почтовых\x20программ\x20выключен\x20в\x20настройках\x20почты\x20—\x20включите\x20его\x20(шаг\x20про\x20IMAP\x20/\x20почтовые\x20программы).\x20Яндекс\x20и\x20Mail.ru\x20отвечают\x20так\x20же,\x20если\x20нет\x20платной\x20подписки.'],[pc(0x28f),pc(0x2e1),pc(0x159)],[pc(0x1db),pc(0x2a8),pc(0x136)],['weblogin',pc(0x1ae),pc(0x2c6)],[pc(0x2fe),'Не\x20удаётся\x20подключиться',pc(0x25b)],[pc(0x2b3),pc(0xbd),pc(0x313)]];function mailErrorKind(o,l){const pQ=pc,D=String(o||'');if(/пароль приложения, а не|application-specific|app password/i[pQ(0x1fb)](D))return pQ(0x215);if(l?.['id']===pQ(0x28f)&&/не пустила|AUTHENTICAT|LOGIN failed|BasicAuth/i[pQ(0x1fb)](D))return pQ(0x28f);if(/BasicAuthBlocked|basic auth/i[pQ(0x1fb)](D))return pQ(0x28f);if(/web ?login|via your web browser|WEBALERT/i[pQ(0x1fb)](D))return pQ(0x2c7);if(/access rights|not have access|IMAP (access )?(is )?(disabled|not enabled)|imap.*(выключ|отключ|запрещ)|Mail Space|подписк|тариф|subscription/i[pQ(0x1fb)](D))return pQ(0x205);if(/administrator|your admin|domain policy|организаци/i[pQ(0x1fb)](D))return pQ(0x1db);if(/не пустила|AUTHENTICATIONFAILED|Invalid credentials|authentication failed|LOGIN failed|AUTHENTICATE failed|неверн/i[pQ(0x1fb)](D))return pQ(0x161);if(/TLS|SSL|certificate|сертификат/i[pQ(0x1fb)](D))return pQ(0x2b3);if(/не удалось подключиться|не отвечает|timed? ?out|No such host|refused|unreachable/i[pQ(0x1fb)](D))return pQ(0x2fe);return null;}function mailErrorHint(o,l){const pr=pc,D=l&&GUIDES[l['id']]?.[pr(0x197)]===pr(0x14b);if((o==='auth'||o===pr(0x205))&&D)return l['name']+pr(0x10e)+GUIDES[l['id']][pr(0x2cc)]['replace'](/^Нужн[аы] /,'')+pr(0x137);if(o===pr(0x161)&&l&&GUIDES[l['id']]?.[pr(0x183)])return pr(0x306)+GUIDES[l['id']][pr(0x183)]+'.';const W=MAIL_ERRORS['find'](([J])=>J===o);return W?W[0x2]:'Проверьте\x20адрес,\x20пароль\x20приложения\x20и\x20сервер\x20—\x20подробности\x20в\x20инструкции.';}const rich=o=>String(o)[pc(0x217)](/\*\*(.+?)\*\*/)[pc(0x12c)]((l,D)=>D%0x2?h('b',l):l),SSO_LINKS=[[pc(0x2d0),pc(0x125),'Сайты\x20и\x20приложения\x20со\x20входом\x20через\x20Google'],[pc(0x2b1),pc(0xed),pc(0xad)],[pc(0x281),'https://id.vk.com/account/',pc(0x232)],[pc(0x2b9),'https://account.apple.com/account/manage',pc(0xec)],['Microsoft',pc(0x224),pc(0x25f)],['GitHub',pc(0x24d),pc(0x191)],[pc(0x10c),pc(0x227),pc(0x30b)],[pc(0x113),'https://haveibeenpwned.com/',pc(0x12e)]],CONF={'sure':['Аккаунт\x20есть','ok'],'likely':[pc(0x249),'warn'],'maybe':[pc(0x1dc),'']},STATUS={'keep':[pc(0x23f),'ok',pc(0x257)],'delete':[pc(0x250),'danger','trash-2'],'deleted':[pc(0x244),'',pc(0x22f)],'ignored':['Скрыт','',pc(0x1e7)]},DIFF={'easy':[pc(0xf7),'ok'],'medium':['средне',pc(0x2c5)],'hard':['сложно','danger'],'limited':[pc(0x142),'warn'],'impossible':[pc(0x280),pc(0xf3)]},CAT={'reg':pc(0xda),'security':pc(0x1ea),'order':pc(0x15d),'news':pc(0x2b5),'other':pc(0x1e3)},saved=((()=>{const pK=pc;try{return JSON[pK(0x116)](localStorage[pK(0x1b0)](pK(0x239))||'{}');}catch{return{};}})()),f={'q':'','conf':pc(0x271),'status':pc(0x1da),'source':pc(0x271),'sort':'last','account':pc(0x271),...saved},persist=()=>{const pZ=pc;try{localStorage['setItem'](pZ(0x239),JSON[pZ(0x245)](f));}catch{}},open=o=>window['omni'][pc(0xf5)](pc(0xb0),o),year=o=>o?new Date(o)[pc(0x25e)]():'';export default{async 'mount'(o){const pY=pc;let l={'services':[],'mailboxes':[],'browsers':[],'scan':{}},D=0x96;const W=new Set(),J=h(pY(0x2df)),z=h(pY(0x2df),{'class':pY(0x1d1)});let P=[],n=new Map();const S=h(pY(0x2df),{'class':pY(0x2a1)}),j=h('div',{'class':pY(0x184)}),g=h(pY(0x2df),{'class':pY(0x302),'style':{'gap':pY(0xb5)}}),m=h('div',{'class':'acc-list'}),x=btn(pY(0x111),{'icon':pY(0x188),'onClick':()=>U({})});clear(o,pageHead(pY(0x21f),pY(0x22d),pY(0xe2),[btn(pY(0x166),{'icon':pY(0x18d),'cls':pY(0x236),'onClick':()=>u()}),x,iconBtn(pY(0x177),pY(0x11d),b=>ctxMenu(b,[{'icon':'file-down','label':pY(0x1ee),'onClick':k},{'icon':'rotate-ccw','label':pY(0x17e),'onClick':()=>U({'full':!![]})},'-',{'icon':'trash-2','label':'Стереть\x20все\x20найденные\x20данные','danger':!![],'onClick':B}]))]),h(pY(0x2df),{'class':pY(0x1cd)},icon('shield-check'),h(pY(0x2df),pY(0x272))),J,S,z,j,g,m,h('div',{'class':'card\x20mt'},h(pY(0x2df),{'class':'card-head'},icon(pY(0x165)),h('h3',pY(0x2ea))),h(pY(0x2df),{'class':'small\x20muted\x20mb'},pY(0x24e)),h(pY(0x2df),{'class':pY(0x2a0)},SSO_LINKS[pY(0x12c)](([b,T,O])=>h('div',{'class':pY(0x25a),'onClick':()=>open(T)},icon(pY(0xe1),0xf),h(pY(0x2df),{'class':pY(0x27f),'style':{'gap':0x0,'minWidth':0x0}},h('b',b),h(pY(0x1fd),{'class':'tiny\x20muted\x20ellipsis'},O)))))),h('div',{'class':pY(0x175)},pY(0x139),h('a',{'href':'#','onClick':b=>{const pG=pY;b[pG(0x155)](),open(pG(0x274));}},pY(0x2fd)),'.'));async function X(){const pt=pY;l=await api['get']('/accounts')[pt(0x103)](b=>{return toast('Аккаунты',b['message'],'error'),l;}),F();}function F(){H(),i(l['scan']),s(),r(),K(),Y(),V();}async function U(b){const pA=pY,T={'browsers':!![],'full':![],...b},O=(T[pA(0xd5)]?l[pA(0xd5)]['filter'](p1=>T[pA(0xd5)][pA(0x1ce)](p1['id'])):l['mailboxes'])[pA(0x149)](p1=>!p1[pA(0x178)]&&!p1['session']);if(O[pA(0x169)]===0x1&&T['mailboxes']?.[pA(0x169)]===0x1){const p1=await I(O[0x0]);if(!p1)return;T['password']=p1;}else O[pA(0x169)]&&(toast(pA(0x28e),'Пароль\x20не\x20сохранён\x20для:\x20'+O[pA(0x12c)](p2=>p2[pA(0x152)])[pA(0x243)](',\x20')+'\x20—\x20их\x20пропущу.\x20Нажмите\x20«Сканировать»\x20у\x20ящика,\x20чтобы\x20ввести\x20пароль.','warn',null,0x1f40),T[pA(0xd5)]=l['mailboxes'][pA(0x149)](p2=>p2[pA(0x178)]||p2[pA(0x261)])['map'](p2=>p2['id']));const p0=await guard(()=>api[pA(0x14a)](pA(0x193),T));p0&&(l['scan']=p0,i(p0));}function i(b={}){const ph=pY;x[ph(0x122)]=!!b[ph(0x19e)];if(b[ph(0x19e)]){const T=b[ph(0x22e)]?b['done']/b[ph(0x22e)]*0x64:0x0;clear(J,h('div',{'class':ph(0x174)},h(ph(0x2df),{'class':ph(0x1ac)},h(ph(0x1fd),{'class':'spinner'}),h('b',{'class':ph(0x2ed)},b[ph(0xe6)]||ph(0x2f8)),b[ph(0x22e)]?h('span',{'class':ph(0x194)},num(b[ph(0x131)])+ph(0x138)+num(b['total'])):null,btn(ph(0x285),{'cls':'sm','icon':ph(0x2fc),'onClick':()=>api[ph(0x14a)]('/accounts/cancel')})),b[ph(0x22e)]?progress(T,'ok'):null));}else{if(b[ph(0x109)]&&b[ph(0x2a7)]&&Date[ph(0x143)]()-b[ph(0x2a7)]<0xa*0xea60)clear(J,h(ph(0x2df),{'class':ph(0x2ad)},icon('triangle-alert'),h(ph(0x2df),{'class':ph(0xc4),'style':{'whiteSpace':ph(0x1ab)}},b[ph(0x109)]),iconBtn('x',ph(0x2da),()=>{const pv=ph;b[pv(0x109)]=null,clear(J);})));else clear(J);}}function s(){const pV=pY,b=l[pV(0xd5)];clear(S,h(pV(0x2df),{'class':pV(0xae)},h('div',{'class':pV(0x202)},icon('mail'),h('h3',pV(0x172)),h(pV(0x2df),{'class':pV(0x21d)},btn(pV(0x2d6),{'cls':'sm','icon':pV(0x1bc),'onClick':()=>u()}))),b[pV(0x169)]?h(pV(0x2df),{'class':pV(0x30f)},b[pV(0x12c)](T=>h(pV(0x2df),{'class':[pV(0x1c3),f['account']===pV(0x1f4)+q(T[pV(0x152)])&&pV(0x1da)],'title':pV(0x26d),'onClick':O=>{const pa=pV;if(!O[pa(0x112)]['closest'](pa(0x2ac)))Q(pa(0x1f4)+q(T[pa(0x152)]));},'onContextMenu':O=>M(O,T)},icon(T[pV(0x109)]?pV(0x1a9):pV(0x299)),h('div',{'class':pV(0xd1),'style':{'gap':'1px','minWidth':0x0}},h('b',{'class':'ellipsis'},T['email']),h(pV(0x1fd),{'class':pV(0x158)},T['lastScan']?num(T['messages'])+pV(0x2f4)+relTime(T['lastScan']):'ещё\x20не\x20сканировался',!T[pV(0x178)]?pV(0x237):''),T[pV(0x109)]?h('span',{'class':pV(0xdc),'title':pV(0x293),'onClick':()=>u(T,T['error'])},T[pV(0x109)],'\x20',h('u',pV(0x309))):null),btn('',{'cls':'sm\x20ghost\x20icon','icon':pV(0x188),'title':'Сканировать\x20новые\x20письма','disabled':l[pV(0x14c)][pV(0x19e)],'onClick':()=>U({'mailboxes':[T['id']],'browsers':![]})}),iconBtn(pV(0x177),pV(0x11d),O=>M(O,T))))):h(pV(0x2df),{'class':pV(0x200),'style':{'padding':pV(0x164)}},icon(pV(0x2f0)),pV(0x15f),btn(pV(0x166),{'cls':pV(0x1aa),'icon':pV(0x18d),'onClick':()=>u()}))),h('div',{'class':pV(0xae)},h(pV(0x2df),{'class':'card-head'},icon(pV(0x1fc)),h('h3',pV(0x264)),h(pV(0x2df),{'class':'actions'},btn(pV(0x1ec),{'cls':'sm','icon':'refresh-cw','disabled':l[pV(0x14c)][pV(0x19e)],'onClick':()=>U({'mailboxes':[],'browsers':!![]})}))),l['browsers'][pV(0x169)]?h(pV(0x2df),{'class':pV(0x30f)},l[pV(0x198)][pV(0x12c)](T=>h('div',{'class':[pV(0x1c3),f[pV(0xe9)]===y(T)&&'active'],'title':pV(0x128),'onClick':()=>n[pV(0x241)](y(T))?Q(y(T)):toast(pV(0xf9))},icon('app-window'),h(pV(0x2df),{'class':pV(0xd1),'style':{'gap':pV(0x282),'minWidth':0x0}},h('b',{'class':pV(0x287)},T[pV(0x1f9)],T['profile']?h(pV(0x1fd),{'class':'muted','style':{'fontWeight':0x190}},pV(0x2b2)+T[pV(0x1f7)]):null),h(pV(0x1fd),{'class':pV(0x2d1)},pV(0x2ae)+num(T['logins'])+pV(0x141)+num(T[pV(0x176)])),T[pV(0x109)]?h(pV(0x1fd),{'class':'tiny','style':{'color':pV(0xdf)}},T[pV(0x109)]):null)))):h(pV(0x2df),{'class':pV(0x200),'style':{'padding':pV(0x164)}},icon(pV(0x1fc)),l['browsersAt']?pV(0x208):pV(0x222)),l[pV(0xfa)]?h(pV(0x2df),{'class':pV(0x240)},pV(0x126)+relTime(l['browsersAt'])):null));}function M(b,T){const pd=pY;ctxMenu(b,[{'icon':pd(0x188),'label':pd(0xd6),'onClick':()=>U({'mailboxes':[T['id']],'browsers':![]})},{'icon':'rotate-ccw','label':'Пересканировать\x20целиком','onClick':()=>U({'mailboxes':[T['id']],'browsers':![],'full':!![]})},{'icon':'key-round','label':pd(0x2ab),'onClick':()=>u(T)},'-',{'icon':pd(0x134),'label':pd(0x23e),'danger':!![],'onClick':async()=>{const pC=pd;if(!await confirmDialog(pC(0x16f)+T[pC(0x152)]+'?\x20Найденные\x20по\x20нему\x20письма\x20и\x20сохранённый\x20пароль\x20будут\x20удалены.',{'danger':!![],'ok':pC(0xd3)}))return;await guard(()=>api[pC(0x2ba)](pC(0x2e2)+T['id'])),X();}}]);}function I(b){return new Promise(T=>{const pL=E;let O=null;const p0=input({'type':pL(0x1d2),'placeholder':'Пароль\x20приложения','onEnter':()=>{const pw=pL;O=p0[pw(0x2be)],p1[pw(0x29c)]();}}),p1=modal({'title':pL(0x283)+b[pL(0x152)],'icon':pL(0x218),'body':h(pL(0x2df),{'class':pL(0x27f)},h(pL(0x2df),{'class':pL(0x23a)},pL(0xfc)),p0),'actions':[{'label':'Отмена'},{'label':'Сканировать','primary':!![],'onClick':()=>{const pR=pL;O=p0[pR(0x2be)];}}],'onClose':()=>T(O||null)});});}function u(b,T){const pk=pY;let O=!!b,p0=null,p1=null,p2=((()=>{const pN=E;try{return localStorage[pN(0x1b0)](pN(0x18a))!=='0';}catch{return!![];}})());const p3=input({'value':b?.[pk(0x152)]||'','placeholder':pk(0x26a),'type':'email','onInput':()=>{p0=null,pJ();}}),p4=input({'type':'password','placeholder':pk(0x234)}),p5=input({'value':b?.['host']||'','placeholder':pk(0x2dc),'onInput':()=>{O=!![],pz();}}),p6=input({'value':String(b?.[pk(0x186)]||0x3e1),'type':'number','style':{'width':pk(0x2c3)},'onInput':()=>{O=!![],pz();}}),p7=input({'value':b&&b[pk(0x13e)]!==b[pk(0x152)]?b[pk(0x13e)]:'','placeholder':pk(0x195)}),p8=toggle(!![]),p9=h('div',{'class':'col','style':{'gap':'8px'}}),pp=h(pk(0x2df)),pE=h(pk(0x2df),{'class':pk(0x24c)}),po=h(pk(0x212),{'class':'acc-adv','open':!!b},h(pk(0x269),pk(0x252)),h(pk(0x2df),{'class':pk(0x1ac),'style':{'alignItems':pk(0x1d9)}},h(pk(0x2df),{'class':pk(0xc4)},field('Сервер',p5)),field(pk(0x286),p6)),field('Логин',p7)),pl=()=>providerOf(p3['value'][pk(0xe0)]()),pD=()=>p0||pl()?.['id']||pk(0x254);function pW(px){const pB=pk;if(!px||O)return;p5[pB(0x2be)]=px[pB(0x1b7)],p6[pB(0x2be)]=String(px[pB(0x186)]);}function pJ(){const pe=pk,px=pl();pW(px);!px&&!O&&/@[^@]+\.[^@]+$/[pe(0x1fb)](p3[pe(0x2be)])&&(p5[pe(0x2be)]=pe(0x27e)+p3[pe(0x2be)][pe(0x217)]('@')[0x1][pe(0xe0)](),po[pe(0xb9)]=!![]);const pX=px&&GUIDES[px['id']];clear(p9,!p2&&pX&&pX['status']!=='ok'?h('div',{'class':pe(0x1a5)},icon(pe(0x28b)),h(pe(0x2df),{'class':pe(0x27f),'style':{'gap':pe(0x2bb)}},h('div',h('b',px[pe(0xbc)]+':\x20'+pX['badge']),pe(0x1e2),pX[pe(0x30e)]),h(pe(0x2df),btn(pe(0x1c9),{'cls':'sm','icon':'circle-help','onClick':()=>pP(!![])})))):null),pz();}function pz(){const pb=pk;if(!p2)return;const px=pD(),pX=GUIDES[px],pF=PROVIDERS[pb(0x1f3)](pI=>pI['id']===px),pU=pl(),pf=GUIDE_TABS[pb(0x27b)](([pI])=>pI===px)?GUIDE_TABS:[...GUIDE_TABS[pb(0x1d7)](0x0,-0x1),[px,pF?.[pb(0xbc)]||px],GUIDE_TABS['at'](-0x1)],pi=pF?pF['host']+':'+pF[pb(0x186)]:p5['value']['trim']()?p5[pb(0x2be)][pb(0xe0)]()+':'+(p6['value']||0x3e1):pb(0x192),ps=pF&&p5[pb(0x2be)][pb(0xe0)]()===pF[pb(0x1b7)]&&String(p6['value'])===String(pF[pb(0x186)]),pM={'ok':'ok','paid':pb(0x2c5),'no':'danger'}[pX[pb(0x197)]]||'';clear(pE,h('div',{'class':pb(0x266)},icon(pb(0xfb),0x10),h('b',{'class':'grow'},pb(0x270)),iconBtn('x','Скрыть\x20инструкцию',()=>pP(![]))),h('div',{'class':'acc-g-tabs'},pf['map'](([pI,pu])=>h(pb(0x1fd),{'class':[pb(0x2c1),pI===px&&'active'],'title':pU?.['id']===pI?'Определено\x20по\x20адресу':null,'onClick':()=>{const pT=pb;p0=pI;const pq=PROVIDERS[pT(0x1f3)](py=>py['id']===pI);pq&&!b&&(O=![],pW(pq)),pJ();}},pu,pU?.['id']===pI?icon(pb(0x257),0xc):null))),h('div',{'class':[pb(0x2f7),pM]},icon({'ok':pb(0x13a),'paid':pb(0x28c),'no':pb(0x1f6)}[pX['status']]||pb(0x297),0xe),pX[pb(0x2cc)]),pX[pb(0x30e)]?h(pb(0x2df),{'class':'acc-g-note'},pX['note']):null,h('ol',{'class':pb(0xb1)},pX[pb(0x2bf)][pb(0x12c)](([pI,pu,pq])=>h('li',h(pb(0x2df),rich(pI)),pu?btn(pq||pb(0x132),{'cls':'sm','icon':pb(0xe1),'title':pu,'onClick':()=>open(pu)}):null))),pX[pb(0x209)]?h(pb(0x2df),{'class':pb(0x185)},icon('lightbulb',0xe),h('div',pX[pb(0x209)])):null,h(pb(0x2df),{'class':pb(0x180)},h(pb(0x1fd),pb(0x135)),h(pb(0x1fd),{'class':pb(0x1e9)},pi,pb(0x251),ps?h(pb(0x1fd),{'class':pb(0x12b),'title':'Уже\x20подставлено\x20в\x20поля\x20«Сервер\x20IMAP»'},icon(pb(0x257),0xc),pb(0x190)):null),h(pb(0x1fd),pb(0x1c2)),h(pb(0x1fd),pX[pb(0x183)]||pb(0x157)),h('span','Пароль'),h(pb(0x1fd),pX[pb(0x197)]==='no'?'—':px==='rambler'?pb(0x2a9):pb(0x2eb))),pX[pb(0x292)]?h('a',{'href':'#','class':pb(0xcd),'onClick':pI=>{const pO=pb;pI[pO(0x155)](),open(pX['help']);}},'Официальная\x20справка\x20',h(pb(0x1fd),{'class':pb(0x1a1)},'↗')):null,h(pb(0x212),{'class':'acc-g-errs','open':!!p1},h(pb(0x269),pb(0x118)),MAIL_ERRORS[pb(0x149)](([pI])=>pI!==pb(0x28f)||px==='outlook'||p1==='outlook')['map'](([pI,pu,pq])=>h(pb(0x2df),{'class':[pb(0xd7),pI===p1&&pb(0x11f)]},h('b',pu),h(pb(0x2df),pq)))));}function pP(px){const E0=pk;p2=px;try{localStorage['setItem'](E0(0x18a),px?'1':'0');}catch{}pj[E0(0x100)][E0(0x231)](E0(0x2d4),px),pg['el'][E0(0x100)][E0(0x231)](E0(0x1d8),px),pm[E0(0x100)][E0(0x231)](E0(0x1da),px);if(px)pE['scrollTop']=0x0;pJ();}function pn(px){const E1=pk,pX=providerOf(p3['value'][E1(0xe0)]())||p0&&PROVIDERS[E1(0x1f3)](pF=>pF['id']===p0);p1=mailErrorKind(px,pX),clear(pp,h('div',{'class':E1(0x10d)},icon('circle-alert'),h(E1(0x2df),{'class':E1(0xd1),'style':{'gap':E1(0xcb),'minWidth':0x0}},h('b',p1?MAIL_ERRORS[E1(0x1f3)](([pF])=>pF===p1)[0x1]:E1(0x2f3)),h(E1(0x2df),mailErrorHint(p1,pX)),h(E1(0x2df),{'class':'tiny\x20muted\x20acc-err-raw'},E1(0x29a),px),h(E1(0x2df),btn('Что\x20делать\x20—\x20в\x20инструкции',{'cls':'sm','icon':E1(0x19b),'onClick':()=>{const E2=E1;pP(!![]),pE[E2(0x171)](E2(0x1c4))?.[E2(0x1eb)]({'block':E2(0x1ef)});}}))))),p2&&(pz(),pE['querySelector']('.acc-g-err.hit')?.['scrollIntoView']({'block':E1(0x1c8)}));}const pS=h(pk(0x2df),{'class':pk(0xd9),'style':{'gap':'12px'}},field(pk(0x2fa),p3),field(pk(0x234),p4,pk(0x2e3)),p9,po,h(pk(0xe6),{'class':pk(0x2a2)},p8,'Запомнить\x20пароль\x20(зашифрован,\x20нужен\x20для\x20досканирования\x20новых\x20писем)'),pp),pj=h(pk(0x2df),{'class':[pk(0x247),p2&&pk(0x2d4)]},pS,pE),pg=modal({'title':b?pk(0x28d)+b[pk(0x152)]:pk(0x2f1),'icon':'mail-plus','wide':!![],'body':pj,'actions':[{'label':'Отмена'},{'label':b?pk(0x1c0):pk(0xb8),'primary':!![],'icon':pk(0x127),'onClick':async()=>{const E3=pk,px=providerOf(p3[E3(0x2be)]['trim']()),pX=px?.['id']===E3(0x288)?p4[E3(0x2be)]['replace'](/\s+/g,''):p4['value'];clear(pp);try{const pF=await api['post'](E3(0x278),{'email':p3[E3(0x2be)]['trim'](),'password':pX,'host':p5[E3(0x2be)][E3(0xe0)](),'port':Number(p6[E3(0x2be)])||0x3e1,'user':p7[E3(0x2be)][E3(0xe0)]()||null,'remember':p8[E3(0x24a)][E3(0xc7)],'scan':!![]});toast(E3(0x2ca),pF[E3(0x152)]+E3(0x223),'ok'),X();}catch(pU){return pn(pU?.[E3(0x170)]||String(pU)),![];}}}]}),pm=btn(pk(0x1c9),{'cls':[pk(0x238),p2&&'active'][pk(0x149)](Boolean)[pk(0x243)]('\x20'),'icon':pk(0x19b),'onClick':()=>pP(!p2)});pg['el'][pk(0x171)](pk(0x2f2))[pk(0x2e0)](pm),pg['el'][pk(0x100)]['toggle']('acc-mail-modal',p2),pJ();if(T)pn(T);}const q=b=>String(b||'')[pY(0xe0)]()[pY(0x24f)](),y=T=>pY(0x2cb)+T[pY(0x1f9)]+(T[pY(0x1f7)]?pY(0x2b2)+T[pY(0x1f7)]:'');function H(){const E4=pY,T=[],O=(p2,p3,p4,p5,p6)=>T[E4(0x289)]({'id':p2,'kind':p3,'label':p4,'sub':p5,'set':new Set(l[E4(0x22b)][E4(0x149)](p6)[E4(0x12c)](p7=>p7['domain']))}),p0=new Set(l[E4(0xd5)]['map'](p2=>q(p2['email'])));for(const p2 of l[E4(0xd5)]){const p3=q(p2[E4(0x152)]);O(E4(0x1f4)+p3,E4(0x1b1),p2['email'],E4(0x295),p4=>(p4[E4(0x1b1)]?.[E4(0xd5)]||[])[E4(0x27b)](p5=>q(p5)===p3)||(p4[E4(0x1b1)]?.['to']||[])[E4(0x27b)](p5=>q(p5)===p3)||p4[E4(0x10a)]['some'](p5=>q(p5[E4(0x13e)])===p3));}for(const p4 of l[E4(0x198)]){O(y(p4),E4(0x1f9),p4['browser']+(p4['profile']?E4(0x2b2)+p4[E4(0x1f7)]:''),'профиль\x20браузера',p5=>p5['logins'][E4(0x27b)](p6=>p6[E4(0x1f9)]===p4[E4(0x1f9)]&&(p6['profile']||'')===(p4['profile']||'')));}const p1=new Map();for(const p5 of l['services'])for(const p6 of new Set(p5[E4(0x10a)]['map'](p7=>q(p7['user']))[E4(0x149)](Boolean)))p1['set'](p6,(p1[E4(0xc5)](p6)||0x0)+0x1);[...p1][E4(0x149)](([p7,p8])=>p8>=0x2&&!p0[E4(0x241)](p7))[E4(0x102)]((p7,p8)=>p8[0x1]-p7[0x1])['slice'](0x0,0xc)[E4(0x2f6)](([p7])=>O(E4(0x301)+p7,'login',p7,E4(0x2c4),p8=>p8[E4(0x10a)][E4(0x27b)](p9=>q(p9['user'])===p7))),P=T[E4(0x149)](p7=>p7['set'][E4(0x160)]>0x0||p7[E4(0xe5)]===E4(0x1b1)),n=new Map(P['map'](p7=>[p7['id'],p7[E4(0x25c)]])),f['account']!==E4(0x271)&&!n[E4(0x241)](f['account'])&&(f[E4(0xe9)]='all',persist());}const c=b=>f[pY(0xe9)]==='all'||!!n[pY(0xc5)](f[pY(0xe9)])?.['has'](b['domain']);function Q(b){const E5=pY;f['account']=b===E5(0x271)||f['account']===b?E5(0x271):b,persist(),D=0x96,s(),r(),K(),Y(),V();}function r(){const E6=pY;if(P['length']<0x2&&f[E6(0xe9)]===E6(0x271))return clear(z);const b={'mail':'mail','browser':E6(0xf0),'login':E6(0x218)},T=p2=>l[E6(0x22b)]['filter'](p3=>p3[E6(0x197)]!=='ignored'&&(!p2||p2[E6(0x241)](p3[E6(0xfd)])))[E6(0x169)],O=(p2,p3,p4,p5,p6)=>h(E6(0xac),{'type':E6(0xac),'class':[E6(0xe3),f[E6(0xe9)]===p2&&'active'],'title':p6,'onClick':()=>Q(p2)},icon(p3,0xe),h(E6(0x1fd),{'class':E6(0x287)},p4),h('span',{'class':E6(0x298)},num(p5))),p0=P[E6(0x1f3)](p2=>p2['id']===f['account']),p1=p0?.[E6(0xe5)]===E6(0x1b1)?l['mailboxes'][E6(0x1f3)](p2=>'mb:'+q(p2[E6(0x152)])===p0['id']):null;clear(z,h('div',{'class':E6(0x1ac),'style':{'gap':E6(0xb5),'marginBottom':E6(0xb5)}},icon(E6(0x1a7),0xf),h('b',E6(0x1cf)),h('span',{'class':'small\x20muted\x20grow\x20ellipsis'},p0?E6(0x2b4)+p0['label']:E6(0x15e)),p1?btn(E6(0x114),{'cls':'sm','icon':'refresh-cw','disabled':l[E6(0x14c)][E6(0x19e)],'onClick':()=>U({'mailboxes':[p1['id']],'browsers':![]})}):null,p0?btn(E6(0x133),{'cls':E6(0x1b2),'icon':'x','onClick':()=>Q('all')}):null),h(E6(0x2df),{'class':'acc-sw-row'},O(E6(0x271),'layers',E6(0x133),T(null),'Сервисы\x20со\x20всех\x20ящиков\x20и\x20браузеров'),P['map'](p2=>O(p2['id'],b[p2[E6(0xe5)]],p2[E6(0xe6)],T(p2[E6(0x25c)]),p2['sub']+':\x20'+p2[E6(0xe6)]))));}function K(){const E7=pY,b=l[E7(0x22b)][E7(0x149)](c),T=b['filter'](p0=>p0[E7(0x197)]!==E7(0x29f)),O=(p0,p1,p2,p3,p4)=>h(E7(0x2df),{'class':[E7(0x162),p4&&E7(0xee)],'onClick':p4},h(E7(0x2df),{'class':E7(0x1ac)},h(E7(0x2df),{'class':E7(0x255)},p0),icon(p2,0x10)),h(E7(0x2df),{'class':E7(0x2be)},num(p1),p3?h('small',p3):null));clear(j,O(E7(0x2aa),T[E7(0x169)],E7(0x1fc),null,()=>Z({'status':'active','conf':E7(0x271)})),O(E7(0x220),T[E7(0x149)](p0=>p0[E7(0x228)]===E7(0x1cc))[E7(0x169)],'user-check',null,()=>Z({'status':'active','conf':'sure'})),O('Не\x20разобраны',T[E7(0x149)](p0=>!p0[E7(0x197)])['length'],E7(0x1a3),null,()=>Z({'status':E7(0x2e6)})),O(E7(0x250),b[E7(0x149)](p0=>p0[E7(0x197)]===E7(0x1b6))[E7(0x169)],'trash-2',b[E7(0x27b)](p0=>p0[E7(0x197)]===E7(0x2c0))?'удалено\x20'+b[E7(0x149)](p0=>p0[E7(0x197)]===E7(0x2c0))[E7(0x169)]:null,()=>Z({'status':'delete','conf':E7(0x271)})));}function Z(b){const E8=pY;Object[E8(0x2bc)](f,b),persist(),D=0x96,Y(),V();}function Y(){const E9=pY;clear(g,h('div',{'class':E9(0x2bd)},h('div',{'class':E9(0x140),'style':{'width':E9(0xf2)}},icon(E9(0x26e)),input({'value':f['q'],'placeholder':E9(0x13f),'onInput':b=>{f['q']=b,persist(),D=0x96,V();}})),seg([['all',E9(0x24b)],['sure','Точно'],['likely',E9(0x249)],['maybe',E9(0x1dc)]],f['conf'],b=>Z({'conf':b})),select([[E9(0x271),E9(0x20e)],['mail',E9(0x1f8)],[E9(0x10a),'Сохранён\x20вход'],[E9(0xb2),E9(0x13d)]],f['source'],b=>Z({'source':b})),select([['last',E9(0x30d)],['old',E9(0x168)],['first','По\x20дате\x20регистрации'],['mail',E9(0x13c)],[E9(0xbc),'По\x20названию']],f[E9(0x102)],b=>Z({'sort':b}))),h(E9(0x2df),{'class':E9(0x2bd),'style':{'gap':'6px'}},[['active',E9(0x24b)],[E9(0x2e6),E9(0x267)],[E9(0x1d5),'Оставляю'],[E9(0x1b6),E9(0x250)],[E9(0x2c0),'Удалённые'],[E9(0x29f),E9(0x1e1)]][E9(0x12c)](([b,T])=>h('span',{'class':[E9(0x2c1),f['status']===b&&E9(0x1da)],'onClick':()=>Z({'status':b})},T,h('span',{'class':'tiny\x20muted'},t(b))))));}const G=(b,T)=>T===pY(0x1da)?b[pY(0x197)]!==pY(0x29f):T===pY(0x2e6)?!b[pY(0x197)]:b['status']===T,t=b=>l['services']['filter'](T=>c(T)&&G(T,b))[pY(0x169)],A=b=>[b[pY(0xbc)],b[pY(0xfd)],b[pY(0x30e)],...(b[pY(0x10a)]||[])['map'](T=>T['user']),...b[pY(0x1b1)]?.['senders']||[],...(b[pY(0x1b1)]?.[pY(0x259)]||[])[pY(0x12c)](T=>T['s']),...(b['mail']?.[pY(0xc8)]||[])[pY(0x12c)](T=>T['s'])][pY(0x243)]('\x20')[pY(0x24f)]();function v(){const Ep=pY,b=f['q'][Ep(0xe0)]()[Ep(0x24f)](),T=l['services'][Ep(0x149)](p1=>c(p1)&&G(p1,f[Ep(0x197)])&&(f['conf']==='all'||p1[Ep(0x228)]===f[Ep(0xb3)])&&(f[Ep(0x214)]===Ep(0x271)||f[Ep(0x214)]==='mail'&&p1[Ep(0x1b1)]||f[Ep(0x214)]===Ep(0x10a)&&p1['logins']['length']||f[Ep(0x214)]===Ep(0xb2)&&p1[Ep(0x2e7)]?.[Ep(0xb2)]?.['length'])&&(!b||A(p1)[Ep(0x1ce)](b))),O={'last':(p1,p2)=>(p2['last']||0x0)-(p1[Ep(0x150)]||0x0),'old':(p1,p2)=>(p1[Ep(0x150)]||0x0)-(p2[Ep(0x150)]||0x0),'first':(p1,p2)=>(p1['first']||Infinity)-(p2[Ep(0x1ba)]||Infinity),'mail':(p1,p2)=>(p2[Ep(0x1b1)]?.[Ep(0x22e)]||0x0)-(p1[Ep(0x1b1)]?.['total']||0x0),'name':(p1,p2)=>p1[Ep(0xbc)][Ep(0x2c9)](p2[Ep(0xbc)],'ru')}[f['sort']]||(()=>0x0),p0={'sure':0x0,'likely':0x1,'maybe':0x2};return T[Ep(0x102)]((p1,p2)=>O(p1,p2)||p0[p1[Ep(0x228)]]-p0[p2['confidence']]);}function V(){const EE=pY,b=v();if(!l[EE(0x22b)][EE(0x169)])return clear(m,empty('user-search','Пока\x20ничего\x20не\x20найдено','Подключите\x20почту\x20или\x20просканируйте\x20браузеры\x20—\x20здесь\x20появятся\x20сервисы,\x20где\x20у\x20вас\x20есть\x20аккаунты.',h('div',{'class':EE(0x1ac)},btn(EE(0x166),{'cls':EE(0x236),'icon':'mail-plus','onClick':()=>u()}),btn('Сканировать\x20браузеры',{'icon':'globe','onClick':()=>U({'mailboxes':[],'browsers':!![]})}))));if(!b[EE(0x169)])return clear(m,empty('filter',EE(0xb7),f['account']!==EE(0x271)?EE(0x146):'Измените\x20фильтры\x20или\x20поиск.',f['account']!==EE(0x271)?btn(EE(0xfe),{'onClick':()=>Q(EE(0x271))}):null));clear(m,h('div',{'class':'tiny\x20muted','style':{'margin':EE(0x1cb)}},EE(0x1ed)+num(Math[EE(0x29e)](D,b['length']))+EE(0xe8)+num(b[EE(0x169)])),b[EE(0x1d7)](0x0,D)[EE(0x12c)](C),b[EE(0x169)]>D?h(EE(0x2df),{'class':'row','style':{'justifyContent':EE(0x1ef),'padding':'10px'}},btn(EE(0x235)+Math['min'](0x96,b['length']-D),{'onClick':()=>{D+=0x96,V();}})):null);}function a(b){const Eo=pY;let T=0x0;for(const p0 of b[Eo(0xfd)])T=T*0x1f+p0['charCodeAt'](0x0)|0x0;const O=(b['name']||b[Eo(0xfd)])['trim']()[0x0]?.[Eo(0xde)]()||'?';return h(Eo(0x2df),{'class':Eo(0x22c),'style':{'background':'hsl('+Math[Eo(0x1b5)](T)%0x168+'\x2055%\x2042%)'}},O);}function d(b){const El=pY,T=[],[O,p0]=CONF[b[El(0x228)]]||CONF[El(0x18c)];T['push'](h('span',{'class':El(0x20f)+p0},O));if(b['status']&&STATUS[b['status']])T[El(0x289)](h(El(0x1fd),{'class':El(0x20f)+STATUS[b[El(0x197)]][0x1]},icon(STATUS[b[El(0x197)]][0x2],0xb),STATUS[b[El(0x197)]][0x0]));if(b[El(0x1b1)]){if(b[El(0x1b1)]['firstReg'])T['push'](h(El(0x1fd),{'class':'badge\x20accent','title':'Первое\x20письмо\x20о\x20регистрации'},icon(El(0x17b),0xb),El(0x26c)+date(b['mail'][El(0x11b)])));T[El(0x289)](h('span',{'class':El(0x2cc),'title':El(0x2e4)+b[El(0x1b1)]['reg']+El(0x20d)+b['mail'][El(0x291)]+',\x20покупки:\x20'+b[El(0x1b1)]['orders']+El(0x27c)+b[El(0x1b1)][El(0x1e8)]},icon(El(0x1b1),0xb),num(b[El(0x1b1)]['total'])+'\x20писем'));}const p1=b[El(0x10a)][El(0x149)](p2=>!p2[El(0x1a4)]);if(p1['length']){const p2=[...new Set(p1[El(0x12c)](p4=>p4[El(0x13e)])[El(0x149)](Boolean))],p3=[...new Set(p1['map'](p4=>p4['browser']))];T['push'](h('span',{'class':El(0x275),'title':p1['map'](p4=>''+p4[El(0x1f9)]+(p4['profile']?El(0x2b2)+p4['profile']:'')+':\x20'+(p4['user']||El(0x124)))['join']('\x0a')},icon(El(0x218),0xb),p2[El(0x169)]?p2[El(0x169)]>0x1?p2[0x0]+'\x20+'+(p2[El(0x169)]-0x1):p2[0x0]:'пароль\x20в\x20'+p3[0x0]));}else{if(b['logins'][El(0x169)])T[El(0x289)](h(El(0x1fd),{'class':El(0x2cc),'title':El(0x14d)},icon(El(0x218),0xb),'вход\x20без\x20сохранения'));}for(const p4 of b[El(0x2e7)]?.[El(0xb2)]||[])T[El(0x289)](h(El(0x1fd),{'class':El(0x147)},icon('log-in',0xb),El(0x2ce)+p4));if(!b['mail']&&!b['logins'][El(0x169)]&&!b[El(0x2e7)]?.[El(0xb2)]?.[El(0x169)]&&b['visits']?.[El(0x1df)])T[El(0x289)](h(El(0x1fd),{'class':'badge'},icon(El(0x2d9),0xb),El(0x19f)));if(b[El(0x206)]?.[El(0x23c)]&&DIFF[b[El(0x206)][El(0x23c)]])T[El(0x289)](h(El(0x1fd),{'class':El(0x20f)+DIFF[b[El(0x206)][El(0x23c)]][0x1],'title':El(0x1b4)},icon('user-x',0xb),El(0x315)+DIFF[b[El(0x206)]['difficulty']][0x0]));return T;}function C(b){const ED=pY,T=W[ED(0x241)](b[ED(0xfd)]),O=h('div',{'class':[ED(0x1fa),T&&ED(0xb9),b[ED(0x197)]==='deleted'&&'done',b[ED(0x197)]===ED(0x29f)&&ED(0x2c2)]}),p0=h(ED(0x2df),{'class':'acc-head','onClick':()=>{const EW=ED;T?W[EW(0x1b6)](b[EW(0xfd)]):W[EW(0x16a)](b['domain']),O['replaceWith'](C(b));},'onContextMenu':p1=>L(p1,b)},a(b),h('div',{'class':'col\x20grow','style':{'gap':ED(0xcb),'minWidth':0x0}},h(ED(0x2df),{'class':ED(0x1ac),'style':{'gap':'8px','minWidth':0x0}},h('b',{'class':'ellipsis'},b[ED(0xbc)]),h('span',{'class':ED(0x15b)},b['domain'])),h(ED(0x2df),{'class':'row\x20wrap','style':{'gap':ED(0x1b8)}},d(b))),h('div',{'class':'acc-when\x20tiny\x20muted'},b['first']?h('div','с\x20'+year(b[ED(0x1ba)])):null,b[ED(0x150)]?h(ED(0x2df),{'title':new Date(b[ED(0x150)])[ED(0x294)](ED(0xbe))},relTime(b['last'])):null),h(ED(0x2df),{'class':ED(0x2af),'style':{'gap':'2px'},'onClick':p1=>p1[ED(0x144)]()},iconBtn(ED(0x257),ED(0x23f),()=>R(b,b[ED(0x197)]===ED(0x1d5)?'':ED(0x1d5)),b[ED(0x197)]===ED(0x1d5)?ED(0x21a):ED(0x18b)),iconBtn(ED(0x134),ED(0x2b6),()=>R(b,b[ED(0x197)]===ED(0x1b6)?'':ED(0x1b6)),b[ED(0x197)]===ED(0x1b6)?ED(0x2b7):ED(0x18b)),iconBtn(ED(0x177),'Ещё',p1=>L(p1,b))));O['append'](p0);if(T)O[ED(0x2e0)](N(b));return O;}function L(b,T){const EJ=pY;ctxMenu(b,[{'icon':EJ(0xe1),'label':EJ(0x2ee)+T['domain'],'onClick':()=>open('https://'+T[EJ(0xfd)])},{'icon':EJ(0x1f5),'label':'Как\x20удалить\x20аккаунт','onClick':()=>w(T)},'-',{'icon':EJ(0x257),'label':EJ(0x23f),'onClick':()=>R(T,EJ(0x1d5))},{'icon':EJ(0x134),'label':EJ(0x250),'onClick':()=>R(T,'delete')},{'icon':'circle-check-big','label':EJ(0x2d5),'onClick':()=>R(T,EJ(0x2c0))},{'icon':EJ(0x1e7),'label':EJ(0x10b),'onClick':()=>R(T,'ignored')},T[EJ(0x197)]?{'icon':'rotate-ccw','label':EJ(0x211),'onClick':()=>R(T,'')}:null,'-',{'icon':'copy','label':'Копировать\x20домен','onClick':()=>copy(T['domain'])}]);}function w(b){const Ez=pY,T=b[Ez(0x206)]||{},O=T[Ez(0x23c)]&&DIFF[T['difficulty']],p0=b[Ez(0x10a)]?.[Ez(0x1f3)](p8=>p8[Ez(0x13e)])?.[Ez(0x13e)],p1=Ez(0x216)+encodeURIComponent('как\x20удалить\x20аккаунт\x20'+(b[Ez(0xbc)]!==b[Ez(0xfd)]?b[Ez(0xbc)]+'\x20':'')+b[Ez(0xfd)]),p2=T['emailSubject']||Ez(0xeb),p3=T[Ez(0x29b)]||'Здравствуйте!\x0a\x0aПрошу\x20удалить\x20мой\x20аккаунт'+(p0?'\x20('+p0+')':'')+Ez(0x17d),p4=T[Ez(0x152)]?Ez(0x106)+T[Ez(0x152)]+'?subject='+encodeURIComponent(p2)+Ez(0x2dd)+encodeURIComponent(p3):null,p5=(p8,p9,pp)=>h(Ez(0x2df),{'class':'acc-step'},h(Ez(0x2df),{'class':Ez(0x2b0)},String(p8)),h(Ez(0x2df),{'class':'grow','style':{'minWidth':0x0}},h('b',p9),pp));let p6=0x0;const p7=[p5(++p6,T[Ez(0x18f)]?Ez(0xf8):Ez(0x2a3),h('div',{'class':'mt-s'},T['url']?btn('Открыть\x20страницу\x20удаления',{'cls':Ez(0x1aa),'icon':Ez(0xe1),'onClick':()=>open(T[Ez(0x18f)])}):btn('Искать\x20в\x20Google',{'cls':Ez(0x1aa),'icon':Ez(0x26e),'onClick':()=>open(p1)}),T[Ez(0x29d)]?h(Ez(0x2df),{'class':Ez(0x240)},T['notes']):null))];if(p0)p7[Ez(0x289)](p5(++p6,Ez(0xba),h(Ez(0x2df),{'class':Ez(0x1e5),'style':{'gap':Ez(0x2bb),'alignItems':Ez(0x1ef)}},Ez(0x276),h('b',p0),btn('Скопировать',{'cls':Ez(0x1b2),'icon':'copy','onClick':()=>{const EP=Ez;copy(p0),toast(EP(0x16e),p0);}}))));if(p4)p7['push'](p5(++p6,Ez(0xbf),h('div',{'class':Ez(0x300)},h('div',{'class':'tiny\x20muted'},Ez(0xcc)+T[Ez(0x152)]+Ez(0x1f2)),h(Ez(0x2f9),{'class':Ez(0x121),'rows':0x4,'readonly':!![],'onClick':p8=>p8[Ez(0x112)][Ez(0x2ef)]()},p3),h(Ez(0x2df),{'class':Ez(0x1b9),'style':{'gap':Ez(0x2bb)}},btn(Ez(0x18e),{'cls':Ez(0x1aa),'icon':'send','onClick':()=>open(p4)}),btn('Скопировать\x20текст',{'cls':Ez(0x1b2),'icon':'copy','onClick':()=>{copy(p3),toast('Текст\x20письма\x20скопирован');}})))));p7[Ez(0x289)](p5(++p6,Ez(0x179),h('ul',{'class':Ez(0x2db)},h('li',Ez(0x129)),h('li',Ez(0xc2)),h('li',Ez(0x15a))))),modal({'title':Ez(0x11e)+b[Ez(0xbc)],'icon':'user-x','wide':!![],'body':h(Ez(0x2df),{'class':Ez(0x199)},h(Ez(0x2df),{'class':Ez(0x1ac),'style':{'gap':'8px','alignItems':Ez(0x1ef)}},h('b',b[Ez(0xfd)]),O?h(Ez(0x1fd),{'class':'badge\x20'+O[0x1]},Ez(0x145)+O[0x0]):null,b[Ez(0x206)]?null:h(Ez(0x1fd),{'class':Ez(0x2d1)},Ez(0x12d))),h('div',{'class':Ez(0x314)},p7)),'actions':[{'label':'Закрыть'},{'label':Ez(0x27d),'primary':!![],'icon':'circle-check-big','onClick':()=>R(b,'deleted')}]});}async function R(b,T){const En=pY,O=await guard(()=>api[En(0x1b3)](En(0x16b)+encodeURIComponent(b[En(0xfd)]),{'status':T}));if(!O)return;b[En(0x197)]=T,b['markedAt']=T?Date[En(0x143)]():null;if(T===En(0x2c0)||T===En(0x29f))W[En(0x1b6)](b['domain']);K(),Y(),V();}function N(b){const ES=pY,T=b[ES(0x1b1)],O=p2=>h(ES(0x2df),{'class':ES(0x201)},h('span',{'class':ES(0x19c)+p2['c']},CAT[p2['c']]||p2['c']),h(ES(0x1fd),{'class':ES(0x2ed),'title':p2['s']},p2['s']||'(без\x20темы)'),h(ES(0x1fd),{'class':ES(0x2e8)},date(p2['at']))),p0=(T?.['mailboxes']||[])[ES(0x12c)](p2=>({'addr':p2,'p':providerOf(p2)}))[ES(0x149)](p2=>p2['p']?.['search']),p1=h(ES(0x2f9),{'class':'input','rows':0x2,'placeholder':ES(0xb6),'value':b[ES(0x30e)]||''});return p1['addEventListener'](ES(0x277),()=>guard(()=>api[ES(0x1b3)](ES(0x16b)+encodeURIComponent(b[ES(0xfd)]),{'note':p1[ES(0x2be)]}))[ES(0x120)](p2=>{const Ej=ES;if(p2)b[Ej(0x30e)]=p1[Ej(0x2be)];})),h(ES(0x2df),{'class':'acc-details'},h(ES(0x2df),{'class':ES(0x2bd),'style':{'gap':ES(0x2bb)}},btn(ES(0xd8),{'cls':'sm','icon':ES(0xe1),'onClick':()=>open(ES(0x207)+b[ES(0xfd)])}),btn(b['deletion']?.['url']?ES(0x1c5):ES(0x16c),{'cls':'sm','icon':ES(0x1f5),'onClick':()=>w(b)}),b['deletion']?.[ES(0x152)]?btn(ES(0x1f0),{'cls':'sm','icon':ES(0x1d6),'onClick':()=>open(ES(0x106)+b[ES(0x206)][ES(0x152)]+'?subject='+encodeURIComponent(ES(0x256)))}):null,p0[ES(0x12c)](p2=>btn(p0['length']>0x1?ES(0x2a4)+p2[ES(0x246)]:ES(0x130),{'cls':'sm','icon':'mail-search','onClick':()=>open(p2['p'][ES(0x26e)](b['domain']))})),T?.[ES(0x167)]?btn('Отписаться\x20от\x20рассылки',{'cls':'sm','icon':'mail-x','onClick':()=>open(T[ES(0x167)])}):null),b[ES(0x206)]?.[ES(0x29d)]?h(ES(0x2df),{'class':ES(0x248)},icon('info'),h('div',h('b','Как\x20удалить:\x20'),b['deletion'][ES(0x29d)])):null,h(ES(0x2df),{'class':ES(0x15c)},b[ES(0x10a)][ES(0x169)]?h(ES(0x2df),h(ES(0x2df),{'class':'acc-sub'},ES(0x163)),b['logins'][ES(0x12c)](p2=>h(ES(0x2df),{'class':ES(0x187)},icon(ES(0x218),0xd),h('b',p2['user']||(p2[ES(0x1a4)]?ES(0x279):ES(0x2de))),h(ES(0x1fd),{'class':ES(0x296)},'\x20·\x20'+p2['browser']+(p2[ES(0x1f7)]?'\x20·\x20'+p2['profile']:'')+ES(0x2b2)+p2[ES(0x1ca)][ES(0x105)](/^https?:\/\//,'')[ES(0x105)](/\/$/,'')),p2['created']?h(ES(0x1fd),{'class':'tiny\x20muted\x20nowrap'},'\x20·\x20сохранён\x20'+date(p2[ES(0x225)])):null))):null,T?h(ES(0x2df),h(ES(0x2df),{'class':ES(0xd2)},ES(0x2ec)),h(ES(0x2df),{'class':ES(0x189)},h(ES(0x2df),ES(0x11c)),h('div',num(T[ES(0x22e)])+ES(0x30a)+T['reg']+ES(0xbb)+T[ES(0x291)]+ES(0x1c6)+T['orders']+',\x20рассылки\x20'+T[ES(0x1e8)]+')'),h(ES(0x2df),ES(0x153)),h('div',date(T[ES(0x1ba)])+'\x20—\x20'+date(T['last'])),h('div',ES(0xaf)),h('div',T[ES(0xd5)]['join'](',\x20')),h(ES(0x2df),'Отправители'),h(ES(0x2df),{'class':ES(0x316)},T[ES(0x20c)][ES(0x243)](',\x20')),...T['to'][ES(0x169)]?[h(ES(0x2df),'Другие\x20адреса'),h(ES(0x2df),{'class':'mono\x20tiny','title':ES(0x10f)},T['to'][ES(0x243)](',\x20'))]:[])):null,b[ES(0x2e7)]?h(ES(0x2df),h('div',{'class':'acc-sub'},'История\x20браузера'),h(ES(0x2df),{'class':'kv\x20small'},h('div',ES(0x2e5)),h(ES(0x2df),num(b['visits'][ES(0xce)])),h('div','Последнее'),h(ES(0x2df),b[ES(0x2e7)][ES(0x150)]?date(b[ES(0x2e7)][ES(0x150)]):'—'),...b[ES(0x2e7)]['oauth'][ES(0x169)]?[h(ES(0x2df),ES(0x26f)),h(ES(0x2df),b['visits']['oauth']['join'](',\x20'))]:[],...b[ES(0x2e7)][ES(0x1df)]?[h('div',ES(0x1fe)),h(ES(0x2df),'открывали\x20'+num(b['visits'][ES(0x1df)])+'\x20раз')]:[],h(ES(0x2df),ES(0x264)),h(ES(0x2df),b['visits'][ES(0x198)][ES(0x243)](',\x20')))):null),T?.['key']?.['length']?h(ES(0x2df),{'class':ES(0x300)},h('div',{'class':ES(0xd2)},ES(0x117)),T[ES(0xc8)][ES(0x12c)](O)):null,T?.[ES(0x259)]?.[ES(0x169)]?h(ES(0x2df),{'class':ES(0x300)},h(ES(0x2df),{'class':ES(0xd2)},ES(0xc0)),T[ES(0x259)]['map'](O)):null,h(ES(0x2df),{'class':ES(0x300)},p1));}async function k(){const Eg=pY,b=await window[Eg(0x13b)][Eg(0xf5)]('dialog:save',{'title':Eg(0xdd),'defaultPath':Eg(0xc6),'filters':[{'name':Eg(0xea),'extensions':[Eg(0x148)]}]});if(!b)return;const T=p1=>'\x22'+String(p1??'')[Eg(0x105)](/"/g,'\x22\x22')+'\x22',O=p1=>STATUS[p1]?STATUS[p1][0x0]:Eg(0xc1),p0=[[Eg(0x2cd),Eg(0x119),Eg(0x311),Eg(0x1e6),Eg(0x20b),'Вход\x20через',Eg(0x11c),Eg(0x204),Eg(0x2f5),'Последняя\x20активность',Eg(0x308),Eg(0x1de)][Eg(0x12c)](T)['join'](';')];for(const p1 of v()){p0['push']([p1['name'],p1['domain'],CONF[p1[Eg(0x228)]]?.[0x0],O(p1[Eg(0x197)]),[...new Set(p1[Eg(0x10a)][Eg(0x12c)](p2=>p2[Eg(0x13e)])[Eg(0x149)](Boolean))][Eg(0x243)](',\x20'),(p1[Eg(0x2e7)]?.['oauth']||[])[Eg(0x243)](',\x20'),p1['mail']?.['total']||0x0,p1[Eg(0x1b1)]?.[Eg(0x11b)]?date(p1[Eg(0x1b1)]['firstReg']):'',p1[Eg(0x1ba)]?date(p1[Eg(0x1ba)]):'',p1[Eg(0x150)]?date(p1['last']):'',p1[Eg(0x206)]?.[Eg(0x18f)]||'',p1[Eg(0x30e)]][Eg(0x12c)](T)[Eg(0x243)](';'));}await guard(()=>api['post'](Eg(0x14e),{'path':b,'text':p0[Eg(0x243)]('\x0d\x0a'),'encoding':Eg(0x2a5)}),Eg(0x123));}async function B(){const Em=pY;if(!await confirmDialog(Em(0x104),{'danger':!![],'ok':Em(0xc3)}))return;await guard(()=>api['del']('/accounts'),Em(0x12a)),W['clear'](),X();}let e=null;api['on'](pY(0x16d),b=>{const Ex=pY,T=l[Ex(0x14c)]?.['running'];l[Ex(0x14c)]=b,i(b);if(T&&!b[Ex(0x19e)])X();}),api['on'](pY(0xca),()=>{clearTimeout(e),e=setTimeout(X,0x190);}),await X();}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  guard,
+  toast,
+  toggle,
+  seg,
+  select,
+  input,
+  field,
+  modal,
+  confirmDialog,
+  ctxMenu,
+  copy,
+  date,
+  relTime,
+  num,
+  progress,
+  empty,
+} from '../ui.js';
+const PROVIDERS = [
+    {
+      id: 'gmail',
+      name: 'Gmail',
+      rx: /^(gmail|googlemail)\.com$/,
+      host: 'imap.gmail.com',
+      port: 993,
+      appUrl: 'https://myaccount.google.com/apppasswords',
+      help: 'Google не пускает по обычному паролю. Включите двухэтапную аутентификацию, создайте пароль приложения (16 букв) и вставьте его сюда.',
+      search: (o) => 'https://mail.google.com/mail/u/0/#search/from%3A' + encodeURIComponent(o),
+    },
+    {
+      id: 'yandex',
+      name: 'Яндекс Почта',
+      rx: /^(yandex\.(ru|com|by|kz|ua|com\.tr)|ya\.ru|narod\.ru)$/,
+      host: 'imap.yandex.ru',
+      port: 993,
+      appUrl: 'https://id.yandex.ru/security/app-passwords',
+      help: 'Создайте в Яндекс ID пароль приложения типа «Почта». Если вход не проходит — включите IMAP: Почта → Все настройки → Почтовые программы.',
+      search: (o) => 'https://mail.yandex.ru/#search?request=' + encodeURIComponent(o),
+    },
+    {
+      id: 'mailru',
+      name: 'Mail.ru',
+      rx: /^(mail|inbox|list|bk|internet)\.ru$/,
+      host: 'imap.mail.ru',
+      port: 993,
+      appUrl: 'https://account.mail.ru/user/2-step-auth/passwords/',
+      help: 'Создайте «пароль для внешнего приложения» в настройках безопасности Mail.ru (нужен для IMAP).',
+      search: (o) => 'https://e.mail.ru/search/?q_query=' + encodeURIComponent(o),
+    },
+    {
+      id: 'rambler',
+      name: 'Рамблер Почта',
+      rx: /^(rambler|lenta|ro|autorambler|myrambler)\.ru$/,
+      host: 'imap.rambler.ru',
+      port: 993,
+      help: 'Включите доступ почтовым программам: Рамблер Почта → Настройки → Программы. Пароль — от почты.',
+    },
+    {
+      id: 'icloud',
+      name: 'iCloud',
+      rx: /^(icloud|me|mac)\.com$/,
+      host: 'imap.mail.me.com',
+      port: 993,
+      appUrl: 'https://account.apple.com/account/manage',
+      help: 'Нужен пароль для приложения: Apple ID → Вход и безопасность → Пароли для приложений.',
+    },
+    {
+      id: 'yahoo',
+      name: 'Yahoo',
+      rx: /^(yahoo\.[a-z.]+|ymail\.com)$/,
+      host: 'imap.mail.yahoo.com',
+      port: 993,
+      appUrl: 'https://login.yahoo.com/account/security',
+      help: 'Создайте пароль приложения в разделе безопасности аккаунта Yahoo.',
+    },
+    {
+      id: 'outlook',
+      name: 'Outlook / Hotmail',
+      rx: /^(outlook|hotmail|live|msn)\.[a-z.]+$/,
+      host: 'outlook.office365.com',
+      port: 993,
+      warn: 'Microsoft отключила вход по паролю для IMAP в личных ящиках Outlook и Hotmail — подключиться, скорее всего, не получится. Сервисы из браузеров найдутся всё равно.',
+    },
+    {
+      id: 'gmx',
+      name: 'GMX',
+      rx: /^gmx\.[a-z.]+$/,
+      host: 'imap.gmx.com',
+      port: 993,
+      help: 'Включите доступ по IMAP в настройках GMX.',
+    },
+    {
+      id: 'proton',
+      name: 'Proton Mail',
+      rx: /^(proton\.me|protonmail\.com|pm\.me)$/,
+      host: '127.0.0.1',
+      port: 1143,
+      warn: 'Proton открывает IMAP только через Proton Mail Bridge: запустите Bridge и возьмите из него логин, пароль и порт.',
+    },
+  ],
+  providerOf = (o) => PROVIDERS.find((l) => l.rx.test(String(o).split('@')[1] || '')) || null,
+  GUIDES = {
+    gmail: {
+      status: 'ok',
+      badge: 'Работает бесплатно',
+      note: 'IMAP в Gmail включён всегда — отдельно включать не нужно. Обычный пароль от Google не подойдёт, нужен пароль приложения.',
+      steps: [
+        [
+          'Включите **двухэтапную аутентификацию**: Аккаунт Google › Безопасность › Двухэтапная аутентификация. Без неё пароли приложений не создаются.',
+          'https://myaccount.google.com/signinoptions/twosv',
+          'Двухэтапная аутентификация',
+        ],
+        [
+          'Создайте **пароль приложения**: Аккаунт Google › Безопасность › Пароли приложений (или найдите «Пароли приложений» в поиске аккаунта). Название — любое, например OmniDesk.',
+          'https://myaccount.google.com/apppasswords',
+          'Пароли приложений',
+        ],
+        ['Скопируйте 16 букв и вставьте в поле «Пароль приложения». Пробелы OmniDesk уберёт сам.'],
+      ],
+      login: 'полный адрес — name@gmail.com',
+      tip: 'Нет пункта «Пароли приложений»? Значит, не включена двухэтапная проверка, включена «Расширенная защита» или вход только по ключу доступа, либо это рабочий аккаунт Google Workspace, где администратор запретил такие пароли.',
+    },
+    yandex: {
+      status: 'paid',
+      badge: 'Нужна подписка Яндекс 360',
+      note: 'С 29 июня 2026 Яндекс пускает почтовые программы по IMAP только при подписке Яндекс 360. Бесплатно остались лишь сайт и приложение Яндекс Почты — без подписки вход отклоняется даже с верным паролем.',
+      steps: [
+        [
+          'Проверьте, что у аккаунта есть **подписка Яндекс 360** (любой тариф) — без неё дальше можно не продолжать.',
+          'https://yandex.ru/support/mail/ya-360.html',
+          'Тарифы Яндекс 360',
+        ],
+        [
+          'Включите доступ: Яндекс Почта › ⚙ › Все настройки › **Почтовые программы** — отметьте «С сервера imap.yandex.ru по протоколу IMAP» и «Пароли приложений и OAuth-токены».',
+          'https://mail.yandex.ru/#setup/client',
+          'Почтовые программы',
+        ],
+        [
+          'Создайте пароль: Яндекс ID › Безопасность › **Пароли приложений** › «Почта». Пароль показывают один раз — сразу скопируйте.',
+          'https://id.yandex.ru/security/app-passwords',
+          'Пароли приложений',
+        ],
+      ],
+      login: 'логин до @ (name) или полный адрес',
+    },
+    mailru: {
+      status: 'paid',
+      badge: 'Нужен тариф Mail Space',
+      note: 'С 12 июня 2026 Mail.ru открывает IMAP для сторонних программ только в тарифе Mail Space «для работы». Без него кнопки создания пароля может не быть, а вход отклоняется. Бесплатно — только сайт и приложение Почты Mail.',
+      steps: [
+        ['Проверьте, что подключён **тариф Mail Space «для работы»** — без него IMAP закрыт.'],
+        [
+          'Включите доступ: Почта Mail.ru › Настройки › Все настройки › **Почтовые программы** — разрешите доступ к ящику из почтовых клиентов.',
+        ],
+        [
+          'Создайте пароль: Настройки › Безопасность › **Пароли для внешних приложений** › Добавить. Выберите доступ к почте (IMAP) и скопируйте пароль.',
+          'https://account.mail.ru/user/2-step-auth/passwords/',
+          'Пароли для внешних приложений',
+        ],
+      ],
+      login: 'полный адрес — name@mail.ru',
+      help: 'https://help.mail.ru/mail/security/protection/external',
+    },
+    outlook: {
+      status: 'no',
+      badge: 'С паролем не заработает',
+      note: 'Честно: подключить не получится. Microsoft с сентября 2024 отключила вход по паролю (Basic Auth) для IMAP в личных ящиках Outlook.com, Hotmail и Live — теперь только вход через окно Microsoft (OAuth), а OmniDesk пока умеет только пароль. Пароль приложения тоже отклоняется. В рабочих и учебных ящиках Microsoft 365 то же самое.',
+      steps: [
+        ['Аккаунты всё равно найдутся по **браузерам** — их сканирование почту не требует.'],
+        [
+          'Обходной путь: Outlook.com › Настройки › Почта › **Пересылка** — пересылайте письма на Gmail и подключите Gmail. Старые письма так не перенесутся, только новые.',
+          'https://outlook.live.com/mail/0/options/mail/forwarding',
+          'Пересылка в Outlook',
+        ],
+      ],
+      login: 'полный адрес',
+    },
+    icloud: {
+      status: 'ok',
+      badge: 'Работает бесплатно',
+      note: 'Нужен пароль для приложения от Apple — пароль Apple ID почта не примет. В аккаунте должна быть включена Почта iCloud (адрес @icloud.com).',
+      steps: [
+        [
+          'Убедитесь, что у Apple ID включена **двухфакторная аутентификация** (на iPhone: Настройки › ваше имя › Вход и безопасность).',
+        ],
+        [
+          'Откройте account.apple.com › Вход и безопасность › **Пароли для приложений** › «+», название — OmniDesk.',
+          'https://account.apple.com/account/manage',
+          'Аккаунт Apple',
+        ],
+        ['Вставьте пароль вида xxxx-xxxx-xxxx-xxxx как есть, с дефисами.'],
+      ],
+      login: 'имя до @ (name); если не пускает — полный адрес',
+    },
+    rambler: {
+      status: 'ok',
+      badge: 'Работает бесплатно',
+      note: 'Отдельный пароль приложения Рамблеру не нужен — подходит пароль от почты, но доступ для программ надо включить.',
+      steps: [
+        [
+          'Рамблер Почта › Настройки › **Программы** — включите «Доступ к почтовому ящику с помощью почтовых клиентов». Рамблер может попросить ввести капчу.',
+          'https://mail.rambler.ru/',
+          'Рамблер Почта',
+        ],
+        ['В поле «Пароль приложения» введите **пароль от почты**.'],
+      ],
+      login: 'полный адрес — name@rambler.ru',
+    },
+    yahoo: {
+      status: 'ok',
+      badge: 'Работает бесплатно',
+      note: 'IMAP в Yahoo включён всегда. Обычный пароль не подойдёт — нужен пароль приложения.',
+      steps: [
+        [
+          'Yahoo › Информация об аккаунте › Безопасность › **Создать пароль приложения** (Generate app password), название — OmniDesk.',
+          'https://login.yahoo.com/myaccount/security/app-password',
+          'Пароль приложения Yahoo',
+        ],
+        ['Скопируйте 16 букв и вставьте в поле «Пароль приложения».'],
+      ],
+      login: 'полный адрес — name@yahoo.com',
+    },
+    gmx: {
+      status: 'ok',
+      badge: 'Работает бесплатно',
+      steps: [
+        ['GMX › Настройки › **POP3 & IMAP** — включите «Разрешить доступ по POP3 и IMAP».'],
+        ['Пароль — от почты (или пароль приложения, если включена двухэтапная проверка).'],
+      ],
+      login: 'полный адрес',
+    },
+    proton: {
+      status: 'no',
+      badge: 'Только через Bridge',
+      note: 'Proton шифрует почту и открывает IMAP только через программу Proton Mail Bridge (на платных тарифах).',
+      steps: [
+        [
+          'Установите и запустите **Proton Mail Bridge**, войдите в нём.',
+          'https://proton.me/mail/bridge',
+          'Proton Mail Bridge',
+        ],
+        ['Возьмите из Bridge логин, пароль и порт IMAP (сервер 127.0.0.1) и вставьте сюда.'],
+      ],
+      login: 'из Proton Mail Bridge',
+    },
+    other: {
+      status: '',
+      badge: 'Другая почта',
+      steps: [
+        [
+          'Найдите в справке вашей почты «**настройки IMAP**» или «почтовые программы». Сервер обычно imap.ваш-домен, порт 993 (SSL). Если доступ для программ выключается — включите.',
+        ],
+        [
+          'Если включена двухэтапная проверка — создайте **пароль приложения** в настройках безопасности. Без неё обычно подходит пароль от почты.',
+        ],
+        [
+          '**Рабочая или учебная почта** (Google Workspace, Microsoft 365, Яндекс 360 для бизнеса): IMAP и пароли приложений может запретить администратор — тогда спросите его.',
+        ],
+      ],
+      login: 'обычно полный адрес',
+    },
+  },
+  GUIDE_TABS = [
+    ['gmail', 'Gmail'],
+    ['yandex', 'Яндекс'],
+    ['mailru', 'Mail.ru'],
+    ['outlook', 'Outlook'],
+    ['icloud', 'iCloud'],
+    ['rambler', 'Рамблер'],
+    ['yahoo', 'Yahoo'],
+    ['other', 'Другая'],
+  ],
+  MAIL_ERRORS = [
+    [
+      'auth',
+      'Неверный логин или пароль',
+      'Почта не приняла пароль. Чаще всего ввели обычный пароль вместо пароля приложения, захватили лишний символ или пароль приложения удалён. Создайте новый пароль приложения и вставьте его заново, проверьте логин.',
+    ],
+    [
+      'apppass',
+      'Нужен пароль приложения',
+      'Ящик защищён двухэтапной проверкой: обычный пароль программам не подходит. Создайте пароль приложения по шагам выше.',
+    ],
+    [
+      'imap',
+      'IMAP выключен или закрыт',
+      'Доступ для почтовых программ выключен в настройках почты — включите его (шаг про IMAP / почтовые программы). Яндекс и Mail.ru отвечают так же, если нет платной подписки.',
+    ],
+    [
+      'outlook',
+      'Outlook / Hotmail не пускает',
+      'Microsoft отключила пароли для IMAP: ни обычный, ни пароль приложения не подойдут. Это не ошибка ввода — используйте сканирование браузеров или пересылку на Gmail.',
+    ],
+    [
+      'admin',
+      'Рабочий или учебный аккаунт',
+      'В Google Workspace, Microsoft 365 и корпоративной почте IMAP и пароли приложений может запретить администратор. Тогда подключиться не выйдет — обратитесь к нему.',
+    ],
+    [
+      'weblogin',
+      'Почта просит войти через браузер',
+      'Сервис заподозрил необычный вход. Откройте почту в браузере, подтвердите, что это вы, и повторите через пару минут.',
+    ],
+    [
+      'connect',
+      'Не удаётся подключиться',
+      'Проверьте сервер и порт (обычно 993), интернет и VPN. Антивирус или брандмауэр может блокировать порт 993.',
+    ],
+    [
+      'tls',
+      'Ошибка TLS / сертификата',
+      'Порт 993 — шифрование сразу, 143 — STARTTLS. Антивирус с проверкой почты (Kaspersky, ESET и др.) подменяет сертификат — отключите в нём проверку почтового трафика.',
+    ],
+  ];
+function mailErrorKind(o, l) {
+  const D = String(o || '');
+  if (/пароль приложения, а не|application-specific|app password/i.test(D)) return 'apppass';
+  if (l?.id === 'outlook' && /не пустила|AUTHENTICAT|LOGIN failed|BasicAuth/i.test(D)) return 'outlook';
+  if (/BasicAuthBlocked|basic auth/i.test(D)) return 'outlook';
+  if (/web ?login|via your web browser|WEBALERT/i.test(D)) return 'weblogin';
+  if (
+    /access rights|not have access|IMAP (access )?(is )?(disabled|not enabled)|imap.*(выключ|отключ|запрещ)|Mail Space|подписк|тариф|subscription/i.test(
+      D
+    )
+  )
+    return 'imap';
+  if (/administrator|your admin|domain policy|организаци/i.test(D)) return 'admin';
+  if (
+    /не пустила|AUTHENTICATIONFAILED|Invalid credentials|authentication failed|LOGIN failed|AUTHENTICATE failed|неверн/i.test(
+      D
+    )
+  )
+    return 'auth';
+  if (/TLS|SSL|certificate|сертификат/i.test(D)) return 'tls';
+  if (/не удалось подключиться|не отвечает|timed? ?out|No such host|refused|unreachable/i.test(D))
+    return 'connect';
+  return null;
+}
+function mailErrorHint(o, l) {
+  const D = l && GUIDES[l.id]?.status === 'paid';
+  if ((o === 'auth' || o === 'imap') && D)
+    return (
+      l.name +
+      ' пускает почтовые программы только с платной подпиской (' +
+      GUIDES[l.id].badge.replace(/^Нужн[аы] /, '') +
+      '). Если она есть — проверьте, что IMAP включён и вставлен именно пароль приложения.'
+    );
+  if (o === 'auth' && l && GUIDES[l.id]?.login)
+    return (
+      'Почта не приняла пароль. Нужен пароль приложения, а не обычный. Логин: ' +
+      GUIDES[l.id].login +
+      '.'
+    );
+  const W = MAIL_ERRORS.find(([J]) => J === o);
+  return W ? W[2] : 'Проверьте адрес, пароль приложения и сервер — подробности в инструкции.';
+}
+const rich = (o) =>
+    String(o)
+      .split(/\*\*(.+?)\*\*/)
+      .map((l, D) => (D % 2 ? h('b', l) : l)),
+  SSO_LINKS = [
+    ['Google', 'https://myaccount.google.com/connections', 'Сайты и приложения со входом через Google'],
+    ['Яндекс ID', 'https://id.yandex.ru/security', 'Устройства, сервисы и входы'],
+    ['VK ID', 'https://id.vk.com/account/', 'Сервисы, подключённые к VK ID'],
+    ['Apple', 'https://account.apple.com/account/manage', 'Вход с Apple — список приложений'],
+    ['Microsoft', 'https://account.live.com/consent/Manage', 'Приложения с доступом к аккаунту'],
+    ['GitHub', 'https://github.com/settings/applications', 'OAuth-приложения'],
+    ['Facebook', 'https://www.facebook.com/settings?tab=applications', 'Приложения и сайты'],
+    ['Утечки паролей', 'https://haveibeenpwned.com/', 'Проверить, засветился ли адрес в утечках'],
+  ],
+  CONF = {
+    sure: ['Аккаунт есть', 'ok'],
+    likely: ['Вероятно', 'warn'],
+    maybe: ['Только письма', ''],
+  },
+  STATUS = {
+    keep: ['Оставляю', 'ok', 'check'],
+    delete: ['К удалению', 'danger', 'trash-2'],
+    deleted: ['Удалён', '', 'circle-check-big'],
+    ignored: ['Скрыт', '', 'eye-off'],
+  },
+  DIFF = {
+    easy: ['легко', 'ok'],
+    medium: ['средне', 'warn'],
+    hard: ['сложно', 'danger'],
+    limited: ['частично', 'warn'],
+    impossible: ['нельзя удалить', 'danger'],
+  },
+  CAT = {
+    reg: 'регистрация',
+    security: 'безопасность',
+    order: 'покупка',
+    news: 'рассылка',
+    other: 'письмо',
+  },
+  saved = (() => {
+    try {
+      return JSON.parse(localStorage.getItem('accounts-ui') || '{}');
+    } catch {
+      return {};
+    }
+  })(),
+  f = {
+    q: '',
+    conf: 'all',
+    status: 'active',
+    source: 'all',
+    sort: 'last',
+    account: 'all',
+    ...saved,
+  },
+  persist = () => {
+    try {
+      localStorage.setItem('accounts-ui', JSON.stringify(f));
+    } catch {}
+  },
+  open = (o) => window.omni.invoke('shell:external', o),
+  year = (o) => (o ? new Date(o).getFullYear() : '');
+export default {
+  async mount(root) {
+    let l = {
+        services: [],
+        mailboxes: [],
+        browsers: [],
+        scan: {},
+      },
+      D = 150;
+    const W = new Set(),
+      J = h('div'),
+      accSwitchElement = h('div', {
+        class: 'acc-switch mt',
+      });
+    let P = [],
+      n = new Map();
+    const S = h('div', {
+        class: 'grid c2 mt',
+      }),
+      j = h('div', {
+        class: 'grid c4 mt',
+      }),
+      g = h('div', {
+        class: 'col mt',
+        style: {
+          gap: '8px',
+        },
+      }),
+      accListElement = h('div', {
+        class: 'acc-list',
+      }),
+      x = btn('Сканировать всё', {
+        icon: 'refresh-cw',
+        onClick: () => U({}),
+      });
+    clear(
+      root,
+      pageHead(
+        'user-search',
+        'Мои аккаунты',
+        'Находит сайты и сервисы, где вы регистрировались: по письмам в почте, сохранённым входам и истории браузеров. Помогает вспомнить забытые аккаунты и удалить лишние.',
+        [
+          btn('Добавить почту', {
+            icon: 'mail-plus',
+            cls: 'primary',
+            onClick: () => u(),
+          }),
+          x,
+          iconBtn('ellipsis-vertical', 'Ещё', (b) =>
+            ctxMenu(b, [
+              {
+                icon: 'file-down',
+                label: 'Экспорт в CSV',
+                onClick: k,
+              },
+              {
+                icon: 'rotate-ccw',
+                label: 'Пересканировать почту целиком',
+                onClick: () =>
+                  U({
+                    full: true,
+                  }),
+              },
+              '-',
+              {
+                icon: 'trash-2',
+                label: 'Стереть все найденные данные',
+                danger: true,
+                onClick: B,
+              },
+            ])
+          ),
+        ]
+      ),
+      h(
+        'div',
+        {
+          class: 'banner',
+        },
+        icon('shield-check'),
+        h(
+          'div',
+          'Всё происходит на этом компьютере. Из почты читаются только заголовки писем (отправитель, тема, дата) — тексты писем не скачиваются. Из браузеров берутся адреса сайтов и логины, пароли не расшифровываются. Пароль почты хранится зашифрованным (DPAPI).'
+        )
+      ),
+      J,
+      S,
+      accSwitchElement,
+      j,
+      g,
+      accListElement,
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('link'),
+          h('h3', 'Входы через соцсети и почту')
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted mb',
+          },
+          'Сайты, куда вы входили кнопкой «Войти через…», там же можно отключить. Telegram: Настройки → Конфиденциальность → Активные сеансы → Сайты.'
+        ),
+        h(
+          'div',
+          {
+            class: 'acc-sso',
+          },
+          SSO_LINKS.map(([b, T, O]) =>
+            h(
+              'div',
+              {
+                class: 'acc-sso-item',
+                onClick: () => open(T),
+              },
+              icon('external-link', 15),
+              h(
+                'div',
+                {
+                  class: 'col',
+                  style: {
+                    gap: 0,
+                    minWidth: 0,
+                  },
+                },
+                h('b', b),
+                h(
+                  'span',
+                  {
+                    class: 'tiny muted ellipsis',
+                  },
+                  O
+                )
+              )
+            )
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'tiny muted mt',
+        },
+        'Ссылки «как удалить аккаунт» — из открытого справочника ',
+        h(
+          'a',
+          {
+            href: '#',
+            onClick: (event) => {
+              event.preventDefault();
+              open('https://justdeleteme.xyz');
+            },
+          },
+          'JustDeleteMe'
+        ),
+        '.'
+      )
+    );
+    async function X() {
+      l = await api.get('/accounts').catch((error) => {
+        toast('Аккаунты', error.message, 'error');
+        return l;
+      });
+      F();
+    }
+    function F() {
+      H();
+      i(l.scan);
+      s();
+      r();
+      K();
+      Y();
+      V();
+    }
+    async function U(b) {
+      const T = {
+          browsers: true,
+          full: false,
+          ...b,
+        },
+        O = (T.mailboxes ? l.mailboxes.filter((p1) => T.mailboxes.includes(p1.id)) : l.mailboxes).filter(
+          (p1) => !p1.remembered && !p1.session
+        );
+      if (O.length === 1 && T.mailboxes?.length === 1) {
+        const p1 = await I(O[0]);
+        if (!p1) return;
+        T.password = p1;
+      } else
+        O.length &&
+          (toast(
+            'Не все ящики',
+            'Пароль не сохранён для: ' +
+              O.map((p2) => p2.email).join(', ') +
+              ' — их пропущу. Нажмите «Сканировать» у ящика, чтобы ввести пароль.',
+            'warn',
+            null,
+            8000
+          ),
+          (T.mailboxes = l.mailboxes.filter((p2) => p2.remembered || p2.session).map((p2) => p2.id)));
+      const p0 = await guard(() => api.post('/accounts/scan', T));
+      p0 && ((l.scan = p0), i(p0));
+    }
+    function i(b = {}) {
+      x.disabled = !!b.running;
+      if (b.running) {
+        const T = b.total ? (b.done / b.total) * 100 : 0;
+        clear(
+          J,
+          h(
+            'div',
+            {
+              class: 'card mt acc-scan',
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              h('span', {
+                class: 'spinner',
+              }),
+              h(
+                'b',
+                {
+                  class: 'grow ellipsis',
+                },
+                b.label || 'Сканирую…'
+              ),
+              b.total
+                ? h(
+                    'span',
+                    {
+                      class: 'small muted mono',
+                    },
+                    num(b.done) + ' / ' + num(b.total)
+                  )
+                : null,
+              btn('Остановить', {
+                cls: 'sm',
+                icon: 'square',
+                onClick: () => api.post('/accounts/cancel'),
+              })
+            ),
+            b.total ? progress(T, 'ok') : null
+          )
+        );
+      } else {
+        if (b.error && b.finishedAt && Date.now() - b.finishedAt < 10 * 60000)
+          clear(
+            J,
+            h(
+              'div',
+              {
+                class: 'banner warn mt',
+              },
+              icon('triangle-alert'),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                  style: {
+                    whiteSpace: 'pre-line',
+                  },
+                },
+                b.error
+              ),
+              iconBtn('x', 'Скрыть', () => {
+                b.error = null;
+                clear(J);
+              })
+            )
+          );
+        else clear(J);
+      }
+    }
+    function s() {
+      const mailboxes = l.mailboxes;
+      clear(
+        S,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('mail'),
+            h('h3', 'Почтовые ящики'),
+            h(
+              'div',
+              {
+                class: 'actions',
+              },
+              btn('Добавить', {
+                cls: 'sm',
+                icon: 'plus',
+                onClick: () => u(),
+              })
+            )
+          ),
+          mailboxes.length
+            ? h(
+                'div',
+                {
+                  class: 'list',
+                },
+                mailboxes.map((T) =>
+                  h(
+                    'div',
+                    {
+                      class: ['item acc-src acc-src-pick', f.account === 'mb:' + q(T.email) && 'active'],
+                      title: 'Показать сервисы этого ящика',
+                      onClick: (O) => {
+                        if (!O.target.closest('button, .acc-src-err')) Q('mb:' + q(T.email));
+                      },
+                      onContextMenu: (O) => M(O, T),
+                    },
+                    icon(T.error ? 'mail-warning' : 'mail-check'),
+                    h(
+                      'div',
+                      {
+                        class: 'col grow',
+                        style: {
+                          gap: '1px',
+                          minWidth: 0,
+                        },
+                      },
+                      h(
+                        'b',
+                        {
+                          class: 'ellipsis',
+                        },
+                        T.email
+                      ),
+                      h(
+                        'span',
+                        {
+                          class: 'tiny muted ellipsis',
+                        },
+                        T.lastScan
+                          ? num(T.messages) + ' писем · проверено ' + relTime(T.lastScan)
+                          : 'ещё не сканировался',
+                        !T.remembered ? ' · пароль не сохранён' : ''
+                      ),
+                      T.error
+                        ? h(
+                            'span',
+                            {
+                              class: 'tiny acc-src-err',
+                              title: 'Как исправить — открыть настройки ящика с инструкцией',
+                              onClick: () => u(T, T.error),
+                            },
+                            T.error,
+                            ' ',
+                            h('u', 'Как исправить?')
+                          )
+                        : null
+                    ),
+                    btn('', {
+                      cls: 'sm ghost icon',
+                      icon: 'refresh-cw',
+                      title: 'Сканировать новые письма',
+                      disabled: l.scan.running,
+                      onClick: () =>
+                        U({
+                          mailboxes: [T.id],
+                          browsers: false,
+                        }),
+                    }),
+                    iconBtn('ellipsis-vertical', 'Ещё', (O) => M(O, T))
+                  )
+                )
+              )
+            : h(
+                'div',
+                {
+                  class: 'empty small',
+                  style: {
+                    padding: '18px',
+                  },
+                },
+                icon('mail-search'),
+                'Подключите почту — по письмам «Добро пожаловать», «Подтвердите адрес», «Новый вход» найдутся почти все регистрации.',
+                btn('Добавить почту', {
+                  cls: 'sm primary',
+                  icon: 'mail-plus',
+                  onClick: () => u(),
+                })
+              )
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('globe'),
+            h('h3', 'Браузеры'),
+            h(
+              'div',
+              {
+                class: 'actions',
+              },
+              btn('Сканировать', {
+                cls: 'sm',
+                icon: 'refresh-cw',
+                disabled: l.scan.running,
+                onClick: () =>
+                  U({
+                    mailboxes: [],
+                    browsers: true,
+                  }),
+              })
+            )
+          ),
+          l.browsers.length
+            ? h(
+                'div',
+                {
+                  class: 'list',
+                },
+                l.browsers.map((T) =>
+                  h(
+                    'div',
+                    {
+                      class: ['item acc-src acc-src-pick', f.account === y(T) && 'active'],
+                      title: 'Показать сервисы этого профиля',
+                      onClick: () =>
+                        n.has(y(T)) ? Q(y(T)) : toast('В этом профиле нет сохранённых входов'),
+                    },
+                    icon('app-window'),
+                    h(
+                      'div',
+                      {
+                        class: 'col grow',
+                        style: {
+                          gap: '1px',
+                          minWidth: 0,
+                        },
+                      },
+                      h(
+                        'b',
+                        {
+                          class: 'ellipsis',
+                        },
+                        T.browser,
+                        T.profile
+                          ? h(
+                              'span',
+                              {
+                                class: 'muted',
+                                style: {
+                                  fontWeight: 400,
+                                },
+                              },
+                              ' · ' + T.profile
+                            )
+                          : null
+                      ),
+                      h(
+                        'span',
+                        {
+                          class: 'tiny muted',
+                        },
+                        'сохранённых входов: ' + num(T.logins) + ' · сайтов в истории: ' + num(T.sites)
+                      ),
+                      T.error
+                        ? h(
+                            'span',
+                            {
+                              class: 'tiny',
+                              style: {
+                                color: 'var(--warn)',
+                              },
+                            },
+                            T.error
+                          )
+                        : null
+                    )
+                  )
+                )
+              )
+            : h(
+                'div',
+                {
+                  class: 'empty small',
+                  style: {
+                    padding: '18px',
+                  },
+                },
+                icon('globe'),
+                l.browsersAt
+                  ? 'Браузеры не найдены'
+                  : 'Chrome, Edge, Яндекс Браузер, Opera, Brave, Vivaldi и Firefox: сохранённые входы, «Войти через Google/VK/…» и страницы регистрации в истории.'
+              ),
+          l.browsersAt
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted mt-s',
+                },
+                'Проверено ' + relTime(l.browsersAt)
+              )
+            : null
+        )
+      );
+    }
+    function M(b, T) {
+      ctxMenu(b, [
+        {
+          icon: 'refresh-cw',
+          label: 'Сканировать новые письма',
+          onClick: () =>
+            U({
+              mailboxes: [T.id],
+              browsers: false,
+            }),
+        },
+        {
+          icon: 'rotate-ccw',
+          label: 'Пересканировать целиком',
+          onClick: () =>
+            U({
+              mailboxes: [T.id],
+              browsers: false,
+              full: true,
+            }),
+        },
+        {
+          icon: 'key-round',
+          label: 'Сменить пароль / сервер',
+          onClick: () => u(T),
+        },
+        '-',
+        {
+          icon: 'trash-2',
+          label: 'Отключить ящик',
+          danger: true,
+          onClick: async () => {
+            if (
+              !(await confirmDialog(
+                'Отключить ' +
+                  T.email +
+                  '? Найденные по нему письма и сохранённый пароль будут удалены.',
+                {
+                  danger: true,
+                  ok: 'Отключить',
+                }
+              ))
+            )
+              return;
+            await guard(() => api.del('/accounts/mailboxes/' + T.id));
+            X();
+          },
+        },
+      ]);
+    }
+    function I(b) {
+      return new Promise((T) => {
+        let O = null;
+        const p0 = input({
+            type: 'password',
+            placeholder: 'Пароль приложения',
+            onEnter: () => {
+              O = p0.value;
+              p1.close();
+            },
+          }),
+          p1 = modal({
+            title: 'Пароль для ' + b.email,
+            icon: 'key-round',
+            body: h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Пароль не был сохранён. Он понадобится только на время этого сканирования.'
+              ),
+              p0
+            ),
+            actions: [
+              {
+                label: 'Отмена',
+              },
+              {
+                label: 'Сканировать',
+                primary: true,
+                onClick: () => {
+                  O = p0.value;
+                },
+              },
+            ],
+            onClose: () => T(O || null),
+          });
+      });
+    }
+    function u(b, T) {
+      let O = !!b,
+        p0 = null,
+        p1 = null,
+        p2 = (() => {
+          try {
+            return localStorage.getItem('accounts-mail-guide') !== '0';
+          } catch {
+            return true;
+          }
+        })();
+      const p3 = input({
+          value: b?.email || '',
+          placeholder: 'name@gmail.com',
+          type: 'email',
+          onInput: () => {
+            p0 = null;
+            pJ();
+          },
+        }),
+        p4 = input({
+          type: 'password',
+          placeholder: 'Пароль приложения',
+        }),
+        p5 = input({
+          value: b?.host || '',
+          placeholder: 'imap.example.com',
+          onInput: () => {
+            O = true;
+            pz();
+          },
+        }),
+        p6 = input({
+          value: String(b?.port || 993),
+          type: 'number',
+          style: {
+            width: '90px',
+          },
+          onInput: () => {
+            O = true;
+            pz();
+          },
+        }),
+        p7 = input({
+          value: b && b.user !== b.email ? b.user : '',
+          placeholder: 'обычно совпадает с адресом',
+        }),
+        p8 = toggle(true),
+        p9 = h('div', {
+          class: 'col',
+          style: {
+            gap: '8px',
+          },
+        }),
+        pp = h('div'),
+        accGuideElement = h('div', {
+          class: 'acc-guide',
+        }),
+        po = h(
+          'details',
+          {
+            class: 'acc-adv',
+            open: !!b,
+          },
+          h('summary', 'Сервер IMAP'),
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                alignItems: 'flex-end',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              field('Сервер', p5)
+            ),
+            field('Порт', p6)
+          ),
+          field('Логин', p7)
+        ),
+        pl = () => providerOf(p3.value.trim()),
+        pD = () => p0 || pl()?.id || 'other';
+      function pW(px) {
+        if (!px || O) return;
+        p5.value = px.host;
+        p6.value = String(px.port);
+      }
+      function pJ() {
+        const px = pl();
+        pW(px);
+        !px &&
+          !O &&
+          /@[^@]+\.[^@]+$/.test(p3.value) &&
+          ((p5.value = 'imap.' + p3.value.split('@')[1].trim()), (po.open = true));
+        const pX = px && GUIDES[px.id];
+        clear(
+          p9,
+          !p2 && pX && pX.status !== 'ok'
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('triangle-alert'),
+                h(
+                  'div',
+                  {
+                    class: 'col',
+                    style: {
+                      gap: '6px',
+                    },
+                  },
+                  h('div', h('b', px.name + ': ' + pX.badge), ' — ', pX.note),
+                  h(
+                    'div',
+                    btn('Как подключить?', {
+                      cls: 'sm',
+                      icon: 'circle-help',
+                      onClick: () => pP(true),
+                    })
+                  )
+                )
+              )
+            : null
+        );
+        pz();
+      }
+      function pz() {
+        if (!p2) return;
+        const px = pD(),
+          pX = GUIDES[px],
+          pF = PROVIDERS.find((pI) => pI.id === px),
+          pU = pl(),
+          pf = GUIDE_TABS.some(([pI]) => pI === px)
+            ? GUIDE_TABS
+            : [...GUIDE_TABS.slice(0, -1), [px, pF?.name || px], GUIDE_TABS.at(-1)],
+          pi = pF
+            ? pF.host + ':' + pF.port
+            : p5.value.trim()
+              ? p5.value.trim() + ':' + (p6.value || 993)
+              : 'imap.ваш-домен:993',
+          ps = pF && p5.value.trim() === pF.host && String(p6.value) === String(pF.port),
+          pM =
+            {
+              ok: 'ok',
+              paid: 'warn',
+              no: 'danger',
+            }[pX.status] || '';
+        clear(
+          accGuideElement,
+          h(
+            'div',
+            {
+              class: 'acc-g-head',
+            },
+            icon('book-open', 16),
+            h(
+              'b',
+              {
+                class: 'grow',
+              },
+              'Как подключить почту'
+            ),
+            iconBtn('x', 'Скрыть инструкцию', () => pP(false))
+          ),
+          h(
+            'div',
+            {
+              class: 'acc-g-tabs',
+            },
+            pf.map(([pI, pu]) =>
+              h(
+                'span',
+                {
+                  class: ['chip', pI === px && 'active'],
+                  title: pU?.id === pI ? 'Определено по адресу' : null,
+                  onClick: () => {
+                    p0 = pI;
+                    const pq = PROVIDERS.find((py) => py.id === pI);
+                    pq && !b && ((O = false), pW(pq));
+                    pJ();
+                  },
+                },
+                pu,
+                pU?.id === pI ? icon('check', 12) : null
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: ['acc-g-badge', pM],
+            },
+            icon(
+              {
+                ok: 'circle-check',
+                paid: 'badge-russian-ruble',
+                no: 'circle-x',
+              }[pX.status] || 'info',
+              14
+            ),
+            pX.badge
+          ),
+          pX.note
+            ? h(
+                'div',
+                {
+                  class: 'acc-g-note',
+                },
+                pX.note
+              )
+            : null,
+          h(
+            'ol',
+            {
+              class: 'acc-g-steps',
+            },
+            pX.steps.map(([pI, pu, pq]) =>
+              h(
+                'li',
+                h('div', rich(pI)),
+                pu
+                  ? btn(pq || 'Открыть', {
+                      cls: 'sm',
+                      icon: 'external-link',
+                      title: pu,
+                      onClick: () => open(pu),
+                    })
+                  : null
+              )
+            )
+          ),
+          pX.tip
+            ? h(
+                'div',
+                {
+                  class: 'acc-g-tip',
+                },
+                icon('lightbulb', 14),
+                h('div', pX.tip)
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'acc-g-kv',
+            },
+            h('span', 'Сервер'),
+            h(
+              'span',
+              {
+                class: 'mono',
+              },
+              pi,
+              ' · SSL/TLS',
+              ps
+                ? h(
+                    'span',
+                    {
+                      class: 'acc-g-ok',
+                      title: 'Уже подставлено в поля «Сервер IMAP»',
+                    },
+                    icon('check', 12),
+                    'подставлено'
+                  )
+                : null
+            ),
+            h('span', 'Логин'),
+            h('span', pX.login || 'полный адрес'),
+            h('span', 'Пароль'),
+            h(
+              'span',
+              pX.status === 'no'
+                ? '—'
+                : px === 'rambler'
+                  ? 'пароль от почты'
+                  : 'пароль приложения, не обычный'
+            )
+          ),
+          pX.help
+            ? h(
+                'a',
+                {
+                  href: '#',
+                  class: 'tiny',
+                  onClick: (event) => {
+                    event.preventDefault();
+                    open(pX.help);
+                  },
+                },
+                'Официальная справка ',
+                h(
+                  'span',
+                  {
+                    class: 'muted',
+                  },
+                  '↗'
+                )
+              )
+            : null,
+          h(
+            'details',
+            {
+              class: 'acc-g-errs',
+              open: !!p1,
+            },
+            h('summary', 'Частые ошибки и что они значат'),
+            MAIL_ERRORS.filter(([pI]) => pI !== 'outlook' || px === 'outlook' || p1 === 'outlook').map(
+              ([pI, pu, pq]) =>
+                h(
+                  'div',
+                  {
+                    class: ['acc-g-err', pI === p1 && 'hit'],
+                  },
+                  h('b', pu),
+                  h('div', pq)
+                )
+            )
+          )
+        );
+      }
+      function pP(px) {
+        p2 = px;
+        try {
+          localStorage.setItem('accounts-mail-guide', px ? '1' : '0');
+        } catch {}
+        pj.classList.toggle('guide-on', px);
+        pg.el.classList.toggle('acc-mail-modal', px);
+        pm.classList.toggle('active', px);
+        if (px) accGuideElement.scrollTop = 0;
+        pJ();
+      }
+      function pn(px) {
+        const pX = providerOf(p3.value.trim()) || (p0 && PROVIDERS.find((pF) => pF.id === p0));
+        p1 = mailErrorKind(px, pX);
+        clear(
+          pp,
+          h(
+            'div',
+            {
+              class: 'banner acc-err',
+            },
+            icon('circle-alert'),
+            h(
+              'div',
+              {
+                class: 'col grow',
+                style: {
+                  gap: '4px',
+                  minWidth: 0,
+                },
+              },
+              h('b', p1 ? MAIL_ERRORS.find(([pF]) => pF === p1)[1] : 'Не удалось подключить'),
+              h('div', mailErrorHint(p1, pX)),
+              h(
+                'div',
+                {
+                  class: 'tiny muted acc-err-raw',
+                },
+                'Ответ: ',
+                px
+              ),
+              h(
+                'div',
+                btn('Что делать — в инструкции', {
+                  cls: 'sm',
+                  icon: 'circle-help',
+                  onClick: () => {
+                    pP(true);
+                    accGuideElement.querySelector('.acc-g-err.hit')?.scrollIntoView({
+                      block: 'center',
+                    });
+                  },
+                })
+              )
+            )
+          )
+        );
+        p2 &&
+          (pz(),
+          accGuideElement.querySelector('.acc-g-err.hit')?.scrollIntoView({
+            block: 'nearest',
+          }));
+      }
+      const accMailFormElement = h(
+          'div',
+          {
+            class: 'col acc-mail-form',
+            style: {
+              gap: '12px',
+            },
+          },
+          field('Адрес почты', p3),
+          field(
+            'Пароль приложения',
+            p4,
+            'Специальный пароль для почтовых программ из настроек безопасности почты. Обычный пароль большинство почт по IMAP не принимают.'
+          ),
+          p9,
+          po,
+          h(
+            'label',
+            {
+              class: 'ws-check',
+            },
+            p8,
+            'Запомнить пароль (зашифрован, нужен для досканирования новых писем)'
+          ),
+          pp
+        ),
+        pj = h(
+          'div',
+          {
+            class: ['acc-mail', p2 && 'guide-on'],
+          },
+          accMailFormElement,
+          accGuideElement
+        ),
+        pg = modal({
+          title: b ? 'Почта ' + b.email : 'Подключить почту',
+          icon: 'mail-plus',
+          wide: true,
+          body: pj,
+          actions: [
+            {
+              label: 'Отмена',
+            },
+            {
+              label: b ? 'Сохранить и сканировать' : 'Подключить и сканировать',
+              primary: true,
+              icon: 'scan-search',
+              onClick: async () => {
+                const px = providerOf(p3.value.trim()),
+                  pX = px?.id === 'gmail' ? p4.value.replace(/\s+/g, '') : p4.value;
+                clear(pp);
+                try {
+                  const pF = await api.post('/accounts/mailboxes', {
+                    email: p3.value.trim(),
+                    password: pX,
+                    host: p5.value.trim(),
+                    port: Number(p6.value) || 993,
+                    user: p7.value.trim() || null,
+                    remember: p8.input.checked,
+                    scan: true,
+                  });
+                  toast('Почта подключена', pF.email + ': читаю заголовки писем…', 'ok');
+                  X();
+                } catch (error) {
+                  pn(error?.message || String(error));
+                  return false;
+                }
+              },
+            },
+          ],
+        }),
+        pm = btn('Как подключить?', {
+          cls: ['sm ghost acc-help-btn', p2 && 'active'].filter(Boolean).join(' '),
+          icon: 'circle-help',
+          onClick: () => pP(!p2),
+        });
+      pg.el.querySelector('.m-head').append(pm);
+      pg.el.classList.toggle('acc-mail-modal', p2);
+      pJ();
+      if (T) pn(T);
+    }
+    const q = (b) =>
+        String(b || '')
+          .trim()
+          .toLowerCase(),
+      y = (T) => 'br:' + T.browser + (T.profile ? ' · ' + T.profile : '');
+    function H() {
+      const T = [],
+        O = (p2, p3, p4, p5, p6) =>
+          T.push({
+            id: p2,
+            kind: p3,
+            label: p4,
+            sub: p5,
+            set: new Set(l.services.filter(p6).map((p7) => p7.domain)),
+          }),
+        p0 = new Set(l.mailboxes.map((p2) => q(p2.email)));
+      for (const p2 of l.mailboxes) {
+        const p3 = q(p2.email);
+        O(
+          'mb:' + p3,
+          'mail',
+          p2.email,
+          'почта',
+          (p4) =>
+            (p4.mail?.mailboxes || []).some((p5) => q(p5) === p3) ||
+            (p4.mail?.to || []).some((p5) => q(p5) === p3) ||
+            p4.logins.some((p5) => q(p5.user) === p3)
+        );
+      }
+      for (const p4 of l.browsers) {
+        O(
+          y(p4),
+          'browser',
+          p4.browser + (p4.profile ? ' · ' + p4.profile : ''),
+          'профиль браузера',
+          (p5) =>
+            p5.logins.some(
+              (p6) => p6.browser === p4.browser && (p6.profile || '') === (p4.profile || '')
+            )
+        );
+      }
+      const p1 = new Map();
+      for (const p5 of l.services)
+        for (const p6 of new Set(p5.logins.map((p7) => q(p7.user)).filter(Boolean)))
+          p1.set(p6, (p1.get(p6) || 0) + 1);
+      [...p1]
+        .filter(([p7, p8]) => p8 >= 2 && !p0.has(p7))
+        .sort((p7, p8) => p8[1] - p7[1])
+        .slice(0, 12)
+        .forEach(([p7]) =>
+          O('lg:' + p7, 'login', p7, 'логин', (p8) => p8.logins.some((p9) => q(p9.user) === p7))
+        );
+      P = T.filter((p7) => p7.set.size > 0 || p7.kind === 'mail');
+      n = new Map(P.map((p7) => [p7.id, p7.set]));
+      f.account !== 'all' && !n.has(f.account) && ((f.account = 'all'), persist());
+    }
+    const c = (b) => f.account === 'all' || !!n.get(f.account)?.has(b.domain);
+    function Q(b) {
+      f.account = b === 'all' || f.account === b ? 'all' : b;
+      persist();
+      D = 150;
+      s();
+      r();
+      K();
+      Y();
+      V();
+    }
+    function r() {
+      if (P.length < 2 && f.account === 'all') return clear(accSwitchElement);
+      const b = {
+          mail: 'mail',
+          browser: 'app-window',
+          login: 'key-round',
+        },
+        T = (p2) =>
+          l.services.filter((p3) => p3.status !== 'ignored' && (!p2 || p2.has(p3.domain))).length,
+        O = (p2, p3, p4, p5, p6) =>
+          h(
+            'button',
+            {
+              type: 'button',
+              class: ['acc-sw', f.account === p2 && 'active'],
+              title: p6,
+              onClick: () => Q(p2),
+            },
+            icon(p3, 14),
+            h(
+              'span',
+              {
+                class: 'ellipsis',
+              },
+              p4
+            ),
+            h(
+              'span',
+              {
+                class: 'acc-sw-n',
+              },
+              num(p5)
+            )
+          ),
+        p0 = P.find((p2) => p2.id === f.account),
+        p1 = p0?.kind === 'mail' ? l.mailboxes.find((p2) => 'mb:' + q(p2.email) === p0.id) : null;
+      clear(
+        accSwitchElement,
+        h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              gap: '8px',
+              marginBottom: '8px',
+            },
+          },
+          icon('users', 15),
+          h('b', 'Аккаунт'),
+          h(
+            'span',
+            {
+              class: 'small muted grow ellipsis',
+            },
+            p0
+              ? 'показаны только сервисы, связанные с ' + p0.label
+              : 'выберите ящик, профиль браузера или логин — останутся только его сервисы'
+          ),
+          p1
+            ? btn('Сканировать этот ящик', {
+                cls: 'sm',
+                icon: 'refresh-cw',
+                disabled: l.scan.running,
+                onClick: () =>
+                  U({
+                    mailboxes: [p1.id],
+                    browsers: false,
+                  }),
+              })
+            : null,
+          p0
+            ? btn('Все аккаунты', {
+                cls: 'sm ghost',
+                icon: 'x',
+                onClick: () => Q('all'),
+              })
+            : null
+        ),
+        h(
+          'div',
+          {
+            class: 'acc-sw-row',
+          },
+          O('all', 'layers', 'Все аккаунты', T(null), 'Сервисы со всех ящиков и браузеров'),
+          P.map((p2) => O(p2.id, b[p2.kind], p2.label, T(p2.set), p2.sub + ': ' + p2.label))
+        )
+      );
+    }
+    function K() {
+      const b = l.services.filter(c),
+        T = b.filter((p0) => p0.status !== 'ignored'),
+        O = (p0, p1, p2, p3, p4) =>
+          h(
+            'div',
+            {
+              class: ['card stat', p4 && 'hover'],
+              onClick: p4,
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              h(
+                'div',
+                {
+                  class: 'label grow',
+                },
+                p0
+              ),
+              icon(p2, 16)
+            ),
+            h(
+              'div',
+              {
+                class: 'value',
+              },
+              num(p1),
+              p3 ? h('small', p3) : null
+            )
+          );
+      clear(
+        j,
+        O('Найдено сервисов', T.length, 'globe', null, () =>
+          Z({
+            status: 'active',
+            conf: 'all',
+          })
+        ),
+        O(
+          'Точно есть аккаунт',
+          T.filter((p0) => p0.confidence === 'sure').length,
+          'user-check',
+          null,
+          () =>
+            Z({
+              status: 'active',
+              conf: 'sure',
+            })
+        ),
+        O('Не разобраны', T.filter((p0) => !p0.status).length, 'list-todo', null, () =>
+          Z({
+            status: 'todo',
+          })
+        ),
+        O(
+          'К удалению',
+          b.filter((p0) => p0.status === 'delete').length,
+          'trash-2',
+          b.some((p0) => p0.status === 'deleted')
+            ? 'удалено ' + b.filter((p0) => p0.status === 'deleted').length
+            : null,
+          () =>
+            Z({
+              status: 'delete',
+              conf: 'all',
+            })
+        )
+      );
+    }
+    function Z(b) {
+      Object.assign(f, b);
+      persist();
+      D = 150;
+      Y();
+      V();
+    }
+    function Y() {
+      clear(
+        g,
+        h(
+          'div',
+          {
+            class: 'row wrap',
+          },
+          h(
+            'div',
+            {
+              class: 'search-box',
+              style: {
+                width: '260px',
+              },
+            },
+            icon('search'),
+            input({
+              value: f.q,
+              placeholder: 'Поиск: сайт, логин, тема письма',
+              onInput: (b) => {
+                f.q = b;
+                persist();
+                D = 150;
+                V();
+              },
+            })
+          ),
+          seg(
+            [
+              ['all', 'Все'],
+              ['sure', 'Точно'],
+              ['likely', 'Вероятно'],
+              ['maybe', 'Только письма'],
+            ],
+            f.conf,
+            (b) =>
+              Z({
+                conf: b,
+              })
+          ),
+          select(
+            [
+              ['all', 'Любой источник'],
+              ['mail', 'Есть письма'],
+              ['logins', 'Сохранён вход'],
+              ['oauth', 'Вход через соцсеть'],
+            ],
+            f.source,
+            (b) =>
+              Z({
+                source: b,
+              })
+          ),
+          select(
+            [
+              ['last', 'Сначала недавние'],
+              ['old', 'Сначала давно забытые'],
+              ['first', 'По дате регистрации'],
+              ['mail', 'Больше писем'],
+              ['name', 'По названию'],
+            ],
+            f.sort,
+            (b) =>
+              Z({
+                sort: b,
+              })
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '6px',
+            },
+          },
+          [
+            ['active', 'Все'],
+            ['todo', 'Не разобраны'],
+            ['keep', 'Оставляю'],
+            ['delete', 'К удалению'],
+            ['deleted', 'Удалённые'],
+            ['ignored', 'Скрытые'],
+          ].map(([b, T]) =>
+            h(
+              'span',
+              {
+                class: ['chip', f.status === b && 'active'],
+                onClick: () =>
+                  Z({
+                    status: b,
+                  }),
+              },
+              T,
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                t(b)
+              )
+            )
+          )
+        )
+      );
+    }
+    const G = (b, T) =>
+        T === 'active' ? b.status !== 'ignored' : T === 'todo' ? !b.status : b.status === T,
+      t = (b) => l.services.filter((T) => c(T) && G(T, b)).length,
+      A = (b) =>
+        [
+          b.name,
+          b.domain,
+          b.note,
+          ...(b.logins || []).map((T) => T.user),
+          ...(b.mail?.senders || []),
+          ...(b.mail?.recent || []).map((T) => T.s),
+          ...(b.mail?.key || []).map((T) => T.s),
+        ]
+          .join(' ')
+          .toLowerCase();
+    function v() {
+      const b = f.q.trim().toLowerCase(),
+        T = l.services.filter(
+          (p1) =>
+            c(p1) &&
+            G(p1, f.status) &&
+            (f.conf === 'all' || p1.confidence === f.conf) &&
+            (f.source === 'all' ||
+              (f.source === 'mail' && p1.mail) ||
+              (f.source === 'logins' && p1.logins.length) ||
+              (f.source === 'oauth' && p1.visits?.oauth?.length)) &&
+            (!b || A(p1).includes(b))
+        ),
+        O =
+          {
+            last: (p1, p2) => (p2.last || 0) - (p1.last || 0),
+            old: (p1, p2) => (p1.last || 0) - (p2.last || 0),
+            first: (p1, p2) => (p1.first || Infinity) - (p2.first || Infinity),
+            mail: (p1, p2) => (p2.mail?.total || 0) - (p1.mail?.total || 0),
+            name: (p1, p2) => p1.name.localeCompare(p2.name, 'ru'),
+          }[f.sort] || (() => 0),
+        p0 = {
+          sure: 0,
+          likely: 1,
+          maybe: 2,
+        };
+      return T.sort((p1, p2) => O(p1, p2) || p0[p1.confidence] - p0[p2.confidence]);
+    }
+    function V() {
+      const b = v();
+      if (!l.services.length)
+        return clear(
+          accListElement,
+          empty(
+            'user-search',
+            'Пока ничего не найдено',
+            'Подключите почту или просканируйте браузеры — здесь появятся сервисы, где у вас есть аккаунты.',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              btn('Добавить почту', {
+                cls: 'primary',
+                icon: 'mail-plus',
+                onClick: () => u(),
+              }),
+              btn('Сканировать браузеры', {
+                icon: 'globe',
+                onClick: () =>
+                  U({
+                    mailboxes: [],
+                    browsers: true,
+                  }),
+              })
+            )
+          )
+        );
+      if (!b.length)
+        return clear(
+          accListElement,
+          empty(
+            'filter',
+            'Ничего не подходит',
+            f.account !== 'all'
+              ? 'У выбранного аккаунта нет сервисов с такими фильтрами.'
+              : 'Измените фильтры или поиск.',
+            f.account !== 'all'
+              ? btn('Показать все аккаунты', {
+                  onClick: () => Q('all'),
+                })
+              : null
+          )
+        );
+      clear(
+        accListElement,
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+            style: {
+              margin: '4px 2px',
+            },
+          },
+          'Показано ' + num(Math.min(D, b.length)) + ' из ' + num(b.length)
+        ),
+        b.slice(0, D).map(C),
+        b.length > D
+          ? h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  justifyContent: 'center',
+                  padding: '10px',
+                },
+              },
+              btn('Показать ещё ' + Math.min(150, b.length - D), {
+                onClick: () => {
+                  D += 150;
+                  V();
+                },
+              })
+            )
+          : null
+      );
+    }
+    function a(b) {
+      let T = 0;
+      for (const p0 of b.domain) T = (T * 31 + p0.charCodeAt(0)) | 0;
+      const O = (b.name || b.domain).trim()[0]?.toUpperCase() || '?';
+      return h(
+        'div',
+        {
+          class: 'acc-ava',
+          style: {
+            background: 'hsl(' + (Math.abs(T) % 360) + ' 55% 42%)',
+          },
+        },
+        O
+      );
+    }
+    function d(b) {
+      const T = [],
+        [O, p0] = CONF[b.confidence] || CONF.maybe;
+      T.push(
+        h(
+          'span',
+          {
+            class: 'badge ' + p0,
+          },
+          O
+        )
+      );
+      if (b.status && STATUS[b.status])
+        T.push(
+          h(
+            'span',
+            {
+              class: 'badge ' + STATUS[b.status][1],
+            },
+            icon(STATUS[b.status][2], 11),
+            STATUS[b.status][0]
+          )
+        );
+      if (b.mail) {
+        if (b.mail.firstReg)
+          T.push(
+            h(
+              'span',
+              {
+                class: 'badge accent',
+                title: 'Первое письмо о регистрации',
+              },
+              icon('user-plus', 11),
+              'регистрация ' + date(b.mail.firstReg)
+            )
+          );
+        T.push(
+          h(
+            'span',
+            {
+              class: 'badge',
+              title:
+                'Регистрация: ' +
+                b.mail.reg +
+                ', безопасность: ' +
+                b.mail.security +
+                ', покупки: ' +
+                b.mail.orders +
+                ', рассылки: ' +
+                b.mail.news,
+            },
+            icon('mail', 11),
+            num(b.mail.total) + ' писем'
+          )
+        );
+      }
+      const p1 = b.logins.filter((p2) => !p2.never);
+      if (p1.length) {
+        const p2 = [...new Set(p1.map((p4) => p4.user).filter(Boolean))],
+          p3 = [...new Set(p1.map((p4) => p4.browser))];
+        T.push(
+          h(
+            'span',
+            {
+              class: 'badge ok',
+              title: p1
+                .map(
+                  (p4) =>
+                    '' +
+                    p4.browser +
+                    (p4.profile ? ' · ' + p4.profile : '') +
+                    ': ' +
+                    (p4.user || '(логин скрыт)')
+                )
+                .join('\n'),
+            },
+            icon('key-round', 11),
+            p2.length ? (p2.length > 1 ? p2[0] + ' +' + (p2.length - 1) : p2[0]) : 'пароль в ' + p3[0]
+          )
+        );
+      } else {
+        if (b.logins.length)
+          T.push(
+            h(
+              'span',
+              {
+                class: 'badge',
+                title:
+                  'Браузеру сказали «никогда не сохранять» пароль для этого сайта — значит, вы там входили',
+              },
+              icon('key-round', 11),
+              'вход без сохранения'
+            )
+          );
+      }
+      for (const p4 of b.visits?.oauth || [])
+        T.push(
+          h(
+            'span',
+            {
+              class: 'badge accent',
+            },
+            icon('log-in', 11),
+            'через ' + p4
+          )
+        );
+      if (!b.mail && !b.logins.length && !b.visits?.oauth?.length && b.visits?.loginPages)
+        T.push(
+          h(
+            'span',
+            {
+              class: 'badge',
+            },
+            icon('log-in', 11),
+            'открывали вход/регистрацию'
+          )
+        );
+      if (b.deletion?.difficulty && DIFF[b.deletion.difficulty])
+        T.push(
+          h(
+            'span',
+            {
+              class: 'badge ' + DIFF[b.deletion.difficulty][1],
+              title: 'Сложность удаления аккаунта (JustDeleteMe)',
+            },
+            icon('user-x', 11),
+            'удалить: ' + DIFF[b.deletion.difficulty][0]
+          )
+        );
+      return T;
+    }
+    function C(b) {
+      const T = W.has(b.domain),
+        O = h('div', {
+          class: [
+            'acc-row',
+            T && 'open',
+            b.status === 'deleted' && 'done',
+            b.status === 'ignored' && 'dim',
+          ],
+        }),
+        p0 = h(
+          'div',
+          {
+            class: 'acc-head',
+            onClick: () => {
+              T ? W.delete(b.domain) : W.add(b.domain);
+              O.replaceWith(C(b));
+            },
+            onContextMenu: (p1) => L(p1, b),
+          },
+          a(b),
+          h(
+            'div',
+            {
+              class: 'col grow',
+              style: {
+                gap: '4px',
+                minWidth: 0,
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  gap: '8px',
+                  minWidth: 0,
+                },
+              },
+              h(
+                'b',
+                {
+                  class: 'ellipsis',
+                },
+                b.name
+              ),
+              h(
+                'span',
+                {
+                  class: 'small muted ellipsis',
+                },
+                b.domain
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'row wrap',
+                style: {
+                  gap: '5px',
+                },
+              },
+              d(b)
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'acc-when tiny muted',
+            },
+            b.first ? h('div', 'с ' + year(b.first)) : null,
+            b.last
+              ? h(
+                  'div',
+                  {
+                    title: new Date(b.last).toLocaleString('ru-RU'),
+                  },
+                  relTime(b.last)
+                )
+              : null
+          ),
+          h(
+            'div',
+            {
+              class: 'row acc-acts',
+              style: {
+                gap: '2px',
+              },
+              onClick: (p1) => p1.stopPropagation(),
+            },
+            iconBtn(
+              'check',
+              'Оставляю',
+              () => R(b, b.status === 'keep' ? '' : 'keep'),
+              b.status === 'keep' ? 'ghost on-ok' : 'ghost'
+            ),
+            iconBtn(
+              'trash-2',
+              'Отметить к удалению',
+              () => R(b, b.status === 'delete' ? '' : 'delete'),
+              b.status === 'delete' ? 'ghost on-danger' : 'ghost'
+            ),
+            iconBtn('ellipsis-vertical', 'Ещё', (p1) => L(p1, b))
+          )
+        );
+      O.append(p0);
+      if (T) O.append(N(b));
+      return O;
+    }
+    function L(b, T) {
+      ctxMenu(b, [
+        {
+          icon: 'external-link',
+          label: 'Открыть ' + T.domain,
+          onClick: () => open('https://' + T.domain),
+        },
+        {
+          icon: 'user-x',
+          label: 'Как удалить аккаунт',
+          onClick: () => w(T),
+        },
+        '-',
+        {
+          icon: 'check',
+          label: 'Оставляю',
+          onClick: () => R(T, 'keep'),
+        },
+        {
+          icon: 'trash-2',
+          label: 'К удалению',
+          onClick: () => R(T, 'delete'),
+        },
+        {
+          icon: 'circle-check-big',
+          label: 'Уже удалил',
+          onClick: () => R(T, 'deleted'),
+        },
+        {
+          icon: 'eye-off',
+          label: 'Скрыть (не аккаунт)',
+          onClick: () => R(T, 'ignored'),
+        },
+        T.status
+          ? {
+              icon: 'rotate-ccw',
+              label: 'Сбросить отметку',
+              onClick: () => R(T, ''),
+            }
+          : null,
+        '-',
+        {
+          icon: 'copy',
+          label: 'Копировать домен',
+          onClick: () => copy(T.domain),
+        },
+      ]);
+    }
+    function w(b) {
+      const T = b.deletion || {},
+        O = T.difficulty && DIFF[T.difficulty],
+        p0 = b.logins?.find((p8) => p8.user)?.user,
+        p1 =
+          'https://www.google.com/search?q=' +
+          encodeURIComponent(
+            'как удалить аккаунт ' + (b.name !== b.domain ? b.name + ' ' : '') + b.domain
+          ),
+        p2 = T.emailSubject || 'Удаление аккаунта и персональных данных',
+        p3 =
+          T.emailBody ||
+          'Здравствуйте!\n\nПрошу удалить мой аккаунт' +
+            (p0 ? ' (' + p0 + ')' : '') +
+            ' и все связанные с ним персональные данные.\n\nСпасибо.',
+        p4 = T.email
+          ? 'mailto:' +
+            T.email +
+            '?subject=' +
+            encodeURIComponent(p2) +
+            '&body=' +
+            encodeURIComponent(p3)
+          : null,
+        p5 = (p8, p9, pp) =>
+          h(
+            'div',
+            {
+              class: 'acc-step',
+            },
+            h(
+              'div',
+              {
+                class: 'acc-step-n',
+              },
+              String(p8)
+            ),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h('b', p9),
+              pp
+            )
+          );
+      let p6 = 0;
+      const p7 = [
+        p5(
+          ++p6,
+          T.url ? 'Откройте страницу удаления' : 'Найдите, как удалить',
+          h(
+            'div',
+            {
+              class: 'mt-s',
+            },
+            T.url
+              ? btn('Открыть страницу удаления', {
+                  cls: 'sm primary',
+                  icon: 'external-link',
+                  onClick: () => open(T.url),
+                })
+              : btn('Искать в Google', {
+                  cls: 'sm primary',
+                  icon: 'search',
+                  onClick: () => open(p1),
+                }),
+            T.notes
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny muted mt-s',
+                  },
+                  T.notes
+                )
+              : null
+          )
+        ),
+      ];
+      if (p0)
+        p7.push(
+          p5(
+            ++p6,
+            'Войдите в аккаунт',
+            h(
+              'div',
+              {
+                class: 'tiny muted mt-s row',
+                style: {
+                  gap: '6px',
+                  alignItems: 'center',
+                },
+              },
+              'Сохранённый логин: ',
+              h('b', p0),
+              btn('Скопировать', {
+                cls: 'sm ghost',
+                icon: 'copy',
+                onClick: () => {
+                  copy(p0);
+                  toast('Скопировано', p0);
+                },
+              })
+            )
+          )
+        );
+      if (p4)
+        p7.push(
+          p5(
+            ++p6,
+            'Отправьте запрос в поддержку',
+            h(
+              'div',
+              {
+                class: 'mt-s',
+              },
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Здесь удаляют по письму на ' + T.email + '. Готовый текст:'
+              ),
+              h(
+                'textarea',
+                {
+                  class: 'input mt-s',
+                  rows: 4,
+                  readonly: true,
+                  onClick: (p8) => p8.target.select(),
+                },
+                p3
+              ),
+              h(
+                'div',
+                {
+                  class: 'row wrap mt-s',
+                  style: {
+                    gap: '6px',
+                  },
+                },
+                btn('Написать письмо', {
+                  cls: 'sm primary',
+                  icon: 'send',
+                  onClick: () => open(p4),
+                }),
+                btn('Скопировать текст', {
+                  cls: 'sm ghost',
+                  icon: 'copy',
+                  onClick: () => {
+                    copy(p3);
+                    toast('Текст письма скопирован');
+                  },
+                })
+              )
+            )
+          )
+        );
+      p7.push(
+        p5(
+          ++p6,
+          'Перед удалением',
+          h(
+            'ul',
+            {
+              class: 'acc-tips tiny muted mt-s',
+            },
+            h('li', 'Скачайте нужные данные и файлы — после удаления их не вернуть.'),
+            h('li', 'Отмените платные подписки, чтобы не списывали деньги.'),
+            h('li', 'Проверьте, не входите ли через этот сервис на другие сайты.')
+          )
+        )
+      );
+      modal({
+        title: 'Удаление аккаунта — ' + b.name,
+        icon: 'user-x',
+        wide: true,
+        body: h(
+          'div',
+          {
+            class: 'acc-assistant',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+                alignItems: 'center',
+              },
+            },
+            h('b', b.domain),
+            O
+              ? h(
+                  'span',
+                  {
+                    class: 'badge ' + O[1],
+                  },
+                  'сложность: ' + O[0]
+                )
+              : null,
+            b.deletion
+              ? null
+              : h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'В справочнике нет — помогаю поиском'
+                )
+          ),
+          h(
+            'div',
+            {
+              class: 'acc-steps mt-s',
+            },
+            p7
+          )
+        ),
+        actions: [
+          {
+            label: 'Закрыть',
+          },
+          {
+            label: 'Я удалил аккаунт',
+            primary: true,
+            icon: 'circle-check-big',
+            onClick: () => R(b, 'deleted'),
+          },
+        ],
+      });
+    }
+    async function R(b, T) {
+      const O = await guard(() =>
+        api.patch('/accounts/services/' + encodeURIComponent(b.domain), {
+          status: T,
+        })
+      );
+      if (!O) return;
+      b.status = T;
+      b.markedAt = T ? Date.now() : null;
+      if (T === 'deleted' || T === 'ignored') W.delete(b.domain);
+      K();
+      Y();
+      V();
+    }
+    function N(b) {
+      const mail = b.mail,
+        O = (p2) =>
+          h(
+            'div',
+            {
+              class: 'acc-hit',
+            },
+            h(
+              'span',
+              {
+                class: 'acc-cat c-' + p2.c,
+              },
+              CAT[p2.c] || p2.c
+            ),
+            h(
+              'span',
+              {
+                class: 'grow ellipsis',
+                title: p2.s,
+              },
+              p2.s || '(без темы)'
+            ),
+            h(
+              'span',
+              {
+                class: 'tiny muted nowrap',
+              },
+              date(p2.at)
+            )
+          ),
+        p0 = (mail?.mailboxes || [])
+          .map((p2) => ({
+            addr: p2,
+            p: providerOf(p2),
+          }))
+          .filter((p2) => p2.p?.search),
+        p1 = h('textarea', {
+          class: 'input',
+          rows: 2,
+          placeholder: 'Заметка: какой логин, что там было, зачем оставить…',
+          value: b.note || '',
+        });
+      p1.addEventListener('change', () =>
+        guard(() =>
+          api.patch('/accounts/services/' + encodeURIComponent(b.domain), {
+            note: p1.value,
+          })
+        ).then((p2) => {
+          if (p2) b.note = p1.value;
+        })
+      );
+      return h(
+        'div',
+        {
+          class: 'acc-details',
+        },
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '6px',
+            },
+          },
+          btn('Открыть сайт', {
+            cls: 'sm',
+            icon: 'external-link',
+            onClick: () => open('https://' + b.domain),
+          }),
+          btn(b.deletion?.url ? 'Страница удаления аккаунта' : 'Найти, как удалить', {
+            cls: 'sm',
+            icon: 'user-x',
+            onClick: () => w(b),
+          }),
+          b.deletion?.email
+            ? btn('Написать в поддержку', {
+                cls: 'sm',
+                icon: 'send',
+                onClick: () =>
+                  open(
+                    'mailto:' + b.deletion.email + '?subject=' + encodeURIComponent('Удаление аккаунта')
+                  ),
+              })
+            : null,
+          p0.map((p2) =>
+            btn(p0.length > 1 ? 'Письма в ' + p2.addr : 'Найти письма', {
+              cls: 'sm',
+              icon: 'mail-search',
+              onClick: () => open(p2.p.search(b.domain)),
+            })
+          ),
+          mail?.unsubscribe
+            ? btn('Отписаться от рассылки', {
+                cls: 'sm',
+                icon: 'mail-x',
+                onClick: () => open(mail.unsubscribe),
+              })
+            : null
+        ),
+        b.deletion?.notes
+          ? h(
+              'div',
+              {
+                class: 'banner mt-s',
+              },
+              icon('info'),
+              h('div', h('b', 'Как удалить: '), b.deletion.notes)
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'acc-grid mt-s',
+          },
+          b.logins.length
+            ? h(
+                'div',
+                h(
+                  'div',
+                  {
+                    class: 'acc-sub',
+                  },
+                  'Сохранённые входы'
+                ),
+                b.logins.map((p2) =>
+                  h(
+                    'div',
+                    {
+                      class: 'small acc-login',
+                    },
+                    icon('key-round', 13),
+                    h('b', p2.user || (p2.never ? 'пароль не сохраняли' : 'логин зашифрован')),
+                    h(
+                      'span',
+                      {
+                        class: 'muted ellipsis',
+                      },
+                      ' · ' +
+                        p2.browser +
+                        (p2.profile ? ' · ' + p2.profile : '') +
+                        ' · ' +
+                        p2.origin.replace(/^https?:\/\//, '').replace(/\/$/, '')
+                    ),
+                    p2.created
+                      ? h(
+                          'span',
+                          {
+                            class: 'tiny muted nowrap',
+                          },
+                          ' · сохранён ' + date(p2.created)
+                        )
+                      : null
+                  )
+                )
+              )
+            : null,
+          mail
+            ? h(
+                'div',
+                h(
+                  'div',
+                  {
+                    class: 'acc-sub',
+                  },
+                  'Почта'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'kv small',
+                  },
+                  h('div', 'Писем'),
+                  h(
+                    'div',
+                    num(mail.total) +
+                      ' (регистрация ' +
+                      mail.reg +
+                      ', безопасность ' +
+                      mail.security +
+                      ', покупки ' +
+                      mail.orders +
+                      ', рассылки ' +
+                      mail.news +
+                      ')'
+                  ),
+                  h('div', 'Период'),
+                  h('div', date(mail.first) + ' — ' + date(mail.last)),
+                  h('div', 'Ящики'),
+                  h('div', mail.mailboxes.join(', ')),
+                  h('div', 'Отправители'),
+                  h(
+                    'div',
+                    {
+                      class: 'mono tiny',
+                    },
+                    mail.senders.join(', ')
+                  ),
+                  ...(mail.to.length
+                    ? [
+                        h('div', 'Другие адреса'),
+                        h(
+                          'div',
+                          {
+                            class: 'mono tiny',
+                            title:
+                              'Адреса получателя, отличные от ящика: алиасы, user+site@…, старые адреса',
+                          },
+                          mail.to.join(', ')
+                        ),
+                      ]
+                    : [])
+                )
+              )
+            : null,
+          b.visits
+            ? h(
+                'div',
+                h(
+                  'div',
+                  {
+                    class: 'acc-sub',
+                  },
+                  'История браузера'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'kv small',
+                  },
+                  h('div', 'Посещений'),
+                  h('div', num(b.visits.count)),
+                  h('div', 'Последнее'),
+                  h('div', b.visits.last ? date(b.visits.last) : '—'),
+                  ...(b.visits.oauth.length
+                    ? [h('div', 'Вход через'), h('div', b.visits.oauth.join(', '))]
+                    : []),
+                  ...(b.visits.loginPages
+                    ? [
+                        h('div', 'Страницы входа'),
+                        h('div', 'открывали ' + num(b.visits.loginPages) + ' раз'),
+                      ]
+                    : []),
+                  h('div', 'Браузеры'),
+                  h('div', b.visits.browsers.join(', '))
+                )
+              )
+            : null
+        ),
+        mail?.key?.length
+          ? h(
+              'div',
+              {
+                class: 'mt-s',
+              },
+              h(
+                'div',
+                {
+                  class: 'acc-sub',
+                },
+                'Регистрация и безопасность'
+              ),
+              mail.key.map(O)
+            )
+          : null,
+        mail?.recent?.length
+          ? h(
+              'div',
+              {
+                class: 'mt-s',
+              },
+              h(
+                'div',
+                {
+                  class: 'acc-sub',
+                },
+                'Последние письма'
+              ),
+              mail.recent.map(O)
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'mt-s',
+          },
+          p1
+        )
+      );
+    }
+    async function k() {
+      const b = await window.omni.invoke('dialog:save', {
+        title: 'Экспорт аккаунтов',
+        defaultPath: 'аккаунты.csv',
+        filters: [
+          {
+            name: 'CSV',
+            extensions: ['csv'],
+          },
+        ],
+      });
+      if (!b) return;
+      const T = (p1) => '"' + String(p1 ?? '').replace(/"/g, '""') + '"',
+        O = (p1) => (STATUS[p1] ? STATUS[p1][0] : 'не разобран'),
+        p0 = [
+          [
+            'Сервис',
+            'Домен',
+            'Уверенность',
+            'Статус',
+            'Логины',
+            'Вход через',
+            'Писем',
+            'Регистрация',
+            'Первое появление',
+            'Последняя активность',
+            'Удаление',
+            'Заметка',
+          ]
+            .map(T)
+            .join(';'),
+        ];
+      for (const p1 of v()) {
+        p0.push(
+          [
+            p1.name,
+            p1.domain,
+            CONF[p1.confidence]?.[0],
+            O(p1.status),
+            [...new Set(p1.logins.map((p2) => p2.user).filter(Boolean))].join(', '),
+            (p1.visits?.oauth || []).join(', '),
+            p1.mail?.total || 0,
+            p1.mail?.firstReg ? date(p1.mail.firstReg) : '',
+            p1.first ? date(p1.first) : '',
+            p1.last ? date(p1.last) : '',
+            p1.deletion?.url || '',
+            p1.note,
+          ]
+            .map(T)
+            .join(';')
+        );
+      }
+      await guard(
+        () =>
+          api.post('/fs/write', {
+            path: b,
+            text: p0.join('\r\n'),
+            encoding: 'utf-8-bom',
+          }),
+        'Экспортировано'
+      );
+    }
+    async function B() {
+      if (
+        !(await confirmDialog(
+          'Стереть все найденные аккаунты, отметки, заметки, подключённые ящики и их сохранённые пароли? Почта и браузеры не затрагиваются.',
+          {
+            danger: true,
+            ok: 'Стереть',
+          }
+        ))
+      )
+        return;
+      await guard(() => api.del('/accounts'), 'Данные стёрты');
+      W.clear();
+      X();
+    }
+    let e = null;
+    api.on('accounts.progress', (b) => {
+      const running = l.scan?.running;
+      l.scan = b;
+      i(b);
+      if (running && !b.running) X();
+    });
+    api.on('accounts.changed', () => {
+      clearTimeout(e);
+      e = setTimeout(X, 400);
+    });
+    await X();
+  },
+};

@@ -1,1 +1,1130 @@
-const V=E;(function(o,l){const v=E,D=o();while(!![]){try{const W=-parseInt(v(0xad))/0x1*(parseInt(v(0x92))/0x2)+parseInt(v(0xa3))/0x3*(-parseInt(v(0x15a))/0x4)+-parseInt(v(0x112))/0x5*(parseInt(v(0x11d))/0x6)+parseInt(v(0xee))/0x7+-parseInt(v(0xf1))/0x8+parseInt(v(0x12a))/0x9+parseInt(v(0xce))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xcfff2));import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,tabs,guard,toast,toggle,seg,select,input,empty,modal,time,date}from'../ui.js';export const PLATFORMS=[['epic','Epic\x20Games'],[V(0x160),V(0xd0)],['gog',V(0x16a)],[V(0x156),V(0xf7)],[V(0x13b),V(0xf5)],['ea','EA'],[V(0x141),V(0x124)],['itch',V(0x177)],['drm-free',V(0xcc)],['xbox',V(0x171)],['ps',V(0x184)],[V(0xe3),'Switch'],[V(0x144),'Android'],[V(0x169),'iOS'],['vr','VR'],['pc','ПК'],['other',V(0x199)]];const PNAME=Object[V(0x106)](PLATFORMS),TYPES=[[V(0x196),'Игры'],[V(0x172),'DLC\x20и\x20предметы'],['beta',V(0xfd)],[V(0xd3),'Другое']],TNAME={'game':V(0x94),'dlc':V(0x110),'beta':V(0x174),'other':V(0x199)},category=o=>o[V(0xd7)]===V(0x129)?V(0xa4):o['kind']===V(0x13a)||o['type']===V(0x172)?V(0x172):o['type']==='game'?V(0x196):V(0xd3),LAUNCHER={'steam':V(0xd0),'com.epicgames.launcher':'Epic\x20Games','goggalaxy':V(0x16b)},saved=JSON['parse'](localStorage[V(0x9e)](V(0x19b))||'{}'),f={'tab':'now','q':'','platforms':[],'type':V(0x196),'genres':[],'hideClaimed':!![],'showHidden':![],'where':'store',...saved};function p(){const pp=['B3rOzxi','z3jVDW','0j7qSsdqSnc90l7qVDgb0ldrHsbfCgLJinc30ldrGncW0l3qTDc1','C2HVD0HPzgrLBG','A2LUza','Bxv0zwq','0lRqSnc20ltrI9c5ingh0ldrGq','y2XVy2S','CMvMCMvZAc1JDW','z3CTy2XHAw1Lza','z3CTz3jPza','CNuTuLu','0jRqU9go0yCG0ydqSnc30ltqSngr0yiG0yhrGTc+0ydqVTc90l3qUnc5ingb0ldqUDgcia','0khqTDc50yFqSngbinc/0lVqSngc0l3qSngpincYia','l2DPDMvHD2f5CY9JBgfPBwvK','oIdqVTcX0yVrH9c90l4G0l3rG9c20l3qScdrGnc10lpqUngb0ylrGncW0yBqUngpingc0ldqVcWG0lFqSngc0lxqVcdqUTc70y7rHYdqSnc60ylqUncY0lJrGngd0lxrGTgb0y8G0liG','C3DPDgnO','0khqTDc50yFqSngbincX0lxrGDc/0lVqSngc0l3qVG','BM90zNjLzq','zgvHzgXPBMu','0jFqSncX0ydqSnc90l3rI9c1','C21HBgWGBxv0zwqGCM93','C29YDa','0jRqSnc6inc/0l7qU9gd0yFqUngc0yW','zxH0zxjUywWTBgLUAW','iokaLcdqVDc1inc80ldqS9cW0lFqUnc9','0jRqVTcZ0ltqSa','odm0mdKZnevQqu5Oqq','0j/qVIdqTncW0l3qVDgl0lWG0lZqSncZ0ldqT9c40l3qScdqUncZ0ydqScdrGDc10lNrH9cW0yeG0l/rGnc+0ltqSngr0ylrGDgpinc30laG0ltqTDc90yZqS9c4iokaLcdqV9c+0yxqVTc20luSinga0ldqT9c00ldrH9cWinc30ldqUTc+0l3rH9c40lVqSngb0yWG0lJqU9c4ingd0lRqSnc30ldqVDcWinc90lxqSTc10ydqVDc+','0j7rGTc60ydqVTc10ylrGDgpingb0ldqUDgcia','mte1oty3mJbcB0fcCuG','0j3qTsdqTnc10yJqTDcY0lVqTq','BgvUz3rO','0kBqTDc90la','vwjPC29MDa','zw5HyMXLza','uhjPBwuGr2fTAw5N','0j3qSnc20lZqUngc0luGWQVqN9ga0l7qSTc10ydqUngc0yWG0yhqTDc50yFqSngbWRSU','mtaWjq','0ydqSnc3incYideYingh0ldrGDc+0li','mtbWEa','DxbJB21PBMC','0j/qU9c10lNrGTc10yhrGTgl','0j/qVTc60laG0l3qUngh0lxqS9c+inc90luG0l7rGTc80lxrH9c10l3qVG','yMvSBa','DxjS','Aw52B2TL','DgL0Bgu','CgXHDgzVCM1Z','CM93ihnTywXS','r2fTzxjqB3DLCI5JB20','zNjVBuvUDhjPzxm','0yhqTDcZ0l7qTnc90y8G0liG','DMvYAwzPzwq','C29Tzq','CM93','zgLYzwn0','z3CTCgXHDcbWlq','0jlrGDgr','y2HLy2STy2HLy2S','BM90Awz5r2vUCMvZ','reXd','0khrGTga0ldqVDc40yBqScdqUncZ0ydrIW','mZK1v2PLB2vt','0kpqTTc1inc30ldqSDga0ldqUW','0j/qU9cW0ylrHnc+0ydqVngl','ywXS','Aw5MB1vYBa','D3mTy2HLy2TZ','z3CTDgH1Bwi','C2HLBgW6zxH0zxjUywW','DgLUEsbTDxrLza','zw5K','AxrLBxm','mta4nZe0rhnYEwnL','C2L6zq','0kdqSnc30ltqSngh0lGGrxbPyYbhyw1LCYWGu3rLyw0SieDprYWGuhjPBwuGr2fTAw5Ninc4inc00ydrG9cZ0lJrHsdqVncW0lpqSnc30lJqVDc+0liUie9TBMLezxnRinc/0ydqVTcY0lxrGngp0lxrGIdqUngfingb0ldqVcdqUcdqV9ga0lJrGDgl0lVqSnc10yiG0ypqSTc10ltqVTc80lVqTDc90lJqTs4','rxbPyYbhyw1LCYbtDg9Yzq','DgfYz2v0','C21HBgW','0khqVDgp0ylrJcdqVTgc0lZqTDgc0lRrGW','qMf0DgXLlM5LDa','0j/qVIdqVTcX0yVrH9c90l7qUsdrHTc10l3qTsaO0ltqSnc90l3rI9c1ieDHBwvYug93zxiPlIdqOncW0lFqTncW0yFqUcbfCgLJinc/0ydqUngb0yVqU9cW0y7rGTgb0y8G0llrGDc10lpqTncWlG','z2fTzxbHzc0Y','0j/rGnc+0llqTDga0y/rJIdrGncW0lFqTncW0yFqUokaPG','z3CTy2fYza','CgXHExrLC3q','mtm4mdm4ntHivLDts3O','0jhqTDgb0l/qU9cW0ylqVDgl0luG0lJqS9ga0yS','y2HPCa','0jhqTDgb0l/qU9cW0ylqVDc+inc90laG0yhrGTga0ldqVDc40yBqTsdqUncZ0ydrIYdqSIdqVTge0lJrHTc40ldqU9gm0l3qVTc8inc80ldqS9cW0lFqUnc90lu','0l/rGnc40lVqVTc20lxqVDc40lG','mtHWEa','DhjPBq','C20Gz2HVC3q','y29S','DMfYkc0TD2fYBIK','D2HLCMu','zMLSDgvY','0khqVDgp0ylrJcdqVTgc0lZqTDgc0lRrGYdcQ9c30ldqSDga0ldqU8k7','icSG','C3bPBM5LCG','0l7rGIaKnda','Bg9VDa','DwjPC29MDa','yxbWlxDPBMrVDW','0jRqSnc6ingh0ldrGDgc0l4G0l/rGnc+0llqTDga0y/rGTgm','DgLUEsbNDY13AgvYzq','z2L2zwf3yxLZ','DgfIBgu','yMf0DgXLBMv0','C3rYAw5NAwz5','0khqU9c10ltqUngc0yWG0lFqScdrGncW0lFqTncW0yFqSnc80lG','yw5KCM9Pza','imk3inga0ldqT9c00ldrHZOG','zxjYB3i','ChjLDMvUDerLzMf1Bhq','yxbWvxjS','yMfUBMvYihDHCM4','0ydqSnc30ltqSngh0lG','Dg9eyxrLu3rYAw5N','mJyWChG','BgfZDenOzwnR','BgfZDeLUzgv4t2y','0j/qVTc00ydqVTcX0l3qTDc1','DMfYkc0TB2SP','0j7rGTc60ydrI9gc0yWG0liG','Aw5JBhvKzxm','BwfW','0ydqSnc3incYingb0yprGTc60lG','0jpqTnc1','ChjPBwu','odrWEa','0j/rGnc+0llqTDga0lRqSa','A2v5CW','mJGZmZzeENfICfm','D3mTy2HLy2S','0jFqSncX0ydqSnc90l46ia','y2fYzcbYB3CGD3jHCa','CM93ihDYyxa','C29VBG','C3rLyw0','y2fYza','BM90Awz5vxbJB21PBMC','0j/rGnc+0llqTDga0lxqVDc+ia','0l3qVTcY0l7qTq','AM9PBG','0lVrJTcX0yVqTq','0kdqSnc30ltqSngh0laG0l3qScdrGDgc0ydqSnc90lJrHTc1inc80ldqS9cW0lFqUnc90la','0l7rGIaKnq','Aw9Z','r09h','r09hieDHBgf4Eq','DgjVzhK','A2v5lxjVDw5K','0ydqSnc3incYidGG0yFqSngb0l7qSG','0lhqTDgb0l/qU9cW0ylqVDc+','imk3ia','wgjVEa','zgXJ','ywn0AxzL','0j/qU9c10lNrGTc10yhrGG','C3rVCMvvCMW','0kdqSnc30ltqSnghinc/0l7qUTcWinc90lxrGG','AxrJAc5PBW','0ydqSnc3incYidqG0yFqSngb0la','0j/qVTc60ldqT9gl0llqSngc0yW','zgLZywjSzwq','y2XHAw1Lza','C2HLBgW6Bgf1BMnOzxi','C2v0DgLUz3m','0lZqSncZ0ldqT9c40l3qTq','ywXLCNqTDhjPyw5NBgu','DhLWzq','0jdqVDc+0l3rGDc+0liG0l/qVTc60laG0l3qTDgc','zgvZy3jPChrPB24','zMXHDe1HCa','ugXHEvn0yxrPB24','y2HLy2TPBMC','C2vHCMnO','0khqSDga0l7rGDgm0ylqTsdrHnc40lVrJngc0ydrIYdqUnc70lGG0llqUTc70y7rH9c40ylqTsdcQ9cF0l7qUTcW0lFqSngc0yWG0yhqUTga0yVrGTgl0lxcUY4','z2L2zwf3yxLZlMnOyw5Nzwq','WRCG0yhrJDc60l7qVDc+0lZqU9c10l3qVIdqV9ga0lJqVnc10ydqVDc+ia','C2vHCMnOlwjVEa','l2DPDMvHD2f5CY9MBgfNCW','BM93CMfW','C3rVCMu','zxbPyW','0khqUTc+0ydqVG','ywrK','y2HLy2S','AgLKzgvU','Dg9mB2nHBgvtDhjPBMC','z2vUCMvZ','BM90Awz5','z2fTzq','l2DPDMvHD2f5CY9Nzw5Yzxm','0jFqSncX0ydqSnc90l4','0jtrGngd0lpqVTc1','CMvWBgfJzq','z2L2zwf3yxLZlxvP','BM90Awz5ugXHDgzVCM1Z','CM91BMq','l2DPDMvHD2f5CW','0khqUTga0yVrGTgmicJqVDc10lJqVDgc0lxrGnc10yhqVDc+kq','ohb4','odzJCurUtem','y2XHAw0','0jJqS9ga0la','Cg9ZDa','0j/qVTc60ldqT9cW0ylrJcdrGDc60ydrI9gc0yVqTq','Aw1Hz2u','y2HPCcbNDY1KBa','D29YDgG','y2fSzw5KyxiTy2XVy2S','nNb4','incY0yVqTncW0zhrGIdrGDcW0lNrGIa','y2XHAw1Lzef0','z2v0sxrLBq','C2XPy2u','C3LT','CgXHDgzVCM0','0jRqU9go0yFqUcdqVDcWingb0ldqUDgc0ldrHq','mJy3D3DwqxnZ','yMv0yq','0j7rGTc60ydrI9gc0yWG0yhrGTga0ldqVDc40yBrGW','zgL2','0k8G0lFqSncX0ydqSnc7','Aw5ZDhj1y3rPB25Z','DgHLywq','y2f0y2G','0j3qSnc20lZqUngc0luGWQVqO9c20luG0lFqSncX0ydqSnc7WRSG0l3qScdqUTcW0ydrGTc+0yFqUTc1inga0ldqT9c00ldrH9c4iokaLcdqUncZ0ydqScdqV9c+0l/qSnc00zhrGIdrGDgo0ltqScdqUcdqVDc1incX0ypqTnc10yiG0lhqVTc70yZrInc1inc90ldqV9c+0lZqUnc90ldrGTgminc+ingb0lxqSDc1lG','C3bHBG','mZe2mJr0A0DoCKq','DgfI','z3CTCgXHDcbRzxK','0yhqSnc50ylqTq','z2LMDa','DgLUEsbTDxrLzcbTDa','z2v0','0kpqSTc10ltqVTc80lVrJ9gc0yWG0l4G0l3qVTcY0yVrHsdrGncW0lFqTncW0yFqSngf','z3CTDhLWzq','BM8TCMvMzxjYzxi','0jBqSnc90ydrIZO','0klqVTc70yZqUTc+inc20ldqVDga0yS','C2v0sxrLBq','B21UAq','0kpqSTc10ltqVTc80lVqTDc90lJrJW','0j4G0lRqSnc60lJrHsdqVncW0lpqSnc30lJqVDcW0yuG0l/rGnc40yhrI9c70ldrGTgmingd0llqTDc00l7qVnc70lxqVDc40y8','Aw50zxj2ywXiB3vYCW','BM93','AgLKzunSywLTzwq','AgLKzgvUlwL0zw0','D29YDgHwywX1zq','WQVqODc60l7rGnc+incYievWAwmG0lhqTDgb0l/qU9cW0ylqVDc+oIdIGkySingbingh0lxrGTcY0lxrGncZ0ldcUW','BgfIzwW','zxLL','DhjVCgH5','inc4ia','yMfKz2uTy2HLy2S','0lhrG9c00lxrGIdqSDc10yhqV9c70ldrGTc90l4','Cgf0y2G','Bg9JywXLq29TCgfYzq','0jxrIDgrinc90luG0l/rGnc+0llqTDga0y/qU9c+0yhrJcdIGjqG0l3qSnc20lZqUngc0luGWQVqN9ga0l7qSTc10ydqUngc0yWG0yhqTDc50yFqSngbWRS','rfjnlwzYzwu','0lhqTDc3ingb0ydqVTc60la','mJK5nZKYotbLBefSv1O','y2fYzcbJB2W','u3rLyw0','C21HBgWGBxv0zwq','0l7rGIaKmta'];p=function(){return pp;};return p();}saved['v']!==0x2&&saved['v']!==0x3&&(f[V(0x180)]=V(0x196),f['v']=0x2);saved['v']!==0x3&&(f[V(0x134)]=V(0x18d),f['v']=0x3);function E(o,l){const D=p();return E=function(W,J){W=W-0x91;let z=D[W];if(E['LsHpqK']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['pgvWBq']=P,o=arguments,E['LsHpqK']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['pgvWBq'](z),o[S]=z):z=j,z;},E(o,l);}const persist=()=>localStorage[V(0xb9)]('giveaways-ui',JSON[V(0x142)](f)),cfg=()=>settings[V(0xb3)]()[V(0x13f)]||{};export default{async 'mount'(o){const a=V;let l={'items':[],'lastCheck':0x0},D=[];const W=new Set(),J=h('div',{'class':a(0xe8)}),z=h(a(0xa6),{'class':a(0x132),'style':{'gap':a(0x91)}}),P=h(a(0xa6)),n=btn('Проверить\x20сейчас',{'icon':a(0xdb),'cls':'sm','onClick':g}),S=tabs([[a(0xbe),a(0xe4),a(0xb1)],[a(0x15f),a(0x18f),a(0x9a)],['claimed',a(0xe7),'check-check'],[a(0x17d),a(0xbb),a(0xff)]],f[a(0xae)],u=>{f['tab']=u,persist(),I();});clear(o,pageHead(a(0xb1),a(0x12b),a(0x11f),[n]),S,J,z,P,h(a(0xa6),{'class':a(0xb2),'style':{'marginTop':a(0x12f)}},'Данные:\x20',h('a',{'href':'#','onClick':u=>{const d=a;u[d(0x147)](),window[d(0xba)][d(0x101)](d(0x119),'https://store.epicgames.com/ru/free-games');}},a(0x120)),a(0xc6),h('a',{'href':'#','onClick':u=>{const C=a;u[C(0x147)](),window[C(0xba)][C(0x101)](C(0x119),'https://www.gamerpower.com');}},a(0x105)),'.\x20Ссылки\x20GamerPower\x20проверяются:\x20видно,\x20где\x20забирать\x20на\x20самом\x20деле,\x20а\x20раздачи,\x20которые\x20в\x20Steam\x20сейчас\x20платные,\x20скрыты.\x20Жанры\x20определяются\x20по\x20описанию\x20раздачи.'));async function j(){const L=a;l=await api['get'](L(0x19e))[L(0xaa)](u=>({'items':[],'error':u['message']})),I();}async function g(){const w=a;n[w(0x17a)]=!![];const u=await guard(()=>api['post']('/giveaways/refresh'));n[w(0x17a)]=![],u&&(l=u,I());}function m(){const R=a;clear(J,l[R(0x185)]?h(R(0xac),{'class':R(0x138)}):icon(R(0xda),0xe),l[R(0x185)]?R(0x127):l[R(0x14d)]?R(0x163)+(new Date(l[R(0x14d)])[R(0x14b)]()===new Date()['toDateString']()?R(0x107)+time(l[R(0x14d)]):date(l[R(0x14d)])+'\x20'+time(l['lastCheck']))+R(0x145)+l[R(0x11c)][R(0x135)](u=>!u[R(0xfc)])[R(0xf3)]:R(0xcb),l[R(0x146)]?h('span',{'style':{'color':R(0x133)}},'\x20·\x20'+l[R(0x146)]):null);}function x(u){const N=a,y=f['q'][N(0x130)]()['toLowerCase']();return u[N(0x135)](H=>(f['showHidden']||!H[N(0x192)]&&H['kind']!==N(0xe5))&&(!f[N(0xbf)]||!H[N(0x17b)])&&(!f[N(0x103)][N(0xf3)]||H['platforms'][N(0x109)](c=>f[N(0x103)][N(0x152)](c)))&&(f[N(0x180)]===N(0x115)||category(H)===f['type'])&&(f[N(0x134)]===N(0x115)||(f[N(0x134)]===N(0x159)?H[N(0x10b)]===![]:H[N(0x10b)]!==![]))&&(!f[N(0x194)][N(0xf3)]||H[N(0x194)][N(0x109)](c=>f[N(0x194)][N(0x152)](c)))&&(!y||(H[N(0x102)]+'\x20'+(H['description']||''))['toLowerCase']()[N(0x152)](y)));}function X(u){const k=a;if(f[k(0xae)]===k(0x17b)||f[k(0xae)]===k(0x17d))return clear(z);const q={};for(const Q of u)for(const r of new Set(Q[k(0x103)]))q[r]=(q[r]||0x0)+0x1;const y=new Set(u[k(0x183)](K=>K['genres'])),H=(K,Z,Y,G)=>h('span',{'class':[k(0x12c),K&&k(0x173)],'onClick':Y},Z,G!=null?h(k(0xac),{'class':k(0x11a)},G):null),c=(K,Z)=>K['includes'](Z)?K[k(0x135)](Y=>Y!==Z):[...K,Z];clear(z,h(k(0xa6),{'class':k(0x15e)},h(k(0xa6),{'class':k(0x18a),'style':{'width':k(0x14c)}},icon(k(0x186)),input({'value':f['q'],'placeholder':'Поиск\x20по\x20раздачам','onInput':K=>{f['q']=K,persist(),U();}})),seg([[k(0x115),k(0x10d)],...TYPES[k(0x9f)](0x0,0x3)],f['type'],K=>{const B=k;f[B(0x180)]=K,persist(),I();}),seg([[k(0x18d),'В\x20магазине'],[k(0x159),k(0xa2)],[k(0x115),'Везде']],f['where'],K=>{const e=k;f[e(0x134)]=K,persist(),I();}),h(k(0xc3),{'class':k(0x15b)},toggle(f[k(0xbf)],K=>{const b=k;f[b(0xbf)]=K,persist(),U();}),'Скрыть\x20забранные'),h(k(0xc3),{'class':'ws-check'},toggle(f[k(0xd6)],K=>{f['showHidden']=K,persist(),U();}),k(0x96))),h(k(0xa6),{'class':k(0x15e),'style':{'gap':'6px'}},H(!f['platforms']['length'],'Все\x20платформы',()=>{f['platforms']=[],persist(),I();}),PLATFORMS[k(0x135)](([K])=>q[K]||f[k(0x103)]['includes'](K))[k(0x153)](([K,Z])=>H(f[k(0x103)][k(0x152)](K),Z,()=>{const T=k;f[T(0x103)]=c(f['platforms'],K),persist(),I();},q[K]||0x0))),y[k(0x11e)]?h(k(0xa6),{'class':'row\x20wrap','style':{'gap':k(0x9b)}},h(k(0xac),{'class':k(0x11a)},k(0xb7)),[...y][k(0xe9)]((K,Z)=>K[k(0xca)](Z,'ru'))[k(0x153)](K=>H(f['genres'][k(0x152)](K),K,()=>{const O=k;f[O(0x194)]=c(f[O(0x194)],K),persist(),I();}))):null);}let F=h(a(0xa6),{'class':a(0xdd)});function U(){const p0=a,u=x(l[p0(0x11c)][p0(0x135)](q=>f[p0(0xae)]===p0(0x15f)===!!q[p0(0xfc)]));if(!u[p0(0xf3)])return clear(P,h(p0(0xa6),{'class':p0(0x161)},f['tab']===p0(0x15f)?empty(p0(0x9a),p0(0x181),'Epic\x20обычно\x20объявляет\x20следующую\x20раздачу\x20за\x20неделю\x20—\x20по\x20четвергам.'):empty(p0(0xb1),l[p0(0x11c)][p0(0xf3)]?'Ничего\x20не\x20подходит\x20под\x20фильтры':p0(0x176),l[p0(0x11c)][p0(0xf3)]?p0(0x187):p0(0xf8))));F=h('div',{'class':p0(0xdd)},u['map'](i)),clear(P,F);}function i(u){const p2=a,q=()=>{const p1=E;window[p1(0xba)][p1(0x101)](p1(0x119),u['url']),W[p1(0x190)](u['id']),U();},y=u[p2(0x148)]?u[p2(0x148)][p2(0x9f)](0x0,u[p2(0x148)]['indexOf'](':')):null,H=()=>window[p2(0xba)][p2(0x101)](p2(0x17c),u['appUrl'],u[p2(0x175)]||u[p2(0x100)]),c=u[p2(0xd7)]===p2(0xe5)?h(p2(0xa6),{'class':'tiny\x20gw-where\x20bad','title':p2(0xef)},icon(p2(0x17f),0xc),p2(0xe0)+(u['claim']||p2(0x17e))):u['direct']===![]?h(p2(0xa6),{'class':p2(0x13e),'title':p2(0xdf)+u['claim']+p2(0xe2)+(PNAME[u[p2(0xa1)]]||p2(0x17e))},icon('key-round',0xc),'Ключ\x20на\x20сайте\x20'+(u[p2(0x93)]||p2(0x14a))):u[p2(0x93)]?h('div',{'class':'tiny\x20gw-where\x20ok','title':u['verified']?p2(0x12d):p2(0x167)},icon(u[p2(0x108)]?p2(0xc7):'store',0xc),'В\x20'+u[p2(0x93)]):null,Q=r=>guard(async()=>{const p3=p2;l=await api[p3(0x95)](p3(0x18b),{'id':u['id'],...r}),I();});return h(p2(0xa6),{'class':[p2(0x128),u[p2(0x17b)]&&p2(0x17b),u[p2(0x192)]&&p2(0xc0)]},h(p2(0xa6),{'class':'gw-img','onClick':q,'title':'Открыть\x20страницу\x20раздачи'},u['image']?h('img',{'src':u[p2(0x97)],'alt':'','loading':'lazy','referrerPolicy':p2(0xb6),'onError':r=>r[p2(0x121)]['remove']()}):icon(p2(0x126),0x22),h(p2(0xa6),{'class':'gw-badges'},u[p2(0x10b)]===![]?h('span',{'class':p2(0xaf),'title':'Не\x20раздача\x20магазина:\x20ключ\x20для\x20'+(PNAME[u[p2(0xa1)]]||u[p2(0xa1)])+p2(0x9c)+(u[p2(0x93)]||'')},icon(p2(0x16d),0xb),'\x20Ключ\x20для\x20'+(PNAME[u[p2(0xa1)]]||u[p2(0xa1)])):h(p2(0xac),{'class':p2(0x10c)+u[p2(0xa1)]},PNAME[u[p2(0xa1)]]||u['platform']),u['type']!==p2(0x196)?h(p2(0xac),{'class':p2(0xb5)},TNAME[u[p2(0x180)]]):null,u['new']?h(p2(0xac),{'class':'gw-new'},p2(0x164)):null),u[p2(0x17b)]?h(p2(0xa6),{'class':p2(0xdc)},icon('check',0x10),p2(0x198)):null),h('div',{'class':'gw-body'},h(p2(0xa6),{'class':'gw-title','title':u[p2(0x102)]},u['title']),c,h(p2(0xa6),{'class':p2(0x104),'style':{'gap':'8px'}},u[p2(0x99)]?h('s',{'class':p2(0xd8)},u[p2(0x99)]):null,h('b',{'style':{'color':p2(0x150)}},u[p2(0xfc)]?p2(0xc8):p2(0x16f)),u[p2(0xe6)]?h(p2(0xac),{'class':p2(0x98),'title':u[p2(0x11b)]?new Date(u[p2(0x11b)])[p2(0x193)](p2(0xde)):''},icon(p2(0xda),0xc),u[p2(0xe6)]):h('span',{'class':p2(0x11a)},p2(0xcd))),u[p2(0x103)][p2(0xf3)]>0x1?h(p2(0xa6),{'class':'tiny\x20muted'},u['platforms'][p2(0x135)](r=>r!==u[p2(0xa1)])[p2(0x153)](r=>PNAME[r]||r)[p2(0x165)](p2(0x170))):null,u['genres'][p2(0xf3)]?h(p2(0xa6),{'class':p2(0x11a)},u[p2(0x194)][p2(0x165)](p2(0x170))):null,h(p2(0xa6),{'class':p2(0xd4)}),h(p2(0xa6),{'class':'row','style':{'gap':'4px'}},u[p2(0xfc)]?btn(p2(0x111),{'icon':'external-link','cls':'sm','onClick':q}):W['has'](u['id'])&&!u[p2(0x17b)]?btn(p2(0xa7),{'icon':p2(0x191),'cls':'sm\x20primary','onClick':()=>Q({'claimed':!![]})}):btn(u[p2(0x10b)]===![]?'Ключ\x20на\x20'+(u['claim']||p2(0xb0)):'Забрать',{'icon':u[p2(0x10b)]===![]?p2(0x16d):p2(0xb1),'cls':['sm',!u[p2(0x17b)]&&'primary'][p2(0x135)](Boolean)[p2(0x165)]('\x20'),'title':u[p2(0x10b)]===![]?p2(0xf0)+(u[p2(0x93)]||p2(0x14a))+p2(0xec):'Откроется\x20страница\x20раздачи\x20в\x20магазине','onClick':q}),u['appUrl']?iconBtn(p2(0x13c),p2(0x151)+(LAUNCHER[y]||p2(0x12e)),H,p2(0x131)):null,h('div',{'class':p2(0xd4)}),u[p2(0xa8)]||u[p2(0x182)]?iconBtn('info','Как\x20получить',()=>modal({'title':u[p2(0x102)],'icon':p2(0xb1),'wide':!![],'body':h(p2(0xa6),{'class':p2(0x132)},u[p2(0x97)]?h('img',{'src':u[p2(0x97)],'style':{'width':p2(0xf9),'borderRadius':p2(0xfb)},'referrerPolicy':'no-referrer'}):null,u[p2(0x182)]?h(p2(0xa6),{'class':p2(0x122)},u[p2(0x182)]):null,u[p2(0xa8)]?h('div',h('b',p2(0xea)),h(p2(0xa6),{'class':'small','style':{'whiteSpace':'pre-wrap'}},u[p2(0xa8)])):null,u['direct']===![]?h(p2(0xa6),{'class':p2(0x149)},icon(p2(0x16d)),'Ключ\x20раздаёт\x20сторонний\x20сайт\x20'+(u[p2(0x93)]||'')+',\x20а\x20не\x20магазин:\x20там\x20понадобится\x20регистрация.\x20Полученный\x20ключ\x20активируется\x20в\x20'+(PNAME[u[p2(0xa1)]]||'магазине')+'.'):null,h(p2(0xa6),{'class':p2(0x10a)},btn(u[p2(0xfc)]?p2(0x111):'Забрать',{'icon':p2(0xb1),'cls':'primary','onClick':q}),u['appUrl']?btn(p2(0x151)+(LAUNCHER[y]||p2(0x12e)),{'icon':p2(0x13c),'onClick':H}):null,u[p2(0x116)]&&u['infoUrl']!==u['url']?btn(p2(0x14f),{'icon':p2(0xeb),'onClick':()=>window[p2(0xba)][p2(0x101)]('shell:external',u['infoUrl'])}):null))}),p2(0x131)):null,u[p2(0xfc)]?null:iconBtn(u[p2(0x17b)]?'undo-2':'check-check',u[p2(0x17b)]?p2(0x136):p2(0x113),()=>Q({'claimed':!u[p2(0x17b)]}),p2(0x131)),iconBtn(u[p2(0x192)]?p2(0xc4):'eye-off',u[p2(0x192)]?p2(0x179):p2(0x19f),()=>Q({'hidden':!u[p2(0x192)]}),'sm\x20ghost'))));}async function s(){const p4=a,u=await api['get'](p4(0xe1))[p4(0xaa)](()=>[]),q=u['reduce']((r,K)=>r+(K[p4(0xa1)]!==p4(0x18e)&&K['worthValue']?K[p4(0xc1)]:0x0),0x0),y=r=>{const p5=p4,K=String(r),Z=K[p5(0x19a)](/[\d\s., ]/g,'')[p5(0x130)]();let Y=K[p5(0x19a)](/[^\d.,]/g,'');const G=Math['max'](Y[p5(0x14e)](','),Y[p5(0x14e)]('.'));return Y=G>=0x0&&Y['length']-G-0x1===0x2?Y[p5(0x9f)](0x0,G)['replace'](/[.,]/g,'')+'.'+Y[p5(0x9f)](G+0x1):Y['replace'](/[.,]/g,''),{'sym':Z,'n':parseFloat(Y)||0x0};},H=u[p4(0x135)](r=>r[p4(0xa1)]===p4(0x18e)&&r[p4(0x99)])['map'](r=>y(r[p4(0x99)])),c=H['reduce']((r,K)=>r+K['n'],0x0),Q=H[0x0]?.[p4(0xa0)]||'₽';clear(P,u['length']?h(p4(0xa6),{'class':p4(0x132)},h(p4(0xa6),{'class':p4(0x15d)},icon(p4(0xc5),0x16),h('b',p4(0x15c)+u[p4(0xf3)]),q||c?h(p4(0xac),{'class':'muted'},p4(0x189)+[c?Math[p4(0x19d)](c)[p4(0x193)]('ru-RU')+'\x20'+Q:null,q?'$'+q['toFixed'](0x2):null]['filter'](Boolean)['join'](p4(0x137))):null),h(p4(0xa6),{'class':p4(0x161),'style':{'padding':0x0}},h(p4(0x140),{'class':'table'},h(p4(0xa9),h('tr',h('th',''),h('th','Игра'),h('th',p4(0x155)),h('th',p4(0xf4)),h('th',p4(0xed)),h('th',''))),h(p4(0x16c),u[p4(0x153)](r=>h('tr',h('td',{'style':{'width':p4(0x157)}},r['image']?h('img',{'src':r[p4(0x97)],'class':p4(0x118),'referrerPolicy':p4(0xb6),'onError':K=>K[p4(0x121)]['remove']()}):null),h('td',h('b',r[p4(0x102)]||r['id'])),h('td',PNAME[r[p4(0xa1)]]||r[p4(0xa1)]||''),h('td',{'class':'muted'},r[p4(0x99)]||'—'),h('td',{'class':'small\x20muted'},r[p4(0x9d)]?date(r[p4(0x9d)]):''),h('td',{'style':{'textAlign':'right','whiteSpace':p4(0x18c)}},r[p4(0x100)]?iconBtn('external-link',p4(0xa5),()=>window['omni']['invoke'](p4(0x119),r[p4(0x100)]),p4(0x131)):null,iconBtn('undo-2',p4(0x123),()=>guard(async()=>{const p6=p4;await api[p6(0x95)](p6(0x18b),{'id':r['id'],'claimed':![]}),s();}),'sm\x20ghost')))))))):h(p4(0xa6),{'class':'card'},empty(p4(0x10e),p4(0xfe),p4(0xab))));}function M(){const p8=a,u=cfg(),q=Q=>guard(async()=>{const p7=E;await settings[p7(0xc9)]({'giveaways':Q}),M();}),y=(Q,r,K)=>h(p8(0xa6),{'class':'set-row'},h(p8(0xa6),{'class':p8(0xd4)},h(p8(0xa6),Q),K?h(p8(0xa6),{'class':'tiny\x20muted'},K):null),r),H=(Q,r,K)=>h(p8(0xa6),{'class':p8(0x117)},Q['map'](([Z,Y])=>h(p8(0xc3),{'class':p8(0x15b)},toggle((r||[])['includes'](Z),G=>q({[K]:G?[...new Set([...r||[],Z])]:(r||[])[p8(0x135)](A=>A!==Z)})),Y)));clear(P,h('div',{'class':'grid\x20c2'},h('div',{'class':'card\x20col'},h('h3',p8(0x158)),y(p8(0x143),toggle(u[p8(0xf6)]!==![],Q=>q({'enabled':Q}))),y(p8(0x13d),select([[0x1,p8(0xd9)],[0x2,'раз\x20в\x202\x20часа'],[0x4,p8(0x178)],[0x8,p8(0x16e)],[0xc,p8(0xfa)],[0x18,p8(0x154)]],u[p8(0xbd)]??0x4,Q=>q({'intervalHours':+Q}))),y(p8(0xb4),toggle(u[p8(0x195)]!==![],Q=>q({'notify':Q})),'С\x20обложкой\x20и\x20кнопкой\x20«Забрать».\x20Когда\x20окно\x20OmniDesk\x20открыто\x20—\x20внутри\x20окна.'),y(p8(0xd5),toggle(!!u[p8(0x162)],Q=>q({'notifyUpcoming':Q})),p8(0xc2)),y(p8(0xf2),select([[0x0,p8(0x166)],[0x5,p8(0x168)],[0xa,p8(0xd2)],[0x14,'от\x20$20'],[0x28,p8(0x139)]],u['minWorth']??0x0,Q=>q({'minWorth':+Q})),p8(0x125))),h(p8(0xa6),{'class':'col'},h('div',{'class':p8(0xcf)},h('h3',p8(0x114)),h('div',{'class':'small\x20muted'},p8(0xbc)),H(PLATFORMS,u[p8(0x19c)],p8(0x19c))),h(p8(0xa6),{'class':p8(0xcf)},h('h3','Что\x20присылать'),H(TYPES,u['notifyTypes'],'notifyTypes')),h('div',{'class':p8(0xcf)},h('h3',p8(0xb8)),h(p8(0xa6),{'class':p8(0xd1)},'Ничего\x20не\x20выбрано\x20—\x20любые.\x20Жанр\x20определяется\x20по\x20описанию\x20раздачи,\x20поэтому\x20иногда\x20ошибается.'),H(D['map'](Q=>[Q,Q]),u[p8(0x10f)],p8(0x10f))))));}function I(){const p9=a;m();if(f[p9(0xae)]===p9(0x17d))return clear(z),M();if(f[p9(0xae)]===p9(0x17b))return clear(z),s();X(l['items']['filter'](u=>f[p9(0xae)]===p9(0x15f)===!!u['upcoming'])),U();}api['on'](a(0x188),()=>j()),D=await api[a(0xb3)](a(0x197))[a(0xaa)](()=>[]),await j();if(!l['lastCheck']&&!l[a(0x185)])g();}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  tabs,
+  guard,
+  toast,
+  toggle,
+  seg,
+  select,
+  input,
+  empty,
+  modal,
+  time,
+  date,
+} from '../ui.js';
+export const PLATFORMS = [
+  ['epic', 'Epic Games'],
+  ['steam', 'Steam'],
+  ['gog', 'GOG'],
+  ['prime', 'Prime Gaming'],
+  ['ubisoft', 'Ubisoft'],
+  ['ea', 'EA'],
+  ['battlenet', 'Battle.net'],
+  ['itch', 'itch.io'],
+  ['drm-free', 'DRM-free'],
+  ['xbox', 'Xbox'],
+  ['ps', 'PlayStation'],
+  ['switch', 'Switch'],
+  ['android', 'Android'],
+  ['ios', 'iOS'],
+  ['vr', 'VR'],
+  ['pc', 'ПК'],
+  ['other', 'Другое'],
+];
+const PNAME = Object.fromEntries(PLATFORMS),
+  TYPES = [
+    ['game', 'Игры'],
+    ['dlc', 'DLC и предметы'],
+    ['beta', 'Плейтесты'],
+    ['other', 'Другое'],
+  ],
+  TNAME = {
+    game: 'Игра',
+    dlc: 'DLC',
+    beta: 'Плейтест',
+    other: 'Другое',
+  },
+  category = (o) =>
+    o.kind === 'playtest'
+      ? 'beta'
+      : o.kind === 'loot' || o.type === 'dlc'
+        ? 'dlc'
+        : o.type === 'game'
+          ? 'game'
+          : 'other',
+  LAUNCHER = {
+    steam: 'Steam',
+    'com.epicgames.launcher': 'Epic Games',
+    goggalaxy: 'GOG Galaxy',
+  },
+  saved = JSON.parse(localStorage.getItem('giveaways-ui') || '{}'),
+  f = {
+    tab: 'now',
+    q: '',
+    platforms: [],
+    type: 'game',
+    genres: [],
+    hideClaimed: true,
+    showHidden: false,
+    where: 'store',
+    ...saved,
+  };
+saved.v !== 2 && saved.v !== 3 && ((f.type = 'game'), (f.v = 2));
+saved.v !== 3 && ((f.where = 'store'), (f.v = 3));
+const persist = () => localStorage.setItem('giveaways-ui', JSON.stringify(f)),
+  cfg = () => settings.get().giveaways || {};
+export default {
+  async mount(root) {
+    let l = {
+        items: [],
+        lastCheck: 0,
+      },
+      D = [];
+    const W = new Set(),
+      J = h('div', {
+        class: 'small muted row',
+      }),
+      z = h('div', {
+        class: 'col',
+        style: {
+          gap: '8px',
+        },
+      }),
+      P = h('div'),
+      n = btn('Проверить сейчас', {
+        icon: 'refresh-cw',
+        cls: 'sm',
+        onClick: g,
+      }),
+      S = tabs(
+        [
+          ['now', 'Сейчас бесплатно', 'gift'],
+          ['soon', 'Скоро', 'calendar-clock'],
+          ['claimed', 'Забранные', 'check-check'],
+          ['settings', 'Уведомления', 'bell'],
+        ],
+        f.tab,
+        (u) => {
+          f.tab = u;
+          persist();
+          I();
+        }
+      );
+    clear(
+      root,
+      pageHead(
+        'gift',
+        'Бесплатные игры',
+        'Раздачи Epic Games, Steam, GOG, Prime Gaming и других магазинов. OmniDesk проверяет их сам и присылает уведомление.',
+        [n]
+      ),
+      S,
+      J,
+      z,
+      P,
+      h(
+        'div',
+        {
+          class: 'tiny muted mt',
+          style: {
+            marginTop: '18px',
+          },
+        },
+        'Данные: ',
+        h(
+          'a',
+          {
+            href: '#',
+            onClick: (event) => {
+              event.preventDefault();
+              window.omni.invoke('shell:external', 'https://store.epicgames.com/ru/free-games');
+            },
+          },
+          'Epic Games Store'
+        ),
+        ' и ',
+        h(
+          'a',
+          {
+            href: '#',
+            onClick: (event) => {
+              event.preventDefault();
+              window.omni.invoke('shell:external', 'https://www.gamerpower.com');
+            },
+          },
+          'GamerPower.com'
+        ),
+        '. Ссылки GamerPower проверяются: видно, где забирать на самом деле, а раздачи, которые в Steam сейчас платные, скрыты. Жанры определяются по описанию раздачи.'
+      )
+    );
+    async function j() {
+      l = await api.get('/giveaways').catch((error) => ({
+        items: [],
+        error: error.message,
+      }));
+      I();
+    }
+    async function g() {
+      n.disabled = true;
+      const u = await guard(() => api.post('/giveaways/refresh'));
+      n.disabled = false;
+      u && ((l = u), I());
+    }
+    function m() {
+      clear(
+        J,
+        l.checking
+          ? h('span', {
+              class: 'spinner',
+            })
+          : icon('clock', 14),
+        l.checking
+          ? 'Проверяю раздачи…'
+          : l.lastCheck
+            ? 'Проверено ' +
+              (new Date(l.lastCheck).toDateString() === new Date().toDateString()
+                ? 'сегодня в ' + time(l.lastCheck)
+                : date(l.lastCheck) + ' ' + time(l.lastCheck)) +
+              ' · раздач: ' +
+              l.items.filter((u) => !u.upcoming).length
+            : 'Ещё не проверялось — нажмите «Проверить сейчас»',
+        l.error
+          ? h(
+              'span',
+              {
+                style: {
+                  color: 'var(--warn)',
+                },
+              },
+              ' · ' + l.error
+            )
+          : null
+      );
+    }
+    function x(u) {
+      const y = f.q.trim().toLowerCase();
+      return u.filter(
+        (H) =>
+          (f.showHidden || (!H.hidden && H.kind !== 'notfree')) &&
+          (!f.hideClaimed || !H.claimed) &&
+          (!f.platforms.length || H.platforms.some((c) => f.platforms.includes(c))) &&
+          (f.type === 'all' || category(H) === f.type) &&
+          (f.where === 'all' || (f.where === 'keys' ? H.direct === false : H.direct !== false)) &&
+          (!f.genres.length || H.genres.some((c) => f.genres.includes(c))) &&
+          (!y || (H.title + ' ' + (H.description || '')).toLowerCase().includes(y))
+      );
+    }
+    function X(u) {
+      if (f.tab === 'claimed' || f.tab === 'settings') return clear(z);
+      const q = {};
+      for (const Q of u) for (const r of new Set(Q.platforms)) q[r] = (q[r] || 0) + 1;
+      const y = new Set(u.flatMap((K) => K.genres)),
+        H = (K, Z, Y, G) =>
+          h(
+            'span',
+            {
+              class: ['chip', K && 'active'],
+              onClick: Y,
+            },
+            Z,
+            G != null
+              ? h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  G
+                )
+              : null
+          ),
+        c = (K, Z) => (K.includes(Z) ? K.filter((Y) => Y !== Z) : [...K, Z]);
+      clear(
+        z,
+        h(
+          'div',
+          {
+            class: 'row wrap',
+          },
+          h(
+            'div',
+            {
+              class: 'search-box',
+              style: {
+                width: '260px',
+              },
+            },
+            icon('search'),
+            input({
+              value: f.q,
+              placeholder: 'Поиск по раздачам',
+              onInput: (K) => {
+                f.q = K;
+                persist();
+                U();
+              },
+            })
+          ),
+          seg([['all', 'Всё'], ...TYPES.slice(0, 3)], f.type, (K) => {
+            f.type = K;
+            persist();
+            I();
+          }),
+          seg(
+            [
+              ['store', 'В магазине'],
+              ['keys', 'Ключи на сайтах'],
+              ['all', 'Везде'],
+            ],
+            f.where,
+            (K) => {
+              f.where = K;
+              persist();
+              I();
+            }
+          ),
+          h(
+            'label',
+            {
+              class: 'ws-check',
+            },
+            toggle(f.hideClaimed, (K) => {
+              f.hideClaimed = K;
+              persist();
+              U();
+            }),
+            'Скрыть забранные'
+          ),
+          h(
+            'label',
+            {
+              class: 'ws-check',
+            },
+            toggle(f.showHidden, (K) => {
+              f.showHidden = K;
+              persist();
+              U();
+            }),
+            'Показать скрытые'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '6px',
+            },
+          },
+          H(!f.platforms.length, 'Все платформы', () => {
+            f.platforms = [];
+            persist();
+            I();
+          }),
+          PLATFORMS.filter(([K]) => q[K] || f.platforms.includes(K)).map(([K, Z]) =>
+            H(
+              f.platforms.includes(K),
+              Z,
+              () => {
+                f.platforms = c(f.platforms, K);
+                persist();
+                I();
+              },
+              q[K] || 0
+            )
+          )
+        ),
+        y.size
+          ? h(
+              'div',
+              {
+                class: 'row wrap',
+                style: {
+                  gap: '6px',
+                },
+              },
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                'Жанры:'
+              ),
+              [...y]
+                .sort((left, right) => left.localeCompare(right, 'ru'))
+                .map((K) =>
+                  H(f.genres.includes(K), K, () => {
+                    f.genres = c(f.genres, K);
+                    persist();
+                    I();
+                  })
+                )
+            )
+          : null
+      );
+    }
+    let gwGridElement = h('div', {
+      class: 'gw-grid',
+    });
+    function U() {
+      const u = x(l.items.filter((q) => (f.tab === 'soon') === !!q.upcoming));
+      if (!u.length)
+        return clear(
+          P,
+          h(
+            'div',
+            {
+              class: 'card',
+            },
+            f.tab === 'soon'
+              ? empty(
+                  'calendar-clock',
+                  'Анонсов пока нет',
+                  'Epic обычно объявляет следующую раздачу за неделю — по четвергам.'
+                )
+              : empty(
+                  'gift',
+                  l.items.length ? 'Ничего не подходит под фильтры' : 'Раздач пока нет',
+                  l.items.length
+                    ? 'Сбросьте фильтры или включите «Показать скрытые».'
+                    : 'Нажмите «Проверить сейчас».'
+                )
+          )
+        );
+      gwGridElement = h(
+        'div',
+        {
+          class: 'gw-grid',
+        },
+        u.map(i)
+      );
+      clear(P, gwGridElement);
+    }
+    function i(u) {
+      const q = () => {
+          window.omni.invoke('shell:external', u.url);
+          W.add(u.id);
+          U();
+        },
+        y = u.appUrl ? u.appUrl.slice(0, u.appUrl.indexOf(':')) : null,
+        H = () => window.omni.invoke('shell:launcher', u.appUrl, u.storeUrl || u.url),
+        c =
+          u.kind === 'notfree'
+            ? h(
+                'div',
+                {
+                  class: 'tiny gw-where bad',
+                  title:
+                    'По данным магазина игра сейчас продаётся за деньги — похоже, раздача закончилась или указана неверно',
+                },
+                icon('alert-triangle', 12),
+                'Сейчас платная в ' + (u.claim || 'магазине')
+              )
+            : u.direct === false
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny gw-where',
+                    title:
+                      'Ключ раздаёт сторонний сайт ' +
+                      u.claim +
+                      ': обычно нужна регистрация там, затем ключ активируется в ' +
+                      (PNAME[u.platform] || 'магазине'),
+                  },
+                  icon('key-round', 12),
+                  'Ключ на сайте ' + (u.claim || 'раздачи')
+                )
+              : u.claim
+                ? h(
+                    'div',
+                    {
+                      class: 'tiny gw-where ok',
+                      title: u.verified
+                        ? 'Бесплатно на странице игры в официальном магазине'
+                        : 'Раздача на странице магазина',
+                    },
+                    icon(u.verified ? 'badge-check' : 'store', 12),
+                    'В ' + u.claim
+                  )
+                : null,
+        Q = (r) =>
+          guard(async () => {
+            l = await api.post('/giveaways/flags', {
+              id: u.id,
+              ...r,
+            });
+            I();
+          });
+      return h(
+        'div',
+        {
+          class: ['gw-card', u.claimed && 'claimed', u.hidden && 'hidden-item'],
+        },
+        h(
+          'div',
+          {
+            class: 'gw-img',
+            onClick: q,
+            title: 'Открыть страницу раздачи',
+          },
+          u.image
+            ? h('img', {
+                src: u.image,
+                alt: '',
+                loading: 'lazy',
+                referrerPolicy: 'no-referrer',
+                onError: (r) => r.target.remove(),
+              })
+            : icon('gamepad-2', 34),
+          h(
+            'div',
+            {
+              class: 'gw-badges',
+            },
+            u.direct === false
+              ? h(
+                  'span',
+                  {
+                    class: 'gw-plat key',
+                    title:
+                      'Не раздача магазина: ключ для ' +
+                      (PNAME[u.platform] || u.platform) +
+                      ' выдаёт сайт ' +
+                      (u.claim || ''),
+                  },
+                  icon('key-round', 11),
+                  ' Ключ для ' + (PNAME[u.platform] || u.platform)
+                )
+              : h(
+                  'span',
+                  {
+                    class: 'gw-plat p-' + u.platform,
+                  },
+                  PNAME[u.platform] || u.platform
+                ),
+            u.type !== 'game'
+              ? h(
+                  'span',
+                  {
+                    class: 'gw-type',
+                  },
+                  TNAME[u.type]
+                )
+              : null,
+            u.new
+              ? h(
+                  'span',
+                  {
+                    class: 'gw-new',
+                  },
+                  'новое'
+                )
+              : null
+          ),
+          u.claimed
+            ? h(
+                'div',
+                {
+                  class: 'gw-claimed',
+                },
+                icon('check', 16),
+                'Забрано'
+              )
+            : null
+        ),
+        h(
+          'div',
+          {
+            class: 'gw-body',
+          },
+          h(
+            'div',
+            {
+              class: 'gw-title',
+              title: u.title,
+            },
+            u.title
+          ),
+          c,
+          h(
+            'div',
+            {
+              class: 'row small',
+              style: {
+                gap: '8px',
+              },
+            },
+            u.worth
+              ? h(
+                  's',
+                  {
+                    class: 'muted',
+                  },
+                  u.worth
+                )
+              : null,
+            h(
+              'b',
+              {
+                style: {
+                  color: 'var(--ok)',
+                },
+              },
+              u.upcoming ? 'будет бесплатно' : 'бесплатно'
+            ),
+            u.deadline
+              ? h(
+                  'span',
+                  {
+                    class: 'chip gw-dl',
+                    title: u.end ? new Date(u.end).toLocaleString('ru-RU') : '',
+                  },
+                  icon('clock', 12),
+                  u.deadline
+                )
+              : h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'без срока'
+                )
+          ),
+          u.platforms.length > 1
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                u.platforms
+                  .filter((r) => r !== u.platform)
+                  .map((r) => PNAME[r] || r)
+                  .join(' · ')
+              )
+            : null,
+          u.genres.length
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                u.genres.join(' · ')
+              )
+            : null,
+          h('div', {
+            class: 'grow',
+          }),
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '4px',
+              },
+            },
+            u.upcoming
+              ? btn('Страница игры', {
+                  icon: 'external-link',
+                  cls: 'sm',
+                  onClick: q,
+                })
+              : W.has(u.id) && !u.claimed
+                ? btn('Я забрал', {
+                    icon: 'check',
+                    cls: 'sm primary',
+                    onClick: () =>
+                      Q({
+                        claimed: true,
+                      }),
+                  })
+                : btn(u.direct === false ? 'Ключ на ' + (u.claim || 'сайте') : 'Забрать', {
+                    icon: u.direct === false ? 'key-round' : 'gift',
+                    cls: ['sm', !u.claimed && 'primary'].filter(Boolean).join(' '),
+                    title:
+                      u.direct === false
+                        ? 'Откроется сайт ' + (u.claim || 'раздачи') + ' — не магазин'
+                        : 'Откроется страница раздачи в магазине',
+                    onClick: q,
+                  }),
+            u.appUrl
+              ? iconBtn('app-window', 'Открыть в ' + (LAUNCHER[y] || 'приложении'), H, 'sm ghost')
+              : null,
+            h('div', {
+              class: 'grow',
+            }),
+            u.instructions || u.description
+              ? iconBtn(
+                  'info',
+                  'Как получить',
+                  () =>
+                    modal({
+                      title: u.title,
+                      icon: 'gift',
+                      wide: true,
+                      body: h(
+                        'div',
+                        {
+                          class: 'col',
+                        },
+                        u.image
+                          ? h('img', {
+                              src: u.image,
+                              style: {
+                                width: '100%',
+                                borderRadius: '10px',
+                              },
+                              referrerPolicy: 'no-referrer',
+                            })
+                          : null,
+                        u.description
+                          ? h(
+                              'div',
+                              {
+                                class: 'small',
+                              },
+                              u.description
+                            )
+                          : null,
+                        u.instructions
+                          ? h(
+                              'div',
+                              h('b', 'Как получить'),
+                              h(
+                                'div',
+                                {
+                                  class: 'small',
+                                  style: {
+                                    whiteSpace: 'pre-wrap',
+                                  },
+                                },
+                                u.instructions
+                              )
+                            )
+                          : null,
+                        u.direct === false
+                          ? h(
+                              'div',
+                              {
+                                class: 'banner warn',
+                              },
+                              icon('key-round'),
+                              'Ключ раздаёт сторонний сайт ' +
+                                (u.claim || '') +
+                                ', а не магазин: там понадобится регистрация. Полученный ключ активируется в ' +
+                                (PNAME[u.platform] || 'магазине') +
+                                '.'
+                            )
+                          : null,
+                        h(
+                          'div',
+                          {
+                            class: 'row',
+                          },
+                          btn(u.upcoming ? 'Страница игры' : 'Забрать', {
+                            icon: 'gift',
+                            cls: 'primary',
+                            onClick: q,
+                          }),
+                          u.appUrl
+                            ? btn('Открыть в ' + (LAUNCHER[y] || 'приложении'), {
+                                icon: 'app-window',
+                                onClick: H,
+                              })
+                            : null,
+                          u.infoUrl && u.infoUrl !== u.url
+                            ? btn('Подробнее', {
+                                icon: 'external-link',
+                                onClick: () => window.omni.invoke('shell:external', u.infoUrl),
+                              })
+                            : null
+                        )
+                      ),
+                    }),
+                  'sm ghost'
+                )
+              : null,
+            u.upcoming
+              ? null
+              : iconBtn(
+                  u.claimed ? 'undo-2' : 'check-check',
+                  u.claimed ? 'Снять отметку «забрал»' : 'Уже забрал',
+                  () =>
+                    Q({
+                      claimed: !u.claimed,
+                    }),
+                  'sm ghost'
+                ),
+            iconBtn(
+              u.hidden ? 'eye' : 'eye-off',
+              u.hidden ? 'Показывать' : 'Скрыть (неинтересно)',
+              () =>
+                Q({
+                  hidden: !u.hidden,
+                }),
+              'sm ghost'
+            )
+          )
+        )
+      );
+    }
+    async function s() {
+      const u = await api.get('/giveaways/claimed').catch(() => []),
+        q = u.reduce((r, K) => r + (K.platform !== 'epic' && K.worthValue ? K.worthValue : 0), 0),
+        y = (r) => {
+          const K = String(r),
+            Z = K.replace(/[\d\s., ]/g, '').trim();
+          let Y = K.replace(/[^\d.,]/g, '');
+          const G = Math.max(Y.lastIndexOf(','), Y.lastIndexOf('.'));
+          Y =
+            G >= 0 && Y.length - G - 1 === 2
+              ? Y.slice(0, G).replace(/[.,]/g, '') + '.' + Y.slice(G + 1)
+              : Y.replace(/[.,]/g, '');
+          return {
+            sym: Z,
+            n: parseFloat(Y) || 0,
+          };
+        },
+        H = u.filter((r) => r.platform === 'epic' && r.worth).map((r) => y(r.worth)),
+        c = H.reduce((r, K) => r + K.n, 0),
+        Q = H[0]?.sym || '₽';
+      clear(
+        P,
+        u.length
+          ? h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                {
+                  class: 'card row wrap',
+                },
+                icon('trophy', 22),
+                h('b', 'Забрано: ' + u.length),
+                q || c
+                  ? h(
+                      'span',
+                      {
+                        class: 'muted',
+                      },
+                      '· сэкономлено примерно ' +
+                        [
+                          c ? Math.round(c).toLocaleString('ru-RU') + ' ' + Q : null,
+                          q ? '$' + q.toFixed(2) : null,
+                        ]
+                          .filter(Boolean)
+                          .join(' + ')
+                    )
+                  : null
+              ),
+              h(
+                'div',
+                {
+                  class: 'card',
+                  style: {
+                    padding: 0,
+                  },
+                },
+                h(
+                  'table',
+                  {
+                    class: 'table',
+                  },
+                  h(
+                    'thead',
+                    h(
+                      'tr',
+                      h('th', ''),
+                      h('th', 'Игра'),
+                      h('th', 'Где'),
+                      h('th', 'Цена'),
+                      h('th', 'Когда'),
+                      h('th', '')
+                    )
+                  ),
+                  h(
+                    'tbody',
+                    u.map((r) =>
+                      h(
+                        'tr',
+                        h(
+                          'td',
+                          {
+                            style: {
+                              width: '84px',
+                            },
+                          },
+                          r.image
+                            ? h('img', {
+                                src: r.image,
+                                class: 'gw-thumb',
+                                referrerPolicy: 'no-referrer',
+                                onError: (K) => K.target.remove(),
+                              })
+                            : null
+                        ),
+                        h('td', h('b', r.title || r.id)),
+                        h('td', PNAME[r.platform] || r.platform || ''),
+                        h(
+                          'td',
+                          {
+                            class: 'muted',
+                          },
+                          r.worth || '—'
+                        ),
+                        h(
+                          'td',
+                          {
+                            class: 'small muted',
+                          },
+                          r.claimedAt ? date(r.claimedAt) : ''
+                        ),
+                        h(
+                          'td',
+                          {
+                            style: {
+                              textAlign: 'right',
+                              whiteSpace: 'nowrap',
+                            },
+                          },
+                          r.url
+                            ? iconBtn(
+                                'external-link',
+                                'Открыть страницу',
+                                () => window.omni.invoke('shell:external', r.url),
+                                'sm ghost'
+                              )
+                            : null,
+                          iconBtn(
+                            'undo-2',
+                            'Снять отметку',
+                            () =>
+                              guard(async () => {
+                                await api.post('/giveaways/flags', {
+                                  id: r.id,
+                                  claimed: false,
+                                });
+                                s();
+                              }),
+                            'sm ghost'
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'card',
+              },
+              empty(
+                'check-check',
+                'Пока ничего не отмечено',
+                'Нажмите «Уже забрал» на карточке раздачи — игра попадёт сюда и не будет больше напоминать о себе.'
+              )
+            )
+      );
+    }
+    function M() {
+      const u = cfg(),
+        q = (Q) =>
+          guard(async () => {
+            await settings.patch({
+              giveaways: Q,
+            });
+            M();
+          }),
+        y = (Q, r, K) =>
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', Q),
+              K
+                ? h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    K
+                  )
+                : null
+            ),
+            r
+          ),
+        H = (Q, r, K) =>
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            Q.map(([Z, Y]) =>
+              h(
+                'label',
+                {
+                  class: 'ws-check',
+                },
+                toggle((r || []).includes(Z), (G) =>
+                  q({
+                    [K]: G ? [...new Set([...(r || []), Z])] : (r || []).filter((A) => A !== Z),
+                  })
+                ),
+                Y
+              )
+            )
+          );
+      clear(
+        P,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Проверка'),
+            y(
+              'Следить за раздачами',
+              toggle(u.enabled !== false, (Q) =>
+                q({
+                  enabled: Q,
+                })
+              )
+            ),
+            y(
+              'Как часто проверять',
+              select(
+                [
+                  [1, 'каждый час'],
+                  [2, 'раз в 2 часа'],
+                  [4, 'раз в 4 часа'],
+                  [8, 'раз в 8 часов'],
+                  [12, 'раз в 12 часов'],
+                  [24, 'раз в сутки'],
+                ],
+                u.intervalHours ?? 4,
+                (Q) =>
+                  q({
+                    intervalHours: +Q,
+                  })
+              )
+            ),
+            y(
+              'Уведомлять о новых раздачах',
+              toggle(u.notify !== false, (Q) =>
+                q({
+                  notify: Q,
+                })
+              ),
+              'С обложкой и кнопкой «Забрать». Когда окно OmniDesk открыто — внутри окна.'
+            ),
+            y(
+              'Об анонсах Epic заранее',
+              toggle(!!u.notifyUpcoming, (Q) =>
+                q({
+                  notifyUpcoming: Q,
+                })
+              ),
+              '«Скоро в Epic бесплатно: …, с четверга»'
+            ),
+            y(
+              'Не дешевле',
+              select(
+                [
+                  [0, 'любые'],
+                  [5, 'от $5'],
+                  [10, 'от $10'],
+                  [20, 'от $20'],
+                  [40, 'от $40'],
+                ],
+                u.minWorth ?? 0,
+                (Q) =>
+                  q({
+                    minWorth: +Q,
+                  })
+              ),
+              'По обычной цене (данные GamerPower). Раздачи Epic присылаются всегда.'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h('h3', 'Платформы'),
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'О каких магазинах присылать уведомления'
+              ),
+              H(PLATFORMS, u.notifyPlatforms, 'notifyPlatforms')
+            ),
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h('h3', 'Что присылать'),
+              H(TYPES, u.notifyTypes, 'notifyTypes')
+            ),
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h('h3', 'Только жанры'),
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Ничего не выбрано — любые. Жанр определяется по описанию раздачи, поэтому иногда ошибается.'
+              ),
+              H(
+                D.map((Q) => [Q, Q]),
+                u.notifyGenres,
+                'notifyGenres'
+              )
+            )
+          )
+        )
+      );
+    }
+    function I() {
+      m();
+      if (f.tab === 'settings') return (clear(z), M());
+      if (f.tab === 'claimed') return (clear(z), s());
+      X(l.items.filter((u) => (f.tab === 'soon') === !!u.upcoming));
+      U();
+    }
+    api.on('giveaways.changed', () => j());
+    D = await api.get('/giveaways/genres').catch(() => []);
+    await j();
+    if (!l.lastCheck && !l.checking) g();
+  },
+};

@@ -1,1 +1,209 @@
-function p(){const U=['B2mTyM9KEq','C2vHCMnO','B21UAq','0j/rGnc+0ltqVTc70lBqUngc0yWG0lBqUncY0l7qUsdqV9c10ydqTDcY0l7qTa','0k/qT9gl0lOG0l/qTDga0lxqSTc+0ltqSa','Dg9vChbLCKnHC2u','CNuTuLu','BwfW','C3bHBG','mtKZodbwywL0B1e','BhvJAwrL','0jJrGDc/0ldqVDgb0lRqUnc5','z3jVDW','ywrK','Dgv4DenVBNrLBNq','B2mTAgvHza','BwvZC2fNzq','Dgv4Da','CMvMCMvZAc1JDW','mJCWnJL6uvnYree','0ktrGncW0l3rHTgd0lFrGDc60lJqUq','y2XHC3nmAxn0','Dg9Nz2XL','ntGWndK4BKnRrxPH','l29JCI90CMfUC2XHDgu','0jRqSnc30ldrHDgb0lRqUnc5','zgL2','0jRqVTc/0lJrGnc+0llqSngc0yWG0l/qTDga0lxqSTc+0lq','EMGTq04','0jRqVTga0lxqUDgb0lRqUnc5','DhjHBNnSyxrLza','mtG4mJrWA0HLDhG','Bg9Hza','y2f0y2G','y3jLyxrLswnVBNm','C3jJ','C2nHBI10zxH0','yNv0Dg9U','0klqTDc60yhrGIdqVDc1inc90ldqUDc00lxqVsdIGjqG0llrI9c00lxqU9c40ylqTsdqVTcX0lVqSngb0ylrJcdrGTc+0yFqVDc10lu','Cg9ZDa','Aw52B2TL','0j/qVTc70yZrGDc60lJqUq','mtCWmZC4Axz6zu1t','0kdqSngb0l/qVTc30l3qSngoingc0lxqUTgb0ylIGky','0jBqTngdingc0lxqUTgb0ylIGky','DMfSDwu','nJy2wvDSBhHS','z2v0rwXLBwvUDej5swq','ndyYmdC1wu9gC1b1','Cgf0y2G','0khqTnc10lVqSngc0yWG0lBqUncY0yVqVdOG0l/qTDga0lxqSTc+0ltqUngc0yWG0y3rGTgdinc+0lhqU9cW0yhrGTgminc/0l7rGDgc0l7rJ9c90l3qVG','CMfKAw8','yxv0BW','rxnJyxbL','B2mTyNrU','ndbyvuzbB20','mta5ohzry0Tswq','iokgKIa','B2mTzM9VDa','0jBqUncY0l7qUsdqV9c10ydqTDcY0l7qTa','B2mTC3jJ','B3b0Aw9U','0jFqSnc60ydrI9gc0yW','C2vSzwn0','0kpqUTga0ldqUnc90yhqUTc40lK','DgfYz2v0','Cgf1C2u','C2fTzq','CgXHEq','y29WEq','z2v0','B2mTDhi','0j3qTsdrG9c00ldqU9c+0yhrJcdqV9c10ydqTDcY0lxrGDgc0lG','zg90','mteWnZKXmdbRy1bRuuC','BgL2zq','B2nYoMnSB3nL'];p=function(){return U;};return p();}const P=E;(function(o,l){const z=E,D=o();while(!![]){try{const W=-parseInt(z(0x17a))/0x1+-parseInt(z(0x1b4))/0x2+parseInt(z(0x1a6))/0x3*(-parseInt(z(0x187))/0x4)+-parseInt(z(0x180))/0x5+parseInt(z(0x17e))/0x6*(-parseInt(z(0x1b0))/0x7)+parseInt(z(0x1bc))/0x8*(parseInt(z(0x188))/0x9)+parseInt(z(0x19a))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x54fc1));import{initApi,api,settings}from'./api.js';import{initTheme}from'./theme.js';import{h,clear,icon}from'./ui.js';const q=new URLSearchParams(location[P(0x19e)]),rect={'x':+q[P(0x196)]('x'),'y':+q[P(0x196)]('y'),'w':+q['get']('w'),'h':+q['get']('h')};let live=q[P(0x196)](P(0x19b))==='1';const session='w'+Math['random']()['toString'](0x24)['slice'](0x2),LANGS=[['ru','Русский'],['en','Английский'],['uk',P(0x190)],['de','Немецкий'],['fr',P(0x1b1)],['es',P(0x1a8)],['it','Итальянский'],['pl',P(0x179)],['tr','Турецкий'],[P(0x1b9),'Китайский'],['ja','Японский'],['ko',P(0x1ba)],['kk',P(0x1b6)]],root=document[P(0x17f)]('oc'),trEl=h(P(0x1b7),{'class':P(0x197)},P(0x17b)),srcEl=h('div',{'class':P(0x18c)}),status=h('span'),dot=h('span',{'class':P(0x199)});let to='ru',showSrc=!![],paused=![],timer=0x0,busy=![],lastText='';const btn=(o,l,D)=>{const n=P,W=h(n(0x1c2),{'class':n(0x186),'title':l,'onClick':D},icon(o));return W;};function render(){const S=P,o=h(S(0x18f),{'title':S(0x1a1),'onChange':D=>{const j=S;to=D[j(0x191)][j(0x17d)],settings[j(0x181)]({'translator':{'to':to}})[j(0x1be)](()=>{}),lastText='',tick(!![]);}},LANGS[S(0x1a4)](([D,W])=>h(S(0x18d),{'value':D,'selected':D===to},W))),l=btn(live?paused?S(0x194):S(0x192):S(0x183),live?paused?S(0x1a0):'Пауза':S(0x182),()=>{if(!live)live=!![],paused=![];else paused=!paused;render(),schedule();});if(live&&!paused)l[S(0x1b2)][S(0x1aa)]('on');clear(root,h('div',{'class':S(0x1ac)},icon(live?'scan-eye':S(0x1c1)),h(S(0x1a5),{'class':S(0x1a9)},live?S(0x18b):'Перевод\x20с\x20экрана'),o,l,btn(S(0x1af),'Перевести\x20заново',()=>{lastText='',tick(!![]);}),btn(S(0x195),S(0x1b8),()=>window[S(0x19f)][S(0x1c5)]('clipboard:write',trEl[S(0x1ab)])),((()=>{const g=S,D=btn(g(0x1ae),'Показать\x20/\x20скрыть\x20оригинал',()=>{const m=g;showSrc=!showSrc,srcEl['hidden']=!showSrc,D['classList'][m(0x1b3)]('on',showSrc);});return D['classList'][g(0x1b3)]('on',showSrc),D;})()),btn('x',S(0x18e),()=>window['omni'][S(0x1c5)](S(0x19c)))),h(S(0x1b7),{'class':S(0x19d)},trEl,srcEl),h('div',{'class':S(0x18a)},dot,status)),dot[S(0x1b2)][S(0x1b3)]('live',live&&!paused),window[S(0x1a7)]?.[S(0x1bf)]?.();}function E(o,l){const D=p();return E=function(W,J){W=W-0x179;let z=D[W];if(E['mAyMWE']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['eHyQny']=P,o=arguments,E['mAyMWE']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['eHyQny'](z),o[S]=z):z=j,z;},E(o,l);}async function tick(o=![]){const x=P;if(busy)return;busy=!![];try{const l=await api[x(0x1c4)](x(0x1b5),{...rect,'to':to,'from':x(0x184),'session':o?null:session});if(l[x(0x193)])return;if(l['empty']){!lastText&&(trEl['textContent']='В\x20области\x20нет\x20текста',srcEl[x(0x1ab)]='');status[x(0x1ab)]=live?x(0x17c):x(0x1c3);return;}lastText=l[x(0x1ae)],trEl[x(0x1ab)]=l[x(0x1bb)]||'—',srcEl['textContent']=l[x(0x1ae)],status['textContent']=''+(l[x(0x1c0)]?l[x(0x1c0)][x(0x1a2)]()+x(0x189):'')+to['toUpperCase']()+'\x20·\x20'+new Date()['toLocaleTimeString'](x(0x1a3));}catch(D){status['textContent']=D?.[x(0x1ad)]||String(D);if(!lastText)trEl[x(0x1ab)]=x(0x198);}finally{busy=![];}}function schedule(){clearTimeout(timer);if(!live||paused)return;timer=setTimeout(async()=>{await tick(),schedule();},0x4b0);}window['addEventListener']('keydown',o=>{const X=P;if(o['key']===X(0x185))window[X(0x19f)][X(0x1c5)](X(0x19c));}),((async()=>{const F=P;await initApi(),await settings[F(0x1bd)]()[F(0x1be)](()=>{}),initTheme('other'),to=settings[F(0x196)]()['translator']?.['to']||'ru',render(),await tick(!![]),schedule();})());
+import { initApi, api, settings } from './api.js';
+import { initTheme } from './theme.js';
+import { h, clear, icon } from './ui.js';
+const searchParams = new URLSearchParams(location.search),
+  rect = {
+    x: +searchParams.get('x'),
+    y: +searchParams.get('y'),
+    w: +searchParams.get('w'),
+    h: +searchParams.get('h'),
+  };
+let live = searchParams.get('live') === '1';
+const session = 'w' + Math.random().toString(36).slice(2),
+  LANGS = [
+    ['ru', 'Русский'],
+    ['en', 'Английский'],
+    ['uk', 'Украинский'],
+    ['de', 'Немецкий'],
+    ['fr', 'Французский'],
+    ['es', 'Испанский'],
+    ['it', 'Итальянский'],
+    ['pl', 'Польский'],
+    ['tr', 'Турецкий'],
+    ['zh-CN', 'Китайский'],
+    ['ja', 'Японский'],
+    ['ko', 'Корейский'],
+    ['kk', 'Казахский'],
+  ],
+  root = document.getElementById('oc'),
+  trEl = h(
+    'div',
+    {
+      class: 'oc-tr',
+    },
+    'Распознаю текст…'
+  ),
+  srcEl = h('div', {
+    class: 'oc-src',
+  }),
+  status = h('span'),
+  dot = h('span', {
+    class: 'dot',
+  });
+let to = 'ru',
+  showSrc = true,
+  paused = false,
+  timer = 0,
+  busy = false,
+  lastText = '';
+const btn = (o, l, D) => {
+  const ocBtnButton = h(
+    'button',
+    {
+      class: 'oc-btn',
+      title: l,
+      onClick: D,
+    },
+    icon(o)
+  );
+  return ocBtnButton;
+};
+function render() {
+  const o = h(
+      'select',
+      {
+        title: 'Язык перевода',
+        onChange: (D) => {
+          to = D.target.value;
+          settings
+            .patch({
+              translator: {
+                to: to,
+              },
+            })
+            .catch(() => {});
+          lastText = '';
+          tick(true);
+        },
+      },
+      LANGS.map(([D, W]) =>
+        h(
+          'option',
+          {
+            value: D,
+            selected: D === to,
+          },
+          W
+        )
+      )
+    ),
+    element = btn(
+      live ? (paused ? 'play' : 'pause') : 'radio',
+      live
+        ? paused
+          ? 'Продолжить живой перевод'
+          : 'Пауза'
+        : 'Сделать живым: переводить эту область постоянно',
+      () => {
+        if (!live) ((live = true), (paused = false));
+        else paused = !paused;
+        render();
+        schedule();
+      }
+    );
+  if (live && !paused) element.classList.add('on');
+  clear(
+    root,
+    h(
+      'div',
+      {
+        class: 'oc-head',
+      },
+      icon(live ? 'scan-eye' : 'scan-text'),
+      h(
+        'span',
+        {
+          class: 'grow',
+        },
+        live ? 'Живой перевод' : 'Перевод с экрана'
+      ),
+      o,
+      element,
+      btn('refresh-cw', 'Перевести заново', () => {
+        lastText = '';
+        tick(true);
+      }),
+      btn('copy', 'Копировать перевод', () => window.omni.invoke('clipboard:write', trEl.textContent)),
+      (() => {
+        const element2 = btn('text', 'Показать / скрыть оригинал', () => {
+          showSrc = !showSrc;
+          srcEl.hidden = !showSrc;
+          element2.classList.toggle('on', showSrc);
+        });
+        element2.classList.toggle('on', showSrc);
+        return element2;
+      })(),
+      btn('x', 'Закрыть', () => window.omni.invoke('ocr:close'))
+    ),
+    h(
+      'div',
+      {
+        class: 'oc-body',
+      },
+      trEl,
+      srcEl
+    ),
+    h(
+      'div',
+      {
+        class: 'oc-foot',
+      },
+      dot,
+      status
+    )
+  );
+  dot.classList.toggle('live', live && !paused);
+  window.lucide?.createIcons?.();
+}
+async function tick(o = false) {
+  if (busy) return;
+  busy = true;
+  try {
+    const l = await api.post('/ocr/translate', {
+      ...rect,
+      to: to,
+      from: 'auto',
+      session: o ? null : session,
+    });
+    if (l.same) return;
+    if (l.empty) {
+      !lastText && ((trEl.textContent = 'В области нет текста'), (srcEl.textContent = ''));
+      status.textContent = live ? 'Жду текст…' : 'Текст не найден — выделите область точнее';
+      return;
+    }
+    lastText = l.text;
+    trEl.textContent = l.translated || '—';
+    srcEl.textContent = l.text;
+    status.textContent =
+      '' +
+      (l.src ? l.src.toUpperCase() + ' → ' : '') +
+      to.toUpperCase() +
+      ' · ' +
+      new Date().toLocaleTimeString('ru-RU');
+  } catch (error) {
+    status.textContent = error?.message || String(error);
+    if (!lastText) trEl.textContent = 'Не удалось перевести';
+  } finally {
+    busy = false;
+  }
+}
+function schedule() {
+  clearTimeout(timer);
+  if (!live || paused) return;
+  timer = setTimeout(async () => {
+    await tick();
+    schedule();
+  }, 1200);
+}
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') window.omni.invoke('ocr:close');
+});
+(async () => {
+  await initApi();
+  await settings.load().catch(() => {});
+  initTheme('other');
+  to = settings.get().translator?.to || 'ru';
+  render();
+  await tick(true);
+  schedule();
+})();

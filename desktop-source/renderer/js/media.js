@@ -1,1 +1,663 @@
-const p2=E;(function(o,l){const O=E,D=o();while(!![]){try{const W=parseInt(O(0x1f9))/0x1+-parseInt(O(0x212))/0x2*(-parseInt(O(0x264))/0x3)+parseInt(O(0x1cd))/0x4*(-parseInt(O(0x209))/0x5)+-parseInt(O(0x230))/0x6*(-parseInt(O(0x242))/0x7)+-parseInt(O(0x1f5))/0x8+parseInt(O(0x251))/0x9*(-parseInt(O(0x269))/0xa)+parseInt(O(0x1e5))/0xb*(parseInt(O(0x244))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xbe8a4));import{api}from'./api.js';import{h,clear,icon}from'./ui.js';import{applyLook,LOOK_DEFAULTS}from'./clock-face.js';export const fmtTime=o=>{const p0=E;if(!isFinite(o)||o<0x0)o=0x0;const l=Math['floor'](o%0x3c),D=Math[p0(0x1f0)](o/0x3c)%0x3c,W=Math[p0(0x1f0)](o/0xe10);return W?W+':'+String(D)['padStart'](0x2,'0')+':'+String(l)['padStart'](0x2,'0'):D+':'+String(l)['padStart'](0x2,'0');};export function posOf(o){const p1=E;if(!o)return 0x0;const l=o[p1(0x20d)]?o[p1(0x22d)]+(Date[p1(0x1e9)]()-o[p1(0x1c2)])/0x3e8*(o['rate']||0x1):o[p1(0x22d)];return o[p1(0x1bf)]>0x0?Math['min'](o[p1(0x1bf)],Math[p1(0x1d1)](0x0,l)):Math[p1(0x1d1)](0x0,l);}export const thumbUrl=o=>o?.[p2(0x1e7)]?api[p2(0x1cb)](p2(0x1c8)+encodeURIComponent(o['id'])+'&v='+o['thumb']):null;export const appIconUrl=o=>o&&!o['internal']?api[p2(0x1cb)](p2(0x21e)+encodeURIComponent(o['id'])+'&size=32'):null;function p(){const pQ=['zMXVB3i','jgnVBM5Ly3rLza','y2fUu2vLAW','0jRqSnc6incYifDPBMrVD3m','BNaTDMjHCG','otm3nJe4neXXyMTZDq','C291CMnLCW','DgHLBG','y292zxjby2nLBNq','ntmXntC3rgX0sLnr','y2fYza','AwrSzq','imk3ia','zgvSzxrL','BMv4Da','0j3qUngh0lxqS9c+inc90luG0lJqS9ga0ldqTDgc','zhjHzW','DMLKzw8','DM9SDw1L','BNaTChjVzW','0jprGnc+0lZqUTc+0yhrGTgmincY0l3rG9gc0ydqUcdrGDcW0lZqVTcZ0l4G0l/rGnc40lVqVTc20lxqVDc40y8G4Ocuinc10lpqVIdrGDc+0lhrGDgc0llqTDc90l3rI9c5inc/0l7qU9c30ypqVDc+0lOUincA0l7qU9gr0yhqUnc60l4G0lZrI9gi0lGG0ylqVTc20luG0lZqTDc90y/qTDgcincZ0ydqVTc80lRqVTgb0ylrJa','BgvUz3rO','CMvTB3zL','zM9YrwfJAa','yMX1CG','mZiWmJbfu0XbD0K','0j/rGnc40lVqVTc20lxqVDc40luG0l3qTsdqT9cW0l/rG9gj0lxqVDc+','0jprGnc+0lZqUTc+0yhrGTgminc/0lVqTDc10ydqScbpBw5PrgvZAW','0j/qSngd0lFqScaVincY0l7rGDc/0ydqVTc40lFqSTc10ltqTDc90lJqTq','CgXHEwLUzW','y2f0y2G','yxbW','y2fUugXHEq','zhjHD0LTywDL','mtq5mtr3tKTPCg8','C3bHBG','CMDIka','BNaTyxbWAwnVBG','BwvKAweUC3rHDgu','0khqTDc50yFqSngbinc40lprGncW0lxrGG','Bw91C2v1Ca','D2LKDgG','yw5VBNLTB3vZ','CgXHEq','C2nVCgu','z2v0','l21LzgLHl2LJB24/Awq9','DM9SDw1Llte','BNaTBwfPBG','AgLKzgvUlwLKBgu','BM8TywXIDw0','BNaTDgL0Bgu','DgL0Bgu','Aw52B2TL','ywjZ','zgLZywjSzwq','DgfYz2v0','Dw5RBM93BG','ChjP','C3rLCa','BM8TyxbW','Cg9ZAxrPB24','0jlqUTc70y7rH9c40ylrJcdqT9cY0ypqUG','y2XPzw50wa','ndG1mZK0Bu5xwwro','y2XHC3nmAxn0','BgvMDa','CM91BMq','BM9Uzq','y2fUugf1C2u','C2TPCc1IywnR','y2fUlxnLzwS','BNaTDM9Sia','AgvPz2H0','AgfZ','BwLU','DM9SDw1Llw9MzG','yMfJA2DYB3vUzeLTywDL','z2v0qM91BMrPBMDdBgLLBNrszwn0','BNaTDgLTzxm','Dgv4DenVBNrLBNq','BNaTDNbPBgW','mte5BvnbqwTS','C2v0uhjVCgvYDhK','nJmWndGZnMPTu1f1EG','DM9SDw1Llti','y2XPzw50v2LKDgG','0kpqVnc90yVqUsdqSTgl0lhqVTgaiokaLcdqV9c+0yhqU9c10ltqVDc10luG0lJqS9ga0ldqSTgi0lxqTq','Bg9VAW','Ag92zxjdB250CM9SCW','zgL2','C2TPCc1MB3j3yxjK','ywrKrxzLBNrmAxn0zw5LCG','l21LzgLHl3n0yxrL','0llrI9c60lS','Ag92zxiTDM9S','Dg9Nz2XL','mtu5nJa4n3LAA2DYsG','0klqVTc70yZqUTc+ingc0lxqUTgb0yi','DM9SlwzSyxnO','yxj0Axn0','BNaTyMfY','y2XPy2S','BNaTy3rS','0jFqSnc60ydqTDc/0lVrKDc90l3qVTc1inc/0ydqUnc70l7qTTc10l3qUnc1','y292zxi','C3jJ','0jprGnc+0lZqUTc+0yhrGTgminc/0ydqUnc70l7qTTc10l3qUngpincYinc80lJqUTgi0lxrGnc1incZ0ydqVTc80lRqVTgb0ylqUcbxAw5KB3DZlIdqMTc+0lVrKDgb0lJqUTc+inc80yVrInc4ingc0l7qTTc1inc80lxqVDgp0lxrGIdqS9ga0l7qVnc60l7rGDgc0yW','C3r5Bgu','Cgf1C2u','zgf0yq','BM8TDgLTzq','ywrK','BNbSlq','zxjYB3i','zgvZDhjVEq','ndu5CKvyrurI','BxvZAwm','CMvTB3zLqxr0CMLIDxrL','BM8TChjVz3jLC3m','Bxv0zwq','mZb2uhvevNy','z2v0sw1Hz2veyxrH','z2XVyMu','BMfTzq','0j/qVTc70l7rGDc60la','C2nYB2XSv2LKDgG','Cg9ZDa','zhvYyxrPB24','l21LzgLHl3zVBhvTzq','BNaTyMC','Cg9ZAxrPB25bDa','D2XVB2SGBNa','zgLZCgXHEq','B25LCNjVCG','CNvU','yM9KEq','l21LzgLHl3rODw1Ip2LKpq','ywnJzw50','BNaTyIbUCc12yG','DxjS','C3rVCfbYB3bHz2f0Aw9U','nJGWze9HAMvX','DxjSkci','zMLUza','C291CMnL','Bwf4','y2fUDMfZ','zgvSDgfz','BM8Ty3rS','Dgv4Da','0jlqUTc70y7rH9c40ylqTsdqVngd0lFrI9c60ymG0liG0lVrJTcX0l7qVcdqV9c70lxqTDga0lu','BNaTDNrYywnR','ChjVz3jLC3m','zMLSBq','ls13lwfJy2vUDa','yNv0Dg9U','ChjLDMvUDerLzMf1Bhq','BNaTyxj0Axn0','0j/rGnc10ltrI9c00yprIDc40lK','BwLUAq','AgLKzuLKBgu','CMvTB3zLrxzLBNrmAxn0zw5LCG','BM8Ty292zxi','BwfYCxvLzq','CgXHEwvY','mtfzwefwtKG','yNjVD3nLCG','DgH1Bwi','C2vLAW','BM93','BwfPBJPZAg93','BM8TDM9S','D2HLzwW','Bw91C2vTB3zL','BwfZDgvY','0jhqTDc3inc30llrG9c60la'];p=function(){return pQ;};return p();}function E(o,l){const D=p();return E=function(W,J){W=W-0x1be;let z=D[W];if(E['PLCpwx']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['VFpWWD']=P,o=arguments,E['PLCpwx']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['VFpWWD'](z),o[S]=z):z=j,z;},E(o,l);}export const mediaCmd=(o,l,D)=>api['post']('/media/cmd',{'cmd':o,'id':l||null,'value':D??null});export function pickSource(o,l){const p3=p2;if(!o)return null;if(l)return o[p3(0x1f6)]['find'](D=>D['id']===l||D[p3(0x20f)]===l)||null;return o['sources'][p3(0x1cf)](D=>D['id']===o[p3(0x228)])||null;}export function onMedia(o){const p4=p2;let l=!![];api[p4(0x21d)](p4(0x24d))['then'](J=>l&&o(J))[p4(0x20e)](()=>{});const D=api['on'](p4(0x216),o),W=api['on'](p4(0x1f1),()=>api[p4(0x21d)](p4(0x24d))[p4(0x1f7)](J=>l&&o(J))[p4(0x20e)](()=>{}));return()=>{l=![],D(),W();};}export const setVolume=(o,l)=>api[p2(0x1be)](p2(0x1c0),{'id':o||null,...l})[p2(0x20e)](()=>null);let volState=null;const volSubs=new Set();let volHooked=![];function hookVolume(){const p5=p2;if(volHooked)return;volHooked=!![];const o=()=>api[p5(0x21d)](p5(0x1c0))['then'](l=>{const p6=p5;volState=l,volSubs[p6(0x207)](D=>D(l));})[p5(0x20e)](()=>{});api['on']('media.volume',l=>{volState=l,volSubs['forEach'](D=>D(l));}),api['on'](p5(0x1f1),o),o();}export function onVolume(o){const p7=p2;hookVolume(),volSubs[p7(0x260)](o);if(volState)o(volState);return()=>volSubs[p7(0x1fd)](o);}export const volIconName=o=>!o||o[p2(0x21c)]==='none'?p2(0x23c):o[p2(0x268)]||o['volume']===0x0?'volume-x':o[p2(0x202)]<0x22?p2(0x202):o[p2(0x202)]<0x43?p2(0x21f):p2(0x245);const SCOPE_TIP={'inapp':p2(0x204),'app':p2(0x25b),'player':p2(0x20b),'master':'Общая\x20громкость\x20Windows:\x20у\x20приложения\x20сейчас\x20нет\x20своего\x20звука\x20в\x20микшере','none':'Нечем\x20управлять:\x20у\x20приложения\x20нет\x20звука'};export const connectAppVolume=()=>api[p2(0x1be)]('/media/volume/connect',{});export function volumeControl({cls:cls='',interactive:interactive=!![],onChange:o}={}){const p8=p2;let l=null,D=null,W=0x5,J=0x0,z=![];const P=h(p8(0x1db),{'class':p8(0x1ca),'type':'button','title':p8(0x1ef),'onClick':I=>{const p9=p8;I['stopPropagation']();if(!interactive||!l||!D||D[p9(0x21c)]===p9(0x234))return;f({'toggleMute':!![]},{'muted':!D[p9(0x268)]});}}),n=h('i'),S=h('b'),j=h(p8(0x24a),{'class':p8(0x1f4)},n,S),g=h(p8(0x24a),{'class':p8(0x1d7)},j),m=h('span',{'class':'np-vpct'}),x=h(p8(0x24a),{'class':p8(0x238)+cls},P,g,m);function X(){const pp=p8,I=!D||D[pp(0x21c)]==='none';x[pp(0x231)][pp(0x250)](pp(0x234),I),x[pp(0x231)][pp(0x250)](pp(0x268),!!D?.['muted']),x[pp(0x231)][pp(0x250)]('master',D?.[pp(0x21c)]===pp(0x1ee));const u=I?0x0:D[pp(0x202)];n['style'][pp(0x219)]=u+'%',S[pp(0x25c)]['left']=u+'%',m[pp(0x240)]=I?'—':D[pp(0x268)]?'выкл':u+'%',clear(P,icon(volIconName(D))),P[pp(0x224)]=D?.['muted']?pp(0x22e):pp(0x1ef),x[pp(0x224)]=SCOPE_TIP[D?.['scope']||'none'],P[pp(0x227)]=I;}let F=null,U=null;function f(I,u){const pE=p8;if(!l)return;J=Date[pE(0x1e9)]()+0x320;u&&D&&(D={...D,...u},X());o?.(D),F={'id':l,'body':I};if(U)return;const q=()=>{const po=pE;if(!F){U=null;return;}const y=F;F=null,setVolume(y['id'],y[po(0x1c7)]),U=setTimeout(q,0x32);};q();}const i=I=>{const pl=p8;I=Math['round'](Math[pl(0x1d1)](0x0,Math[pl(0x23b)](0x64,I)));if(D&&I===D[pl(0x202)]&&!D['muted'])return;f({'volume':I},{'volume':I,'muted':I>0x0?![]:D?.['muted']});},s=I=>{const pD=p8,u=j[pD(0x23e)]();return u[pD(0x219)]?(I-u[pD(0x232)])/u[pD(0x219)]*0x64:0x0;};g[p8(0x24c)]('mousedown',I=>{const pW=p8;if(!interactive||I[pW(0x1db)]!==0x0||!D||D[pW(0x21c)]===pW(0x234))return;I[pW(0x1dc)](),I['stopPropagation'](),z=!![],x[pW(0x231)][pW(0x260)](pW(0x200)),i(s(I[pW(0x22f)]));const u=y=>i(s(y[pW(0x22f)])),q=y=>{const pJ=pW;z=![],x['classList'][pJ(0x206)](pJ(0x200)),i(s(y[pJ(0x22f)])),document['removeEventListener'](pJ(0x1ed),u),document[pJ(0x1e1)](pJ(0x218),q);};document['addEventListener'](pW(0x1ed),u),document['addEventListener']('mouseup',q);}),g[p8(0x24c)](p8(0x256),I=>I[p8(0x1cc)]());const M=onVolume(I=>{const pz=p8;W=I?.[pz(0x22b)]||0x5;if(z||Date['now']()<J)return;D=l?I?.[pz(0x1f6)]?.[l]||null:null,X();});return X(),{'el':x,get 'info'(){return D;},'set'(I){const pP=p8;if((I||null)===l)return;l=I||null,J=0x0,D=l?volState?.[pP(0x1f6)]?.[l]||null:null,X();},'wheel'(I){const pn=p8;if(!interactive||!l||!D||D['scope']===pn(0x234)||!I[pn(0x1d3)])return![];I['preventDefault']();const u=D[pn(0x202)],q=Math['max'](0x1,Math[pn(0x23b)](0x4,Math[pn(0x233)](Math[pn(0x226)](I['deltaY'])/0x64)));return i(u+(I[pn(0x1d3)]<0x0?W:-W)*q),!![];},'destroy'(){M(),clearTimeout(U);}};}export const MODES={'smart':p2(0x247),'pinned':p2(0x258),'priority':'По\x20списку\x20приоритета','system':p2(0x1f3)};export const NP_DEFAULTS={'layout':'card','source':'','cover':!![],'progress':!![],'time':!![],'controls':!![],'app':!![],'album':![],'blur':!![],'coverAccent':![],'hideIdle':![],'hoverControls':![],'volume':!![],'hoverVolume':![],'wheelVolume':!![],'marquee':!![],'look':{...LOOK_DEFAULTS,'radius':0x12}};export const NP_LAYOUTS=[[p2(0x1fa),'Карточка'],[p2(0x259),'Обложка'],[p2(0x1df),p2(0x26d)],[p2(0x1d5),p2(0x252)]];const accentCache=new Map();async function coverColor(o){const pS=p2;if(accentCache[pS(0x23a)](o))return accentCache[pS(0x21d)](o);const l=await new Promise(D=>{const pj=pS,W=new Image();W['crossOrigin']=pj(0x21a),W['onload']=()=>{const pg=pj;try{const J=document['createElement'](pg(0x1d2));J['width']=J[pg(0x239)]=0x10;const z=J['getContext']('2d',{'willReadFrequently':!![]});z[pg(0x211)](W,0x0,0x0,0x10,0x10);const P=z[pg(0x26a)](0x0,0x0,0x10,0x10)[pg(0x25e)];let S=null,j=-0x1,m=0x0,X=0x0,F=0x0;for(let u=0x0;u<P['length'];u+=0x4){m+=P[u],X+=P[u+0x1],F+=P[u+0x2];const q=Math['max'](P[u],P[u+0x1],P[u+0x2]),y=Math[pg(0x23b)](P[u],P[u+0x1],P[u+0x2]),H=q?(q-y)/q:0x0;q>0x46&&H>j&&(j=H,S=[P[u],P[u+0x1],P[u+0x2]]);}const U=P[pg(0x205)]/0x4,[f,M,I]=j>0.25?S:[m/U,X/U,F/U];D(pg(0x214)+Math['round'](f)+',\x20'+Math[pg(0x233)](M)+',\x20'+Math[pg(0x233)](I)+')');}catch{D(null);}},W['onerror']=()=>D(null),W[pj(0x25a)]=o;});return accentCache['set'](o,l),l;}export function npCard(o,l={},{interactive:interactive=!![],onEmpty:D}={}){const pm=p2;let W={...NP_DEFAULTS,...l,'look':{...NP_DEFAULTS[pm(0x248)],...l[pm(0x248)]||{}}},J=null,z=null,P=null;const n=h('div',{'class':pm(0x1c1)}),S=h('img',{'class':'np-img','alt':'','draggable':![]}),j=h('div',{'class':'np-ph'},icon('music')),g=h(pm(0x24a),{'class':'np-cover'},j,S),m=h('img',{'class':pm(0x215),'alt':'','draggable':![]}),x=h('span',{'class':'np-appname'}),X=h('div',{'class':'np-app'},m,x),F=h(pm(0x213)),U=h('div',{'class':pm(0x223)},F),f=h('div',{'class':pm(0x1dd)}),i=h(pm(0x24a),{'class':'np-album'}),s=h('i'),M=h(pm(0x24a),{'class':pm(0x255)},s),I=h('span'),u=h('span'),q=h('div',{'class':pm(0x23f)},I,u),y=h(pm(0x24a),{'class':pm(0x203)},M,q),H=(N,k,B,e='')=>h(pm(0x1db),{'class':'np-b\x20'+e,'title':k,'onClick':T=>{const px=pm;T[px(0x1cc)]();if(interactive&&z)mediaCmd(B,z['id']);}},icon(N)),c=H(pm(0x21b),pm(0x20c),pm(0x250),pm(0x22a)),Q=H(pm(0x236),pm(0x1de),'prev'),r=H(pm(0x24b),'Следующий',pm(0x1fe)),K=h(pm(0x24a),{'class':pm(0x257)},Q,c,r),Z=volumeControl({'interactive':interactive,'onChange':()=>V()}),Y=h(pm(0x24a),{'class':pm(0x241)}),G=h(pm(0x24a),{'class':'np-ctlrow'},K,Z['el']),t=h(pm(0x24a),{'class':pm(0x220)},X,U,f,i,y,G),A=h(pm(0x24a),{'class':pm(0x1c3)},n,g,t,Y);clear(o,A);let v=null;function V(){const pX=pm,N=Z['info'];if(!N)return;clear(Y,icon(volIconName(N)),h(pX(0x213),N[pX(0x21c)]===pX(0x234)?'—':N[pX(0x268)]?pX(0x24e):N[pX(0x202)]+'%')),A[pX(0x231)][pX(0x260)](pX(0x253)),clearTimeout(v),v=setTimeout(()=>A['classList'][pX(0x206)]('vol-flash'),0x514);}A['addEventListener'](pm(0x1ec),N=>{const pF=pm;if(W['wheelVolume']&&z)Z[pF(0x1ec)](N);},{'passive':![]}),M[pm(0x24c)](pm(0x256),N=>{const pU=pm;if(!interactive||!z?.[pU(0x1f2)]||!z['duration'])return;const k=M[pU(0x23e)]();mediaCmd(pU(0x1e8),z['id'],(N['clientX']-k['left'])/k[pU(0x219)]*z[pU(0x1bf)]);}),X[pm(0x24c)](pm(0x256),N=>{const pf=pm;if(!interactive)return;N[pf(0x1cc)](),window['omni'][pf(0x225)](pf(0x1ea),pf(0x1e4),{'tab':'now'});});function a(){const pi=pm;applyLook(A,W[pi(0x248)]);for(const [N]of NP_LAYOUTS)A[pi(0x231)]['toggle'](pi(0x261)+N,W['layout']===N);A[pi(0x231)]['toggle'](pi(0x1e2),!W[pi(0x259)]),A[pi(0x231)]['toggle'](pi(0x267),!W[pi(0x1d8)]),A[pi(0x231)][pi(0x250)](pi(0x25f),!W['time']),A['classList'][pi(0x250)](pi(0x1d4),!W['controls']),A['classList'][pi(0x250)](pi(0x22c),!W[pi(0x20f)]),A[pi(0x231)][pi(0x250)](pi(0x222),!W['album']),A[pi(0x231)]['toggle']('blur',!!W[pi(0x208)]),A[pi(0x231)][pi(0x250)]('hover-ctl',!!W[pi(0x249)]),A[pi(0x231)][pi(0x250)](pi(0x1eb),!W['volume']),A[pi(0x231)][pi(0x250)](pi(0x24f),!!W['hoverVolume']);}function d(){const ps=pm;z=pickSource(J,W[ps(0x1d0)]);const N=!z;A[ps(0x231)]['toggle'](ps(0x1fb),N),A[ps(0x231)][ps(0x250)](ps(0x20d),!!z?.[ps(0x20d)]),A['classList'][ps(0x250)](ps(0x221),N&&!!W[ps(0x1e0)]),D?.(N),Z['set'](z?.['id']);if(N){F[ps(0x240)]=ps(0x1ff),f[ps(0x240)]=J?.[ps(0x262)]||(W[ps(0x1d0)]?ps(0x20a):ps(0x1d6)),i[ps(0x240)]='',x[ps(0x240)]=W['source']?W['source']:ps(0x217),m[ps(0x266)](ps(0x25a)),m[ps(0x25c)][ps(0x1c4)]=ps(0x234),C(null),L();return;}F[ps(0x240)]=z[ps(0x224)]||(z['playing']?'Без\x20названия':'—'),U[ps(0x224)]=z[ps(0x224)],f[ps(0x240)]=z[ps(0x254)]||(z[ps(0x1e6)]?'в\x20браузере':''),i[ps(0x240)]=z['album']||'',x[ps(0x240)]=z[ps(0x26c)]+(J['sources'][ps(0x205)]>0x1&&!W[ps(0x1d0)]?ps(0x1fc)+J['sources'][ps(0x205)]:'');const k=appIconUrl(z);if(k)m[ps(0x25c)][ps(0x1c4)]='',m['dataset'][ps(0x25a)]!==k&&(m['dataset']['src']=k,m[ps(0x25a)]=k),m[ps(0x1c5)]=()=>m[ps(0x25c)]['display']='none';else m['style'][ps(0x1c4)]=ps(0x234);clear(c,icon(z['playing']?ps(0x25d):ps(0x21b))),Q[ps(0x227)]=!z['canPrev'],r[ps(0x227)]=!z['canNext'],c[ps(0x227)]=!(z[ps(0x210)]||z[ps(0x235)]),A['classList'][ps(0x250)](ps(0x237),!!z['canSeek']),C(thumbUrl(z)),L(),requestAnimationFrame(w);}function C(N){const pM=pm;if(N===P)return;P=N;if(N){S[pM(0x25a)]=N,S[pM(0x25c)]['display']='',j['style'][pM(0x1c4)]=pM(0x234),n[pM(0x25c)][pM(0x23d)]=pM(0x1ce)+N+'\x22)';if(W[pM(0x1f8)])coverColor(N)[pM(0x1f7)](k=>{const pI=pM;if(k&&P===N)A[pI(0x25c)]['setProperty'](pI(0x1da),k);});}else{S[pM(0x266)](pM(0x25a)),S[pM(0x25c)]['display']=pM(0x234),j[pM(0x25c)][pM(0x1c4)]='',n['style']['backgroundImage']='none',clear(j,icon(z?.[pM(0x201)]?pM(0x1d9):z?.['browser']?pM(0x26b):pM(0x265)));if(W['coverAccent'])A[pM(0x25c)][pM(0x243)](pM(0x1da),W[pM(0x248)][pM(0x1c9)]);}}function L(){const pu=pm;if(!z){s['style']['width']='0%',I[pu(0x240)]=u['textContent']='';return;}const N=posOf(z);s['style']['width']=z['duration']>0x0?N/z[pu(0x1bf)]*0x64+'%':'0%',I[pu(0x240)]=z[pu(0x1bf)]>0x0?fmtTime(N):'',u[pu(0x240)]=z[pu(0x1bf)]>0x0?fmtTime(z[pu(0x1bf)]):'',y['classList'][pu(0x250)](pu(0x229),!(z['duration']>0x0));}function w(){const pq=pm,N=W[pq(0x1e3)]&&F[pq(0x26e)]>U['clientWidth']+0x2;U['classList'][pq(0x250)](pq(0x1c6),N);if(N)U[pq(0x25c)][pq(0x243)]('--np-shift',U[pq(0x246)]-F[pq(0x26e)]-0xc+'px');}const R=setInterval(()=>{const py=pm;if(z?.[py(0x20d)])L();},0x1f4);return a(),d(),{'el':A,'update'(N){J=N,d();},'setOpts'(N){const pH=pm,k=W[pH(0x1f8)];W={...NP_DEFAULTS,...N,'look':{...NP_DEFAULTS[pH(0x248)],...N[pH(0x248)]||{}}},a();if(k!==W[pH(0x1f8)])P=undefined;d();},'destroy'(){const pc=pm;clearInterval(R),Z[pc(0x263)](),clearTimeout(v);}};}
+import { api } from './api.js';
+import { h, clear, icon } from './ui.js';
+import { applyLook, LOOK_DEFAULTS } from './clock-face.js';
+export const fmtTime = (o) => {
+  if (!isFinite(o) || o < 0) o = 0;
+  const l = Math.floor(o % 60),
+    D = Math.floor(o / 60) % 60,
+    W = Math.floor(o / 3600);
+  return W
+    ? W + ':' + String(D).padStart(2, '0') + ':' + String(l).padStart(2, '0')
+    : D + ':' + String(l).padStart(2, '0');
+};
+export function posOf(o) {
+  if (!o) return 0;
+  const l = o.playing ? o.position + ((Date.now() - o.positionAt) / 1000) * (o.rate || 1) : o.position;
+  return o.duration > 0 ? Math.min(o.duration, Math.max(0, l)) : Math.max(0, l);
+}
+export const thumbUrl = (o) =>
+  o?.thumb ? api.url('/media/thumb?id=' + encodeURIComponent(o.id) + '&v=' + o.thumb) : null;
+export const appIconUrl = (o) =>
+  o && !o.internal ? api.url('/media/icon?id=' + encodeURIComponent(o.id) + '&size=32') : null;
+export const mediaCmd = (o, l, D) =>
+  api.post('/media/cmd', {
+    cmd: o,
+    id: l || null,
+    value: D ?? null,
+  });
+export function pickSource(o, l) {
+  if (!o) return null;
+  if (l) return o.sources.find((D) => D.id === l || D.app === l) || null;
+  return o.sources.find((D) => D.id === o.target) || null;
+}
+export function onMedia(o) {
+  let l = true;
+  api
+    .get('/media/state')
+    .then((J) => l && o(J))
+    .catch(() => {});
+  const D = api.on('media.state', o),
+    W = api.on('$connected', () =>
+      api
+        .get('/media/state')
+        .then((J) => l && o(J))
+        .catch(() => {})
+    );
+  return () => {
+    l = false;
+    D();
+    W();
+  };
+}
+export const setVolume = (o, l) =>
+  api
+    .post('/media/volume', {
+      id: o || null,
+      ...l,
+    })
+    .catch(() => null);
+let volState = null;
+const volSubs = new Set();
+let volHooked = false;
+function hookVolume() {
+  if (volHooked) return;
+  volHooked = true;
+  const o = () =>
+    api
+      .get('/media/volume')
+      .then((l) => {
+        volState = l;
+        volSubs.forEach((D) => D(l));
+      })
+      .catch(() => {});
+  api.on('media.volume', (l) => {
+    volState = l;
+    volSubs.forEach((D) => D(l));
+  });
+  api.on('$connected', o);
+  o();
+}
+export function onVolume(o) {
+  hookVolume();
+  volSubs.add(o);
+  if (volState) o(volState);
+  return () => volSubs.delete(o);
+}
+export const volIconName = (o) =>
+  !o || o.scope === 'none'
+    ? 'volume-off'
+    : o.muted || o.volume === 0
+      ? 'volume-x'
+      : o.volume < 34
+        ? 'volume'
+        : o.volume < 67
+          ? 'volume-1'
+          : 'volume-2';
+const SCOPE_TIP = {
+  inapp:
+    'Громкость внутри самого приложения — его собственный ползунок. Колёсико мыши тоже меняет громкость',
+  app: 'Громкость приложения в микшере громкости Windows. Колёсико мыши тоже меняет громкость',
+  player: 'Громкость плеера OmniDesk',
+  master: 'Общая громкость Windows: у приложения сейчас нет своего звука в микшере',
+  none: 'Нечем управлять: у приложения нет звука',
+};
+export const connectAppVolume = () => api.post('/media/volume/connect', {});
+export function volumeControl({ cls = '', interactive = true, onChange: onChange } = {}) {
+  let l = null,
+    D = null,
+    W = 5,
+    J = 0,
+    z = false;
+  const npBButton = h('button', {
+      class: 'np-b np-vb',
+      type: 'button',
+      title: 'Без звука',
+      onClick: (event) => {
+        event.stopPropagation();
+        if (!interactive || !l || !D || D.scope === 'none') return;
+        f(
+          {
+            toggleMute: true,
+          },
+          {
+            muted: !D.muted,
+          }
+        );
+      },
+    }),
+    n = h('i'),
+    S = h('b'),
+    npVbarElement = h(
+      'div',
+      {
+        class: 'np-vbar',
+      },
+      n,
+      S
+    ),
+    npVtrackElement = h(
+      'div',
+      {
+        class: 'np-vtrack',
+      },
+      npVbarElement
+    ),
+    npVpctElement = h('span', {
+      class: 'np-vpct',
+    }),
+    element = h(
+      'div',
+      {
+        class: 'np-vol ' + cls,
+      },
+      npBButton,
+      npVtrackElement,
+      npVpctElement
+    );
+  function X() {
+    const I = !D || D.scope === 'none';
+    element.classList.toggle('none', I);
+    element.classList.toggle('muted', !!D?.muted);
+    element.classList.toggle('master', D?.scope === 'master');
+    const u = I ? 0 : D.volume;
+    n.style.width = u + '%';
+    S.style.left = u + '%';
+    npVpctElement.textContent = I ? '—' : D.muted ? 'выкл' : u + '%';
+    clear(npBButton, icon(volIconName(D)));
+    npBButton.title = D?.muted ? 'Включить звук' : 'Без звука';
+    element.title = SCOPE_TIP[D?.scope || 'none'];
+    npBButton.disabled = I;
+  }
+  let F = null,
+    U = null;
+  function f(I, u) {
+    if (!l) return;
+    J = Date.now() + 800;
+    u &&
+      D &&
+      ((D = {
+        ...D,
+        ...u,
+      }),
+      X());
+    onChange?.(D);
+    F = {
+      id: l,
+      body: I,
+    };
+    if (U) return;
+    const q = () => {
+      if (!F) {
+        U = null;
+        return;
+      }
+      const y = F;
+      F = null;
+      setVolume(y.id, y.body);
+      U = setTimeout(q, 50);
+    };
+    q();
+  }
+  const i = (I) => {
+      I = Math.round(Math.max(0, Math.min(100, I)));
+      if (D && I === D.volume && !D.muted) return;
+      f(
+        {
+          volume: I,
+        },
+        {
+          volume: I,
+          muted: I > 0 ? false : D?.muted,
+        }
+      );
+    },
+    s = (I) => {
+      const u = npVbarElement.getBoundingClientRect();
+      return u.width ? ((I - u.left) / u.width) * 100 : 0;
+    };
+  npVtrackElement.addEventListener('mousedown', (event) => {
+    if (!interactive || event.button !== 0 || !D || D.scope === 'none') return;
+    event.preventDefault();
+    event.stopPropagation();
+    z = true;
+    element.classList.add('drag');
+    i(s(event.clientX));
+    const u = (y) => i(s(y.clientX)),
+      q = (y) => {
+        z = false;
+        element.classList.remove('drag');
+        i(s(y.clientX));
+        document.removeEventListener('mousemove', u);
+        document.removeEventListener('mouseup', q);
+      };
+    document.addEventListener('mousemove', u);
+    document.addEventListener('mouseup', q);
+  });
+  npVtrackElement.addEventListener('click', (event) => event.stopPropagation());
+  const M = onVolume((I) => {
+    W = I?.step || 5;
+    if (z || Date.now() < J) return;
+    D = l ? I?.sources?.[l] || null : null;
+    X();
+  });
+  X();
+  return {
+    el: element,
+    get info() {
+      return D;
+    },
+    set(I) {
+      if ((I || null) === l) return;
+      l = I || null;
+      J = 0;
+      D = l ? volState?.sources?.[l] || null : null;
+      X();
+    },
+    wheel(event) {
+      if (!interactive || !l || !D || D.scope === 'none' || !event.deltaY) return false;
+      event.preventDefault();
+      const volume = D.volume,
+        q = Math.max(1, Math.min(4, Math.round(Math.abs(event.deltaY) / 100)));
+      i(volume + (event.deltaY < 0 ? W : -W) * q);
+      return true;
+    },
+    destroy() {
+      M();
+      clearTimeout(U);
+    },
+  };
+}
+export const MODES = {
+  smart: 'Умный выбор — последнее игравшее',
+  pinned: 'Закреплённое приложение',
+  priority: 'По списку приоритета',
+  system: 'Как в Windows',
+};
+export const NP_DEFAULTS = {
+  layout: 'card',
+  source: '',
+  cover: true,
+  progress: true,
+  time: true,
+  controls: true,
+  app: true,
+  album: false,
+  blur: true,
+  coverAccent: false,
+  hideIdle: false,
+  hoverControls: false,
+  volume: true,
+  hoverVolume: false,
+  wheelVolume: true,
+  marquee: true,
+  look: {
+    ...LOOK_DEFAULTS,
+    radius: 18,
+  },
+};
+export const NP_LAYOUTS = [
+  ['card', 'Карточка'],
+  ['cover', 'Обложка'],
+  ['mini', 'Полоска'],
+  ['text', 'Только текст'],
+];
+const accentCache = new Map();
+async function coverColor(o) {
+  if (accentCache.has(o)) return accentCache.get(o);
+  const l = await new Promise((D) => {
+    const image = new Image();
+    image.crossOrigin = 'anonymous';
+    image.onload = () => {
+      try {
+        const canvas = document.createElement('canvas');
+        canvas.width = canvas.height = 16;
+        const z = canvas.getContext('2d', {
+          willReadFrequently: true,
+        });
+        z.drawImage(image, 0, 0, 16, 16);
+        const data = z.getImageData(0, 0, 16, 16).data;
+        let S = null,
+          j = -1,
+          m = 0,
+          X = 0,
+          F = 0;
+        for (let u = 0; u < data.length; u += 4) {
+          m += data[u];
+          X += data[u + 1];
+          F += data[u + 2];
+          const q = Math.max(data[u], data[u + 1], data[u + 2]),
+            y = Math.min(data[u], data[u + 1], data[u + 2]),
+            H = q ? (q - y) / q : 0;
+          q > 70 && H > j && ((j = H), (S = [data[u], data[u + 1], data[u + 2]]));
+        }
+        const U = data.length / 4,
+          [f, M, I] = j > 0.25 ? S : [m / U, X / U, F / U];
+        D('rgb(' + Math.round(f) + ', ' + Math.round(M) + ', ' + Math.round(I) + ')');
+      } catch {
+        D(null);
+      }
+    };
+    image.onerror = () => D(null);
+    image.src = o;
+  });
+  accentCache.set(o, l);
+  return l;
+}
+export function npCard(o, l = {}, { interactive = true, onEmpty: onEmpty } = {}) {
+  let W = {
+      ...NP_DEFAULTS,
+      ...l,
+      look: {
+        ...NP_DEFAULTS.look,
+        ...(l.look || {}),
+      },
+    },
+    J = null,
+    z = null,
+    P = null;
+  const npBgElement = h('div', {
+      class: 'np-bg',
+    }),
+    npImgElement = h('img', {
+      class: 'np-img',
+      alt: '',
+      draggable: false,
+    }),
+    npPhElement = h(
+      'div',
+      {
+        class: 'np-ph',
+      },
+      icon('music')
+    ),
+    npCoverElement = h(
+      'div',
+      {
+        class: 'np-cover',
+      },
+      npPhElement,
+      npImgElement
+    ),
+    npAppiconElement = h('img', {
+      class: 'np-appicon',
+      alt: '',
+      draggable: false,
+    }),
+    npAppnameElement = h('span', {
+      class: 'np-appname',
+    }),
+    npAppElement = h(
+      'div',
+      {
+        class: 'np-app',
+      },
+      npAppiconElement,
+      npAppnameElement
+    ),
+    F = h('span'),
+    npTitleElement = h(
+      'div',
+      {
+        class: 'np-title',
+      },
+      F
+    ),
+    npArtistElement = h('div', {
+      class: 'np-artist',
+    }),
+    npAlbumElement = h('div', {
+      class: 'np-album',
+    }),
+    s = h('i'),
+    npBarElement = h(
+      'div',
+      {
+        class: 'np-bar',
+      },
+      s
+    ),
+    I = h('span'),
+    u = h('span'),
+    npTimesElement = h(
+      'div',
+      {
+        class: 'np-times',
+      },
+      I,
+      u
+    ),
+    npProgElement = h(
+      'div',
+      {
+        class: 'np-prog',
+      },
+      npBarElement,
+      npTimesElement
+    ),
+    H = (N, k, B, e = '') =>
+      h(
+        'button',
+        {
+          class: 'np-b ' + e,
+          title: k,
+          onClick: (event) => {
+            event.stopPropagation();
+            if (interactive && z) mediaCmd(B, z.id);
+          },
+        },
+        icon(N)
+      ),
+    c = H('play', 'Пауза / воспроизведение', 'toggle', 'pri'),
+    Q = H('skip-back', 'Предыдущий', 'prev'),
+    r = H('skip-forward', 'Следующий', 'next'),
+    npCtlElement = h(
+      'div',
+      {
+        class: 'np-ctl',
+      },
+      Q,
+      c,
+      r
+    ),
+    Z = volumeControl({
+      interactive: interactive,
+      onChange: () => V(),
+    }),
+    npVpillElement = h('div', {
+      class: 'np-vpill',
+    }),
+    npCtlrowElement = h(
+      'div',
+      {
+        class: 'np-ctlrow',
+      },
+      npCtlElement,
+      Z.el
+    ),
+    npMainElement = h(
+      'div',
+      {
+        class: 'np-main',
+      },
+      npAppElement,
+      npTitleElement,
+      npArtistElement,
+      npAlbumElement,
+      npProgElement,
+      npCtlrowElement
+    ),
+    element = h(
+      'div',
+      {
+        class: 'wlook np',
+      },
+      npBgElement,
+      npCoverElement,
+      npMainElement,
+      npVpillElement
+    );
+  clear(o, element);
+  let v = null;
+  function V() {
+    const info = Z.info;
+    if (!info) return;
+    clear(
+      npVpillElement,
+      icon(volIconName(info)),
+      h('span', info.scope === 'none' ? '—' : info.muted ? 'выкл' : info.volume + '%')
+    );
+    element.classList.add('vol-flash');
+    clearTimeout(v);
+    v = setTimeout(() => element.classList.remove('vol-flash'), 1300);
+  }
+  element.addEventListener(
+    'wheel',
+    (event) => {
+      if (W.wheelVolume && z) Z.wheel(event);
+    },
+    {
+      passive: false,
+    }
+  );
+  npBarElement.addEventListener('click', (event) => {
+    if (!interactive || !z?.canSeek || !z.duration) return;
+    const k = npBarElement.getBoundingClientRect();
+    mediaCmd('seek', z.id, ((event.clientX - k.left) / k.width) * z.duration);
+  });
+  npAppElement.addEventListener('click', (event) => {
+    if (!interactive) return;
+    event.stopPropagation();
+    window.omni.invoke('main:show', 'player', {
+      tab: 'now',
+    });
+  });
+  function a() {
+    applyLook(element, W.look);
+    for (const [N] of NP_LAYOUTS) element.classList.toggle('npl-' + N, W.layout === N);
+    element.classList.toggle('no-cover', !W.cover);
+    element.classList.toggle('no-progress', !W.progress);
+    element.classList.toggle('no-time', !W.time);
+    element.classList.toggle('no-ctl', !W.controls);
+    element.classList.toggle('no-app', !W.app);
+    element.classList.toggle('no-album', !W.album);
+    element.classList.toggle('blur', !!W.blur);
+    element.classList.toggle('hover-ctl', !!W.hoverControls);
+    element.classList.toggle('no-vol', !W.volume);
+    element.classList.toggle('hover-vol', !!W.hoverVolume);
+  }
+  function d() {
+    z = pickSource(J, W.source);
+    const N = !z;
+    element.classList.toggle('idle', N);
+    element.classList.toggle('playing', !!z?.playing);
+    element.classList.toggle('hidden-idle', N && !!W.hideIdle);
+    onEmpty?.(N);
+    Z.set(z?.id);
+    if (N) {
+      F.textContent = 'Ничего не играет';
+      npArtistElement.textContent =
+        J?.error || (W.source ? 'Приложение не запущено' : 'Включите музыку в любом плеере');
+      npAlbumElement.textContent = '';
+      npAppnameElement.textContent = W.source ? W.source : 'Сейчас играет';
+      npAppiconElement.removeAttribute('src');
+      npAppiconElement.style.display = 'none';
+      C(null);
+      L();
+      return;
+    }
+    F.textContent = z.title || (z.playing ? 'Без названия' : '—');
+    npTitleElement.title = z.title;
+    npArtistElement.textContent = z.artist || (z.browser ? 'в браузере' : '');
+    npAlbumElement.textContent = z.album || '';
+    npAppnameElement.textContent =
+      z.name + (J.sources.length > 1 && !W.source ? ' · ' + J.sources.length : '');
+    const k = appIconUrl(z);
+    if (k)
+      ((npAppiconElement.style.display = ''),
+        npAppiconElement.dataset.src !== k &&
+          ((npAppiconElement.dataset.src = k), (npAppiconElement.src = k)),
+        (npAppiconElement.onerror = () => (npAppiconElement.style.display = 'none')));
+    else npAppiconElement.style.display = 'none';
+    clear(c, icon(z.playing ? 'pause' : 'play'));
+    Q.disabled = !z.canPrev;
+    r.disabled = !z.canNext;
+    c.disabled = !(z.canPlay || z.canPause);
+    element.classList.toggle('can-seek', !!z.canSeek);
+    C(thumbUrl(z));
+    L();
+    requestAnimationFrame(w);
+  }
+  function C(N) {
+    if (N === P) return;
+    P = N;
+    if (N) {
+      npImgElement.src = N;
+      npImgElement.style.display = '';
+      npPhElement.style.display = 'none';
+      npBgElement.style.backgroundImage = 'url("' + N + '")';
+      if (W.coverAccent)
+        coverColor(N).then((k) => {
+          if (k && P === N) element.style.setProperty('--w-accent', k);
+        });
+    } else {
+      npImgElement.removeAttribute('src');
+      npImgElement.style.display = 'none';
+      npPhElement.style.display = '';
+      npBgElement.style.backgroundImage = 'none';
+      clear(npPhElement, icon(z?.video ? 'film' : z?.browser ? 'globe' : 'music'));
+      if (W.coverAccent) element.style.setProperty('--w-accent', W.look.accent);
+    }
+  }
+  function L() {
+    if (!z) {
+      s.style.width = '0%';
+      I.textContent = u.textContent = '';
+      return;
+    }
+    const N = posOf(z);
+    s.style.width = z.duration > 0 ? (N / z.duration) * 100 + '%' : '0%';
+    I.textContent = z.duration > 0 ? fmtTime(N) : '';
+    u.textContent = z.duration > 0 ? fmtTime(z.duration) : '';
+    npProgElement.classList.toggle('unknown', !(z.duration > 0));
+  }
+  function w() {
+    const N = W.marquee && F.scrollWidth > npTitleElement.clientWidth + 2;
+    npTitleElement.classList.toggle('run', N);
+    if (N)
+      npTitleElement.style.setProperty(
+        '--np-shift',
+        npTitleElement.clientWidth - F.scrollWidth - 12 + 'px'
+      );
+  }
+  const interval = setInterval(() => {
+    if (z?.playing) L();
+  }, 500);
+  a();
+  d();
+  return {
+    el: element,
+    update(N) {
+      J = N;
+      d();
+    },
+    setOpts(N) {
+      const coverAccent = W.coverAccent;
+      W = {
+        ...NP_DEFAULTS,
+        ...N,
+        look: {
+          ...NP_DEFAULTS.look,
+          ...(N.look || {}),
+        },
+      };
+      a();
+      if (coverAccent !== W.coverAccent) P = undefined;
+      d();
+    },
+    destroy() {
+      clearInterval(interval);
+      Z.destroy();
+      clearTimeout(v);
+    },
+  };
+}

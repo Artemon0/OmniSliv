@@ -1,1 +1,1018 @@
-const p7=E;(function(o,l){const p5=E,D=o();while(!![]){try{const W=parseInt(p5(0x1b9))/0x1+parseInt(p5(0x264))/0x2+-parseInt(p5(0x231))/0x3*(parseInt(p5(0x273))/0x4)+parseInt(p5(0x239))/0x5+-parseInt(p5(0x28d))/0x6+-parseInt(p5(0x1fa))/0x7+-parseInt(p5(0x280))/0x8*(parseInt(p5(0x26b))/0x9);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x776a9));function p(){const pC=['BMvLza','0jRqU9go0yCG0yhqTDga0llqTDga0laG0l3qTsdqV9c+0ltrGTcY0lxrGnc20ltrKDc9lG','B25qyxrO','0jFqSncZ0ydrG9c30lJrGTgm','zwzMzwn0qwXSB3DLza','Ag9ZDgTLEq','0jJqT9c80lxqVDgr0l0','0jRrG9c00laG0yhqVTgf0ydqSnc90lJrGTgm','Dg9mB2nHBgvuAw1Lu3rYAw5N','C3rYAw5NAwz5','Bwf4','rw50zxi','0jtqVTc80ldrInc90y/rJYdqV9cW0l/qUTcW','yxv0Aa','y29Kzq','C2L6zq','zMLSDgvY','yxjYB3CTDxa','C2XPy2u','zM9SzgvYlw9Wzw4','0kpqTncW0lVqTDc90lJqTsdqVDcWingb0lxrGncY0lxrGnc1','0kpqTncW0lVqUngc0yW','BwvZC2fNzq','0jFqSnc/0lJrGDgm','zMLSzs1WBhvZ','m3b4','0kdqSnc30lZqTDga','l3vWBg9Hza','C3j2lxrY','0jlrI9c00lxqU9c40ylqTsdrHncW0lNqU9glinc40lVqUcdqV9cW0l/qUTc4','A2v5zg93BG','0jJqT9c80lxqVDc10l3qUngpinc90luG0yhqVTgf0ydqSnc90lxqVDgllIdqL9cW0lRrGngl0ylrJcdqSDc10lCG0yhqVTgf0ydqSnc90lxqVDc40y8/','0lpqVTgc0l7qSTc+imk3ia','CMvMCMvZAc1JDW','0jJqVngp','l2rLBgv0zq','0jFqSnc60ydrI9gc0yW','Dgv4DenVBNrLBNq','C3j2lxbHBMuGC3j2lxnMDha','mtC5mZuWmM95AM15yG','0j3qVTcY0yVqUsdrHncW0lNqUW','C2HLBgW6B3bLBG','zxjYB3i','CMvTB3zL','BwfW','0jlqSTc10ydrHq','mJiWmda1rvHpt2Xr','C3bSAxq','Bw9UBYbNCM93','0khqUTcW0yFqSngc0yWG0llrI9c00lxqU9c10l3qVDc+0luG0l3qScdqN9cA','zhjHz2XLyxzL','yM9T','0khqUTcW0yFqSngc0yZIGky','C3r5Bgu','mJq0r1jQC0fM','0j/qVTc00lRqU9go0yFqTDc90lJqTsdqVTgc0lZqTDc90lxqVDc+','ChjVzMLSzq','C3rHCNq','0kpqTncW0lVqUngc0yWGka','ywrK','AgfZ','BgvUz3rO','C29YDa','0j7rGDgc0ldqU9gm0l3rI9c1','ChjLCgvUza','B3zLCG','y29UDgfPBNm','ndbQsKjOANq','z3jVDYbJB2W','C21HBgWGzgLT','y3jLyxrLrgLYzwn0B3j5','imk3ienstey','B25tDgf0zq','ChjLDMvUDerLzMf1Bhq','BgfZDeLUzgv4t2y','l21RzgLY','0l7rInc40lhqUTcWoIa','l3jLywq/','imk3ia','cTcD0laG0yhqTDga0llqTDga0luG0lRqVTga0lFqUnc90ySG0l3qTDgciokaLcdrG9c00ldqU9gr0l3qVDc+0luG0l3qTsdqSTc10ydqVDgd0ylrJc4','mZaZndy1nML2sLbXDq','l3jLBMfTzq','CM91BMq','0k3rGTc+0lpqVIdrGDc10ydqSTc10ydqScdqSDc+0lVrJngi0luG0l3qTDgcincYingb0l/qUngb0lRqTs4','zwXSAxbZAxm','0khqUnc80llqVTc70lJrH9c10yhqUTcW0y8G0yhrGDgl0lVqUTcW','Cg9W','0j3qTsdqV9c+0ltqUTc70y7rH9c40ylrJngb0y8','0jRqVTc/0lJrGnc+0llqSngc0yWG0l/rG9gc0yW','qMfJA3nWywnL','y3jLyxrL','yxbWBgLJyxrPB24VEc1VBw5PlxnMDha','Cgf0Aa','B3bLBKrPCMvJDg9YEq','Ag9ZDa','Dgv4Da','Aw5WDxq','0l/qVTc00lpqVTgc0l7qSTc60ldIGky','y2XHC3nmAxn0','y2HHBMDL','y291BNq','DhjHC2GTmG','y3jSzG','C2v0rgf0yq','zMLSzs1Wzw4','BxrPBwu','0jFqSnc80lxqVDc40ylrJa','zMLUzeLUzgv4','0j7qSDc90l7qSTc40ylrJcaOrJuP','0j/rGncW0llqSdOG','Cgf0AezVCKzPBgu','C2HPzNrlzxK','ingi0yiU','zgLHBg9NoM9Wzw4','zM9SzgvYlxn5BwXPBMS','C3j2lwzPBgvZ','odKYmJG3C0TArLLP','CM93ihnTywXS','0jFqSncZ0ydrG9c30lJrGTgminc/0ldqV9c60ymG0yeG0j/qMG','zgvSzxrL','0khqVTgf0ydqSnc90lJrGTgm','CgvYBxm','0j/qTDga0lxqUnc80lxqVDc+0llqSngc0yW','CcbTB25V','0j/qSnc/0lRqScdqV9gd0yhrGTcWiokaLcdqV9c10ydqTDgc0ldrIDc40ylqTsdrGDgo0ltqScdrHncW0lNqU9glingbincF0jO','0jRqSnc60yprJIdqV9cW0l/qUTgdinc30ldqS9ga0ypqT9c40ylrJcdqVDcWingb0lxrGncY0lxrGa','zwXSAxbZAxmGz3jVDW','zMLSzxm','y2HLy2TLza','CM93','s2v5tw9K','y29S','C2v0','Aw52B2TL','CMvWBgfJzq','zgLZCg9Zzq','C3j2lwvKAxrVCG','l3nLCNzLCNmVC2z0Cc9VCgvU','ChjVz3jLC3m','zMLUza','Bw92zq','zgvS','0l7rGTc80lxqVDc10l3qVG','C3rHDgu','z2v0vMfSDwu','0j7rGTc60ydrI9gc0yWG0liG0ydqTDc00ldqUTgc0l7rGnc1','C29Tzq','zM9SzgvYlxnLyxjJAa','rgvS','DgfYz2v0','ywrKq29TBwfUza','zwrPDg9Y','zMLSzs1ZEw1SAw5R','su5qvvq','DgfIsw5KzxG','0j/rGncW0llqScdqTnc+0yhrGTgd0l/qSokaPG','y29WEq','C3j2lwvKAxqT','0khqUTcW0yFqSngc0yW','zMLSzq','l2rVD25SB2fK','zw5KC1DPDgG','0jlqU9cW0ltqTDc70lxrHG','0j3qScdrGDc10ydqSTc10ydqTsdrG9c20luG0lxrGDgc0yW6ia','DxbSB2fK','l3DYAxrL','C3j2lwzYB3C','0j7rGTc60ydrI9gc0yW','imk3incY0yVqTnc10lVqTDc90l4G','B2zM','y2fUy2vSzwq','AM9PBG','zhjHz292zxi','zM9SzgvYlxbSDxm','0jJqVngpinge0ldqUDc70laSinc90ldqV9ga0lJqVnc10yaGy29UzMLNlNLTBa','z2v0','0jJqVngpinc/0ldqV9c60lG','zgf0yvrYyw5ZzMvY','C2vYDMvYCY1KB3DUBg9Hzc1KAxi','0j7qSDc90l7qSTc40ylrJa','DgLUEsbTDxrLza','mJG4mtq2nMDAywfzDa','BMfTzq','C2f2zq','Bg9JywXLq29TCgfYzq','D2fYBMLUzW','lcdrGDc+incY0yhqTDc8ingb0l7qTnc10ydqTTc40lZrI9c8kq','DgHLBG','0khqUTcW0yFqSngc0yWGka','CMvKDwnL','0jFqSncZ0ydrG9c30lRqSa','ywrKrxzLBNrmAxn0zw5LCG','0klqSnc60l7qTsdqUnc80y8G0ypqTTc1inc10yhrGTgm','Cg9ZDa','C3bHBG','0j/rG9gc0yWG0yhqUTc+0l/qUnga0l7qSTcW0l0','icJqV9cW0l/qVTc6oIa','zM9SzgvYlxvW','0kFrGTc+inc30ldqS9ga0ypqT9c40ylrJcdqVDcWingb0lxrGncY0lxrGa','zM9JDxm','0j3qVTcY0l7qTsdqUnc80y8','Bw9UBW','C3j2lwz0B29S','y29YBMvYlwXLzNqTDxa','y3rYBeTLEq','AxrLBxm','zgL2','DgfNtMfTzq','Dg90ywW','zg9Uzq','C2HPzwXK','Bw9Kzq','C3rVCfbYB3bHz2f0Aw9U','l2XPC3q/','DMfSDwu','incY0lZqTDgb0ylqTsdrGDc+incY0yhqTDc8ingb0l7qTnc10ydqTTc40lZrI9c8','s2v5qq','CNvU','0jFqSncZ0ydrG9c30lJrGTgminge0ldqUDc70yVIGky','DhjPBq','0j3qVTcY0ldrJYdqV9cW0l/qUTcW','zg93BG','y2HLDNjVBI11Ca','C2vS','0kFqUngb0lVqVTc8oG','C3j2lwnOBw9K','C3j2lwvKAxqTBw9KywW','l3nLCNzLCNmVDhjHBNnMzxiV','C3rHCNrZv2L0Aa','C2LK','y2f0y2G','Aw5MBW','zw1WDhKGC21HBgW','zgLY','0j/qVTc00lRqU9go0yFqTDc90lJqTsdrG9c00ldqU9c10l3qVG','yMfY','mtCZmdfTvefHy1G','odbWEa','0kFrGTc10l3qUnc1','A2LUza','B3bLBLrLCM1PBMfS','zg93BMXVywq','BgLUAW','DgvZDa','ndu3ntG1wKruswPh','C3j2lwzYB3CGC3j2lwzOzwfK','B21UAq','A2v5'];p=function(){return pC;};return p();}import{api,qs}from'../api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x19c;let z=D[W];if(E['nAsvZA']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['CpjgUC']=P,o=arguments,E['nAsvZA']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['CpjgUC'](z),o[S]=z):z=j,z;},E(o,l);}import{h,clear,icon,btn,iconBtn,input,toggle,toast,guard,modal,confirmDialog,promptDialog,ctxMenu,bytes,dateTime,uid,pickFiles,pickFolder}from'../ui.js';import{loadMonaco,monacoTheme,langFor}from'../monaco.js';import{overlay}from'./servers-ui.js';const parentOf=o=>{const p6=E,l=o['replace'](/\/+$/,''),D=l[p6(0x287)]('/');return D<=0x0?'/':l[p6(0x24f)](0x0,D);},join=(o,l)=>o[p7(0x1e6)]('/')?o+l:o+'/'+l,baseName=o=>o[p7(0x1cb)](/\/+$/,'')['split']('/')[p7(0x293)]()||'/',TEXT_EXT=/\.(txt|log|md|conf|cfg|ini|env|json|ya?ml|toml|xml|html?|css|s?js|mjs|ts|py|rb|php|go|rs|java|kt|cs|c|h|cpp|sh|bash|zsh|service|timer|socket|sql|csv|lua|pl|properties|gitignore|dockerignore|htaccess|caddyfile|nginx|vhost|rules|list|sources|pub|crt|pem|key)$/i,looksText=o=>TEXT_EXT[p7(0x238)](o[p7(0x1fb)])||!/\.[^./]+$/[p7(0x238)](o[p7(0x1fb)])||o['name'][p7(0x229)]('.'),lastDir={'get':()=>{const p8=p7;try{return localStorage['getItem'](p8(0x1f7))||'';}catch{return'';}},'set':o=>{try{localStorage['setItem']('servers-download-dir',o);}catch{}}};export function createSftp(o){const p9=p7;let l=null,D=o[p9(0x1a1)]||'',W=[],J=new Set(),z=p9(0x1fb),P=0x1,n=null,S=![],j='idle';const g=new Map(),m=input({'cls':p9(0x26d),'placeholder':'/путь/к/папке','onEnter':N=>q(N['trim']()||'/')}),x=h('div',{'class':p9(0x1b8)}),X=h(p9(0x213),{'class':'srv-fstatus\x20tiny\x20muted'}),F=h('div',{'class':'srv-transfers'}),U=h(p9(0x213),{'class':p9(0x20f)},iconBtn(p9(0x24e),p9(0x26a),()=>q(parentOf(D))),iconBtn('house',p9(0x249),()=>q(s)),iconBtn(p9(0x25e),p9(0x1b1),()=>y()),m,btn('Папка',{'icon':'folder-plus','cls':'sm','title':'Новая\x20папка','onClick':()=>t()}),btn(p9(0x240),{'icon':p9(0x1e9),'cls':'sm','title':'Загрузить\x20файлы\x20с\x20ПК','onClick':async()=>C(await pickFiles({'multi':!![],'title':p9(0x20b)}))}),iconBtn(p9(0x20a),p9(0x1bb),async()=>{const pp=p9,N=await pickFolder(pp(0x1c2));if(N)C([N]);}),btn(p9(0x1e3),{'icon':p9(0x236),'cls':'sm','title':p9(0x26e),'onClick':()=>L([...J])}),iconBtn('square-terminal','Терминал\x20в\x20этой\x20папке',()=>o[p9(0x235)]?.(D))),f=h(p9(0x213),{'class':p9(0x263)},U,x,F,X),i=overlay(f);let s='/';const M=N=>{const pE=p9;j=N,o[pE(0x285)]?.(N);},I=(N,k,B)=>api[N]('/servers/sftp/'+l+k,B);async function u(N={}){const po=p9;if(S)return;const k=o[po(0x275)]();if(!k){M(po(0x1ee)),i[po(0x267)](po(0x22f),po(0x290));return;}M('connecting'),i['busy']('SFTP:\x20подключение\x20к\x20'+k['user']+'@'+k[po(0x1a3)]+'…');let B;try{B=await api[po(0x206)](po(0x1ce),{'profile':k['id'],...N});}catch(b){M('off'),i[po(0x267)](po(0x19c),b['message'],()=>u());return;}if(S){if(B?.['sid'])api[po(0x1d2)]('/servers/sftp/'+B[po(0x22a)])[po(0x22b)](()=>{});return;}if(B[po(0x242)]){M(po(0x1ee)),i[po(0x242)](B[po(0x242)],()=>u(N),()=>i['error'](po(0x274),po(0x23e),()=>u()));return;}if(B[po(0x24a)]){M('off'),i[po(0x24a)](k,B[po(0x24a)][po(0x23d)],B[po(0x24a)][po(0x253)],T=>u(T),()=>i['error']('Подключение\x20отменено','',()=>u()));return;}l=B[po(0x22a)],s=B['home']||'/',i['hide'](),M('on'),await q(D||B[po(0x276)]||s,!![]);}async function q(N,k=![]){const pl=p9;if(!l)return;try{const B=await I(pl(0x1f4),pl(0x21a)+qs({'path':N}));D=B[pl(0x1a1)],W=B[pl(0x212)],J=new Set(),m[pl(0x21b)]=D,o[pl(0x23f)]?.(D),Q();}catch(b){if(/закрыта/[pl(0x238)](b[pl(0x253)])){l=null,u();return;}if(k&&N!==s)return q(s);toast('Не\x20открыть\x20папку',b[pl(0x253)],pl(0x267));}}const y=()=>q(D);function H(){const pD=p9,N=z;return[...W][pD(0x27b)]((B,e)=>e[pD(0x22e)]-B[pD(0x22e)]||P*(N==='name'?B['name'][pD(0x1fd)](e['name'],'ru',{'numeric':!![],'sensitivity':'base'}):(B[N]??0x0)>(e[N]??0x0)?0x1:(B[N]??0x0)<(e[N]??0x0)?-0x1:0x0));}function c(N,k,B){const pW=p9;return h('div',{'class':['srv-fh',B],'onClick':()=>{P=z===N?-P:0x1,z=N,Q();}},k,z===N?icon(P>0x0?pW(0x223):'chevron-down',0xc):null);}function Q(){const pJ=p9,N=H(),k=h(pJ(0x213),{'class':pJ(0x23a)},c(pJ(0x1fb),pJ(0x25f),'n'),c(pJ(0x24c),pJ(0x257),'s'),c('mtime',pJ(0x243),'m'),c('mode','Права','p')),B=D!=='/'?r({'name':'..','path':parentOf(D),'dir':!![],'up':!![]}):null;clear(x,k,B,N[pJ(0x269)](r),N[pJ(0x27a)]?null:h(pJ(0x213),{'class':pJ(0x22d)},icon(pJ(0x250)),pJ(0x1c1)));const e=W[pJ(0x24d)](b=>J[pJ(0x279)](b[pJ(0x1a1)]));X['textContent']=W['length']+pJ(0x1b5)+(e[pJ(0x27a)]?pJ(0x1ed)+e[pJ(0x27a)]+(e[pJ(0x1d7)](b=>!b['dir'])?',\x20'+bytes(e[pJ(0x24d)](b=>!b[pJ(0x22e)])[pJ(0x202)]((b,T)=>b+T[pJ(0x24c)],0x0)):''):'');}function r(N){const pz=p9,k=h('div',{'class':[pz(0x1eb),J[pz(0x279)](N['path'])&&pz(0x224),N[pz(0x22e)]&&'dir'],'draggable':!N['up'],'title':N[pz(0x237)]?pz(0x292):'','onClick':B=>K(N,B),'onDblclick':()=>Z(N),'onContextmenu':B=>{const pP=pz;!N['up']&&!J[pP(0x279)](N[pP(0x1a1)])&&(J=new Set([N[pP(0x1a1)]]),Q()),Y(B,N);}},h(pz(0x213),{'class':'n'},icon(N['up']?pz(0x210):N[pz(0x22e)]?N[pz(0x237)]?pz(0x1b7):'folder':N[pz(0x237)]?pz(0x1dd):pz(0x1e4),0x10),h(pz(0x207),{'class':pz(0x291)},N[pz(0x1fb)])),h(pz(0x213),{'class':'s'},N['dir']?'':bytes(N[pz(0x24c)])),h(pz(0x213),{'class':'m'},N[pz(0x1ae)]?dateTime(N[pz(0x1ae)]):''),h(pz(0x213),{'class':pz(0x1c0),'title':N[pz(0x1be)]},N['up']?'':N[pz(0x218)]));if(!N['up'])k['addEventListener']('dragstart',B=>{const pn=pz;!J[pn(0x279)](N[pn(0x1a1)])&&(J=new Set([N['path']]),Q()),B['dataTransfer'][pn(0x1ac)](pn(0x1a0),JSON[pn(0x246)]([...J])),B[pn(0x1f6)][pn(0x241)]=pn(0x1d1);});return N[pz(0x22e)]&&(k['addEventListener'](pz(0x1f1),B=>{const pS=pz;B[pS(0x286)](),B[pS(0x219)](),k[pS(0x1a7)][pS(0x278)](pS(0x27e));}),k[pz(0x204)](pz(0x26f),()=>k[pz(0x1a7)][pz(0x268)]('over')),k['addEventListener']('drop',B=>{const pj=pz;B['preventDefault'](),B['stopPropagation'](),k[pj(0x1a7)][pj(0x268)](pj(0x27e)),G(B,N['path']);})),k;}function K(N,k){const pg=p9;if(N['up'])return;const B=H();if(k[pg(0x1b4)]&&n){const T=B['findIndex'](p0=>p0[pg(0x1a1)]===n),O=B[pg(0x1b0)](p0=>p0[pg(0x1a1)]===N[pg(0x1a1)]);if(!k['ctrlKey'])J=new Set();for(let p0=Math['min'](T,O);p0<=Math[pg(0x247)](T,O);p0++)J[pg(0x278)](B[p0][pg(0x1a1)]);}else k['ctrlKey']?(J[pg(0x279)](N[pg(0x1a1)])?J[pg(0x1bc)](N[pg(0x1a1)]):J['add'](N[pg(0x1a1)]),n=N[pg(0x1a1)]):(J=new Set([N[pg(0x1a1)]]),n=N[pg(0x1a1)]);Q();}function Z(N){const pm=p9;if(N[pm(0x22e)])return q(N[pm(0x1a1)]);if(looksText(N)||N[pm(0x24c)]<0x200*0x400)return d(N);L([N[pm(0x1a1)]]);}function Y(N,k){const px=p9,B=J['size']>0x1;ctxMenu(N,[k['up']?null:k[px(0x22e)]?{'icon':px(0x250),'label':px(0x1ec),'onClick':()=>q(k[px(0x1a1)])}:{'icon':px(0x1ad),'label':px(0x1d6),'onClick':()=>d(k)},k['up']?null:{'icon':px(0x236),'label':B?px(0x201)+J['size']+')':px(0x271),'onClick':()=>L([...J])},k['up']||B?null:{'icon':'pencil','label':px(0x1bf),'key':'F2','onClick':()=>v(k)},k['up']||B?null:{'icon':px(0x217),'label':px(0x1e0),'onClick':()=>a(k)},k['up']||B?null:{'icon':px(0x1e1),'label':px(0x19d),'onClick':()=>window['omni'][px(0x1ca)]('clipboard:write',k[px(0x1a1)])[px(0x200)](()=>toast(px(0x208),k['path']))},'-',{'icon':'folder-plus','label':px(0x221),'onClick':()=>t()},{'icon':px(0x255),'label':px(0x265),'onClick':()=>A()},{'icon':px(0x25e),'label':px(0x1f8),'key':'F5','onClick':()=>y()},k['up']?null:'-',k['up']?null:{'icon':px(0x1aa),'label':B?px(0x277)+J['size']+')':px(0x252),'key':px(0x1d9),'danger':!![],'onClick':()=>V([...J])}]);}x['addEventListener']('contextmenu',N=>{const pX=p9;if(N['target']!==x&&!N[pX(0x1da)]['classList']?.[pX(0x27f)]('empty'))return;ctxMenu(N,[{'icon':pX(0x1f2),'label':pX(0x221),'onClick':()=>t()},{'icon':pX(0x255),'label':'Новый\x20файл','onClick':()=>A()},{'icon':pX(0x1e9),'label':pX(0x21f),'onClick':async()=>C(await pickFiles({'multi':!![]}))},{'icon':pX(0x25e),'label':pX(0x1f8),'onClick':()=>y()}]);}),f[p9(0x1df)]=-0x1,f[p9(0x204)]('keydown',N=>{const pF=p9;if(N[pF(0x1da)][pF(0x214)]===pF(0x1de))return;const k=W[pF(0x1d0)](B=>J['size']===0x1&&J['has'](B[pF(0x1a1)]));if(N[pF(0x23c)]==='F5')N[pF(0x286)](),y();else{if(N[pF(0x23c)]==='Delete'&&J[pF(0x24c)])V([...J]);else{if(N[pF(0x23c)]==='F2'&&k)v(k);else{if(N[pF(0x23c)]===pF(0x248)&&k)Z(k);else{if(N['key']===pF(0x19e))q(parentOf(D));else N[pF(0x211)]&&N[pF(0x24b)]===pF(0x21d)&&(N['preventDefault'](),J=new Set(W['map'](B=>B['path'])),Q());}}}}}),x[p9(0x204)](p9(0x1f1),N=>{const pU=p9;N['preventDefault'](),N[pU(0x219)](),x[pU(0x1a7)][pU(0x278)]('over');}),x[p9(0x204)]('dragleave',N=>{const pf=p9;if(N[pf(0x1da)]===x)x['classList']['remove'](pf(0x27e));}),x[p9(0x204)]('drop',N=>{const pi=p9;N['preventDefault'](),N[pi(0x219)](),x['classList']['remove'](pi(0x27e)),G(N,D);});async function G(N,k){const ps=p9,B=N[ps(0x1f6)]['getData'](ps(0x1a0));if(B){const T=JSON['parse'](B)[ps(0x24d)](O=>O!==k&&parentOf(O)!==k&&!k[ps(0x229)](O+'/'));if(!T[ps(0x27a)])return;for(const O of T)if(!await guard(()=>I('post','/rename',{'path':O,'to':join(k,baseName(O))})))break;return y();}const b=[...N['dataTransfer'][ps(0x1c4)]][ps(0x269)](p0=>window[ps(0x23b)][ps(0x1b3)](p0))[ps(0x24d)](Boolean);if(b[ps(0x27a)])C(b,k);}async function t(){const pM=p9,N=(await promptDialog(pM(0x221),'',pM(0x1f5)))?.[pM(0x220)]();if(!N)return;if(await guard(()=>I(pM(0x206),pM(0x288),{'path':join(D,N)})))y();}async function A(){const pI=p9,N=(await promptDialog(pI(0x265),'',pI(0x1f3)))?.[pI(0x220)]();if(!N)return;const k=join(D,N);if(W[pI(0x1d7)](B=>B[pI(0x1fb)]===N))return toast(pI(0x205),N,pI(0x1fe));await guard(()=>I(pI(0x206),'/write',{'path':k,'text':''}))&&(await y(),d({'name':N,'path':k,'size':0x0}));}async function v(N){const pu=p9,k=(await promptDialog(pu(0x1bf),N[pu(0x1fb)],pu(0x20d)))?.[pu(0x220)]();if(!k||k===N[pu(0x1fb)])return;if(await guard(()=>I(pu(0x206),pu(0x28e),{'path':N[pu(0x1a1)],'to':k[pu(0x229)]('/')?k:join(parentOf(N['path']),k)})))y();}async function V(N){const pq=p9;if(!N[pq(0x27a)])return;const k=W[pq(0x24d)](b=>N['includes'](b['path'])),B=k['filter'](b=>b[pq(0x22e)]&&!b['link'])[pq(0x27a)],e=N['length']===0x1?'Удалить\x20«'+baseName(N[0x0])+'»'+(B?pq(0x21c):'')+'?':'Удалить\x20'+N[pq(0x27a)]+pq(0x1b5)+(B?pq(0x209)+B+pq(0x1ff):'')+'?';if(!await confirmDialog(e+pq(0x28c),{'title':pq(0x251),'ok':pq(0x252),'danger':!![]}))return;if(await guard(()=>I(pq(0x206),pq(0x260),{'paths':N})))y();}async function a(N){const py=p9;let k=(N[py(0x218)]||'644')[py(0x24f)](-0x3)['split']('')['map'](Number),B=![];const e=[[0x4,py(0x233)],[0x2,py(0x254)],[0x1,'Выполнение']],b=[py(0x1e7),'Группа',py(0x27c)],T=input({'cls':py(0x20e),'value':k[py(0x1f0)](''),'maxLength':0x3,'style':{'width':py(0x232)},'onInput':p1=>{const pH=py;/^[0-7]{3}$/['test'](p1)&&(k=p1['split']('')[pH(0x269)](Number),p0());}}),O=h(py(0x213),{'class':py(0x226)});function p0(){const pc=py;clear(O,h('div'),e['map'](([,p1])=>h(pc(0x213),{'class':'tiny\x20muted'},p1)),b[pc(0x269)]((p1,p2)=>[h(pc(0x213),{'class':'small'},p1),e['map'](([p3])=>{const pQ=pc,p4=h(pQ(0x1a5),{'type':'checkbox','checked':!!(k[p2]&p3)});return p4[pQ(0x204)](pQ(0x1a8),()=>{const pr=pQ;k[p2]=p4[pr(0x1c5)]?k[p2]|p3:k[p2]&~p3,T[pr(0x21b)]=k[pr(0x1f0)]('');}),h('div',p4);})]));}p0(),modal({'title':py(0x1b2)+N['name'],'icon':py(0x217),'body':h('div',{'class':py(0x1c8)},O,h(py(0x213),{'class':py(0x1c6)},h('span',{'class':py(0x282)},py(0x225)),T,h('span',{'class':'tiny\x20muted\x20mono'},N[py(0x1be)]||'')),N[py(0x22e)]?h('label',{'class':py(0x1ba)},toggle(![],p1=>B=p1),'Применить\x20ко\x20всему\x20внутри\x20папки'):null),'actions':[{'label':'Отмена'},{'label':'Применить','primary':!![],'onClick':async()=>{const pK=py,p1=await I('post','/chmod',{'path':N[pK(0x1a1)],'mode':T[pK(0x21b)],'recursive':B});toast('Права\x20изменены',''+T['value']+(p1[pK(0x1a9)]>0x1?pK(0x28b)+p1['count']+'\x20шт.':''),'success'),y();}}]});}async function d(N){const pZ=p9,k=await guard(()=>I('get',pZ(0x28a)+qs({'path':N['path']})));if(!k)return;const B=await loadMonaco(),e=h(pZ(0x213),{'class':pZ(0x1cd)}),b=h(pZ(0x207),{'class':pZ(0x1f9)},N[pZ(0x1a1)]+'\x20·\x20'+bytes(k[pZ(0x24c)])+(k[pZ(0x1ab)]?pZ(0x284):''));let T=k[pZ(0x1a4)],O=null;const p0=async()=>{const pY=pZ,p3=O[pY(0x1d5)]();await guard(()=>I(pY(0x206),pY(0x1ea),{'path':N['path'],'text':p3,'bom':k[pY(0x270)]}))&&(T=p3,b[pY(0x262)]=N[pY(0x1a1)]+'\x20·\x20сохранено\x20'+new Date()[pY(0x245)]('ru-RU'),y());};let p1;const p2=async()=>{const pG=pZ;if(O['getValue']()!==T&&!await confirmDialog(pG(0x25c),{'title':N[pG(0x1fb)],'ok':pG(0x261),'danger':!![]}))return![];return!![];};p1=modal({'title':N['name'],'icon':pZ(0x1ad),'wide':!![],'key':pZ(0x1e2)+N[pZ(0x1a1)],'body':h(pZ(0x213),{'class':pZ(0x1c8)},e,b),'actions':[{'label':pZ(0x261),'onClick':p2},{'label':pZ(0x1bd),'icon':pZ(0x1fc),'primary':!![],'onClick':async()=>{return await p0(),![];}}],'onClose':()=>O?.[pZ(0x1cc)]()}),p1['el']['classList']['add'](pZ(0x227)),O=B[pZ(0x1dc)][pZ(0x19f)](e,{'value':k['text'],'language':langFor(N['name']),'theme':monacoTheme(),'automaticLayout':!![],'fontSize':13.5,'fontFamily':'Cascadia\x20Code,\x20JetBrains\x20Mono,\x20Consolas,\x20monospace','minimap':{'enabled':![]},'scrollBeyondLastLine':![]}),O[pZ(0x1db)](B[pZ(0x1c7)]['CtrlCmd']|B['KeyCode']['KeyS'],()=>p0()),e['addEventListener'](pZ(0x25b),p3=>p3['stopPropagation']()),setTimeout(()=>O[pZ(0x20c)](),0x3c);}async function C(N,k=D){const pt=p9;if(!N?.['length']||!l)return;const B=N[pt(0x269)](O=>O[pt(0x26c)](/[\\/]/)[pt(0x293)]()),e=k===D?B[pt(0x24d)](O=>W[pt(0x1d7)](p0=>p0[pt(0x1fb)]===O)):[];if(e['length']&&!await confirmDialog(pt(0x1e8)+e[pt(0x24f)](0x0,0x5)[pt(0x1f0)](',\x20')+(e['length']>0x5?'…':'')+'.\x0aЗаменить?',{'title':pt(0x203),'ok':pt(0x1af)}))return;const b=uid();w(b,'up',B[pt(0x27a)]===0x1?B[0x0]:B[pt(0x27a)]+'\x20шт.',k);const T=await guard(()=>I(pt(0x206),pt(0x258),{'paths':N,'dir':k,'id':b}));if(!T)g['get'](b)?.['el'][pt(0x268)]();}async function L(N){const pA=p9;if(!N['length']||!l)return toast(pA(0x25a),'','warning');const k=await window[pA(0x23b)][pA(0x1ca)](pA(0x1b6),{'title':pA(0x244),'properties':[pA(0x1a2),pA(0x283)],'defaultPath':lastDir[pA(0x1f4)]()||undefined}),B=k?.[0x0];if(!B)return;lastDir[pA(0x1c9)](B);const e=uid();w(e,pA(0x222),N[pA(0x27a)]===0x1?baseName(N[0x0]):N[pA(0x27a)]+pA(0x1b5),B);const b=await guard(()=>I(pA(0x206),pA(0x1e5),{'paths':N,'dest':B,'id':e}));if(!b)g[pA(0x1f4)](e)?.['el'][pA(0x268)]();}function w(N,k,B,e){const ph=p9,b=h('i',{'style':{'width':'0%'}}),T=h(ph(0x207),{'class':'tiny\x20muted'},ph(0x1a6)),O=h(ph(0x213),{'class':ph(0x1c6)},iconBtn('x','Отменить',()=>api[ph(0x206)](ph(0x228)+N+'/cancel')[ph(0x22b)](()=>{}))),p0=h('div',{'class':ph(0x259)},icon(k==='up'?ph(0x1e9):ph(0x236),0xf),h(ph(0x213),{'class':ph(0x281),'style':{'gap':ph(0x256)}},h(ph(0x213),{'class':'row\x20small'},h(ph(0x207),{'class':ph(0x1c3)},B),T),h('div',{'class':ph(0x1cf)},b)),O);F[ph(0x27d)](p0),g[ph(0x1c9)](N,{'el':p0,'bar':b,'info':T,'actions':O,'kind':k,'target':e});}const R=api['on']('servers.transfer',N=>{const pv=p9,k=g['get'](N['id']);if(!k)return;const B=N[pv(0x215)]?Math[pv(0x28f)](N[pv(0x216)]/N['total']*0x64):N[pv(0x1d4)]===pv(0x216)?0x64:0x0;k[pv(0x230)][pv(0x272)]['width']=B+'%';if(N[pv(0x1d4)]===pv(0x21e))k[pv(0x22c)][pv(0x262)]=N['filesDone']+'/'+N[pv(0x1c4)]+'\x20·\x20'+bytes(N[pv(0x216)])+'\x20из\x20'+bytes(N[pv(0x215)])+pv(0x28b)+B+'%';else{k[pv(0x22c)][pv(0x262)]=N['state']===pv(0x216)?pv(0x25d)+bytes(N['total']):N[pv(0x1d4)]===pv(0x1ef)?pv(0x1d3):pv(0x289)+N[pv(0x267)],k['el'][pv(0x1a7)][pv(0x278)](N[pv(0x1d4)]),clear(k['actions'],N['state']==='done'&&k[pv(0x234)]===pv(0x222)?iconBtn(pv(0x1d8),'Показать\x20на\x20ПК',()=>window[pv(0x23b)][pv(0x1ca)](pv(0x266),k[pv(0x1da)])):null,iconBtn('x','Убрать',()=>{const pV=pv;k['el']['remove'](),g[pV(0x1bc)](N['id']);}));if(N[pv(0x1d4)]===pv(0x216)&&k[pv(0x234)]==='up')y();if(N[pv(0x1d4)]==='done')setTimeout(()=>{const pa=pv;k['el'][pa(0x268)](),g[pa(0x1bc)](N['id']);},0x3a98);}});return u(),{'el':f,'focus':()=>f[p9(0x20c)]({'preventScroll':!![]}),'fit':()=>{},'reconnect':()=>{l=null,u();},get 'state'(){return j;},get 'path'(){return D;},'dispose'(){const pd=p9;S=!![],R();if(l)api[pd(0x1d2)]('/servers/sftp/'+l)[pd(0x22b)](()=>{});}};}
+import { api, qs } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  input,
+  toggle,
+  toast,
+  guard,
+  modal,
+  confirmDialog,
+  promptDialog,
+  ctxMenu,
+  bytes,
+  dateTime,
+  uid,
+  pickFiles,
+  pickFolder,
+} from '../ui.js';
+import { loadMonaco, monacoTheme, langFor } from '../monaco.js';
+import { overlay } from './servers-ui.js';
+const parentOf = (o) => {
+    const l = o.replace(/\/+$/, ''),
+      D = l.lastIndexOf('/');
+    return D <= 0 ? '/' : l.slice(0, D);
+  },
+  join = (o, l) => (o.endsWith('/') ? o + l : o + '/' + l),
+  baseName = (o) => o.replace(/\/+$/, '').split('/').pop() || '/',
+  TEXT_EXT =
+    /\.(txt|log|md|conf|cfg|ini|env|json|ya?ml|toml|xml|html?|css|s?js|mjs|ts|py|rb|php|go|rs|java|kt|cs|c|h|cpp|sh|bash|zsh|service|timer|socket|sql|csv|lua|pl|properties|gitignore|dockerignore|htaccess|caddyfile|nginx|vhost|rules|list|sources|pub|crt|pem|key)$/i,
+  looksText = (o) => TEXT_EXT.test(o.name) || !/\.[^./]+$/.test(o.name) || o.name.startsWith('.'),
+  lastDir = {
+    get: () => {
+      try {
+        return localStorage.getItem('servers-download-dir') || '';
+      } catch {
+        return '';
+      }
+    },
+    set: (o) => {
+      try {
+        localStorage.setItem('servers-download-dir', o);
+      } catch {}
+    },
+  };
+export function createSftp(o) {
+  let l = null,
+    D = o.path || '',
+    W = [],
+    J = new Set(),
+    z = 'name',
+    P = 1,
+    n = null,
+    S = false,
+    j = 'idle';
+  const g = new Map(),
+    m = input({
+      cls: 'mono grow',
+      placeholder: '/путь/к/папке',
+      onEnter: (N) => q(N.trim() || '/'),
+    }),
+    srvFilesElement = h('div', {
+      class: 'srv-files',
+    }),
+    srvFstatusElement = h('div', {
+      class: 'srv-fstatus tiny muted',
+    }),
+    srvTransfersElement = h('div', {
+      class: 'srv-transfers',
+    }),
+    srvFtoolElement = h(
+      'div',
+      {
+        class: 'srv-ftool',
+      },
+      iconBtn('arrow-up', 'Вверх', () => q(parentOf(D))),
+      iconBtn('house', 'Домашняя папка', () => q(s)),
+      iconBtn('refresh-cw', 'Обновить (F5)', () => y()),
+      m,
+      btn('Папка', {
+        icon: 'folder-plus',
+        cls: 'sm',
+        title: 'Новая папка',
+        onClick: () => t(),
+      }),
+      btn('Загрузить', {
+        icon: 'upload',
+        cls: 'sm',
+        title: 'Загрузить файлы с ПК',
+        onClick: async () =>
+          C(
+            await pickFiles({
+              multi: true,
+              title: 'Что загрузить на сервер',
+            })
+          ),
+      }),
+      iconBtn('folder-up', 'Загрузить папку с ПК', async () => {
+        const N = await pickFolder('Какую папку загрузить на сервер');
+        if (N) C([N]);
+      }),
+      btn('Скачать', {
+        icon: 'download',
+        cls: 'sm',
+        title: 'Скачать выделенное на ПК',
+        onClick: () => L([...J]),
+      }),
+      iconBtn('square-terminal', 'Терминал в этой папке', () => o.openTerminal?.(D))
+    ),
+    srvPaneElement = h(
+      'div',
+      {
+        class: 'srv-pane srv-sftp',
+      },
+      srvFtoolElement,
+      srvFilesElement,
+      srvTransfersElement,
+      srvFstatusElement
+    ),
+    i = overlay(srvPaneElement);
+  let s = '/';
+  const M = (N) => {
+      j = N;
+      o.onState?.(N);
+    },
+    I = (N, k, B) => api[N]('/servers/sftp/' + l + k, B);
+  async function u(N = {}) {
+    if (S) return;
+    const k = o.profile();
+    if (!k) {
+      M('off');
+      i.error('Подключение удалено', 'Этого сервера больше нет в списке.');
+      return;
+    }
+    M('connecting');
+    i.busy('SFTP: подключение к ' + k.user + '@' + k.host + '…');
+    let B;
+    try {
+      B = await api.post('/servers/sftp/open', {
+        profile: k.id,
+        ...N,
+      });
+    } catch (error) {
+      M('off');
+      i.error('Не подключиться', error.message, () => u());
+      return;
+    }
+    if (S) {
+      if (B?.sid) api.del('/servers/sftp/' + B.sid).catch(() => {});
+      return;
+    }
+    if (B.hostkey) {
+      M('off');
+      i.hostkey(
+        B.hostkey,
+        () => u(N),
+        () => i.error('Подключение отменено', 'Ключ сервера не подтверждён.', () => u())
+      );
+      return;
+    }
+    if (B.auth) {
+      M('off');
+      i.auth(
+        k,
+        B.auth.need,
+        B.auth.message,
+        (T) => u(T),
+        () => i.error('Подключение отменено', '', () => u())
+      );
+      return;
+    }
+    l = B.sid;
+    s = B.home || '/';
+    i.hide();
+    M('on');
+    await q(D || B.start || s, true);
+  }
+  async function q(N, k = false) {
+    if (!l) return;
+    try {
+      const B = await I(
+        'get',
+        '/list?' +
+          qs({
+            path: N,
+          })
+      );
+      D = B.path;
+      W = B.items;
+      J = new Set();
+      m.value = D;
+      o.onPath?.(D);
+      Q();
+    } catch (error) {
+      if (/закрыта/.test(error.message)) {
+        l = null;
+        u();
+        return;
+      }
+      if (k && N !== s) return q(s);
+      toast('Не открыть папку', error.message, 'error');
+    }
+  }
+  const y = () => q(D);
+  function H() {
+    const N = z;
+    return [...W].sort(
+      (left, right) =>
+        right.dir - left.dir ||
+        P *
+          (N === 'name'
+            ? left.name.localeCompare(right.name, 'ru', {
+                numeric: true,
+                sensitivity: 'base',
+              })
+            : (left[N] ?? 0) > (right[N] ?? 0)
+              ? 1
+              : (left[N] ?? 0) < (right[N] ?? 0)
+                ? -1
+                : 0)
+    );
+  }
+  function c(N, k, B) {
+    return h(
+      'div',
+      {
+        class: ['srv-fh', B],
+        onClick: () => {
+          P = z === N ? -P : 1;
+          z = N;
+          Q();
+        },
+      },
+      k,
+      z === N ? icon(P > 0 ? 'chevron-up' : 'chevron-down', 12) : null
+    );
+  }
+  function Q() {
+    const N = H(),
+      srvFrowElement = h(
+        'div',
+        {
+          class: 'srv-frow srv-fhead',
+        },
+        c('name', 'Имя', 'n'),
+        c('size', 'Размер', 's'),
+        c('mtime', 'Изменён', 'm'),
+        c('mode', 'Права', 'p')
+      ),
+      B =
+        D !== '/'
+          ? r({
+              name: '..',
+              path: parentOf(D),
+              dir: true,
+              up: true,
+            })
+          : null;
+    clear(
+      srvFilesElement,
+      srvFrowElement,
+      B,
+      N.map(r),
+      N.length
+        ? null
+        : h(
+            'div',
+            {
+              class: 'empty small',
+            },
+            icon('folder-open'),
+            'Папка пуста — перетащите сюда файлы с ПК'
+          )
+    );
+    const e = W.filter((b) => J.has(b.path));
+    srvFstatusElement.textContent =
+      W.length +
+      ' шт.' +
+      (e.length
+        ? ' · выделено ' +
+          e.length +
+          (e.some((b) => !b.dir)
+            ? ', ' + bytes(e.filter((b) => !b.dir).reduce((b, T) => b + T.size, 0))
+            : '')
+        : '');
+  }
+  function r(N) {
+    const element = h(
+      'div',
+      {
+        class: ['srv-frow', J.has(N.path) && 'sel', N.dir && 'dir'],
+        draggable: !N.up,
+        title: N.link ? 'Символическая ссылка' : '',
+        onClick: (B) => K(N, B),
+        onDblclick: () => Z(N),
+        onContextmenu: (B) => {
+          !N.up && !J.has(N.path) && ((J = new Set([N.path])), Q());
+          Y(B, N);
+        },
+      },
+      h(
+        'div',
+        {
+          class: 'n',
+        },
+        icon(
+          N.up
+            ? 'corner-left-up'
+            : N.dir
+              ? N.link
+                ? 'folder-symlink'
+                : 'folder'
+              : N.link
+                ? 'file-symlink'
+                : 'file',
+          16
+        ),
+        h(
+          'span',
+          {
+            class: 'ellipsis',
+          },
+          N.name
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 's',
+        },
+        N.dir ? '' : bytes(N.size)
+      ),
+      h(
+        'div',
+        {
+          class: 'm',
+        },
+        N.mtime ? dateTime(N.mtime) : ''
+      ),
+      h(
+        'div',
+        {
+          class: 'p mono',
+          title: N.perms,
+        },
+        N.up ? '' : N.mode
+      )
+    );
+    if (!N.up)
+      element.addEventListener('dragstart', (event) => {
+        !J.has(N.path) && ((J = new Set([N.path])), Q());
+        event.dataTransfer.setData('application/x-omni-sftp', JSON.stringify([...J]));
+        event.dataTransfer.effectAllowed = 'move';
+      });
+    N.dir &&
+      (element.addEventListener('dragover', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        element.classList.add('over');
+      }),
+      element.addEventListener('dragleave', () => element.classList.remove('over')),
+      element.addEventListener('drop', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        element.classList.remove('over');
+        G(event, N.path);
+      }));
+    return element;
+  }
+  function K(N, k) {
+    if (N.up) return;
+    const B = H();
+    if (k.shiftKey && n) {
+      const T = B.findIndex((p0) => p0.path === n),
+        O = B.findIndex((p0) => p0.path === N.path);
+      if (!k.ctrlKey) J = new Set();
+      for (let p0 = Math.min(T, O); p0 <= Math.max(T, O); p0++) J.add(B[p0].path);
+    } else
+      k.ctrlKey
+        ? (J.has(N.path) ? J.delete(N.path) : J.add(N.path), (n = N.path))
+        : ((J = new Set([N.path])), (n = N.path));
+    Q();
+  }
+  function Z(N) {
+    if (N.dir) return q(N.path);
+    if (looksText(N) || N.size < 512 * 1024) return d(N);
+    L([N.path]);
+  }
+  function Y(N, k) {
+    const B = J.size > 1;
+    ctxMenu(N, [
+      k.up
+        ? null
+        : k.dir
+          ? {
+              icon: 'folder-open',
+              label: 'Открыть',
+              onClick: () => q(k.path),
+            }
+          : {
+              icon: 'file-pen',
+              label: 'Открыть в редакторе',
+              onClick: () => d(k),
+            },
+      k.up
+        ? null
+        : {
+            icon: 'download',
+            label: B ? 'Скачать (' + J.size + ')' : 'Скачать…',
+            onClick: () => L([...J]),
+          },
+      k.up || B
+        ? null
+        : {
+            icon: 'pencil',
+            label: 'Переименовать',
+            key: 'F2',
+            onClick: () => v(k),
+          },
+      k.up || B
+        ? null
+        : {
+            icon: 'shield',
+            label: 'Права доступа…',
+            onClick: () => a(k),
+          },
+      k.up || B
+        ? null
+        : {
+            icon: 'copy',
+            label: 'Копировать путь',
+            onClick: () =>
+              window.omni.invoke('clipboard:write', k.path).then(() => toast('Путь скопирован', k.path)),
+          },
+      '-',
+      {
+        icon: 'folder-plus',
+        label: 'Новая папка',
+        onClick: () => t(),
+      },
+      {
+        icon: 'file-plus',
+        label: 'Новый файл',
+        onClick: () => A(),
+      },
+      {
+        icon: 'refresh-cw',
+        label: 'Обновить',
+        key: 'F5',
+        onClick: () => y(),
+      },
+      k.up ? null : '-',
+      k.up
+        ? null
+        : {
+            icon: 'trash-2',
+            label: B ? 'Удалить (' + J.size + ')' : 'Удалить',
+            key: 'Del',
+            danger: true,
+            onClick: () => V([...J]),
+          },
+    ]);
+  }
+  srvFilesElement.addEventListener('contextmenu', (event) => {
+    if (event.target !== srvFilesElement && !event.target.classList?.contains('empty')) return;
+    ctxMenu(event, [
+      {
+        icon: 'folder-plus',
+        label: 'Новая папка',
+        onClick: () => t(),
+      },
+      {
+        icon: 'file-plus',
+        label: 'Новый файл',
+        onClick: () => A(),
+      },
+      {
+        icon: 'upload',
+        label: 'Загрузить файлы…',
+        onClick: async () =>
+          C(
+            await pickFiles({
+              multi: true,
+            })
+          ),
+      },
+      {
+        icon: 'refresh-cw',
+        label: 'Обновить',
+        onClick: () => y(),
+      },
+    ]);
+  });
+  srvPaneElement.tabIndex = -1;
+  srvPaneElement.addEventListener('keydown', (event) => {
+    if (event.target.tagName === 'INPUT') return;
+    const k = W.find((B) => J.size === 1 && J.has(B.path));
+    if (event.key === 'F5') (event.preventDefault(), y());
+    else {
+      if (event.key === 'Delete' && J.size) V([...J]);
+      else {
+        if (event.key === 'F2' && k) v(k);
+        else {
+          if (event.key === 'Enter' && k) Z(k);
+          else {
+            if (event.key === 'Backspace') q(parentOf(D));
+            else
+              event.ctrlKey &&
+                event.code === 'KeyA' &&
+                (event.preventDefault(), (J = new Set(W.map((B) => B.path))), Q());
+          }
+        }
+      }
+    }
+  });
+  srvFilesElement.addEventListener('dragover', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    srvFilesElement.classList.add('over');
+  });
+  srvFilesElement.addEventListener('dragleave', (event) => {
+    if (event.target === srvFilesElement) srvFilesElement.classList.remove('over');
+  });
+  srvFilesElement.addEventListener('drop', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    srvFilesElement.classList.remove('over');
+    G(event, D);
+  });
+  async function G(N, k) {
+    const B = N.dataTransfer.getData('application/x-omni-sftp');
+    if (B) {
+      const T = JSON.parse(B).filter((O) => O !== k && parentOf(O) !== k && !k.startsWith(O + '/'));
+      if (!T.length) return;
+      for (const O of T)
+        if (
+          !(await guard(() =>
+            I('post', '/rename', {
+              path: O,
+              to: join(k, baseName(O)),
+            })
+          ))
+        )
+          break;
+      return y();
+    }
+    const b = [...N.dataTransfer.files].map((p0) => window.omni.pathForFile(p0)).filter(Boolean);
+    if (b.length) C(b, k);
+  }
+  async function t() {
+    const N = (await promptDialog('Новая папка', '', 'Имя папки'))?.trim();
+    if (!N) return;
+    if (
+      await guard(() =>
+        I('post', '/mkdir', {
+          path: join(D, N),
+        })
+      )
+    )
+      y();
+  }
+  async function A() {
+    const N = (await promptDialog('Новый файл', '', 'Имя файла, например config.yml'))?.trim();
+    if (!N) return;
+    const k = join(D, N);
+    if (W.some((B) => B.name === N)) return toast('Такое имя уже есть', N, 'warning');
+    (await guard(() =>
+      I('post', '/write', {
+        path: k,
+        text: '',
+      })
+    )) &&
+      (await y(),
+      d({
+        name: N,
+        path: k,
+        size: 0,
+      }));
+  }
+  async function v(N) {
+    const k = (await promptDialog('Переименовать', N.name, 'Новое имя'))?.trim();
+    if (!k || k === N.name) return;
+    if (
+      await guard(() =>
+        I('post', '/rename', {
+          path: N.path,
+          to: k.startsWith('/') ? k : join(parentOf(N.path), k),
+        })
+      )
+    )
+      y();
+  }
+  async function V(N) {
+    if (!N.length) return;
+    const k = W.filter((b) => N.includes(b.path)),
+      length = k.filter((b) => b.dir && !b.link).length,
+      e =
+        N.length === 1
+          ? 'Удалить «' + baseName(N[0]) + '»' + (length ? ' вместе со всем содержимым' : '') + '?'
+          : 'Удалить ' +
+            N.length +
+            ' шт.' +
+            (length ? ' (папок: ' + length + ', со всем содержимым)' : '') +
+            '?';
+    if (
+      !(await confirmDialog(e + '\nНа сервере корзины нет — удалённое не вернуть.', {
+        title: 'Удаление на сервере',
+        ok: 'Удалить',
+        danger: true,
+      }))
+    )
+      return;
+    if (
+      await guard(() =>
+        I('post', '/delete', {
+          paths: N,
+        })
+      )
+    )
+      y();
+  }
+  async function a(N) {
+    let k = (N.mode || '644').slice(-3).split('').map(Number),
+      B = false;
+    const e = [
+        [4, 'Чтение'],
+        [2, 'Запись'],
+        [1, 'Выполнение'],
+      ],
+      b = ['Владелец', 'Группа', 'Остальные'],
+      T = input({
+        cls: 'mono',
+        value: k.join(''),
+        maxLength: 3,
+        style: {
+          width: '80px',
+        },
+        onInput: (p1) => {
+          /^[0-7]{3}$/.test(p1) && ((k = p1.split('').map(Number)), p0());
+        },
+      }),
+      srvChmodElement = h('div', {
+        class: 'srv-chmod',
+      });
+    function p0() {
+      clear(
+        srvChmodElement,
+        h('div'),
+        e.map(([, p1]) =>
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            p1
+          )
+        ),
+        b.map((p1, p2) => [
+          h(
+            'div',
+            {
+              class: 'small',
+            },
+            p1
+          ),
+          e.map(([p3]) => {
+            const p4 = h('input', {
+              type: 'checkbox',
+              checked: !!(k[p2] & p3),
+            });
+            p4.addEventListener('change', () => {
+              k[p2] = p4.checked ? k[p2] | p3 : k[p2] & ~p3;
+              T.value = k.join('');
+            });
+            return h('div', p4);
+          }),
+        ])
+      );
+    }
+    p0();
+    modal({
+      title: 'Права: ' + N.name,
+      icon: 'shield',
+      body: h(
+        'div',
+        {
+          class: 'col',
+        },
+        srvChmodElement,
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          h(
+            'span',
+            {
+              class: 'small dim',
+            },
+            'Числом:'
+          ),
+          T,
+          h(
+            'span',
+            {
+              class: 'tiny muted mono',
+            },
+            N.perms || ''
+          )
+        ),
+        N.dir
+          ? h(
+              'label',
+              {
+                class: 'row small',
+              },
+              toggle(false, (p1) => (B = p1)),
+              'Применить ко всему внутри папки'
+            )
+          : null
+      ),
+      actions: [
+        {
+          label: 'Отмена',
+        },
+        {
+          label: 'Применить',
+          primary: true,
+          onClick: async () => {
+            const p1 = await I('post', '/chmod', {
+              path: N.path,
+              mode: T.value,
+              recursive: B,
+            });
+            toast(
+              'Права изменены',
+              '' + T.value + (p1.count > 1 ? ' · ' + p1.count + ' шт.' : ''),
+              'success'
+            );
+            y();
+          },
+        },
+      ],
+    });
+  }
+  async function d(N) {
+    const k = await guard(() =>
+      I(
+        'get',
+        '/read?' +
+          qs({
+            path: N.path,
+          })
+      )
+    );
+    if (!k) return;
+    const B = await loadMonaco(),
+      srvEditorElement = h('div', {
+        class: 'srv-editor',
+      }),
+      b = h(
+        'span',
+        {
+          class: 'tiny muted',
+        },
+        N.path + ' · ' + bytes(k.size) + (k.crlf ? ' · CRLF' : '')
+      );
+    let text = k.text,
+      O = null;
+    const p0 = async () => {
+      const p3 = O.getValue();
+      (await guard(() =>
+        I('post', '/write', {
+          path: N.path,
+          text: p3,
+          bom: k.bom,
+        })
+      )) &&
+        ((text = p3),
+        (b.textContent = N.path + ' · сохранено ' + new Date().toLocaleTimeString('ru-RU')),
+        y());
+    };
+    let p1;
+    const p2 = async () => {
+      if (
+        O.getValue() !== text &&
+        !(await confirmDialog('Изменения не сохранены. Закрыть без сохранения?', {
+          title: N.name,
+          ok: 'Закрыть',
+          danger: true,
+        }))
+      )
+        return false;
+      return true;
+    };
+    p1 = modal({
+      title: N.name,
+      icon: 'file-pen',
+      wide: true,
+      key: 'srv-edit-' + N.path,
+      body: h(
+        'div',
+        {
+          class: 'col',
+        },
+        srvEditorElement,
+        b
+      ),
+      actions: [
+        {
+          label: 'Закрыть',
+          onClick: p2,
+        },
+        {
+          label: 'Сохранить',
+          icon: 'save',
+          primary: true,
+          onClick: async () => {
+            await p0();
+            return false;
+          },
+        },
+      ],
+      onClose: () => O?.dispose(),
+    });
+    p1.el.classList.add('srv-edit-modal');
+    O = B.editor.create(srvEditorElement, {
+      value: k.text,
+      language: langFor(N.name),
+      theme: monacoTheme(),
+      automaticLayout: true,
+      fontSize: 13.5,
+      fontFamily: 'Cascadia Code, JetBrains Mono, Consolas, monospace',
+      minimap: {
+        enabled: false,
+      },
+      scrollBeyondLastLine: false,
+    });
+    O.addCommand(B.KeyMod.CtrlCmd | B.KeyCode.KeyS, () => p0());
+    srvEditorElement.addEventListener('keydown', (p3) => p3.stopPropagation());
+    setTimeout(() => O.focus(), 60);
+  }
+  async function C(N, k = D) {
+    if (!N?.length || !l) return;
+    const B = N.map((O) => O.split(/[\\/]/).pop()),
+      e = k === D ? B.filter((O) => W.some((p0) => p0.name === O)) : [];
+    if (
+      e.length &&
+      !(await confirmDialog(
+        'На сервере уже есть: ' + e.slice(0, 5).join(', ') + (e.length > 5 ? '…' : '') + '.\nЗаменить?',
+        {
+          title: 'Загрузка',
+          ok: 'Заменить',
+        }
+      ))
+    )
+      return;
+    const b = uid();
+    w(b, 'up', B.length === 1 ? B[0] : B.length + ' шт.', k);
+    const T = await guard(() =>
+      I('post', '/upload', {
+        paths: N,
+        dir: k,
+        id: b,
+      })
+    );
+    if (!T) g.get(b)?.el.remove();
+  }
+  async function L(N) {
+    if (!N.length || !l) return toast('Выделите файлы или папки', '', 'warning');
+    const k = await window.omni.invoke('dialog:open', {
+        title: 'Куда сохранить',
+        properties: ['openDirectory', 'createDirectory'],
+        defaultPath: lastDir.get() || undefined,
+      }),
+      B = k?.[0];
+    if (!B) return;
+    lastDir.set(B);
+    const e = uid();
+    w(e, 'down', N.length === 1 ? baseName(N[0]) : N.length + ' шт.', B);
+    const b = await guard(() =>
+      I('post', '/download', {
+        paths: N,
+        dest: B,
+        id: e,
+      })
+    );
+    if (!b) g.get(e)?.el.remove();
+  }
+  function w(N, k, B, e) {
+    const b = h('i', {
+        style: {
+          width: '0%',
+        },
+      }),
+      T = h(
+        'span',
+        {
+          class: 'tiny muted',
+        },
+        'подготовка…'
+      ),
+      O = h(
+        'div',
+        {
+          class: 'row',
+        },
+        iconBtn('x', 'Отменить', () => api.post('/servers/transfer/' + N + '/cancel').catch(() => {}))
+      ),
+      p0 = h(
+        'div',
+        {
+          class: 'srv-tr',
+        },
+        icon(k === 'up' ? 'upload' : 'download', 15),
+        h(
+          'div',
+          {
+            class: 'grow col',
+            style: {
+              gap: '3px',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'row small',
+            },
+            h(
+              'span',
+              {
+                class: 'ellipsis grow',
+              },
+              B
+            ),
+            T
+          ),
+          h(
+            'div',
+            {
+              class: 'progress',
+            },
+            b
+          )
+        ),
+        O
+      );
+    srvTransfersElement.prepend(p0);
+    g.set(N, {
+      el: p0,
+      bar: b,
+      info: T,
+      actions: O,
+      kind: k,
+      target: e,
+    });
+  }
+  const R = api.on('servers.transfer', (N) => {
+    const k = g.get(N.id);
+    if (!k) return;
+    const B = N.total ? Math.round((N.done / N.total) * 100) : N.state === 'done' ? 100 : 0;
+    k.bar.style.width = B + '%';
+    if (N.state === 'run')
+      k.info.textContent =
+        N.filesDone + '/' + N.files + ' · ' + bytes(N.done) + ' из ' + bytes(N.total) + ' · ' + B + '%';
+    else {
+      k.info.textContent =
+        N.state === 'done'
+          ? 'готово · ' + bytes(N.total)
+          : N.state === 'canceled'
+            ? 'отменено'
+            : 'ошибка: ' + N.error;
+      k.el.classList.add(N.state);
+      clear(
+        k.actions,
+        N.state === 'done' && k.kind === 'down'
+          ? iconBtn('folder-search', 'Показать на ПК', () => window.omni.invoke('shell:open', k.target))
+          : null,
+        iconBtn('x', 'Убрать', () => {
+          k.el.remove();
+          g.delete(N.id);
+        })
+      );
+      if (N.state === 'done' && k.kind === 'up') y();
+      if (N.state === 'done')
+        setTimeout(() => {
+          k.el.remove();
+          g.delete(N.id);
+        }, 15000);
+    }
+  });
+  u();
+  return {
+    el: srvPaneElement,
+    focus: () =>
+      srvPaneElement.focus({
+        preventScroll: true,
+      }),
+    fit: () => {},
+    reconnect: () => {
+      l = null;
+      u();
+    },
+    get state() {
+      return j;
+    },
+    get path() {
+      return D;
+    },
+    dispose() {
+      S = true;
+      R();
+      if (l) api.del('/servers/sftp/' + l).catch(() => {});
+    },
+  };
+}

@@ -1,1 +1,1882 @@
-const r=E;(function(o,l){const Q=E,D=o();while(!![]){try{const W=-parseInt(Q(0x26f))/0x1+-parseInt(Q(0xf7))/0x2*(-parseInt(Q(0x125))/0x3)+parseInt(Q(0x189))/0x4*(parseInt(Q(0x150))/0x5)+parseInt(Q(0x281))/0x6*(-parseInt(Q(0x2b1))/0x7)+-parseInt(Q(0x1bb))/0x8*(-parseInt(Q(0x204))/0x9)+-parseInt(Q(0x240))/0xa+parseInt(Q(0x29a))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x6cee5));const native=window[r(0x11d)]||null;let navigateRef=null;window[r(0x2b0)]=!![],window[r(0x1ec)]={'invoke':async(o,...l)=>{const K=r;switch(o){case K(0x299):return{'url':location[K(0x10d)],'token':''};case'app:info':return{'version':native?.[K(0x162)]?.()||'','packaged':!![],'userData':'','mobile':!![],'appVersion':native?.[K(0x285)]?.()||''};case K(0x23c):if(native?.[K(0xe8)])native[K(0xe8)](String(l[0x0]?.[K(0xde)]??l[0x0]??''));else await navigator[K(0x14f)]?.[K(0x1bd)](String(l[0x0]??''));return!![];case K(0x244):return native?.['clip']?.()??await navigator['clipboard']?.[K(0x190)]?.()[K(0x203)](()=>'')??'';case K(0x18a):if(native?.['openUrl'])native[K(0x1f2)](String(l[0x0]));else window[K(0x235)](String(l[0x0]),K(0x26a));return!![];case K(0x144):return pcTool(K(0x1b6),{'path':String(l[0x0])});case'shell:show':return pcTool('open_folder',{'folder':String(l[0x0])[K(0x289)](/\\[^\\]*$/,'')});case'dialog:open':return(await import('./mobile-pick.js'))[K(0x293)](l[0x0]||{});case K(0x22f):return(await import('./mobile-pick.js'))[K(0x1cc)](l[0x0]||{});case K(0x202):case K(0xed):navigateRef?.(l[0x0]);return!![];case'app:relaunch':location[K(0x19f)]();return!![];default:return null;}},'on'(){},'send'(){},'pathForFile':()=>''};const {initApi,api,settings}=await import('./api.js'),{h,clear,icon,btn,toast,confirmDialog,guard,seg,toggle:toggleEl}=await import(r(0x1f6)),{MODULES,byId}=await import('./registry.js'),{initTheme}=await import(r(0x241)),look=await import(r(0x173)),phone=await import(r(0x1cd)),{playerTab,miniPlayer}=await import(r(0x268)),MOBILE=new Set(['dashboard','explorer',r(0x19b),r(0x232),r(0x1d7),r(0x14f),r(0x17f),r(0x210),r(0x262),r(0x12d),r(0x185),'audiobooks','ai','localai',r(0x145),r(0x171),r(0x2a5),'releases',r(0x24d),r(0xff),r(0x1a3),r(0xdf),r(0x1c4),r(0x188),r(0x21c),r(0x236),r(0x230),r(0x282),'booster',r(0x24c),'notifications',r(0x143),'passwords',r(0x28c),r(0x15d),r(0xf3),r(0x158),r(0x1e5),r(0x17b),'parental',r(0x287),r(0x134),'janitor','usb',r(0x23d),r(0x1f4),r(0x101),r(0x20c)]),GROUP_C={'Файлы':['#3b82f6',r(0x1d9)],'Продуктивность':[r(0x25c),'#f97316'],'Разработка':[r(0x16e),r(0x110)],'Интернет':[r(0x1d9),r(0x14e)],'Система':[r(0x14e),r(0x1e7)],'Утилиты':[r(0x27d),'#a855f7'],'$bottom':[r(0x258),r(0x16e)]},MOD_C={'ai':[r(0x109),'#6366f1'],'localai':[r(0x243),r(0x110)],'messenger':[r(0x110),r(0x19e)],'player':['#f43f5e',r(0x27d)],'audiobooks':[r(0x215),r(0x237)],'weather':[r(0x1b4),r(0x19e)],'notes':[r(0x16a),'#f59e0b'],'calendar':['#ef4444',r(0x215)],'clock':[r(0x110),'#6366f1'],'translator':[r(0x18c),r(0x183)],'currency':[r(0xe3),r(0x1de)],'passwords':['#475569','#1e293b'],'booster':[r(0x20f),r(0x156)],'explorer':[r(0x222),r(0x234)],'clipboard':[r(0x156),r(0x243)],'calculator':[r(0x215),r(0x29d)],'system':[r(0x14e),r(0x1de)],'audio':[r(0x27d),r(0x1e3)],'network':[r(0x1d9),r(0x195)],'servers':[r(0x15f),r(0x110)],'screentime':['#8b5cf6',r(0x27d)],'mail':[r(0x25c),r(0x20f)],'giveaways':['#22c55e',r(0x29f)],'releases':['#6366f1',r(0x156)],'downloader':[r(0x20f),r(0x215)],'dashboard':[r(0x21f),r(0x1f3)],'board':[r(0x1d9),r(0x109)],'docs':['#64748b',r(0x124)],'support':['#0ea5e9',r(0xe3)]},colorsOf=o=>MOD_C[o['id']]||GROUP_C[o['group']]||[r(0x21f),r(0x1f3)],chip=(o,l,D=0x16)=>h(r(0x1a1),{'class':r(0x1d6),'style':{'--c1':l[0x0],'--c2':l[0x1]}},icon(o,D)),content=document[r(0x119)]('content'),titleEl=document[r(0x119)](r(0x29b)),backEl=document[r(0x119)]('m-back'),navEl=document[r(0x119)](r(0x17d)),topEl=document[r(0xe9)](r(0x25a)),mounted=new Map();let current=null;const stack=[];async function navigate(o,l={},{push:push=!![]}={}){const Z=r;if(!byId[o]&&!TABS[o])return![];if(push&&current&&current!==o)stack[Z(0x225)](current);if(current){const W=mounted['get'](current);W?.['root'][Z(0x2a1)][Z(0x1f7)](Z(0x161));try{W?.[Z(0x279)]?.[Z(0x1b1)]?.();}catch{}}current=o,document[Z(0x1d3)][Z(0x14d)][Z(0x15a)]=o,titleEl['textContent']=TABS[o]?.['title']||byId[o]?.['title']||'OmniDesk',backEl[Z(0x2a1)][Z(0x116)]('on',stack['length']>0x0),syncNav();let D=mounted['get'](o);D?.['failed']&&(D[Z(0x220)][Z(0x1f7)](),mounted[Z(0x24a)](o),D=null);if(!D){const J=h(Z(0x1d5),{'class':[Z(0x2a4),Z(0x161),byId[o]?.[Z(0x219)]&&!TABS[o]&&Z(0x219),TABS[o]&&Z(0x27c)],'dataset':{'module':o}});content[Z(0x266)](J),D={'root':J,'mod':null},mounted[Z(0x1ff)](o,D),J[Z(0x266)](h(Z(0x1ad),{'class':Z(0x1be)},h(Z(0x1a1),{'class':'spinner'})));try{const z=TABS[o]?TABS[o]:(await import(Z(0x273)+o+Z(0x295)))[Z(0x224)];D['mod']=z,J['replaceChildren'](),await z['mount'](J,{'navigate':navigate,'params':l,'meta':byId[o]});}catch(P){return console[Z(0x21b)](P),D['failed']=!![],clear(J,h('div',{'class':'empty'},icon(Z(0x269)),h('b','Модуль\x20не\x20загрузился'),h('div',{'class':Z(0x18f)},String(P?.['message']||P)))),![];}}else D[Z(0x220)][Z(0x2a1)][Z(0x1d2)](Z(0x161)),D[Z(0x220)][Z(0x252)]['animation']=Z(0x24b),void D[Z(0x220)][Z(0x2a6)],D[Z(0x220)][Z(0x252)][Z(0x29e)]='';try{D[Z(0x279)]?.[Z(0xdc)]?.(l);}catch{}content[Z(0x214)]=0x0,topEl['classList'][Z(0x1f7)](Z(0x18e));if(!TABS[o])api['post'](Z(0x20d),{'id':o,'ms':0x0,'opened':!![]})['catch'](()=>{});return!![];}navigateRef=navigate;function syncNav(){const Y=r,o=current,l=W=>W==='player'?Y(0x185):W[Y(0x283)](Y(0xf1))?'phone':NAV[Y(0x20a)](([J])=>J===W)?W:Y(0x133),D=l(o);[...navEl[Y(0x251)](Y(0x1c7))][Y(0x205)]((W,J)=>{const G=Y,z=W[G(0x14d)]['id']===D;W[G(0x2a1)]['toggle'](G(0x161),z);if(z)navEl['style'][G(0x207)](G(0xeb),J);});}function back(){const t=r;try{if(mounted[t(0x1ce)](current)?.['mod']?.[t(0x18d)]?.())return;}catch{}const o=[...document['querySelectorAll'](t(0x2ac))][t(0x153)]();if(o){o[t(0x2b2)](new MouseEvent(t(0x13a),{'bubbles':!![]}));return;}const l=stack['pop']();if(l)navigate(l,{},{'push':![]});else{if(current!==t(0xe5))navigate(t(0xe5),{},{'push':![]});else native?.[t(0x193)]?.();}}function p(){const pM=['C2vYDMvYCW','l2XPBMSVCgLUzW','iZy1ytmWza','0jhqTDc3inc30llrG9c60la','zMXLEerPCMvJDgLVBG','0jxrIDgr','0khqVTc+0lhrIDc10l3qUngpinc4inc30llqVTc90lRqUcdqV9c+0y/qSTc70y/rJTgc0yhrJYdqSTc+incY0yhqV9c70yVqSTcW0y7rIDc40yuG0ypqSTc10ltqVTc80lVqTDc90lJrJ9gfie9TBMLezxnRinc90laG0lRqVTc80l/rJngo0ylqTDga0luU','B21UAq','y29TChv0zxi','B3bLBL93zwjZAxrL','0klqTDc80la','Bs1PBNjVDW','0jRqVTc80l/rJngo0ylqTDga','B3bLBLvYBa','DMfYkc0TywnJzw50ltiP','y2XVDwq','z2XVyMuTBg9JAW','lI91As5QCW','CMvTB3zL','C2vUza','0jRqSnc80lxrGncWingc0lxqU9c10ytqVTc90laG4OcuincY0lxqSs3qUTcW0lZqTDga0laG0j/qMIdqTnc70y8GrgLZy29YzcWGwM9VBsWGt0jt','Bs1OzxjV','zMXLEfDYyxa','C2v0uhjLzNm','0keG0lRqVTc80l/rJngo0ylqTDga0laG0l3qScdrGTc10lVqTDge0l7qVsdIGjqG0l3qSnc20lZqUngc0luSingh0ylqVTcX0ySG0yhqUTc+0l/qUnga0l7qSTcW0ylrJa','0jdqUTgg0lxqVDgc','C2v0','D2fU','Dg90ywW','C3rHBMrHBg9UztPVCgvU','y2f0y2G','nJe1mdz1wxLwwMm','zM9YrwfJAa','C2v0qxr0CMLIDxrL','C2v0uhjVCgvYDhK','yxjYB3CTBgvMDa','DM9SDw1LlxG','C29Tzq','Aw5MBW','y3vZDg9TAxPL','l3vZywDLl21VzhvSzq','l2XPBMSVDw5WywLY','i2vMndq0na','yM9HCMq','CMzN','0kFqSngb0ylrI9c1inc80l7qTngd0lVqUa','0llqVDc1inc00l7qVncWiokaLcdrH9c10ydqTDc3imkR','C2nYB2XSvg9W','i2y5nZmXnG','y2XPzw50v2LKDgG','0ylrKDc80l3qSngp','0khqUTc+0l/qUnga0ypqUDgc0luG0ylqTDc60yhrGIdqVDcWingc0lxqU9c10ytqVTc90lu','zNvSBa','y2XVC2vZDa','zxjYB3i','D2vHDgHLCG','BM90AwzPy2f0Aw9UCW','0jtqVTcX0ydrI9c5inc00lxqVDgm','DMfYkc0TywnJzw50kq','CM9VDa','Bs1OzxjVlxrVCa','iZnIodjMnG','z2XVyMu','zgvMyxvSDa','ChvZAa','AxrLBxm','0j7rGTcY0y/qT9cW0ylrJd8','BM93CMfW','Bs1UyxyTCgLSBa','Dgv4DgfYzwe','z3jPzfrLBxbSyxrLq29SDw1UCW','C2HPzwXKlwnOzwnR','0j7rHnc+0ydqVnc70lxqVDc40lu','inghia','zgLHBg9NoNnHDMu','yxvKAw8','0j3qUngh0lxqS9c+inc90luG0l3qSngi0lVqVTgb0yW','y2fSy3vSyxrVCG','0keG0ylqTDc70lxrHnc+0l3qScdqVDcWincF0jO','iZfKngvKoa','B3bLBG','C3LZDgvT','i2uXmwq0oa','0yhqSTc10ylqU9cW0y8','0khqUTc+0l/qUnga0l7qSTcW0l3qVIdqVDcWingc0lxqU9c10ytqVTc9','0j7qSDgj0lJqUsdqSDgd0ytqTDgainc+0lhqVnc10l3qSa','Bw9UAxrVCG','y2XPCgjVyxjKoNDYAxrL','y3j5Chq','yMvSBa','y2fYzcbTlwnSAxa','nde5mtCZmgfPBLnNvW','lI90AgvTzs5QCW','Bg9JAW','iZyZnJzMmq','y2XPCgjVyxjKoNjLywq','CMvMCMvZAc1JDW','BgvMDa','y29S','CMvZDgfYDa','Bs13CMfW','zgvSzxrL','BM9Uzq','BwfPBNrLBMfUy2u','CgnIDwLSzgvY','0kdqUngb0ypqUDgc0luG0l/qSnc70yZrHTc10lWG0lJqU9c4ingb0ylqUnc70yprGDc+0lWSinc40lVqUcdrGDc00lxqU9cW0lNrGTc1ingc0lxqU9c10ytqVTc9inc80l7qVDc40ylqVTga0l7qVa','Bs1NCMLK','Bs1VChrYB3C','CxvLCNLtzwXLy3rVCKfSBa','C3r5Bgu','Cg93zxi','x19VBw5Pq2i','0ltqVTc80laG4Ocuingb0ydqSnc30ym','0jRqVTc80l/rJngo0ylqTDgainc90laG0yhqSTgp0lFqUa','z2v0qM91BMrPBMDdBgLLBNrszwn0','iZK0ytnIoa','mcaWidq0idq0','lM0TDg9W','D2vIy2fT','i2y1owuWyG','lM1VzhvSzq','DM9SDw1L','Ag91C2u','0jpqVTgc0l7qSTc+','l3bJl3rVB2W','C2nYzwvUDgLTzq','0khqSTgp0lFrJcdqV9c+inc00l7qVncW0yJqVDc10lKG0yhqTDgc0lG','Bs1Hy3rZ','y2XHC3m','yxbWzw5Kq2HPBgq','zMXVB3i','lI9TB2jPBguTCgXHEwvYlMPZ','yNvN','x2jSyw5R','y2HLDNjVBI1YAwDODa','BM93','DMLICMf0zq','lNrHyNmSic5Tlw5HDIWGlM0TDg9WlcaUA2fYlwjHCG','ndC1nJC5yLfxs09z','C29YDa','0j/qTDga0lxqT9cW0lprGngd0lFqUTcW','Aw5JBhvKzxm','lI9TB2r1BgvZlW','0klqTDc70lxrHnc+0l0G0lGG0lRqVTc80l/rJngo0ylqTDgainga0ldqSDc+0ylqSngo0yiG0llqVnc10yhrGTc1lcdqV9c+0lRqScdqVTc90lGG0liG0l7qTnc90l7qUsdrGDc10ylqUcbxAs1gAs4G0j7qSDc90l7qSTc40ylqTsdqV9ga0lJqU9c+0lBqTDc90lJqTsWG0yFrGTc+0lhrIYdrGncW0lhqVTgc0ldrGTgminc4incY0l3qTsdqTnc+0lZqSc4','yxbRug9YDa','y2LYy2XLlxG','C2vHCMnOlxG','Bw9Kzq','Bw9K','C20GzgfUz2vY','0jtqVTcX0ydqVTc5inc90l7rH9c4','Bs10ywi','i2vJndG5oq','ue9tva','z3jVDYbZBwfSBa','x2fKyxb0','nK5QyNfTvq','BMv0D29YAW','C3rHCNrZv2L0Aa','0j7qL9cJ','yxbWvMvYC2LVBG','0klqTDc70lxrHnc+0l0','C3bHy2u','Ahr0CdOVl3D3DY53mY5VCMCVmJaWmc9ZDMC','CMvWBgfJzq','Bs1SAxzL','BgLUAW','CMvJB3jKzxi','z3jVDW','CM91Dgu','imk3ia','0jpqSnc70lxrGnc10y8','0klqTDc60yhrGIdrGsdrGTc10lVqTDge0l7qVDcWiokaLcdqVDcWincF0jOSingb0lRqVTc/0lJrGnc+0llqSnc90l3qVTc1inc90laG0j/qMIdIGjqG0l3qScdrGTc10lVqTDge0l7qVq','Bgf5B3v0lwDYAwq','CgLJA09Uugm','0j7qSDc90l7qSTc70lxqVDc40luG0l3qTsdrG9gb0ylqSnc90l7qSTc40lVqVTgb0yW','lMPZ','CMvSyxK','BwvZC2fNzq','Ag9ZDg5HBwu','yMfJA2vUzdPPBMzV','mZmWmtC0ow1LrhDXzq','Bs10AxrSzq','Bs1OzxjVlwLJ','i2vHntGWyW','yw5PBwf0Aw9U','iZG0y2mXnG','jgjVDhrVBq','y2XHC3nmAxn0','Bwf4','y2fUy2vSx3nODxrKB3DU','Bw9KDwXL','y3vYCMvUy3K','B2zMC2v0v2LKDgG','inc0ia','i2i5mwmXyW','0jFqSncX0lVqVTc60lJrGnc+0llqSngc0yWG0lRqVTc80l/rJngo0ylqTDgapW','AgvSCgvYCW','DgHLBG','lM1VzgfSlwjHy2S','l3rHyMXLDc9WywLY','CgXHEq','Aw5ZDgfSBa','B21UAu1VyMLSzq','mZK4mdiYohnizxzftW','zgLZCgf0y2HfDMvUDa','BMfTzq','C3rYB2TLrgfZAg9MzNnLDa','0jxrGDc70lGG0lRqVTc80l/rJngo0ylqTDgaincY0yVqUTc70y7rH9c10l0Sinc90laG0y3qUTga0ldqVDc1inc/0l7qTnc60lVrJTgh0lxqVDc40y8G0l/qVTgp0llqUngc0yhrJYdcQ9cs0lRqU9go0yFqUngc0yWG0lRqVTc80l/rJngo0ylqTDgaWRS6ia','0jRqVTc80l/rJngo0ylqTDgaimkR','0jRqSnc80lxrGncWinc60ldqUIdqSTc10lhqUTcW','lIdqODc60ldrH9cW0lxrGTgb0y8G0yeG0lRqVTc80l/rJngo0ylqTDga0laU','0jlrGDc1','BwfW','l3bOB25Ly2fTl2nVBMzPzW','C2HVDW','Dg9mB2nHBgvtDhjPBMC','Dgv4Da','BgLUA3zPzxC','iZDJnwnMzG','BxvZAwm','0khqTDc50yFqSngboIa','iZiYyZu1zq','l21LzgLHl3zVBhvTzq','Ag9Tzq','Bs10AwXL','y2XPy2S','y29WEq','CxvLCNLtzwXLy3rVCG','0j7qSDc90l7qSTc70lxqVDc40luG','ls1P','DhjPBq','BwfPBJPZAg93','CMjN','0ktqSnc50lVrIYdrGTc10lVqTDge0l7qVDcW','Bs1ZDgfJAW','CgHVBMu','zMLUza','C3vWCg9YDa','0jRqSnc80lxrGncWinc90luG0lFqSnc/0yprGDgc0lJqU9cW0yhrJa','zg93BMXVywq','DMfSDwu','ntrIB1Ptteq','l3n5CY9ZDgf0Awm','yxbW','0j3qSnc50ylqUcdqVnc+0ltrG9c70yW','C21HBgWGzwXSAxbZAxm','AgfZ','Bw9IAwXL','0khqUTga0yVqSTcW0ylrJcdrGTc10lRrGDgcicJrGTc+0lVrJnc60l4GWQVqNDc+0llqVTc1ingd0llqTDc00l7qVnc70lxqVDc40lxcUYK','z2L2zwf3yxLZ','0jRqSnc6inc90laG0j/qMG','yNjVD3nLCMjHy2T1Ca','zMLSzxm','0j7rGTc60ydqVTc50ylqTsdqVDcWincF0jOGWQVqKTc10lhqUTcWingbingc0lxqU9c10ytqVTc90ldcUW','0kpqSTc10ltqVTc80lVqTDc90lJrJYdrGTc10lVqTDge0l7qVDcWinc90laG0j/qMG','qKDt','C21HBgWGBxv0zwqGBs1JBgLWlw1PBMu','CM9JA2v0','zgLZCgXHEq','iZHInwnMnG','0kmG0llqSngbia','B3bLBLbHz2u','ChjVz3jLC3m','B3jPz2LU','DgL0Bgu','0j/qSngd0lFqSa','iZbLytvLoq','0jlqUTc70y7rH9c10l3qUnc1ingbingc0lxqU9c10ytqVTc90la6inc90laG0j/qMIdqVTgc0lRrGnc+0lNrGTc1imkR0klqTDc70lxrHnc+0l3cUYdIHPiGWQVqKTc60lVrJTgh0lxqVDc40luG0yeG0ylqTDc70lxrHnc+0l3qSmk7lG','C3rHz2u','0jZqVTc00ypqU9c4','ChjLzNm','D2fRzuLUzM8','Dg9Nz2XL','C2vJDxjLvxjS','C2XLzxa','z2v0rwXLBwvUDej5swq','yxbRvMvYC2LVBG','ingc0lxqVncWlIdcQ9cA0ldqUIdqVDcWincF0jRcUYdIGjqG0yBqSTc10ylqScdqUcdqVTcX0l7qUcdqUnc3imkR0j7rHnc+0ydqVnc70lxqVDc40y/cUYbpBw5PrgvZAYdqVDcWinc60l7qVnc/0yZrJTgc0lxrGnc1lG','y2LYy2XL','t21UAu5HDgL2zq','Bg9Hza','0j/rGnc40lVqVTc20lxqVDc40luG','0jtqVTcX0ydrI9c5incY0lxrH9c10ya','Bs1OzxjVlwjVDa','CM90yxrLlwnJDW','zMLSDgvY','iZq3ntu2oq','otiYnZDgExj6ufu','zgLZyY0Z','CgvUzgLUzW','0j7qSDc90l7qSTc70lxqVDc40luG0l3qTsdqVDcW0lNqTnc10l3qVG','Bs1SAw5R','0khqSTgp0lFrJcdrGsdqUTc+0lZqV9gm0y7rGTc10ydqVTc8','0khqVTc+0lhrIDc10l3qUngpinc4inc30llqVTc90lRqUcdrGTc10lVqTDge0l7qVDcWiokaLcdqSTc+incY0yhqV9c70yVqSTcW0y7rIDc40yuG0ypqSTc10ltqVTc80lVqTDc90lJrJ9gfie9TBMLezxnRinc90laG0lRqVTc80l/rJngo0ylqTDga0luUincD0ypqTTc90laG0llqTDga0yhqUngpinc/0ydqUnc70l7qTTc10l3qUngpidaUmI4Winc40lVqUcdqVDc+0llqTDc1lG','0kprGDgc0ldqVDcW0llqU9c40llqSngo4OcMinc/0ydqUnc70l7qTTc10l3qUnc1inc/0lxrGnc10lFqSnc/0yprGDgc0lJrGTgb0y8G0yhqSnc80l4','D29YA3nWywnLCW','zw50CMLLCW','0khqSTgp0lFrJcdrH9c10ydqTDc3ingb0lxrGncY0lxrGa','y2XPCgjVyxjKlMnOyw5Nzwq','0j3qTsdqV9c+0lVrG9gh0lJqU9c+0yhrJa','BwfZDgvY','Bw9KDwXLCW','C2nHBM5LCG','Bs1YAw5N','C3bSAxq','C3vJy2vZCW','Bs1OzwXSBW','0j7rGTc60ydqVTc50ylqTsdqVDcWincF0jOGWQVqK9ga0ldrHnc40yFqTDgb0lRqUnc5inc/0lVqSnc90yJqTDgcWRSG0lGG0llqUTc70y7rH9c40ylqTsdqTDcZ0l4','Bw91C2vKB3DU','0j/rGnc+0lprGncW0lZqVncWoIbuzwXLz3jHBsWGu3rLyw0Sincr0lVqVTc60l3qVTgc4OcM','C2XPy2u','y2XPCgjVyxjKlwnVChK','C2vUDa','l3n5CY9ZDgf0CW','CgfYC2u','zMXHDe1HCa','CgHVBMuTy2XPCa','yxDHA2u','C2HLBgW6B3bLBG','BwvZC2vUz2vY','Bs10AwXLlxq','Bs1JAgLWCW','BMvLzfbLCM1PC3nPB24','0j/rGnc+0llqVTc00l3qUnc6inc/0l4G0l/qSnc80y/rGTc4ingc0lxqU9c10ytqVTc90la6inc+0ylqUTga0yVrGTgmlcdqV9c+0ltqTDc70lJrGTgm0yhrJYWG0l7rGTc/0ydqSncY0lJrGTgminc90laG0j/qMG','CM91BMq','ywnJzxnZ','B3zLCMzSB3Dy','zgf0yxnLDa','iZeWyJK4mq','y2XPCgjVyxjK','nvHuALfpsG','0jZrG9c30yVqUTcWinc4inc60ldrGncW0l7qUTc1iokaLcdqSIdcQ9cF0lVqTDc10ydqTCk7','z2v0sg91CNm','Cg9W','Bs1ZDW','0j/qU9cW0l3rInc10yiG0lGG0llrGTc+0ydqVTc5ingn0lRrGncW0l0','i2e4ntvMnW','BM90Awz5u2v0','zg9JCW','z3jVDxa','DgfI','BM90Awz5uMvXDwvZDa','0j7rGTc60ydrI9gc0l4G0liG0lhrGncW0ypqT9c10ydqTq','A2v5CW','zMXLEa','iZmZnde1nq','BgfU','ywn0AxzL','CgnwzxjZAw9U','Aw5WDxq','AM9PBG','0ktqVTc9','iZfLm2e4yq','C20GChjPBwfYEq','CMvZDwX0','DMLLD0jVEa','i2zHy2mXnq','0j3qScdqUTc+0lZqV9gm0y7rGTc10ydqTsdqV9c+0lRqScdqVDc40yFqTDcZ0l4G0l3qTsdqUTc+0l/qUnga0l7qSTcW0lVqUa','ChjPBwfYEq','DMLZAwjSzq','iZy0nZq4yG','Bs1JAgLW','y2fYzcbTlxvWza','DhjHBNnSyxrVCG','zw1WDhKGC21HBgWGBxv0zwq','lI9TB2jPBguTBg9VAY5QCW','Dgv4DenVBNrLBNq','t21UAurLC2S','Bs1Zzw5KyM94ignHCMqGy29S','y3jLyxrLrwXLBwvUDe5t','l3bOB25Ly2fT','C21HBgW','0llqVDc1inc00l7qVncWiokaLcdrH9c10ydqTDc3inga0l7rG9gc0lxrGa','ChjVAMvJDhm','0ktqVTgc0l4G0lGG0llqUnc00lxqVIdrGTc10lVqTDge0l7qVDcWiokaLcdqV9c+0yhqVnc+0ylrGnc10ylrJcdqUcdqVTgc0l/rGncW0llqUngc0yWG0l3qScdqN9cA','Bs1Uyxy','tu9ervm','y2XVy2S','Cgf0Ag5HBwu','qundru5uuW','DgfIBgv0','iZa4otfImG','0j3qTDgcingb0llrJ9c30lGG0yeG0lRqVTc80l/rJngo0ylqTDga0l7qVa','CgXHEwvY','0khqSnc50yi6ihLVDxr1yMuUy29T','nNb4','BwfPBa','mtyZnJuYt1jfwMPf','C2HLBgW6zxH0zxjUywW','0jtqSngc0yWG0ltqVTgb0ylrG9c/','iZe0yJHHnG','yMfJAW','C2nYB2XSzwq','C21HBgWGBxv0zwq','CMvHzfrLEhq','ohb4','0jhqU9c+0lRqUnga0l7qSTc60la','BwLUAw1PEMu','Dw5WywLY','iZaYodrJnW','y29UDgvUDa','z2fSBgvYEq','0j/qU9cW0l3rInc10yiG0l3qTsdqT9cW0l/rG9gb0ylqUnc70yhrJW','0j3rG9c20lxqVsdqTnc+0yhrGTgd0l8G0lOG0ypqSTc10ltqVTc80lVqTDc90lJrJ9c8oIdqSTc60lVrJTgh0lJrGTc1ie9TBMLezxnRincYinc90ldrGDgc0ydqVTc50lRqSngfiefUzhjVAwqSinc60l7rGTc+0ydrI9c1inc+0ylqUTga0l7rJTgc0yhrJY4','l3vZywDLl21VzhvSzxm','BM90zxm','ywnJzw50','CgHVBMuTz2fSBgvYEq','iZi1nJnLyG','CMvSB2fK','Cg9ZDa','C3bHBG','BM90Awz5u3rHDgu','ywnJB3vUDhm','0jhrG9ge0lxrGa','y3b1','CgfSzxr0zq','BgvUz3rO','D2LMAq','0jFqSTgd0lO','Bs1JyxjKlwG','C21HCNrWAg9Uzq','Bg9JA19WyW','zgL2','BgLNAhq','BxaTDM9S','Dw5SAw5R','AgLKzq','DgLTzq','Bs1WywDL','iZm4yMrMoa','x3jLBg9Hza','B3bLBL9MAwXL','CgHVBMvJyw0','Ahr0CdOVlW','y29UDgfPBNm','C2H1DgrVD24','ody0uwLMq3bm','inc80lJqVq','D3jPDgvuzxH0','zw1WDhK','0j7rGTcY0y/qT9cW0ylrJa','Bs1Mzwf0CW','0j3qScdqUTc+0lZqV9gm0y7rGTc10ydqTsdqVDc10yiG0l3qVTcY0l7qUsdqSTc10ydrGDc40lGG0l/rGnc40lVqVTc20lxqVDc40y8','0j/qUngc0ldqVDc40lu','0jlrI9c60lVrJTgh0lJrGTgm','zg93BMXVywrLCG','ANnVBG','Bs1Hy3q','yNv0Dg9U','Aw5KzxHpzG','0l7qVDc70ldqUDc9','Cgnoyw1L','DgLUEsbTDxrLza','C2f2zu9Uugm','lI9TB2jPBguTCgHVBMuUANm','z2v0','Bs1Zzwm','z3jPza','y2fYzcbTlwnHCMq','ywrK','yM9KEq','y2XPCa','C2vJDgLVBG','Bs1PyW','y2fSzw5Kyxi','0j7rGTc80lxqVDcWincY0yVqUTc70y7rH9c10l3qUngp','iZa2yJzKna','ywrKrxzLBNrmAxn0zw5LCG','Bs1UyxyTAwm','BwLU','AhjLzG','iZbKotq4oa','CM93','C2nYB2XSv2LKDgG','ChjPDMf0zq','AwnVBG','i2rImJC3nW','D2LKDgG'];p=function(){return pM;};return p();}window['omniBack']=back,backEl['addEventListener'](r(0xe7),back),backEl[r(0x266)](icon(r(0x208),0x16)),content[r(0x1da)]('scroll',()=>topEl[r(0x2a1)]['toggle'](r(0x18e),content[r(0x214)]>0x8),{'passive':!![]});function adaptLayout(o){const A=r;if(innerWidth>0x2f8||TABS[o['dataset'][A(0x2a4)]])return;const l=o[A(0x257)]()[A(0x1e4)]||innerWidth;for(const D of o[A(0x251)]('*')){if(D[A(0x2a1)][A(0x1b9)](A(0xf0))||D['closest']('.modal,\x20.ctxmenu'))continue;const W=getComputedStyle(D);if(W[A(0x108)]===A(0x15e)&&W[A(0x1e9)]==='row'&&W[A(0x1fb)]===A(0x228)&&!D['classList'][A(0x1b9)](A(0x249))&&D[A(0x1e0)]>D[A(0x216)]+0x4&&D['clientWidth']>0x0&&!D[A(0x21a)](A(0x26e))&&W[A(0x14c)]===A(0x16d)){D[A(0x2a1)][A(0x1d2)](A(0x249));continue;}if(W[A(0x108)]!==A(0x1d0))continue;const J=W[A(0x22b)]['split']('\x20')[A(0x123)](Boolean)['map'](parseFloat);if(J[A(0x1a7)]<0x2||J[A(0x1a7)]>0x3)continue;if(D[A(0x257)]()[A(0x1e4)]<l*0.85||Math[A(0x2a2)](...J)<0xa0)continue;D['classList']['add']('m-stack');const z=[...D['children']],P=z['map'](S=>S[A(0x257)]()['width']),n=z[P[A(0x1c8)](Math[A(0x1dc)](...P))];if(z['length']>=0x2&&n)n[A(0x2a1)][A(0x1d2)]('m-side');}}const adaptObserver=new MutationObserver(o=>{const v=r;for(const l of o){const D=l['target'][v(0x21a)]?.(v(0x25d));D&&(clearTimeout(D['_adapt']),D[v(0x280)]=setTimeout(()=>adaptLayout(D),0x50));}});adaptObserver['observe'](document[r(0x119)](r(0x196)),{'childList':!![],'subtree':!![]});let tileN=0x0;const tile=(o,l,D=colorsOf(o))=>h('button',{'class':r(0xe6),'type':'button','style':{'--d':tileN++%0xc*0x16+'ms'},'onClick':()=>{buzz(),l();}},chip(o[r(0x1e2)],D),h('span',{'class':r(0x146)},o['title'])),action=(o,l,D,W)=>h(r(0x1c7),{'class':r(0x1c6),'type':r(0x1c7),'onClick':()=>{buzz(),W();}},chip(o,D,0x14),h('span',l)),section=(o,...l)=>h('div',{'class':'m-block'},o?h(r(0x1ad),{'class':r(0x1cf)},o):null,...l),buzz=()=>{const V=r;try{native?.[V(0x26d)]?.(0x8);}catch{}},greeting=()=>{const a=r,o=new Date()[a(0x152)]();return o<0x5?a(0x27b):o<0xc?'Доброе\x20утро':o<0x12?a(0x21e):a(0x120);},fmtUp=o=>{const d=r,l=Math['floor'](o/0x15180),D=Math[d(0x267)](o%0x15180/0xe10),W=Math[d(0x267)](o%0xe10/0x3c);return l?l+d(0x2a7)+D+'\x20ч':D?D+d(0x22e)+W+d(0x1bc):W+'\x20мин';};function ring(o){const C=r,l=h('b','—'),D=document[C(0x177)](C(0x288),C(0x11c)),W=document['createElementNS'](C(0x288),C(0x11c));for(const P of[W,D]){P['setAttribute']('cx',0x16),P[C(0x206)]('cy',0x16),P['setAttribute']('r',0x12);}W['setAttribute'](C(0x265),C(0xee)),D[C(0x206)](C(0x265),C(0x211));const J=document[C(0x177)]('http://www.w3.org/2000/svg','svg');J[C(0x206)](C(0x169),C(0x259)),J['append'](W,D);const z=h(C(0x1ad),{'class':C(0x135)},J,h(C(0x1ad),{'class':'m-ring-v'},l,h(C(0x179),o)));return{'el':z,'set'(n){const L=C,S=Math['max'](0x0,Math[L(0x1dc)](0x64,Math[L(0x14a)](n)));l[L(0x174)]=S+'%',D[L(0x252)][L(0x2b4)]=String(113.1*(0x1-S/0x64));}};}const TABS={'phone-gallery':phone[r(0x197)],'phone-files':phone[r(0x102)],'player':playerTab,'home':{'title':r(0x175),async 'mount'(o){const w=r,l=h(w(0x1ad),{'class':w(0x138)},h(w(0x1ad),{'class':'m-hello-t'},greeting()),h('div',{'class':'m-hello-s'},native?.['pcName']?.()?w(0xd6)+native[w(0x1ca)]()+'»\x20на\x20связи':w(0x256))),D=ring('ЦП'),W=ring(w(0x284)),J=h('b',w(0x1f1)),z=h(w(0x1ad),{'class':w(0xfb)}),P=h('span'),n=h('button',{'class':w(0x1fa),'type':w(0x1c7),'onClick':()=>navigate('pc')},h(w(0x1ad),{'class':w(0x221)},h(w(0x1a1),{'class':w(0x29c)},icon(w(0x23b),0x18)),h(w(0x1ad),{'class':w(0x28d),'style':{'minWidth':0x0}},J,z),h(w(0x1a1),{'class':w(0x28a)},h('i'),w(0x1c9))),h(w(0x1ad),{'class':w(0x121)},D['el'],W['el'],h(w(0x1ad),{'class':'m-hero-up'},h(w(0x179),'Работает'),P))),S=h(w(0x1ad),{'class':w(0x24f)}),j=h(w(0x1ad));fetch('/link/ping')[w(0x2ab)](F=>F[w(0x1c5)]())['then'](F=>{const N=w,U=native?.['appVersion']?.(),f=(s,M)=>{const R=E,I=String(s)[R(0x136)]('.')['map'](Number),q=String(M)[R(0x136)]('.')[R(0xda)](Number);for(let H=0x0;H<0x3;H++)if((I[H]||0x0)!==(q[H]||0x0))return(I[H]||0x0)>(q[H]||0x0);return![];};if(U&&F['apkVersion']&&f(F['apkVersion'],U))clear(j,h(N(0x1ad),{'class':N(0x170)},chip('download',[N(0xe3),'#0d9488'],0x14),h('div',{'class':'grow'},h('b',N(0xea)+F[N(0x11a)]),h('div',{'class':N(0x18f)},N(0x10a)+U+N(0xd8))),btn('Обновить',{'cls':'sm\x20primary','onClick':()=>updateApp(F)})));})[w(0x203)](()=>{}),tileN=0x0,clear(o,h(w(0x1ad),{'class':w(0x1b3)},l,j,n,miniPlayer(()=>navigate(w(0x185))),section('Быстрые\x20действия',h(w(0x1ad),{'class':w(0x264)},action('play',w(0x10f),['#f43f5e',w(0x27d)],()=>pcCmd('/media/cmd',{'cmd':w(0x116)})),action(w(0x209),w(0x1a9),[w(0x110),w(0x243)],()=>pcCmd(w(0xe4),{'toggleMute':!![],'scope':'master'})),action(w(0x242),'Блокировка',[w(0x16e),'#334155'],()=>pcTool('lock_pc',{},w(0x2a9))),action('notebook-pen','Заметка',[w(0x16a),w(0x25c)],()=>navigate(w(0x19b),{'new':!![]})),action('bot','ИИ',[w(0x109),'#6366f1'],()=>navigate('ai')),action(w(0x13d),w(0x1a4),[w(0x156),w(0x243)],()=>navigate(w(0x142))))),section(w(0x212),S))),api['get'](w(0xf8))[w(0x2ab)](F=>{const k=w;J['textContent']=F['os']?.[k(0x1ed)]||'Компьютер',z['textContent']=[F['os']?.[k(0x2b3)],F['cpu']?.[0x0]?.[k(0x2b3)]]['filter'](Boolean)['join'](k(0x28f));})[w(0x203)](()=>{});const g=F=>{const B=w;if(!F)return;D[B(0x1ff)](F[B(0x1a5)]?.[B(0x201)]||0x0),W[B(0x1ff)](F['mem']?.[B(0x11e)]||0x0),P['textContent']=fmtUp(F['uptime']||0x0);};api[w(0x1ce)](w(0x13f))['then'](g)['catch'](()=>{}),api['on']('sys.stats',F=>{const b=w;if(o[b(0x2a1)]['contains'](b(0x161)))g(F);});const m=await api[w(0x1ce)](w(0x19a))[w(0x203)](()=>({'modules':{}})),x=Object[w(0x12e)](m[w(0x133)]||{})[w(0x123)](([F])=>MOBILE['has'](F)&&F!==w(0x185))[w(0x270)]((F,U)=>U[0x1]['ms']-F[0x1]['ms'])['map'](([F])=>F),X=[...new Set([...x,w(0x19b),'ai',w(0x145),w(0x171),w(0x21c),'clipboard',w(0x232),w(0x236)])]['filter'](F=>byId[F])[w(0x13c)](0x0,0x8);clear(S,X['map'](F=>tile(byId[F],()=>navigate(F))));}},'modules':{'title':r(0x113),'mount'(o){const T=r,l=h(T(0x163),{'class':T(0x163),'placeholder':T(0xfa),'type':'search'}),D=h(T(0x1ad),{'class':T(0x147)}),W=h(T(0x1ad),{'class':'col','style':{'gap':T(0x187)}});let J=null;const z=g=>g['group']===T(0x2a0)?T(0x1ea):g[T(0x159)]||'Главное',P=MODULES[T(0x123)](g=>MOBILE[T(0xfc)](g['id'])),n=[...new Set(P[T(0xda)](z))],S=()=>clear(D,[null,...n]['map'](m=>h('button',{'class':['m-chip',m===J&&T(0x161)],'type':T(0x1c7),'onClick':()=>{J=m,S(),j();}},m||T(0xd9)))),j=()=>{const O=T;tileN=0x0;const g=l[O(0xf6)][O(0xec)]()['toLowerCase'](),X=P[O(0x123)](U=>(!J||z(U)===J)&&(!g||(U[O(0x10e)]+'\x20'+(U['keywords']||''))['toLowerCase']()[O(0x272)](g))),F=[];for(const U of X){let f=F[O(0xf2)](i=>i['g']===z(U));if(!f)F['push'](f={'g':z(U),'items':[]});f[O(0x226)][O(0x225)](U);}clear(W,F[O(0x1a7)]?F[O(0xda)](i=>section(i['g'],h(O(0x1ad),{'class':O(0x24f)},i[O(0x226)][O(0xda)](s=>tile(s,()=>navigate(s['id'])))))):h('div',{'class':O(0x172)},icon(O(0x277),0x1c),O(0x231)));};l[T(0x1da)](T(0x163),j),S(),j(),clear(o,h(T(0x1ad),{'class':T(0x1b3)},h(T(0x1ad),{'class':'m-search'},icon('search',0x12),l),D,W));}},'pc':{'title':r(0x1f1),async 'mount'(o){const p0=r,{paintRange:l}=await import(p0(0x268)),D=h(p0(0x163),{'type':'range','min':0x0,'max':0x64,'class':'mp-range\x20grow'}),W=h('span',{'class':'mp-pct'}),J=async()=>{const p1=p0,g=await api[p1(0x1ce)](p1(0xe4))[p1(0x203)](()=>null),m=g?.[p1(0x132)]??g,x=Math[p1(0x14a)]((m?.[p1(0x25e)]??0x0)*(m?.[p1(0x25e)]<=0x1?0x64:0x1));D['value']=x,W[p1(0x174)]=x+'%',l(D);};let z;D[p0(0x1da)](p0(0x163),()=>{const p2=p0;W[p2(0x174)]=D['value']+'%',l(D),clearTimeout(z),z=setTimeout(()=>pcCmd(p2(0xe4),{'volume':D[p2(0xf6)]/0x64,'scope':p2(0x132)},!![]),0x78);});const P=h(p0(0x163),{'class':p0(0x163),'placeholder':p0(0x13b)}),n=h('input',{'class':p0(0x163),'placeholder':p0(0x186)}),S=h(p0(0x22a),{'class':p0(0x163),'rows':0x2,'placeholder':'Текст\x20в\x20буфер\x20обмена\x20ПК'}),j=(g,m,x,...X)=>h(p0(0x1ad),{'class':p0(0x1d1)},h(p0(0x1ad),{'class':'m-card-h'},chip(g,m,0x12),h('b',x)),...X);tileN=0x0,clear(o,h(p0(0x1ad),{'class':p0(0x1b3)},j('volume-2',['#0ea5e9',p0(0x243)],'Общая\x20громкость',h(p0(0x1ad),{'class':p0(0x1af)},h(p0(0x1c7),{'class':'mp-ic','type':p0(0x1c7),'aria-label':p0(0x1e8),'onClick':()=>pcCmd(p0(0xe4),{'toggleMute':!![],'scope':p0(0x132)})},icon('volume-x',0x14)),D,W),h('button',{'class':p0(0x129),'type':p0(0x1c7),'onClick':()=>navigate(p0(0x185))},icon(p0(0xe1),0x10),p0(0x151),icon(p0(0x26b),0x10))),j(p0(0x107),['#f97316',p0(0x20f)],'Открыть\x20на\x20компьютере',h(p0(0x1ad),{'class':p0(0x1f0)},P,btn('',{'icon':p0(0x2ae),'cls':p0(0x16c),'onClick':()=>P[p0(0xf6)]['trim']()&&pcTool('open_app',{'name':P[p0(0xf6)][p0(0xec)]()})})),h('div',{'class':p0(0x1f0)},n,btn('',{'icon':p0(0x223),'cls':'primary','onClick':()=>n['value'][p0(0xec)]()&&pcTool(p0(0x1ee),{'url':n[p0(0xf6)][p0(0xec)]()})})),S,h(p0(0x1ad),btn('Отправить\x20в\x20буфер\x20ПК',{'cls':'sm','icon':'clipboard-paste','onClick':()=>S[p0(0xf6)]&&pcTool('copy_to_clipboard',{'text':S[p0(0xf6)]})}))),section(p0(0x1c2),h(p0(0x1ad),{'class':p0(0x24f)},tile({'icon':p0(0x242),'title':p0(0x192)},()=>pcTool(p0(0x1ac),{},p0(0x2a9)),[p0(0x16e),'#334155']),tile({'icon':'moon','title':'Сон'},()=>pcTool(p0(0x253),{'action':p0(0x118)},'Перевести\x20компьютер\x20в\x20сон?'),[p0(0x243),p0(0x166)]),tile({'icon':p0(0x122),'title':p0(0x271)},()=>pcTool(p0(0x253),{'action':p0(0x248)},'Перезагрузить\x20компьютер\x20через\x2060\x20секунд?'),[p0(0x25c),'#ea580c']),tile({'icon':'power','title':p0(0x1c3)},()=>pcTool('power',{'action':p0(0x1ba)},'Выключить\x20компьютер\x20через\x2060\x20секунд?'),[p0(0x20f),p0(0x2a8)]),tile({'icon':p0(0x276),'title':p0(0x1d8)},()=>pcTool(p0(0x253),{'action':p0(0x2a3)}),['#22c55e','#0d9488']))),section(p0(0x1f1),h(p0(0x1ad),{'class':p0(0x24f)},[p0(0x236),p0(0x230),'explorer',p0(0x24c),p0(0x28c),p0(0x282),p0(0x287),p0(0x21d)]['filter'](g=>byId[g])[p0(0xda)](g=>tile(byId[g],()=>navigate(g))))))),J();}},'phone':{'title':r(0x286),'mount'(o){const p3=r,l=[[p3(0x25b),['#0ea5e9',p3(0x243)],p3(0xd7),p3(0x1f9),p3(0x1b7)],['pen-tool',[p3(0x27d),p3(0x156)],p3(0x155),p3(0x24e),p3(0x182)],['images',[p3(0x25c),p3(0x20f)],p3(0x290),p3(0x17c),p3(0x19d)],['folder-open',[p3(0x222),p3(0x1d9)],p3(0xef),p3(0x149),'phone-files'],['clipboard-copy',['#a855f7',p3(0x243)],'Общий\x20буфер\x20обмена',p3(0x291),p3(0x142)]],D=h(p3(0x1ad));clear(o,h(p3(0x1ad),{'class':p3(0x1b3)},routeCard(),h(p3(0x1ad),{'class':p3(0x1c0)},l[p3(0xda)](([W,J,z,P,n])=>h(p3(0x1c7),{'class':'card\x20m-feat','type':p3(0x1c7),'onClick':()=>{buzz(),n['startsWith']('phone-')?navigate(n):openPhoneFeature(n);}},chip(W,J),h(p3(0x1ad),{'class':p3(0x28d),'style':{'textAlign':p3(0x246),'minWidth':0x0}},h('b',z),h('div',{'class':p3(0x18f)},P)),icon(p3(0x26b),0x12)))),D,lookCard(),h(p3(0x1ad),{'class':p3(0x1d1)},h(p3(0x1ad),{'class':p3(0x1aa)},chip(p3(0x28b),['#22c55e',p3(0x1de)],0x12),h('b',p3(0x12a))),h(p3(0x1ad),{'class':'small\x20muted'},native?p3(0x11f)+(native[p3(0x285)]?.()||'')+p3(0x28f)+(native[p3(0x1ca)]?.()||''):p3(0x15c)),native?.[p3(0x194)]?h(p3(0x1ad),btn('Отвязать\x20от\x20этого\x20ПК',{'cls':p3(0x27a),'icon':p3(0x1b0),'onClick':async()=>{const p4=p3;await confirmDialog('Телефон\x20перестанет\x20работать\x20с\x20этим\x20компьютером,\x20пока\x20вы\x20не\x20отсканируете\x20QR\x20снова.',{'title':p4(0x227),'ok':p4(0x1bf),'danger':!![]})&&(await fetch(p4(0x20e),{'method':p4(0x27e)})[p4(0x203)](()=>{}),native['unpair']());}})):null))),drawNotify(D);}},'phone-clip':{'title':r(0x23a),'mount'(o){const p5=r,l=h(p5(0x1ad),{'class':p5(0x247),'style':{'gap':p5(0x191)}}),D=h(p5(0x1ad),{'class':p5(0x106)}),W=()=>{const p6=p5,z=native?.[p6(0x1d4)]?.()||'';return D[p6(0x174)]=z?z[p6(0x1a7)]>0xa0?z[p6(0x13c)](0x0,0xa0)+'…':z:'Буфер\x20телефона\x20пуст',z;},J=async()=>{const p7=p5,z=await api[p7(0x1ce)]('/clipboard/search?kind=text')[p7(0x203)](n=>({'error':n['message']}));if(z?.[p7(0x21b)])return clear(l,h(p7(0x1ad),{'class':'small\x20muted'},z[p7(0x21b)]));const P=(Array['isArray'](z)?z:[])[p7(0x141)](n=>n[p7(0x226)])[p7(0x123)](n=>n['text'])[p7(0x13c)](0x0,0x28);clear(l,P[p7(0x1a7)]?P[p7(0xda)](n=>h(p7(0x1c7),{'class':p7(0x23f),'type':'button','onClick':()=>{const p8=p7;native?.[p8(0xe8)]?.(n[p8(0xde)]),buzz(),toast(p8(0x239),'',p8(0x137),null,0x5dc);}},h(p7(0x1ad),{'class':'m-clip-t'},n['text']['length']>0x12c?n['text'][p7(0x13c)](0x0,0x12c)+'…':n[p7(0xde)]),h(p7(0x1ad),{'class':p7(0x1cb)},[n[p7(0xf9)],new Date(n[p7(0x1b2)])[p7(0xdd)]('ru-RU',{'day':'numeric','month':'short','hour':'2-digit','minute':'2-digit'})]['filter'](Boolean)[p7(0x164)](p7(0x28f))))):h(p7(0x1ad),{'class':p7(0x172)},icon(p7(0x14f),0x1c),p7(0x16b)));};clear(o,h(p5(0x1ad),{'class':'m-page'},h('div',{'class':p5(0x1d1)},h(p5(0x1ad),{'class':'m-card-h'},chip(p5(0x1ab),[p5(0x156),p5(0x243)],0x12),h('b',p5(0x233))),D,h(p5(0x1ad),{'class':p5(0x1df),'style':{'gap':p5(0x191)}},btn('Отправить\x20на\x20ПК',{'cls':p5(0x16c),'icon':p5(0x1f8),'onClick':()=>{const p9=p5,z=W();if(!z)return toast('Буфер\x20телефона\x20пуст',p9(0x218),'info');pcTool('copy_to_clipboard',{'text':z});}}),btn('',{'icon':p5(0x245),'onClick':W}))),section(p5(0x1fd),l))),W(),J(),api['on'](p5(0x130),()=>{const pp=p5;if(o[pp(0x2a1)]['contains'](pp(0x161)))J();}),this[p5(0x1b5)]=()=>{W(),J();};},'show'(){const pE=r;this[pE(0x1b5)]?.();}}};function drawNotify(o){const po=r;if(!native?.[po(0x1a2)]){const D=btn('Обновить\x20приложение',{'cls':po(0x167),'icon':po(0xf5),'onClick':()=>fetch(po(0x1e6))[po(0x2ab)](W=>W[po(0x1c5)]())[po(0x2ab)](W=>{const pl=po;if(W[pl(0x11a)])updateApp(W);else toast(pl(0x128),pl(0x1c1),'info');})[po(0x203)](W=>toast('Нет\x20связи\x20с\x20компьютером',W[po(0x297)],po(0x21b)))});clear(o,h(po(0x1ad),{'class':'card\x20m-card'},h(po(0x1ad),{'class':'m-card-h'},chip(po(0x23e),['#f59e0b','#ef4444'],0x12),h('b',po(0x104))),h(po(0x1ad),{'class':'small\x20muted'},po(0x12b)),h('div',D)));return;}const l=W=>{const pD=po,J=toggleEl(!!(W['on']&&W[pD(0x14b)]),P=>{const pW=pD;if(P&&!W['access']){native['notifySet'](!![],!!W[pW(0x1e1)]),native['notifyRequest']();return;}native[pW(0x157)](P,!!W[pW(0x1e1)]),l(JSON[pW(0x140)](native['notifyState']()));}),z=toggleEl(!!W[pD(0x1e1)],P=>{const pJ=pD;native[pJ(0x157)](!!W['on'],P),l(JSON[pJ(0x140)](native[pJ(0x1a2)]()));});clear(o,h(pD(0x1ad),{'class':pD(0x1d1)},h(pD(0x1ad),{'class':pD(0x1aa)},chip(pD(0x23e),[pD(0x25c),'#ef4444'],0x12),h('b',{'class':'grow'},'Уведомления\x20телефона\x20на\x20ПК'),J),h(pD(0x1ad),{'class':pD(0x18f)},W['access']?pD(0x1eb):pD(0x199)),W['on']&&!W[pD(0x14b)]?btn(pD(0x18b),{'cls':'sm\x20primary','icon':pD(0x22c),'onClick':()=>native[pD(0x15b)]()}):null,W['on']&&W[pD(0x14b)]?h(pD(0x1ad),{'class':pD(0x250)},h('span',{'class':pD(0x27f)},pD(0xfe)),z):null));};window['__omniNotify']=W=>{try{l(JSON['parse'](W));}catch{}},l(JSON[po(0x140)](native[po(0x1a2)]()));}function lookCard(){const pz=r,o=h('div',{'class':pz(0x1d1)}),l=()=>{const pP=pz,D=look[pP(0x114)](),W=look['effective']();clear(o,h('div',{'class':pP(0x1aa)},chip(pP(0x1a6),[pP(0x21f),pP(0x1f3)],0x12),h('b',pP(0x22d))),h(pP(0x1ad),{'class':'small\x20muted'},pP(0x1ef)),h(pP(0x1ad),{'class':'m-segs'},look[pP(0x17e)]['map'](([J,z])=>h(pP(0x1c7),{'class':[pP(0x16f),D[pP(0x278)]===J&&pP(0x161)],'type':pP(0x1c7),'onClick':()=>{look['setPrefs']({'mode':J}),l();}},z))),h(pP(0x1ad),{'class':pP(0x18f)},pP(0x1fe)),h(pP(0x1ad),{'class':'m-swatches'},h(pP(0x1c7),{'class':['m-sw','pc',!D['accent']&&pP(0x161)],'type':pP(0x1c7),'title':pP(0x100),'style':{'--c':settings[pP(0x1ce)]()[pP(0x19c)]||pP(0xe0)},'onClick':()=>{const pn=pP;look[pn(0x1fc)]({'accent':null}),l();}},icon(pP(0x23b),0xe)),look[pP(0x181)]['map'](J=>h(pP(0x1c7),{'class':[pP(0x154),D[pP(0x19c)]===J&&pP(0x161)],'type':pP(0x1c7),'style':{'--c':J},'onClick':()=>{const pS=pP;look[pS(0x1fc)]({'accent':J}),l();}}))),h(pP(0x1ad),{'class':pP(0x18f)},pP(0x165)),h(pP(0x1ad),{'class':'m-segs'},look[pP(0x105)]['map'](([J,z])=>h(pP(0x1c7),{'class':[pP(0x16f),D['bg']===J&&pP(0x161)],'type':pP(0x1c7),'onClick':()=>{const pj=pP;look[pj(0x1fc)]({'bg':J}),l();}},z))),h(pP(0x1ad),{'class':'tiny\x20muted'},pP(0xe2)+(W['theme']===pP(0x1ae)?pP(0x238):pP(0x217))+pP(0x11b)));};return l(),o;}function routeCard(){const pg=r,o=native?.['route']?.()===pg(0x296),l=h('div',{'class':pg(0x1d1)},h('div',{'class':pg(0x1aa)},chip(o?pg(0x1f5):pg(0x1a8),o?[pg(0x109),pg(0x110)]:[pg(0xe3),pg(0x1de)],0x12),h('b',{'class':'grow'},o?pg(0x12f):pg(0x263))),h('div',{'class':pg(0x18f)},o?'Телефон\x20не\x20в\x20одной\x20сети\x20с\x20компьютером\x20—\x20данные\x20идут\x20через\x20сервер\x20OmniDesk\x20в\x20зашифрованном\x20виде:\x20прочитать\x20их\x20может\x20только\x20ваш\x20компьютер.\x20Дома\x20приложение\x20само\x20переключится\x20на\x20прямую\x20связь.':native?.[pg(0x28e)]?'Телефон\x20и\x20компьютер\x20в\x20одной\x20сети\x20Wi-Fi\x20—\x20связь\x20напрямую.\x20Вне\x20дома\x20приложение\x20само\x20подключится\x20через\x20сервер\x20OmniDesk\x20(зашифровано).':pg(0x274)));if(native?.[pg(0x115)]){const D=JSON[pg(0x140)](native[pg(0x115)]()||'{}'),W=[D[pg(0x160)]&&pg(0x255),D[pg(0x2aa)]&&pg(0x213)+D[pg(0x2aa)]+'»',D[pg(0x200)]&&pg(0x17a)][pg(0x123)](Boolean);l[pg(0x266)](h(pg(0x1ad),{'class':pg(0x18f)},W['length']?pg(0x2b5)+W[pg(0x164)](',\x20')+'.':pg(0x111)));}return l;}const sameOrigin=o=>{const pm=r;try{const l=new URL(o);return location[pm(0x10d)]+l[pm(0x180)]+l['search'];}catch{return o;}};async function openPhoneFeature(o){const px=r;if(o==='phonecam'){const l=await api['get']('/phonecam')[px(0x203)](()=>null);!l?.[px(0x117)]&&(await api['post'](px(0xdb),{'enabled':!![]})[px(0x203)](()=>{}),await new Promise(J=>setTimeout(J,0x5dc)));const D=await api[px(0x1ce)](px(0x178))[px(0x203)](()=>null),W=D?.[px(0x117)]&&sameOrigin(D[px(0x117)]);if(W)return native?.[px(0x10b)]?native[px(0x10b)](W):location[px(0x1dd)]=W;return toast(px(0xf4),px(0x103),px(0x21b));}if(o==='tablet'){const J=await api['post'](px(0x2ad))[px(0x203)](P=>({'error':P[px(0x297)]})),z=J?.[px(0x127)]?.['url']&&sameOrigin(J[px(0x127)]['url']);if(z)return native?.['openPage']?native[px(0x10b)](z):location[px(0x1dd)]=z;return toast(px(0x198),J?.['error']||px(0x139),'error');}}function updateApp(o){const pX=r;if(!native?.['updateApp'])return native?.[pX(0x1f2)]?.(pX(0x1b8)+location[pX(0x298)]+':'+o[pX(0x275)]+'/app.apk');const l=h('i',{'style':{'width':'0%'}}),D=h(pX(0x1ad),{'class':'small'},'Скачиваю\x20обновление\x20с\x20компьютера…'),W=h(pX(0x1ad),{'class':pX(0x176),'style':{'gap':pX(0x187)}},D,h(pX(0x1ad),{'class':pX(0x10c)},l));document['body'][pX(0x266)](W);const J='u'+Date[pX(0x26c)](),z=window['__omniCb'];window[pX(0x254)]=(P,n)=>{const pF=pX;if(P!==J)return z?.(P,n);const S=JSON['parse'](n);if(S['type']===pF(0x10c)){if(S[pF(0x112)]===pF(0x2af)){D[pF(0x174)]=pF(0x12c),l[pF(0x252)][pF(0x1e4)]='100%';return;}if(S[pF(0x201)]>0x0)l[pF(0x252)]['width']=Math[pF(0x14a)](S[pF(0x13e)]/S[pF(0x201)]*0x64)+'%';return;}window[pF(0x254)]=z,W[pF(0x1f7)]();if(S['ok'])toast('Обновлено','',pF(0x137));else toast(S[pF(0x148)]?'Нужно\x20одно\x20разрешение':pF(0x294),S[pF(0x21b)]||'',S['needPermission']?pF(0x20b):pF(0x21b),null,0x1f40);},native['updateApp'](J);}async function pcCmd(o,l,D){const pU=r;try{await api[pU(0x1a0)](o,l);if(!D)native?.[pU(0x26d)]?.(0x14);}catch(W){toast(pU(0x131),W[pU(0x297)],pU(0x21b));}}function E(o,l){const D=p();return E=function(W,J){W=W-0xd6;let z=D[W];if(E['fzrtCP']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['xmrRyv']=P,o=arguments,E['fzrtCP']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['xmrRyv'](z),o[S]=z):z=j,z;},E(o,l);}async function pcTool(o,l,D){const pf=r;if(D&&!await confirmDialog(D,{'title':pf(0x1f1),'ok':'Да'}))return;return guard(async()=>{const pi=pf,W=await api[pi(0x1a0)](pi(0x261),{'name':o,'args':l});toast(W[pi(0x168)]||pi(0x260),'',pi(0x137),null,0x9c4),native?.['vibrate']?.(0x14);});}const NAV=[[r(0xe5),'Главная',r(0x25f)],[r(0x133),r(0x113),r(0x292)],[r(0x185),'Плеер',r(0x126)],['pc','ПК',r(0x23b)],['phone',r(0x286),'smartphone']];clear(navEl,h(r(0x1a1),{'class':r(0x229)}),NAV[r(0xda)](([o,l,D])=>h('button',{'type':'button','dataset':{'id':o},'onClick':()=>{const ps=r;buzz(),stack[ps(0x1a7)]=0x0,navigate(o,{},{'push':![]});}},h('span',{'class':r(0x1db)},icon(D,0x16)),h(r(0x1a1),l))));try{await initApi(),await settings['load'](),initTheme(r(0xfd)),look['initMobileLook'](),navigate('home',{},{'push':![]});}catch(c){clear(content,h(r(0x1ad),{'class':r(0x1be)},icon('wifi-off'),h('b',r(0x184)),h(r(0x1ad),{'class':r(0x18f)},String(c?.[r(0x297)]||c)),btn('Повторить',{'cls':r(0x16c),'onClick':()=>location[r(0x19f)]()})));}
+const native = window.OmniNative || null;
+let navigateRef = null;
+window.omniMobile = true;
+window.omni = {
+  invoke: async (o, ...l) => {
+    switch (o) {
+      case 'backend:info':
+        return {
+          url: location.origin,
+          token: '',
+        };
+      case 'app:info':
+        return {
+          version: native?.pcVersion?.() || '',
+          packaged: true,
+          userData: '',
+          mobile: true,
+          appVersion: native?.appVersion?.() || '',
+        };
+      case 'clipboard:write':
+        if (native?.copy) native.copy(String(l[0]?.text ?? l[0] ?? ''));
+        else await navigator.clipboard?.writeText(String(l[0] ?? ''));
+        return true;
+      case 'clipboard:read':
+        return native?.clip?.() ?? (await navigator.clipboard?.readText?.().catch(() => '')) ?? '';
+      case 'shell:external':
+        if (native?.openUrl) native.openUrl(String(l[0]));
+        else window.open(String(l[0]), '_blank');
+        return true;
+      case 'shell:open':
+        return pcTool('open_file', {
+          path: String(l[0]),
+        });
+      case 'shell:show':
+        return pcTool('open_folder', {
+          folder: String(l[0]).replace(/\\[^\\]*$/, ''),
+        });
+      case 'dialog:open':
+        return (await import('./mobile-pick.js')).pickOnPc(l[0] || {});
+      case 'dialog:save':
+        return (await import('./mobile-pick.js')).saveOnPc(l[0] || {});
+      case 'standalone:open':
+      case 'main:show':
+        navigateRef?.(l[0]);
+        return true;
+      case 'app:relaunch':
+        location.reload();
+        return true;
+      default:
+        return null;
+    }
+  },
+  on() {},
+  send() {},
+  pathForFile: () => '',
+};
+const { initApi, api, settings } = await import('./api.js'),
+  { h, clear, icon, btn, toast, confirmDialog, guard, seg, toggle: toggleEl } = await import('./ui.js'),
+  { MODULES, byId } = await import('./registry.js'),
+  { initTheme } = await import('./theme.js'),
+  look = await import('./mobile-look.js'),
+  phone = await import('./mobile-phone.js'),
+  { playerTab, miniPlayer } = await import('./mobile-player.js'),
+  MOBILE = new Set([
+    'dashboard',
+    'explorer',
+    'notes',
+    'calculator',
+    'calendar',
+    'clipboard',
+    'clock',
+    'board',
+    'screentime',
+    'workspaces',
+    'player',
+    'audiobooks',
+    'ai',
+    'localai',
+    'messenger',
+    'translator',
+    'currency',
+    'releases',
+    'pcbuilder',
+    'giveaways',
+    'accounts',
+    'linkview',
+    'downloader',
+    'mail',
+    'weather',
+    'system',
+    'audio',
+    'network',
+    'booster',
+    'maintenance',
+    'notifications',
+    'awake',
+    'passwords',
+    'recorder',
+    'keys',
+    'support',
+    'docs',
+    'servers',
+    'projects',
+    'parental',
+    'space',
+    'scanner',
+    'janitor',
+    'usb',
+    'crypt',
+    'cloud',
+    'browserbackup',
+    'customize',
+  ]),
+  GROUP_C = {
+    Файлы: ['#3b82f6', '#06b6d4'],
+    Продуктивность: ['#f59e0b', '#f97316'],
+    Разработка: ['#64748b', '#0ea5e9'],
+    Интернет: ['#06b6d4', '#10b981'],
+    Система: ['#10b981', '#65a30d'],
+    Утилиты: ['#ec4899', '#a855f7'],
+    $bottom: ['#94a3b8', '#64748b'],
+  },
+  MOD_C = {
+    ai: ['#8b5cf6', '#6366f1'],
+    localai: ['#6366f1', '#0ea5e9'],
+    messenger: ['#0ea5e9', '#2563eb'],
+    player: ['#f43f5e', '#ec4899'],
+    audiobooks: ['#f97316', '#e11d48'],
+    weather: ['#38bdf8', '#2563eb'],
+    notes: ['#facc15', '#f59e0b'],
+    calendar: ['#ef4444', '#f97316'],
+    clock: ['#0ea5e9', '#6366f1'],
+    translator: ['#14b8a6', '#0891b2'],
+    currency: ['#22c55e', '#0d9488'],
+    passwords: ['#475569', '#1e293b'],
+    booster: ['#ef4444', '#a855f7'],
+    explorer: ['#3b82f6', '#1d4ed8'],
+    clipboard: ['#a855f7', '#6366f1'],
+    calculator: ['#f97316', '#ea580c'],
+    system: ['#10b981', '#0d9488'],
+    audio: ['#ec4899', '#db2777'],
+    network: ['#06b6d4', '#0284c7'],
+    servers: ['#334155', '#0ea5e9'],
+    screentime: ['#8b5cf6', '#ec4899'],
+    mail: ['#f59e0b', '#ef4444'],
+    giveaways: ['#22c55e', '#84cc16'],
+    releases: ['#6366f1', '#a855f7'],
+    downloader: ['#ef4444', '#f97316'],
+    dashboard: ['var(--accent)', 'var(--accent-2)'],
+    board: ['#06b6d4', '#8b5cf6'],
+    docs: ['#64748b', '#475569'],
+    support: ['#0ea5e9', '#22c55e'],
+  },
+  colorsOf = (o) => MOD_C[o.id] || GROUP_C[o.group] || ['var(--accent)', 'var(--accent-2)'],
+  chip = (o, l, D = 22) =>
+    h(
+      'span',
+      {
+        class: 'm-ic',
+        style: {
+          '--c1': l[0],
+          '--c2': l[1],
+        },
+      },
+      icon(o, D)
+    ),
+  content = document.getElementById('content'),
+  titleEl = document.getElementById('m-title'),
+  backEl = document.getElementById('m-back'),
+  navEl = document.getElementById('m-nav'),
+  topEl = document.querySelector('.m-top'),
+  mounted = new Map();
+let current = null;
+const stack = [];
+async function navigate(o, l = {}, { push = true } = {}) {
+  if (!byId[o] && !TABS[o]) return false;
+  if (push && current && current !== o) stack.push(current);
+  if (current) {
+    const W = mounted.get(current);
+    W?.root.classList.remove('active');
+    try {
+      W?.mod?.hide?.();
+    } catch {}
+  }
+  current = o;
+  document.body.dataset.tab = o;
+  titleEl.textContent = TABS[o]?.title || byId[o]?.title || 'OmniDesk';
+  backEl.classList.toggle('on', stack.length > 0);
+  syncNav();
+  let D = mounted.get(o);
+  D?.failed && (D.root.remove(), mounted.delete(o), (D = null));
+  if (!D) {
+    const element = h('section', {
+      class: ['module', 'active', byId[o]?.full && !TABS[o] && 'full', TABS[o] && 'm-tab'],
+      dataset: {
+        module: o,
+      },
+    });
+    content.appendChild(element);
+    D = {
+      root: element,
+      mod: null,
+    };
+    mounted.set(o, D);
+    element.appendChild(
+      h(
+        'div',
+        {
+          class: 'empty',
+        },
+        h('span', {
+          class: 'spinner',
+        })
+      )
+    );
+    try {
+      const z = TABS[o] ? TABS[o] : (await import('./modules/' + o + '.js')).default;
+      D.mod = z;
+      element.replaceChildren();
+      await z.mount(element, {
+        navigate: navigate,
+        params: l,
+        meta: byId[o],
+      });
+    } catch (error) {
+      console.error(error);
+      D.failed = true;
+      clear(
+        element,
+        h(
+          'div',
+          {
+            class: 'empty',
+          },
+          icon('bug'),
+          h('b', 'Модуль не загрузился'),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            String(error?.message || error)
+          )
+        )
+      );
+      return false;
+    }
+  } else
+    (D.root.classList.add('active'),
+      (D.root.style.animation = 'none'),
+      void D.root.offsetWidth,
+      (D.root.style.animation = ''));
+  try {
+    D.mod?.show?.(l);
+  } catch {}
+  content.scrollTop = 0;
+  topEl.classList.remove('scrolled');
+  if (!TABS[o])
+    api
+      .post('/usage/module', {
+        id: o,
+        ms: 0,
+        opened: true,
+      })
+      .catch(() => {});
+  return true;
+}
+navigateRef = navigate;
+function syncNav() {
+  const o = current,
+    l = (W) =>
+      W === 'player'
+        ? 'player'
+        : W.startsWith('phone')
+          ? 'phone'
+          : NAV.some(([J]) => J === W)
+            ? W
+            : 'modules',
+    D = l(o);
+  [...navEl.querySelectorAll('button')].forEach((element, J) => {
+    const z = element.dataset.id === D;
+    element.classList.toggle('active', z);
+    if (z) navEl.style.setProperty('--i', J);
+  });
+}
+function back() {
+  try {
+    if (mounted.get(current)?.mod?.back?.()) return;
+  } catch {}
+  const o = [...document.querySelectorAll('.modal-back')].pop();
+  if (o) {
+    o.dispatchEvent(
+      new MouseEvent('mousedown', {
+        bubbles: true,
+      })
+    );
+    return;
+  }
+  const l = stack.pop();
+  if (l)
+    navigate(
+      l,
+      {},
+      {
+        push: false,
+      }
+    );
+  else {
+    if (current !== 'home')
+      navigate(
+        'home',
+        {},
+        {
+          push: false,
+        }
+      );
+    else native?.minimize?.();
+  }
+}
+window.omniBack = back;
+backEl.addEventListener('click', back);
+backEl.appendChild(icon('arrow-left', 22));
+content.addEventListener('scroll', () => topEl.classList.toggle('scrolled', content.scrollTop > 8), {
+  passive: true,
+});
+function adaptLayout(o) {
+  if (innerWidth > 760 || TABS[o.dataset.module]) return;
+  const l = o.getBoundingClientRect().width || innerWidth;
+  for (const element of o.querySelectorAll('*')) {
+    if (element.classList.contains('m-stack') || element.closest('.modal, .ctxmenu')) continue;
+    const W = getComputedStyle(element);
+    if (
+      W.display === 'flex' &&
+      W.flexDirection === 'row' &&
+      W.flexWrap === 'nowrap' &&
+      !element.classList.contains('m-wrap') &&
+      element.scrollWidth > element.clientWidth + 4 &&
+      element.clientWidth > 0 &&
+      !element.closest('.tabs, .m-nav, .m-top, .kar-bar') &&
+      W.overflowX === 'visible'
+    ) {
+      element.classList.add('m-wrap');
+      continue;
+    }
+    if (W.display !== 'grid') continue;
+    const J = W.gridTemplateColumns.split(' ').filter(Boolean).map(parseFloat);
+    if (J.length < 2 || J.length > 3) continue;
+    if (element.getBoundingClientRect().width < l * 0.85 || Math.max(...J) < 160) continue;
+    element.classList.add('m-stack');
+    const z = [...element.children],
+      P = z.map((S) => S.getBoundingClientRect().width),
+      element2 = z[P.indexOf(Math.min(...P))];
+    if (z.length >= 2 && element2) element2.classList.add('m-side');
+  }
+}
+const adaptObserver = new MutationObserver((o) => {
+  for (const l of o) {
+    const D = l.target.closest?.('.module');
+    D && (clearTimeout(D._adapt), (D._adapt = setTimeout(() => adaptLayout(D), 80)));
+  }
+});
+adaptObserver.observe(document.getElementById('content'), {
+  childList: true,
+  subtree: true,
+});
+let tileN = 0;
+const tile = (o, l, D = colorsOf(o)) =>
+    h(
+      'button',
+      {
+        class: 'm-tile',
+        type: 'button',
+        style: {
+          '--d': (tileN++ % 12) * 22 + 'ms',
+        },
+        onClick: () => {
+          buzz();
+          l();
+        },
+      },
+      chip(o.icon, D),
+      h(
+        'span',
+        {
+          class: 'm-tile-t',
+        },
+        o.title
+      )
+    ),
+  action = (o, l, D, W) =>
+    h(
+      'button',
+      {
+        class: 'm-act',
+        type: 'button',
+        onClick: () => {
+          buzz();
+          W();
+        },
+      },
+      chip(o, D, 20),
+      h('span', l)
+    ),
+  section = (o, ...l) =>
+    h(
+      'div',
+      {
+        class: 'm-block',
+      },
+      o
+        ? h(
+            'div',
+            {
+              class: 'm-sec',
+            },
+            o
+          )
+        : null,
+      ...l
+    ),
+  buzz = () => {
+    try {
+      native?.vibrate?.(8);
+    } catch {}
+  },
+  greeting = () => {
+    const o = new Date().getHours();
+    return o < 5 ? 'Доброй ночи' : o < 12 ? 'Доброе утро' : o < 18 ? 'Добрый день' : 'Добрый вечер';
+  },
+  fmtUp = (o) => {
+    const l = Math.floor(o / 86400),
+      D = Math.floor((o % 86400) / 3600),
+      W = Math.floor((o % 3600) / 60);
+    return l ? l + ' д ' + D + ' ч' : D ? D + ' ч ' + W + ' мин' : W + ' мин';
+  };
+function ring(o) {
+  const l = h('b', '—'),
+    D = document.createElementNS('http://www.w3.org/2000/svg', 'circle'),
+    W = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+  for (const P of [W, D]) {
+    P.setAttribute('cx', 22);
+    P.setAttribute('cy', 22);
+    P.setAttribute('r', 18);
+  }
+  W.setAttribute('class', 'rbg');
+  D.setAttribute('class', 'rfg');
+  const J = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  J.setAttribute('viewBox', '0 0 44 44');
+  J.append(W, D);
+  const mRingElement = h(
+    'div',
+    {
+      class: 'm-ring',
+    },
+    J,
+    h(
+      'div',
+      {
+        class: 'm-ring-v',
+      },
+      l,
+      h('small', o)
+    )
+  );
+  return {
+    el: mRingElement,
+    set(n) {
+      const S = Math.max(0, Math.min(100, Math.round(n)));
+      l.textContent = S + '%';
+      D.style.strokeDashoffset = String(113.1 * (1 - S / 100));
+    },
+  };
+}
+const TABS = {
+  'phone-gallery': phone.gallery,
+  'phone-files': phone.files,
+  player: playerTab,
+  home: {
+    title: 'OmniDesk',
+    async mount(root) {
+      const mHelloElement = h(
+          'div',
+          {
+            class: 'm-hello',
+          },
+          h(
+            'div',
+            {
+              class: 'm-hello-t',
+            },
+            greeting()
+          ),
+          h(
+            'div',
+            {
+              class: 'm-hello-s',
+            },
+            native?.pcName?.() ? 'Компьютер «' + native.pcName() + '» на связи' : 'Компьютер на связи'
+          )
+        ),
+        D = ring('ЦП'),
+        W = ring('ОЗУ'),
+        J = h('b', 'Компьютер'),
+        z = h('div', {
+          class: 'small ellipsis',
+        }),
+        P = h('span'),
+        mHeroButton = h(
+          'button',
+          {
+            class: 'm-hero',
+            type: 'button',
+            onClick: () => navigate('pc'),
+          },
+          h(
+            'div',
+            {
+              class: 'm-hero-top',
+            },
+            h(
+              'span',
+              {
+                class: 'm-hero-ic',
+              },
+              icon('monitor', 24)
+            ),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              J,
+              z
+            ),
+            h(
+              'span',
+              {
+                class: 'm-live',
+              },
+              h('i'),
+              'онлайн'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'm-hero-bot',
+            },
+            D.el,
+            W.el,
+            h(
+              'div',
+              {
+                class: 'm-hero-up',
+              },
+              h('small', 'Работает'),
+              P
+            )
+          )
+        ),
+        mGridElement = h('div', {
+          class: 'm-grid',
+        }),
+        j = h('div');
+      fetch('/link/ping')
+        .then((F) => F.json())
+        .then((F) => {
+          const U = native?.appVersion?.(),
+            f = (s, M) => {
+              const I = String(s).split('.').map(Number),
+                q = String(M).split('.').map(Number);
+              for (let H = 0; H < 3; H++)
+                if ((I[H] || 0) !== (q[H] || 0)) return (I[H] || 0) > (q[H] || 0);
+              return false;
+            };
+          if (U && F.apkVersion && f(F.apkVersion, U))
+            clear(
+              j,
+              h(
+                'div',
+                {
+                  class: 'card m-upd',
+                },
+                chip('download', ['#22c55e', '#0d9488'], 20),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  h('b', 'Обновление ' + F.apkVersion),
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'У вас ' + U + '. Скачается с компьютера.'
+                  )
+                ),
+                btn('Обновить', {
+                  cls: 'sm primary',
+                  onClick: () => updateApp(F),
+                })
+              )
+            );
+        })
+        .catch(() => {});
+      tileN = 0;
+      clear(
+        root,
+        h(
+          'div',
+          {
+            class: 'm-page',
+          },
+          mHelloElement,
+          j,
+          mHeroButton,
+          miniPlayer(() => navigate('player')),
+          section(
+            'Быстрые действия',
+            h(
+              'div',
+              {
+                class: 'm-acts',
+              },
+              action('play', 'Пауза', ['#f43f5e', '#ec4899'], () =>
+                pcCmd('/media/cmd', {
+                  cmd: 'toggle',
+                })
+              ),
+              action('volume-x', 'Звук', ['#0ea5e9', '#6366f1'], () =>
+                pcCmd('/media/volume', {
+                  toggleMute: true,
+                  scope: 'master',
+                })
+              ),
+              action('lock', 'Блокировка', ['#64748b', '#334155'], () =>
+                pcTool('lock_pc', {}, 'Заблокировать компьютер?')
+              ),
+              action('notebook-pen', 'Заметка', ['#facc15', '#f59e0b'], () =>
+                navigate('notes', {
+                  new: true,
+                })
+              ),
+              action('bot', 'ИИ', ['#8b5cf6', '#6366f1'], () => navigate('ai')),
+              action('clipboard-copy', 'Буфер', ['#a855f7', '#6366f1'], () => navigate('phone-clip'))
+            )
+          ),
+          section('Частые модули', mGridElement)
+        )
+      );
+      api
+        .get('/sys/static')
+        .then((F) => {
+          J.textContent = F.os?.computer || 'Компьютер';
+          z.textContent = [F.os?.name, F.cpu?.[0]?.name].filter(Boolean).join(' · ');
+        })
+        .catch(() => {});
+      const g = (F) => {
+        if (!F) return;
+        D.set(F.cpu?.total || 0);
+        W.set(F.mem?.load || 0);
+        P.textContent = fmtUp(F.uptime || 0);
+      };
+      api
+        .get('/sys/stats')
+        .then(g)
+        .catch(() => {});
+      api.on('sys.stats', (F) => {
+        if (root.classList.contains('active')) g(F);
+      });
+      const m = await api.get('/usage/modules').catch(() => ({
+          modules: {},
+        })),
+        x = Object.entries(m.modules || {})
+          .filter(([F]) => MOBILE.has(F) && F !== 'player')
+          .sort((left, right) => right[1].ms - left[1].ms)
+          .map(([F]) => F),
+        X = [
+          ...new Set([
+            ...x,
+            'notes',
+            'ai',
+            'messenger',
+            'translator',
+            'weather',
+            'clipboard',
+            'calculator',
+            'system',
+          ]),
+        ]
+          .filter((F) => byId[F])
+          .slice(0, 8);
+      clear(
+        mGridElement,
+        X.map((F) => tile(byId[F], () => navigate(F)))
+      );
+    },
+  },
+  modules: {
+    title: 'Модули',
+    mount(root) {
+      const l = h('input', {
+          class: 'input',
+          placeholder: 'Найти модуль',
+          type: 'search',
+        }),
+        mChipsElement = h('div', {
+          class: 'm-chips',
+        }),
+        W = h('div', {
+          class: 'col',
+          style: {
+            gap: '6px',
+          },
+        });
+      let J = null;
+      const z = (g) => (g.group === '$bottom' ? 'Ещё' : g.group || 'Главное'),
+        P = MODULES.filter((g) => MOBILE.has(g.id)),
+        n = [...new Set(P.map(z))],
+        S = () =>
+          clear(
+            mChipsElement,
+            [null, ...n].map((m) =>
+              h(
+                'button',
+                {
+                  class: ['m-chip', m === J && 'active'],
+                  type: 'button',
+                  onClick: () => {
+                    J = m;
+                    S();
+                    j();
+                  },
+                },
+                m || 'Все'
+              )
+            )
+          ),
+        j = () => {
+          tileN = 0;
+          const g = l.value.trim().toLowerCase(),
+            X = P.filter(
+              (U) =>
+                (!J || z(U) === J) &&
+                (!g || (U.title + ' ' + (U.keywords || '')).toLowerCase().includes(g))
+            ),
+            F = [];
+          for (const U of X) {
+            let f = F.find((i) => i.g === z(U));
+            if (!f)
+              F.push(
+                (f = {
+                  g: z(U),
+                  items: [],
+                })
+              );
+            f.items.push(U);
+          }
+          clear(
+            W,
+            F.length
+              ? F.map((i) =>
+                  section(
+                    i.g,
+                    h(
+                      'div',
+                      {
+                        class: 'm-grid',
+                      },
+                      i.items.map((s) => tile(s, () => navigate(s.id)))
+                    )
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'empty small muted',
+                  },
+                  icon('search-x', 28),
+                  'Ничего не нашлось'
+                )
+          );
+        };
+      l.addEventListener('input', j);
+      S();
+      j();
+      clear(
+        root,
+        h(
+          'div',
+          {
+            class: 'm-page',
+          },
+          h(
+            'div',
+            {
+              class: 'm-search',
+            },
+            icon('search', 18),
+            l
+          ),
+          mChipsElement,
+          W
+        )
+      );
+    },
+  },
+  pc: {
+    title: 'Компьютер',
+    async mount(root) {
+      const { paintRange: paintRange } = await import('./mobile-player.js'),
+        mpRangeElement = h('input', {
+          type: 'range',
+          min: 0,
+          max: 100,
+          class: 'mp-range grow',
+        }),
+        mpPctElement = h('span', {
+          class: 'mp-pct',
+        }),
+        J = async () => {
+          const g = await api.get('/media/volume').catch(() => null),
+            m = g?.master ?? g,
+            x = Math.round((m?.volume ?? 0) * (m?.volume <= 1 ? 100 : 1));
+          mpRangeElement.value = x;
+          mpPctElement.textContent = x + '%';
+          paintRange(mpRangeElement);
+        };
+      let z;
+      mpRangeElement.addEventListener('input', () => {
+        mpPctElement.textContent = mpRangeElement.value + '%';
+        paintRange(mpRangeElement);
+        clearTimeout(z);
+        z = setTimeout(
+          () =>
+            pcCmd(
+              '/media/volume',
+              {
+                volume: mpRangeElement.value / 100,
+                scope: 'master',
+              },
+              true
+            ),
+          120
+        );
+      });
+      const P = h('input', {
+          class: 'input',
+          placeholder: 'Программа: Telegram, Steam, Блокнот…',
+        }),
+        n = h('input', {
+          class: 'input',
+          placeholder: 'Сайт: youtube.com',
+        }),
+        S = h('textarea', {
+          class: 'input',
+          rows: 2,
+          placeholder: 'Текст в буфер обмена ПК',
+        }),
+        j = (g, m, x, ...X) =>
+          h(
+            'div',
+            {
+              class: 'card m-card',
+            },
+            h(
+              'div',
+              {
+                class: 'm-card-h',
+              },
+              chip(g, m, 18),
+              h('b', x)
+            ),
+            ...X
+          );
+      tileN = 0;
+      clear(
+        root,
+        h(
+          'div',
+          {
+            class: 'm-page',
+          },
+          j(
+            'volume-2',
+            ['#0ea5e9', '#6366f1'],
+            'Общая громкость',
+            h(
+              'div',
+              {
+                class: 'mp-vol',
+              },
+              h(
+                'button',
+                {
+                  class: 'mp-ic',
+                  type: 'button',
+                  'aria-label': 'Без звука',
+                  onClick: () =>
+                    pcCmd('/media/volume', {
+                      toggleMute: true,
+                      scope: 'master',
+                    }),
+                },
+                icon('volume-x', 20)
+              ),
+              mpRangeElement,
+              mpPctElement
+            ),
+            h(
+              'button',
+              {
+                class: 'm-link',
+                type: 'button',
+                onClick: () => navigate('player'),
+              },
+              icon('music', 16),
+              'Музыка и караоке — в «Плеере»',
+              icon('chevron-right', 16)
+            )
+          ),
+          j(
+            'rocket',
+            ['#f97316', '#ef4444'],
+            'Открыть на компьютере',
+            h(
+              'div',
+              {
+                class: 'm-inrow',
+              },
+              P,
+              btn('', {
+                icon: 'play',
+                cls: 'primary',
+                onClick: () =>
+                  P.value.trim() &&
+                  pcTool('open_app', {
+                    name: P.value.trim(),
+                  }),
+              })
+            ),
+            h(
+              'div',
+              {
+                class: 'm-inrow',
+              },
+              n,
+              btn('', {
+                icon: 'globe',
+                cls: 'primary',
+                onClick: () =>
+                  n.value.trim() &&
+                  pcTool('open_website', {
+                    url: n.value.trim(),
+                  }),
+              })
+            ),
+            S,
+            h(
+              'div',
+              btn('Отправить в буфер ПК', {
+                cls: 'sm',
+                icon: 'clipboard-paste',
+                onClick: () =>
+                  S.value &&
+                  pcTool('copy_to_clipboard', {
+                    text: S.value,
+                  }),
+              })
+            )
+          ),
+          section(
+            'Питание',
+            h(
+              'div',
+              {
+                class: 'm-grid',
+              },
+              tile(
+                {
+                  icon: 'lock',
+                  title: 'Блокировка',
+                },
+                () => pcTool('lock_pc', {}, 'Заблокировать компьютер?'),
+                ['#64748b', '#334155']
+              ),
+              tile(
+                {
+                  icon: 'moon',
+                  title: 'Сон',
+                },
+                () =>
+                  pcTool(
+                    'power',
+                    {
+                      action: 'sleep',
+                    },
+                    'Перевести компьютер в сон?'
+                  ),
+                ['#6366f1', '#1e3a8a']
+              ),
+              tile(
+                {
+                  icon: 'rotate-ccw',
+                  title: 'Перезагрузка',
+                },
+                () =>
+                  pcTool(
+                    'power',
+                    {
+                      action: 'restart',
+                    },
+                    'Перезагрузить компьютер через 60 секунд?'
+                  ),
+                ['#f59e0b', '#ea580c']
+              ),
+              tile(
+                {
+                  icon: 'power',
+                  title: 'Выключить',
+                },
+                () =>
+                  pcTool(
+                    'power',
+                    {
+                      action: 'shutdown',
+                    },
+                    'Выключить компьютер через 60 секунд?'
+                  ),
+                ['#ef4444', '#b91c1c']
+              ),
+              tile(
+                {
+                  icon: 'circle-x',
+                  title: 'Отмена выключения',
+                },
+                () =>
+                  pcTool('power', {
+                    action: 'cancel_shutdown',
+                  }),
+                ['#22c55e', '#0d9488']
+              )
+            )
+          ),
+          section(
+            'Компьютер',
+            h(
+              'div',
+              {
+                class: 'm-grid',
+              },
+              [
+                'system',
+                'audio',
+                'explorer',
+                'maintenance',
+                'recorder',
+                'network',
+                'space',
+                'notifications',
+              ]
+                .filter((g) => byId[g])
+                .map((g) => tile(byId[g], () => navigate(g)))
+            )
+          )
+        )
+      );
+      J();
+    },
+  },
+  phone: {
+    title: 'Телефон',
+    mount(root) {
+      const l = [
+          [
+            'webcam',
+            ['#0ea5e9', '#6366f1'],
+            'Камера как вебка',
+            'Камера телефона — веб-камера ПК для Discord, Zoom, OBS',
+            'phonecam',
+          ],
+          [
+            'pen-tool',
+            ['#ec4899', '#a855f7'],
+            'Планшет и второй экран',
+            'Рисуйте пальцем или стилусом, или сделайте телефон монитором',
+            'tablet',
+          ],
+          [
+            'images',
+            ['#f59e0b', '#ef4444'],
+            'Галерея',
+            'Фото и видео телефона — посмотреть и отправить на ПК',
+            'phone-gallery',
+          ],
+          [
+            'folder-open',
+            ['#3b82f6', '#06b6d4'],
+            'Файлы телефона',
+            'Проводник по памяти телефона: открыть, поделиться, отправить на ПК',
+            'phone-files',
+          ],
+          [
+            'clipboard-copy',
+            ['#a855f7', '#6366f1'],
+            'Общий буфер обмена',
+            'Текст с телефона — на ПК, скопированное на ПК — на телефон',
+            'phone-clip',
+          ],
+        ],
+        D = h('div');
+      clear(
+        root,
+        h(
+          'div',
+          {
+            class: 'm-page',
+          },
+          routeCard(),
+          h(
+            'div',
+            {
+              class: 'm-feats',
+            },
+            l.map(([W, J, z, P, n]) =>
+              h(
+                'button',
+                {
+                  class: 'card m-feat',
+                  type: 'button',
+                  onClick: () => {
+                    buzz();
+                    n.startsWith('phone-') ? navigate(n) : openPhoneFeature(n);
+                  },
+                },
+                chip(W, J),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      textAlign: 'left',
+                      minWidth: 0,
+                    },
+                  },
+                  h('b', z),
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    P
+                  )
+                ),
+                icon('chevron-right', 18)
+              )
+            )
+          ),
+          D,
+          lookCard(),
+          h(
+            'div',
+            {
+              class: 'card m-card',
+            },
+            h(
+              'div',
+              {
+                class: 'm-card-h',
+              },
+              chip('link', ['#22c55e', '#0d9488'], 18),
+              h('b', 'Связь с компьютером')
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              native
+                ? 'Приложение ' + (native.appVersion?.() || '') + ' · ' + (native.pcName?.() || '')
+                : 'Открыто в браузере'
+            ),
+            native?.unpair
+              ? h(
+                  'div',
+                  btn('Отвязать от этого ПК', {
+                    cls: 'sm danger',
+                    icon: 'unlink',
+                    onClick: async () => {
+                      (await confirmDialog(
+                        'Телефон перестанет работать с этим компьютером, пока вы не отсканируете QR снова.',
+                        {
+                          title: 'Отвязать?',
+                          ok: 'Отвязать',
+                          danger: true,
+                        }
+                      )) &&
+                        (await fetch('/link/unpair', {
+                          method: 'POST',
+                        }).catch(() => {}),
+                        native.unpair());
+                    },
+                  })
+                )
+              : null
+          )
+        )
+      );
+      drawNotify(D);
+    },
+  },
+  'phone-clip': {
+    title: 'Общий буфер обмена',
+    mount(root) {
+      const l = h('div', {
+          class: 'col',
+          style: {
+            gap: '8px',
+          },
+        }),
+        mClipMineElement = h('div', {
+          class: 'small muted m-clip-mine',
+        }),
+        W = () => {
+          const z = native?.clip?.() || '';
+          mClipMineElement.textContent = z
+            ? z.length > 160
+              ? z.slice(0, 160) + '…'
+              : z
+            : 'Буфер телефона пуст';
+          return z;
+        },
+        J = async () => {
+          const z = await api.get('/clipboard/search?kind=text').catch((error) => ({
+            error: error.message,
+          }));
+          if (z?.error)
+            return clear(
+              l,
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                z.error
+              )
+            );
+          const P = (Array.isArray(z) ? z : [])
+            .flatMap((n) => n.items)
+            .filter((n) => n.text)
+            .slice(0, 40);
+          clear(
+            l,
+            P.length
+              ? P.map((n) =>
+                  h(
+                    'button',
+                    {
+                      class: 'card m-clip',
+                      type: 'button',
+                      onClick: () => {
+                        native?.copy?.(n.text);
+                        buzz();
+                        toast('Скопировано на телефон', '', 'success', null, 1500);
+                      },
+                    },
+                    h(
+                      'div',
+                      {
+                        class: 'm-clip-t',
+                      },
+                      n.text.length > 300 ? n.text.slice(0, 300) + '…' : n.text
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'tiny muted',
+                      },
+                      [
+                        n.app,
+                        new Date(n.time).toLocaleString('ru-RU', {
+                          day: 'numeric',
+                          month: 'short',
+                          hour: '2-digit',
+                          minute: '2-digit',
+                        }),
+                      ]
+                        .filter(Boolean)
+                        .join(' · ')
+                    )
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'empty small muted',
+                  },
+                  icon('clipboard', 28),
+                  'На компьютере пока ничего не копировали'
+                )
+          );
+        };
+      clear(
+        root,
+        h(
+          'div',
+          {
+            class: 'm-page',
+          },
+          h(
+            'div',
+            {
+              class: 'card m-card',
+            },
+            h(
+              'div',
+              {
+                class: 'm-card-h',
+              },
+              chip('smartphone', ['#a855f7', '#6366f1'], 18),
+              h('b', 'С телефона на ПК')
+            ),
+            mClipMineElement,
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  gap: '8px',
+                },
+              },
+              btn('Отправить на ПК', {
+                cls: 'primary',
+                icon: 'send',
+                onClick: () => {
+                  const z = W();
+                  if (!z) return toast('Буфер телефона пуст', 'Скопируйте текст на телефоне', 'info');
+                  pcTool('copy_to_clipboard', {
+                    text: z,
+                  });
+                },
+              }),
+              btn('', {
+                icon: 'refresh-cw',
+                onClick: W,
+              })
+            )
+          ),
+          section('С компьютера на телефон — нажмите, чтобы скопировать', l)
+        )
+      );
+      W();
+      J();
+      api.on('clipboard.changed', () => {
+        if (root.classList.contains('active')) J();
+      });
+      this._reload = () => {
+        W();
+        J();
+      };
+    },
+    show() {
+      this._reload?.();
+    },
+  },
+};
+function drawNotify(o) {
+  if (!native?.notifyState) {
+    const D = btn('Обновить приложение', {
+      cls: 'sm primary',
+      icon: 'download',
+      onClick: () =>
+        fetch('/link/ping')
+          .then((W) => W.json())
+          .then((W) => {
+            if (W.apkVersion) updateApp(W);
+            else toast('Обновление не найдено', 'На компьютере нет новой версии приложения', 'info');
+          })
+          .catch((error) => toast('Нет связи с компьютером', error.message, 'error')),
+    });
+    clear(
+      o,
+      h(
+        'div',
+        {
+          class: 'card m-card',
+        },
+        h(
+          'div',
+          {
+            class: 'm-card-h',
+          },
+          chip('bell', ['#f59e0b', '#ef4444'], 18),
+          h('b', 'Уведомления телефона на ПК')
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Сообщения и звонки телефона — во всплывающих уведомлениях OmniDesk на компьютере. Нужна версия приложения 0.2.0 или новее.'
+        ),
+        h('div', D)
+      )
+    );
+    return;
+  }
+  const l = (W) => {
+    const J = toggleEl(!!(W.on && W.access), (P) => {
+        if (P && !W.access) {
+          native.notifySet(true, !!W.private);
+          native.notifyRequest();
+          return;
+        }
+        native.notifySet(P, !!W.private);
+        l(JSON.parse(native.notifyState()));
+      }),
+      z = toggleEl(!!W.private, (P) => {
+        native.notifySet(!!W.on, P);
+        l(JSON.parse(native.notifyState()));
+      });
+    clear(
+      o,
+      h(
+        'div',
+        {
+          class: 'card m-card',
+        },
+        h(
+          'div',
+          {
+            class: 'm-card-h',
+          },
+          chip('bell', ['#f59e0b', '#ef4444'], 18),
+          h(
+            'b',
+            {
+              class: 'grow',
+            },
+            'Уведомления телефона на ПК'
+          ),
+          J
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          W.access
+            ? 'Сообщения и звонки появляются во всплывающих уведомлениях OmniDesk на компьютере.'
+            : 'Нужен доступ к уведомлениям: включите OmniDesk в настройках Android, которые откроются.'
+        ),
+        W.on && !W.access
+          ? btn('Дать доступ', {
+              cls: 'sm primary',
+              icon: 'shield-check',
+              onClick: () => native.notifyRequest(),
+            })
+          : null,
+        W.on && W.access
+          ? h(
+              'div',
+              {
+                class: 'm-optrow',
+              },
+              h(
+                'span',
+                {
+                  class: 'grow small',
+                },
+                'Скрывать текст (только «Новое уведомление»)'
+              ),
+              z
+            )
+          : null
+      )
+    );
+  };
+  window.__omniNotify = (W) => {
+    try {
+      l(JSON.parse(W));
+    } catch {}
+  };
+  l(JSON.parse(native.notifyState()));
+}
+function lookCard() {
+  const mCardElement = h('div', {
+      class: 'card m-card',
+    }),
+    l = () => {
+      const D = look.prefs(),
+        W = look.effective();
+      clear(
+        mCardElement,
+        h(
+          'div',
+          {
+            class: 'm-card-h',
+          },
+          chip('palette', ['var(--accent)', 'var(--accent-2)'], 18),
+          h('b', 'Оформление')
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Тема'
+        ),
+        h(
+          'div',
+          {
+            class: 'm-segs',
+          },
+          look.MODES.map(([J, z]) =>
+            h(
+              'button',
+              {
+                class: ['m-chip', D.mode === J && 'active'],
+                type: 'button',
+                onClick: () => {
+                  look.setPrefs({
+                    mode: J,
+                  });
+                  l();
+                },
+              },
+              z
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Акцент'
+        ),
+        h(
+          'div',
+          {
+            class: 'm-swatches',
+          },
+          h(
+            'button',
+            {
+              class: ['m-sw', 'pc', !D.accent && 'active'],
+              type: 'button',
+              title: 'Как на ПК',
+              style: {
+                '--c': settings.get().accent || '#7c5cff',
+              },
+              onClick: () => {
+                look.setPrefs({
+                  accent: null,
+                });
+                l();
+              },
+            },
+            icon('monitor', 14)
+          ),
+          look.ACCENTS.map((J) =>
+            h('button', {
+              class: ['m-sw', D.accent === J && 'active'],
+              type: 'button',
+              style: {
+                '--c': J,
+              },
+              onClick: () => {
+                look.setPrefs({
+                  accent: J,
+                });
+                l();
+              },
+            })
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Фон'
+        ),
+        h(
+          'div',
+          {
+            class: 'm-segs',
+          },
+          look.BGS.map(([J, z]) =>
+            h(
+              'button',
+              {
+                class: ['m-chip', D.bg === J && 'active'],
+                type: 'button',
+                onClick: () => {
+                  look.setPrefs({
+                    bg: J,
+                  });
+                  l();
+                },
+              },
+              z
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          'Сейчас: ' +
+            (W.theme === 'light' ? 'светлая' : 'тёмная') +
+            ' тема. «Как на ПК» — цвета и обои из «Оформления» OmniDesk на компьютере.'
+        )
+      );
+    };
+  l();
+  return mCardElement;
+}
+function routeCard() {
+  const o = native?.route?.() === 'relay',
+    mCardElement = h(
+      'div',
+      {
+        class: 'card m-card',
+      },
+      h(
+        'div',
+        {
+          class: 'm-card-h',
+        },
+        chip(o ? 'globe-lock' : 'wifi', o ? ['#8b5cf6', '#0ea5e9'] : ['#22c55e', '#0d9488'], 18),
+        h(
+          'b',
+          {
+            class: 'grow',
+          },
+          o ? 'Связь через сервер' : 'Связь по домашней сети'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'small muted',
+        },
+        o
+          ? 'Телефон не в одной сети с компьютером — данные идут через сервер OmniDesk в зашифрованном виде: прочитать их может только ваш компьютер. Дома приложение само переключится на прямую связь.'
+          : native?.route
+            ? 'Телефон и компьютер в одной сети Wi-Fi — связь напрямую. Вне дома приложение само подключится через сервер OmniDesk (зашифровано).'
+            : 'Телефон и компьютер работают вместе, пока они в одной сети Wi-Fi. Обновите приложение, чтобы работать и вне дома.'
+      )
+    );
+  if (native?.wakeInfo) {
+    const parsed = JSON.parse(native.wakeInfo() || '{}'),
+      W = [
+        parsed.lan && 'дома — сразу',
+        parsed.helpers && 'вне дома — через «' + parsed.helpers + '»',
+        parsed.wan && 'вне дома — через роутер',
+      ].filter(Boolean);
+    mCardElement.appendChild(
+      h(
+        'div',
+        {
+          class: 'small muted',
+        },
+        W.length
+          ? 'Если компьютер выключен, на экране подключения появится «Включить компьютер»: ' +
+              W.join(', ') +
+              '.'
+          : 'Включение с телефона: на ПК откройте «Телефон» → «Включение с телефона».'
+      )
+    );
+  }
+  return mCardElement;
+}
+const sameOrigin = (o) => {
+  try {
+    const url = new URL(o);
+    return location.origin + url.pathname + url.search;
+  } catch {
+    return o;
+  }
+};
+async function openPhoneFeature(o) {
+  if (o === 'phonecam') {
+    const l = await api.get('/phonecam').catch(() => null);
+    !l?.secureUrl &&
+      (await api
+        .post('/phonecam/config', {
+          enabled: true,
+        })
+        .catch(() => {}),
+      await new Promise((J) => setTimeout(J, 1500)));
+    const D = await api.get('/phonecam').catch(() => null),
+      W = D?.secureUrl && sameOrigin(D.secureUrl);
+    if (W) return native?.openPage ? native.openPage(W) : (location.href = W);
+    return toast('Камера не запустилась', 'Откройте на ПК «Вебка с телефона»', 'error');
+  }
+  if (o === 'tablet') {
+    const J = await api.post('/tablet/pair').catch((error) => ({
+        error: error.message,
+      })),
+      z = J?.pending?.url && sameOrigin(J.pending.url);
+    if (z) return native?.openPage ? native.openPage(z) : (location.href = z);
+    return toast(
+      'Планшет не запустился',
+      J?.error || 'Откройте на ПК «Графический планшет» и включите его',
+      'error'
+    );
+  }
+}
+function updateApp(o) {
+  if (!native?.updateApp)
+    return native?.openUrl?.('http://' + location.hostname + ':' + o.apkPort + '/app.apk');
+  const l = h('i', {
+      style: {
+        width: '0%',
+      },
+    }),
+    D = h(
+      'div',
+      {
+        class: 'small',
+      },
+      'Скачиваю обновление с компьютера…'
+    ),
+    mSendboxElement = h(
+      'div',
+      {
+        class: 'm-sendbox card col',
+        style: {
+          gap: '6px',
+        },
+      },
+      D,
+      h(
+        'div',
+        {
+          class: 'progress',
+        },
+        l
+      )
+    );
+  document.body.appendChild(mSendboxElement);
+  const J = 'u' + Date.now(),
+    omniCb = window.__omniCb;
+  window.__omniCb = (P, n) => {
+    if (P !== J) return omniCb?.(P, n);
+    const parsed = JSON.parse(n);
+    if (parsed.type === 'progress') {
+      if (parsed.stage === 'install') {
+        D.textContent = 'Устанавливаю… приложение перезапустится само';
+        l.style.width = '100%';
+        return;
+      }
+      if (parsed.total > 0) l.style.width = Math.round((parsed.sent / parsed.total) * 100) + '%';
+      return;
+    }
+    window.__omniCb = omniCb;
+    mSendboxElement.remove();
+    if (parsed.ok) toast('Обновлено', '', 'success');
+    else
+      toast(
+        parsed.needPermission ? 'Нужно одно разрешение' : 'Обновление не установилось',
+        parsed.error || '',
+        parsed.needPermission ? 'info' : 'error',
+        null,
+        8000
+      );
+  };
+  native.updateApp(J);
+}
+async function pcCmd(o, l, D) {
+  try {
+    await api.post(o, l);
+    if (!D) native?.vibrate?.(20);
+  } catch (error) {
+    toast('Не получилось', error.message, 'error');
+  }
+}
+async function pcTool(o, l, D) {
+  if (
+    D &&
+    !(await confirmDialog(D, {
+      title: 'Компьютер',
+      ok: 'Да',
+    }))
+  )
+    return;
+  return guard(async () => {
+    const W = await api.post('/pc/tool', {
+      name: o,
+      args: l,
+    });
+    toast(W.result || 'Готово', '', 'success', null, 2500);
+    native?.vibrate?.(20);
+  });
+}
+const NAV = [
+  ['home', 'Главная', 'house'],
+  ['modules', 'Модули', 'layout-grid'],
+  ['player', 'Плеер', 'disc-3'],
+  ['pc', 'ПК', 'monitor'],
+  ['phone', 'Телефон', 'smartphone'],
+];
+clear(
+  navEl,
+  h('span', {
+    class: 'm-nav-pill',
+  }),
+  NAV.map(([o, l, D]) =>
+    h(
+      'button',
+      {
+        type: 'button',
+        dataset: {
+          id: o,
+        },
+        onClick: () => {
+          buzz();
+          stack.length = 0;
+          navigate(
+            o,
+            {},
+            {
+              push: false,
+            }
+          );
+        },
+      },
+      h(
+        'span',
+        {
+          class: 'm-nav-ic',
+        },
+        icon(D, 22)
+      ),
+      h('span', l)
+    )
+  )
+);
+try {
+  await initApi();
+  await settings.load();
+  initTheme('mobile');
+  look.initMobileLook();
+  navigate(
+    'home',
+    {},
+    {
+      push: false,
+    }
+  );
+} catch (error) {
+  clear(
+    content,
+    h(
+      'div',
+      {
+        class: 'empty',
+      },
+      icon('wifi-off'),
+      h('b', 'Нет связи с компьютером'),
+      h(
+        'div',
+        {
+          class: 'small muted',
+        },
+        String(error?.message || error)
+      ),
+      btn('Повторить', {
+        cls: 'primary',
+        onClick: () => location.reload(),
+      })
+    )
+  );
+}

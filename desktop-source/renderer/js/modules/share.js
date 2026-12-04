@@ -1,1 +1,697 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0xb0;let z=D[W];if(E['JDgBTW']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['pQaxCj']=P,o=arguments,E['JDgBTW']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['pQaxCj'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const Y=E,D=o();while(!![]){try{const W=-parseInt(Y(0xf9))/0x1*(parseInt(Y(0x142))/0x2)+-parseInt(Y(0x123))/0x3+parseInt(Y(0xb0))/0x4+parseInt(Y(0xbe))/0x5*(-parseInt(Y(0xfb))/0x6)+parseInt(Y(0xfc))/0x7+parseInt(Y(0xda))/0x8+parseInt(Y(0xcc))/0x9*(parseInt(Y(0x146))/0xa);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x84894));import{api}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,guard,toast,select,toggle,copy,bytes,time,empty,pickFiles,pickFolder,debounce}from'../ui.js';export default{async 'mount'(o,{params:l}){const G=E;let D=await api[G(0xeb)]('/share'),W=null;const J=new Map(),z=h('div',{'class':'qr-box\x20big'}),P=h(G(0xe8),{'class':'col'}),n=h(G(0xe8),{'class':G(0xf4)});clear(o,pageHead('qr-code',G(0x10c),G(0xd9)),h('div',{'class':G(0x117)},n,P));const S=h('textarea',{'class':G(0x108),'rows':0x4,'placeholder':G(0x12f)});S[G(0x101)]=D[G(0x11c)]||'',S['addEventListener'](G(0x108),debounce(()=>api[G(0xc9)]('/share/text',{'text':S[G(0x101)]})[G(0xf0)](()=>{}),0x190));const j=h(G(0xe8),{'class':G(0xf2)},icon(G(0xd0),0x1a),h(G(0xe8),'Перетащите\x20сюда\x20файлы\x20и\x20папки,\x20которые\x20нужно\x20отдать\x20телефону'),h(G(0xe8),{'class':G(0xe6),'style':{'justifyContent':G(0xb1)}},btn(G(0xdc),{'icon':G(0xc2),'onClick':async()=>X(await pickFiles({'multi':!![],'title':'Файлы\x20для\x20телефона'}))}),btn(G(0x13e),{'icon':G(0x112),'onClick':async()=>{const q=await pickFolder('Папка\x20для\x20телефона\x20(отдаётся\x20ZIP-архивом)');if(q)X([q]);}})));j[G(0x133)](G(0x10b),q=>{const t=G;q[t(0x114)](),q[t(0x139)](),j[t(0x10a)][t(0x116)](t(0x144));}),j[G(0x133)](G(0x106),()=>j[G(0x10a)][G(0x119)]('over')),j['addEventListener'](G(0xb3),q=>{const A=G;q[A(0x114)](),q[A(0x139)](),j[A(0x10a)]['remove']('over'),X([...q['dataTransfer'][A(0xd5)]][A(0xca)](y=>window[A(0x135)][A(0x141)](y)));});const g=h(G(0xe8),{'class':G(0xbd)}),m=h(G(0xe8),{'class':G(0xf4),'style':{'gap':G(0xbc)}}),x=h(G(0xe8),{'class':G(0xf4)});clear(P,h(G(0xe8),{'class':G(0x110)},h('div',{'class':G(0xb6)},h('h3','Отдать\x20на\x20телефон'),h('div',{'class':G(0xd3)},iconBtn('trash-2',G(0xd8),()=>guard(async()=>{const v=G;D=await api['del'](v(0x147)),F();})))),j,g),h(G(0xe8),{'class':'card\x20col'},h('h3',G(0xcb)),S),h('div',{'class':G(0x110)},h('h3',G(0x118)),x,m));async function X(q){const V=G;if(!q?.[V(0x124)])return;const y=await guard(()=>api[V(0xc9)](V(0x147),{'paths':q}));y&&(D=y,F());}function F(){const a=G;clear(g,D[a(0x13b)][a(0x124)]?D[a(0x13b)][a(0xca)](q=>h('div',{'class':'item'},icon(q['isDir']?a(0x126):a(0x13f),0x10),h('div',{'class':a(0xc1),'style':{'minWidth':0x0}},h(a(0xe8),{'class':a(0x143)},q['name']),h(a(0xe8),{'class':a(0xc6)},q[a(0xf6)]?a(0xb9):bytes(q['size']))),iconBtn(a(0x105),a(0xc4),()=>window[a(0x135)][a(0xdf)]('shell:show',q[a(0x13c)]),a(0x11e)),iconBtn('x',a(0x132),()=>guard(async()=>{const d=a;D=await api[d(0x13d)]('/share/items/'+q['id']),F();}),a(0x11e)))):h('div',{'class':'tiny\x20muted','style':{'padding':a(0x11f)}},'Пока\x20ничего\x20—\x20телефон\x20сможет\x20только\x20отправлять\x20файлы\x20сюда.'));}async function U(){const C=G,q=select(D[C(0xfe)][C(0xca)](K=>[K['ip'],K['ip']+C(0xb8)+K[C(0x14b)]+(K[C(0xe3)]?C(0x137):'')]),D['ip']||D[C(0xfe)][0x0]?.['ip'],K=>f(K)),y=select([[0xa,C(0xe0)],[0x1e,C(0xe4)],[0x3c,C(0xe7)],[0xb4,C(0x109)],[0x0,C(0x111)]],D['idleMinutes'],K=>s({'idleMinutes':+K})),H=toggle(D['allowUpload'],K=>s({'allowUpload':K})),c=h(C(0xe8),{'class':'col'},h(C(0xe8),{'class':C(0xcd)},h('div',{'class':C(0xc1)},C(0x131)),H),h(C(0xe8),{'class':C(0xcd)},h(C(0xe8),{'class':'grow'},h(C(0xe8),'Папка\x20для\x20полученных'),h(C(0xe8),{'class':C(0xc6)},D[C(0x10e)])),btn(C(0x130),{'cls':'sm','onClick':async()=>{const L=C,K=await pickFolder(L(0x14c));if(K)s({'uploadDir':K});}}),iconBtn(C(0x149),'Открыть\x20папку',()=>window['omni'][C(0xdf)](C(0x14f),D[C(0x10e)]))),h(C(0xe8),{'class':C(0xcd)},h('div',{'class':C(0xc1)},C(0x140)),y),D[C(0xfe)]['length']>0x1?h(C(0xe8),{'class':C(0xcd)},h(C(0xe8),{'class':'grow'},h('div',C(0x10f)),h(C(0xe8),{'class':C(0xcf)},C(0xc8))),q):null);if(!D['running'])return W=null,clear(n,h(C(0xe8),{'class':'card\x20col\x20share-off'},h(C(0xe8),{'class':C(0x12e)},icon(C(0xde),0x2a),h(C(0xe8),h('h2',C(0x12b)),h('div',{'class':C(0xd6)},'Включите\x20—\x20появится\x20QR-код.\x20Телефон\x20должен\x20быть\x20подключён\x20к\x20той\x20же\x20сети,\x20что\x20и\x20компьютер.'))),D['addresses'][C(0x124)]?btn('Включить\x20передачу',{'icon':'power','cls':C(0xe5),'onClick':()=>f(q[C(0x101)])}):h(C(0xe8),{'class':C(0x121)},icon('wifi-off'),'Компьютер\x20не\x20подключён\x20к\x20локальной\x20сети.'),c));if(W!==D[C(0x107)]){W=D[C(0x107)];const K=await api[C(0xc9)]('/qr',{'text':D['url']})['catch'](()=>null);z[C(0xc7)]=K?.[C(0x14d)]||'';}const Q=D['addresses'][C(0x11b)](Z=>Z['ip']===D['ip']);clear(n,h(C(0xe8),{'class':C(0xbf)},h(C(0xe8),{'class':'row'},h(C(0x14e),{'class':C(0x12a)}),h('b','Передача\x20включена'),h('div',{'class':'grow'}),btn(C(0xe2),{'icon':C(0x12c),'cls':C(0xf7),'onClick':i})),z,h(C(0xe8),{'class':C(0xf3)},h('span',{'class':C(0x12d)},D[C(0x107)]),iconBtn('copy',C(0xb2),()=>copy(D[C(0x107)])),iconBtn(C(0xff),C(0x11d),()=>window[C(0x135)][C(0xdf)](C(0x128),D['url']))),h(C(0xe8),{'class':C(0xd6)},C(0x127)),Q?.[C(0xe3)]?h('div',{'class':C(0x121)},icon(C(0xd7)),C(0xec)+Q['adapter']+C(0xba)):null,D[C(0x13a)]===![]?h(C(0xe8),{'class':C(0x121)},icon(C(0xd4)),h(C(0xe8),{'class':'grow'},C(0xc3)),btn('Разрешить',{'cls':'sm','icon':C(0x129),'onClick':()=>guard(async()=>{const w=C;D=await api[w(0xc9)]('/share/firewall'),U(),toast('Брандмауэр','Доступ\x20для\x20OmniDesk\x20разрешён',w(0xc5));})})):null,c));}async function f(q){const R=G,y=await guard(()=>api[R(0xc9)](R(0x134),{'ip':q,'uploadDir':D[R(0x10e)],'allowUpload':D[R(0xee)],'idleMinutes':D[R(0xd2)]}));y&&(D=y,U());}async function i(){const q=await guard(()=>api['post']('/share/stop'));q&&(D=q,U());}async function s(q){const N=G,y=await guard(()=>api[N(0xc9)]('/share/config',{'uploadDir':D[N(0x10e)],'allowUpload':D[N(0xee)],'idleMinutes':D[N(0xd2)],...q}));y&&(D=y,U());}const M={'visit':[G(0xde),'Открыта\x20страница'],'download':[G(0xfd),G(0x113)],'upload':[G(0xd0),G(0x14a)],'text':[G(0xfa),G(0xdd)]};function I(){const k=G;clear(m,D[k(0xef)][k(0x124)]?D[k(0xef)][k(0x115)](0x0,0x28)[k(0xca)](q=>{const B=k,[y,H]=M[q[B(0xf8)]]||[B(0x148),q['kind']];return h(B(0xe8),{'class':B(0xb7)},icon(y,0xf),h('div',{'class':B(0xc1),'style':{'minWidth':0x0}},h('div',{'class':B(0xed)},h('b',H),q['name']?B(0xce)+q['name']:'',q[B(0x145)]?h('span',{'class':B(0x122)},B(0xce)+bytes(q[B(0x145)])):''),q[B(0xf8)]===B(0x11c)?h(B(0xe8),{'class':B(0xb4)},q[B(0x11c)]):null,h(B(0xe8),{'class':B(0xcf)},[time(q['at']),q[B(0x120)],q[B(0xc0)]][B(0x136)](Boolean)['join'](B(0xce)))),q[B(0xf8)]==='text'?iconBtn(B(0xb5),B(0x104),()=>copy(q[B(0x11c)]),'sm\x20ghost'):null,q[B(0xf8)]===B(0xd0)&&q[B(0x13c)]?iconBtn('folder-search',B(0xc4),()=>window[B(0x135)]['invoke'](B(0x100),q['path']),B(0x11e)):null);}):h(k(0xe8),{'class':'tiny\x20muted'},k(0x102)));}function u(){const e=G;clear(x,[...J['entries']()][e(0xca)](([q,y])=>h(e(0xe8),{'class':e(0xf4),'style':{'gap':e(0xbc)}},h(e(0xe8),{'class':e(0xf1)},icon('upload',0xe),h(e(0x14e),{'class':e(0x125)},q),h(e(0x14e),{'class':e(0x122)},y[e(0xbb)]?bytes(y['received'])+'\x20из\x20'+bytes(y['total']):bytes(y[e(0xd1)]))),h('div',{'class':e(0xe9)},h('i',{'style':{'width':y[e(0xbb)]?y[e(0xd1)]/y[e(0xbb)]*0x64+'%':'30%'}})))));}api['on']('share.state',q=>{const b=G,y=q[b(0x107)]!==D[b(0x107)]||q['running']!==D['running']||q[b(0x13a)]!==D[b(0x13a)]||q[b(0xfe)][b(0x124)]!==D['addresses'][b(0x124)];D=q,F(),I();if(y)U();}),api['on'](G(0xea),q=>{const T=G;D[T(0xef)]=[q,...D['log']],I();}),api['on']('share.progress',q=>{const O=G;if(q['done']||q[O(0xf5)])J['delete'](q['name']);else J[O(0x103)](q['name'],q);u();if(q['failed'])toast(O(0xe1),q[O(0x11a)],O(0x138));}),F(),I(),U(),this['open']=async q=>{const p0=G;if(q?.[p0(0x10d)]?.[p0(0x124)])await X(q['paths']);if(q?.[p0(0xdb)]&&!D['running']&&D[p0(0xfe)]['length'])f(D[p0(0xfe)][0x0]['ip']);};},'show'(o){this['open']?.(o);}};function p(){const p1=['0ktqSnc50lVrIW','0klqTDc60yhrGIdrGsdrGTc10lVqTDge0l7qVDcW','C21HCNrWAg9Uzq','Aw52B2TL','mtaG0lZqUnc90yprGG','0j/qTDga0lxqTncW0yFqScdqV9ga0lxrGncY0ldqU9cW0yhrJa','0jlrI9c60lVrJTgh0lJrGTgm','DMLYDhvHBa','mZaG0lZqUnc90yprGG','ChjPBwfYEsbSzW','CM93ig10lxm','msdrH9cW0ye','zgL2','ChjVz3jLC3m','C2HHCMuUzxzLBNq','z2v0','0jlrI9cX0ydqSnc9incY0lJrGngc0ypqSnc70yZqVDgl0lKG0ldqTncW0l/rGTc10yaGWQS','C21HBgW','ywXSB3DvCgXVywq','Bg9N','y2f0y2G','CM93ihnTywXS','zhjVCc1OAw50','CM93ihnOyxjLlxvYBa','y29S','zMfPBgvK','AxneAxi','C20GzgfUz2vY','A2LUza','ntaWnJG5rwvmt3rd','BwvZC2fNzs1ZCxvHCMu','mJu4Cwjwy2Xg','nJaYntqWnfrHtg90Cq','zg93BMXVywq','ywrKCMvZC2vZ','zxH0zxjUywWTBgLUAW','C2HLBgW6C2HVDW','DMfSDwu','0jFqTnc10yhrJcdqSDgd0ltqTDgcincY0lJqTnc90l4Sinc60ylqVIdqVTgc0lRrGngl0lSG0yhrGTga0ldqVDc40yBrGYdqUcdqUTcW0lRqUnc1inge0ldqUDc70ySG0l/qTDga0lxqTncW0l3rIY4','C2v0','0jRqVTc/0lJrGnc+0llqSngc0yW','zM9SzgvYlxnLyxjJAa','zhjHz2XLyxzL','DxjS','Aw5WDxq','mYdrH9cW0yhqSa','y2XHC3nmAxn0','zhjHz292zxi','0j/qTDga0lxqTncW0yFqScdqV9c+iffs','Cgf0Ahm','DxbSB2fKrgLY','0khqTDgc0yW','y2fYzcbJB2W','0l3qUnc60l7qS9c00la','zM9SzgvYlxbSDxm','0khqUTcW0yFqSnc90l4','ChjLDMvUDerLzMf1Bhq','C2XPy2u','ywrK','C2HHCMuTBgf5B3v0','0jBrG9ga0l3qSnc7','CMvTB3zL','BMfTzq','zMLUza','Dgv4Da','0j7rGTc60ydrI9gc0yWG0lFqTnc10yhrJcaO0l/rGnc+0llqTDga0lJrGTgmingb0ylrGncW0l3qUngg0ymP','C20Gz2HVC3q','nNb4idjWEa','zgv2AwnL','yMfUBMvYihDHCM4','Bxv0zwq','mJuYnJuYmKz3swrIDa','BgvUz3rO','zwXSAxbZAxmGz3jVDW','zM9SzgvY','0j7rGTgb0lRqSnc90lJrGngd0lNrGTc1inc60ldqVnc10ydqVTc5ingc0lxqU9c10ytqVTc90laUincq0ltrGnc10yeG0ydqSncX0l7rGTcW0lxrGIdrGTc+0lVrJnc60l4G0liG0llqSngi0lxqUsdrGDc10ylqUcdqUcdrGTc+0lVrJnc60l4G0l/qVTc60laG0l/qTDga0lxqTncW0yFqScdqSTc60lVrJTgh0lxqVDcWoYdqUTc70y7rHYdqSIdqSnc00ydqTDgb0luG0lZqTDc90y/qTDgc0yhrJYdqV9ga0lGG0lRqSnc20ltqVTc8incY0lRqU9go0yFqTDc90lJqUc4','C2HLBgW6zxH0zxjUywW','C2HPzwXKlwnOzwnR','zg90lwXPDMu','0j/qTDga0lxqTncW0yFqScdqSTgl0lRqU9go0yFqTDc90la','Cg93zxiTB2zM','Bw9UBYbLBgXPChnPCYbNCM93','C2HHCMuTAgvYBW','0khrGDgl0lVqUTcWlcdqSnc00ydqTDgblcdqUTc+0lqG4Ocuinc/0l7rJ9cY0lJrGTgb0y8G0l3qScdrGDgc0ydqSnc90lJrHTc1ingdingc0lxqU9c10ytqVTc90laSingc0ldqVcdqTDcZ0l4G0lZqVTc20l3qVIdrGDc60l7qV9c40ydqVTcY0ldrGTgm','0jJqT9c80lxqVDc40ylrJa','0j/rGnc40l3qUnc80ldrGTgminge0ldqUDc70ySG0yeG0ylqTDc70lxrHnc+0l3qSa','0kpqSDga0ldrGTgm','ywrKrxzLBNrmAxn0zw5LCG','l3nOyxjLl3n0yxj0','B21UAq','zMLSDgvY','icJqSTc40ydrGTgd0ldqU9gm0l3rI9c5kq','D2fYBMLUzW','C3rVCfbYB3bHz2f0Aw9U','zMLYzxDHBgW','AxrLBxm','Cgf0Aa','zgvS','0j/qSnc/0lRqSa','zMLSzq','0jlrI9c60lVrJTgh0lJrGTgminc/0l7rGDc70luG0l/rGnc+0yhrGTc+0y8','Cgf0AezVCKzPBgu','ng9sAffusq','zwXSAxbZAxm','B3zLCG','C2L6zq','mtKYmZb0wfnuChG','l3nOyxjLl2L0zw1Z','y2LYy2XL','zM9SzgvYlw9Wzw4','0j/qVTc70yprH9c10l0G0ytqSnc50lS','ywrHChrLCG','0jRrG9c00laG0yhqVTgf0ydqSnc90y/rGTgminge0ldqUDc70ySG0yeG0ylqTDc70lxrHnc+0l3qSa','C3zN','C3bHBG','C2HLBgW6B3bLBG','mtq1ntuYDKXSANnl','y2vUDgvY','0jRqVTc/0lJrGnc+0llqSngc0yWG0ldqTnga0lxrGq','zhjVCa','C2HHCMuTDgv4Da','y29WEq','y2fYzc1OzwfK','C2HHCMuTBg9N','iokaLca','0l/qSnc/0lRqScdIGjqG0yhqUTcW0yFqSnc10ylrGDgpifPjuc3qSnga0yxqUncY0l7qVa','WRSG4Ocuingc0lxqU9c10ytqVTc9lcdrGDc60l7rGnc10luG0llrGDc10lpqVIWG0lxqS9c+inc90luG0ypqSTc40ltqUngclG','Dg90ywW','nhb4','BgLZDa','ndaWmZbgufP0v0W','y2fYzcbJB2WGC2HHCMuTB24','zNjVBq','z3jVDW','zMLSzs1WBhvZ','0jxrGDc70lGG0ylqTDc70lxrHnc+0l0G0l3qTsdqVTgc0lRrGngl0llqSnc10yiG0yhrGTga0ldqVDc40yBrGYdIGjqG0lhrGncW0l3qTnc80ldrG9gn0yaGv2LUzg93CYdqSDc70l7qUTc40ydrG9c10yiG0llrHDc+0ltrJ9gj0lJqTsdqV9c+0ltqUTc70y7rH9c10l3qUngpicJrH9cW0yhrGTc+incYimkR0l7qSDgj0lxrGDgc0llqTDc90l3qVTc5WRSG0yhqTDgc0lGPlG','0j/qVTc60ldqT9cW0ylrJcdqSIdqV9cW0l/qUTc1','C3vJy2vZCW','DgLUEsbTDxrLzcbLBgXPChnPCW','Aw5Uzxjive1m','0klqTDc70lxrHnc+0l0G0ltqVTc70lBqTDc9incX0yVrGTgmincYingc0l7qUsdqTTc1ingb0lxrGTc4icHxAs1gAsdrGTc+0lpqVIdqTTc1inga0l7rG9gc0lxrGncWkq','Cg9ZDa','BwfW','0klqTDc60yhrGIdqTnc70y8G0ylqTDc70lxrHnc+0l3qSa','nZeYoffeqvvcAa','C2v0lxjVDW','imk3ia','DgLUEsbTDxrLza','DxbSB2fK','CMvJzwL2zwq','AwrSzu1PBNv0zxm','ywn0Aw9UCW','C2HPzwXKlwfSzxj0','zMLSzxm','C21HBgWGBxv0zwq','ywXLCNqTDhjPyw5NBgu','0kpqSDga0ldrGTgmincY0yhqTq','0klqTDc70lxrHnc+0l0G0yhqUTcW0l3qUnga0ypqTDgcinc60l7qTcdqUcdrGDc60ldrH9c40llqSnc10yiG0lJqU9c4inc+0ylqV9ga0ldqSTc70y/qTDgcinge0ldqUDc70ySG0yFqTDga0lxqTYbxAs1gAsdIGjqG0lhqTDc3inc/0ydqUnc70l7qTTc10l3qUnc5inc4inc/0ydqVTcY0l7qTnc+0li','mJq4ndaXnNjOzgfjrq','C3rHCNq'];p=function(){return p1;};return p();}
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  guard,
+  toast,
+  select,
+  toggle,
+  copy,
+  bytes,
+  time,
+  empty,
+  pickFiles,
+  pickFolder,
+  debounce,
+} from '../ui.js';
+export default {
+  async mount(root, { params: params }) {
+    let shareData = await api.get('/share'),
+      W = null;
+    const J = new Map(),
+      qrBoxElement = h('div', {
+        class: 'qr-box big',
+      }),
+      P = h('div', {
+        class: 'col',
+      }),
+      n = h('div', {
+        class: 'col',
+      });
+    clear(
+      root,
+      pageHead(
+        'qr-code',
+        'Передача по QR',
+        'Телефон сканирует код и скачивает или отправляет файлы через Wi-Fi — без приложений и проводов'
+      ),
+      h(
+        'div',
+        {
+          class: 'share-layout',
+        },
+        n,
+        P
+      )
+    );
+    const S = h('textarea', {
+      class: 'input',
+      rows: 4,
+      placeholder: 'Ссылка, адрес, код — появится на странице у телефона, там его можно скопировать',
+    });
+    S.value = shareData.text || '';
+    S.addEventListener(
+      'input',
+      debounce(
+        () =>
+          api
+            .post('/share/text', {
+              text: S.value,
+            })
+            .catch(() => {}),
+        400
+      )
+    );
+    const dropHintElement = h(
+      'div',
+      {
+        class: 'drop-hint',
+      },
+      icon('upload', 26),
+      h('div', 'Перетащите сюда файлы и папки, которые нужно отдать телефону'),
+      h(
+        'div',
+        {
+          class: 'row mt-s',
+          style: {
+            justifyContent: 'center',
+          },
+        },
+        btn('Файлы', {
+          icon: 'file-plus',
+          onClick: async () =>
+            X(
+              await pickFiles({
+                multi: true,
+                title: 'Файлы для телефона',
+              })
+            ),
+        }),
+        btn('Папка', {
+          icon: 'folder-plus',
+          onClick: async () => {
+            const q = await pickFolder('Папка для телефона (отдаётся ZIP-архивом)');
+            if (q) X([q]);
+          },
+        })
+      )
+    );
+    dropHintElement.addEventListener('dragover', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      dropHintElement.classList.add('over');
+    });
+    dropHintElement.addEventListener('dragleave', () => dropHintElement.classList.remove('over'));
+    dropHintElement.addEventListener('drop', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      dropHintElement.classList.remove('over');
+      X([...event.dataTransfer.files].map((y) => window.omni.pathForFile(y)));
+    });
+    const g = h('div', {
+        class: 'list',
+      }),
+      m = h('div', {
+        class: 'col',
+        style: {
+          gap: '4px',
+        },
+      }),
+      x = h('div', {
+        class: 'col',
+      });
+    clear(
+      P,
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          h('h3', 'Отдать на телефон'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            iconBtn('trash-2', 'Убрать все', () =>
+              guard(async () => {
+                shareData = await api.del('/share/items');
+                F();
+              })
+            )
+          )
+        ),
+        dropHintElement,
+        g
+      ),
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Текст для телефона'),
+        S
+      ),
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Журнал'),
+        x,
+        m
+      )
+    );
+    async function X(q) {
+      if (!q?.length) return;
+      const y = await guard(() =>
+        api.post('/share/items', {
+          paths: q,
+        })
+      );
+      y && ((shareData = y), F());
+    }
+    function F() {
+      clear(
+        g,
+        shareData.items.length
+          ? shareData.items.map((q) =>
+              h(
+                'div',
+                {
+                  class: 'item',
+                },
+                icon(q.isDir ? 'folder' : 'file', 16),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'ellipsis',
+                    },
+                    q.name
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted ellipsis',
+                    },
+                    q.isDir ? 'папка — скачается ZIP-архивом' : bytes(q.size)
+                  )
+                ),
+                iconBtn(
+                  'folder-search',
+                  'Показать в папке',
+                  () => window.omni.invoke('shell:show', q.path),
+                  'sm ghost'
+                ),
+                iconBtn(
+                  'x',
+                  'Убрать',
+                  () =>
+                    guard(async () => {
+                      shareData = await api.del('/share/items/' + q.id);
+                      F();
+                    }),
+                  'sm ghost'
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+                style: {
+                  padding: '6px 2px',
+                },
+              },
+              'Пока ничего — телефон сможет только отправлять файлы сюда.'
+            )
+      );
+    }
+    async function U() {
+      const q = select(
+          shareData.addresses.map((K) => [
+            K.ip,
+            K.ip + ' — ' + K.adapter + (K.virtual ? ' (виртуальный)' : ''),
+          ]),
+          shareData.ip || shareData.addresses[0]?.ip,
+          (K) => f(K)
+        ),
+        y = select(
+          [
+            [10, '10 минут'],
+            [30, '30 минут'],
+            [60, '1 час'],
+            [180, '3 часа'],
+            [0, 'никогда'],
+          ],
+          shareData.idleMinutes,
+          (K) =>
+            s({
+              idleMinutes: +K,
+            })
+        ),
+        H = toggle(shareData.allowUpload, (K) =>
+          s({
+            allowUpload: K,
+          })
+        ),
+        c = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              'Принимать файлы с телефона'
+            ),
+            H
+          ),
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'Папка для полученных'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted ellipsis',
+                },
+                shareData.uploadDir
+              )
+            ),
+            btn('Изменить', {
+              cls: 'sm',
+              onClick: async () => {
+                const K = await pickFolder('Куда сохранять файлы с телефона');
+                if (K)
+                  s({
+                    uploadDir: K,
+                  });
+              },
+            }),
+            iconBtn('folder-open', 'Открыть папку', () =>
+              window.omni.invoke('shell:open', shareData.uploadDir)
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              'Выключить после простоя'
+            ),
+            y
+          ),
+          shareData.addresses.length > 1
+            ? h(
+                'div',
+                {
+                  class: 'set-row',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  h('div', 'Сеть'),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    'Телефон должен быть в той же сети (Wi-Fi того же роутера)'
+                  )
+                ),
+                q
+              )
+            : null
+        );
+      if (!shareData.running)
+        return (
+          (W = null),
+          clear(
+            n,
+            h(
+              'div',
+              {
+                class: 'card col share-off',
+              },
+              h(
+                'div',
+                {
+                  class: 'share-hero',
+                },
+                icon('smartphone', 42),
+                h(
+                  'div',
+                  h('h2', 'Передача выключена'),
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'Включите — появится QR-код. Телефон должен быть подключён к той же сети, что и компьютер.'
+                  )
+                )
+              ),
+              shareData.addresses.length
+                ? btn('Включить передачу', {
+                    icon: 'power',
+                    cls: 'primary lg',
+                    onClick: () => f(q.value),
+                  })
+                : h(
+                    'div',
+                    {
+                      class: 'banner warn',
+                    },
+                    icon('wifi-off'),
+                    'Компьютер не подключён к локальной сети.'
+                  ),
+              c
+            )
+          )
+        );
+      if (W !== shareData.url) {
+        W = shareData.url;
+        const K = await api
+          .post('/qr', {
+            text: shareData.url,
+          })
+          .catch(() => null);
+        qrBoxElement.innerHTML = K?.svg || '';
+      }
+      const Q = shareData.addresses.find((Z) => Z.ip === shareData.ip);
+      clear(
+        n,
+        h(
+          'div',
+          {
+            class: 'card col share-on',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('span', {
+              class: 'dot-live',
+            }),
+            h('b', 'Передача включена'),
+            h('div', {
+              class: 'grow',
+            }),
+            btn('Выключить', {
+              icon: 'power-off',
+              cls: 'sm danger',
+              onClick: i,
+            })
+          ),
+          qrBoxElement,
+          h(
+            'div',
+            {
+              class: 'row share-url',
+            },
+            h(
+              'span',
+              {
+                class: 'mono ellipsis grow',
+              },
+              shareData.url
+            ),
+            iconBtn('copy', 'Копировать адрес', () => copy(shareData.url)),
+            iconBtn('external-link', 'Открыть здесь (проверить страницу)', () =>
+              window.omni.invoke('shell:external', shareData.url)
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Отсканируйте камерой телефона. Адрес работает только в вашей сети и только пока передача включена; ключ в адресе меняется при каждом включении.'
+          ),
+          Q?.virtual
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Выбран виртуальный адаптер «' + Q.adapter + '» — телефон, скорее всего, его не увидит.'
+              )
+            : null,
+          shareData.firewall === false
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('shield-alert'),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  'Если телефон не открывает страницу — брандмауэр Windows блокирует входящие подключения (часто в «общественной» сети).'
+                ),
+                btn('Разрешить', {
+                  cls: 'sm',
+                  icon: 'shield-check',
+                  onClick: () =>
+                    guard(async () => {
+                      shareData = await api.post('/share/firewall');
+                      U();
+                      toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                    }),
+                })
+              )
+            : null,
+          c
+        )
+      );
+    }
+    async function f(q) {
+      const y = await guard(() =>
+        api.post('/share/start', {
+          ip: q,
+          uploadDir: shareData.uploadDir,
+          allowUpload: shareData.allowUpload,
+          idleMinutes: shareData.idleMinutes,
+        })
+      );
+      y && ((shareData = y), U());
+    }
+    async function i() {
+      const q = await guard(() => api.post('/share/stop'));
+      q && ((shareData = q), U());
+    }
+    async function s(q) {
+      const y = await guard(() =>
+        api.post('/share/config', {
+          uploadDir: shareData.uploadDir,
+          allowUpload: shareData.allowUpload,
+          idleMinutes: shareData.idleMinutes,
+          ...q,
+        })
+      );
+      y && ((shareData = y), U());
+    }
+    const M = {
+      visit: ['smartphone', 'Открыта страница'],
+      download: ['download', 'Скачано'],
+      upload: ['upload', 'Получен файл'],
+      text: ['message-square', 'Текст с телефона'],
+    };
+    function I() {
+      clear(
+        m,
+        shareData.log.length
+          ? shareData.log.slice(0, 40).map((q) => {
+              const [y, H] = M[q.kind] || ['circle', q.kind];
+              return h(
+                'div',
+                {
+                  class: 'share-log',
+                },
+                icon(y, 15),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'small',
+                    },
+                    h('b', H),
+                    q.name ? ' · ' + q.name : '',
+                    q.size
+                      ? h(
+                          'span',
+                          {
+                            class: 'muted',
+                          },
+                          ' · ' + bytes(q.size)
+                        )
+                      : ''
+                  ),
+                  q.kind === 'text'
+                    ? h(
+                        'div',
+                        {
+                          class: 'share-text',
+                        },
+                        q.text
+                      )
+                    : null,
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    [time(q.at), q.device, q.from].filter(Boolean).join(' · ')
+                  )
+                ),
+                q.kind === 'text' ? iconBtn('copy', 'Копировать', () => copy(q.text), 'sm ghost') : null,
+                q.kind === 'upload' && q.path
+                  ? iconBtn(
+                      'folder-search',
+                      'Показать в папке',
+                      () => window.omni.invoke('shell:show', q.path),
+                      'sm ghost'
+                    )
+                  : null
+              );
+            })
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Здесь будет видно, кто открыл страницу и какие файлы переданы.'
+            )
+      );
+    }
+    function u() {
+      clear(
+        x,
+        [...J.entries()].map(([q, y]) =>
+          h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '4px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              icon('upload', 14),
+              h(
+                'span',
+                {
+                  class: 'ellipsis grow',
+                },
+                q
+              ),
+              h(
+                'span',
+                {
+                  class: 'muted',
+                },
+                y.total ? bytes(y.received) + ' из ' + bytes(y.total) : bytes(y.received)
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'progress',
+              },
+              h('i', {
+                style: {
+                  width: y.total ? (y.received / y.total) * 100 + '%' : '30%',
+                },
+              })
+            )
+          )
+        )
+      );
+    }
+    api.on('share.state', (q) => {
+      const y =
+        q.url !== shareData.url ||
+        q.running !== shareData.running ||
+        q.firewall !== shareData.firewall ||
+        q.addresses.length !== shareData.addresses.length;
+      shareData = q;
+      F();
+      I();
+      if (y) U();
+    });
+    api.on('share.event', (q) => {
+      shareData.log = [q, ...shareData.log];
+      I();
+    });
+    api.on('share.progress', (q) => {
+      if (q.done || q.failed) J.delete(q.name);
+      else J.set(q.name, q);
+      u();
+      if (q.failed) toast('Передача прервалась', q.name, 'warning');
+    });
+    F();
+    I();
+    U();
+    this.open = async (q) => {
+      if (q?.paths?.length) await X(q.paths);
+      if (q?.start && !shareData.running && shareData.addresses.length) f(shareData.addresses[0].ip);
+    };
+  },
+  show(params) {
+    this.open?.(params);
+  },
+};

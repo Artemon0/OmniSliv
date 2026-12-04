@@ -1,1 +1,1143 @@
-const R=E;(function(o,l){const w=E,D=o();while(!![]){try{const W=-parseInt(w(0x285))/0x1+parseInt(w(0x22b))/0x2*(-parseInt(w(0x291))/0x3)+-parseInt(w(0x232))/0x4+-parseInt(w(0x24c))/0x5*(parseInt(w(0x218))/0x6)+-parseInt(w(0x27b))/0x7+-parseInt(w(0x264))/0x8*(-parseInt(w(0x283))/0x9)+-parseInt(w(0x23a))/0xa*(-parseInt(w(0x296))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x21ccf));import{api,settings}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toggle,seg,select,modal,confirmDialog,empty,progress,input}from'../ui.js';const WD=['вс','пн','вт','ср','чт','пт','сб'],RANGES=[['today',R(0x28f)],['yesterday',R(0x295)],[R(0x219),R(0x208)],[R(0x29a),'30\x20дней'],[R(0x266),R(0x1e7)]];export function fmt(o,l=![]){const N=R;o=Math[N(0x299)](o||0x0);if(o<0x3c)return o>0x0?o+'\x20с':N(0x1eb);const D=Math[N(0x28a)](o/0xe10),W=Math[N(0x28a)](o%0xe10/0x3c);if(!D)return W+N(0x1f6);if(l)return W?D+'ч\x20'+W+'м':D+'ч';return W?D+N(0x29d)+W+'\x20мин':D+'\x20ч';}const cfg=()=>({'enabled':!![],'idleMinutes':0x5,'dailyMinutes':0x0,'ignore':[],'limits':[],...settings[R(0x25d)]()[R(0x1f4)]||{}}),saveCfg=o=>guard(()=>settings[R(0x231)]({'screentime':{...cfg(),...o}}));function appIcon(o,l=0x1c){const k=R,D=h('span',{'class':k(0x1de),'style':{'width':l+'px','height':l+'px','background':hue(o[k(0x29e)])}},(o['title']||o[k(0x29e)]||'?')['trim']()[0x0]?.['toUpperCase']()||'?');if(o[k(0x29e)]===k(0x262))return h(k(0x22c),{'class':k(0x1de),'style':{'width':l+'px','height':l+'px'}},icon(k(0x249),Math['round'](l*0.6)));if(!o['path'])return D;const W=h('span',{'class':'st-ico','style':{'width':l+'px','height':l+'px'}},D),J=Math[k(0x299)](l*(devicePixelRatio||0x1)),z=h('img',{'src':api[k(0x1fe)](k(0x25a)+J+'&path='+encodeURIComponent(o[k(0x200)])),'width':l,'height':l,'alt':''});return z['addEventListener']('load',()=>clear(W,z),{'once':!![]}),W;}function hue(o=''){const B=R;let l=0x0;for(const D of o)l=l*0x1f+D['charCodeAt'](0x0)>>>0x0;return B(0x1d4)+l%0x168+B(0x252);}function p(){const pJ=['0jFqScdqTnc10l3rJa','0j/qTDga0llqVTc1inc4inc/0l7rGDc70lxqTnc90lxqTq','idu1jsa0nsuP','BNvTzxjPyW','CM93ihDYyxa','mtuG0lZqUnc90yprGG','CMfUz2u9','C3qTyMfYlxrYywnR','Bwf4','0jhqTDc3inc70lJqVnc40ylqSa','l2zZl2LJB24/C2L6zt0','yxbWzw5Kq2HPBgq','mJbWEa','z2v0','CNuTuLu','Aw5JBhvKzxm','mYdrH9cW0yhqSa','0k3qUTga0ldqVDc90l7qTsdqSTga0lxqVngp','v2LUzg93CW','AwDUB3jL','nZm3otq0DNvvuvHA','Dg9mB3DLCKnHC2u','ywXS','0jJrGDgc0l7rGnc40y8G0yhrGTgr0ydrGTcW','Bw9UBYbZBwfSBa','0jhqVTc70yZrInc1incY0yhqTDcZ0l4','0kpqSTc10ltqVTc80lVrJ9gc0yW','zgf0zq','0j/qVTc60laG0l/rG9gb0ylqVG','0j/qVIdqTnc90y/qVa','BwLU','DxrMltGTyM9T','0jFqScdqV9c10ydqUnc+0lq','0jlrGDgpinc40yhrGTc+0ydqUngpingn0lRrGncW0l3qVDc+0lpqVIdqSTga0lxqVnc10l3qUcdqSDgd0ltqTDgcingd0ltqSnc70lxqVDcWincX0lxqTYdqSTc+0lFqVnc+0lBqVDc+0yhrGTc4incY0l7rGDgb0ylqSnc90l7qSTc70lxqVDc40y8U','ChvZAa','0kpqSDga0ldrGTgminc70lJqVnc40yi','DgL0Bgu','l3nJCMvLBNrPBwuVyxbWCW','0jVqUnc80lJrGTglinc/0ydqVTcZ0ydqSnc80lW','mtHWEa','yMfKz2uGywnJzw50','lcdqT9cW0lRrGngl0llqSngc0yW','BwfW','nda2ntq2t3byAfrq','0jlqTDgb0ylqUcdrG9gh0zhrGIdrJDc60ydqSnc90l3qVTcZ0l4G0llrGnc10lZqTDc90lG','C3qTyMfYCW','C3qTzg90','0jFqScdrJDgc0l7rGIdqV9c10ydqUnc+0lqG0l3qUngh0lxqS9c+inc90luG0lFqSnc/0lJrGDcW0l3qVG','CgfKu3rHCNq','AwrSzu1PBNv0zxm','0j3qTsdrG9gh0lJrGTgl0llqSngc0yW','mtHRzuD4wfy','0khrGTc10ydqTDgc0yWG0lGG0ypqTTc1inc90ldqUTc+0l/qU9c10l3qVDc+0luG0llrGnc10lZrJYdrJDgc0l7qUsdqV9ga0l7qS9ga0ldqVnc80yS/','mJm2otuYz2TTtwr4','Dg9KyxK','DMfSDwu','z2v0sg91CNm','zgf5CW','zMXVB3i','yxDHEq','C3qTyMfY','DhjHC2GTmG','0j/rGnc+0lprGncW0lZqVngl','0khqTDcZ0l7qTnc90y8','0yFqTDga0lxqTYaXnsdqVnc40l0','mJeYmdD2EwnXA08','0yFqTDga0lxqTYaXinc80lJqVq','inc00l0Uinc30laG0lRqVTc80l/rJngo0ylqTDga0l7qVa','Bw9UBW','0jlrH9c10ydqSa','otm5mJLPBfvnCfC','0khqVDc+0llqScdrG9gh0lJrGTgl0llqSngc0yW','y2f0y2G','CM91BMq','Bw9UDgG','0j3qSngb0ylrGnc+0lNqUTc4','0lxrGDc70lGG0l3qTDgcinc00llqUnc20lxqVDc40y8G0lZrI9gi0lGG0lGG0l3qSnc20ldrGTc40lKUincy0lprGnglinc4incY0lJqTnc10l4G0l3qScdqSTc10yhrJcdrJDc60ydqSnc9iokaLcdqVDc1incYingb0yFrKDgc','inghia','yxbW','zw5HyMXLza','zxLLlw9MzG','AhnSka','l3nJCMvLBNrPBwuVC3rHDhm/','oJaW4Oct','yxjYB3CTBgvMDa','yMXVy2S','CM93igjLDhDLzw4GD3jHCcbTyG','C2XPy2u','zM9YrwfJAa','0jFqSnc/0lJrGDgl0llqSngo0ylrGDgpingc0l7qU9gm0lRqVIdqVDcW0lFqSTcW0l3qUngpinc/0ydqVTcZ0ydqSnc80lWG0lGG0yhqTDc60ypqVDc00ySG4OcuincX0lxqTYdqT9cW0lpqVTc70l7qSTc60l7qSIdqVTc60l7qVsdqUcdqSnc00ydqTDgb0l7qSIdrGDcW0lNrGTc+0liUincu0ldqVDc90yVqTsdqU9c10lBqSngcinc90laG0y3rGTc+0lWG0lRqVTc80l/rJngo0ylqTDga0luG0lGG0l/qVTc/0ldqTncW0y7rGIdqSIdqSDc10lRqSnc/ie9TBMLezxnRlG','t21UAurLC2S','C3qTBgv0DgvY','0y3qUTga0ldqVDc90l7qTsdqSTga0lxqVngplMnZDG','x3jLBg9Hza','0l3qSnc20lZqUngc0luG0l3qScdqTnc10l3rJcWG0yFrGTc+0lhrIYdqVTgc0lRrGngl0ylrJcdqTDcZ0l4','yxbWvg9KyxK','CM93igjLDhDLzw4','ncdrH9cW0yhqSa','0yFqTDga0lxqTYa1inc80lJqVq','C3DPDgnOzxm','0jlrGDgrincY0ydqTDc80y8','yMfKz2u','C3qTyxbW','l2zZl3DYAxrL','mcdqVnc40l0','ywn0AxzLrgf5CW','B25dAgfUz2u','mtbWEa','0khrGTc10ydqTDgc0yW','mtaG0yFqSngb0l7qSG','0yFqTDga0lxqTYaZmcdqVnc40l0','CMvKDwnL','ohb4','C2nYzwvUDgLTzq','0jlrGnc10lZrJYdqVDcW0yFqVDgr0yiG0lRqVTc/0lJrGTgm0yhrJYWG0lRqSnc6ingc0l7qU9gm0lRqVIdqSTglinc/0l7rGncW0lhqVTgc0ldqTDgc0luG0liG0lRqSnc60l7qUs3qVDc40lhrG9c00yWG0l/rGnc+0lprGncW0lZqVnc1','inc80lJqVq','zNjVBq','Dgv4Da','0k3qUTgb0l/qVTga0yiG0y3qUTga0ldqVDc90l7qS9c+incY0ydqTDc80lxqVDc4','CM93','0jlqUTc70y7rH9c40ylrJa','zgfUz2vY','0khrGTc10ydqTDgc0yWG0lJrGDgc0l7rGnc40y4','DxjS','zgL2','Cgf0Aa','imk3ia','Ag91CMDSyxnZ','CMvWBgfJzq','zMLYC3q','0khqUTc+0lVrJnc60l4G0llrGnc10lZqTDc90lGG0llrIYdqV9ga0l7qSTc+0ltqUngc0luG0liG0lRqSnc20ltqVTc5inc/0ydqVTcZ0ydqSnc80lZqTs4G0khrH9c40ylqSnc10ylrGDgpingb0ldqVnc+oYdqSTga0lxqVngplcdqUTc+0lpqTncWincY0ySG0l7rGTc+0yJqU9c4lcdqVDc1ingd0yFqUngc0yVqSTcW0lxrGTgb0y8','BxqTCW','nduG0lZqUnc90yprGG','nYdqTnc90lxqUq','zxjYB3i','ywn0Aw9UCW','0jiG0yhrGnc10ltqVDc10lW','Dg9mB2nHBgvtDhjPBMC','0j/qTDga0lxqUTc70y7rH9c10l3qUnc5','Bg9UzW','BgfZDa','0k3qUTgb0l/qVTga0yiG0liGq1nw','Dg90ywW','zgLHBg9NoNnHDMu','BwLUDxrLCW','0jVqUnc80lJrGIdqT9cW0ltqSngr0ylrGDgpincYinc60ldrGngc0l7rH9c60luG0l/rGnc+0lprGncW0lZqVngliokaLcdqVDcW0lBqVnc40ylqTsdqVDcWinc90lxrKsdqSIdrGDc/0lJrGDc60lu','y2fYzc1OzwfK','l3nJCMvLBNrPBwuVzxHWB3j0lMnZDG','C2vJ','nNnLtgr1wq','D2vLAW','BgfIzwW','Cg9ZDa','ocdrH9cW0yhqVTcY','zgf5pq','0jtqVTc70y8','WRSG0lhqVTc70yZrInc1inc90luG0lhrG9c00lxrGIdrG9gh0lJrGTgl0llqSngc0yZrGDgplIdqO9c20luG0yhqVTcX0ydqSnc90l3qVTc1incY0ydqTDc80y8G0lZqVTc20l3qVIdqVTgb0ylqSncY0lJrGTgminc40lVqUcdrGDgc0lxrGnc10ylrJc4','y29MzMvL','0khqTDc50yFqSngboIa','y2fYzcbZDgf0','0jiG0yhrGnc10ltqVDc10lWG0lFqScdqTnc10l3rJa','BgLTAxq','BgLTAxrZ','l3nJCMvLBNrPBwuVzM9Yz2v0','yxbWCW','zMLUza','yxzN','Ag91CNm','ndbUDNDpAK8','C3bHBG','y2fSyYGXohb4icSGkdeWmcuGlsaXohb4ksaQia','C3qTyxzN','zMLSDgvY','knc40l3qSngh0luG0ylqVTc70yZqUTc+ingd0llqTDc00l7qVnc70lxqVDc40luP','Cgf0y2G','mte4mdKYCLPTyurJ','mIdrH9cW0yhqSa','Bg9JAW','l3nJCMvLBNrPBwuVBgL2zq','y2fYza','C2v0DgLUz3mTmG','iokaKYa','0jVqUnc80lJrGIdqVDcWinc00lxqVDgm','ntCWsxbQCvnI','C3qTyxbWCW','yMfUBMvY','Bxv0zwqGC21HBgW','0lZqTDc20ltrGYdqV9ga0l7qS9ga0ldqVnc80ldqVnc4','oJaWiokaLca','y29S','C29Tzq','msW1ingh0ldrGDcW','0jtqVTcX0ldqSTc40ylrJcdqV9ga0l7qS9ga0ldqVnc80ypIGky','mtiG0yFqSngb0l7qSG','0lVqUnc80lJrGIa','BgvUz3rO','z3jPzcbJna','0jiG0lRqSnc60l7qTsdqSTga0lxqVngpingb0yprGTc+0lO','Bw9UAxrVCG','0khqVTgf0ydqSnc90lJrGTgm','z3jVDW','mZm0mtq1vLbYrer2','0jlrGDc1inc/0ydqVTcZ0ydqSnc80lZrIYdrG9gh0lJrGTgl0llqSngo0ylrGDgp','zgfPBhLnAw51DgvZ','Dg9mB2nHBgveyxrLu3rYAw5N'];p=function(){return pJ;};return p();}function bars(o,l,{tips:tips=[],onClick:D,highlight:highlight=-0x1,avg:W}={}){const e=R,J=Math[e(0x258)](0x3c,...o),z=h(e(0x1ff),{'class':e(0x27d)});o[e(0x1db)]((P,n)=>{const b=e;z[b(0x25b)](h(b(0x1ff),{'class':[b(0x28c),D&&P>0x0&&'click',n===highlight&&'hl'],'title':tips[n]||fmt(P),'onClick':D&&P>0x0?()=>D(n):null},h(b(0x1ff),{'class':b(0x257)},h('i',{'style':{'height':(P>0x0?Math['max'](0x2,P/J*0x64):0x0)+'%'}})),h(b(0x22c),{'class':'st-bar-l'},l[n]??'')));});if(W>0x0)z['appendChild'](h('div',{'class':e(0x22e),'style':{'bottom':e(0x22d)+Math[e(0x26e)](0x1,W/J)+')'}},h(e(0x22c),'в\x20среднем\x20'+fmt(W,!![]))));return z;}function E(o,l){const D=p();return E=function(W,J){W=W-0x1d3;let z=D[W];if(E['QLDMAJ']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['ukHRJH']=P,o=arguments,E['QLDMAJ']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['ukHRJH'](z),o[S]=z):z=j,z;},E(o,l);}export default{async 'mount'(o){const T=R;let l=T(0x286),D=null,W=null,J=await api[T(0x25d)](T(0x235))[T(0x298)](()=>null);const z=seg(RANGES,l,i=>{l=i,D=null,m();}),P=h(T(0x1ff),{'class':'st-live'}),n=h(T(0x1ff),{'class':T(0x247)}),S=h(T(0x1ff),{'class':T(0x236)}),j=h('div',{'class':T(0x236)});clear(o,pageHead(T(0x202),'Экранное\x20время',T(0x205),[btn(T(0x29b),{'icon':T(0x237),'onClick':U})]),h(T(0x1ff),{'class':T(0x1d9)},z,P),n,h(T(0x1ff),{'class':'grid\x20st-main\x20mt'},S,j));function g(){const O=T,i=cfg();if(!i[O(0x29f)])return clear(P,h(O(0x22c),{'class':'badge\x20warn'},icon('pause'),'Учёт\x20выключен'),btn(O(0x1fb),{'cls':'sm','onClick':()=>saveCfg({'enabled':!![]})['then'](g)}));if(!J)return clear(P);clear(P,J[O(0x28b)]?h(O(0x22c),{'class':O(0x1e8)},icon(O(0x220)),'Вы\x20отошли\x20—\x20время\x20не\x20идёт'):J[O(0x29e)]?h(O(0x22c),{'class':O(0x278)},h('i',{'class':O(0x27e)}),O(0x221)+J['title'],h('b',{'class':O(0x294)},'\x20·\x20'+fmt(J[O(0x1e2)]))):null,h('span',{'class':'muted\x20small'},'Сегодня\x20всего\x20',h('b',{'class':O(0x294)},fmt(J[O(0x286)]))));}async function m(){const p0=T,i=D?p0(0x21d)+D:'range='+l;W=await api['get'](p0(0x1d5)+i)[p0(0x298)](s=>({'error':s['message']})),X();}function x(i,s,M){const p1=T;return h('div',{'class':p1(0x222)},h(p1(0x1ff),{'class':p1(0x21a)},i),h('div',{'class':p1(0x287)},s),M?h(p1(0x1ff),{'class':p1(0x23d)},M):null);}function X(){const p2=T;g();if(!W||W[p2(0x209)]){clear(n),clear(S,empty('alert-triangle','Не\x20удалось\x20получить\x20данные',W?.[p2(0x209)]||'')),clear(j);return;}const s=W[p2(0x1f7)]===W['to'],M=W[p2(0x227)][0x0],I=cfg();clear(n,x(s?p2(0x250):'Всего',fmt(W[p2(0x211)]),s&&I['dailyMinutes']>0x0?p2(0x245)+fmt(I[p2(0x24e)]*0x3c)+p2(0x201)+Math[p2(0x299)](W['total']/(I['dailyMinutes']*0x3c)*0x64)+'%':!s?W[p2(0x1ec)]+p2(0x293):null),s?x(p2(0x251),W[p2(0x204)]?W[p2(0x204)]+p2(0x238)+W[p2(0x20f)]:'—','активность\x20за\x20день'):x(p2(0x223),fmt(W[p2(0x229)]),'по\x20дням,\x20когда\x20компьютер\x20был\x20включён'),x(p2(0x20d),W[p2(0x1e6)][p2(0x20c)](p2(0x25e)),W[p2(0x211)]>0xe10?'≈\x20'+Math[p2(0x299)](W[p2(0x1e6)]/(W[p2(0x211)]/0xe10))+'\x20в\x20час':p2(0x23e)),x(p2(0x269),M?M[p2(0x274)]:'—',M?fmt(M['sec'])+'\x20·\x20'+Math[p2(0x299)](M[p2(0x217)]/Math['max'](0x1,W[p2(0x211)])*0x64)+'%':null));const u=D?new Date(D)[p2(0x24f)]('ru-RU',{'weekday':p2(0x20e),'day':p2(0x253),'month':p2(0x20e)}):null;let q;if(s){const Q=W['hours']['map']((K,Z)=>Z%0x3===0x0?String(Z):''),r=W['hours']['map']((K,Z)=>String(Z)['padStart'](0x2,'0')+p2(0x1d6)+String(Z+0x1)['padStart'](0x2,'0')+':00\x20—\x20'+fmt(K));q=bars(W[p2(0x22a)],Q,{'tips':r,'highlight':!D&&l===p2(0x286)?new Date()[p2(0x288)]():-0x1});}else{const K=W[p2(0x289)],Z=K[p2(0x246)]>0x1f,Y=Z?[]:K['map'](v=>[v]);if(Z){for(let v=0x0;v<K[p2(0x246)];v+=0x7)Y[p2(0x272)](K[p2(0x1da)](v,v+0x7));}const G=Y[p2(0x27a)](V=>V[p2(0x1f2)]((C,L)=>C+L['total'],0x0)),t=Y['map']((V,d)=>{const p3=p2,C=new Date(V[0x0][p3(0x26b)]);if(Z)return d%Math['ceil'](Y['length']/0xa)===0x0?C[p3(0x24f)]('ru-RU',{'day':p3(0x253),'month':'short'}):'';return K['length']<=0x7?WD[C['getDay']()]:d%0x3===0x0?String(C['getDate']()):'';}),A=Y[p2(0x27a)]((V,d)=>''+new Date(V[0x0][p2(0x26b)])['toLocaleDateString'](p2(0x25e),{'day':p2(0x253),'month':p2(0x20e),'weekday':Z?undefined:'short'})+(Z?p2(0x238)+new Date(V['at'](-0x1)[p2(0x26b)])['toLocaleDateString']('ru-RU',{'day':'numeric','month':'long'}):'')+':\x20'+fmt(G[d]));q=bars(G,t,{'tips':A,'avg':Z?0x0:W[p2(0x229)],'onClick':Z?null:V=>{const p4=p2;D=Y[V][0x0][p4(0x26b)],m();}});}clear(S,h(p2(0x1ff),{'class':p2(0x215)},h('h3',u?u[0x0]['toUpperCase']()+u[p2(0x1da)](0x1):s?'По\x20часам':p2(0x26d)),h(p2(0x1ff),{'class':p2(0x20a)},D?btn('Назад',{'cls':'sm','icon':p2(0x1d7),'onClick':()=>{D=null,m();}}):null,!s&&!D&&W['days'][p2(0x246)]<=0x1f?h(p2(0x22c),{'class':p2(0x23d)},p2(0x1e1)):null)),W['total']>0x0?q:empty(p2(0x202),p2(0x26c),l==='today'&&!D?p2(0x1f5):p2(0x27f)));const y=h(p2(0x1ff),{'class':p2(0x23b)}),H=M?.['sec']||0x1;for(const V of W[p2(0x227)][p2(0x1da)](0x0,0x3c)){const d=V[p2(0x224)],C=d&&s&&V[p2(0x217)]>=d['minutes']*0x3c;y['appendChild'](h(p2(0x1ff),{'class':'st-row','onClick':()=>F(V)},appIcon(V),h('div',{'class':p2(0x24b),'style':{'minWidth':0x0}},h(p2(0x1ff),{'class':'row\x20between'},h(p2(0x22c),{'class':'ellipsis','title':V[p2(0x29e)]},V[p2(0x274)]),h('b',{'class':p2(0x268)},fmt(V[p2(0x217)]))),h('div',{'class':p2(0x1fa),'style':{'gap':p2(0x1f3)}},h(p2(0x1ff),{'class':p2(0x24b)},progress(V[p2(0x217)]/H*0x64,C?'danger':'st')),d?h(p2(0x22c),{'class':[p2(0x1e8),C?'danger':''],'title':d['block']?'Закрывать\x20после\x20лимита':p2(0x26a)},icon(d[p2(0x1d8)]?p2(0x234):'bell'),fmt(d[p2(0x213)]*0x3c,!![])):null))));}clear(j,h(p2(0x1ff),{'class':p2(0x215)},h('h3',p2(0x28e)),h(p2(0x1ff),{'class':p2(0x20a)},h(p2(0x22c),{'class':p2(0x23d)},W[p2(0x227)][p2(0x246)]?W[p2(0x227)][p2(0x246)]+'\x20шт.':''))),W[p2(0x227)][p2(0x246)]?y:h('div',{'class':p2(0x23d)},'Нет\x20данных\x20за\x20этот\x20период'));}async function F(i){const p5=T,M=D?'day='+D:p5(0x256)+l,I=await api['get']('/screentime/stats?'+M+'&app='+encodeURIComponent(i['app']))[p5(0x298)](()=>null),u=cfg(),y=(u['limits']||[])[p5(0x228)](Y=>Y[p5(0x29e)][p5(0x265)]()===i['app']['toLowerCase']());let H=y?.[p5(0x213)]||0x0,Q=!!y?.[p5(0x1d8)];const r=W[p5(0x1f7)]===W['to'],K=[[0x0,'Без\x20лимита'],[0xf,p5(0x255)],[0x1e,'30\x20минут'],[0x2d,p5(0x207)],[0x3c,'1\x20час'],[0x5a,p5(0x242)],[0x78,p5(0x233)],[0xb4,p5(0x260)],[0xf0,'4\x20часа'],[0x168,'6\x20часов']];if(H&&!K[p5(0x241)](([Y])=>Y===H))K[p5(0x272)]([H,fmt(H*0x3c)]);const Z=h(p5(0x1ff),{'class':'col','style':{'gap':'14px'}},h(p5(0x1ff),{'class':p5(0x1fa)},appIcon(i,0x28),h(p5(0x1ff),h('b',i[p5(0x274)]),h(p5(0x1ff),{'class':'muted\x20small\x20mono'},i['path']||i['app']))),h('div',{'class':p5(0x254),'style':{'gap':p5(0x277)}},h('div',h(p5(0x1ff),{'class':'muted\x20small'},r?p5(0x250):p5(0x270)),h('b',{'style':{'fontSize':'20px'}},fmt(i[p5(0x217)]))),I&&!r?h(p5(0x1ff),h(p5(0x1ff),{'class':'muted\x20small'},p5(0x20b)),h('b',{'style':{'fontSize':p5(0x25c)}},fmt(I[p5(0x229)]))):null,h('div',h('div',{'class':'muted\x20small'},p5(0x21e)),h('b',{'style':{'fontSize':'20px'}},Math['round'](i[p5(0x217)]/Math[p5(0x258)](0x1,W[p5(0x211)])*0x64)+'%'))),I?h(p5(0x1ff),h(p5(0x1ff),{'class':p5(0x23d),'style':{'marginBottom':'6px'}},p5(0x248)),bars(I['hours'],I[p5(0x22a)]['map']((Y,G)=>G%0x3===0x0?String(G):''),{'tips':I[p5(0x22a)][p5(0x27a)]((Y,G)=>String(G)[p5(0x280)](0x2,'0')+p5(0x23f)+fmt(Y))})):null,h('div',{'class':'card\x20tight\x20col','style':{'gap':p5(0x1ee)}},h(p5(0x1ff),{'class':p5(0x1e3)},h('b',p5(0x239)),select(K,H,Y=>{H=Number(Y);})),h(p5(0x21a),{'class':'row'},toggle(Q,Y=>{Q=Y;}),h('span','Закрывать\x20программу,\x20когда\x20лимит\x20исчерпан\x20',h(p5(0x22c),{'class':p5(0x23d)},p5(0x230)))),i[p5(0x29e)]===p5(0x1dd)||i['app']===p5(0x262)?h(p5(0x1ff),{'class':'muted\x20small'},'Эту\x20программу\x20закрывать\x20не\x20будем\x20—\x20только\x20уведомим'):null));modal({'title':p5(0x261),'icon':p5(0x202),'body':Z,'key':p5(0x1e9),'actions':[{'label':p5(0x282),'icon':p5(0x1d3),'onClick':async()=>{const p6=p5;if(!await confirmDialog('«'+i[p6(0x274)]+p6(0x21f),{'title':'Не\x20учитывать\x20программу','ok':p6(0x282)}))return![];await saveCfg({'ignore':[...new Set([...u[p6(0x263)]||[],i[p6(0x29e)]])]});if(await confirmDialog(p6(0x284),{'title':p6(0x1fd),'ok':p6(0x1ef),'danger':!![]}))await guard(()=>api[p6(0x21b)](p6(0x226),{'app':i[p6(0x29e)]}));m();}},{'label':p5(0x24a),'primary':!![],'onClick':async()=>{const p7=p5,Y=(u[p7(0x225)]||[])['filter'](G=>G[p7(0x29e)]['toLowerCase']()!==i[p7(0x29e)]['toLowerCase']());if(H>0x0)Y['push']({'app':i[p7(0x29e)],'minutes':H,'block':Q&&i[p7(0x29e)]!=='OmniDesk'&&i['app']!==p7(0x262)});await saveCfg({'limits':Y}),m();}}]});}async function U(){const p8=T,i=cfg(),s=await api[p8(0x25d)](p8(0x275))[p8(0x298)](()=>[]),M=t=>s[p8(0x228)](A=>A[p8(0x29e)][p8(0x265)]()===t[p8(0x265)]())?.[p8(0x274)]||t;let I=[...i[p8(0x263)]||[]],u=[...i[p8(0x225)]||[]];const q=h(p8(0x1ff),{'class':p8(0x240),'style':{'gap':'6px'}}),y=h('div',{'class':p8(0x240),'style':{'gap':'6px'}}),H=()=>clear(q,I[p8(0x246)]?I[p8(0x27a)](t=>h(p8(0x1ff),{'class':p8(0x1e3)},h(p8(0x22c),M(t),h(p8(0x22c),{'class':p8(0x23d)},p8(0x201)+t)),btn('',{'cls':'sm\x20ghost\x20icon','icon':'x','title':p8(0x297),'onClick':()=>{const p9=p8;I=I[p9(0x22f)](A=>A!==t),H();}}))):h('div',{'class':'muted\x20small'},p8(0x24d))),Q=()=>clear(y,u['length']?u['map'](t=>h(p8(0x1ff),{'class':p8(0x1e3)},h(p8(0x22c),M(t[p8(0x29e)]),h(p8(0x22c),{'class':p8(0x23d)},p8(0x201)+fmt(t[p8(0x213)]*0x3c)+(t[p8(0x1d8)]?p8(0x279):''))),btn('',{'cls':'sm\x20ghost\x20icon','icon':'x','title':p8(0x273),'onClick':()=>{const pp=p8;u=u[pp(0x22f)](A=>A!==t),Q();}}))):h(p8(0x1ff),{'class':p8(0x23d)},p8(0x214)));H(),Q();const r=select([['',p8(0x243)],...s[p8(0x22f)](t=>!I[p8(0x25f)](t[p8(0x29e)]))['map'](t=>[t[p8(0x29e)],t[p8(0x274)]])],'',(t,A)=>{const pE=p8;t&&!I[pE(0x25f)](t)&&(I[pE(0x272)](t),H()),A[pE(0x287)]='';});let K=i[p8(0x29f)]!==![],Z=i[p8(0x281)]||0x5,Y=i['dailyMinutes']||0x0;const G=h(p8(0x1ff),{'class':p8(0x240),'style':{'gap':'16px'}},h(p8(0x21a),{'class':p8(0x1fa)},toggle(K,t=>{K=t;}),p8(0x27c)),h(p8(0x1ff),{'class':p8(0x1e3)},h(p8(0x1ff),h('b','Считать,\x20что\x20вы\x20отошли'),h(p8(0x1ff),{'class':p8(0x23d)},p8(0x29c))),select([[0x1,p8(0x292)],[0x2,'через\x202\x20мин'],[0x3,'через\x203\x20мин'],[0x5,p8(0x1e5)],[0xa,'через\x2010\x20мин'],[0xf,p8(0x290)],[0x1e,p8(0x1f1)]],Z,t=>{Z=Number(t);})),h('div',{'class':'row\x20between'},h('div',h('b','Лимит\x20на\x20весь\x20день'),h('div',{'class':'muted\x20small'},'уведомление\x20за\x205\x20минут\x20и\x20когда\x20время\x20вышло')),select([[0x0,p8(0x259)],[0x78,'2\x20часа'],[0xb4,p8(0x260)],[0xf0,p8(0x1e4)],[0x168,'6\x20часов'],[0x1e0,p8(0x21c)],[0x258,p8(0x1f0)],[0x2d0,p8(0x244)]],Y,t=>{Y=Number(t);})),h('div',h('b',p8(0x276)),h(p8(0x1ff),{'class':p8(0x206)},y)),h('div',h('div',{'class':'row\x20between'},h('b','Не\x20учитывать'),r),h(p8(0x1ff),{'class':'mt-s'},q)),h('div',{'class':p8(0x23c)},icon('shield-check'),p8(0x1dc)),h(p8(0x1ff),{'class':p8(0x254)},btn(p8(0x210),{'icon':'file-spreadsheet','onClick':f}),btn('Стереть\x20всю\x20историю',{'icon':p8(0x28d),'cls':p8(0x1fc),'onClick':async()=>{const po=p8;if(!await confirmDialog(po(0x271),{'title':po(0x1fd),'ok':po(0x1ef),'danger':!![]}))return;await guard(()=>api[po(0x21b)]('/screentime/forget',{}),po(0x267)),m();}})));modal({'title':'Настройки\x20экранного\x20времени','icon':p8(0x237),'body':G,'key':'st-settings','actions':[{'label':p8(0x24a),'primary':!![],'onClick':async()=>{await saveCfg({'enabled':K,'idleMinutes':Z,'dailyMinutes':Y,'ignore':I,'limits':u}),m();}}]});}async function f(){const pl=T,i=await window['omni']['invoke'](pl(0x212),{'title':pl(0x1f9),'defaultPath':pl(0x1df),'filters':[{'name':'CSV','extensions':['csv']}]});if(!i)return;await guard(async()=>{const pD=pl,s=(await(await fetch(api['url'](pD(0x216))))[pD(0x1f8)]())[pD(0x203)](/^﻿/,'');await api['post'](pD(0x1ea),{'path':i,'text':s,'encoding':pD(0x26f)});},'Экспортировано');}api['on']('screentime.live',i=>{J=i,g();}),settings[T(0x1ed)](()=>g()),this[T(0x1e0)]=m,await m();},'show'(){const pW=R;this[pW(0x1e0)]?.();}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toggle,
+  seg,
+  select,
+  modal,
+  confirmDialog,
+  empty,
+  progress,
+  input,
+} from '../ui.js';
+const WD = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'],
+  RANGES = [
+    ['today', 'Сегодня'],
+    ['yesterday', 'Вчера'],
+    ['week', '7 дней'],
+    ['month', '30 дней'],
+    ['all', 'Всё время'],
+  ];
+export function fmt(o, l = false) {
+  o = Math.round(o || 0);
+  if (o < 60) return o > 0 ? o + ' с' : '0 мин';
+  const D = Math.floor(o / 3600),
+    W = Math.floor((o % 3600) / 60);
+  if (!D) return W + ' мин';
+  if (l) return W ? D + 'ч ' + W + 'м' : D + 'ч';
+  return W ? D + ' ч ' + W + ' мин' : D + ' ч';
+}
+const cfg = () => ({
+    enabled: true,
+    idleMinutes: 5,
+    dailyMinutes: 0,
+    ignore: [],
+    limits: [],
+    ...(settings.get().screentime || {}),
+  }),
+  saveCfg = (o) =>
+    guard(() =>
+      settings.patch({
+        screentime: {
+          ...cfg(),
+          ...o,
+        },
+      })
+    );
+function appIcon(o, l = 28) {
+  const stLetterElement = h(
+    'span',
+    {
+      class: 'st-letter',
+      style: {
+        width: l + 'px',
+        height: l + 'px',
+        background: hue(o.app),
+      },
+    },
+    (o.title || o.app || '?').trim()[0]?.toUpperCase() || '?'
+  );
+  if (o.app === 'Windows')
+    return h(
+      'span',
+      {
+        class: 'st-letter',
+        style: {
+          width: l + 'px',
+          height: l + 'px',
+        },
+      },
+      icon('monitor', Math.round(l * 0.6))
+    );
+  if (!o.path) return stLetterElement;
+  const stIcoElement = h(
+      'span',
+      {
+        class: 'st-ico',
+        style: {
+          width: l + 'px',
+          height: l + 'px',
+        },
+      },
+      stLetterElement
+    ),
+    J = Math.round(l * (devicePixelRatio || 1)),
+    z = h('img', {
+      src: api.url('/fs/icon?size=' + J + '&path=' + encodeURIComponent(o.path)),
+      width: l,
+      height: l,
+      alt: '',
+    });
+  z.addEventListener('load', () => clear(stIcoElement, z), {
+    once: true,
+  });
+  return stIcoElement;
+}
+function hue(o = '') {
+  let l = 0;
+  for (const D of o) l = (l * 31 + D.charCodeAt(0)) >>> 0;
+  return 'hsl(' + (l % 360) + ' 55% 45%)';
+}
+function bars(o, l, { tips = [], onClick: onClick, highlight = -1, avg: avg } = {}) {
+  const J = Math.max(60, ...o),
+    stBarsElement = h('div', {
+      class: 'st-bars',
+    });
+  o.forEach((P, n) => {
+    stBarsElement.appendChild(
+      h(
+        'div',
+        {
+          class: ['st-bar', onClick && P > 0 && 'click', n === highlight && 'hl'],
+          title: tips[n] || fmt(P),
+          onClick: onClick && P > 0 ? () => onClick(n) : null,
+        },
+        h(
+          'div',
+          {
+            class: 'st-bar-track',
+          },
+          h('i', {
+            style: {
+              height: (P > 0 ? Math.max(2, (P / J) * 100) : 0) + '%',
+            },
+          })
+        ),
+        h(
+          'span',
+          {
+            class: 'st-bar-l',
+          },
+          l[n] ?? ''
+        )
+      )
+    );
+  });
+  if (avg > 0)
+    stBarsElement.appendChild(
+      h(
+        'div',
+        {
+          class: 'st-avg',
+          style: {
+            bottom: 'calc(18px + (100% - 18px) * ' + Math.min(1, avg / J) + ')',
+          },
+        },
+        h('span', 'в среднем ' + fmt(avg, true))
+      )
+    );
+  return stBarsElement;
+}
+export default {
+  async mount(root) {
+    let l = 'today',
+      D = null,
+      W = null,
+      J = await api.get('/screentime/live').catch(() => null);
+    const z = seg(RANGES, l, (i) => {
+        l = i;
+        D = null;
+        m();
+      }),
+      stLiveElement = h('div', {
+        class: 'st-live',
+      }),
+      n = h('div', {
+        class: 'grid c4',
+      }),
+      S = h('div', {
+        class: 'card',
+      }),
+      j = h('div', {
+        class: 'card',
+      });
+    clear(
+      root,
+      pageHead(
+        'hourglass',
+        'Экранное время',
+        'Сколько времени вы проводите в каждой программе. Считается само; время, когда вы отошли, не учитывается',
+        [
+          btn('Настройки', {
+            icon: 'settings-2',
+            onClick: U,
+          }),
+        ]
+      ),
+      h(
+        'div',
+        {
+          class: 'row between wrap mb',
+        },
+        z,
+        stLiveElement
+      ),
+      n,
+      h(
+        'div',
+        {
+          class: 'grid st-main mt',
+        },
+        S,
+        j
+      )
+    );
+    function g() {
+      const i = cfg();
+      if (!i.enabled)
+        return clear(
+          stLiveElement,
+          h(
+            'span',
+            {
+              class: 'badge warn',
+            },
+            icon('pause'),
+            'Учёт выключен'
+          ),
+          btn('Включить', {
+            cls: 'sm',
+            onClick: () =>
+              saveCfg({
+                enabled: true,
+              }).then(g),
+          })
+        );
+      if (!J) return clear(stLiveElement);
+      clear(
+        stLiveElement,
+        J.away
+          ? h(
+              'span',
+              {
+                class: 'badge',
+              },
+              icon('coffee'),
+              'Вы отошли — время не идёт'
+            )
+          : J.app
+            ? h(
+                'span',
+                {
+                  class: 'badge accent',
+                },
+                h('i', {
+                  class: 'st-dot',
+                }),
+                'Сейчас: ' + J.title,
+                h(
+                  'b',
+                  {
+                    class: 'mono',
+                  },
+                  ' · ' + fmt(J.appToday)
+                )
+              )
+            : null,
+        h(
+          'span',
+          {
+            class: 'muted small',
+          },
+          'Сегодня всего ',
+          h(
+            'b',
+            {
+              class: 'mono',
+            },
+            fmt(J.today)
+          )
+        )
+      );
+    }
+    async function m() {
+      const i = D ? 'day=' + D : 'range=' + l;
+      W = await api.get('/screentime/stats?' + i).catch((error) => ({
+        error: error.message,
+      }));
+      X();
+    }
+    function x(i, s, M) {
+      return h(
+        'div',
+        {
+          class: 'card stat',
+        },
+        h(
+          'div',
+          {
+            class: 'label',
+          },
+          i
+        ),
+        h(
+          'div',
+          {
+            class: 'value',
+          },
+          s
+        ),
+        M
+          ? h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              M
+            )
+          : null
+      );
+    }
+    function X() {
+      g();
+      if (!W || W.error) {
+        clear(n);
+        clear(S, empty('alert-triangle', 'Не удалось получить данные', W?.error || ''));
+        clear(j);
+        return;
+      }
+      const s = W.from === W.to,
+        M = W.apps[0],
+        I = cfg();
+      clear(
+        n,
+        x(
+          s ? 'За день' : 'Всего',
+          fmt(W.total),
+          s && I.dailyMinutes > 0
+            ? 'лимит ' +
+                fmt(I.dailyMinutes * 60) +
+                ' · ' +
+                Math.round((W.total / (I.dailyMinutes * 60)) * 100) +
+                '%'
+            : !s
+              ? W.activeDays + ' дн. за компьютером'
+              : null
+        ),
+        s
+          ? x('Первое и последнее', W.first ? W.first + ' – ' + W.last : '—', 'активность за день')
+          : x('В среднем за день', fmt(W.avg), 'по дням, когда компьютер был включён'),
+        x(
+          'Переключений',
+          W.switches.toLocaleString('ru-RU'),
+          W.total > 3600
+            ? '≈ ' + Math.round(W.switches / (W.total / 3600)) + ' в час'
+            : 'между программами'
+        ),
+        x(
+          'Больше всего',
+          M ? M.title : '—',
+          M ? fmt(M.sec) + ' · ' + Math.round((M.sec / Math.max(1, W.total)) * 100) + '%' : null
+        )
+      );
+      const u = D
+        ? new Date(D).toLocaleDateString('ru-RU', {
+            weekday: 'long',
+            day: 'numeric',
+            month: 'long',
+          })
+        : null;
+      let q;
+      if (s) {
+        const Q = W.hours.map((K, Z) => (Z % 3 === 0 ? String(Z) : '')),
+          r = W.hours.map(
+            (K, Z) =>
+              String(Z).padStart(2, '0') + ':00–' + String(Z + 1).padStart(2, '0') + ':00 — ' + fmt(K)
+          );
+        q = bars(W.hours, Q, {
+          tips: r,
+          highlight: !D && l === 'today' ? new Date().getHours() : -1,
+        });
+      } else {
+        const days = W.days,
+          Z = days.length > 31,
+          Y = Z ? [] : days.map((v) => [v]);
+        if (Z) {
+          for (let v = 0; v < days.length; v += 7) Y.push(days.slice(v, v + 7));
+        }
+        const G = Y.map((V) => V.reduce((C, L) => C + L.total, 0)),
+          t = Y.map((V, d) => {
+            const date = new Date(V[0].date);
+            if (Z)
+              return d % Math.ceil(Y.length / 10) === 0
+                ? date.toLocaleDateString('ru-RU', {
+                    day: 'numeric',
+                    month: 'short',
+                  })
+                : '';
+            return days.length <= 7 ? WD[date.getDay()] : d % 3 === 0 ? String(date.getDate()) : '';
+          }),
+          A = Y.map(
+            (V, d) =>
+              '' +
+              new Date(V[0].date).toLocaleDateString('ru-RU', {
+                day: 'numeric',
+                month: 'long',
+                weekday: Z ? undefined : 'short',
+              }) +
+              (Z
+                ? ' – ' +
+                  new Date(V.at(-1).date).toLocaleDateString('ru-RU', {
+                    day: 'numeric',
+                    month: 'long',
+                  })
+                : '') +
+              ': ' +
+              fmt(G[d])
+          );
+        q = bars(G, t, {
+          tips: A,
+          avg: Z ? 0 : W.avg,
+          onClick: Z
+            ? null
+            : (V) => {
+                D = Y[V][0].date;
+                m();
+              },
+        });
+      }
+      clear(
+        S,
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          h('h3', u ? u[0].toUpperCase() + u.slice(1) : s ? 'По часам' : 'По дням'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            D
+              ? btn('Назад', {
+                  cls: 'sm',
+                  icon: 'arrow-left',
+                  onClick: () => {
+                    D = null;
+                    m();
+                  },
+                })
+              : null,
+            !s && !D && W.days.length <= 31
+              ? h(
+                  'span',
+                  {
+                    class: 'muted small',
+                  },
+                  'нажмите на день, чтобы открыть его'
+                )
+              : null
+          )
+        ),
+        W.total > 0
+          ? q
+          : empty(
+              'hourglass',
+              'Пока пусто',
+              l === 'today' && !D
+                ? 'Время начнёт копиться, как только вы поработаете в какой-нибудь программе'
+                : 'За этот период ничего не записано'
+            )
+      );
+      const stAppsElement = h('div', {
+          class: 'st-apps',
+        }),
+        H = M?.sec || 1;
+      for (const V of W.apps.slice(0, 60)) {
+        const limit = V.limit,
+          C = limit && s && V.sec >= limit.minutes * 60;
+        stAppsElement.appendChild(
+          h(
+            'div',
+            {
+              class: 'st-row',
+              onClick: () => F(V),
+            },
+            appIcon(V),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'row between',
+                },
+                h(
+                  'span',
+                  {
+                    class: 'ellipsis',
+                    title: V.app,
+                  },
+                  V.title
+                ),
+                h(
+                  'b',
+                  {
+                    class: 'mono small',
+                  },
+                  fmt(V.sec)
+                )
+              ),
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    gap: '8px',
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  progress((V.sec / H) * 100, C ? 'danger' : 'st')
+                ),
+                limit
+                  ? h(
+                      'span',
+                      {
+                        class: ['badge', C ? 'danger' : ''],
+                        title: limit.block ? 'Закрывать после лимита' : 'Уведомлять',
+                      },
+                      icon(limit.block ? 'lock' : 'bell'),
+                      fmt(limit.minutes * 60, true)
+                    )
+                  : null
+              )
+            )
+          )
+        );
+      }
+      clear(
+        j,
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          h('h3', 'Программы'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            h(
+              'span',
+              {
+                class: 'muted small',
+              },
+              W.apps.length ? W.apps.length + ' шт.' : ''
+            )
+          )
+        ),
+        W.apps.length
+          ? stAppsElement
+          : h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'Нет данных за этот период'
+            )
+      );
+    }
+    async function F(i) {
+      const M = D ? 'day=' + D : 'range=' + l,
+        I = await api
+          .get('/screentime/stats?' + M + '&app=' + encodeURIComponent(i.app))
+          .catch(() => null),
+        u = cfg(),
+        y = (u.limits || []).find((Y) => Y.app.toLowerCase() === i.app.toLowerCase());
+      let H = y?.minutes || 0,
+        Q = !!y?.block;
+      const r = W.from === W.to,
+        K = [
+          [0, 'Без лимита'],
+          [15, '15 минут'],
+          [30, '30 минут'],
+          [45, '45 минут'],
+          [60, '1 час'],
+          [90, '1,5 часа'],
+          [120, '2 часа'],
+          [180, '3 часа'],
+          [240, '4 часа'],
+          [360, '6 часов'],
+        ];
+      if (H && !K.some(([Y]) => Y === H)) K.push([H, fmt(H * 60)]);
+      const Z = h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '14px',
+          },
+        },
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          appIcon(i, 40),
+          h(
+            'div',
+            h('b', i.title),
+            h(
+              'div',
+              {
+                class: 'muted small mono',
+              },
+              i.path || i.app
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '18px',
+            },
+          },
+          h(
+            'div',
+            h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              r ? 'За день' : 'За период'
+            ),
+            h(
+              'b',
+              {
+                style: {
+                  fontSize: '20px',
+                },
+              },
+              fmt(i.sec)
+            )
+          ),
+          I && !r
+            ? h(
+                'div',
+                h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'В среднем'
+                ),
+                h(
+                  'b',
+                  {
+                    style: {
+                      fontSize: '20px',
+                    },
+                  },
+                  fmt(I.avg)
+                )
+              )
+            : null,
+          h(
+            'div',
+            h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'Доля'
+            ),
+            h(
+              'b',
+              {
+                style: {
+                  fontSize: '20px',
+                },
+              },
+              Math.round((i.sec / Math.max(1, W.total)) * 100) + '%'
+            )
+          )
+        ),
+        I
+          ? h(
+              'div',
+              h(
+                'div',
+                {
+                  class: 'muted small',
+                  style: {
+                    marginBottom: '6px',
+                  },
+                },
+                'В какое время суток'
+              ),
+              bars(
+                I.hours,
+                I.hours.map((Y, G) => (G % 3 === 0 ? String(G) : '')),
+                {
+                  tips: I.hours.map((Y, G) => String(G).padStart(2, '0') + ':00 — ' + fmt(Y)),
+                }
+              )
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'card tight col',
+            style: {
+              gap: '10px',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'row between',
+            },
+            h('b', 'Лимит на день'),
+            select(K, H, (Y) => {
+              H = Number(Y);
+            })
+          ),
+          h(
+            'label',
+            {
+              class: 'row',
+            },
+            toggle(Q, (Y) => {
+              Q = Y;
+            }),
+            h(
+              'span',
+              'Закрывать программу, когда лимит исчерпан ',
+              h(
+                'span',
+                {
+                  class: 'muted small',
+                },
+                '(иначе только уведомление)'
+              )
+            )
+          ),
+          i.app === 'OmniDesk' || i.app === 'Windows'
+            ? h(
+                'div',
+                {
+                  class: 'muted small',
+                },
+                'Эту программу закрывать не будем — только уведомим'
+              )
+            : null
+        )
+      );
+      modal({
+        title: 'Экранное время',
+        icon: 'hourglass',
+        body: Z,
+        key: 'st-app',
+        actions: [
+          {
+            label: 'Не учитывать',
+            icon: 'eye-off',
+            onClick: async () => {
+              if (
+                !(await confirmDialog(
+                  '«' +
+                    i.title +
+                    '» больше не будет учитываться. Уже собранное время можно оставить или стереть.',
+                  {
+                    title: 'Не учитывать программу',
+                    ok: 'Не учитывать',
+                  }
+                ))
+              )
+                return false;
+              await saveCfg({
+                ignore: [...new Set([...(u.ignore || []), i.app])],
+              });
+              if (
+                await confirmDialog('Стереть и уже накопленное время этой программы?', {
+                  title: 'Стереть историю',
+                  ok: 'Стереть',
+                  danger: true,
+                })
+              )
+                await guard(() =>
+                  api.post('/screentime/forget', {
+                    app: i.app,
+                  })
+                );
+              m();
+            },
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: async () => {
+              const Y = (u.limits || []).filter((G) => G.app.toLowerCase() !== i.app.toLowerCase());
+              if (H > 0)
+                Y.push({
+                  app: i.app,
+                  minutes: H,
+                  block: Q && i.app !== 'OmniDesk' && i.app !== 'Windows',
+                });
+              await saveCfg({
+                limits: Y,
+              });
+              m();
+            },
+          },
+        ],
+      });
+    }
+    async function U() {
+      const i = cfg(),
+        s = await api.get('/screentime/apps').catch(() => []),
+        M = (t) => s.find((A) => A.app.toLowerCase() === t.toLowerCase())?.title || t;
+      let I = [...(i.ignore || [])],
+        u = [...(i.limits || [])];
+      const q = h('div', {
+          class: 'col',
+          style: {
+            gap: '6px',
+          },
+        }),
+        y = h('div', {
+          class: 'col',
+          style: {
+            gap: '6px',
+          },
+        }),
+        H = () =>
+          clear(
+            q,
+            I.length
+              ? I.map((t) =>
+                  h(
+                    'div',
+                    {
+                      class: 'row between',
+                    },
+                    h(
+                      'span',
+                      M(t),
+                      h(
+                        'span',
+                        {
+                          class: 'muted small',
+                        },
+                        ' · ' + t
+                      )
+                    ),
+                    btn('', {
+                      cls: 'sm ghost icon',
+                      icon: 'x',
+                      title: 'Снова учитывать',
+                      onClick: () => {
+                        I = I.filter((A) => A !== t);
+                        H();
+                      },
+                    })
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'Все программы учитываются'
+                )
+          ),
+        Q = () =>
+          clear(
+            y,
+            u.length
+              ? u.map((t) =>
+                  h(
+                    'div',
+                    {
+                      class: 'row between',
+                    },
+                    h(
+                      'span',
+                      M(t.app),
+                      h(
+                        'span',
+                        {
+                          class: 'muted small',
+                        },
+                        ' · ' + fmt(t.minutes * 60) + (t.block ? ', закрывать' : '')
+                      )
+                    ),
+                    btn('', {
+                      cls: 'sm ghost icon',
+                      icon: 'x',
+                      title: 'Убрать лимит',
+                      onClick: () => {
+                        u = u.filter((A) => A !== t);
+                        Q();
+                      },
+                    })
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'Лимит задаётся в карточке программы — нажмите на неё в списке'
+                )
+          );
+      H();
+      Q();
+      const r = select(
+        [
+          ['', 'Добавить программу…'],
+          ...s.filter((t) => !I.includes(t.app)).map((t) => [t.app, t.title]),
+        ],
+        '',
+        (t, A) => {
+          t && !I.includes(t) && (I.push(t), H());
+          A.value = '';
+        }
+      );
+      let K = i.enabled !== false,
+        Z = i.idleMinutes || 5,
+        Y = i.dailyMinutes || 0;
+      const G = h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '16px',
+          },
+        },
+        h(
+          'label',
+          {
+            class: 'row',
+          },
+          toggle(K, (t) => {
+            K = t;
+          }),
+          'Вести учёт экранного времени'
+        ),
+        h(
+          'div',
+          {
+            class: 'row between',
+          },
+          h(
+            'div',
+            h('b', 'Считать, что вы отошли'),
+            h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'если нет движения мыши и нажатий. Игры и видео на весь экран — не в счёт'
+            )
+          ),
+          select(
+            [
+              [1, 'через 1 мин'],
+              [2, 'через 2 мин'],
+              [3, 'через 3 мин'],
+              [5, 'через 5 мин'],
+              [10, 'через 10 мин'],
+              [15, 'через 15 мин'],
+              [30, 'через 30 мин'],
+            ],
+            Z,
+            (t) => {
+              Z = Number(t);
+            }
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row between',
+          },
+          h(
+            'div',
+            h('b', 'Лимит на весь день'),
+            h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'уведомление за 5 минут и когда время вышло'
+            )
+          ),
+          select(
+            [
+              [0, 'Без лимита'],
+              [120, '2 часа'],
+              [180, '3 часа'],
+              [240, '4 часа'],
+              [360, '6 часов'],
+              [480, '8 часов'],
+              [600, '10 часов'],
+              [720, '12 часов'],
+            ],
+            Y,
+            (t) => {
+              Y = Number(t);
+            }
+          )
+        ),
+        h(
+          'div',
+          h('b', 'Лимиты программ'),
+          h(
+            'div',
+            {
+              class: 'mt-s',
+            },
+            y
+          )
+        ),
+        h(
+          'div',
+          h(
+            'div',
+            {
+              class: 'row between',
+            },
+            h('b', 'Не учитывать'),
+            r
+          ),
+          h(
+            'div',
+            {
+              class: 'mt-s',
+            },
+            q
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'banner',
+          },
+          icon('shield-check'),
+          'Записываются только названия программ и секунды — без заголовков окон и адресов сайтов. Данные лежат на этом компьютере и попадают в бекап OmniDesk.'
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap',
+          },
+          btn('Экспорт в CSV', {
+            icon: 'file-spreadsheet',
+            onClick: f,
+          }),
+          btn('Стереть всю историю', {
+            icon: 'trash-2',
+            cls: 'danger',
+            onClick: async () => {
+              if (
+                !(await confirmDialog(
+                  'Вся история экранного времени будет удалена без возможности восстановления.',
+                  {
+                    title: 'Стереть историю',
+                    ok: 'Стереть',
+                    danger: true,
+                  }
+                ))
+              )
+                return;
+              await guard(() => api.post('/screentime/forget', {}), 'История стёрта');
+              m();
+            },
+          })
+        )
+      );
+      modal({
+        title: 'Настройки экранного времени',
+        icon: 'settings-2',
+        body: G,
+        key: 'st-settings',
+        actions: [
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: async () => {
+              await saveCfg({
+                enabled: K,
+                idleMinutes: Z,
+                dailyMinutes: Y,
+                ignore: I,
+                limits: u,
+              });
+              m();
+            },
+          },
+        ],
+      });
+    }
+    async function f() {
+      const i = await window.omni.invoke('dialog:save', {
+        title: 'Экспорт экранного времени',
+        defaultPath: 'экранное время.csv',
+        filters: [
+          {
+            name: 'CSV',
+            extensions: ['csv'],
+          },
+        ],
+      });
+      if (!i) return;
+      await guard(async () => {
+        const s = (await (await fetch(api.url('/screentime/export.csv'))).text()).replace(/^﻿/, '');
+        await api.post('/fs/write', {
+          path: i,
+          text: s,
+          encoding: 'utf-8-bom',
+        });
+      }, 'Экспортировано');
+    }
+    api.on('screentime.live', (i) => {
+      J = i;
+      g();
+    });
+    settings.onChange(() => g());
+    this._reload = m;
+    await m();
+  },
+  show() {
+    this._reload?.();
+  },
+};

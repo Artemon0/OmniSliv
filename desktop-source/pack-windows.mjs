@@ -11,6 +11,8 @@ const { version } = JSON.parse(await readFile(path.join(desktop, 'package.json')
 const artifacts = path.join(project, 'artifacts');
 const packedBackend = path.join(artifacts, 'backend-win-x64', 'OmniDesk.Backend.exe');
 const extraResources = process.env.OMNISLIV_EXTRA_RESOURCES ? path.resolve(process.env.OMNISLIV_EXTRA_RESOURCES) : null;
+const boosterSource = process.env.OMNISLIV_BOOSTER_CORE;
+const outputDirectory = path.join(artifacts, 'desktop', version, ...(boosterSource ? ['camera-booster'] : []));
 await stat(packedBackend);
 await mkdir(artifacts, { recursive: true });
 const resources = await mkdtemp(path.join(artifacts, 'pack-resources-'));
@@ -27,6 +29,7 @@ async function copyCameraComponents(backend) {
   for (const file of CAMERA_DLLS) {
     const source = cameraSources.map((dir) => path.join(dir, file)).find((candidate) => existsSync(candidate));
     if (!source) {
+      if (boosterSource) throw new Error(`Не найден файл виртуальной камеры: ${file}`);
       console.warn(`[pack] не найден ${file}: виртуальная камера не будет работать`);
       continue;
     }
@@ -35,8 +38,19 @@ async function copyCameraComponents(backend) {
 }
 
 async function copyOptionalResources(backend) {
-  if (!extraResources) return [];
   const extra = [];
+  if (boosterSource) {
+    const target = path.join(resources, 'booster-core');
+    await mkdir(target);
+    for (const file of ['booster-core.exe', 'VERSION']) {
+      const source = path.join(boosterSource, file);
+      const info = await stat(source);
+      if (!info.isFile() || !info.size) throw new Error('Пустой или недопустимый компонент: ' + source);
+      await cp(source, path.join(target, file));
+    }
+    return [target];
+  }
+  if (!extraResources) return extra;
   const runtimes = path.join(extraResources, 'backend', 'runtimes');
   if (existsSync(runtimes)) {
     await cp(runtimes, path.join(backend, 'runtimes'), { recursive: true });
@@ -62,7 +76,7 @@ try {
     name: 'OmniSliv',
     appBundleId: 'OmniSliv.Desktop',
     dir: desktop,
-    out: path.join(artifacts, 'desktop', version),
+    out: outputDirectory,
     platform: 'win32',
     arch: 'x64',
     electronVersion: '45.6.1',

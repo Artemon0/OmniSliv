@@ -1,1 +1,220 @@
-const q=E;(function(o,l){const u=E,D=o();while(!![]){try{const W=parseInt(u(0x212))/0x1*(parseInt(u(0x218))/0x2)+-parseInt(u(0x220))/0x3+-parseInt(u(0x236))/0x4*(-parseInt(u(0x1e2))/0x5)+parseInt(u(0x1f9))/0x6+-parseInt(u(0x1e5))/0x7+-parseInt(u(0x233))/0x8+-parseInt(u(0x1ea))/0x9;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xe8059));import{h,clear}from'./ui.js';import{timeIn,diffLabel,zoneCity,LOCAL_TZ}from'./geo.js';export const CLOCK_DEFAULTS={'style':q(0x209),'zones':[],'layout':'row','seconds':!![],'h12':![],'date':!![],'weekday':!![],'label':!![],'diff':![],'numerals':!![]};export const LOOK_DEFAULTS={'font':q(0x1dc),'scale':0x1,'color':q(0x1da),'accent':q(0x20a),'bg':'#12141b','bgOpacity':0.82,'radius':0x10,'border':!![],'shadow':!![]};const FONTS={'system':q(0x229),'mono':q(0x22f),'thin':'\x27Segoe\x20UI\x20Variable\x20Display\x20Light\x27,\x20\x27Segoe\x20UI\x20Light\x27,\x20\x27Segoe\x20UI\x27,\x20sans-serif','rounded':'\x27Nunito\x27,\x20\x27Segoe\x20UI\x20Variable\x20Display\x27,\x20\x27Segoe\x20UI\x27,\x20sans-serif','serif':q(0x21c)},hex2rgb=o=>{const y=q,l=parseInt(String(o)[y(0x226)]('#','')['padEnd'](0x6,'0')[y(0x1fd)](0x0,0x6),0x10);return(l>>0x10&0xff)+',\x20'+(l>>0x8&0xff)+',\x20'+(l&0xff);};export function applyLook(o,D={}){const H=q,W={...LOOK_DEFAULTS,...D};o[H(0x1f7)][H(0x20e)](H(0x1d9),FONTS[W[H(0x1eb)]]||FONTS[H(0x1dc)]),o[H(0x1f7)]['setProperty'](H(0x202),W[H(0x1f8)]),o[H(0x1f7)][H(0x20e)](H(0x203),W['color']),o[H(0x1f7)][H(0x20e)]('--w-accent',W[H(0x1d6)]),o[H(0x1f7)][H(0x20e)]('--w-bg',H(0x1df)+hex2rgb(W['bg'])+',\x20'+W['bgOpacity']+')'),o['style'][H(0x20e)](H(0x1e9),W['radius']+'px'),o[H(0x1fa)][H(0x20b)](H(0x224),!!W[H(0x22c)]),o['classList'][H(0x20b)]('w-shadow',!!W[H(0x20d)]),o[H(0x1fa)][H(0x20b)](H(0x211),W[H(0x210)]<0.98),o[H(0x1fa)][H(0x20b)](H(0x1f2),W[H(0x210)]<0.2);}function p(){const G=['pgXPBMuGy2XHC3m9iMnMlwGIihGXpsiWiIb5mt0InsiGEdi9iJaIihKYpsiTmJqIlZ48BgLUzsbJBgfZCZ0Iy2yTBsiGEde9iJaIihKXpsi3iIb4mJ0ImciGEti9iI0ZnIiVpJXSAw5LignSyxnZpsjJzI1ZiIb4mt0ImciGEte9iJKIihGYpsiWiIb5mJ0IltqWiI8+pgnPCMnSzsbYpsiYlJqIignSyxnZpsjJzI1WAw4IlZ4','iI8+','zgL2','zgLMzG','mtb3AuHNt24','BwLUAw1HBa','Dg9gAxHLza','y2XHC3noyw1L','r2vVCMDPysWGj1rPBwvZie5LDYbsB21HBICSihnLCMLM','ignMlw11BhrP','yw5HBg9N','C2vJB25KCW','ndu1odq4ofvbAKXjta','DMLLD0jVEa','iIb5psi','z2v0twLSBgLZzwnVBMrZ','DY1IB3jKzxi','imk3ia','CMvWBgfJzq','iIb4mJ0I','zgLZCgXHEq','j1nLz29LifvjifzHCMLHyMXLierPC3bSyxKNlcaNu2vNB2uGvuKNlcbZExn0zw0TDwKSihnHBNmTC2vYAwy','y2yTzgf0zq','BNvTzxjHBhm','yM9YzgvY','D2vLA2rHEq','BNvTzxjPyW','j0nHC2nHzgLHienVzguNlcaNsMv0qNjHAw5Zie1VBM8NlcbdB25ZB2XHCYWGBw9UB3nWywnL','CNuTuLu','yM9Sza','y2yTBgfIzwW','mZa3nZm4nhLSwe9oCa','C2v0qxr0CMLIDxrL','Bg9UzW','mZG3ndeYCuvqvLrZ','y29Z','rgf0zvrPBwvgB3jTyxq','yxbWzw5K','ywnJzw50','C2LU','lMnMlw0','ls13lwzVBNq','i2yYzJrMyq','AdeY','C3LZDgvT','0jZqTDgb0ylqVDc+0luG0llrGnc10lZrJW','iIb5mJ0I','CMDIysG','CM90yxrLka','C3zN','nJbpDezrDeC','lMnMlwG','BM9Uzq','otC2ndi5m2rIz3fVua','AdiZ','BwLUDxrL','lMnMlxm','ls13lxjHzgL1CW','mZe5mtGZmMPdyMDoqG','zM9UDa','iIbJBgfZCZ0Iy2yTBNvTiJ4','C2HVCNq','zNjVBuvUDhjPzxm','zM9YBwf0','y2yTDgLTzq','DhjHBNnMB3jT','DY1JBgvHCG','pc90zxH0pG','Dgv4DenVBNrLBNq','zMfJzq','BgfIzwW','C3r5Bgu','C2nHBgu','otq1nJe1nKPSrw10tW','y2XHC3nmAxn0','ChvZAa','Ag91CG','C2XPy2u','iIb5mt0I','zM9YBwf0vg9qyxj0CW','zgf0zq','ltuWic01mcaXmdaGmtaW','ls13lxnJywXL','ls13lwnVBg9Y','y2yGy2yT','BwfW','CxvLCNLtzwXLy3rVCG','y2yTy2vSBa','pgnPCMnSzsbYpsi0ociGy2XHC3m9iMnMlxjPBsiVpG','zgLNAxrHBa','iZDJnwnMzG','Dg9Nz2XL','y2yTyw5HBg9N','C2HHzg93','C2v0uhjVCgvYDhK','DMfSDwu','yMDpCgfJAxr5','DY1NBgfZCW','mZCZmtyZqKHwqM5u','EM9Uzxm'];p=function(){return G;};return p();}function analogFace(o){const c=q,l='http://www.w3.org/2000/svg',D=document['createElementNS'](l,c(0x1e1));D[c(0x234)](c(0x221),c(0x201)),D[c(0x234)]('class',c(0x20c));let W=c(0x208);for(let J=0x0;J<0x3c;J++){const z=J*0x6*Math['PI']/0xb4,P=J%0x5===0x0,n=P?0x28:43.5;W+='<line\x20x1=\x22'+(Math[c(0x1d7)](z)*n)[c(0x21a)](0x2)+c(0x1fe)+(-Math[c(0x237)](z)*n)[c(0x21a)](0x2)+c(0x227)+(Math[c(0x1d7)](z)*0x2e)[c(0x21a)](0x2)+c(0x1de)+(-Math[c(0x237)](z)*0x2e)['toFixed'](0x2)+'\x22\x20class=\x22'+(P?'cf-tick-l':'cf-tick')+c(0x215);}if(o)for(let S=0x1;S<=0xc;S++){const j=S*0x1e*Math['PI']/0xb4;W+='<text\x20x=\x22'+(Math[c(0x1d7)](j)*0x20)['toFixed'](0x2)+c(0x222)+(-Math[c(0x237)](j)*0x20+3.6)[c(0x21a)](0x2)+c(0x1ec)+S+c(0x1f3);}return W+=c(0x214),D['innerHTML']=W,D;}function partsIn(o,l){const Q=q,D=Object[Q(0x1ee)](new Intl[(Q(0x238))]('en-US',{'timeZone':o,'hourCycle':Q(0x1e6),'hour':Q(0x22e),'minute':Q(0x22e),'second':Q(0x22e)})[Q(0x1ff)](l)['map'](W=>[W['type'],+W[Q(0x20f)]]));return{'h':D[Q(0x1fc)]%0x18,'m':D[Q(0x1e7)],'s':D['second']};}function E(o,l){const D=p();return E=function(W,J){W=W-0x1d6;let z=D[W];if(E['yafmfK']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['xgNsZU']=P,o=arguments,E['yafmfK']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['xgNsZU'](z),o[S]=z):z=j,z;},E(o,l);}export function clockFace(l,D={}){let W={...CLOCK_DEFAULTS,...D},J=[];function z(){const r=E,n=W[r(0x213)]?.['length']?W[r(0x213)]:[{'tz':LOCAL_TZ,'label':''}];clear(l),l[r(0x21b)]=r(0x204)+W[r(0x1f7)]+'\x20cf-'+W['layout']+(n['length']>0x1?r(0x21d):''),J=n[r(0x205)](S=>{const K=r,j=h(K(0x216),{'class':K(0x1f0)}),g=h(K(0x216),{'class':K(0x22a)}),x=h('div',{'class':K(0x232)}),X=W[K(0x1f7)]==='analog'?analogFace(W[K(0x22b)]):null;return l[K(0x239)](h(K(0x216),{'class':K(0x207)},W['label']?x:null,X,X?null:j,W[K(0x200)]||W['weekday']||W[K(0x217)]?g:null)),{'z':S,'time':j,'date':g,'label':x,'face':X};}),P();}function P(){const Z=E,n=new Date();for(const S of J){const j=S['z']['tz']||LOCAL_TZ;if(W['label'])S[Z(0x1f6)][Z(0x1f4)]=S['z'][Z(0x1f6)]||(j===LOCAL_TZ?Z(0x1dd):zoneCity(j));if(S['face']){const {h:x,m:X,s:F}=partsIn(j,n),U=n[Z(0x223)](),f=(M,I)=>S[Z(0x1f5)][Z(0x206)](M)['setAttribute'](Z(0x1f1),Z(0x1e0)+I[Z(0x21a)](0x2)+')');f(Z(0x1e3),x%0xc*0x1e+X*0.5),f(Z(0x1d8),X*0x6+F*0.1);const i=S[Z(0x1f5)][Z(0x206)](Z(0x1e8));i['style'][Z(0x228)]=W[Z(0x21f)]?'':Z(0x1e4);if(W[Z(0x21f)])f(Z(0x1e8),(F+U/0x3e8)*0x6);}else{let M=timeIn(j,n,{'seconds':W[Z(0x21f)]&&W['style']!==Z(0x219),'h12':W[Z(0x1db)]});if(W[Z(0x1f7)]===Z(0x231))M=M['replace'](/\s?[AP]M$/i,'');S['time'][Z(0x1f4)]=M;}const g=[];if(W[Z(0x22d)]||W[Z(0x200)]){const I=new Intl[(Z(0x238))](Z(0x230),{'timeZone':j,...W[Z(0x22d)]?{'weekday':W[Z(0x1f7)]===Z(0x231)?Z(0x235):Z(0x1ed)}:{},...W['date']?{'day':Z(0x22e),'month':'long'}:{}})[Z(0x1ef)](n);g['push'](I);}if(W[Z(0x217)]&&j!==LOCAL_TZ)g[Z(0x1fb)](diffLabel(j,n));S[Z(0x200)][Z(0x1f4)]=g['join'](Z(0x225));}}return z(),{'set'(n){W={...CLOCK_DEFAULTS,...n},z();},'tick':P,get 'analog'(){const Y=E;return W['style']===Y(0x21e);}};}
+import { h, clear } from './ui.js';
+import { timeIn, diffLabel, zoneCity, LOCAL_TZ } from './geo.js';
+export const CLOCK_DEFAULTS = {
+  style: 'digital',
+  zones: [],
+  layout: 'row',
+  seconds: true,
+  h12: false,
+  date: true,
+  weekday: true,
+  label: true,
+  diff: false,
+  numerals: true,
+};
+export const LOOK_DEFAULTS = {
+  font: 'system',
+  scale: 1,
+  color: '#f2f4fa',
+  accent: '#7c5cff',
+  bg: '#12141b',
+  bgOpacity: 0.82,
+  radius: 16,
+  border: true,
+  shadow: true,
+};
+const FONTS = {
+    system: "'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif",
+    mono: "'Cascadia Code', 'JetBrains Mono', Consolas, monospace",
+    thin: "'Segoe UI Variable Display Light', 'Segoe UI Light', 'Segoe UI', sans-serif",
+    rounded: "'Nunito', 'Segoe UI Variable Display', 'Segoe UI', sans-serif",
+    serif: "Georgia, 'Times New Roman', serif",
+  },
+  hex2rgb = (o) => {
+    const l = parseInt(String(o).replace('#', '').padEnd(6, '0').slice(0, 6), 16);
+    return ((l >> 16) & 255) + ', ' + ((l >> 8) & 255) + ', ' + (l & 255);
+  };
+export function applyLook(element, D = {}) {
+  const W = {
+    ...LOOK_DEFAULTS,
+    ...D,
+  };
+  element.style.setProperty('--w-font', FONTS[W.font] || FONTS.system);
+  element.style.setProperty('--w-scale', W.scale);
+  element.style.setProperty('--w-color', W.color);
+  element.style.setProperty('--w-accent', W.accent);
+  element.style.setProperty('--w-bg', 'rgba(' + hex2rgb(W.bg) + ', ' + W.bgOpacity + ')');
+  element.style.setProperty('--w-radius', W.radius + 'px');
+  element.classList.toggle('w-border', !!W.border);
+  element.classList.toggle('w-shadow', !!W.shadow);
+  element.classList.toggle('w-glass', W.bgOpacity < 0.98);
+  element.classList.toggle('w-clear', W.bgOpacity < 0.2);
+}
+function analogFace(o) {
+  const l = 'http://www.w3.org/2000/svg',
+    D = document.createElementNS(l, 'svg');
+  D.setAttribute('viewBox', '-50 -50 100 100');
+  D.setAttribute('class', 'cf-analog');
+  let W = '<circle r="48" class="cf-rim"/>';
+  for (let J = 0; J < 60; J++) {
+    const z = (J * 6 * Math.PI) / 180,
+      P = J % 5 === 0,
+      n = P ? 40 : 43.5;
+    W +=
+      '<line x1="' +
+      (Math.sin(z) * n).toFixed(2) +
+      '" y1="' +
+      (-Math.cos(z) * n).toFixed(2) +
+      '" x2="' +
+      (Math.sin(z) * 46).toFixed(2) +
+      '" y2="' +
+      (-Math.cos(z) * 46).toFixed(2) +
+      '" class="' +
+      (P ? 'cf-tick-l' : 'cf-tick') +
+      '"/>';
+  }
+  if (o)
+    for (let S = 1; S <= 12; S++) {
+      const j = (S * 30 * Math.PI) / 180;
+      W +=
+        '<text x="' +
+        (Math.sin(j) * 32).toFixed(2) +
+        '" y="' +
+        (-Math.cos(j) * 32 + 3.6).toFixed(2) +
+        '" class="cf-num">' +
+        S +
+        '</text>';
+    }
+  W +=
+    '<line class="cf-h" x1="0" y1="5" x2="0" y2="-24"/><line class="cf-m" x1="0" y1="7" x2="0" y2="-36"/><line class="cf-s" x1="0" y1="9" x2="0" y2="-40"/><circle r="2.4" class="cf-pin"/>';
+  D.innerHTML = W;
+  return D;
+}
+function partsIn(o, l) {
+  const D = Object.fromEntries(
+    new Intl.DateTimeFormat('en-US', {
+      timeZone: o,
+      hourCycle: 'h23',
+      hour: 'numeric',
+      minute: 'numeric',
+      second: 'numeric',
+    })
+      .formatToParts(l)
+      .map((W) => [W.type, +W.value])
+  );
+  return {
+    h: D.hour % 24,
+    m: D.minute,
+    s: D.second,
+  };
+}
+export function clockFace(l, D = {}) {
+  let W = {
+      ...CLOCK_DEFAULTS,
+      ...D,
+    },
+    J = [];
+  function z() {
+    const n = W.zones?.length
+      ? W.zones
+      : [
+          {
+            tz: LOCAL_TZ,
+            label: '',
+          },
+        ];
+    clear(l);
+    l.className = 'cf cf-' + W.style + ' cf-' + W.layout + (n.length > 1 ? ' cf-multi' : '');
+    J = n.map((S) => {
+      const cfTimeElement = h('div', {
+          class: 'cf-time',
+        }),
+        cfDateElement = h('div', {
+          class: 'cf-date',
+        }),
+        cfLabelElement = h('div', {
+          class: 'cf-label',
+        }),
+        X = W.style === 'analog' ? analogFace(W.numerals) : null;
+      l.append(
+        h(
+          'div',
+          {
+            class: 'cf-cell',
+          },
+          W.label ? cfLabelElement : null,
+          X,
+          X ? null : cfTimeElement,
+          W.date || W.weekday || W.diff ? cfDateElement : null
+        )
+      );
+      return {
+        z: S,
+        time: cfTimeElement,
+        date: cfDateElement,
+        label: cfLabelElement,
+        face: X,
+      };
+    });
+    P();
+  }
+  function P() {
+    const date = new Date();
+    for (const S of J) {
+      const j = S.z.tz || LOCAL_TZ;
+      if (W.label) S.label.textContent = S.z.label || (j === LOCAL_TZ ? 'Местное время' : zoneCity(j));
+      if (S.face) {
+        const { h: x, m: X, s: F } = partsIn(j, date),
+          U = date.getMilliseconds(),
+          f = (M, I) =>
+            S.face.querySelector(M).setAttribute('transform', 'rotate(' + I.toFixed(2) + ')');
+        f('.cf-h', (x % 12) * 30 + X * 0.5);
+        f('.cf-m', X * 6 + F * 0.1);
+        const cfSElement = S.face.querySelector('.cf-s');
+        cfSElement.style.display = W.seconds ? '' : 'none';
+        if (W.seconds) f('.cf-s', (F + U / 1000) * 6);
+      } else {
+        let M = timeIn(j, date, {
+          seconds: W.seconds && W.style !== 'minimal',
+          h12: W.h12,
+        });
+        if (W.style === 'bold') M = M.replace(/\s?[AP]M$/i, '');
+        S.time.textContent = M;
+      }
+      const g = [];
+      if (W.weekday || W.date) {
+        const I = new Intl.DateTimeFormat('ru-RU', {
+          timeZone: j,
+          ...(W.weekday
+            ? {
+                weekday: W.style === 'bold' ? 'long' : 'short',
+              }
+            : {}),
+          ...(W.date
+            ? {
+                day: 'numeric',
+                month: 'long',
+              }
+            : {}),
+        }).format(date);
+        g.push(I);
+      }
+      if (W.diff && j !== LOCAL_TZ) g.push(diffLabel(j, date));
+      S.date.textContent = g.join(' · ');
+    }
+  }
+  z();
+  return {
+    set(n) {
+      W = {
+        ...CLOCK_DEFAULTS,
+        ...n,
+      };
+      z();
+    },
+    tick: P,
+    get analog() {
+      return W.style === 'analog';
+    },
+  };
+}

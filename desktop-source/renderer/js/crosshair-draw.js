@@ -1,1 +1,639 @@
-const a=E;(function(o,l){const V=E,D=o();while(!![]){try{const W=parseInt(V(0xff))/0x1+-parseInt(V(0x113))/0x2*(-parseInt(V(0x107))/0x3)+-parseInt(V(0x13b))/0x4+parseInt(V(0xf7))/0x5+-parseInt(V(0xfb))/0x6+-parseInt(V(0x12a))/0x7+parseInt(V(0x10e))/0x8;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xc1be8));export const DEFAULTS={'color':a(0xee),'opacity':0x1,'scale':0x1,'rotation':0x0,'arms':{'on':!![],'length':0x6,'thickness':0x2,'gap':0x3,'top':!![],'bottom':!![],'left':!![],'right':!![],'diagonal':![],'color':''},'dot':{'on':![],'size':0x2,'shape':a(0xe9),'color':''},'ring':{'on':![],'radius':0xa,'thickness':1.5,'segments':0x0,'segGap':0x1e,'color':''},'box':{'on':![],'size':0xc,'thickness':0x1,'filled':![],'diamond':![],'corners':![],'color':''},'tri':{'on':![],'size':0xa,'thickness':1.5,'filled':![],'down':![],'open':![],'color':''},'outline':{'on':!![],'thickness':0x1,'color':'#000000','opacity':0.85},'glow':{'on':![],'size':0x8,'color':'','strength':0x1},'anim':{'spin':0x0,'pulse':0x0,'breathe':0x0,'blink':![],'rainbow':0x0,'spread':0x0,'speed':0x1}};const PARTS=['arms',a(0xeb),a(0x10c),a(0x122),a(0x12b),a(0x115),'glow','anim'],off={'arms':{'on':![]}};export function normalize(o){const d=a,l=o&&typeof o===d(0x100)?o:{},D={...DEFAULTS,...l};for(const W of PARTS)D[W]={...DEFAULTS[W],...l[W]&&typeof l[W]===d(0x100)?l[W]:{}};return D;}export const PRESETS=[[a(0x10d),{}],[a(0xfd),{...off,'color':a(0x112),'dot':{'on':!![],'size':0x4,'shape':'circle'}}],[a(0x11f),{'color':'#ffffff','arms':{'length':0x8,'thickness':0x1,'gap':0x0},'outline':{'on':!![],'thickness':0x1,'opacity':0.9}}],[a(0x143),{'color':'#00e5ff','arms':{'length':0x5,'thickness':0x1,'gap':0x4},'dot':{'on':!![],'size':0x1}}],['Буква\x20T',{'color':'#ffe600','arms':{'length':0x7,'thickness':0x2,'gap':0x3,'top':![]}}],['Крестик\x20X',{'color':a(0x13f),'arms':{'length':0x6,'thickness':0x2,'gap':0x3,'diagonal':!![]}}],[a(0x152),{...off,'color':a(0xee),'ring':{'on':!![],'radius':0xa,'thickness':1.5},'dot':{'on':!![],'size':0x2,'shape':'circle'}}],['Кольцо\x20из\x20долей',{...off,'color':a(0x151),'ring':{'on':!![],'radius':0xc,'thickness':0x2,'segments':0x4,'segGap':0x28},'dot':{'on':!![],'size':0x2}}],[a(0x138),{...off,'color':a(0xee),'box':{'on':!![],'size':0xc,'thickness':0x1},'dot':{'on':!![],'size':0x2}}],['Уголки',{...off,'color':a(0x151),'box':{'on':!![],'size':0x16,'thickness':0x2,'corners':!![]},'dot':{'on':!![],'size':0x2}}],[a(0xe3),{...off,'color':a(0x11a),'box':{'on':!![],'size':0xa,'thickness':0x1,'diamond':!![]}}],[a(0x127),{...off,'color':a(0xee),'tri':{'on':!![],'size':0xa,'thickness':1.5}}],['Шеврон',{...off,'color':a(0x112),'tri':{'on':!![],'size':0x9,'thickness':0x2,'open':!![]},'dot':{'on':!![],'size':0x2,'shape':'circle'}}],[a(0x136),{'color':a(0x151),'arms':{'length':0x28,'thickness':0x1,'gap':0xa},'ring':{'on':!![],'radius':0x1a,'thickness':0x1},'dot':{'on':!![],'size':0x2,'shape':a(0x124),'color':a(0x112)},'outline':{'on':!![],'thickness':0x1,'opacity':0.6}}],['Динамичный',{'color':a(0x140),'arms':{'length':0x6,'thickness':0x2,'gap':0x4},'anim':{'spread':0x4,'speed':1.2}}],[a(0x109),{...off,'color':'#ff2d55','dot':{'on':!![],'size':0x3,'shape':a(0x124)},'ring':{'on':!![],'radius':0x9,'thickness':1.5},'glow':{'on':!![],'size':0xa},'anim':{'pulse':0x12,'speed':1.4}}],[a(0x141),{...off,'color':a(0x10f),'ring':{'on':!![],'radius':0xb,'thickness':2.5,'segments':0x3,'segGap':0x32},'dot':{'on':!![],'size':0x2,'shape':'circle'},'anim':{'spin':0xc8,'rainbow':0x78}}],[a(0x104),{'color':'#00f0ff','arms':{'length':0x7,'thickness':0x2,'gap':0x4},'dot':{'on':!![],'size':0x2},'outline':{'on':![]},'glow':{'on':!![],'size':0xc,'strength':0x2}}]];export const presetStyle=o=>{const [,l]=PRESETS[o]||PRESETS[0x0],D=normalize({}),W={...D,...l};for(const J of PARTS)W[J]={...D[J],...l[J]||{}};return W;};export function isAnimated(o){const C=a,l=normalize(o)[C(0x11b)];return!!(l['spin']||l[C(0xf2)]||l[C(0x14f)]||l[C(0x103)]||l[C(0x14d)]||l[C(0xfc)]);}export function extent(o){const L=a,l=normalize(o),D=l[L(0x14e)]*(0x1+Math[L(0xe2)](l[L(0x11b)][L(0xf2)])/0x64);let W=0x0;if(l['arms']['on'])W=Math['max'](W,(Math[L(0x117)](0x0,l[L(0x110)][L(0x116)]+l[L(0x11b)][L(0xfc)])+l[L(0x110)][L(0x123)]+l[L(0x110)]['thickness'])*D*Math[L(0x120)]);if(l[L(0xeb)]['on'])W=Math[L(0x117)](W,l['dot'][L(0xf9)]*D*Math[L(0x120)]);if(l[L(0x10c)]['on'])W=Math['max'](W,(l['ring'][L(0x131)]+l[L(0x10c)]['thickness'])*D);if(l['box']['on'])W=Math['max'](W,(l[L(0x122)][L(0xf9)]/0x2+l[L(0x122)][L(0x12d)])*D*Math[L(0x120)]);if(l[L(0x12b)]['on'])W=Math[L(0x117)](W,(l[L(0x12b)][L(0xf9)]+l[L(0x12b)][L(0x12d)]*0x2)*D);const J=(l[L(0x115)]['on']?l['outline'][L(0x12d)]:0x0)+(l[L(0xea)]['on']?l[L(0xea)][L(0xf9)]*0x2:0x0)+0x3;return Math[L(0x11e)](W+J);}function E(o,l){const D=p();return E=function(W,J){W=W-0xe1;let z=D[W];if(E['BTduGI']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['uNxqun']=P,o=arguments,E['BTduGI']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['uNxqun'](z),o[S]=z):z=j,z;},E(o,l);}function hexToRgb(o){const w=a;let l=String(o||'')['replace']('#','');if(l['length']===0x3)l=l[w(0x146)]('')[w(0x14c)](W=>W+W)[w(0x14b)]('');const D=parseInt(l[w(0x102)](0x0,0x6),0x10);return Number[w(0x128)](D)?[0xff,0xff,0xff]:[D>>0x10&0xff,D>>0x8&0xff,D&0xff];}function rgbToHsl([o,D,W]){const R=a;o/=0xff,D/=0xff,W/=0xff;const J=Math[R(0x117)](o,D,W),z=Math['min'](o,D,W),P=(J+z)/0x2;if(J===z)return[0x0,0x0,P];const n=J-z,S=P>0.5?n/(0x2-J-z):n/(J+z),j=J===o?(D-W)/n+(D<W?0x6:0x0):J===D?(W-o)/n+0x2:(o-D)/n+0x4;return[j*0x3c,S,P];}const withHue=(o,D)=>{const N=a;if(!D)return o;let [W,J,z]=rgbToHsl(hexToRgb(o));return J<0.15&&(J=0x1,z=0.55),N(0x137)+(W+D)%0x168+'\x20'+Math['round'](J*0x64)+'%\x20'+Math['round'](z*0x64)+'%)';},rgba=(o,l)=>{const k=a,[D,W,J]=hexToRgb(o);return k(0x13c)+D+','+W+','+J+','+l+')';},snap=o=>Math[a(0x10a)](-o/0x2+0.5)-0.5,px=o=>Math[a(0x117)](0x1,Math[a(0x10a)](o));function armsPath(o,l,D){const B=a,W=px(o[B(0x12d)]*l),J=Math[B(0x10a)](o[B(0x123)]*l),z=Math[B(0x10a)](o['gap']*l+D),P=snap(W),n=P+W,S=new Path2D();if(J<=0x0)return S;if(o[B(0x108)])S['rect'](n+z,P,J,W);if(o[B(0xf5)])S[B(0x129)](P-z-J,P,J,W);if(o[B(0x106)])S['rect'](P,P-z-J,W,J);if(o['bottom'])S['rect'](P,n+z,W,J);return S;}function p(){const p6=['0jRqU9cW0yhrGDc40yFqTDgb0lRqUnc5','odeZmtG0oeL0CgjMqq','i2zMmdaWma','yxjTCW','B3bLBG','i2zMm2iZyG','mJK3ndeXmg5RrKzouG','z2v0q29UDgv4Da','B3v0BgLUzq','z2fW','Bwf4','yxjJ','C3rYzw5NDgG','i2zMyJaYma','yw5PBq','C3rYB2TL','BwLU','y2vPBa','0jRrGnc10yhrGG','u1fsvdi','y29SB3i','yM94','BgvUz3rO','y2LYy2XL','z2XVyMfSqwXWAge','C2LU','0klrGnc10ypqS9c+0lVrJnc90lJqUG','Axnoyu4','CMvJDa','mta3ndiYmJHAyM9kAfa','DhjP','zgvJB2rL','DgHPy2TUzxnZ','C2v0vhjHBNnMB3jT','BgLUzunHCa','Bw92zvrV','CMfKAxvZ','zNjVBq','zMLSBa','DhjPBq','zw5JB2rL','0khqVDcW0lNqV9c10ya','AhnSka','0jRqSTcW0ltrGncW0yi','C3bPBG','C3rYAw5NAwz5','mJi1nZeWnfD0EKjSCq','CMDIysG','C2HHzg93qMX1CG','zhjHD0LTywDL','i2zMngzKoa','iZDJzMyWma','0kdqSnc00ypqTTc90yVqUsdrGDc/0lJqVDc90lxrGa','BgLUzvrV','0jRrGnc10yhrGIdrGsdrGTc+0yFqUTc+0lK','C2HHCgu','BwL0zxi','C3bSAxq','D2LKDgG','ChvZAa','zg93BG','t01osvHimtO','AM9PBG','BwfW','CMfPBMjVDW','C2nHBgu','yNjLyxrOzq','y29Z','i2zMzMzMzG','0jRrGngd0lmG0yeG0ylqVTgh0lRqVTc5','zgLHBw9Uza','zMLSBgvK','C3rYB2TLu3r5Bgu','ywjZ','0kdqVTc80le','C2f2zq','C2vNr2fW','C2HHzg93q29SB3i','DhjHBNnSyxrL','BM9UEMvYBW','C3f1yxjL','z2XVDW','zg90','CM90yxrL','yNv0Da','iZaWzMy2yq','AgvPz2H0','y29YBMvYCW','CMvZDg9Yzq','ChvSC2u','BgLUzvDPzhrO','CM90yxrPB24','BgvMDa','zxzLBM9Kza','ndyYnJeZnuXrAffOva','zNjVBuvUDhjPzxm','C2L6zq','y2XVC2vqyxrO','nZeWodi5nLnvtwfLDW','C3bYzwfK','0klqVTgh0lRqSa','zw50CMLLCW','nJq4nda5CKzUBuLM','B2jQzwn0','B3bHy2L0Eq','C2XPy2u','yMXPBMS','0j3qTDc+0l0','y2fUDMfZ','Dg9W','m0zMwMP0vq','CMLNAhq','0j/rG9c70yZrGq','CM91BMq','zMLSBfn0EwXL','CMLUzW'];p=function(){return p6;};return p();}function dotPath(o,l){const e=a,D=new Path2D(),W=o[e(0x144)]==='square'?px(o['size']*l):Math[e(0x117)](0x1,o['size']*l);if(o['shape']===e(0x124))D[e(0x118)](0x0,0x0,W/0x2,0x0,Math['PI']*0x2);else{if(o[e(0x144)]===e(0x153)){const J=W/Math[e(0x120)];D[e(0x130)](0x0,-J),D[e(0x142)](J,0x0),D[e(0x142)](0x0,J),D[e(0x142)](-J,0x0),D[e(0xfa)]();}else{const z=snap(W);D['rect'](z,z,W,W);}}return D;}function ringPath(o,l){const b=a,D=new Path2D(),W=Math[b(0x117)](0x1,o['radius']*l),J=Math[b(0x117)](0x0,Math['round'](o['segments']));if(!J)return D[b(0x118)](0x0,0x0,W,0x0,Math['PI']*0x2),D;const z=Math['PI']*0x2/J,P=Math[b(0x11d)](z*0.9,o[b(0xe5)]*Math['PI']/0xb4);for(let S=0x0;S<J;S++){const j=-Math['PI']/0x2+S*z+P/0x2;D[b(0x130)](W*Math['cos'](j),W*Math['sin'](j)),D[b(0x118)](0x0,0x0,W,j,j+z-P);}return D;}function boxPath(o,l){const T=a,D=new Path2D(),W=px(o[T(0xf9)]*l),J=px(o[T(0x12d)]*l),z=snap(W);if(o[T(0x154)])return D['rect'](z,z,W,W),D;if(o[T(0xf0)]){const P=Math['max'](J+0x1,Math[T(0x10a)](W*0.3)),n=z+W;for(const [S,j,g,m]of[[z,z,0x1,0x1],[n,z,-0x1,0x1],[z,n,0x1,-0x1],[n,n,-0x1,-0x1]]){D[T(0x129)](g>0x0?S:S-P,m>0x0?j:j-J,P,J),D[T(0x129)](g>0x0?S:S-J,m>0x0?j:j-P,J,P);}return D;}return D['rect'](z,z,W,W),D[T(0x129)](z+J,z+J,W-J*0x2,W-J*0x2),D;}function triPath(o,l){const O=a,D=new Path2D(),W=Math[O(0x117)](0x2,o[O(0xf9)]*l),J=o[O(0x149)]?-0x1:0x1,z=[0x0,-W*J],P=[-W*Math[O(0x150)](Math['PI']/0x6),W/0x2*J],n=[W*Math[O(0x150)](Math['PI']/0x6),W/0x2*J];D[O(0x130)](...P),D[O(0x142)](...z),D[O(0x142)](...n);if(!o[O(0x111)])D[O(0xfa)]();return D;}let scratch=null;export function drawCrosshair(l,D,J,z,P=0x0){const p0=a,n=normalize(z),S=n[p0(0x11b)],j=0x2*Math['PI']*(S['speed']||0x1)*P;if(S['blink']&&Math['sin'](j)<0x0)return;const m=Math[p0(0x117)](0.05,n['scale']*(0x1+S['pulse']/0x64*Math[p0(0x126)](j))),x=S[p0(0xfc)]?S[p0(0xfc)]*(0.5-0.5*Math['cos'](j)):0x0,X=Math[p0(0x117)](0x0,Math[p0(0x11d)](0x1,n[p0(0x101)]*(0x1-S[p0(0x14f)]/0x64*(0.5-0.5*Math['cos'](j))))),F=S['rainbow']?S[p0(0x14d)]*P%0x168:0x0,U=(n[p0(0xf4)]+S[p0(0x139)]*P)*Math['PI']/0xb4,f=l['canvas'][p0(0x147)],M=l[p0(0x105)][p0(0xef)];if(!scratch)scratch=document['createElement'](p0(0x105));(scratch['width']!==f||scratch['height']!==M)&&(scratch[p0(0x147)]=f,scratch[p0(0xef)]=M);const I=scratch[p0(0x114)]('2d');I[p0(0x12e)](0x1,0x0,0x0,0x1,0x0,0x0),I['clearRect'](0x0,0x0,f,M),I[p0(0xe7)](Math['round'](D)+0.5,Math['round'](J)+0.5);if(U)I[p0(0xec)](U);const u=r=>withHue(r||n[p0(0x121)],F),q=[];if(n[p0(0x122)]['on'])q[p0(0x148)]([boxPath(n[p0(0x122)],m),p0(0x133),u(n[p0(0x122)]['color']),0x0,n[p0(0x122)][p0(0x153)]?Math['PI']/0x4:0x0,p0(0xf6)]);if(n[p0(0x12b)]['on'])q[p0(0x148)]([triPath(n[p0(0x12b)],m),n[p0(0x12b)]['filled']&&!n[p0(0x12b)]['open']?p0(0x133):'stroke',u(n['tri']['color']),Math['max'](0.5,n[p0(0x12b)][p0(0x12d)]*m)]);if(n[p0(0x10c)]['on'])q[p0(0x148)]([ringPath(n['ring'],m),p0(0x11c),u(n['ring']['color']),Math['max'](0.5,n[p0(0x10c)]['thickness']*m)]);if(n[p0(0x110)]['on'])q[p0(0x148)]([armsPath(n[p0(0x110)],m,x),'fill',u(n[p0(0x110)][p0(0x121)]),0x0,n['arms']['diagonal']?Math['PI']/0x4:0x0]);if(n[p0(0xeb)]['on'])q[p0(0x148)]([dotPath(n[p0(0xeb)],m),'fill',u(n[p0(0xeb)][p0(0x121)])]);const y=r=>{const p1=p0;for(const K of q){I[p1(0xe4)]();if(K[0x4])I[p1(0xec)](K[0x4]);r(...K),I[p1(0xf1)]();}};I['lineJoin']=p0(0x145),I[p0(0x12f)]=p0(0xed);if(n[p0(0x115)]['on']&&n[p0(0x115)][p0(0x12d)]>0x0){const r=n[p0(0x115)]['thickness'];I[p0(0xe1)]=rgba(n[p0(0x115)]['color'],n[p0(0x115)]['opacity']),y((K,Z,Y,G)=>{const p2=p0;I[p2(0xf3)]=Z==='fill'?r*0x2:G+r*0x2,I[p2(0x11c)](K);});}const c=n[p0(0xea)]['on']&&n['glow'][p0(0xf9)]>0x0,Q=c?Math[p0(0x117)](0x1,Math['round'](n['glow'][p0(0x119)]||0x1)):0x1;for(let K=0x0;K<Q;K++){y((Z,Y,G,A,h,v)=>{const p3=p0;c&&(I[p3(0x13d)]=n[p3(0xea)][p3(0xf9)],I[p3(0xe6)]=n['glow'][p3(0x121)]?withHue(n['glow']['color'],F):G),Y==='fill'?(I[p3(0x10b)]=G,I[p3(0x133)](Z,v||p3(0xe8))):(I[p3(0xe1)]=G,I[p3(0xf3)]=A,I[p3(0x11c)](Z));});}l['save'](),l[p0(0x125)]=X,l[p0(0x13e)](scratch,0x0,0x0),l['restore']();}const CODE_PREFIX=a(0x14a);export function encodeStyle(o,l=''){const p4=a,D=normalize(o),W={};for(const [z,P]of Object['entries'](D)){if(P&&typeof P===p4(0x100)){const n=Object[p4(0xf8)](Object[p4(0xfe)](P)['filter'](([S,j])=>DEFAULTS[z]?.[S]!==j));if(Object['keys'](n)[p4(0x123)])W[z]=n;}else{if(DEFAULTS[z]!==P)W[z]=P;}}const J=JSON[p4(0x13a)]({'n':l||undefined,'s':W});return CODE_PREFIX+btoa(String['fromCharCode'](...new TextEncoder()[p4(0x135)](J)));}export function decodeStyle(l){const p5=a,D=String(l||'')[p5(0x134)]();if(!D['startsWith'](CODE_PREFIX))return null;try{const W=atob(D[p5(0x102)](CODE_PREFIX[p5(0x123)])),J=JSON['parse'](new TextDecoder()[p5(0x12c)](Uint8Array[p5(0x132)](W,z=>z['charCodeAt'](0x0))));return{'name':J['n']||'','style':normalize(J['s'])};}catch{return null;}}
+export const DEFAULTS = {
+  color: '#00ff6a',
+  opacity: 1,
+  scale: 1,
+  rotation: 0,
+  arms: {
+    on: true,
+    length: 6,
+    thickness: 2,
+    gap: 3,
+    top: true,
+    bottom: true,
+    left: true,
+    right: true,
+    diagonal: false,
+    color: '',
+  },
+  dot: {
+    on: false,
+    size: 2,
+    shape: 'square',
+    color: '',
+  },
+  ring: {
+    on: false,
+    radius: 10,
+    thickness: 1.5,
+    segments: 0,
+    segGap: 30,
+    color: '',
+  },
+  box: {
+    on: false,
+    size: 12,
+    thickness: 1,
+    filled: false,
+    diamond: false,
+    corners: false,
+    color: '',
+  },
+  tri: {
+    on: false,
+    size: 10,
+    thickness: 1.5,
+    filled: false,
+    down: false,
+    open: false,
+    color: '',
+  },
+  outline: {
+    on: true,
+    thickness: 1,
+    color: '#000000',
+    opacity: 0.85,
+  },
+  glow: {
+    on: false,
+    size: 8,
+    color: '',
+    strength: 1,
+  },
+  anim: {
+    spin: 0,
+    pulse: 0,
+    breathe: 0,
+    blink: false,
+    rainbow: 0,
+    spread: 0,
+    speed: 1,
+  },
+};
+const PARTS = ['arms', 'dot', 'ring', 'box', 'tri', 'outline', 'glow', 'anim'],
+  off = {
+    arms: {
+      on: false,
+    },
+  };
+export function normalize(o) {
+  const l = o && typeof o === 'object' ? o : {},
+    D = {
+      ...DEFAULTS,
+      ...l,
+    };
+  for (const W of PARTS)
+    D[W] = {
+      ...DEFAULTS[W],
+      ...(l[W] && typeof l[W] === 'object' ? l[W] : {}),
+    };
+  return D;
+}
+export const PRESETS = [
+  ['Классический', {}],
+  [
+    'Точка',
+    {
+      ...off,
+      color: '#ff3b3b',
+      dot: {
+        on: true,
+        size: 4,
+        shape: 'circle',
+      },
+    },
+  ],
+  [
+    'Крест',
+    {
+      color: '#ffffff',
+      arms: {
+        length: 8,
+        thickness: 1,
+        gap: 0,
+      },
+      outline: {
+        on: true,
+        thickness: 1,
+        opacity: 0.9,
+      },
+    },
+  ],
+  [
+    'Крест с точкой',
+    {
+      color: '#00e5ff',
+      arms: {
+        length: 5,
+        thickness: 1,
+        gap: 4,
+      },
+      dot: {
+        on: true,
+        size: 1,
+      },
+    },
+  ],
+  [
+    'Буква T',
+    {
+      color: '#ffe600',
+      arms: {
+        length: 7,
+        thickness: 2,
+        gap: 3,
+        top: false,
+      },
+    },
+  ],
+  [
+    'Крестик X',
+    {
+      color: '#ff4fd8',
+      arms: {
+        length: 6,
+        thickness: 2,
+        gap: 3,
+        diagonal: true,
+      },
+    },
+  ],
+  [
+    'Круг с точкой',
+    {
+      ...off,
+      color: '#00ff6a',
+      ring: {
+        on: true,
+        radius: 10,
+        thickness: 1.5,
+      },
+      dot: {
+        on: true,
+        size: 2,
+        shape: 'circle',
+      },
+    },
+  ],
+  [
+    'Кольцо из долей',
+    {
+      ...off,
+      color: '#ffffff',
+      ring: {
+        on: true,
+        radius: 12,
+        thickness: 2,
+        segments: 4,
+        segGap: 40,
+      },
+      dot: {
+        on: true,
+        size: 2,
+      },
+    },
+  ],
+  [
+    'Квадрат',
+    {
+      ...off,
+      color: '#00ff6a',
+      box: {
+        on: true,
+        size: 12,
+        thickness: 1,
+      },
+      dot: {
+        on: true,
+        size: 2,
+      },
+    },
+  ],
+  [
+    'Уголки',
+    {
+      ...off,
+      color: '#ffffff',
+      box: {
+        on: true,
+        size: 22,
+        thickness: 2,
+        corners: true,
+      },
+      dot: {
+        on: true,
+        size: 2,
+      },
+    },
+  ],
+  [
+    'Ромб',
+    {
+      ...off,
+      color: '#ffb020',
+      box: {
+        on: true,
+        size: 10,
+        thickness: 1,
+        diamond: true,
+      },
+    },
+  ],
+  [
+    'Треугольник',
+    {
+      ...off,
+      color: '#00ff6a',
+      tri: {
+        on: true,
+        size: 10,
+        thickness: 1.5,
+      },
+    },
+  ],
+  [
+    'Шеврон',
+    {
+      ...off,
+      color: '#ff3b3b',
+      tri: {
+        on: true,
+        size: 9,
+        thickness: 2,
+        open: true,
+      },
+      dot: {
+        on: true,
+        size: 2,
+        shape: 'circle',
+      },
+    },
+  ],
+  [
+    'Снайпер',
+    {
+      color: '#ffffff',
+      arms: {
+        length: 40,
+        thickness: 1,
+        gap: 10,
+      },
+      ring: {
+        on: true,
+        radius: 26,
+        thickness: 1,
+      },
+      dot: {
+        on: true,
+        size: 2,
+        shape: 'circle',
+        color: '#ff3b3b',
+      },
+      outline: {
+        on: true,
+        thickness: 1,
+        opacity: 0.6,
+      },
+    },
+  ],
+  [
+    'Динамичный',
+    {
+      color: '#7cff00',
+      arms: {
+        length: 6,
+        thickness: 2,
+        gap: 4,
+      },
+      anim: {
+        spread: 4,
+        speed: 1.2,
+      },
+    },
+  ],
+  [
+    'Пульс',
+    {
+      ...off,
+      color: '#ff2d55',
+      dot: {
+        on: true,
+        size: 3,
+        shape: 'circle',
+      },
+      ring: {
+        on: true,
+        radius: 9,
+        thickness: 1.5,
+      },
+      glow: {
+        on: true,
+        size: 10,
+      },
+      anim: {
+        pulse: 18,
+        speed: 1.4,
+      },
+    },
+  ],
+  [
+    'Радужный спиннер',
+    {
+      ...off,
+      color: '#ff0000',
+      ring: {
+        on: true,
+        radius: 11,
+        thickness: 2.5,
+        segments: 3,
+        segGap: 50,
+      },
+      dot: {
+        on: true,
+        size: 2,
+        shape: 'circle',
+      },
+      anim: {
+        spin: 200,
+        rainbow: 120,
+      },
+    },
+  ],
+  [
+    'Неон',
+    {
+      color: '#00f0ff',
+      arms: {
+        length: 7,
+        thickness: 2,
+        gap: 4,
+      },
+      dot: {
+        on: true,
+        size: 2,
+      },
+      outline: {
+        on: false,
+      },
+      glow: {
+        on: true,
+        size: 12,
+        strength: 2,
+      },
+    },
+  ],
+];
+export const presetStyle = (o) => {
+  const [, l] = PRESETS[o] || PRESETS[0],
+    D = normalize({}),
+    W = {
+      ...D,
+      ...l,
+    };
+  for (const J of PARTS)
+    W[J] = {
+      ...D[J],
+      ...(l[J] || {}),
+    };
+  return W;
+};
+export function isAnimated(o) {
+  const anim = normalize(o).anim;
+  return !!(anim.spin || anim.pulse || anim.breathe || anim.blink || anim.rainbow || anim.spread);
+}
+export function extent(o) {
+  const l = normalize(o),
+    D = l.scale * (1 + Math.abs(l.anim.pulse) / 100);
+  let W = 0;
+  if (l.arms.on)
+    W = Math.max(
+      W,
+      (Math.max(0, l.arms.gap + l.anim.spread) + l.arms.length + l.arms.thickness) * D * Math.SQRT2
+    );
+  if (l.dot.on) W = Math.max(W, l.dot.size * D * Math.SQRT2);
+  if (l.ring.on) W = Math.max(W, (l.ring.radius + l.ring.thickness) * D);
+  if (l.box.on) W = Math.max(W, (l.box.size / 2 + l.box.thickness) * D * Math.SQRT2);
+  if (l.tri.on) W = Math.max(W, (l.tri.size + l.tri.thickness * 2) * D);
+  const J = (l.outline.on ? l.outline.thickness : 0) + (l.glow.on ? l.glow.size * 2 : 0) + 3;
+  return Math.ceil(W + J);
+}
+function hexToRgb(o) {
+  let l = String(o || '').replace('#', '');
+  if (l.length === 3)
+    l = l
+      .split('')
+      .map((W) => W + W)
+      .join('');
+  const D = parseInt(l.slice(0, 6), 16);
+  return Number.isNaN(D) ? [255, 255, 255] : [(D >> 16) & 255, (D >> 8) & 255, D & 255];
+}
+function rgbToHsl([o, D, W]) {
+  o /= 255;
+  D /= 255;
+  W /= 255;
+  const J = Math.max(o, D, W),
+    z = Math.min(o, D, W),
+    P = (J + z) / 2;
+  if (J === z) return [0, 0, P];
+  const n = J - z,
+    S = P > 0.5 ? n / (2 - J - z) : n / (J + z),
+    j = J === o ? (D - W) / n + (D < W ? 6 : 0) : J === D ? (W - o) / n + 2 : (o - D) / n + 4;
+  return [j * 60, S, P];
+}
+const withHue = (o, D) => {
+    if (!D) return o;
+    let [W, J, z] = rgbToHsl(hexToRgb(o));
+    J < 0.15 && ((J = 1), (z = 0.55));
+    return 'hsl(' + ((W + D) % 360) + ' ' + Math.round(J * 100) + '% ' + Math.round(z * 100) + '%)';
+  },
+  rgba = (o, l) => {
+    const [D, W, J] = hexToRgb(o);
+    return 'rgba(' + D + ',' + W + ',' + J + ',' + l + ')';
+  },
+  snap = (o) => Math.round(-o / 2 + 0.5) - 0.5,
+  px = (o) => Math.max(1, Math.round(o));
+function armsPath(o, l, D) {
+  const W = px(o.thickness * l),
+    J = Math.round(o.length * l),
+    z = Math.round(o.gap * l + D),
+    P = snap(W),
+    n = P + W,
+    S = new Path2D();
+  if (J <= 0) return S;
+  if (o.right) S.rect(n + z, P, J, W);
+  if (o.left) S.rect(P - z - J, P, J, W);
+  if (o.top) S.rect(P, P - z - J, W, J);
+  if (o.bottom) S.rect(P, n + z, W, J);
+  return S;
+}
+function dotPath(o, l) {
+  const D = new Path2D(),
+    W = o.shape === 'square' ? px(o.size * l) : Math.max(1, o.size * l);
+  if (o.shape === 'circle') D.arc(0, 0, W / 2, 0, Math.PI * 2);
+  else {
+    if (o.shape === 'diamond') {
+      const J = W / Math.SQRT2;
+      D.moveTo(0, -J);
+      D.lineTo(J, 0);
+      D.lineTo(0, J);
+      D.lineTo(-J, 0);
+      D.closePath();
+    } else {
+      const z = snap(W);
+      D.rect(z, z, W, W);
+    }
+  }
+  return D;
+}
+function ringPath(o, l) {
+  const D = new Path2D(),
+    W = Math.max(1, o.radius * l),
+    J = Math.max(0, Math.round(o.segments));
+  if (!J) return (D.arc(0, 0, W, 0, Math.PI * 2), D);
+  const z = (Math.PI * 2) / J,
+    P = Math.min(z * 0.9, (o.segGap * Math.PI) / 180);
+  for (let S = 0; S < J; S++) {
+    const j = -Math.PI / 2 + S * z + P / 2;
+    D.moveTo(W * Math.cos(j), W * Math.sin(j));
+    D.arc(0, 0, W, j, j + z - P);
+  }
+  return D;
+}
+function boxPath(o, l) {
+  const D = new Path2D(),
+    W = px(o.size * l),
+    J = px(o.thickness * l),
+    z = snap(W);
+  if (o.filled) return (D.rect(z, z, W, W), D);
+  if (o.corners) {
+    const P = Math.max(J + 1, Math.round(W * 0.3)),
+      n = z + W;
+    for (const [S, j, g, m] of [
+      [z, z, 1, 1],
+      [n, z, -1, 1],
+      [z, n, 1, -1],
+      [n, n, -1, -1],
+    ]) {
+      D.rect(g > 0 ? S : S - P, m > 0 ? j : j - J, P, J);
+      D.rect(g > 0 ? S : S - J, m > 0 ? j : j - P, J, P);
+    }
+    return D;
+  }
+  D.rect(z, z, W, W);
+  D.rect(z + J, z + J, W - J * 2, W - J * 2);
+  return D;
+}
+function triPath(o, l) {
+  const D = new Path2D(),
+    W = Math.max(2, o.size * l),
+    J = o.down ? -1 : 1,
+    z = [0, -W * J],
+    P = [-W * Math.cos(Math.PI / 6), (W / 2) * J],
+    n = [W * Math.cos(Math.PI / 6), (W / 2) * J];
+  D.moveTo(...P);
+  D.lineTo(...z);
+  D.lineTo(...n);
+  if (!o.open) D.closePath();
+  return D;
+}
+let scratch = null;
+export function drawCrosshair(l, D, J, z, P = 0) {
+  const n = normalize(z),
+    anim = n.anim,
+    j = 2 * Math.PI * (anim.speed || 1) * P;
+  if (anim.blink && Math.sin(j) < 0) return;
+  const m = Math.max(0.05, n.scale * (1 + (anim.pulse / 100) * Math.sin(j))),
+    x = anim.spread ? anim.spread * (0.5 - 0.5 * Math.cos(j)) : 0,
+    X = Math.max(0, Math.min(1, n.opacity * (1 - (anim.breathe / 100) * (0.5 - 0.5 * Math.cos(j))))),
+    F = anim.rainbow ? (anim.rainbow * P) % 360 : 0,
+    U = ((n.rotation + anim.spin * P) * Math.PI) / 180,
+    width = l.canvas.width,
+    height = l.canvas.height;
+  if (!scratch) scratch = document.createElement('canvas');
+  (scratch.width !== width || scratch.height !== height) &&
+    ((scratch.width = width), (scratch.height = height));
+  const I = scratch.getContext('2d');
+  I.setTransform(1, 0, 0, 1, 0, 0);
+  I.clearRect(0, 0, width, height);
+  I.translate(Math.round(D) + 0.5, Math.round(J) + 0.5);
+  if (U) I.rotate(U);
+  const u = (r) => withHue(r || n.color, F),
+    q = [];
+  if (n.box.on)
+    q.push([boxPath(n.box, m), 'fill', u(n.box.color), 0, n.box.diamond ? Math.PI / 4 : 0, 'evenodd']);
+  if (n.tri.on)
+    q.push([
+      triPath(n.tri, m),
+      n.tri.filled && !n.tri.open ? 'fill' : 'stroke',
+      u(n.tri.color),
+      Math.max(0.5, n.tri.thickness * m),
+    ]);
+  if (n.ring.on)
+    q.push([ringPath(n.ring, m), 'stroke', u(n.ring.color), Math.max(0.5, n.ring.thickness * m)]);
+  if (n.arms.on)
+    q.push([armsPath(n.arms, m, x), 'fill', u(n.arms.color), 0, n.arms.diagonal ? Math.PI / 4 : 0]);
+  if (n.dot.on) q.push([dotPath(n.dot, m), 'fill', u(n.dot.color)]);
+  const y = (r) => {
+    for (const K of q) {
+      I.save();
+      if (K[4]) I.rotate(K[4]);
+      r(...K);
+      I.restore();
+    }
+  };
+  I.lineJoin = 'miter';
+  I.lineCap = 'butt';
+  if (n.outline.on && n.outline.thickness > 0) {
+    const thickness = n.outline.thickness;
+    I.strokeStyle = rgba(n.outline.color, n.outline.opacity);
+    y((K, Z, Y, G) => {
+      I.lineWidth = Z === 'fill' ? thickness * 2 : G + thickness * 2;
+      I.stroke(K);
+    });
+  }
+  const c = n.glow.on && n.glow.size > 0,
+    Q = c ? Math.max(1, Math.round(n.glow.strength || 1)) : 1;
+  for (let K = 0; K < Q; K++) {
+    y((Z, Y, G, A, h, v) => {
+      c && ((I.shadowBlur = n.glow.size), (I.shadowColor = n.glow.color ? withHue(n.glow.color, F) : G));
+      Y === 'fill'
+        ? ((I.fillStyle = G), I.fill(Z, v || 'nonzero'))
+        : ((I.strokeStyle = G), (I.lineWidth = A), I.stroke(Z));
+    });
+  }
+  l.save();
+  l.globalAlpha = X;
+  l.drawImage(scratch, 0, 0);
+  l.restore();
+}
+const CODE_PREFIX = 'OMNIXH1:';
+export function encodeStyle(o, l = '') {
+  const D = normalize(o),
+    W = {};
+  for (const [z, P] of Object.entries(D)) {
+    if (P && typeof P === 'object') {
+      const n = Object.fromEntries(Object.entries(P).filter(([S, j]) => DEFAULTS[z]?.[S] !== j));
+      if (Object.keys(n).length) W[z] = n;
+    } else {
+      if (DEFAULTS[z] !== P) W[z] = P;
+    }
+  }
+  const json = JSON.stringify({
+    n: l || undefined,
+    s: W,
+  });
+  return CODE_PREFIX + btoa(String.fromCharCode(...new TextEncoder().encode(json)));
+}
+export function decodeStyle(l) {
+  const D = String(l || '').trim();
+  if (!D.startsWith(CODE_PREFIX)) return null;
+  try {
+    const W = atob(D.slice(CODE_PREFIX.length)),
+      parsed = JSON.parse(new TextDecoder().decode(Uint8Array.from(W, (z) => z.charCodeAt(0))));
+    return {
+      name: parsed.n || '',
+      style: normalize(parsed.s),
+    };
+  } catch {
+    return null;
+  }
+}

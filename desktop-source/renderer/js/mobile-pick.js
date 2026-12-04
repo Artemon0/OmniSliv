@@ -1,1 +1,256 @@
-(function(o,l){const Z=E,D=o();while(!![]){try{const W=parseInt(Z(0x1f6))/0x1*(-parseInt(Z(0x231))/0x2)+parseInt(Z(0x1fc))/0x3*(parseInt(Z(0x22f))/0x4)+-parseInt(Z(0x218))/0x5*(parseInt(Z(0x1f8))/0x6)+parseInt(Z(0x240))/0x7*(parseInt(Z(0x23a))/0x8)+parseInt(Z(0x21c))/0x9+parseInt(Z(0x1fb))/0xa+parseInt(Z(0x20b))/0xb*(-parseInt(Z(0x201))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x5c2ea));function E(o,l){const D=p();return E=function(W,J){W=W-0x1f4;let z=D[W];if(E['bjvBad']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['mqCGsl']=P,o=arguments,E['bjvBad']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['mqCGsl'](z),o[S]=z):z=j,z;},E(o,l);}function p(){const d=['C21HBgW','mtGZmNbeyw1bwa','zwXSAxbZAxm','ndiXmduYnev4zeH5rq','BMfTzq','l2zZl2rYAxzLCW','ndu5nZG5mfjuwNDQBW','m2DhDfrHBq','0jlrI9cX0ydqSngc0yWGka','zMLSzs1HCMnOAxzL','y2f0y2G','Dg90ywW','mtjsCgPQrha','l2zZl2XPC3q/','Bs1WAwnR','0jtqUngb0lO','C3bHBG','Bs1WAwnRlwzVB3q','0j/qSnc/0lRqUa','zMLSDgvY','BgfIzwW','Bs1ZAgvLDa','mti0mty1mdnfrvLNugC','CMvHzhK','DgL0Bgu','zgLZywjSzwq','yNrUigLJB24GC20Gz2HVC3q','AgfYzc1KCML2zq','Cg9W','ywrKrxzLBNrmAxn0zw5LCG','Bs1WAwnRlwXPC3q','Bs1WAwnRlwLJ','B3bLBKrPCMvJDg9YEq','yNv0Dg9U','ChjVCgvYDgLLCW','nwTHq2HorG','0jlqU9c+0lBqTDc90l3rI9gfinc/0ldqV9c+0lOG0l3qTDgciokaLcdqVnc+0lBqVDc+incY0yVqSDga0ldrGTgmingn0ylrGW','ywXS','C21HBgWGBxv0zwqGz3jVDW','mZy4mZuXmvrfq1vWsW','0j/qSnc/0lRqScdqVDcWinc60l7qVnc/0yZrJTgc0lxrGnc1','BwvZC2fNzq','y2XHC3nmAxn0','C2vS','AgfZ','BgvUz3rO','0ytqSnc50lS','Dgv4DenVBNrLBNq','zgL2','yNrUihbYAw1HCNK','0jRqVTc80l/rJngo0ylqTDga','Bs1Zzwm','BxvSDgLtzwXLy3rPB25Z','0jlrI9cX0ydqSngc0yWG0y3rGTgdinc/0ldqV9c60ym','0jtqUngb0lRqUa','zMXHDe1HCa','C2L6zq','BwfW','mJK2odG0ngXQzvLjwa','zgvSzxrL','mtCWr0fxqMjR','y2HLy2S','zgvMyxvSDfbHDgG','AxrLBxm','zMLSzs1PBwfNzq','zxH0','0j7rGTc60ydqVTc50ylqTsdqV9cW0l/qUTgd','AwnVBG','l2zZl3bSywnLCW','nJaYmdm2oeTMrfrKrq','zM9SzgvY','Bs1WAwnRlxjVDYa','Cgf0Aa','0j/qVTc00yxqVTc00y/rIDc40yuG0ytqSnc50lVqVTcYinc90lxrGG','zxH0zw5ZAw9UCW','n2nZCgrQuG','AxneAxi','z2v0','Aw5JBhvKzxm','CgfYzw50','zw1WDhK','Bg9JywXLq29TCgfYzq','zw1WDhKGC21HBgWGBxv0zwq','zMLSzq','CMvWBgfJzq','zMLSDgvYCW','ywrK','Bs1WAwnRlxq','zMLSzs1HDwrPBW','DgvZDa'];p=function(){return d;};return p();}import{api,qs}from'./api.js';import{h,clear,icon,modal,bytes,pathJoin}from'./ui.js';const join=(o,l)=>pathJoin(o,l);export function pickOnPc(o={}){const Y=E,l=o[Y(0x217)]||[],D=l['includes']('openDirectory'),W=l['includes'](Y(0x229)),J=(o[Y(0x24a)]||[])[Y(0x22c)](z=>z[Y(0x23f)]||[])[Y(0x22e)](z=>z['toLowerCase']())[Y(0x208)](z=>z!=='*');return new Promise(z=>{const G=Y;let P=null,n=[];const S=new Set(),j=h(G(0x225),{'class':'m-pick-path'}),g=h(G(0x225),{'class':G(0x213)}),x=h('button',{'class':G(0x226),'type':G(0x216)}),X=h(G(0x205),{'class':G(0x21b)}),F=(u,q,y,H,c='')=>h('button',{'class':G(0x23c)+c,'type':'button','onClick':H},h('span',{'class':G(0x214)},icon(u,0x14)),h('span',{'class':G(0x24c)},h('b',q),y?h(G(0x1f5),y):null),c[G(0x243)]('sel')?icon(G(0x232),0x12):null);async function U(u){const t=G;P=u,clear(g,h('div',{'class':t(0x245)},h(t(0x205),{'class':'spinner'})));if(!u){clear(j,icon('monitor',0x10),h('b',t(0x227)));const [{places:q},y]=await Promise[t(0x21a)]([api[t(0x242)](t(0x239))[t(0x1ff)](()=>({'places':[]})),api['get'](t(0x1fa))[t(0x1ff)](()=>[])]);clear(g,h(t(0x225),{'class':t(0x228)},t(0x207)),(q||[])['map'](H=>F(H[t(0x238)]||'folder',H['name'],null,()=>U(H[t(0x23d)]))),h(t(0x225),{'class':t(0x228)},t(0x22b)),(y||[])[t(0x208)](H=>H[t(0x20c)])['map'](H=>F(t(0x210),(H[t(0x209)]||t(0x204))+'\x20('+H[t(0x1f9)][t(0x249)](/\\$/,'')+')','свободно\x20'+bytes(H['free'])+'\x20из\x20'+bytes(H[t(0x200)]),()=>U(H[t(0x1f9)])))),M();return;}clear(j,h(t(0x216),{'class':t(0x20f),'type':t(0x216),'onClick':()=>U(i(u))},icon('arrow-up',0x12)),h(t(0x205),{'class':t(0x1f7)},u));try{const H=await api['get'](t(0x202)+qs({'path':u}));f=H[t(0x244)];const c=H[t(0x234)][t(0x208)](Q=>Q[t(0x241)]||!D&&(!J['length']||J[t(0x243)](String(Q[t(0x236)]||'')[t(0x249)]('.',''))));c['sort']((Q,K)=>K[t(0x241)]-Q[t(0x241)]||Q['name'][t(0x246)](K[t(0x1f9)],'ru',{'numeric':!![]})),clear(g,c[t(0x222)]?c[t(0x22e)](Q=>Q[t(0x241)]?F(t(0x23b),Q['name'],null,()=>U(Q[t(0x23d)])):F(fileIcon(Q[t(0x236)]),Q[t(0x1f9)],bytes(Q[t(0x22d)]),()=>s(Q['path']),S[t(0x221)](Q[t(0x23d)])?t(0x220):'')):h(t(0x225),{'class':t(0x247)},D?t(0x219):t(0x23e)));}catch(Q){clear(g,h('div',{'class':t(0x247)},Q[t(0x21e)]));}M();}let f=null;const i=u=>/^[a-z]:\\?$/i[G(0x1f4)](u)?null:f;function s(u){const A=G;if(S[A(0x221)](u))S[A(0x230)](u);else{if(!W)S['clear']();S[A(0x24b)](u);}if(!W&&S[A(0x22d)]){n=[...S],I['close']();return;}U(P);}function M(){const v=G;D?(x['disabled']=!P,x[v(0x224)]=P?v(0x22a):v(0x237),X[v(0x224)]=''):(x[v(0x20e)]=!S[v(0x22d)],x[v(0x224)]=S['size']?v(0x1fd)+S[v(0x22d)]+')':'Выберите\x20файлы',X['textContent']='');}x[G(0x212)]('click',()=>{if(D&&P)n=[P];else{if(!D&&S['size'])n=[...S];else return;}I['close']();});const I=modal({'title':o[G(0x20d)]||(D?G(0x21d):'Файлы\x20на\x20компьютере'),'icon':D?'folder-open':'file','key':G(0x203),'body':h(G(0x225),{'class':G(0x203)},j,g,h('div',{'class':G(0x206)},X,D||W?x:null)),'onClose':()=>z(n)});I['el'][G(0x21f)]['add'](G(0x20a)),U(null);});}function fileIcon(o){const V=E,l=String(o||'')[V(0x249)]('.','');if(/^(mp3|m4a|m4b|flac|ogg|opus|wav|aac|wma)$/[V(0x1f4)](l))return V(0x24d);if(/^(mp4|mkv|webm|avi|mov|m4v)$/[V(0x1f4)](l))return'file-video';if(/^(png|jpe?g|gif|webp|bmp|heic)$/[V(0x1f4)](l))return V(0x235);if(/^(zip|rar|7z|tar|gz)$/[V(0x1f4)](l))return V(0x1fe);return V(0x248);}export async function saveOnPc(o={}){const a=E,l=await pickOnPc({'title':o[a(0x20d)]||'Куда\x20сохранить\x20на\x20компьютере','properties':[a(0x215)]});if(!l[0x0])return null;const D=String(o[a(0x233)]||a(0x223))['split'](/[\\/]/)[a(0x211)]();return join(l[0x0],D);}
+import { api, qs } from './api.js';
+import { h, clear, icon, modal, bytes, pathJoin } from './ui.js';
+const join = (o, l) => pathJoin(o, l);
+export function pickOnPc(o = {}) {
+  const l = o.properties || [],
+    D = l.includes('openDirectory'),
+    W = l.includes('multiSelections'),
+    J = (o.filters || [])
+      .flatMap((z) => z.extensions || [])
+      .map((z) => z.toLowerCase())
+      .filter((z) => z !== '*');
+  return new Promise((z) => {
+    let P = null,
+      n = [];
+    const S = new Set(),
+      mPickPathElement = h('div', {
+        class: 'm-pick-path',
+      }),
+      mPickListElement = h('div', {
+        class: 'm-pick-list',
+      }),
+      x = h('button', {
+        class: 'btn primary',
+        type: 'button',
+      }),
+      X = h('span', {
+        class: 'small muted grow',
+      }),
+      F = (u, q, y, H, c = '') =>
+        h(
+          'button',
+          {
+            class: 'm-pick-row ' + c,
+            type: 'button',
+            onClick: H,
+          },
+          h(
+            'span',
+            {
+              class: 'm-pick-ic',
+            },
+            icon(u, 20)
+          ),
+          h(
+            'span',
+            {
+              class: 'm-pick-t',
+            },
+            h('b', q),
+            y ? h('small', y) : null
+          ),
+          c.includes('sel') ? icon('check', 18) : null
+        );
+    async function U(u) {
+      P = u;
+      clear(
+        mPickListElement,
+        h(
+          'div',
+          {
+            class: 'empty',
+          },
+          h('span', {
+            class: 'spinner',
+          })
+        )
+      );
+      if (!u) {
+        clear(mPickPathElement, icon('monitor', 16), h('b', 'Компьютер'));
+        const [{ places: places }, y] = await Promise.all([
+          api.get('/fs/places').catch(() => ({
+            places: [],
+          })),
+          api.get('/fs/drives').catch(() => []),
+        ]);
+        clear(
+          mPickListElement,
+          h(
+            'div',
+            {
+              class: 'm-sec',
+            },
+            'Папки'
+          ),
+          (places || []).map((H) => F(H.icon || 'folder', H.name, null, () => U(H.path))),
+          h(
+            'div',
+            {
+              class: 'm-sec',
+            },
+            'Диски'
+          ),
+          (y || [])
+            .filter((H) => H.ready)
+            .map((H) =>
+              F(
+                'hard-drive',
+                (H.label || 'Диск') + ' (' + H.name.replace(/\\$/, '') + ')',
+                'свободно ' + bytes(H.free) + ' из ' + bytes(H.total),
+                () => U(H.name)
+              )
+            )
+        );
+        M();
+        return;
+      }
+      clear(
+        mPickPathElement,
+        h(
+          'button',
+          {
+            class: 'btn icon sm ghost',
+            type: 'button',
+            onClick: () => U(i(u)),
+          },
+          icon('arrow-up', 18)
+        ),
+        h(
+          'span',
+          {
+            class: 'ellipsis',
+          },
+          u
+        )
+      );
+      try {
+        const H = await api.get(
+          '/fs/list?' +
+            qs({
+              path: u,
+            })
+        );
+        f = H.parent;
+        const c = H.items.filter(
+          (Q) => Q.isDir || (!D && (!J.length || J.includes(String(Q.ext || '').replace('.', ''))))
+        );
+        c.sort(
+          (left, right) =>
+            right.isDir - left.isDir ||
+            left.name.localeCompare(right.name, 'ru', {
+              numeric: true,
+            })
+        );
+        clear(
+          mPickListElement,
+          c.length
+            ? c.map((Q) =>
+                Q.isDir
+                  ? F('folder', Q.name, null, () => U(Q.path))
+                  : F(
+                      fileIcon(Q.ext),
+                      Q.name,
+                      bytes(Q.size),
+                      () => s(Q.path),
+                      S.has(Q.path) ? 'sel' : ''
+                    )
+              )
+            : h(
+                'div',
+                {
+                  class: 'empty small muted',
+                },
+                D ? 'Вложенных папок нет — можно выбрать эту' : 'Подходящих файлов нет'
+              )
+        );
+      } catch (error) {
+        clear(
+          mPickListElement,
+          h(
+            'div',
+            {
+              class: 'empty small muted',
+            },
+            error.message
+          )
+        );
+      }
+      M();
+    }
+    let f = null;
+    const i = (u) => (/^[a-z]:\\?$/i.test(u) ? null : f);
+    function s(u) {
+      if (S.has(u)) S.delete(u);
+      else {
+        if (!W) S.clear();
+        S.add(u);
+      }
+      if (!W && S.size) {
+        n = [...S];
+        I.close();
+        return;
+      }
+      U(P);
+    }
+    function M() {
+      D
+        ? ((x.disabled = !P),
+          (x.textContent = P ? 'Выбрать эту папку' : 'Откройте папку'),
+          (X.textContent = ''))
+        : ((x.disabled = !S.size),
+          (x.textContent = S.size ? 'Выбрать (' + S.size + ')' : 'Выберите файлы'),
+          (X.textContent = ''));
+    }
+    x.addEventListener('click', () => {
+      if (D && P) n = [P];
+      else {
+        if (!D && S.size) n = [...S];
+        else return;
+      }
+      I.close();
+    });
+    const I = modal({
+      title: o.title || (D ? 'Папка на компьютере' : 'Файлы на компьютере'),
+      icon: D ? 'folder-open' : 'file',
+      key: 'm-pick',
+      body: h(
+        'div',
+        {
+          class: 'm-pick',
+        },
+        mPickPathElement,
+        mPickListElement,
+        h(
+          'div',
+          {
+            class: 'm-pick-foot',
+          },
+          X,
+          D || W ? x : null
+        )
+      ),
+      onClose: () => z(n),
+    });
+    I.el.classList.add('m-sheet');
+    U(null);
+  });
+}
+function fileIcon(o) {
+  const l = String(o || '').replace('.', '');
+  if (/^(mp3|m4a|m4b|flac|ogg|opus|wav|aac|wma)$/.test(l)) return 'file-audio';
+  if (/^(mp4|mkv|webm|avi|mov|m4v)$/.test(l)) return 'file-video';
+  if (/^(png|jpe?g|gif|webp|bmp|heic)$/.test(l)) return 'file-image';
+  if (/^(zip|rar|7z|tar|gz)$/.test(l)) return 'file-archive';
+  return 'file';
+}
+export async function saveOnPc(o = {}) {
+  const l = await pickOnPc({
+    title: o.title || 'Куда сохранить на компьютере',
+    properties: ['openDirectory'],
+  });
+  if (!l[0]) return null;
+  const D = String(o.defaultPath || 'файл')
+    .split(/[\\/]/)
+    .pop();
+  return join(l[0], D);
+}

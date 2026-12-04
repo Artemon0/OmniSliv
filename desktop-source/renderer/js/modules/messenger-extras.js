@@ -1,1 +1,370 @@
-const U=E;(function(o,l){const F=E,D=o();while(!![]){try{const W=-parseInt(F(0xef))/0x1*(-parseInt(F(0xc5))/0x2)+parseInt(F(0xa3))/0x3*(parseInt(F(0xc7))/0x4)+parseInt(F(0xfa))/0x5*(parseInt(F(0xa9))/0x6)+-parseInt(F(0xc9))/0x7*(-parseInt(F(0xa6))/0x8)+parseInt(F(0x9b))/0x9+parseInt(F(0xa4))/0xa*(-parseInt(F(0xce))/0xb)+-parseInt(F(0xd6))/0xc;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x56d1b));import{api}from'../api.js';import{h,clear,icon,btn,toast,pickFiles}from'../ui.js';export const QUICK=['👍','❤️','😂','😮','😢','🔥','🎉','👎'];const EMOJI={'Смайлы':'😀😃😄😁😆😅🤣😂🙂🙃😉😊😇🥰😍🤩😘😗😚😙😋😛😜🤪😝🤑🤗🤭🤫🤔🤐🤨😐😑😶😏😒🙄😬😌😔😪🤤😴😷🤒🤕🤢🤮🥵🥶🥴😵🤯🤠🥳😎🤓🧐😕😟🙁😮😯😲😳🥺😦😧😨😰😥😢😭😱😖😣😞😓😩😫🥱😤😡😠🤬😈👿💀💩🤡👻👽🤖😺😸😹😻😼😽🙀😿😾','Жесты\x20и\x20люди':U(0x90),'Сердечки':'❤️🧡💛💚💙💜🖤🤍🤎💔❣️💕💞💓💗💖💘💝💟','Животные\x20и\x20природа':'🐶🐱🐭🐹🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🙈🙉🙊🐔🐧🐦🐤🦆🦅🦉🦇🐺🐗🐴🦄🐝🐛🦋🐌🐞🐢🐍🦖🐙🦑🦀🐬🐳🦈🌵🌲🌴🌱🍀🍁🌸🌹🌻🌞🌝🌚⭐🌈☀️⛅🌧️❄️☃️🌊','Еда':U(0xc3),'Занятия':U(0xad),'Символы':'✅☑️❌⭕❗❓‼️⁉️💯🔥✨⚡💥💫⭐🌟🎉🎊🎁🎈💡📌📎🔒🔓🔑⏰⏳💬💭🗯️👁️‍🗨️🆗🆕🆒🆙🔝➕➖✖️➗♾️💲'},segmenter=new Intl[(U(0xf1))]('ru',{'granularity':U(0xf6)});export const graphemes=o=>[...segmenter[U(0xa5)](o)][U(0xf2)](l=>l[U(0xa5)]);export const onlyEmoji=o=>{const f=U,l=(o||'')['trim']();if(!l||l[f(0x92)]>0x28)return![];const D=graphemes(l);return D[f(0x92)]<=0x3&&D[f(0xfd)](W=>/\p{Extended_Pictographic}|\p{Regional_Indicator}/u[f(0xd5)](W));};function p(){const v=['C2L6zq','Dg9W','mtm4mJK4nwLtvhDlyG','Aw1Hz2uVz2LM','DhLWzq','A2v5','Aw0TC3q','Aw5JBhvKzxm','zw1VAMK','0khrGTc40lRqTDga0yS6inc60ldrGngc0lJqVDc60lGG0lGGr0LgicJqTnc+idiG0jZqKsK','mJC4mJjewenOsNi','mJy5mZaWmgHer0DiwG','C2vNBwvUDa','ogXuzfjpzW','CgX1CW','yM90Dg9T','nNHpDMDIAa','CMvTB3zLrxzLBNrmAxn0zw5LCG','DgfYz2v0','BM93','4PQ98j+pGpcFJ4JIMR7WN46+8j+pKpcFJ4NWN46X8j+pK/cFJ7JWN6wk8j+oRVcFLBNVUi/WN46Y8j+NQEkzN++4J/cFJQ/WN46Z8j+pHVcFPyFWN6wi8j+LIFcFJRJWN4658j+LGFcFJQtWN46N8j+oRpcFJQJWN46T8j+AL/cFJ47VUi/INiJVUi/WN5Qa8j+BUpcFJ6dWN5k78j+wPE+4J+kmQo+4J/cFLRhVUi/WN5oX8j+tT/cFJQu','zgvS','Aw0Tzxa','Aw1N','BgvMDa','yM9KEq','0khqVTgf0ydqSnc90lxqVDc+incYingb0ylqUnc60lxrGngl','Aw1ZDgLJA2vYCW','Bgf6Eq','Aw0TzxaTy2f0ihjVDW','CgfYC2u','Aw0TzxaTDgfICW','Aw0Tzw1VAMKTCMvJzw50','z2v0qM91BMrPBMDdBgLLBNrszwn0','0k3qVnc+0ltqT9c4','ChjLDMvUDerLzMf1Bhq','yMXVyG','zgf0ytO','ohb4ideWChG','y29UDgfPBNm','Aw0TzxaTDgfI','rxnJyxbL','8j+nJ/cFJy7WN42q8j+nIVcFJyVWN42m8j+nIFcFJyFWN42t8j+nKVcFJzhWN6wT8j+nJFcFPAxWN6wD8j+nHFcFPzhWN6wv8j+mVFcFJz7WN6Ea8j+LMVcFJBpWN6wt8j+nLpcFJz/WN42v8j+mRFcFPARWN4YU8j+mR/cFJApWN42C8j+nNFcFJANWN42Q8j+oGVcFJBdWN6Eb8j+nQ/cFJAZWN42T8j+nV+kyLFcFJBxWN6wK8j+nUVcFJBVWN6wc8j+nTW','BwvZC2fNzq','mti1nZzOu1PRq3u','Dg9mB3DLCKnHC2u','mteYr2fTr2rh','B2zMC2v0sgvPz2H0','odK0ndzfsuT4vKS','zhjHDW','C3bSAxq','AM9PBG','Chv0','mJjeD2nou2O','yNv0Dg9U','zxnJ','BMfTzq','C2XPy2u','C3rHCNrZv2L0Aa','C3rPy2TLCNm','DgvZDa','mtm4mdK0ogriwvPuCa','Cg9W','z2v0sxrLBq','0khrGTc40lRqTDga0ySG0lGGr0Lg','Aw1Hz2uV','y2f0y2G','Aw0TCg9W','zMfJzs1ZBgLNAhrSEs1ZBwLSAw5N','zMXHDe1HCa','CMvHzefZrgf0yvvsta','A2v5zg93BG','0jlrGDc1ingn0lZqVTc00lFqUa','Aw1Hz2uVCg5N','Bw91C2vKB3DU','C3rVCMu','C3bHBG','ywrKrxzLBNrmAxn0zw5LCG','C21HBgWGBxv0zwq','0khrGTc40lRqTDgaincX0l7qU9gm0yJqTsaYincC0je','yxDHEq','C3vJy2vZCW','Aw0TzxaTyM9KEq','Aw0TzxaTy2f0','A2v5CW','BwLU','ntHdtu15zMu','Aw1Hz2uVD2vICa','u2vNBwvUDgvY','BwfW','0j3qTsdqTnc+0lhqSncY0lVqTDc90l4','ywrKzwq','C3rPy2TLCG','z3jHCgHLBwu','zgL2','0j3qTDc00ldqSTc90lJqTq','C3r5Bgu','mta5mJm1nxfhAw9ksW','BwLTzq','zMLSDgvY','zxzLCNK','Aw1Hz2uVANbLzW','C3zN','0j/qVTc60laG0l/rG9gb0ylqVI4G0jtqVTcX0ldqSTgm0ylqTsdqUTcW0ydrGTc40l3qUTc4inc4ieDjrIdrGsdqUTc+0lZqV9gm0y7rGTc10ydqScdIGjqG0lJqU9c4inc90ldqTTc80lJrGTc1inc/0ydqSncY0l7qUsdqUTc90l7qV9c60l7qUsdqVDcWinc60ldrGngc0lJqVDc60ymG0liG0yFqSngc0luG4OAsimkR0khqVTgf0ydqSnc90lJrGTgmincYingb0ylqUnc60lxrGnglWRSU','zgf0yq','Aw0TC3qTz3jPza','jde6','Aw0TCxvPy2S','8j+rI/cFPjRWN5Aq77Ip4PYl8j+wLVcFKyZWN6sm8j+KJ+kCJo+4J/cFPj7WN6sF8j+KMpcFPjNWN5gi8j+rIFcFKyBWN5Av8j+rH+kyNE+4J/cFKy3WN5go4PYk8j+rIVcFPjVWN6sC8j+rJ/cFMyZWN5gq8j+KSVcFPj3WN5Mp4PYn77Ip8j+sQVcFPR7WN5ga8j+NOpcFKBBWN6Es8j+rPVcFKAFWN6Er8j+rQpcFKANWN6Et8j+rTpcFKBxWN5Ml8j+zHFcFMyBWN6s38j+KPVcFKOpWN5w68j+rRW','B25SB2fK','BgvUz3rO','Aw0TCxi','zw50CMLLCW','CMvWBgfJzq','C29YDa','B2zMC2v0v2LKDgG','BgLZDa'];p=function(){return v;};return p();}let pop=null;export function closePop(){const i=U;if(!pop)return;pop['el']['remove'](),document['removeEventListener'](i(0xe3),pop[i(0xe9)],!![]),document[i(0xaa)]('keydown',pop[i(0xd0)],!![]),pop=null;}function popover(o,l,D){const s=U;closePop();const W=h(s(0xf7),{'class':s(0xdc)},l);document[s(0xb2)]['appendChild'](W);const J=o?o[s(0xba)]():{'left':D?.['x']??0x64,'top':D?.['y']??0x64,'bottom':D?.['y']??0x64},z=W[s(0x97)],P=W[s(0xc8)],n=Math[s(0xee)](innerWidth-z-0x8,Math['max'](0x8,J[s(0xb1)]-(o?0x0:z/0x2)));let S=J[s(0x9a)]-P-0x6;if(S<0x8)S=Math[s(0xee)](innerHeight-P-0x8,J[s(0xa8)]+0x6);W[s(0xf9)][s(0xb1)]=n+'px',W['style']['top']=S+'px';const j=m=>{const M=s;if(!W[M(0xc0)](m[M(0xab)]))closePop();},g=m=>{const I=s;m[I(0x9e)]===I(0xc2)&&(m['stopPropagation'](),closePop());};return setTimeout(()=>document[s(0xe6)]('mousedown',j,!![])),document[s(0xe6)](s(0xe0),g,!![]),pop={'el':W,'away':j,'esc':g},W;}const RECENT=U(0xb9),recent=()=>{const u=U;try{return JSON[u(0xb7)](localStorage[u(0xd8)](RECENT)||'[]');}catch{return[];}},remember=o=>{const q=U;try{localStorage['setItem'](RECENT,JSON['stringify']([o,...recent()[q(0xfc)](l=>l!==o)][q(0xd2)](0x0,0x18)));}catch{}};function E(o,l){const D=p();return E=function(W,J){W=W-0x8d;let z=D[W];if(E['UhfIPU']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['qozLGA']=P,o=arguments,E['UhfIPU']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['qozLGA'](z),o[S]=z):z=j,z;},E(o,l);}export function reactionBar(o,l,D){const y=U;popover(o,h('div',{'class':y(0x8f)},QUICK[y(0xf2)](W=>h(y(0xcf),{'class':y(0x93),'type':y(0xcf),'onClick':()=>{closePop(),remember(W),l(W);}},W)),h(y(0xcf),{'class':'im-qr\x20more','type':'button','title':y(0xe1),'onClick':()=>emojiPicker(o,W=>{closePop(),l(W);},{'at':D})},icon(y(0xa7),0x10))),D);}export function emojiPicker(o,l,{at:D,stickers:W,keepOpen:J}={}){const H=U;let z='emoji';const P=h(H(0xf7),{'class':H(0xb8)}),n=h(H(0xf7),{'class':H(0xeb)}),S=m=>{remember(m);if(!J)closePop();l(m);},j=m=>h('div',{'class':'im-ep-grid'},m[H(0xf2)](x=>h('button',{'class':'im-ep-e','type':H(0xcf),'onClick':()=>S(x)},x))),g=()=>{const c=H;clear(P,h('button',{'class':[c(0xc1),z===c(0xa1)&&'on'],'type':c(0xcf),'onClick':()=>{const Q=c;z=Q(0xa1),g();}},icon(c(0xdd),0xe),c(0xbb)),W?h('button',{'class':['im-ep-tab',z===c(0xd4)&&'on'],'type':c(0xcf),'onClick':()=>{const r=c;z=r(0xd4),g();}},icon(c(0xf5),0xe),c(0xd9)):null);if(z===c(0xd4))return W['draw'](n);const m=recent();clear(n,m[c(0x92)]?[h(c(0xf7),{'class':c(0xec)},c(0xf8)),j(m)]:null,Object[c(0x94)](EMOJI)[c(0xde)](([x,X])=>[h(c(0xf7),{'class':c(0xec)},x),j(graphemes(X))]));};popover(o,h(H(0xf7),{'class':H(0xaf)},P,n),D),g();}const COL=U(0xb4),MAX_STICKER=0x2*0x400*0x400,blobB64=o=>new Promise((l,D)=>{const K=U,W=new FileReader();W[K(0x91)]=()=>l(String(W['result'])['split'](',')[0x1]),W['onerror']=()=>D(W['error']),W[K(0xdf)](o);}),MIME={'gif':U(0x9c),'png':U(0xe2),'webp':U(0xf0),'jpg':U(0xfe),'jpeg':U(0xfe)},fileUrl=o=>'file:///'+String(o)[U(0x95)](/\\/g,'/')['split']('/')[U(0xf2)](encodeURIComponent)[U(0xcc)]('/')[U(0x95)](/^([A-Za-z])%3A/,U(0x8e));export async function saveSticker(o,l,D){const Z=U;if(!l[Z(0xd3)](Z(0xda))||l[Z(0xa0)](Z(0xff)))throw new Error('Стикером\x20может\x20быть\x20только\x20картинка\x20или\x20GIF');if(D[Z(0x99)]>MAX_STICKER)throw new Error(Z(0xe8));await api[Z(0xe4)][Z(0xcd)](COL,{'name':o['replace'](/^sticker-/,''),'mime':l,'data':await blobB64(D),'size':D['size'],'added':Date[Z(0xac)]()}),toast(Z(0xb3),o[Z(0x95)](/^sticker-/,''),Z(0xea));}export function stickerPanel({onSend:o}){const l={async 'draw'(D){const Y=E,W=(await api['store'][Y(0x98)](COL)[Y(0xdb)](()=>[]))[Y(0x96)]((J,z)=>(z['added']||0x0)-(J[Y(0xf4)]||0x0));clear(D,h(Y(0xf7),{'class':Y(0xb6)},h(Y(0xe5),{'class':'grow'},'Мои\x20стикеры\x20и\x20GIF'),btn('Добавить',{'icon':Y(0xa7),'cls':'sm','onClick':async()=>{const G=Y;await addFromFiles(),l[G(0xca)](D);}})),W[Y(0x92)]?h(Y(0xf7),{'class':Y(0x8d)},W['map'](J=>h(Y(0xcf),{'class':Y(0x9f),'type':Y(0xcf),'title':J[Y(0xd1)]+'\x20—\x20правый\x20клик,\x20чтобы\x20удалить','onClick':()=>{closePop(),o(J);},'onContextmenu':async z=>{const t=Y;z[t(0xbc)](),await api['store'][t(0xae)](COL,J['id']),l[t(0xca)](D);}},h(Y(0xb0),{'src':Y(0xbe)+J[Y(0xfb)]+';base64,'+J[Y(0x101)],'alt':J[Y(0xd1)],'loading':Y(0xb5)})))):h('div',{'class':Y(0xe7),'style':{'padding':Y(0xbf)}},Y(0x100)));}};return l;}async function addFromFiles(){const A=U,o=await pickFiles({'multi':!![],'title':A(0xa2),'filters':[{'name':'Картинки','extensions':Object[A(0xed)](MIME)}]});for(const l of o||[]){const D=l[A(0xcb)](/[\\/]/)[A(0xd7)]();try{const W=await(await fetch(fileUrl(l)))[A(0xbd)]();await saveSticker(D,MIME[D[A(0xcb)]('.')[A(0xd7)]()[A(0xc6)]()]||W[A(0x9d)],W);}catch(J){toast(A(0xf3),D+':\x20'+J[A(0xc4)],'error');}}}
+import { api } from '../api.js';
+import { h, clear, icon, btn, toast, pickFiles } from '../ui.js';
+export const QUICK = ['👍', '❤️', '😂', '😮', '😢', '🔥', '🎉', '👎'];
+const EMOJI = {
+    Смайлы:
+      '😀😃😄😁😆😅🤣😂🙂🙃😉😊😇🥰😍🤩😘😗😚😙😋😛😜🤪😝🤑🤗🤭🤫🤔🤐🤨😐😑😶😏😒🙄😬😌😔😪🤤😴😷🤒🤕🤢🤮🥵🥶🥴😵🤯🤠🥳😎🤓🧐😕😟🙁😮😯😲😳🥺😦😧😨😰😥😢😭😱😖😣😞😓😩😫🥱😤😡😠🤬😈👿💀💩🤡👻👽🤖😺😸😹😻😼😽🙀😿😾',
+    'Жесты и люди':
+      '👋🤚🖐️✋🖖👌🤌🤏✌️🤞🤟🤘🤙👈👉👆🖕👇☝️👍👎✊👊🤛🤜👏🙌👐🤲🤝🙏✍️💪🦾👀🧠👶🧒👦👧🧑👨👩🧓👴👵🙋🙅🙆🤷🤦💃🕺👯',
+    Сердечки: '❤️🧡💛💚💙💜🖤🤍🤎💔❣️💕💞💓💗💖💘💝💟',
+    'Животные и природа':
+      '🐶🐱🐭🐹🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🙈🙉🙊🐔🐧🐦🐤🦆🦅🦉🦇🐺🐗🐴🦄🐝🐛🦋🐌🐞🐢🐍🦖🐙🦑🦀🐬🐳🦈🌵🌲🌴🌱🍀🍁🌸🌹🌻🌞🌝🌚⭐🌈☀️⛅🌧️❄️☃️🌊',
+    Еда: '🍏🍎🍐🍊🍋🍌🍉🍇🍓🍒🍑🥭🍍🥥🥝🍅🥑🥕🌽🍞🧀🥚🍳🥓🍔🍟🍕🌭🥪🌮🌯🍣🍜🍝🍩🍪🎂🍰🧁🍫🍬🍭🍿☕🍵🥤🍺🍻🥂🍷',
+    Занятия: '⚽🏀🏈⚾🎾🏐🏉🎱🏓🏸🥊🎮🕹️🎲🧩♟️🎯🎳🏆🥇🥈🥉🎸🎹🥁🎤🎧🎬🎨🎭🚗🏎️✈️🚀🛸🏠💻🖥️⌨️🖱️📱📷🎥',
+    Символы: '✅☑️❌⭕❗❓‼️⁉️💯🔥✨⚡💥💫⭐🌟🎉🎊🎁🎈💡📌📎🔒🔓🔑⏰⏳💬💭🗯️👁️‍🗨️🆗🆕🆒🆙🔝➕➖✖️➗♾️💲',
+  },
+  segmenter = new Intl.Segmenter('ru', {
+    granularity: 'grapheme',
+  });
+export const graphemes = (o) => [...segmenter.segment(o)].map((l) => l.segment);
+export const onlyEmoji = (o) => {
+  const l = (o || '').trim();
+  if (!l || l.length > 40) return false;
+  const D = graphemes(l);
+  return D.length <= 3 && D.every((W) => /\p{Extended_Pictographic}|\p{Regional_Indicator}/u.test(W));
+};
+let pop = null;
+export function closePop() {
+  if (!pop) return;
+  pop.el.remove();
+  document.removeEventListener('mousedown', pop.away, true);
+  document.removeEventListener('keydown', pop.esc, true);
+  pop = null;
+}
+function popover(o, l, D) {
+  closePop();
+  const imPopElement = h(
+    'div',
+    {
+      class: 'im-pop',
+    },
+    l
+  );
+  document.body.appendChild(imPopElement);
+  const J = o
+      ? o.getBoundingClientRect()
+      : {
+          left: D?.x ?? 100,
+          top: D?.y ?? 100,
+          bottom: D?.y ?? 100,
+        },
+    offsetWidth = imPopElement.offsetWidth,
+    offsetHeight = imPopElement.offsetHeight,
+    n = Math.min(innerWidth - offsetWidth - 8, Math.max(8, J.left - (o ? 0 : offsetWidth / 2)));
+  let S = J.top - offsetHeight - 6;
+  if (S < 8) S = Math.min(innerHeight - offsetHeight - 8, J.bottom + 6);
+  imPopElement.style.left = n + 'px';
+  imPopElement.style.top = S + 'px';
+  const j = (m) => {
+      if (!imPopElement.contains(m.target)) closePop();
+    },
+    g = (event) => {
+      event.key === 'Escape' && (event.stopPropagation(), closePop());
+    };
+  setTimeout(() => document.addEventListener('mousedown', j, true));
+  document.addEventListener('keydown', g, true);
+  pop = {
+    el: imPopElement,
+    away: j,
+    esc: g,
+  };
+  return imPopElement;
+}
+const RECENT = 'im-emoji-recent',
+  recent = () => {
+    try {
+      return JSON.parse(localStorage.getItem(RECENT) || '[]');
+    } catch {
+      return [];
+    }
+  },
+  remember = (o) => {
+    try {
+      localStorage.setItem(RECENT, JSON.stringify([o, ...recent().filter((l) => l !== o)].slice(0, 24)));
+    } catch {}
+  };
+export function reactionBar(o, l, D) {
+  popover(
+    o,
+    h(
+      'div',
+      {
+        class: 'im-quick',
+      },
+      QUICK.map((W) =>
+        h(
+          'button',
+          {
+            class: 'im-qr',
+            type: 'button',
+            onClick: () => {
+              closePop();
+              remember(W);
+              l(W);
+            },
+          },
+          W
+        )
+      ),
+      h(
+        'button',
+        {
+          class: 'im-qr more',
+          type: 'button',
+          title: 'Все эмодзи',
+          onClick: () =>
+            emojiPicker(
+              o,
+              (W) => {
+                closePop();
+                l(W);
+              },
+              {
+                at: D,
+              }
+            ),
+        },
+        icon('plus', 16)
+      )
+    ),
+    D
+  );
+}
+export function emojiPicker(o, l, { at: D, stickers: stickers, keepOpen: keepOpen } = {}) {
+  let z = 'emoji';
+  const imEpTabsElement = h('div', {
+      class: 'im-ep-tabs',
+    }),
+    imEpBodyElement = h('div', {
+      class: 'im-ep-body',
+    }),
+    S = (m) => {
+      remember(m);
+      if (!keepOpen) closePop();
+      l(m);
+    },
+    j = (m) =>
+      h(
+        'div',
+        {
+          class: 'im-ep-grid',
+        },
+        m.map((x) =>
+          h(
+            'button',
+            {
+              class: 'im-ep-e',
+              type: 'button',
+              onClick: () => S(x),
+            },
+            x
+          )
+        )
+      ),
+    g = () => {
+      clear(
+        imEpTabsElement,
+        h(
+          'button',
+          {
+            class: ['im-ep-tab', z === 'emoji' && 'on'],
+            type: 'button',
+            onClick: () => {
+              z = 'emoji';
+              g();
+            },
+          },
+          icon('face-slightly-smiling', 14),
+          'Эмодзи'
+        ),
+        stickers
+          ? h(
+              'button',
+              {
+                class: ['im-ep-tab', z === 'stickers' && 'on'],
+                type: 'button',
+                onClick: () => {
+                  z = 'stickers';
+                  g();
+                },
+              },
+              icon('sticker', 14),
+              'Стикеры и GIF'
+            )
+          : null
+      );
+      if (z === 'stickers') return stickers.draw(imEpBodyElement);
+      const m = recent();
+      clear(
+        imEpBodyElement,
+        m.length
+          ? [
+              h(
+                'div',
+                {
+                  class: 'im-ep-cat',
+                },
+                'Недавние'
+              ),
+              j(m),
+            ]
+          : null,
+        Object.entries(EMOJI).flatMap(([x, X]) => [
+          h(
+            'div',
+            {
+              class: 'im-ep-cat',
+            },
+            x
+          ),
+          j(graphemes(X)),
+        ])
+      );
+    };
+  popover(
+    o,
+    h(
+      'div',
+      {
+        class: 'im-ep',
+      },
+      imEpTabsElement,
+      imEpBodyElement
+    ),
+    D
+  );
+  g();
+}
+const COL = 'imstickers',
+  MAX_STICKER = 2 * 1024 * 1024,
+  blobB64 = (o) =>
+    new Promise((l, D) => {
+      const fileReader = new FileReader();
+      fileReader.onload = () => l(String(fileReader.result).split(',')[1]);
+      fileReader.onerror = () => D(fileReader.error);
+      fileReader.readAsDataURL(o);
+    }),
+  MIME = {
+    gif: 'image/gif',
+    png: 'image/png',
+    webp: 'image/webp',
+    jpg: 'image/jpeg',
+    jpeg: 'image/jpeg',
+  },
+  fileUrl = (o) =>
+    'file:///' +
+    String(o)
+      .replace(/\\/g, '/')
+      .split('/')
+      .map(encodeURIComponent)
+      .join('/')
+      .replace(/^([A-Za-z])%3A/, '$1:');
+export async function saveSticker(o, l, D) {
+  if (!l.startsWith('image/') || l.includes('svg'))
+    throw new Error('Стикером может быть только картинка или GIF');
+  if (D.size > MAX_STICKER) throw new Error('Стикер больше 2 МБ');
+  await api.store.put(COL, {
+    name: o.replace(/^sticker-/, ''),
+    mime: l,
+    data: await blobB64(D),
+    size: D.size,
+    added: Date.now(),
+  });
+  toast('Сохранено в стикеры', o.replace(/^sticker-/, ''), 'success');
+}
+export function stickerPanel({ onSend: onSend }) {
+  const l = {
+    async draw(D) {
+      const W = (await api.store.list(COL).catch(() => [])).sort(
+        (left, right) => (right.added || 0) - (left.added || 0)
+      );
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'im-ep-cat row',
+          },
+          h(
+            'span',
+            {
+              class: 'grow',
+            },
+            'Мои стикеры и GIF'
+          ),
+          btn('Добавить', {
+            icon: 'plus',
+            cls: 'sm',
+            onClick: async () => {
+              await addFromFiles();
+              l.draw(D);
+            },
+          })
+        ),
+        W.length
+          ? h(
+              'div',
+              {
+                class: 'im-st-grid',
+              },
+              W.map((J) =>
+                h(
+                  'button',
+                  {
+                    class: 'im-st',
+                    type: 'button',
+                    title: J.name + ' — правый клик, чтобы удалить',
+                    onClick: () => {
+                      closePop();
+                      onSend(J);
+                    },
+                    onContextmenu: async (event) => {
+                      event.preventDefault();
+                      await api.store.del(COL, J.id);
+                      l.draw(D);
+                    },
+                  },
+                  h('img', {
+                    src: 'data:' + J.mime + ';base64,' + J.data,
+                    alt: J.name,
+                    loading: 'lazy',
+                  })
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'small muted',
+                style: {
+                  padding: '8px 10px',
+                },
+              },
+              'Пока пусто. Добавьте картинки и GIF с компьютера — или нажмите правой кнопкой на картинку в чате → «Сохранить в стикеры».'
+            )
+      );
+    },
+  };
+  return l;
+}
+async function addFromFiles() {
+  const o = await pickFiles({
+    multi: true,
+    title: 'Стикеры: картинки и GIF (до 2 МБ)',
+    filters: [
+      {
+        name: 'Картинки',
+        extensions: Object.keys(MIME),
+      },
+    ],
+  });
+  for (const l of o || []) {
+    const D = l.split(/[\\/]/).pop();
+    try {
+      const W = await (await fetch(fileUrl(l))).blob();
+      await saveSticker(D, MIME[D.split('.').pop().toLowerCase()] || W.type, W);
+    } catch (error) {
+      toast('Не добавлено', D + ': ' + error.message, 'error');
+    }
+  }
+}

@@ -1,1 +1,747 @@
-const q=E;(function(l,D){const u=E,W=l();while(!![]){try{const J=-parseInt(u(0x14c))/0x1+-parseInt(u(0x1f7))/0x2*(parseInt(u(0x257))/0x3)+-parseInt(u(0x18f))/0x4+-parseInt(u(0x146))/0x5*(parseInt(u(0x152))/0x6)+-parseInt(u(0x181))/0x7*(parseInt(u(0x1ac))/0x8)+-parseInt(u(0x168))/0x9+parseInt(u(0x13c))/0xa;if(J===D)break;else W['push'](W['shift']());}catch(z){W['push'](W['shift']());}}}(p,0xd028c));import{settings}from'./api.js';import{start as o,CANVAS_KINDS}from'./live-canvas.js';export const TOKENS=[['bg',q(0x139),q(0x211)],['bg2',q(0x1c8),q(0x1ca)],[q(0x22e),q(0x218),q(0x156)],[q(0x1a3),q(0x1b8),'Кнопки\x20и\x20поля\x20второго\x20плана'],['hover',q(0x1b9),'Наведение'],[q(0x198),q(0x1ba),q(0x171)],[q(0x21c),'--border-2','Рамки\x20элементов'],['text',q(0x1bc),'Текст'],[q(0x22b),q(0x1f8),'Текст\x20второго\x20плана'],['text3','--text-3',q(0x236)],[q(0x1a2),'--input','Поля\x20ввода'],[q(0x188),'--scroll','Полосы\x20прокрутки']];export const FONTS=[['',q(0x14f)],[q(0x1b5),q(0x164)],['Inter,\x20\x27Segoe\x20UI\x27,\x20sans-serif',q(0x189)],['\x27JetBrains\x20Mono\x27,\x20\x27Cascadia\x20Code\x27,\x20monospace',q(0x25a)],['\x27Cascadia\x20Code\x27,\x20Consolas,\x20monospace','Cascadia\x20Code'],['Bahnschrift,\x20\x27Segoe\x20UI\x27,\x20sans-serif',q(0x23a)],[q(0x262),q(0x23e)],[q(0x1cb),'Verdana'],[q(0x16a),q(0x1a0)],['\x27Comic\x20Sans\x20MS\x27,\x20cursive',q(0x234)]];const DARK={'bg':q(0x25e),'bg2':q(0x251),'panel':q(0x1ff),'panel2':q(0x203),'hover':'#242936','border':'#272c38','border2':q(0x172),'text':q(0x173),'text2':'#a3a9b8','text3':'#6f7686','input':q(0x159),'scroll':q(0x26e)},LIGHT={'bg':q(0x275),'bg2':q(0x1eb),'panel':q(0x1eb),'panel2':'#f6f7fb','hover':q(0x1f4),'border':'#e2e5ee','border2':q(0x1f5),'text':q(0x20f),'text2':q(0x23f),'text3':q(0x182),'input':q(0x1eb),'scroll':q(0x1ae)};export const BASE={'dark':DARK,'light':LIGHT};export const PRESETS=[{'id':q(0x14e),'name':q(0x200),'mode':'dark','accent':q(0x1a7),'accent2':'#3b82f6','colors':{},'radius':0xa,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':'soft'},{'id':q(0x278),'name':q(0x1ce),'mode':q(0x278),'accent':q(0x165),'accent2':'#7c5cff','colors':{},'radius':0xa,'glass':0x0,'blur':0x0,'material':'none','shadow':q(0x272)},{'id':q(0x169),'name':q(0x264),'mode':q(0x20a),'accent':'#5b8cff','accent2':'#22d3ee','colors':{'bg':q(0x160),'bg2':q(0x24e),'panel':'#0f1729','panel2':q(0x1cc),'hover':'#1b2a48','border':q(0x1bb),'border2':q(0x26c),'text':q(0x20e),'text2':'#9fb0d6','text3':'#62739b','input':q(0x204),'scroll':'#22314f'},'radius':0xc,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':q(0x272)},{'id':q(0x1ad),'name':q(0x1e2),'mode':q(0x20a),'accent':q(0x178),'accent2':q(0x206),'colors':{'bg':q(0x27a),'bg2':q(0x213),'panel':'#1c1c1c','panel2':'#232323','hover':q(0x279),'border':q(0x201),'border2':q(0x1c4),'text':q(0x1f6),'text2':q(0x274),'text3':q(0x24a),'input':q(0x1d7),'scroll':q(0x22c)},'accentText':q(0x27a),'radius':0x6,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':q(0x229)},{'id':q(0x197),'name':'Северная','mode':q(0x20a),'accent':'#88c0d0','accent2':q(0x190),'colors':{'bg':q(0x263),'bg2':q(0x221),'panel':q(0x246),'panel2':q(0x232),'hover':q(0x208),'border':q(0x217),'border2':q(0x208),'text':'#eceff4','text2':q(0x22f),'text3':'#9aa3b5','input':'#2e3440','scroll':'#4c566a'},'accentText':q(0x263),'radius':0x8,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':'soft'},{'id':q(0x1a9),'name':q(0x1e7),'mode':q(0x20a),'accent':q(0x256),'accent2':q(0x224),'colors':{'bg':q(0x1b4),'bg2':'#0e1712','panel':q(0x24d),'panel2':q(0x193),'hover':'#21372a','border':q(0x163),'border2':'#28402f','text':q(0x15f),'text2':q(0x250),'text3':q(0x187),'input':q(0x1a4),'scroll':q(0x1fc)},'accentText':q(0x207),'radius':0xe,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':q(0x272)},{'id':q(0x220),'name':q(0x255),'mode':'dark','accent':q(0x1e8),'accent2':q(0x231),'colors':{'bg':q(0x13d),'bg2':q(0x145),'panel':q(0x1c1),'panel2':q(0x247),'hover':'#3a202d','border':q(0x199),'border2':'#462a38','text':'#fbe7ee','text2':'#d6a9b9','text3':q(0x1f2),'input':q(0x16e),'scroll':q(0x192)},'radius':0x10,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':q(0x147)},{'id':q(0x175),'name':'Неон','mode':'dark','accent':q(0x212),'accent2':'#22d3ee','colors':{'bg':'#09040f','bg2':'#0d0716','panel':'#140b22','panel2':q(0x266),'hover':'#28173f','border':'#2a1745','border2':q(0x253),'text':q(0x249),'text2':'#c7a6e6','text3':q(0x21d),'input':'#0c0615','scroll':q(0x253)},'accentText':q(0x1cd),'radius':0x4,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':'glow','bg':{'type':q(0x248),'gradient':['#1a0533',q(0x23b),0xa0],'dim':0x0}},{'id':q(0x1e0),'name':'Сакура','mode':'light','accent':q(0x180),'accent2':'#a855f7','colors':{'bg':q(0x15e),'bg2':'#fff7fa','panel':q(0x1eb),'panel2':q(0x270),'hover':'#fbe3ec','border':q(0x1d0),'border2':'#efc3d4','text':'#3b1d2b','text2':q(0x1fa),'text3':q(0x149),'input':q(0x1eb),'scroll':'#efc3d4'},'radius':0x12,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':q(0x272)},{'id':q(0x17a),'name':q(0x227),'mode':q(0x20a),'accent':'#d4a373','accent2':q(0x1b3),'colors':{'bg':q(0x170),'bg2':q(0x259),'panel':'#201913','panel2':q(0x19b),'hover':q(0x1a5),'border':q(0x20d),'border2':q(0x195),'text':'#f3e9de','text2':q(0x18b),'text3':'#8b7864','input':q(0x1c5),'scroll':'#3e3226'},'accentText':q(0x210),'radius':0xa,'glass':0x0,'blur':0x0,'material':q(0x229),'shadow':q(0x272)},{'id':q(0x1f1),'name':q(0x179),'mode':q(0x20a),'accent':q(0x1f0),'accent2':q(0x19c),'colors':{},'radius':0xc,'glass':0.55,'blur':0x12,'material':'mica','shadow':q(0x272)},{'id':'acrylic','name':q(0x1c6),'mode':q(0x143),'accent':q(0x142),'accent2':q(0x228),'colors':{},'radius':0xc,'glass':0.65,'blur':0x18,'material':q(0x1ab),'shadow':q(0x272)}];const SHADOWS={'none':q(0x229),'soft':null,'strong':'0\x2014px\x2044px\x20rgba(0,\x200,\x200,\x200.45)','glow':q(0x260)};export const modeOf=l=>l[q(0x1e4)]===q(0x143)?matchMedia('(prefers-color-scheme:\x20dark)')[q(0x1be)]?'dark':q(0x278):l['theme']||q(0x20a);function p(){const d=['CMfKAxvZ','zM9UDfnPEMu','y2HHBMDL','Bwf4','zgf0ys1ZyI1UB2DYB3vWCW','iZe0mtqXna','ls1SyW','zg9JDw1LBNrfBgvTzw50','Aw5KzxHpzG','y2XHC3nmAxn0','ywXWAge','y3vZDg9TAxPL','C2LKzwjHCG','DxjS','C2fRDxjH','ls13zY1Hy2nLBNq','0jprGncW0ytqUngc','z2v0','DgHLBwu','C3jJ','zgvUC2L0Eq','0jVqTDgb','i2zInZe4nq','ls1SyG','B21UAs1IzY1KAw0','i2zMzMzMzG','yxv0BW','C3r5Bgu','Bxv0zwq','AxngAw5PDgu','iZyWytvMyq','z2XHC3m','iZLHnMy4ma','B2zM','i2vJzwvMnq','i2qZzdDLmW','i2vKzwrLza','mtm5otyYnNbqALz0tG','ls10zxH0lti','C3bLzwq','iZDKnti2nG','ls1MB250','iZi4ndaYzG','DMLZAwjPBgL0EwnOyw5Nzq','iZiYzdnLzq','iZe3mweYmG','t21UAurLC2S','iZjHmMeYyq','B2jQzwn0rML0','iZfKmJeYyG','iZbHmtiYmG','B3bHy2L0Eq','iZLJytnHzG','iZa4mJqWzG','iZrJnty2yq','C3rYAw5NAwz5','zgfYAW','zgL2','ls11As1Zy2fSzq','iZjLmJuXyW','i2uZzwjMzG','iZfImwuYnW','iZfMmtmWnW','0ktqVTc9inc+0lRqVDcW','i2yWywjMyW','iZe2mtyXnG','ls13zY1IBhvY','B21UAs1SAxzL','CMvWBgfJzq','iZnMndC1nW','ls1Wyw5LBa','DxjSkci','BwLU','C2XPy2u','yM9YzgvYmG','iZHHnMfHyG','D2LKz2v0','BgL2zq','C3vUC2v0','iZjImZeZyW','CM91BMq','ls1Hy2nLBNq','i2eZztyZnq','zMLSDgvY','y3vYCMvUDfrPBwu','0jRqVTge0lu','iZGXognMoa','BM9Uzq','Cgf1C2u','Dgv4Ddi','iZmZmW','Bg9VAW','CgfUzwW','i2q4zgvLoq','zNjVBuvUDhjPzxm','i2y1owuWyG','iZqZngm1zq','Bw9KDwXLCW','q29TAwmGu2fUCYbnuW','AxndB25Uzwn0zwq','0j/qVTc00l/qUngb0lG','ls1Syq','ywrKrxzLBNrmAxn0zw5LCG','B25dAgfUz2u','qMfOBNnJAhjPzNq','iZaZmteXzG','C3bSAxq','CgHVBMu','vhjLyNvJAgv0ie1t','iZu2nwq2zq','ls13zY1IB3jKzxi','iZeWmtqXoa','C3bSAwnL','0k3rGTc+inc90luG0lRqVTc0inc4inc90luGsLnptIdrGTc10lZrIYbpBw5PrgvZAW','BwfPBG','yMfJA2DYB3vUza','iZnIndi1mG','iZjKmtKYmW','z3jHzgLLBNq','i2y1ztLMzG','iZzLnMu2zq','yxvYB3jH','DhLWzq','iZeZmJaXoq','iZbHmtaYma','AgfZrM9JDxm','i2eZyZrHzq','iZeYmtqXyG','Bw9Kzq','iZnKmJe2mW','zNjVBvbYzxnLDa','0jFqSnc60ldrGG','iZrHzgu4ma','m1n6AhzivG','zw5Kzwq','iZe4mtmWzG','sMv0qNjHAw5Zie1VBM8','zM9UDa','y2f0y2G','AgfZ','iZbLmtaXnG','ls1YywrPDxmTC20','mcaWidaGmxb4ignVBg9Ylw1PEcHPBIbZCMDIlcb2yxiOls1Hy2nLBNqPidm1jsWGDhjHBNnWyxjLBNqPlcaWidHWEcaZmhb4ignVBg9Ylw1PEcHPBIbZCMDIlcb2yxiOls1Hy2nLBNqPidiYjsWGDhjHBNnWyxjLBNqP','DhjPBq','j1rYzwj1y2HLDcbnuYCSihnHBNmTC2vYAwy','iZjLmZq0ma','0j/qVTc70l3qVTgh0yW','ls1NBgfZCY1IBhvY','iZfJmtaZma','A2v5CW','CMvWBgfJzunOAwXKCMvU','zMLSztOVlY8','C2nHBgu','zgf0ys1NBgfZCW','iZiYmZe1nG','BwfW','iZjJmZi0mq','Bw9UBW','i2zKzJbMnq','Bwf0zxjPywW','C29MDa','CgfYC2u','i2e4ytHHoa','i2y0zJvMoq','AxrLBxm','zgf0yxnLDa','BgLNAhq','iZjImMiYyG','iZeXmteXmq','ywnJzw50','ls1IzW','C3r5BgvZAgvLDa','zMLUza','nZC5nJm4mtbUr0DtCKC','iZe3mgqXmG','B3jKzxi','DgL0Bgu','BgLUA1TKyxrHlw9TBMKTDgHLBwvD','zgLT','iZm4yMrMoa','C3LZDgvT','ywnJzw50vgv4Da','iZfJmtaXnG','mJy1mJK4nvLcAuj3EG','C3rYB25N','zM9JDxm','i2iWodu5nW','ywnJzw50mG','zw5HyMXLza','mte4mtCZmfPKEe5uqq','C2v0uhjVCgvYDhK','zgvMyxvSDa','u2vNB2uGvuKGvMfYAwfIBguGknc/0l4G0ypqVnc+0lVrH9cW0l3qUngokq','ls13zY1MB250','AhjLzG','mtH5rffwtwe','D2LKDgG','C2HHzg93','y29TCgfJDa','0jRqSnga0ylqVTgh0lRqUa','C2v0DgLUz3m','ls1Hy2nLBNqTDgv4Da','iZeXmtmXyq','BMfTzq','AgvHza','CgXHEq','yMX1CG','i2zKzJjMnG','i2uYzJnLoa','iZa3mgiXnG','DgvZDa','yxbWzw5Kq2HPBgq','iZfKmMuYna','u2vNB2uGvuK','iZnIodjMnG','ywrK','C2v0qxr0CMLIDxrL','mta3nZq0mZfxywrXC3i','BwLKBMLNAhq','r2vVCMDPysWGC2vYAwy','yMX1CIG','iZbImgyXyq','CMvTB3zLuhjVCgvYDhK','iZfHmgyXna','B21UAs1IzY1TzwrPyq','iZe0mtaWyW','0kdqSnc80lRqUa','iZmYmZG0oq','i2u2ztHLzG','Bg9Hza','BMvVBG','y29SB3jZtgLNAhq','t01oss1usevnrtO','i2u1ztDLyG','0khrGTc10lRqU9c+icHnAwnHkq','y29MzMvL','Aw1Hz2u','ls10','y3jLyxrLrwXLBwvUDa','yMfJA2DYB3vUzeLTywDL','ls1ZAwrLyMfYlxC','i2vJndG5oq','mtuZnte5ogjHqK5izW','iZHIotjHmW','CxvLCNLtzwXLy3rVCG','y292zxi','Cgf1C2vK','AM9PBG','iZy2oge3mG','C2nYB2XS','sw50zxi','B21UAvrOzw1L','i2m3yJi5yW','CMvS','yw5PBq','z3jVDxa','mZGYotuZnMnSB09wta','iZGXytfJmq','y29SB3i','iZq2mMeZoa','iZe5mMeYma','BgLUAW','iZnLmZiYnG','yxbWzw5K','BM9YDgG','yM9YzgvY','iZmZmJaYyq','Dg9Nz2XLqxr0CMLIDxrL','iZjHmJeXoq','i2e3ogjMyq','ChjLCgvUza','BM9YBwfS','DMLKzw8','r2vVCMDPyq','B21UAwrLC2S','Aw5WDxq','CgfUzwWY','iZbJmtuXma','iZm1mMeYma','0klqTDc80la','iZDJnwnMzG','z3jVDxbZ','zM9Yzxn0','CMvTB3zL','ywnYEwXPyW','ndHOqLf1reW','z3jHCgHPDgu','i2nKzdjKzq','yxnZAwDU','AgLKzgvU','zgf0ys1OAwrKzw4','lI4VC3r5BgvZl3rOzw1LlMnZCW','i2u5yZq2yq','iZbImtiWzq','j1nLz29LifvjjYWGC2fUCY1ZzxjPzG','i29TBMKTyMCGDMLKzw8','BgL2zs0','ls1Wyw5LBc0Y','ls1OB3zLCG','ls1IB3jKzxi','iZe4mJmZza','ls10zxH0','Aw5JBhvKzxm','Bwf0y2HLCW','CMv2zxjZzq','BxmGzwfZzq','iZi0mtqXyW','DhjHBNnWyxjLBNq','zgvSzxrL','iZm2mZyZnG','iZe3mtiWzq','0jdqUTga0lJqUW','zgvNlca','ls1IzY0Y','ChvZAa','0ktqVTc9inc80lxqVDgoinc4inc30ldqS9c+0lVqVTcY0lRqSa','vMvYzgfUysWGC2fUCY1ZzxjPzG','iZe0mJaZoa','iZfHmduYnG','0khqSTc10ylqU9cW0y8','y29SB3jZ','i2y2zdDLmW','C3rYAw5N'];p=function(){return d;};return p();}const SET_VARS=new Set();function E(o,l){const D=p();return E=function(W,J){W=W-0x138;let z=D[W];if(E['oqDhgs']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['UnSvkW']=P,o=arguments,E['oqDhgs']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['UnSvkW'](z),o[S]=z):z=j,z;},E(o,l);}function setVar(l,D,W){const y=q;W===undefined||W===null||W===''?(l[y(0x1ed)][y(0x16d)](D),SET_VARS[y(0x1c3)](D)):(l[y(0x1ed)][y(0x14d)](D,String(W)),SET_VARS[y(0x166)](D));}let kind=q(0x244),bgEl=null,sessionScale=null,baseScaleSeen=null;export const SCALE_STEPS=[0.7,0.75,0.8,0.9,0x1,1.1,1.2,1.3,1.4,1.5];const clampScale=l=>Math[q(0x1d5)](0.7,Math['min'](1.5,Number(l)||0x1));export const defaultScale=()=>clampScale(settings[q(0x1e3)]()?.[q(0x22d)]?.[q(0x26a)]);export const currentScale=()=>sessionScale??defaultScale();export function setSessionScale(l){const H=q;sessionScale=l==null?null:clampScale(l);if(sessionScale===defaultScale())sessionScale=null;applyLook(settings[H(0x1e3)]());}let bgKey='',bgStop=null,bgWatch=0x0;export function applyLook(l=settings[q(0x1e3)]()){const c=q,D=document[c(0x1d9)],W=l[c(0x22d)]||{},J=modeOf(l);D['dataset'][c(0x1e4)]=J,setVar(D,c(0x223),l[c(0x138)]||null),setVar(D,'--accent-2',W[c(0x14a)]||null),setVar(D,c(0x158),W[c(0x144)]||null);const z=(J===c(0x278)?W[c(0x176)]:W[c(0x1cf)])||{};for(const [U,f]of TOKENS)setVar(D,f,z[U]||null);const P=Number(W[c(0x1d2)]);setVar(D,'--radius',Number[c(0x1ef)](P)&&W[c(0x1d2)]!==null&&W[c(0x1d2)]!==undefined?P+'px':null),setVar(D,'--radius-lg',Number['isFinite'](P)&&W['radius']!==null&&W['radius']!==undefined?Math['round'](P*1.4)+'px':null),setVar(D,c(0x25f),Number[c(0x1ef)](P)&&W['radius']!==null&&W['radius']!==undefined?Math[c(0x1d5)](0x0,Math[c(0x222)](P*0.8))+'px':null),setVar(D,'--shadow',SHADOWS[W['shadow']]??null),D['dataset']['shadow']=W['shadow']||c(0x272),setVar(D,c(0x1fb),W[c(0x25b)]||null),setVar(D,'--mono',W[c(0x26f)]||null),setVar(D,'--fs',W[c(0x1d3)]?W[c(0x1d3)]+'px':null);const n=kind==='main'&&W['material']&&W['material']!==c(0x229)?W['material']:'',S=kind===c(0x244)?W['bg']?.[c(0x24c)]||c(0x229):c(0x229),j=S!==c(0x229),g=Math[c(0x1d5)](j?0.45:0x0,Math[c(0x21a)](0.9,Number(W['glass'])||0x0)),m=Math[c(0x1d5)](j?0xe:0x0,Number(W['blur'])||0x0);D[c(0x19a)](c(0x26b),g>0x0||!!n||j),setVar(D,'--glass-keep',Math[c(0x222)]((0x1-g)*0x64)+'%'),setVar(D,c(0x265),m+'px');if(n)D[c(0x277)]['material']=n;else delete D[c(0x277)]['material'];const x=W[c(0x18d)]||{};D[c(0x277)]['anim']=x[c(0x14b)]===![]?c(0x1f3):'on';const X=Math[c(0x1d5)](0.25,Math[c(0x21a)](0x3,Number(x[c(0x1f9)])||0x1));setVar(D,'--anim-k',X===0x1?null:String(0x1/X)),setVar(D,c(0x17c),X===0x1?null:Math[c(0x222)](0x8c/X)+c(0x1c0));if(kind===c(0x244)){D[c(0x277)][c(0x1e6)]=W['density']||c(0x19e);const i=clampScale(W['scale']);if(baseScaleSeen!==null&&i!==baseScaleSeen)sessionScale=null;baseScaleSeen=i;const M=sessionScale??i;setVar(D,c(0x20c),M===0x1?null:String(M)),D[c(0x19a)]('data-scaled',M!==0x1);const I=W[c(0x1de)]||{};setVar(D,c(0x17f),I[c(0x153)]?I[c(0x153)]+'px':null),D['toggleAttribute']('data-sb-compact',!!I[c(0x155)]),D[c(0x19a)](c(0x1d6),I['groups']===![]),applyBackground(W['bg']||{});}const F=W['widget']||{};setVar(D,'--wg-alpha',F[c(0x1dc)]!=null?Math[c(0x222)](F['alpha']*0x64)+'%':null),setVar(D,c(0x214),F[c(0x15d)]!=null?F[c(0x15d)]+'px':null),setVar(D,'--wg-radius',F['radius']!=null?F[c(0x1d2)]+'px':null),setVar(D,c(0x240),F[c(0x198)]===![]?c(0x1c2):null),setVar(D,c(0x150),F['font']||null),setVar(D,c(0x1e1),F[c(0x138)]||null);if(kind===c(0x21e)&&F[c(0x138)])setVar(D,'--accent',F[c(0x138)]);}function applyBackground(l){const Q=q,D=JSON[Q(0x209)](l);if(D===bgKey)return;bgKey=D;const W=document[Q(0x1d9)],J=l['type']||Q(0x229);W['dataset']['bg']=J;if(J===Q(0x229)||(J===Q(0x17b)||J===Q(0x19f))&&!l['src']){clearInterval(bgWatch),bgStop?.(),bgStop=null,bgEl?.[Q(0x1aa)](),bgEl=null,delete W[Q(0x277)]['bg'];return;}!bgEl&&(bgEl=document[Q(0x17d)](Q(0x20b)),bgEl['id']='omni-bg',document['body'][Q(0x19d)](bgEl));bgStop?.(),bgStop=null,bgEl[Q(0x268)]();const z=S=>/^(https?|file|data|blob):/i[Q(0x161)](S)?S:Q(0x269)+String(S)[Q(0x216)](/\\/g,'/')[Q(0x216)](/^\/+/,'')[Q(0x23c)]('/')['map'](encodeURIComponent)[Q(0x186)]('/')[Q(0x216)](/^([A-Za-z])%3A/,'$1:'),P=document['createElement'](J===Q(0x19f)?Q(0x19f):Q(0x20b));P['className']=Q(0x16f),clearInterval(bgWatch);if(J===Q(0x19f)){Object[Q(0x1af)](P,{'muted':!![],'defaultMuted':!![],'loop':!![],'autoplay':!![],'playsInline':!![],'preload':Q(0x1ec),'src':z(l['src'])}),P[Q(0x167)]('loop',''),P[Q(0x167)](Q(0x1ee),'');const S=()=>{const r=Q;try{P['currentTime']=0x0;}catch{}P[r(0x15c)]()[r(0x25c)](()=>{});};P['addEventListener'](Q(0x258),S);let j=-0x1,g=0x0;bgWatch=setInterval(()=>{const K=Q;if(!P['isConnected'])return clearInterval(bgWatch);if(document[K(0x1b0)])return;if(P[K(0x258)]||P[K(0x185)])return S();g=P[K(0x226)]===j?g+0x1:0x0,j=P[K(0x226)];if(g>=0x2){g=0x0;if(P['duration']&&P['duration']-P[K(0x226)]<0x1)S();else P[K(0x174)](),P[K(0x15c)]()[K(0x25c)](()=>{});}},0x7d0);}else{if(J===Q(0x17b))P[Q(0x1ed)][Q(0x17e)]=Q(0x219)+z(l[Q(0x1e5)])+'\x22)';else{if(J===Q(0x191))P[Q(0x1ed)][Q(0x245)]=l[Q(0x191)]||Q(0x241);else{if(J===Q(0x21f)){P[Q(0x1db)][Q(0x166)](Q(0x215),Q(0x1b7)+(l[Q(0x21f)]||Q(0x24b)));const [m=Q(0x1a7),x=Q(0x1fe),X=Q(0x16c)]=l['colors']||[];P[Q(0x1ed)]['setProperty'](Q(0x237),m),P[Q(0x1ed)]['setProperty'](Q(0x1e9),x),P[Q(0x1ed)][Q(0x14d)](Q(0x1d8),X);if(CANVAS_KINDS[Q(0x1bd)](l[Q(0x21f)])){const F=[m,x,X];queueMicrotask(()=>{const Z=Q;if(P[Z(0x235)])bgStop=o(P,l['live'],F);});}else{for(let U=0x0;U<0x3;U++)P[Q(0x162)](document[Q(0x17d)]('i'));}}else{const [f='#1e1b4b',s='#0f172a',M=0x87]=l['gradient']||[];P[Q(0x1ed)][Q(0x17e)]='linear-gradient('+M+Q(0x1c7)+f+',\x20'+s+')';}}}}P[Q(0x1ed)][Q(0x202)]=P['style']['backgroundSize']=l['fit']||Q(0x184);if(l[Q(0x15d)])P[Q(0x1ed)][Q(0x225)]=Q(0x16b)+l['blur']+'px)';if(l[Q(0x15d)])P[Q(0x1ed)]['inset']='-'+l[Q(0x15d)]*0x2+'px';const n=document[Q(0x17d)](Q(0x20b));n['className']=Q(0x1ea),n['style'][Q(0x205)]=String(Math[Q(0x1d5)](0x0,Math[Q(0x21a)](0.95,Number(l[Q(0x141)]??0.35)))),bgEl[Q(0x196)](P,n);}export function initTheme(l='main'){const Y=q;kind=l;if(!document[Y(0x183)](Y(0x140))){const J=document[Y(0x17d)](Y(0x194));J[Y(0x18c)]=Y(0x13a),J['href']=new URL(Y(0x1b2),import.meta[Y(0x1df)])[Y(0x151)],J[Y(0x277)][Y(0x18a)]='',document[Y(0x15b)]['appendChild'](J);}applyLook(settings[Y(0x1e3)]()),settings[Y(0x239)](z=>applyLook(z));const D=kind!==Y(0x21e),W=()=>{const G=Y,z=document[G(0x1d9)];z['toggleAttribute'](G(0x1b1),document[G(0x1b0)]);if(D)z[G(0x1db)]['toggle']('win-blur',!document[G(0x24f)]());const P=document[G(0x183)](G(0x1b6)),n=document[G(0x1b0)]||D&&!document['hasFocus']();if(P)n?P[G(0x22a)]():P[G(0x15c)]()[G(0x25c)](()=>{});};document[Y(0x238)](Y(0x1fd),W),window[Y(0x238)](Y(0x148),W),window[Y(0x238)](Y(0x15d),W),W(),matchMedia('(prefers-color-scheme:\x20dark)')[Y(0x238)](Y(0x1d4),()=>applyLook(settings[Y(0x1e3)]()));}const LOOK_KEYS=[q(0x1cf),q(0x176),q(0x14a),q(0x144),q(0x1d2),q(0x154),q(0x25b),q(0x26f),'fontSize',q(0x1f1),'blur','material','density','scale','bg',q(0x18d),q(0x21e)];export function presetPatch(l){const t=q,D=Object[t(0x230)](TOKENS[t(0x26d)](([J])=>[J,null])),W=l[t(0x252)]===t(0x278);return{'theme':l[t(0x252)]||'dark','accent':l[t(0x138)],'look':{'preset':l['id'],'accent2':l[t(0x14a)]||null,'accentText':l[t(0x144)]||null,'colors':{...D,...W?{}:l['colors']},'colorsLight':{...D,...W?l[t(0x1cf)]:{}},'radius':l[t(0x1d2)]??null,'shadow':l[t(0x154)]||t(0x272),'glass':l['glass']||0x0,'blur':l['blur']||0x0,'material':l[t(0x271)]||t(0x229),...presetBg(l),...l[t(0x25b)]!==undefined?{'font':l[t(0x25b)]}:{}}};}function presetBg(l){const A=q;if(l['bg'])return{'bg':{'type':'none','src':'','dim':0.35,'blur':0x0,'fit':A(0x184),'gradient':null,...l['bg'],'fromPreset':l['id']}};const D=settings['get']()?.['look']?.['bg'];if(D?.[A(0x254)])return{'bg':{'type':'none','src':'','gradient':null,'fromPreset':null}};return{};}export function exportTheme(l=settings[q(0x1e3)](),D='Моя\x20тема'){const h=q,W=l[h(0x22d)]||{},J={'omnidesk':'theme','v':0x1,'name':D,'mode':l[h(0x1e4)]||'dark','accent':l['accent']||'#7c5cff'};for(const z of LOOK_KEYS)if(W[z]!==undefined&&W[z]!==null)J[z]=W[z];if(J['bg']?.[h(0x24c)]===h(0x17b)||J['bg']?.[h(0x24c)]===h(0x19f))J['bg']={...J['bg'],'src':''};return J;}export const themeCode=l=>q(0x177)+btoa(unescape(encodeURIComponent(JSON['stringify'](l))))[q(0x216)](/\+/g,'-')[q(0x216)](/\//g,'_')['replace'](/=+$/,'');export function parseTheme(l){const v=q;let D;const W=String(l||'')['trim']();try{if(/^OMNI-THEME:/i[v(0x161)](W)){const n=W[v(0x21b)](0xb)[v(0x216)](/-/g,'+')[v(0x216)](/_/g,'/');D=JSON['parse'](decodeURIComponent(escape(atob(n+'==='[v(0x21b)]((n['length']+0x3)%0x4)))));}else D=JSON[v(0x273)](W);}catch{throw new Error(v(0x243));}if(!D||typeof D!=='object'||D[v(0x1a1)]&&D[v(0x1a1)]!=='theme')throw new Error('В\x20файле\x20нет\x20темы\x20OmniDesk');const J=Object['fromEntries'](TOKENS[v(0x26d)](([S])=>[S,null])),z={'preset':null};for(const S of LOOK_KEYS)if(D[S]!==undefined)z[S]=D[S];z[v(0x1cf)]={...J,...D[v(0x1cf)]||{}},z['colorsLight']={...J,...D['colorsLight']||{}};const P=j=>typeof j===v(0x1d1)&&/^(#[0-9a-f]{3,8}|rgba?\([^;{}]*\)|hsla?\([^;{}]*\))$/i['test'](j[v(0x261)]())?j[v(0x261)]():null;for(const j of[z['colors'],z[v(0x176)]])for(const g of Object[v(0x267)](j))j[g]=P(j[g]);return{'name':D[v(0x15a)]||v(0x1a6),'patch':{'theme':[v(0x20a),'light',v(0x143)][v(0x1bd)](D[v(0x252)])?D[v(0x252)]:v(0x20a),'accent':P(D[v(0x138)])||v(0x1a7),'look':z}};}export function sidebarLayout(l,D=settings['get']()[q(0x22d)]?.[q(0x1de)]||{}){const V=q,W=l[V(0x26d)](j=>j['id']);let J=(D[V(0x13e)]||[])['filter'](j=>W['includes'](j));for(let j=0x0;j<W['length'];j++){if(J[V(0x1bd)](W[j]))continue;const x=W['slice'](0x0,j)[V(0x1bf)]()['find'](X=>J[V(0x1bd)](X));J[V(0x242)](x?J[V(0x1da)](x)+0x1:0x0,0x0,W[j]);}const z=Object['fromEntries'](l[V(0x26d)](X=>[X['id'],X])),P=new Set(D[V(0x1b0)]||[]),n=settings['get']()['phone']?.[V(0x233)]===!![],S=[];for(const X of J){const F=z[X];if(P[V(0x25d)](X)&&X!==V(0x157)&&X!==V(0x1dd))continue;if(F[V(0x23d)]&&!n)continue;const U=F[V(0x18e)]==='$bottom'?'$bottom':D[V(0x1a8)]?.[X]??F[V(0x18e)];let f=S[V(0x13b)](s=>s['group']===U);if(!f)S['push'](f={'group':U,'items':[]});f[V(0x276)][V(0x1c9)]({...F,'title':D['names']?.[X]||F[V(0x13f)],'icon':D['icons']?.[X]||F['icon'],'color':D[V(0x1cf)]?.[X]||null});}return S;}export function sidebarOrder(l,D=settings['get']()['look']?.['sidebar']||{}){const a=q,W=sidebarLayout(l,{...D,'hidden':[]});return W['flatMap'](J=>J[a(0x276)][a(0x26d)](z=>z['id']));}
+import { settings } from './api.js';
+import { start as o, CANVAS_KINDS } from './live-canvas.js';
+export const TOKENS = [
+  ['bg', '--bg', 'Фон окна'],
+  ['bg2', '--bg-2', 'Фон меню и заголовка'],
+  ['panel', '--panel', 'Карточки'],
+  ['panel2', '--panel-2', 'Кнопки и поля второго плана'],
+  ['hover', '--hover', 'Наведение'],
+  ['border', '--border', 'Рамки'],
+  ['border2', '--border-2', 'Рамки элементов'],
+  ['text', '--text', 'Текст'],
+  ['text2', '--text-2', 'Текст второго плана'],
+  ['text3', '--text-3', 'Подписи'],
+  ['input', '--input', 'Поля ввода'],
+  ['scroll', '--scroll', 'Полосы прокрутки'],
+];
+export const FONTS = [
+  ['', 'Segoe UI Variable (по умолчанию)'],
+  ["'Segoe UI', sans-serif", 'Segoe UI'],
+  ["Inter, 'Segoe UI', sans-serif", 'Inter'],
+  ["'JetBrains Mono', 'Cascadia Code', monospace", 'JetBrains Mono'],
+  ["'Cascadia Code', Consolas, monospace", 'Cascadia Code'],
+  ["Bahnschrift, 'Segoe UI', sans-serif", 'Bahnschrift'],
+  ["'Trebuchet MS', sans-serif", 'Trebuchet MS'],
+  ['Verdana, sans-serif', 'Verdana'],
+  ['Georgia, serif', 'Georgia'],
+  ["'Comic Sans MS', cursive", 'Comic Sans MS'],
+];
+const DARK = {
+    bg: '#0e1016',
+    bg2: '#12141b',
+    panel: '#171a22',
+    panel2: '#1d212b',
+    hover: '#242936',
+    border: '#272c38',
+    border2: '#323849',
+    text: '#e6e8ef',
+    text2: '#a3a9b8',
+    text3: '#6f7686',
+    input: '#11131a',
+    scroll: '#2c3241',
+  },
+  LIGHT = {
+    bg: '#f4f5f9',
+    bg2: '#ffffff',
+    panel: '#ffffff',
+    panel2: '#f6f7fb',
+    hover: '#eceef5',
+    border: '#e2e5ee',
+    border2: '#d3d7e3',
+    text: '#1b1e27',
+    text2: '#565d6e',
+    text3: '#8b92a3',
+    input: '#ffffff',
+    scroll: '#cdd2de',
+  };
+export const BASE = {
+  dark: DARK,
+  light: LIGHT,
+};
+export const PRESETS = [
+  {
+    id: 'default',
+    name: 'OmniDesk',
+    mode: 'dark',
+    accent: '#7c5cff',
+    accent2: '#3b82f6',
+    colors: {},
+    radius: 10,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'light',
+    name: 'Светлая',
+    mode: 'light',
+    accent: '#3b82f6',
+    accent2: '#7c5cff',
+    colors: {},
+    radius: 10,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'midnight',
+    name: 'Полночь',
+    mode: 'dark',
+    accent: '#5b8cff',
+    accent2: '#22d3ee',
+    colors: {
+      bg: '#070b16',
+      bg2: '#0a1020',
+      panel: '#0f1729',
+      panel2: '#142038',
+      hover: '#1b2a48',
+      border: '#18233d',
+      border2: '#223156',
+      text: '#e3ebff',
+      text2: '#9fb0d6',
+      text3: '#62739b',
+      input: '#0a1222',
+      scroll: '#22314f',
+    },
+    radius: 12,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'graphite',
+    name: 'Графит',
+    mode: 'dark',
+    accent: '#e5e7eb',
+    accent2: '#9ca3af',
+    colors: {
+      bg: '#111111',
+      bg2: '#161616',
+      panel: '#1c1c1c',
+      panel2: '#232323',
+      hover: '#2b2b2b',
+      border: '#2a2a2a',
+      border2: '#363636',
+      text: '#ededed',
+      text2: '#a8a8a8',
+      text3: '#6e6e6e',
+      input: '#141414',
+      scroll: '#333',
+    },
+    accentText: '#111111',
+    radius: 6,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'none',
+  },
+  {
+    id: 'north',
+    name: 'Северная',
+    mode: 'dark',
+    accent: '#88c0d0',
+    accent2: '#81a1c1',
+    colors: {
+      bg: '#2e3440',
+      bg2: '#2b313c',
+      panel: '#3b4252',
+      panel2: '#434c5e',
+      hover: '#4c566a',
+      border: '#3f4757',
+      border2: '#4c566a',
+      text: '#eceff4',
+      text2: '#d8dee9',
+      text3: '#9aa3b5',
+      input: '#2e3440',
+      scroll: '#4c566a',
+    },
+    accentText: '#2e3440',
+    radius: 8,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'forest',
+    name: 'Лес',
+    mode: 'dark',
+    accent: '#4ade80',
+    accent2: '#a3e635',
+    colors: {
+      bg: '#0b120e',
+      bg2: '#0e1712',
+      panel: '#132019',
+      panel2: '#192a20',
+      hover: '#21372a',
+      border: '#1d2e24',
+      border2: '#28402f',
+      text: '#e2f3e8',
+      text2: '#a3c4ae',
+      text3: '#668a72',
+      input: '#0c1510',
+      scroll: '#28402f',
+    },
+    accentText: '#08240f',
+    radius: 14,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'sunset',
+    name: 'Закат',
+    mode: 'dark',
+    accent: '#fb7185',
+    accent2: '#f59e0b',
+    colors: {
+      bg: '#170d12',
+      bg2: '#1c1016',
+      panel: '#24141c',
+      panel2: '#2d1923',
+      hover: '#3a202d',
+      border: '#33202a',
+      border2: '#462a38',
+      text: '#fbe7ee',
+      text2: '#d6a9b9',
+      text3: '#9a6f80',
+      input: '#1a0f14',
+      scroll: '#462a38',
+    },
+    radius: 16,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'strong',
+  },
+  {
+    id: 'neon',
+    name: 'Неон',
+    mode: 'dark',
+    accent: '#f0abfc',
+    accent2: '#22d3ee',
+    colors: {
+      bg: '#09040f',
+      bg2: '#0d0716',
+      panel: '#140b22',
+      panel2: '#1c1030',
+      hover: '#28173f',
+      border: '#2a1745',
+      border2: '#3d2163',
+      text: '#f5e9ff',
+      text2: '#c7a6e6',
+      text3: '#8a6aab',
+      input: '#0c0615',
+      scroll: '#3d2163',
+    },
+    accentText: '#1a0526',
+    radius: 4,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'glow',
+    bg: {
+      type: 'gradient',
+      gradient: ['#1a0533', '#03111f', 160],
+      dim: 0,
+    },
+  },
+  {
+    id: 'sakura',
+    name: 'Сакура',
+    mode: 'light',
+    accent: '#ec4899',
+    accent2: '#a855f7',
+    colors: {
+      bg: '#fdf2f6',
+      bg2: '#fff7fa',
+      panel: '#ffffff',
+      panel2: '#fdf0f5',
+      hover: '#fbe3ec',
+      border: '#f6d7e3',
+      border2: '#efc3d4',
+      text: '#3b1d2b',
+      text2: '#7d5266',
+      text3: '#b08597',
+      input: '#ffffff',
+      scroll: '#efc3d4',
+    },
+    radius: 18,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'coffee',
+    name: 'Кофе',
+    mode: 'dark',
+    accent: '#d4a373',
+    accent2: '#e9c46a',
+    colors: {
+      bg: '#14100c',
+      bg2: '#18130f',
+      panel: '#201913',
+      panel2: '#2a2119',
+      hover: '#352a20',
+      border: '#2e251c',
+      border2: '#3e3226',
+      text: '#f3e9de',
+      text2: '#c7b29c',
+      text3: '#8b7864',
+      input: '#17120e',
+      scroll: '#3e3226',
+    },
+    accentText: '#1f1307',
+    radius: 10,
+    glass: 0,
+    blur: 0,
+    material: 'none',
+    shadow: 'soft',
+  },
+  {
+    id: 'glass',
+    name: 'Стекло (Mica)',
+    mode: 'dark',
+    accent: '#60a5fa',
+    accent2: '#a78bfa',
+    colors: {},
+    radius: 12,
+    glass: 0.55,
+    blur: 18,
+    material: 'mica',
+    shadow: 'soft',
+  },
+  {
+    id: 'acrylic',
+    name: 'Акрил',
+    mode: 'system',
+    accent: '#38bdf8',
+    accent2: '#818cf8',
+    colors: {},
+    radius: 12,
+    glass: 0.65,
+    blur: 24,
+    material: 'acrylic',
+    shadow: 'soft',
+  },
+];
+const SHADOWS = {
+  none: 'none',
+  soft: null,
+  strong: '0 14px 44px rgba(0, 0, 0, 0.45)',
+  glow: '0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent), 0 8px 30px color-mix(in srgb, var(--accent) 22%, transparent)',
+};
+export const modeOf = (l) =>
+  l.theme === 'system'
+    ? matchMedia('(prefers-color-scheme: dark)').matches
+      ? 'dark'
+      : 'light'
+    : l.theme || 'dark';
+const SET_VARS = new Set();
+function setVar(l, D, W) {
+  W === undefined || W === null || W === ''
+    ? (l.style.removeProperty(D), SET_VARS.delete(D))
+    : (l.style.setProperty(D, String(W)), SET_VARS.add(D));
+}
+let kind = 'main',
+  bgEl = null,
+  sessionScale = null,
+  baseScaleSeen = null;
+export const SCALE_STEPS = [0.7, 0.75, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5];
+const clampScale = (l) => Math.max(0.7, Math.min(1.5, Number(l) || 1));
+export const defaultScale = () => clampScale(settings.get()?.look?.scale);
+export const currentScale = () => sessionScale ?? defaultScale();
+export function setSessionScale(l) {
+  sessionScale = l == null ? null : clampScale(l);
+  if (sessionScale === defaultScale()) sessionScale = null;
+  applyLook(settings.get());
+}
+let bgKey = '',
+  bgStop = null,
+  bgWatch = 0;
+export function applyLook(l = settings.get()) {
+  const documentElement = document.documentElement,
+    W = l.look || {},
+    J = modeOf(l);
+  documentElement.dataset.theme = J;
+  setVar(documentElement, '--accent', l.accent || null);
+  setVar(documentElement, '--accent-2', W.accent2 || null);
+  setVar(documentElement, '--accent-text', W.accentText || null);
+  const z = (J === 'light' ? W.colorsLight : W.colors) || {};
+  for (const [U, f] of TOKENS) setVar(documentElement, f, z[U] || null);
+  const P = Number(W.radius);
+  setVar(
+    documentElement,
+    '--radius',
+    Number.isFinite(P) && W.radius !== null && W.radius !== undefined ? P + 'px' : null
+  );
+  setVar(
+    documentElement,
+    '--radius-lg',
+    Number.isFinite(P) && W.radius !== null && W.radius !== undefined ? Math.round(P * 1.4) + 'px' : null
+  );
+  setVar(
+    documentElement,
+    '--radius-sm',
+    Number.isFinite(P) && W.radius !== null && W.radius !== undefined
+      ? Math.max(0, Math.round(P * 0.8)) + 'px'
+      : null
+  );
+  setVar(documentElement, '--shadow', SHADOWS[W.shadow] ?? null);
+  documentElement.dataset.shadow = W.shadow || 'soft';
+  setVar(documentElement, '--font', W.font || null);
+  setVar(documentElement, '--mono', W.mono || null);
+  setVar(documentElement, '--fs', W.fontSize ? W.fontSize + 'px' : null);
+  const n = kind === 'main' && W.material && W.material !== 'none' ? W.material : '',
+    S = kind === 'main' ? W.bg?.type || 'none' : 'none',
+    j = S !== 'none',
+    g = Math.max(j ? 0.45 : 0, Math.min(0.9, Number(W.glass) || 0)),
+    m = Math.max(j ? 14 : 0, Number(W.blur) || 0);
+  documentElement.toggleAttribute('data-glass', g > 0 || !!n || j);
+  setVar(documentElement, '--glass-keep', Math.round((1 - g) * 100) + '%');
+  setVar(documentElement, '--glass-blur', m + 'px');
+  if (n) documentElement.dataset.material = n;
+  else delete documentElement.dataset.material;
+  const x = W.anim || {};
+  documentElement.dataset.anim = x.enabled === false ? 'off' : 'on';
+  const X = Math.max(0.25, Math.min(3, Number(x.speed) || 1));
+  setVar(documentElement, '--anim-k', X === 1 ? null : String(1 / X));
+  setVar(documentElement, '--t', X === 1 ? null : Math.round(140 / X) + 'ms ease');
+  if (kind === 'main') {
+    documentElement.dataset.density = W.density || 'normal';
+    const i = clampScale(W.scale);
+    if (baseScaleSeen !== null && i !== baseScaleSeen) sessionScale = null;
+    baseScaleSeen = i;
+    const M = sessionScale ?? i;
+    setVar(documentElement, '--ui-scale', M === 1 ? null : String(M));
+    documentElement.toggleAttribute('data-scaled', M !== 1);
+    const I = W.sidebar || {};
+    setVar(documentElement, '--sidebar-w', I.width ? I.width + 'px' : null);
+    documentElement.toggleAttribute('data-sb-compact', !!I.compact);
+    documentElement.toggleAttribute('data-sb-nogroups', I.groups === false);
+    applyBackground(W.bg || {});
+  }
+  const F = W.widget || {};
+  setVar(documentElement, '--wg-alpha', F.alpha != null ? Math.round(F.alpha * 100) + '%' : null);
+  setVar(documentElement, '--wg-blur', F.blur != null ? F.blur + 'px' : null);
+  setVar(documentElement, '--wg-radius', F.radius != null ? F.radius + 'px' : null);
+  setVar(documentElement, '--wg-border', F.border === false ? 'transparent' : null);
+  setVar(documentElement, '--wg-font', F.font || null);
+  setVar(documentElement, '--wg-accent', F.accent || null);
+  if (kind === 'widget' && F.accent) setVar(documentElement, '--accent', F.accent);
+}
+function applyBackground(l) {
+  const json = JSON.stringify(l);
+  if (json === bgKey) return;
+  bgKey = json;
+  const documentElement = document.documentElement,
+    J = l.type || 'none';
+  documentElement.dataset.bg = J;
+  if (J === 'none' || ((J === 'image' || J === 'video') && !l.src)) {
+    clearInterval(bgWatch);
+    bgStop?.();
+    bgStop = null;
+    bgEl?.remove();
+    bgEl = null;
+    delete documentElement.dataset.bg;
+    return;
+  }
+  !bgEl && ((bgEl = document.createElement('div')), (bgEl.id = 'omni-bg'), document.body.prepend(bgEl));
+  bgStop?.();
+  bgStop = null;
+  bgEl.replaceChildren();
+  const z = (S) =>
+      /^(https?|file|data|blob):/i.test(S)
+        ? S
+        : 'file:///' +
+          String(S)
+            .replace(/\\/g, '/')
+            .replace(/^\/+/, '')
+            .split('/')
+            .map(encodeURIComponent)
+            .join('/')
+            .replace(/^([A-Za-z])%3A/, '$1:'),
+    element = document.createElement(J === 'video' ? 'video' : 'div');
+  element.className = 'omni-bg-media';
+  clearInterval(bgWatch);
+  if (J === 'video') {
+    Object.assign(element, {
+      muted: true,
+      defaultMuted: true,
+      loop: true,
+      autoplay: true,
+      playsInline: true,
+      preload: 'auto',
+      src: z(l.src),
+    });
+    element.setAttribute('loop', '');
+    element.setAttribute('muted', '');
+    const S = () => {
+      try {
+        element.currentTime = 0;
+      } catch {}
+      element.play().catch(() => {});
+    };
+    element.addEventListener('ended', S);
+    let j = -1,
+      g = 0;
+    bgWatch = setInterval(() => {
+      if (!element.isConnected) return clearInterval(bgWatch);
+      if (document.hidden) return;
+      if (element.ended || element.paused) return S();
+      g = element.currentTime === j ? g + 1 : 0;
+      j = element.currentTime;
+      if (g >= 2) {
+        g = 0;
+        if (element.duration && element.duration - element.currentTime < 1) S();
+        else (element.load(), element.play().catch(() => {}));
+      }
+    }, 2000);
+  } else {
+    if (J === 'image') element.style.backgroundImage = 'url("' + z(l.src) + '")';
+    else {
+      if (J === 'color') element.style.background = l.color || '#101418';
+      else {
+        if (J === 'live') {
+          element.classList.add('omni-live', 'live-' + (l.live || 'aurora'));
+          const [m = '#7c5cff', x = '#22d3ee', X = '#0b0f1a'] = l.colors || [];
+          element.style.setProperty('--la', m);
+          element.style.setProperty('--lb', x);
+          element.style.setProperty('--lc', X);
+          if (CANVAS_KINDS.includes(l.live)) {
+            const F = [m, x, X];
+            queueMicrotask(() => {
+              if (element.isConnected) bgStop = o(element, l.live, F);
+            });
+          } else {
+            for (let U = 0; U < 3; U++) element.appendChild(document.createElement('i'));
+          }
+        } else {
+          const [f = '#1e1b4b', s = '#0f172a', M = 135] = l.gradient || [];
+          element.style.backgroundImage = 'linear-gradient(' + M + 'deg, ' + f + ', ' + s + ')';
+        }
+      }
+    }
+  }
+  element.style.objectFit = element.style.backgroundSize = l.fit || 'cover';
+  if (l.blur) element.style.filter = 'blur(' + l.blur + 'px)';
+  if (l.blur) element.style.inset = '-' + l.blur * 2 + 'px';
+  const n = document.createElement('div');
+  n.className = 'omni-bg-dim';
+  n.style.opacity = String(Math.max(0, Math.min(0.95, Number(l.dim ?? 0.35))));
+  bgEl.append(element, n);
+}
+export function initTheme(l = 'main') {
+  kind = l;
+  if (!document.querySelector('link[data-omni-theme]')) {
+    const J = document.createElement('link');
+    J.rel = 'stylesheet';
+    J.href = new URL('../styles/theme.css', import.meta.url).href;
+    J.dataset.omniTheme = '';
+    document.head.appendChild(J);
+  }
+  applyLook(settings.get());
+  settings.onChange((z) => applyLook(z));
+  const D = kind !== 'widget',
+    W = () => {
+      const documentElement = document.documentElement;
+      documentElement.toggleAttribute('data-hidden', document.hidden);
+      if (D) documentElement.classList.toggle('win-blur', !document.hasFocus());
+      const omniBgElement = document.querySelector('#omni-bg video'),
+        n = document.hidden || (D && !document.hasFocus());
+      if (omniBgElement) n ? omniBgElement.pause() : omniBgElement.play().catch(() => {});
+    };
+  document.addEventListener('visibilitychange', W);
+  window.addEventListener('focus', W);
+  window.addEventListener('blur', W);
+  W();
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => applyLook(settings.get()));
+}
+const LOOK_KEYS = [
+  'colors',
+  'colorsLight',
+  'accent2',
+  'accentText',
+  'radius',
+  'shadow',
+  'font',
+  'mono',
+  'fontSize',
+  'glass',
+  'blur',
+  'material',
+  'density',
+  'scale',
+  'bg',
+  'anim',
+  'widget',
+];
+export function presetPatch(l) {
+  const D = Object.fromEntries(TOKENS.map(([J]) => [J, null])),
+    W = l.mode === 'light';
+  return {
+    theme: l.mode || 'dark',
+    accent: l.accent,
+    look: {
+      preset: l.id,
+      accent2: l.accent2 || null,
+      accentText: l.accentText || null,
+      colors: {
+        ...D,
+        ...(W ? {} : l.colors),
+      },
+      colorsLight: {
+        ...D,
+        ...(W ? l.colors : {}),
+      },
+      radius: l.radius ?? null,
+      shadow: l.shadow || 'soft',
+      glass: l.glass || 0,
+      blur: l.blur || 0,
+      material: l.material || 'none',
+      ...presetBg(l),
+      ...(l.font !== undefined
+        ? {
+            font: l.font,
+          }
+        : {}),
+    },
+  };
+}
+function presetBg(l) {
+  if (l.bg)
+    return {
+      bg: {
+        type: 'none',
+        src: '',
+        dim: 0.35,
+        blur: 0,
+        fit: 'cover',
+        gradient: null,
+        ...l.bg,
+        fromPreset: l.id,
+      },
+    };
+  const D = settings.get()?.look?.bg;
+  if (D?.fromPreset)
+    return {
+      bg: {
+        type: 'none',
+        src: '',
+        gradient: null,
+        fromPreset: null,
+      },
+    };
+  return {};
+}
+export function exportTheme(l = settings.get(), D = 'Моя тема') {
+  const W = l.look || {},
+    J = {
+      omnidesk: 'theme',
+      v: 1,
+      name: D,
+      mode: l.theme || 'dark',
+      accent: l.accent || '#7c5cff',
+    };
+  for (const z of LOOK_KEYS) if (W[z] !== undefined && W[z] !== null) J[z] = W[z];
+  if (J.bg?.type === 'image' || J.bg?.type === 'video')
+    J.bg = {
+      ...J.bg,
+      src: '',
+    };
+  return J;
+}
+export const themeCode = (l) =>
+  'OMNI-THEME:' +
+  btoa(unescape(encodeURIComponent(JSON.stringify(l))))
+    .replace(/\+/g, '-')
+    .replace(/\//g, '_')
+    .replace(/=+$/, '');
+export function parseTheme(l) {
+  let D;
+  const W = String(l || '').trim();
+  try {
+    if (/^OMNI-THEME:/i.test(W)) {
+      const n = W.slice(11).replace(/-/g, '+').replace(/_/g, '/');
+      D = JSON.parse(decodeURIComponent(escape(atob(n + '==='.slice((n.length + 3) % 4)))));
+    } else D = JSON.parse(W);
+  } catch {
+    throw new Error('Это не код и не JSON темы OmniDesk');
+  }
+  if (!D || typeof D !== 'object' || (D.omnidesk && D.omnidesk !== 'theme'))
+    throw new Error('В файле нет темы OmniDesk');
+  const J = Object.fromEntries(TOKENS.map(([S]) => [S, null])),
+    z = {
+      preset: null,
+    };
+  for (const S of LOOK_KEYS) if (D[S] !== undefined) z[S] = D[S];
+  z.colors = {
+    ...J,
+    ...(D.colors || {}),
+  };
+  z.colorsLight = {
+    ...J,
+    ...(D.colorsLight || {}),
+  };
+  const P = (j) =>
+    typeof j === 'string' && /^(#[0-9a-f]{3,8}|rgba?\([^;{}]*\)|hsla?\([^;{}]*\))$/i.test(j.trim())
+      ? j.trim()
+      : null;
+  for (const j of [z.colors, z.colorsLight]) for (const g of Object.keys(j)) j[g] = P(j[g]);
+  return {
+    name: D.name || 'Тема',
+    patch: {
+      theme: ['dark', 'light', 'system'].includes(D.mode) ? D.mode : 'dark',
+      accent: P(D.accent) || '#7c5cff',
+      look: z,
+    },
+  };
+}
+export function sidebarLayout(l, D = settings.get().look?.sidebar || {}) {
+  const W = l.map((j) => j.id);
+  let J = (D.order || []).filter((j) => W.includes(j));
+  for (let j = 0; j < W.length; j++) {
+    if (J.includes(W[j])) continue;
+    const x = W.slice(0, j)
+      .reverse()
+      .find((X) => J.includes(X));
+    J.splice(x ? J.indexOf(x) + 1 : 0, 0, W[j]);
+  }
+  const z = Object.fromEntries(l.map((X) => [X.id, X])),
+    P = new Set(D.hidden || []),
+    n = settings.get().phone?.modules === true,
+    S = [];
+  for (const X of J) {
+    const F = z[X];
+    if (P.has(X) && X !== 'settings' && X !== 'customize') continue;
+    if (F.phone && !n) continue;
+    const U = F.group === '$bottom' ? '$bottom' : (D.groups?.[X] ?? F.group);
+    let f = S.find((s) => s.group === U);
+    if (!f)
+      S.push(
+        (f = {
+          group: U,
+          items: [],
+        })
+      );
+    f.items.push({
+      ...F,
+      title: D.names?.[X] || F.title,
+      icon: D.icons?.[X] || F.icon,
+      color: D.colors?.[X] || null,
+    });
+  }
+  return S;
+}
+export function sidebarOrder(l, D = settings.get().look?.sidebar || {}) {
+  const W = sidebarLayout(l, {
+    ...D,
+    hidden: [],
+  });
+  return W.flatMap((J) => J.items.map((z) => z.id));
+}

@@ -1,1 +1,129 @@
-const P=E;(function(o,l){const z=E,D=o();while(!![]){try{const W=parseInt(z(0x1a1))/0x1+-parseInt(z(0x16f))/0x2*(parseInt(z(0x16c))/0x3)+-parseInt(z(0x175))/0x4+parseInt(z(0x189))/0x5*(-parseInt(z(0x185))/0x6)+-parseInt(z(0x18f))/0x7*(parseInt(z(0x17a))/0x8)+-parseInt(z(0x197))/0x9*(parseInt(z(0x18a))/0xa)+parseInt(z(0x176))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x5cd32));let backendUrl=P(0x191),backendToken='',currentSpeed=0xa,currentPrecision=![],isUpdating=![];const valBadge=document['getElementById'](P(0x166)),sensSlider=document['getElementById']('sensSlider'),btnMinus=document[P(0x1a5)]('btnMinus'),btnPlus=document[P(0x1a5)]('btnPlus'),btnClose=document[P(0x1a5)](P(0x18c)),precisionToggle=document['getElementById']('precisionToggle'),precisionLabel=document[P(0x1a5)](P(0x177)),chips=document[P(0x1a0)](P(0x198));window[P(0x187)]&&window[P(0x187)][P(0x180)]();async function init(){const n=P;try{const o=await window['omni'][n(0x190)]('backend:info');o&&(backendUrl=o[n(0x17f)],backendToken=o['token']);}catch(l){console['error']('Failed\x20to\x20get\x20backend\x20info:',l);}await fetchState(),setupWebSocket();}function E(o,l){const D=p();return E=function(W,J){W=W-0x166;let z=D[W];if(E['UYGAgy']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['VyHeal']=P,o=arguments,E['UYGAgy']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['VyHeal'](z),o[S]=z):z=j,z;},E(o,l);}async function apiRequest(o,l=P(0x199),D=null){const S=P;try{const W=await fetch(backendUrl+S(0x174)+o,{'method':l,'headers':{'Content-Type':S(0x188),'X-Omni-Token':backendToken},'body':D?JSON[S(0x18b)](D):null});return await W[S(0x173)]();}catch(J){return console['error'](S(0x179),o,J),null;}}async function fetchState(){const j=P,o=await apiRequest(j(0x1a4));o&&typeof o[j(0x19a)]===j(0x168)&&applyState(o);}function applyState(o){const g=P;currentSpeed=o[g(0x19a)],currentPrecision=!!o[g(0x184)],sensSlider[g(0x1a2)]=String(currentSpeed),valBadge[g(0x170)]=currentSpeed+'\x20/\x2020',chips[g(0x181)](l=>{const m=g,D=Number(l['dataset'][m(0x19a)]);l[m(0x19d)][m(0x186)]('active',D===currentSpeed);}),precisionToggle['classList']['toggle']('on',currentPrecision),precisionLabel['textContent']='Точность:\x20'+(currentPrecision?g(0x192):g(0x16b));}async function setSpeed(o){const x=P;o=Math[x(0x193)](0x1,Math['min'](0x14,Math['round'](o)));if(o===currentSpeed)return;currentSpeed=o,valBadge[x(0x170)]=currentSpeed+x(0x18e),sensSlider[x(0x1a2)]=String(currentSpeed),chips[x(0x181)](l=>{const X=x,D=Number(l['dataset'][X(0x19a)]);l[X(0x19d)][X(0x186)](X(0x196),D===currentSpeed);}),await apiRequest('/mouse/speed',x(0x16d),{'speed':currentSpeed});}async function togglePrecision(){const F=P,o=!currentPrecision;currentPrecision=o,precisionToggle['classList']['toggle']('on',currentPrecision),precisionLabel['textContent']=F(0x171)+(currentPrecision?'Вкл':F(0x16b)),await apiRequest('/mouse/precision',F(0x16d),{'enabled':o});}function setupWebSocket(){const U=P;if(!backendUrl)return;try{const o=backendUrl[U(0x17b)]('http','ws')+'/ws?token='+backendToken,l=new WebSocket(o);l[U(0x172)]=D=>{const f=U;try{const W=JSON['parse'](D[f(0x178)]);W[f(0x182)]===f(0x19c)&&W[f(0x178)]&&applyState(W[f(0x178)]);}catch{}},l[U(0x169)]=()=>setTimeout(setupWebSocket,0x7d0);}catch{}}let sliderTimeout=null;sensSlider[P(0x18d)](P(0x19b),o=>{const i=P,l=Number(o[i(0x16e)][i(0x1a2)]);currentSpeed=l,valBadge[i(0x170)]=l+i(0x18e),chips[i(0x181)](D=>{const s=i,W=Number(D['dataset'][s(0x19a)]);D[s(0x19d)][s(0x186)](s(0x196),W===currentSpeed);}),clearTimeout(sliderTimeout),sliderTimeout=setTimeout(()=>{const M=i;apiRequest(M(0x1a6),M(0x16d),{'speed':l});},0xf);}),btnMinus[P(0x18d)](P(0x195),()=>setSpeed(currentSpeed-0x1)),btnPlus[P(0x18d)](P(0x195),()=>setSpeed(currentSpeed+0x1)),chips[P(0x181)](o=>{const I=P;o[I(0x18d)](I(0x195),()=>{const u=I,l=Number(o[u(0x19f)][u(0x19a)]);if(l)setSpeed(l);});}),precisionToggle['addEventListener']('click',togglePrecision),btnClose[P(0x18d)]('click',()=>{const q=P;window[q(0x183)][q(0x190)](q(0x16a));}),window[P(0x18d)](P(0x1a3),o=>{const y=P;if(o[y(0x17c)]===y(0x17d))window['omni']['invoke']('mouse:hide-hud');else{if(o['key']===y(0x19e)||o['key']===y(0x167))setSpeed(currentSpeed-0x1);else(o['key']===y(0x194)||o[y(0x17c)]===y(0x17e))&&setSpeed(currentSpeed+0x1);}}),init();function p(){const H=['qxjYB3DeB3DU','BNvTyMvY','B25JBg9Zzq','Bw91C2u6AgLKzs1ODwq','0jlrI9c60lS','m3nWsffova','ue9tva','DgfYz2v0','nJq2mtq2EuHRBeD6','Dgv4DenVBNrLBNq','0klqVTgh0l3qVTgb0ylrJdOG','B25TzxnZywDL','ANnVBG','l2fWAq','nZmWndi4wMTIwNjw','mtiYmZG4nJrrtK5OwLi','ChjLy2LZAw9UtgfIzwW','zgf0yq','qvbjihjLCxvLC3qGzxjYB3i6','ohnfwg1ntW','CMvWBgfJzq','A2v5','rxnJyxbL','qxjYB3DvCa','DxjS','y3jLyxrLswnVBNm','zM9YrwfJAa','DhLWzq','B21UAq','ChjLy2LZAw9U','mZG0nK1wCxHYuG','Dg9Nz2XL','BhvJAwrL','yxbWBgLJyxrPB24VANnVBG','mtG2nurzsLrSsq','nZGWnJqWtwPIC2f5','C3rYAw5NAwz5','yNrUq2XVC2u','ywrKrxzLBNrmAxn0zw5LCG','ic8GmJa','mJeYotu0wMHlChjq','Aw52B2TL','Ahr0CdOVlZeYnY4WlJaUmtO0oda4ma','0jlqUTc7','Bwf4','qxjYB3DsAwDODa','y2XPy2S','ywn0AxzL','nZjeAufZDuG','lMnOAxa','r0vu','C3bLzwq','Aw5WDxq','Bw91C2uUy2HHBMDLza','y2XHC3nmAxn0','qxjYB3Dmzwz0','zgf0yxnLDa','CxvLCNLtzwXLy3rVCKfSBa','nJy3mJKZyM5xzxb0','DMfSDwu','A2v5zg93BG','l21VDxnL','z2v0rwXLBwvUDej5swq','l21VDxnLl3nWzwvK','DMfSqMfKz2u'];p=function(){return H;};return p();}
+let backendUrl = 'http://127.0.0.1:48080',
+  backendToken = '',
+  currentSpeed = 10,
+  currentPrecision = false,
+  isUpdating = false;
+const valBadge = document.getElementById('valBadge'),
+  sensSlider = document.getElementById('sensSlider'),
+  btnMinus = document.getElementById('btnMinus'),
+  btnPlus = document.getElementById('btnPlus'),
+  btnClose = document.getElementById('btnClose'),
+  precisionToggle = document.getElementById('precisionToggle'),
+  precisionLabel = document.getElementById('precisionLabel'),
+  chips = document.querySelectorAll('.chip');
+window.lucide && window.lucide.createIcons();
+async function init() {
+  try {
+    const o = await window.omni.invoke('backend:info');
+    o && ((backendUrl = o.url), (backendToken = o.token));
+  } catch (error) {
+    console.error('Failed to get backend info:', error);
+  }
+  await fetchState();
+  setupWebSocket();
+}
+async function apiRequest(o, l = 'GET', D = null) {
+  try {
+    const response = await fetch(backendUrl + '/api' + o, {
+      method: l,
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Omni-Token': backendToken,
+      },
+      body: D ? JSON.stringify(D) : null,
+    });
+    return await response.json();
+  } catch (error) {
+    console.error('API request error:', o, error);
+    return null;
+  }
+}
+async function fetchState() {
+  const o = await apiRequest('/mouse');
+  o && typeof o.speed === 'number' && applyState(o);
+}
+function applyState(o) {
+  currentSpeed = o.speed;
+  currentPrecision = !!o.precision;
+  sensSlider.value = String(currentSpeed);
+  valBadge.textContent = currentSpeed + ' / 20';
+  chips.forEach((element) => {
+    const D = Number(element.dataset.speed);
+    element.classList.toggle('active', D === currentSpeed);
+  });
+  precisionToggle.classList.toggle('on', currentPrecision);
+  precisionLabel.textContent = 'Точность: ' + (currentPrecision ? 'Вкл' : 'Выкл');
+}
+async function setSpeed(o) {
+  o = Math.max(1, Math.min(20, Math.round(o)));
+  if (o === currentSpeed) return;
+  currentSpeed = o;
+  valBadge.textContent = currentSpeed + ' / 20';
+  sensSlider.value = String(currentSpeed);
+  chips.forEach((element) => {
+    const D = Number(element.dataset.speed);
+    element.classList.toggle('active', D === currentSpeed);
+  });
+  await apiRequest('/mouse/speed', 'POST', {
+    speed: currentSpeed,
+  });
+}
+async function togglePrecision() {
+  const o = !currentPrecision;
+  currentPrecision = o;
+  precisionToggle.classList.toggle('on', currentPrecision);
+  precisionLabel.textContent = 'Точность: ' + (currentPrecision ? 'Вкл' : 'Выкл');
+  await apiRequest('/mouse/precision', 'POST', {
+    enabled: o,
+  });
+}
+function setupWebSocket() {
+  if (!backendUrl) return;
+  try {
+    const o = backendUrl.replace('http', 'ws') + '/ws?token=' + backendToken,
+      socket = new WebSocket(o);
+    socket.onmessage = (D) => {
+      try {
+        const parsed = JSON.parse(D.data);
+        parsed.type === 'mouse.changed' && parsed.data && applyState(parsed.data);
+      } catch {}
+    };
+    socket.onclose = () => setTimeout(setupWebSocket, 2000);
+  } catch {}
+}
+let sliderTimeout = null;
+sensSlider.addEventListener('input', (event) => {
+  const l = Number(event.target.value);
+  currentSpeed = l;
+  valBadge.textContent = l + ' / 20';
+  chips.forEach((element) => {
+    const W = Number(element.dataset.speed);
+    element.classList.toggle('active', W === currentSpeed);
+  });
+  clearTimeout(sliderTimeout);
+  sliderTimeout = setTimeout(() => {
+    apiRequest('/mouse/speed', 'POST', {
+      speed: l,
+    });
+  }, 15);
+});
+btnMinus.addEventListener('click', () => setSpeed(currentSpeed - 1));
+btnPlus.addEventListener('click', () => setSpeed(currentSpeed + 1));
+chips.forEach((o) => {
+  o.addEventListener('click', () => {
+    const l = Number(o.dataset.speed);
+    if (l) setSpeed(l);
+  });
+});
+precisionToggle.addEventListener('click', togglePrecision);
+btnClose.addEventListener('click', () => {
+  window.omni.invoke('mouse:hide-hud');
+});
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') window.omni.invoke('mouse:hide-hud');
+  else {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowDown') setSpeed(currentSpeed - 1);
+    else (event.key === 'ArrowRight' || event.key === 'ArrowUp') && setSpeed(currentSpeed + 1);
+  }
+});
+init();

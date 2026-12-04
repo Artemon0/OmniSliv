@@ -1,1 +1,350 @@
-const c=E;function E(o,l){const D=p();return E=function(W,J){W=W-0x1bb;let z=D[W];if(E['XHesZK']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['zBTLmh']=P,o=arguments,E['XHesZK']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['zBTLmh'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const y=E,D=o();while(!![]){try{const W=-parseInt(y(0x1d8))/0x1+parseInt(y(0x215))/0x2*(-parseInt(y(0x1e7))/0x3)+parseInt(y(0x1f9))/0x4*(parseInt(y(0x1c6))/0x5)+-parseInt(y(0x1cd))/0x6+-parseInt(y(0x1f4))/0x7+-parseInt(y(0x212))/0x8+parseInt(y(0x1d3))/0x9;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x713f8));import{api}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toast,toggle,input,bytes,pickFiles,pickFolder}from'../ui.js';function strength(o){const H=E;let l=0x0;if(o['length']>=0x8)l++;if(o[H(0x1d7)]>=0xc)l++;if(/[a-zа-я]/[H(0x1fd)](o)&&/[A-ZА-Я]/[H(0x1fd)](o))l++;if(/\d/[H(0x1fd)](o))l++;if(/[^\p{L}\p{N}]/u[H(0x1fd)](o))l++;return o[H(0x1d7)]<0x6?0x0:Math[H(0x21e)](0x4,l);}const LEVELS=[[c(0x201),c(0x1cc)],['слабый',c(0x1cc)],['средний',c(0x1db)],[c(0x1be),c(0x1f6)],[c(0x1f2),c(0x1f6)]];export default{async 'mount'(o,l){const Q=c;let D=[];const W=h('div',{'class':Q(0x1bd)}),J=h(Q(0x1dc),{'class':'col'}),z=h('div',{'class':Q(0x1bd)}),P=input({'type':'password','placeholder':Q(0x207)}),n=input({'type':Q(0x21b),'placeholder':Q(0x1e0)}),S=h('div',{'class':'tiny'});let j=![];P[Q(0x1d0)]('input',()=>{const r=Q,F=strength(P[r(0x200)]);S[r(0x20e)]=P[r(0x200)]?r(0x1e9)+LEVELS[F][0x0]:'',S[r(0x1f5)][r(0x206)]=LEVELS[F][0x1];});const g=h('div',{'class':'drop-hint'},icon(Q(0x1bb),0x1a),h(Q(0x1dc),'Перетащите\x20сюда\x20файлы\x20и\x20папки\x20—\x20зашифрованные\x20.omnienc\x20будут\x20расшифрованы,\x20остальные\x20зашифрованы'),h('div',{'class':'row\x20mt-s','style':{'justifyContent':'center'}},btn(Q(0x1e5),{'icon':Q(0x1fc),'onClick':async()=>m(await pickFiles({'multi':!![],'title':Q(0x1ca)}))}),btn(Q(0x1ec),{'icon':Q(0x1c9),'onClick':async()=>{const K=Q,F=await pickFolder(K(0x1d9));if(F)m([F]);}})));g[Q(0x1d0)](Q(0x210),F=>{const Z=Q;F[Z(0x1f8)](),F[Z(0x1c5)](),g['classList'][Z(0x1bc)](Z(0x1ef));}),g['addEventListener'](Q(0x208),()=>g['classList'][Q(0x1dd)](Q(0x1ef))),g[Q(0x1d0)](Q(0x220),F=>{const Y=Q;F[Y(0x1f8)](),F[Y(0x1c5)](),g[Y(0x20c)][Y(0x1dd)](Y(0x1ef)),m([...F[Y(0x20d)][Y(0x21d)]][Y(0x218)](U=>window[Y(0x21c)][Y(0x1c4)](U)));}),clear(o,pageHead(Q(0x1bf),Q(0x1ed),Q(0x1cf)),h(Q(0x1dc),{'class':'grid\x20c2','style':{'alignItems':Q(0x1df)}},h(Q(0x1dc),{'class':Q(0x1bd)},h(Q(0x1dc),{'class':Q(0x209)},g,W),J,z),h('div',{'class':'card\x20col'},h('h3',{'style':{'margin':0x0}},Q(0x1d5)),P,S,n,h(Q(0x1fb),{'class':Q(0x20b),'style':{'gap':'8px'}},toggle(![],F=>j=F),h('div',h('div',Q(0x1c2)),h(Q(0x1dc),{'class':Q(0x1ee)},Q(0x1ff)))),h(Q(0x1dc),{'class':Q(0x221)},icon(Q(0x1e3)),'Пароль\x20нигде\x20не\x20сохраняется.\x20Забудете\x20его\x20—\x20файлы\x20не\x20восстановить\x20никак.\x20Запишите\x20пароль\x20в\x20надёжное\x20место\x20(например,\x20в\x20менеджер\x20паролей).'),h('div',{'class':Q(0x20b)},btn(Q(0x20f),{'icon':Q(0x1bb),'cls':'primary','onClick':()=>X(Q(0x1fe))}),btn('Расшифровать',{'icon':Q(0x1cb),'onClick':()=>X(Q(0x1e6))})))));function m(F){const G=Q;for(const U of F||[])if(U&&!D[G(0x214)](U))D[G(0x1eb)](U);x();}function x(){const t=Q;clear(W,D['map'](F=>h('div',{'class':'mt-row'},icon(F[t(0x211)]()[t(0x1c8)](t(0x1c0))?'file-lock':/\.[^\\/]+$/[t(0x1fd)](F)?'file':'folder',0x10),h(t(0x1dc),{'class':t(0x1da),'title':F},F),btn('',{'icon':'x','cls':'sm\x20ghost\x20icon','title':t(0x205),'onClick':()=>{D=D['filter'](U=>U!==F),x();}}))));}async function X(F){const A=Q,U=D[A(0x1ce)](q=>F===A(0x1e6)===q['toLowerCase']()['endsWith'](A(0x1c0)));if(!U['length'])return toast(F===A(0x1fe)?'Нечего\x20шифровать':A(0x1f3),F===A(0x1fe)?A(0x203):'Добавьте\x20файлы\x20.omnienc',A(0x213));if(F===A(0x1fe)){if(P['value'][A(0x1d7)]<0x6)return toast(A(0x204),A(0x21f),'warning');if(P[A(0x200)]!==n['value'])return toast(A(0x1d4),'',A(0x213));}else{if(!P['value'])return toast(A(0x1c1),'','warning');}const f=Math[A(0x1f7)]()['toString'](0x24)[A(0x217)](0x2,0xa),i=h('i',{'style':{'width':'2%'}}),s=h(A(0x1dc),{'class':'small\x20muted'},F==='encrypt'?A(0x219):A(0x1e2)),M=h('div',{'class':'card\x20col'},s,h('div',{'class':A(0x1e8)},i));J[A(0x1d1)](M);const I=api['on'](A(0x1d6),q=>{const v=A;if(q['id']!==f)return;s['textContent']=q['stage'];if(q['total'])i['style'][v(0x1ea)]=q['percent']+'%';}),u=await guard(()=>api[A(0x1e1)]('/crypt/'+F,{'paths':U,'password':P[A(0x200)],'deleteOriginal':j,'id':f}));I(),M[A(0x1dd)]();if(!u)return;D=D[A(0x1ce)](q=>!U['includes'](q)),x();F===A(0x1e6)&&(P[A(0x200)]='',n[A(0x200)]='');toast(F==='encrypt'?A(0x202):A(0x1f1),u['length']+A(0x1fa),A(0x1e4));for(const q of u)z[A(0x1d1)](h(A(0x1dc),{'class':A(0x1f0)},icon(F===A(0x1fe)?A(0x1bf):'file-check',0x12),h('div',{'class':'grow\x20ellipsis\x20small\x20mono','title':q[A(0x20a)]},q['output']),q[A(0x1c7)]?h(A(0x21a),{'class':A(0x1ee)},bytes(q[A(0x1c7)])):null,btn('Показать',{'cls':'sm','icon':A(0x216),'onClick':()=>window[A(0x21c)][A(0x1de)]('shell:show',q['output'])})));}this[Q(0x222)]=F=>{const V=Q;if(F?.[V(0x1c3)])m(F[V(0x1c3)]);},this[Q(0x222)](l?.[Q(0x1d2)]);},'show'(o){const a=c;this[a(0x222)]?.(o);}};function p(){const d=['C3vJy2vZCW','0ktqSnc50lVrIW','zgvJCNLWDa','m1jWrgzjqG','ChjVz3jLC3m','0j3qSnc00zhqTTc90l7rGDgc0yW6ia','D2LKDgG','ChvZAa','0j/qSnc/0lRqSa','0kJqUnge0ydqVTcY0ldqVDc40luG0ytqSnc50lVqVTcY','DgLUEsbTDxrLza','B3zLCG','y2fYzcbTDc1YB3C','0kdqSngb0yJqUnge0ydqVTcY0ldqVDc+','0l7rGTc70lJrH9c90yVqUq','0j3qTDgh0lxqS9c+inga0ldrGDgi0lJrHnga0l7qSTgl0llqSngc0yW','ndaYota5nvzUrfLYsa','C3r5Bgu','DMfYkc0TB2SP','CMfUzg9T','ChjLDMvUDerLzMf1Bhq','mtiXmdK0mefSCK5SsW','ingi0yiU','BgfIzwW','zMLSzs1WBhvZ','DgvZDa','zw5JCNLWDa','0ktqSnc50lVrIYdqV9c10ydqTDc30ldqV9c40yhrI9cY0ldrJTgc0yhrJYdqVDgd0lVrJ9c80lGG0lGG0ypqTncW0lVrJ9go0ylrGDgpicJqVDcWifntrcdqV9c+0lVqVDgd0y4G0l3qTDcY0l7rGDgb0ylqSnc90l7qSTc40lZqVTgb0ylrJcdqVDc1incZ0ldrGncW0l3rGTc40ydrG9c10yiG0l3qUcdqVTc00l3qScdqV9ga0l7qS9ga0ldqVnc80laP','DMfSDwu','0yhqU9c40yJqUTc+0lWG0lRqVTga0l7rGTc60lJqUq','0jFqSngi0lJrHnga0l7qSTcW0l3qVG','0jtqVTcX0ldqSTgm0ylqTsdrHncW0lNqU9glinc40lVqUcdqV9cW0l/qUTc4','0j/qSnga0l7qU9gmingb0lVqUngi0lRqVTc8inc60l7rGnc+0ylqUTc40lK','0kpqSDga0ldrGTgm','y29SB3i','0j/qSnga0l7qU9gmicJqVnc40l3qUnc80ypqVca2ingb0lJqVncY0l7qU9c+0liP','zhjHz2XLyxzL','y2fYzcbJB2W','B3v0Chv0','CM93','y2XHC3nmAxn0','zgf0yvrYyw5ZzMvY','Dgv4DenVBNrLBNq','0jFqSngi0lJrHnga0l7qSTcW0ylrJa','zhjHz292zxi','Dg9mB3DLCKnHC2u','mZm0odi1nKrNCvfkCa','D2fYBMLUzW','Aw5JBhvKzxm','mtu5mdm5mg5pChrgzq','zM9SzgvYlxnLyxjJAa','C2XPy2u','BwfW','0kJqUnge0ydqVTcY0ldqVDc40lxIGky','C3bHBG','CgfZC3DVCMq','B21UAq','zMLSzxm','BwLU','0jZqUnc90lJqVngd0lWGnIdrGDc40lZqSTc+0lVqVTcY','zhjVCa','yMfUBMvYihDHCM4','B3bLBG','Bg9JAW','ywrK','y29S','0yxqVTga0l7rInc40lK','zMLSzs1SB2nR','lM9TBMLLBMm','0jlqSTc10ltqUngc0luG0l/qSnga0l7qU9gm','0kpqTncW0lVqUngc0yWG0l7rGnc40lpqUnc90ldqU9glinc/0l7rGDc70luG0yJqUnge0ydqVTcY0ldqVDc40y8','Cgf0Ahm','Cgf0AezVCKzPBgu','C3rVCfbYB3bHz2f0Aw9U','nuPNwNb1BG','C2L6zq','zw5KC1DPDgG','zM9SzgvYlxbSDxm','0kFrGTc+inc30ldrInc40ytrGnc+0llqSngc0yWG0lJqU9c4inga0ldrGDgi0lJrHnga0l7qSTcW0ylrJa','Bg9JAY1VCgvU','DMfYkc0TzgfUz2vYkq','mJa3nJm0ogTpuhPbBa','zMLSDgvY','0ktqSnc50lVrIYdqUcdqV9cW0l/qUTc4inc/0l7qTcdqV9cW0ydqVTc70lxqVdOGquvtlti1nIdIGjqG0lhqTDc3inc/0ldrGnc+0lVrJYdqUngfinc90luG0l7rGTc60ydqVTc10yiG0l3qUnc60ylqVIWG0llqUTc70y7rH9cW0y8Gt21UAurLC2S','ywrKrxzLBNrmAxn0zw5LCG','ChjLCgvUza','CgfYyw1Z','mJC2mtK5mZHOuvvWvNK','0j/qSnga0l7qU9c4inc90luG0yhqVTcY0l/qSnc00ldrJTgc','0j/qSnga0l7qU9gm','y3j5ChqUChjVz3jLC3m','BgvUz3rO','nZCYmZGZqwLtswL0','0j/qSnc/0lRqScdqTnc70y8G0yJqUnge0ydqVTcY0ldqVDc40y8','z3jVDYbLBgXPChnPCYbZBwfSBcbTB25V','DMfYkc0TD2fYBIK','zgL2','CMvTB3zL','Aw52B2TL','C3rHCNq','0j/qSnga0l7qU9gminc10yNrKsdrGncW0lC','Cg9ZDa','0kdqSngb0yJqUnge0ydqVTcY0lRqSokaPG','ywXLCNqTDhjPyw5NBgu'];p=function(){return d;};return p();}
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toast,
+  toggle,
+  input,
+  bytes,
+  pickFiles,
+  pickFolder,
+} from '../ui.js';
+function strength(o) {
+  let l = 0;
+  if (o.length >= 8) l++;
+  if (o.length >= 12) l++;
+  if (/[a-zа-я]/.test(o) && /[A-ZА-Я]/.test(o)) l++;
+  if (/\d/.test(o)) l++;
+  if (/[^\p{L}\p{N}]/u.test(o)) l++;
+  return o.length < 6 ? 0 : Math.min(4, l);
+}
+const LEVELS = [
+  ['слишком короткий', 'var(--danger)'],
+  ['слабый', 'var(--danger)'],
+  ['средний', 'var(--warn)'],
+  ['хороший', 'var(--ok)'],
+  ['отличный', 'var(--ok)'],
+];
+export default {
+  async mount(root, context) {
+    let D = [];
+    const W = h('div', {
+        class: 'col',
+      }),
+      J = h('div', {
+        class: 'col',
+      }),
+      z = h('div', {
+        class: 'col',
+      }),
+      P = input({
+        type: 'password',
+        placeholder: 'Пароль (минимум 6 символов)',
+      }),
+      n = input({
+        type: 'password',
+        placeholder: 'Пароль ещё раз',
+      }),
+      S = h('div', {
+        class: 'tiny',
+      });
+    let j = false;
+    P.addEventListener('input', () => {
+      const F = strength(P.value);
+      S.textContent = P.value ? 'Надёжность: ' + LEVELS[F][0] : '';
+      S.style.color = LEVELS[F][1];
+    });
+    const dropHintElement = h(
+      'div',
+      {
+        class: 'drop-hint',
+      },
+      icon('lock', 26),
+      h(
+        'div',
+        'Перетащите сюда файлы и папки — зашифрованные .omnienc будут расшифрованы, остальные зашифрованы'
+      ),
+      h(
+        'div',
+        {
+          class: 'row mt-s',
+          style: {
+            justifyContent: 'center',
+          },
+        },
+        btn('Файлы', {
+          icon: 'file-plus',
+          onClick: async () =>
+            m(
+              await pickFiles({
+                multi: true,
+                title: 'Что зашифровать или расшифровать',
+              })
+            ),
+        }),
+        btn('Папка', {
+          icon: 'folder-plus',
+          onClick: async () => {
+            const F = await pickFolder('Папка для шифрования');
+            if (F) m([F]);
+          },
+        })
+      )
+    );
+    dropHintElement.addEventListener('dragover', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      dropHintElement.classList.add('over');
+    });
+    dropHintElement.addEventListener('dragleave', () => dropHintElement.classList.remove('over'));
+    dropHintElement.addEventListener('drop', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      dropHintElement.classList.remove('over');
+      m([...event.dataTransfer.files].map((U) => window.omni.pathForFile(U)));
+    });
+    clear(
+      root,
+      pageHead(
+        'file-lock',
+        'Шифрование файлов',
+        'Файлы и папки под паролем: AES-256 — без пароля их не откроет никто, включая OmniDesk'
+      ),
+      h(
+        'div',
+        {
+          class: 'grid c2',
+          style: {
+            alignItems: 'start',
+          },
+        },
+        h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            dropHintElement,
+            W
+          ),
+          J,
+          z
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Пароль'
+          ),
+          P,
+          S,
+          n,
+          h(
+            'label',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+              },
+            },
+            toggle(false, (F) => (j = F)),
+            h(
+              'div',
+              h('div', 'Удалить оригиналы после шифрования'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Файлы перезаписываются нулями и удаляются (на SSD полную невосстановимость не гарантирует ни одна программа)'
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('alert-triangle'),
+            'Пароль нигде не сохраняется. Забудете его — файлы не восстановить никак. Запишите пароль в надёжное место (например, в менеджер паролей).'
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Зашифровать', {
+              icon: 'lock',
+              cls: 'primary',
+              onClick: () => X('encrypt'),
+            }),
+            btn('Расшифровать', {
+              icon: 'lock-open',
+              onClick: () => X('decrypt'),
+            })
+          )
+        )
+      )
+    );
+    function m(F) {
+      for (const U of F || []) if (U && !D.includes(U)) D.push(U);
+      x();
+    }
+    function x() {
+      clear(
+        W,
+        D.map((F) =>
+          h(
+            'div',
+            {
+              class: 'mt-row',
+            },
+            icon(
+              F.toLowerCase().endsWith('.omnienc')
+                ? 'file-lock'
+                : /\.[^\\/]+$/.test(F)
+                  ? 'file'
+                  : 'folder',
+              16
+            ),
+            h(
+              'div',
+              {
+                class: 'grow ellipsis small mono',
+                title: F,
+              },
+              F
+            ),
+            btn('', {
+              icon: 'x',
+              cls: 'sm ghost icon',
+              title: 'Убрать',
+              onClick: () => {
+                D = D.filter((U) => U !== F);
+                x();
+              },
+            })
+          )
+        )
+      );
+    }
+    async function X(F) {
+      const U = D.filter((q) => (F === 'decrypt') === q.toLowerCase().endsWith('.omnienc'));
+      if (!U.length)
+        return toast(
+          F === 'encrypt' ? 'Нечего шифровать' : 'Нечего расшифровывать',
+          F === 'encrypt' ? 'Добавьте файлы или папки' : 'Добавьте файлы .omnienc',
+          'warning'
+        );
+      if (F === 'encrypt') {
+        if (P.value.length < 6) return toast('Пароль слишком короткий', 'Минимум 6 символов', 'warning');
+        if (P.value !== n.value) return toast('Пароли не совпадают', '', 'warning');
+      } else {
+        if (!P.value) return toast('Введите пароль', '', 'warning');
+      }
+      const f = Math.random().toString(36).slice(2, 10),
+        i = h('i', {
+          style: {
+            width: '2%',
+          },
+        }),
+        s = h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          F === 'encrypt' ? 'Шифрование…' : 'Расшифровка…'
+        ),
+        M = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          s,
+          h(
+            'div',
+            {
+              class: 'progress',
+            },
+            i
+          )
+        );
+      J.prepend(M);
+      const I = api.on('crypt.progress', (q) => {
+          if (q.id !== f) return;
+          s.textContent = q.stage;
+          if (q.total) i.style.width = q.percent + '%';
+        }),
+        u = await guard(() =>
+          api.post('/crypt/' + F, {
+            paths: U,
+            password: P.value,
+            deleteOriginal: j,
+            id: f,
+          })
+        );
+      I();
+      M.remove();
+      if (!u) return;
+      D = D.filter((q) => !U.includes(q));
+      x();
+      F === 'decrypt' && ((P.value = ''), (n.value = ''));
+      toast(F === 'encrypt' ? 'Зашифровано' : 'Расшифровано', u.length + ' шт.', 'success');
+      for (const q of u)
+        z.prepend(
+          h(
+            'div',
+            {
+              class: 'card mt-row',
+            },
+            icon(F === 'encrypt' ? 'file-lock' : 'file-check', 18),
+            h(
+              'div',
+              {
+                class: 'grow ellipsis small mono',
+                title: q.output,
+              },
+              q.output
+            ),
+            q.size
+              ? h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  bytes(q.size)
+                )
+              : null,
+            btn('Показать', {
+              cls: 'sm',
+              icon: 'folder-search',
+              onClick: () => window.omni.invoke('shell:show', q.output),
+            })
+          )
+        );
+    }
+    this.open = (F) => {
+      if (F?.paths) m(F.paths);
+    };
+    this.open(context?.params);
+  },
+  show(params) {
+    this.open?.(params);
+  },
+};

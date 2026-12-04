@@ -1,1 +1,963 @@
-function p(){const pr=['zwrPDg9Y','iZDJnwnMzG','Bxv0zwq','y2HHBMDLCW','0jlqSTc+0lqG0liG0l/rGnc+0yBqTDgb0yeGkhn0zgLUksdqUnc70lGG0lRqVTc80ldqVDc00laG0ltqU9gpinc30ldqV9gd0yhqUTcWincYinc/0ldqV9c60luG0l/rGnc+0lxqUTgc0ldIGky','l2zZl3DYAxrL','zMLUza','ChjVAMvJDeLK','DMfSDwu','lNzZ','yxbWzw5K','DMfYkc0TDgv4Dc0Zkq','CgX1CW','DhLWzxm','y29UC29Szq','CM93ihnTywXSig11DgvK','mtnWEa','BwfW','0jRqVTc90yhqVTc70yW','y29SB3i','BM93','z3jVDW','Dgv4Da','C20Gz2HVC3qGAwnVBIbKyw5Nzxi','C3LZDgvT','mta2mJK4n0f0C2Xqza','l3bYB2PLy3rZl2LKzxm','y29TBwfUzhm','CgOTyM9KEq','Bg9JywXLq29TCgfYzq','ywrK','CM93ihDYyxaGCgOTCNvUDgfICW','DgfYz2v0','0j3qSngb0ylrGnc+0lJrGTgminc60l7qVncW0l3qTngl','mtqWChG','C20GChjPBwfYEq','AxneAxi','0jRqVTc80ldqVDc00yS','ChjVyY5VDxrWDxq','mJq5vuXStg9l','ChjLDMvUDerLzMf1Bhq','CgLUBMvK','nJHpyMHdD0S','zwXSAxbZAxm','ndG1mZG3tM9PEuHS','B2jQ','CM93','DgLUEsbTDxrLzcbTB25VigvSBgLWC2LZ','0jtqVTcX0ldqSTc40ylrJa','y3DK','CgOTD29YAW','ChjPBwfYEq','y2XPzw50sgvPz2H0','y2HLDNjVBI1YAwDODa','B21UAq','B3bLBMvKqxq','Cgf0Aa','lNzLBNy','y3jLyxrLtw9KzwW','ntiWChG','CMvWBgfJzunOAwXKCMvU','AxrLBxm','Aw52B2TL','C20GAwnVBIbWCMLTyxj5','yxrVBq','DhjPyw5NBgu','C3bSAxq','mZzjtLP3vwe','0jlrI9cX0lxrGnc40ylqTsdrHncW0lNqUYdrGDc70lxqSTcW','0j3qSnc30llqSnc90lJqTq','0j/qSnc/0lRqScdqV9ga0l7qTDc60ylqSa','s2v5uW','mti2AfHhzhbg','l3n0B3a','DMfYkc0TywnJzw50kq','zM9SzgvYlw9Wzw4','C2TPCefKza','z2L0lwjYyw5JAa','ywrKq29TBwfUza','Dgv4DenVBNrLBNq','0khrGTc+0l8','zM9SzgvYlwDPDc0Y','C2v0','q2fZy2fKAweGq29KzsWGq29UC29SyxmSig1VBM9ZCgfJzq','lY8G0jlrI9cX0lxrGnc40ylqTsdrHncW0lNqUYdqSIdqTnc10ydqTDcY0luG0yhqU9c10llqSa','CM93ihDYyxa','y29SB3iTzg90','y3jLyxrL','x19WEwnHy2HLx18','Dw5ZAgLMDa','DgvYBsbWAI10zxjT','C2nYB2XSsgvPz2H0','l2zZl3jLywq/','CgOTBgL2zq','yxbWlxDPBMrVDW','0j7rGDgc0ldqVDc+0llqUngc0yW','C3bHBG','zgvS','ChvZAa','s2v5q29Kzq','CMvWBgfJzq','imk3inc60l7qVncW0l3qTdOG','Bw9UBW','AgfZ','mZjWEa','l2LUChv0','l2zZl2XPC3q/','mtaWjq','l3bYB2PLy3rZl2rLDgvJDa','y2f0y2G','imk3ia','AxndB25Uzwn0zwq','mta4DuziDND4','Aw5MBW','CgOTy29UC29Szq','z2v0vMfSDwu','BMfTzq','y21K','0j3qSngb0ylrGnc+0lNqUTc4inc/0ydqVTc10lRrGTcW','zxjY','l3bYB2PLy3rZlW','0ktqSnc50lVrIYdqUcdrGnc10ltqSnc60ylqVTga','Dg9VBgjHCG','0jRqVTc80ldqVDc00ySG0lFqSnc/0yprGDc60la','Cgf0y2G','ChjVyY5JAgfUz2vK','C3rVCMu','yMLU','C2XPy2u','yNjHBMnO','CgOTy21K','C3rVCfbYB3bHz2f0Aw9U','0j7qSDc90l7qSTc70lxqVDc+','zw1WDhK','Agv4ywDVBG','CgLU','C3f1yxjL','CMvWBW','nti4CgTRzePA','zxHL','CgOTzMLSzxnWBgL0','z2v0','ywXS','Aw5WDxqGz3jVDYbTB25V','CgOTzwrPDg9Y','Bg9JywXOB3n0','ChjVAMvJDhm','BgvUz3rO','CgOTAgvHza','zgL2','0jRqVTc80ldqVDc00ySG0l3qTsdqVDcW0lNqTnc10l3rIYdIGjqG0ltqVTcX0ldqSTgm0ylqTsdrGDcY0l7qUa','0khqVTgf0ydqSnc90lxqVDc+','y2HPBgroB2rLCW','zMLSDgvY','C20GzgfUz2vY','BM9Kzv9TB2r1BgvZ','mtKWmLrAzLDACa','0jtqVTcX0ldqSTc40ylrJcdqUTc+0lZqSnc90ltrGW','CgOTBgLZDa','mtjWEa','l3bYB2PLy3rZl29Wzw4','l3j1BNmV','zMLSzxm','z2v0tw9KzwW','zM9SzgvYlwnVzgu','zM9SzgvYlxbSDxm','0yFqUngb0ylqVG','Aw5WDxq','CgOTzMLSzxm','0j7rGTc80lxqVDcW','yMLUyxj5','AgfZAa','WRSG0lJqTYdrGDc/0lJrGDc60la/incK0ldqUDc70ySG0l/rGnc+0lxqUTgc0laG0l3qTsdrG9c00ldqU9gp0y7rGTgb0y8U','q3rYBenTza','imk3imkR','mJaXmJe5n1DbAvDVsq','zxHWBg9Yzxi','0jRqVTc80ldqVDc0oIa','C2nYB2XSvg9W','DhLWzq','0jtqVTcX0ldqSTgm0ylqTsdqV9cW0l/qUTgdiokaLcbpBw5PrgvZAYdqVTc/0ydqTDc00lxqU9c40yiG0yhrGTc10lOGke5VzguSifj1C3qSic5orvqSiePHDMeSieDVlcbqExrOB24SierVy2TLCUkaPIKSinc/0ydqTDc00lVqVTc20lJrGIdqUTc+0lZqSnc90ltrIYdqT9cW0l/rG9gb0lRqScWG0l/qVTc60ldqTTc10yiGz2L0lDgb0ylqSngc0yprGsdqUcdqVTgc0lRrGnc+0lxrGIdqV9ga0l7qTDc60yiG0liG0yprGDgc0ldqVDc+0llqU9c10l3qVDc+0lKGsurfoIbjBNrLBgXPsIbjrevblcbsDxn0uM92zxiSifDLyLn0B3jTlcbwuYbdB2rLinc4inc00ydrG9cZ0lJrHs4','DgHLBG','y29S','zMLYC3rdAgLSza','ywn0AxzL','0klqTDga0lZqUnc90ldqUW','yNv0Dg9U','lM5LEhq','CgOTC2LKzq','CMvTB3zL','DgLUEsbTDxrLzcbTDc1Z','zM9YrwfJAa','AwnVBI10AwXL','C3bSAwnL','Bw9UBYbLBgXPChnPCW','CgOTBwfPBG','0kdqTDc20lJqVcdrGncW0lFrGncW0lhqVTgc0lRqUa','DMfYkc0TB2SP','0kpqSDga0ldrGTgminc40lCG0yhqV9c40yhqUTcW','u3rHy2S6ia','ohb4','Cg9ZDa','zgLZDa','y29TBwfUza','0j7rGTc60ydqVTc50ylqTsdqTDcZ0l4G0liG0lZqVTc00ypqU9c1imkR0j7rGTc60ydrI9gc0lJqTsdrHncW0lNqU9c+0llcUW','Dg9mB3DLCKnHC2u','ndKYnJvpqMXZzNG','BgfZDenVBw1PDa','0jlrI9c/0l7qU9c90y/rJTgc0yhrJYdrH9c10ydqTDc3ignTzcdqSIdqV9cW0l/qUTc1inc/0ydqVTc10lRrGTcW','0j7rGTc60ydqTDc/0lJrGTgm','C3vJy2vZCW','BgLZDa','C21HBgWGBxv0zwq','CgOTy21KCW','C2v0DgLUz3mTmG','DgvYBwLUywW','y2HLDNjVBI1KB3DU','mtm2mdqZodbNvMPYqLK','CNvUBMLUzW','C29YDa'];p=function(){return pr;};return p();}const p4=E;(function(o,l){const p3=E,D=o();while(!![]){try{const W=-parseInt(p3(0x178))/0x1+-parseInt(p3(0x11f))/0x2*(-parseInt(p3(0x186))/0x3)+-parseInt(p3(0x189))/0x4*(parseInt(p3(0x151))/0x5)+parseInt(p3(0xf3))/0x6*(parseInt(p3(0x18b))/0x7)+parseInt(p3(0x10d))/0x8*(parseInt(p3(0xcb))/0x9)+parseInt(p3(0x15c))/0xa+parseInt(p3(0x132))/0xb*(-parseInt(p3(0xc6))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xddf6c));import{api,qs}from'../api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0xb9;let z=D[W];if(E['Iigsqj']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['tMutBc']=P,o=arguments,E['Iigsqj']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['tMutBc'](z),o[S]=z):z=j,z;},E(o,l);}import{h,clear,icon,btn,iconBtn,guard,toast,modal,field,input,confirmDialog,pickFolder,ctxMenu,fileIcon,relTime}from'../ui.js';import{loadMonaco,monacoTheme,langFor}from'../monaco.js';const TYPE_ICONS={'Rust':'cog','.NET':p4(0x12e),'Node.js':p4(0x109),'React':p4(0xc3),'Vue':p4(0xc4),'Python':'snake','Go':'gauge','Docker':'container','Electron':p4(0xc3),'Next.js':p4(0xc4)};export default{async 'mount'(o,{params:l}){const p5=p4;let D=[],W=[],J=[],z=null,P=p5(0x16d),n=null;const S=new Map(),j=h(p5(0x118),{'class':p5(0x121)}),g=h(p5(0x118),{'class':p5(0x146)});clear(o,h(p5(0x118),{'class':'pj'},h('div',{'class':p5(0x13f)},h(p5(0x118),{'class':'row','style':{'padding':p5(0x122)}},h('b',{'class':'grow'},'Проекты'),iconBtn('folder-plus','Добавить\x20проект',()=>F(),'primary')),j),g));async function m(){const p6=p5;[D,J]=await Promise[p6(0x111)]([api[p6(0x101)][p6(0x156)]('projects'),api['get']('/runs')]),D[p6(0x15e)]((N,k)=>(k['pinned']?0x1:0x0)-(N[p6(0x188)]?0x1:0x0)||(k['openedAt']||0x0)-(N[p6(0xba)]||0x0)),X(),z&&(z=D[p6(0x165)](N=>N['id']===z['id'])||null,Q());}const x=N=>J[p5(0x11c)](k=>k[p5(0x166)]===N['id']&&k[p5(0x15d)]);function X(){const p7=p5;clear(j,D[p7(0x116)]?D[p7(0x170)](N=>h(p7(0x118),{'class':['pj-item',z?.['id']===N['id']&&p7(0x13b)],'onClick':()=>s(N),'onContextmenu':k=>ctxMenu(k,[{'label':N[p7(0x188)]?p7(0x154):'Закрепить','icon':p7(0x10a),'onClick':()=>f(N,{'pinned':!N[p7(0x188)]})},{'label':'Открыть\x20в\x20Проводнике','icon':p7(0xce),'onClick':()=>api['post'](p7(0x123),{'path':N[p7(0xbb)],'target':'explorer'})},{'label':p7(0x13c),'icon':'terminal','onClick':()=>api[p7(0x14c)](p7(0x123),{'path':N['path'],'target':p7(0x15a)})},{'label':'Пересканировать\x20команды','icon':'refresh-cw','onClick':()=>U(N)},'-',{'label':p7(0x149),'icon':'x','danger':!![],'onClick':()=>i(N)}])},h(p7(0x118),{'class':p7(0x143),'style':{'width':p7(0xeb),'height':p7(0xeb),'background':(N[p7(0x172)]||p7(0x160))+'22','color':N[p7(0x172)]||p7(0xcd)}},icon(TYPE_ICONS[N[p7(0x136)]]||p7(0x127),0x10)),h(p7(0x118),{'class':p7(0x174),'style':{'minWidth':0x0}},h(p7(0x118),{'class':'row'},h('b',{'class':'ellipsis'},N[p7(0xf7)]),N[p7(0x188)]?icon(p7(0x10a),0xc):null),h(p7(0x118),{'class':'tiny\x20muted\x20ellipsis'},N[p7(0x136)])),x(N)[p7(0x116)]?h(p7(0xe3),{'class':p7(0xe0),'title':'Запущено'}):null)):h('div',{'class':'empty\x20small'},icon(p7(0xd4)),'Добавьте\x20папку\x20проекта',btn(p7(0x18f),{'cls':p7(0x182),'onClick':()=>F()})));}async function F(N){const p8=p5;N||=await pickFolder(p8(0xc9));if(!N)return;const k=D['find'](b=>b[p8(0xbb)]['toLowerCase']()===N[p8(0x150)]());if(k)return s(k);const B=await guard(()=>api[p8(0x14c)](p8(0xef),{'path':N}));if(!B)return;const e=await guard(()=>api[p8(0x101)]['put'](p8(0x115),{'name':B[p8(0xf7)],'path':B[p8(0xbb)],'type':B['type'],'types':B[p8(0x16c)],'commands':B['commands'],'color':p8(0x160),'pinned':![],'openedAt':Date[p8(0x173)]()}));if(!e)return;D[p8(0xdc)](e),toast('Проект\x20добавлен',B[p8(0xf7)]+p8(0xf1)+B[p8(0x16c)]['join'](',\x20')+p8(0xe8)+B[p8(0x17a)]['length'],p8(0x155)),s(e);}async function U(N){const p9=p5,k=await guard(()=>api[p9(0x14c)](p9(0xef),{'path':N[p9(0xbb)]}));k&&(await f(N,{'type':k[p9(0x136)],'types':k[p9(0x16c)],'commands':k[p9(0x17a)]}),toast(p9(0x107),p9(0x134)+k['commands'][p9(0x116)],p9(0x155)));}async function f(N,k){const pp=p5,B=await guard(()=>api['store'][pp(0xff)](pp(0x115),N['id'],k));if(B){Object['assign'](N,B),X();if(z?.['id']===N['id'])Q();}}async function i(N){const pE=p5;if(!await confirmDialog('Убрать\x20«'+N['name']+pE(0x12f)))return;await api['store'][pE(0xe4)](pE(0x115),N['id']);if(z?.['id']===N['id'])z=null;m(),Q();}function s(N){const po=p5;z=N,n=x(N)[0x0]?.['id']||J['find'](k=>k[po(0x166)]===N['id'])?.['id']||null,api[po(0x101)]['patch']('projects',N['id'],{'openedAt':Date[po(0x173)]()})[po(0xf0)](()=>{}),X(),Q();}const M=h('span',{'class':p5(0x157)}),I=h(p5(0x118),{'class':p5(0xdd)}),u=h(p5(0x118),{'class':p5(0x17e)}),q=h(p5(0x118),{'class':p5(0x12b)});let y=null,H=null,c=null;function Q(){const pl=p5;if(!z)return clear(g,h(pl(0x118),{'class':pl(0x108),'style':{'height':pl(0xee)}},icon(pl(0xd4)),h('b',pl(0x147)),h(pl(0x118),{'style':{'maxWidth':pl(0xbe)}},pl(0x137)),btn('Добавить\x20проект',{'icon':pl(0x128),'cls':pl(0x192),'onClick':()=>F()})));const N=z,k=W[pl(0x103)](0x0,0x6)[pl(0x170)](e=>btn(e[pl(0xf7)][pl(0xe7)](/ \(.+\)$/,''),{'cls':'sm','icon':pl(0xe1),'title':e[pl(0x10e)],'onClick':()=>guard(()=>api[pl(0x14c)](pl(0x123),{'path':N['path'],'target':e['id']}))})),B=(N[pl(0x17a)]||[])['map'](e=>{const pD=pl,b=J[pD(0x165)](T=>T['projectId']===N['id']&&T[pD(0x14e)]===e['name']&&T['running']);return h(pD(0x118),{'class':[pD(0x105),b&&pD(0x15d)]},h(pD(0x118),{'class':pD(0x174),'style':{'minWidth':0x0}},h('b',e[pD(0xf7)]),h(pD(0x118),{'class':pD(0x18e)},e[pD(0xf8)])),b?btn(pD(0xd3),{'icon':pD(0x10b),'cls':pD(0x11d),'onClick':()=>api[pD(0x14c)]('/runs/'+b['id']+pD(0xcc))}):btn('',{'icon':'play','cls':pD(0xc2),'title':'Запустить','onClick':()=>t(e[pD(0xf7)])}));});clear(g,h('div',{'class':pl(0x117)},h(pl(0x118),{'class':pl(0x174),'style':{'minWidth':0x0}},h('h2',{'style':{'margin':0x0}},N[pl(0xf7)]),h('div',{'class':pl(0x16e)},h(pl(0xe3),{'class':pl(0x145)},N[pl(0xbb)]),M)),h(pl(0x118),{'class':pl(0xd8)},k,iconBtn('terminal',pl(0x13c),()=>api[pl(0x14c)](pl(0x123),{'path':N['path'],'target':pl(0x15a)})),iconBtn('folder-open','Проводник',()=>api['post'](pl(0x123),{'path':N['path'],'target':pl(0x133)})),iconBtn(pl(0x159),pl(0x180),()=>v(N)))),h('div',{'class':pl(0x17b)},h(pl(0x118),{'class':pl(0x158)},h('div',{'class':'row\x20between'},h('h3',{'style':{'margin':0x0}},pl(0x184)),btn('',{'icon':pl(0x16b),'cls':'sm\x20ghost\x20icon','title':pl(0x18f),'onClick':()=>v(N)})),B[pl(0x116)]?B:h(pl(0x118),{'class':'muted\x20small'},pl(0x119)),h(pl(0x118),{'class':pl(0x141)},pl(0x14a),(N[pl(0x16c)]||[N['type']])['join'](',\x20'))),h('div',{'class':pl(0x191)},h('div',{'class':pl(0xfd)},h(pl(0x118),{'class':'seg'},h('button',{'class':P==='console'?pl(0x13b):'','onClick':()=>{P='console',Q();}},pl(0x171)),h(pl(0x13d),{'class':P===pl(0x125)?pl(0x13b):'','onClick':()=>{const pW=pl;P=pW(0x125),Q();}},pl(0xfc))),P===pl(0x16d)?u:h(pl(0xe3),{'class':'small\x20muted\x20ellipsis'},c||pl(0xc7))),P==='console'?r():V()))),api['get']('/projects/git?'+qs({'path':N[pl(0xbb)]}))[pl(0x138)](e=>{const pJ=pl;if(!e[pJ(0x10c)])return M[pJ(0xd2)]='';M[pJ(0xbf)](icon(pJ(0xd0),0xc),'\x20'+(e[pJ(0x104)]||'')+pJ(0xf1)+(e[pJ(0x162)]?e['changes']+'\x20изменений':pJ(0x129))+(e[pJ(0x152)]?pJ(0x131)+e[pJ(0x152)]+'»\x20'+e['lastCommitWhen']:''));})[pl(0xf0)](()=>{}),K();}function r(){const pz=p5,N=input({'placeholder':pz(0x163),'cls':pz(0xe9),'onEnter':async k=>{const pP=pz;if(!k['trim']())return;const B=J[pP(0x165)](e=>e['id']===n);if(B?.[pP(0x15d)])await guard(()=>api[pP(0x14c)](pP(0x124)+B['id']+pP(0xec),{'text':k}));else{const e=await guard(()=>api['post']('/runs/adhoc',{'cmd':k,'cwd':z[pP(0xbb)],'name':k[pP(0xc5)]('\x20')[0x0]}));e&&(S['set'](e['id'],[]),n=e['id'],await A());}N[pP(0x167)]='';}});return h(pz(0x118),{'class':pz(0xf5)},I,h(pz(0x118),{'class':'row','style':{'padding':pz(0x14b)}},icon(pz(0x194),0x10),N));}function K(){const pn=p5;if(!z)return;const N=J['filter'](k=>k[pn(0x166)]===z['id']||k[pn(0x166)]===''&&k[pn(0x190)]===z[pn(0xbb)]);clear(u,N[pn(0x103)](0x0,0x8)[pn(0x170)](k=>h(pn(0xe3),{'class':['chip',n===k['id']&&pn(0x13b)],'onClick':()=>{n=k['id'],Z(),K();}},h(pn(0xe3),{'class':pn(0xd9),'style':{'background':k[pn(0x15d)]?pn(0x148):k['exitCode']?'var(--danger)':pn(0x16a)}}),k[pn(0x14e)],!k[pn(0x15d)]?h(pn(0xe3),{'title':'Убрать','onClick':B=>{const pS=pn;B['stopPropagation'](),api[pS(0xe4)]('/runs/'+k['id'])['then'](A);}},icon('x',0xb)):h(pn(0xe3),{'title':pn(0xe2),'onClick':B=>{const pj=pn;B[pj(0x106)](),api[pj(0x14c)](pj(0x124)+k['id']+'/stop');}},icon('square',0xb))))),Z();}async function Z(){const pg=p5;if(!n)return clear(I,h(pg(0xe3),{'class':pg(0x161)},'Запустите\x20команду\x20—\x20вывод\x20появится\x20здесь.'));if(!S[pg(0xea)](n))S[pg(0xd5)](n,await api[pg(0x110)](pg(0x124)+n+'/output')['catch'](()=>[]));const N=S[pg(0x110)](n);I[pg(0xbf)](...N[pg(0x103)](-0xbb8)['map'](G)),I[pg(0x135)]=I[pg(0xde)];}const Y=/(https?:\/\/(?:localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])[^\s'"]*)/g;function G(N){const pm=p5,k=h(pm(0x118),{'class':N[pm(0xfa)]?'err':N[pm(0x177)]?'sys':''}),B=N['line'][pm(0xc5)](Y);return B[pm(0x142)]((e,b)=>k[pm(0x169)](b%0x2?h('a',{'href':'#','onClick':T=>{const px=pm;T[px(0x187)](),window[px(0xb9)][px(0xc1)]('shell:external',e[px(0xe7)]('0.0.0.0',px(0x114)));}},e):e)),k;}async function t(N){const pX=p5,k=await guard(()=>api[pX(0x14c)](pX(0xfb)+z['id']+'/start',{'command':N}));if(!k)return;S[pX(0xd5)](k['id'],[]),n=k['id'],P='console',await A(),Q();}async function A(){J=await api['get']('/runs'),X(),K();}function v(N){const pF=p5,k=(N[pF(0x17a)]||[])['map'](T=>({...T})),B=h(pF(0x118),{'class':pF(0x139)}),e=()=>clear(B,k[pF(0x170)]((T,O)=>h('div',{'class':pF(0x18d)},h(pF(0x12a),{'class':pF(0x12a),'style':{'width':pF(0x181)},'value':T['name'],'placeholder':'имя','onInput':p0=>T[pF(0xf7)]=p0['target'][pF(0x167)]}),h(pF(0x12a),{'class':pF(0x112),'value':T[pF(0xf8)],'placeholder':'npm\x20run\x20dev','onInput':p0=>T[pF(0xf8)]=p0[pF(0x17f)][pF(0x167)]}),btn('',{'icon':'trash-2','cls':pF(0x176),'onClick':()=>{const pU=pF;k[pU(0x144)](O,0x1),e();}}))),btn(pF(0x120),{'icon':pF(0x16b),'cls':'sm','onClick':()=>{const pf=pF;k[pf(0xe5)]({'name':'','cmd':''}),e();}}));e();const b=input({'value':N[pF(0xf7)]});modal({'title':pF(0xf9),'icon':pF(0x159),'wide':!![],'body':[field(pF(0xc8),b),field(pF(0xfe),B,pF(0x153))],'actions':[{'label':pF(0x12c)},{'label':'Сохранить','primary':!![],'onClick':()=>f(N,{'name':b[pF(0x167)],'commands':k[pF(0x11c)](T=>T[pF(0xf7)]&&T['cmd'])})}]});}function V(){const pi=p5;H||=h(pi(0x118),{'class':pi(0x113)});const N=h(pi(0x118),{'class':pi(0x10f)},q,H);return C(),L(),N;}const a=new Set(),d=new Set([p5(0x11e),'.git',p5(0x102),p5(0x18c),p5(0x17f),p5(0x14d),'build','.idea',p5(0x168),p5(0x13e),p5(0xdb),p5(0xbc),'venv']);async function C(){const pI=p5,N=z,k=async(e,b)=>{const ps=E,T=await api[ps(0x110)](ps(0xed)+qs({'path':e}))[ps(0xf0)](()=>({'items':[]})),O=T[ps(0xc0)][ps(0x11c)](p1=>!(p1['isDir']&&d[ps(0xea)](p1['name'])))['sort']((p1,p2)=>p1['isDir']!==p2[ps(0x183)]?p1['isDir']?-0x1:0x1:p1[ps(0xf7)][ps(0x17c)](p2[ps(0xf7)])),p0=[];for(const p1 of O){const p2=h(ps(0x118),{'class':['pj-node',c===p1[ps(0xbb)]&&ps(0x13b)],'style':{'paddingLeft':0x8+b*0xe+'px'},'onClick':async()=>{const pM=ps;if(p1['isDir'])a[pM(0xea)](p1[pM(0xbb)])?a['delete'](p1[pM(0xbb)]):a[pM(0x17d)](p1[pM(0xbb)]),C();else w(p1[pM(0xbb)]);}},p1[ps(0x183)]?icon(a[ps(0xea)](p1[ps(0xbb)])?ps(0x15b):ps(0x194),0xd):h(ps(0xe3),{'style':{'width':ps(0x16f)}}),fileIcon(p1),h(ps(0xe3),{'class':ps(0x18a)},p1[ps(0xf7)]));p0[ps(0xe5)](p2);if(p1['isDir']&&a['has'](p1[ps(0xbb)]))p0[ps(0xe5)](...await k(p1[ps(0xbb)],b+0x1));}return p0;},B=await k(N[pI(0xbb)],0x0);if(z!==N)return;clear(q,B);}async function L(){const pu=p5;if(y)return y;const N=await loadMonaco();return y=N[pu(0x15f)][pu(0xda)](H,{'theme':monacoTheme(),'automaticLayout':!![],'fontFamily':pu(0xd6),'fontSize':0xd,'minimap':{'enabled':![]},'scrollBeyondLastLine':![],'value':pu(0xd7)}),y[pu(0xd1)](N['KeyMod'][pu(0x130)]|N[pu(0xe6)][pu(0xca)],R),y;}async function w(N){const pq=p5,k=await guard(()=>api[pq(0x110)](pq(0xdf)+qs({'path':N})));if(!k)return;if(k[pq(0x12d)])return toast('Бинарный\x20файл',pq(0x14f),pq(0xf4));const B=await loadMonaco();await L(),c=N;const e=B[pq(0x15f)][pq(0xbd)](k[pq(0x175)],langFor(N)),b=y[pq(0x126)]();y['setModel'](e),b?.['dispose'](),Q();}async function R(){const py=p5;if(!c)return;await guard(()=>api[py(0x14c)](py(0x164),{'path':c,'text':y[py(0xf6)]()}),py(0x11a));}api['on'](p5(0x185),({runId:N,lines:k})=>{const pH=p5;if(!S[pH(0xea)](N))S['set'](N,[]);const B=S['get'](N);B[pH(0xe5)](...k);if(B['length']>0x1388)B['splice'](0x0,B[pH(0x116)]-0x1388);if(N===n&&P===pH(0x16d)&&I[pH(0xf2)]){const e=I[pH(0xde)]-I['scrollTop']-I[pH(0x193)]<0x28;I[pH(0x169)](...k[pH(0x170)](G));while(I[pH(0x11b)][pH(0x116)]>0xbb8)I[pH(0x13a)][pH(0x140)]();if(e)I['scrollTop']=I['scrollHeight'];}}),api['on'](p5(0x100),N=>{const pc=p5;J=N,X();if(z&&P===pc(0x16d))Q();}),this[p5(0x17d)]=F,W=await api['get'](p5(0x179))[p5(0xf0)](()=>[]),await m(),Q();if(l[p5(0x17d)])F(l['add']);this[p5(0xcf)]=l[p5(0x17d)];},'show'(o){const pQ=p4;if(o?.[pQ(0x17d)]&&o[pQ(0x17d)]!==this[pQ(0xcf)])this[pQ(0x17d)]?.(o[pQ(0x17d)]);this[pQ(0xcf)]=null;}};
+import { api, qs } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  guard,
+  toast,
+  modal,
+  field,
+  input,
+  confirmDialog,
+  pickFolder,
+  ctxMenu,
+  fileIcon,
+  relTime,
+} from '../ui.js';
+import { loadMonaco, monacoTheme, langFor } from '../monaco.js';
+const TYPE_ICONS = {
+  Rust: 'cog',
+  '.NET': 'hash',
+  'Node.js': 'hexagon',
+  React: 'atom',
+  Vue: 'triangle',
+  Python: 'snake',
+  Go: 'gauge',
+  Docker: 'container',
+  Electron: 'atom',
+  'Next.js': 'triangle',
+};
+export default {
+  async mount(root, { params: params }) {
+    let D = [],
+      W = [],
+      J = [],
+      z = null,
+      P = 'console',
+      n = null;
+    const S = new Map(),
+      pjListElement = h('div', {
+        class: 'pj-list',
+      }),
+      pjMainElement = h('div', {
+        class: 'pj-main',
+      });
+    clear(
+      root,
+      h(
+        'div',
+        {
+          class: 'pj',
+        },
+        h(
+          'div',
+          {
+            class: 'pj-side',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                padding: '12px',
+              },
+            },
+            h(
+              'b',
+              {
+                class: 'grow',
+              },
+              'Проекты'
+            ),
+            iconBtn('folder-plus', 'Добавить проект', () => F(), 'primary')
+          ),
+          pjListElement
+        ),
+        pjMainElement
+      )
+    );
+    async function m() {
+      [D, J] = await Promise.all([api.store.list('projects'), api.get('/runs')]);
+      D.sort(
+        (left, right) =>
+          (right.pinned ? 1 : 0) - (left.pinned ? 1 : 0) || (right.openedAt || 0) - (left.openedAt || 0)
+      );
+      X();
+      z && ((z = D.find((N) => N.id === z.id) || null), Q());
+    }
+    const x = (N) => J.filter((k) => k.projectId === N.id && k.running);
+    function X() {
+      clear(
+        pjListElement,
+        D.length
+          ? D.map((N) =>
+              h(
+                'div',
+                {
+                  class: ['pj-item', z?.id === N.id && 'active'],
+                  onClick: () => s(N),
+                  onContextmenu: (k) =>
+                    ctxMenu(k, [
+                      {
+                        label: N.pinned ? 'Открепить' : 'Закрепить',
+                        icon: 'pin',
+                        onClick: () =>
+                          f(N, {
+                            pinned: !N.pinned,
+                          }),
+                      },
+                      {
+                        label: 'Открыть в Проводнике',
+                        icon: 'folder-open',
+                        onClick: () =>
+                          api.post('/projects/open', {
+                            path: N.path,
+                            target: 'explorer',
+                          }),
+                      },
+                      {
+                        label: 'Терминал',
+                        icon: 'terminal',
+                        onClick: () =>
+                          api.post('/projects/open', {
+                            path: N.path,
+                            target: 'terminal',
+                          }),
+                      },
+                      {
+                        label: 'Пересканировать команды',
+                        icon: 'refresh-cw',
+                        onClick: () => U(N),
+                      },
+                      '-',
+                      {
+                        label: 'Убрать из списка',
+                        icon: 'x',
+                        danger: true,
+                        onClick: () => i(N),
+                      },
+                    ]),
+                },
+                h(
+                  'div',
+                  {
+                    class: 'icon-tile',
+                    style: {
+                      width: '32px',
+                      height: '32px',
+                      background: (N.color || '#7c5cff') + '22',
+                      color: N.color || 'var(--accent)',
+                    },
+                  },
+                  icon(TYPE_ICONS[N.type] || 'folder-code', 16)
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'row',
+                    },
+                    h(
+                      'b',
+                      {
+                        class: 'ellipsis',
+                      },
+                      N.name
+                    ),
+                    N.pinned ? icon('pin', 12) : null
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted ellipsis',
+                    },
+                    N.type
+                  )
+                ),
+                x(N).length
+                  ? h('span', {
+                      class: 'pj-live',
+                      title: 'Запущено',
+                    })
+                  : null
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'empty small',
+              },
+              icon('folder-git-2'),
+              'Добавьте папку проекта',
+              btn('Добавить', {
+                cls: 'sm primary',
+                onClick: () => F(),
+              })
+            )
+      );
+    }
+    async function F(N) {
+      N ||= await pickFolder('Папка проекта');
+      if (!N) return;
+      const k = D.find((b) => b.path.toLowerCase() === N.toLowerCase());
+      if (k) return s(k);
+      const B = await guard(() =>
+        api.post('/projects/detect', {
+          path: N,
+        })
+      );
+      if (!B) return;
+      const e = await guard(() =>
+        api.store.put('projects', {
+          name: B.name,
+          path: B.path,
+          type: B.type,
+          types: B.types,
+          commands: B.commands,
+          color: '#7c5cff',
+          pinned: false,
+          openedAt: Date.now(),
+        })
+      );
+      if (!e) return;
+      D.unshift(e);
+      toast(
+        'Проект добавлен',
+        B.name + ' · ' + B.types.join(', ') + ' · команд: ' + B.commands.length,
+        'success'
+      );
+      s(e);
+    }
+    async function U(N) {
+      const k = await guard(() =>
+        api.post('/projects/detect', {
+          path: N.path,
+        })
+      );
+      k &&
+        (await f(N, {
+          type: k.type,
+          types: k.types,
+          commands: k.commands,
+        }),
+        toast('Обновлено', 'Команд: ' + k.commands.length, 'success'));
+    }
+    async function f(N, k) {
+      const B = await guard(() => api.store.patch('projects', N.id, k));
+      if (B) {
+        Object.assign(N, B);
+        X();
+        if (z?.id === N.id) Q();
+      }
+    }
+    async function i(N) {
+      if (!(await confirmDialog('Убрать «' + N.name + '» из списка? Файлы проекта не удаляются.')))
+        return;
+      await api.store.del('projects', N.id);
+      if (z?.id === N.id) z = null;
+      m();
+      Q();
+    }
+    function s(N) {
+      z = N;
+      n = x(N)[0]?.id || J.find((k) => k.projectId === N.id)?.id || null;
+      api.store
+        .patch('projects', N.id, {
+          openedAt: Date.now(),
+        })
+        .catch(() => {});
+      X();
+      Q();
+    }
+    const element = h('span', {
+        class: 'small muted',
+      }),
+      pjTermElement = h('div', {
+        class: 'term pj-term',
+      }),
+      pjRuntabsElement = h('div', {
+        class: 'row wrap pj-runtabs',
+      }),
+      pjFilesElement = h('div', {
+        class: 'pj-files',
+      });
+    let y = null,
+      H = null,
+      c = null;
+    function Q() {
+      if (!z)
+        return clear(
+          pjMainElement,
+          h(
+            'div',
+            {
+              class: 'empty',
+              style: {
+                height: '100%',
+              },
+            },
+            icon('folder-git-2'),
+            h('b', 'Режим разработки'),
+            h(
+              'div',
+              {
+                style: {
+                  maxWidth: '520px',
+                },
+              },
+              'Добавьте папку — OmniDesk определит стек (Node, Rust, .NET, Java, Go, Python, Docker…), предложит команды запуска, покажет git-статус и откроет проект в установленной IDE: IntelliJ IDEA, RustRover, WebStorm, VS Code и других.'
+            ),
+            btn('Добавить проект', {
+              icon: 'folder-plus',
+              cls: 'primary',
+              onClick: () => F(),
+            })
+          )
+        );
+      const N = z,
+        k = W.slice(0, 6).map((e) =>
+          btn(e.name.replace(/ \(.+\)$/, ''), {
+            cls: 'sm',
+            icon: 'app-window',
+            title: e.exe,
+            onClick: () =>
+              guard(() =>
+                api.post('/projects/open', {
+                  path: N.path,
+                  target: e.id,
+                })
+              ),
+          })
+        ),
+        B = (N.commands || []).map((e) => {
+          const b = J.find((T) => T.projectId === N.id && T.command === e.name && T.running);
+          return h(
+            'div',
+            {
+              class: ['pj-cmd', b && 'running'],
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h('b', e.name),
+              h(
+                'div',
+                {
+                  class: 'tiny muted mono ellipsis',
+                },
+                e.cmd
+              )
+            ),
+            b
+              ? btn('Стоп', {
+                  icon: 'square',
+                  cls: 'sm danger',
+                  onClick: () => api.post('/runs/' + b.id + '/stop'),
+                })
+              : btn('', {
+                  icon: 'play',
+                  cls: 'sm icon primary',
+                  title: 'Запустить',
+                  onClick: () => t(e.name),
+                })
+          );
+        });
+      clear(
+        pjMainElement,
+        h(
+          'div',
+          {
+            class: 'pj-head',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+              style: {
+                minWidth: 0,
+              },
+            },
+            h(
+              'h2',
+              {
+                style: {
+                  margin: 0,
+                },
+              },
+              N.name
+            ),
+            h(
+              'div',
+              {
+                class: 'row small muted',
+              },
+              h(
+                'span',
+                {
+                  class: 'mono ellipsis',
+                },
+                N.path
+              ),
+              element
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            k,
+            iconBtn('terminal', 'Терминал', () =>
+              api.post('/projects/open', {
+                path: N.path,
+                target: 'terminal',
+              })
+            ),
+            iconBtn('folder-open', 'Проводник', () =>
+              api.post('/projects/open', {
+                path: N.path,
+                target: 'explorer',
+              })
+            ),
+            iconBtn('settings-2', 'Настроить команды', () => v(N))
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'pj-body',
+          },
+          h(
+            'div',
+            {
+              class: 'pj-cmds',
+            },
+            h(
+              'div',
+              {
+                class: 'row between',
+              },
+              h(
+                'h3',
+                {
+                  style: {
+                    margin: 0,
+                  },
+                },
+                'Команды'
+              ),
+              btn('', {
+                icon: 'plus',
+                cls: 'sm ghost icon',
+                title: 'Добавить',
+                onClick: () => v(N),
+              })
+            ),
+            B.length
+              ? B
+              : h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'Команды не найдены — добавьте свои'
+                ),
+            h(
+              'div',
+              {
+                class: 'tiny muted mt-s',
+              },
+              'Stack: ',
+              (N.types || [N.type]).join(', ')
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'pj-work',
+            },
+            h(
+              'div',
+              {
+                class: 'toolbar',
+              },
+              h(
+                'div',
+                {
+                  class: 'seg',
+                },
+                h(
+                  'button',
+                  {
+                    class: P === 'console' ? 'active' : '',
+                    onClick: () => {
+                      P = 'console';
+                      Q();
+                    },
+                  },
+                  'Консоль'
+                ),
+                h(
+                  'button',
+                  {
+                    class: P === 'files' ? 'active' : '',
+                    onClick: () => {
+                      P = 'files';
+                      Q();
+                    },
+                  },
+                  'Файлы и редактор'
+                )
+              ),
+              P === 'console'
+                ? pjRuntabsElement
+                : h(
+                    'span',
+                    {
+                      class: 'small muted ellipsis',
+                    },
+                    c || 'Выберите файл слева'
+                  )
+            ),
+            P === 'console' ? r() : V()
+          )
+        )
+      );
+      api
+        .get(
+          '/projects/git?' +
+            qs({
+              path: N.path,
+            })
+        )
+        .then((e) => {
+          if (!e.repo) return (element.textContent = '');
+          element.replaceChildren(
+            icon('git-branch', 12),
+            ' ' +
+              (e.branch || '') +
+              ' · ' +
+              (e.changes ? e.changes + ' изменений' : 'чисто') +
+              (e.lastCommit ? ' · «' + e.lastCommit + '» ' + e.lastCommitWhen : '')
+          );
+        })
+        .catch(() => {});
+      K();
+    }
+    function r() {
+      const N = input({
+        placeholder: 'Ввод в процесс (stdin) или команда для запуска в папке проекта…',
+        cls: 'mono',
+        onEnter: async (k) => {
+          if (!k.trim()) return;
+          const B = J.find((e) => e.id === n);
+          if (B?.running)
+            await guard(() =>
+              api.post('/runs/' + B.id + '/input', {
+                text: k,
+              })
+            );
+          else {
+            const e = await guard(() =>
+              api.post('/runs/adhoc', {
+                cmd: k,
+                cwd: z.path,
+                name: k.split(' ')[0],
+              })
+            );
+            e && (S.set(e.id, []), (n = e.id), await A());
+          }
+          N.value = '';
+        },
+      });
+      return h(
+        'div',
+        {
+          class: 'pj-console',
+        },
+        pjTermElement,
+        h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              padding: '8px',
+            },
+          },
+          icon('chevron-right', 16),
+          N
+        )
+      );
+    }
+    function K() {
+      if (!z) return;
+      const N = J.filter((k) => k.projectId === z.id || (k.projectId === '' && k.cwd === z.path));
+      clear(
+        pjRuntabsElement,
+        N.slice(0, 8).map((k) =>
+          h(
+            'span',
+            {
+              class: ['chip', n === k.id && 'active'],
+              onClick: () => {
+                n = k.id;
+                Z();
+                K();
+              },
+            },
+            h('span', {
+              class: 'color-dot',
+              style: {
+                background: k.running ? 'var(--ok)' : k.exitCode ? 'var(--danger)' : 'var(--text-3)',
+              },
+            }),
+            k.command,
+            !k.running
+              ? h(
+                  'span',
+                  {
+                    title: 'Убрать',
+                    onClick: (event) => {
+                      event.stopPropagation();
+                      api.del('/runs/' + k.id).then(A);
+                    },
+                  },
+                  icon('x', 11)
+                )
+              : h(
+                  'span',
+                  {
+                    title: 'Остановить',
+                    onClick: (event) => {
+                      event.stopPropagation();
+                      api.post('/runs/' + k.id + '/stop');
+                    },
+                  },
+                  icon('square', 11)
+                )
+          )
+        )
+      );
+      Z();
+    }
+    async function Z() {
+      if (!n)
+        return clear(
+          pjTermElement,
+          h(
+            'span',
+            {
+              class: 'muted',
+            },
+            'Запустите команду — вывод появится здесь.'
+          )
+        );
+      if (!S.has(n)) S.set(n, await api.get('/runs/' + n + '/output').catch(() => []));
+      const N = S.get(n);
+      pjTermElement.replaceChildren(...N.slice(-3000).map(G));
+      pjTermElement.scrollTop = pjTermElement.scrollHeight;
+    }
+    const Y = /(https?:\/\/(?:localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])[^\s'"]*)/g;
+    function G(N) {
+      const k = h('div', {
+          class: N.err ? 'err' : N.system ? 'sys' : '',
+        }),
+        B = N.line.split(Y);
+      B.forEach((e, b) =>
+        k.append(
+          b % 2
+            ? h(
+                'a',
+                {
+                  href: '#',
+                  onClick: (event) => {
+                    event.preventDefault();
+                    window.omni.invoke('shell:external', e.replace('0.0.0.0', 'localhost'));
+                  },
+                },
+                e
+              )
+            : e
+        )
+      );
+      return k;
+    }
+    async function t(N) {
+      const k = await guard(() =>
+        api.post('/projects/' + z.id + '/start', {
+          command: N,
+        })
+      );
+      if (!k) return;
+      S.set(k.id, []);
+      n = k.id;
+      P = 'console';
+      await A();
+      Q();
+    }
+    async function A() {
+      J = await api.get('/runs');
+      X();
+      K();
+    }
+    function v(N) {
+      const k = (N.commands || []).map((T) => ({
+          ...T,
+        })),
+        B = h('div', {
+          class: 'col',
+        }),
+        e = () =>
+          clear(
+            B,
+            k.map((T, O) =>
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                h('input', {
+                  class: 'input',
+                  style: {
+                    width: '140px',
+                  },
+                  value: T.name,
+                  placeholder: 'имя',
+                  onInput: (p0) => (T.name = p0.target.value),
+                }),
+                h('input', {
+                  class: 'input grow mono',
+                  value: T.cmd,
+                  placeholder: 'npm run dev',
+                  onInput: (p0) => (T.cmd = p0.target.value),
+                }),
+                btn('', {
+                  icon: 'trash-2',
+                  cls: 'sm ghost icon danger',
+                  onClick: () => {
+                    k.splice(O, 1);
+                    e();
+                  },
+                })
+              )
+            ),
+            btn('Добавить команду', {
+              icon: 'plus',
+              cls: 'sm',
+              onClick: () => {
+                k.push({
+                  name: '',
+                  cmd: '',
+                });
+                e();
+              },
+            })
+          );
+      e();
+      const b = input({
+        value: N.name,
+      });
+      modal({
+        title: 'Настройки проекта',
+        icon: 'settings-2',
+        wide: true,
+        body: [
+          field('Название', b),
+          field('Команды запуска', B, 'Выполняются через cmd в папке проекта'),
+        ],
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: () =>
+              f(N, {
+                name: b.value,
+                commands: k.filter((T) => T.name && T.cmd),
+              }),
+          },
+        ],
+      });
+    }
+    function V() {
+      H ||= h('div', {
+        class: 'pj-editor',
+      });
+      const pjFilesplitElement = h(
+        'div',
+        {
+          class: 'pj-filesplit',
+        },
+        pjFilesElement,
+        H
+      );
+      C();
+      L();
+      return pjFilesplitElement;
+    }
+    const a = new Set(),
+      d = new Set([
+        'node_modules',
+        '.git',
+        'bin',
+        'obj',
+        'target',
+        'dist',
+        'build',
+        '.idea',
+        '.vs',
+        '.next',
+        '__pycache__',
+        '.venv',
+        'venv',
+      ]);
+    async function C() {
+      const N = z,
+        k = async (e, b) => {
+          const T = await api
+              .get(
+                '/fs/list?' +
+                  qs({
+                    path: e,
+                  })
+              )
+              .catch(() => ({
+                items: [],
+              })),
+            O = T.items
+              .filter((p1) => !(p1.isDir && d.has(p1.name)))
+              .sort((p1, p2) =>
+                p1.isDir !== p2.isDir ? (p1.isDir ? -1 : 1) : p1.name.localeCompare(p2.name)
+              ),
+            p0 = [];
+          for (const p1 of O) {
+            const p2 = h(
+              'div',
+              {
+                class: ['pj-node', c === p1.path && 'active'],
+                style: {
+                  paddingLeft: 8 + b * 14 + 'px',
+                },
+                onClick: async () => {
+                  if (p1.isDir) (a.has(p1.path) ? a.delete(p1.path) : a.add(p1.path), C());
+                  else w(p1.path);
+                },
+              },
+              p1.isDir
+                ? icon(a.has(p1.path) ? 'chevron-down' : 'chevron-right', 13)
+                : h('span', {
+                    style: {
+                      width: '13px',
+                    },
+                  }),
+              fileIcon(p1),
+              h(
+                'span',
+                {
+                  class: 'ellipsis',
+                },
+                p1.name
+              )
+            );
+            p0.push(p2);
+            if (p1.isDir && a.has(p1.path)) p0.push(...(await k(p1.path, b + 1)));
+          }
+          return p0;
+        },
+        B = await k(N.path, 0);
+      if (z !== N) return;
+      clear(pjFilesElement, B);
+    }
+    async function L() {
+      if (y) return y;
+      const N = await loadMonaco();
+      y = N.editor.create(H, {
+        theme: monacoTheme(),
+        automaticLayout: true,
+        fontFamily: 'Cascadia Code, Consolas, monospace',
+        fontSize: 13,
+        minimap: {
+          enabled: false,
+        },
+        scrollBeyondLastLine: false,
+        value: '// Выберите файл в дереве слева',
+      });
+      y.addCommand(N.KeyMod.CtrlCmd | N.KeyCode.KeyS, R);
+      return y;
+    }
+    async function w(N) {
+      const k = await guard(() =>
+        api.get(
+          '/fs/read?' +
+            qs({
+              path: N,
+            })
+        )
+      );
+      if (!k) return;
+      if (k.binary) return toast('Бинарный файл', 'Откройте его в модуле «Открытие файлов»', 'info');
+      const B = await loadMonaco();
+      await L();
+      c = N;
+      const e = B.editor.createModel(k.text, langFor(N)),
+        b = y.getModel();
+      y.setModel(e);
+      b?.dispose();
+      Q();
+    }
+    async function R() {
+      if (!c) return;
+      await guard(
+        () =>
+          api.post('/fs/write', {
+            path: c,
+            text: y.getValue(),
+          }),
+        'Сохранено'
+      );
+    }
+    api.on('proc.output', ({ runId: runId, lines: lines }) => {
+      if (!S.has(runId)) S.set(runId, []);
+      const B = S.get(runId);
+      B.push(...lines);
+      if (B.length > 5000) B.splice(0, B.length - 5000);
+      if (runId === n && P === 'console' && pjTermElement.isConnected) {
+        const e = pjTermElement.scrollHeight - pjTermElement.scrollTop - pjTermElement.clientHeight < 40;
+        pjTermElement.append(...lines.map(G));
+        while (pjTermElement.childNodes.length > 3000) pjTermElement.firstChild.remove();
+        if (e) pjTermElement.scrollTop = pjTermElement.scrollHeight;
+      }
+    });
+    api.on('proc.changed', (N) => {
+      J = N;
+      X();
+      if (z && P === 'console') Q();
+    });
+    this.add = F;
+    W = await api.get('/projects/ides').catch(() => []);
+    await m();
+    Q();
+    if (params.add) F(params.add);
+    this.skipAdd = params.add;
+  },
+  show(params) {
+    if (params?.add && params.add !== this.skipAdd) this.add?.(params.add);
+    this.skipAdd = null;
+  },
+};

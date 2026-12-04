@@ -1,1 +1,619 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x1e5;let z=D[W];if(E['kcRrUe']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['DWFwXs']=P,o=arguments,E['kcRrUe']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['DWFwXs'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const A=E,D=o();while(!![]){try{const W=parseInt(A(0x213))/0x1*(-parseInt(A(0x1e5))/0x2)+parseInt(A(0x231))/0x3*(-parseInt(A(0x21c))/0x4)+parseInt(A(0x239))/0x5+parseInt(A(0x256))/0x6+-parseInt(A(0x1fb))/0x7+parseInt(A(0x20e))/0x8*(parseInt(A(0x226))/0x9)+-parseInt(A(0x1ed))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x979d3));import{api,settings}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toast,bytes,duration,toggle,pickFolder}from'../ui.js';let intervalTimer;function p(){const p0=['C3r5Bgu','ChjPBwfYEq','BMfTzq','Cgf0y2G','mtzWEa','mZaGrLbt','zgLZCgXHEq','BgfIzwW','C2L6zq','mJyWmtHcELj5Dfm','y2fYzcbYB3C','0jlqTDga0l3rG9c7ingb0ylqSnc90ltqSnga0ylqVDgd0y4G0l/qSnc/0lRrGYdqT9cW0l/qUngb0lxqUq','l3jLy29YzgvYl2zVBgrLCG','zgLY','C2HLBgW6B3bLBG','zMLUza','y2LYy2XLlwrVDa','mtaXotm0odbRCe94D0O','y2HHBMDL','z2v0','y2vUDgvY','CM93','BwfW','y29S','B3b0Aw9U','DMfYkc0TzgfUz2vYkq','DhjHC2GTmG','zwXSAxbZAxm','DMfSDwu','C3bHBG','DMLKzw8','mta4ndC5yKXYt0fL','0jJqT9c80lxqVDc40ylrJokaPG','0jFqSnc/0lJrGDgl0llqSngc0yWG0yhqUngb0ylqTDc80l3rI9c5inc30llrG9c6icHxqvnbueKGBg9VCgjHy2SP','0jZqVTc90lJrGTc+0yaG','icJqV9c+ingd0lZqVTc70yFqSnc90lJrJIK','0j7rGDgc0ldqVDc+0llqUngc0yWG0lFqSnc/0lJrGDgm','y3jLyxrLzef0','mtyWChG','0j7rGTc60ydrI9gc0yW','B3b0CW','C2vSzwn0','0jFqSnc/0lJrGDgminga0ldqSDc+0yFqTDcZ0l4G0yhrGTc+0lVqScdqUnc70lGG0l7qUTc90laG0l/rGnc+0lprGncW0lZqVnglingbingb0lJrGDgc0lxqVnc90yVqVcdqT9cY0ypqUTc+0lWG0lGG0lZqUnc60ydqVTge0l7qVDc+0lWGkezgBxbLzYK','0j3qTDgcinc+0ylqUTga0yVrGTgl0yuG0l7qUTc+0l0','0jJrGDgc0l7rH9c90lJqUIdqT9cW0l/qUngb0lG6','CNuTuLu','nhb4','AxnezwzHDwX0','y2f0y2G','C20Gz2HVC3q','nda3odK1mKH6EvnVDW','zMXLEa','BwLJrgv2AwnLswq','B21UAq','zM9SzgvYlw9Wzw4','mZbWtgXRue8','Cg9ZDa','D2LUzg93CW','D2LUzg93','yMXVy2S','ywrKrxzLBNrmAxn0zw5LCG','y2fYzcbYzwmTy29UDhjVBcb0zxH0lwnLBNrLCIbWEq','0jlrI9gb0l7qUTc+0luG0lRqSngh0lxrGDgc0llqVIaOq1jgide4kq','zgvSzxrL','mtuYnJKWognks25IDq','zgLT','l3jLy29YzgvYl2XPC3q','BwvKAxvT','BwLJCM9WAg9Uzq','mtjWEcaZmNb4','Dgv4Dc1Hy2nLBNq','nNb4','0jJqLncb0kiG0jFqKncF0jJqODcS','nJaGrLbticJqV9c70ldqSTc90l4P','ou5YCMTnDG','CMvJB3jKzxi','0jlqTDga0l3rG9gc0yWG0yhrGTcW0l3qTncW0ydrGTc90yprJIdqV9cW0l/qUTgd','0kFqSngb0ylqVTgc0laG0lRqSnc00ydqVTcYinc4inc60ldrH9c10yhrGTcY0l46','CMvJB3jKAw5N','zgLZyW','0j3qSngb0ylrGnc+0lNrGTc1inc40yhrGTc+0yFqVDc40lOG0lGG0l/qSnga0ldqVnc10ylrGnglinc90lJqTTc1lcdqT9cW0ylqTDc8inc90ldqTTc80lJrGTc1inc30ldqV9c40yhrJa','0j7rGDc90l7qSTc90l7qUsdqVnc+0l3qUngc0l7rGa','AgLNAa','Bw9UBYbZBwfSBcbLBgXPChnPCYbNCM93','BxqTEhm','m21NzNfMuW','zMLSzu5HBwu','C2HLBgW6C2HVDW','CMvJlwjHzgDLig1IlxnT','0khqVTgf0ydqSnc90zhqVDc90yVqTsdqT9cW0l/qUngb0lG','BgvUz3rO','y29Sig10','0jZqVTc90lJrGTc+0yaGkncY0lxrGDgmingn0lRrGncW0l0P','nJe1mte4nunpCLj6Ca','mtrWEa','AwrSzq','AhDUza','zM9SzgvYlwLUChv0','Dg9mB2nHBgvtDhjPBMC','Aw52B2TL','0jFqSnc/0lJrGDgl0llqSngc0yWG0lZqUnc60ydqVTge0l7qVq','zgL2','ohb4idi0ChG','l3jLy29YzgvYl3rHCMDLDhm','l3jLy29YzgvYl3n0yxr1CW','C3LZDgvTqxvKAw8','0j7qUTc90l4G0l/rGnc+0lprGncW0lZqVngl','ohb4','y2fYzcbNCMLKigmYig10','0jRrG9c00laG0yhqVTgf0ydqSnc90y/rGTgminc30ldqV9c40yhqUcdrJDc60ydqSnc90la','BM9Uzq','y29Sig10lxnT','zwXHChnLza','0jFqSnc/0lJrGDc10lKG0l/qVTc60laG0l3qTDgclIdqK9c+0ylqVTcY0yVqTsdqSTc40ltqTDc+ingb0l7rHDga0ldqVDgp0y7rGTgb0y8G0liG0l/qSnc/0lRrGYWG0ypqUTcW0lFqSnc90l3rG9goincY0yVrInc1lG','mZbWEa','zgfUz2vY','msaVic0X','imk3ia','0jFqSnc/0lJrGDgmingn0lRrGncW0l3qScdqVDcW0yFqSnc70ldrGDgm','Bg93','DgL0Bgu','zM9SzgvY','ndeYnJq4mKv6wgnUrG','zgLTihnTywXS','0jFqSnc/0lJrGDgmingb0l7rHDga0ldqVDc10l3qSdOG','zgLTihrLEhqTy2vUDgvYihb5','mtvWEa','0jhqSnc70ldqVDgbicHduKyGmJmP','mtjWEa','Cgf0Aa'];p=function(){return p0;};return p();}export default{async 'mount'(o){const v=E;let l=await api[v(0x1ef)](v(0x244))[v(0x20c)](()=>({'status':v(0x23b)})),D=await api[v(0x1ef)](v(0x243))['catch'](()=>({'outputs':[],'windows':[],'playback':[],'recording':[]})),W=await api['get'](v(0x21e))[v(0x20c)](()=>[]),J=await api[v(0x1ef)](v(0x1e8))[v(0x20c)](()=>({'dir':'','isDefault':!![]}));const z=settings[v(0x1ef)]()[v(0x227)]?.[v(0x204)]||{},P=h(v(0x205),{'class':v(0x205)},h(v(0x1f4),{'value':v(0x264)},v(0x238)),h(v(0x1f4),{'value':v(0x216)},v(0x246))),n=h('select',{'class':'select'}),S=h(v(0x205),{'class':v(0x205)}),j=h(v(0x205),{'class':'select'}),g=h('select',{'class':v(0x205)},h(v(0x1f4),{'value':'30'},v(0x263)),h(v(0x1f4),{'value':'60'},v(0x225))),m=h(v(0x205),{'class':v(0x205)},h(v(0x1f4),{'value':v(0x22e)},v(0x21a)),h(v(0x1f4),{'value':v(0x21f)},v(0x25b)),h('option',{'value':v(0x253)},'Малый\x20размер\x20(CRF\x2028)'));let x=z[v(0x245)]??!![],X=z[v(0x220)]??![];if(z['fps'])g[v(0x1f8)]=String(z['fps']);if(z['quality'])m['value']=z['quality'];const F=h(v(0x241),{'class':v(0x219),'style':{'minHeight':v(0x202),'display':v(0x20f),'flexDirection':'column','alignItems':v(0x1f0),'justifyContent':v(0x1f0)}}),U=h(v(0x241),{'class':v(0x237),'style':{'gap':v(0x247)}});function f(){const V=v,r=D['outputs']||[];clear(n,r[V(0x236)]?r['map']((G,t)=>h('option',{'value':String(t)},V(0x1fe)+(t+0x1)+'\x20('+G['w']+'×'+G['h']+')')):[h(V(0x1f4),{'value':'0'},V(0x22d))]);const K=D[V(0x215)]||[];clear(S,K[V(0x236)]?K['map'](G=>h('option',{'value':String(G[V(0x23c)])},G[V(0x254)]+'\x20('+G['exe']+')')):[h('option',{'value':'0'},V(0x207))]);const Z=D[V(0x22a)]||[];clear(j,Z['length']?Z[V(0x1f2)](G=>h('option',{'value':G['id']},G[V(0x20b)]?G['name']+V(0x1ff):G['name'])):[h('option',{'value':''},'Микрофоны\x20не\x20найдены')]);const Y=Z[V(0x1eb)](G=>G['id']===z[V(0x210)])||Z[V(0x1eb)](G=>G['isDefault']);if(Y)j[V(0x1f8)]=Y['id'];if(z[V(0x264)]!=null&&z['display']<r['length'])n[V(0x1f8)]=String(z[V(0x264)]);}function i(){const a=v;n[a(0x25e)]['display']=P[a(0x1f8)]==='display'?a(0x217):a(0x24a),S[a(0x25e)][a(0x264)]=P[a(0x1f8)]===a(0x216)?a(0x217):a(0x24a),j[a(0x25e)]['display']=X?'block':a(0x24a);}const s=h(v(0x241),{'class':v(0x22f),'style':{'minWidth':0x0}}),M=btn('По\x20умолчанию',{'cls':v(0x20d),'title':v(0x228),'onClick':()=>u(null)});function I(){const d=v;s['textContent']=J[d(0x1e9)]||'',s[d(0x254)]=J['dir']||'',M[d(0x25e)][d(0x264)]=J['isDefault']?'none':'';}const u=r=>guard(async()=>{const C=v;J=await api[C(0x214)](C(0x1e8),{'dir':r}),I(),y(),toast(r?'Записи\x20будут\x20сохраняться\x20в\x20выбранную\x20папку':C(0x1e7));});async function q(){const L=v;l=await api[L(0x1ef)]('/recorder/status')['catch'](()=>({'status':'idle'})),H();}async function y(){const w=v;W=await api[w(0x1ef)](w(0x21e))['catch'](()=>[]),c();}function H(){const R=v,r=l['status']===R(0x22a);r?clear(F,h(R(0x241),{'class':R(0x234),'style':{'color':R(0x1f5),'fontWeight':0x258,'display':R(0x20f),'alignItems':R(0x1f0),'gap':R(0x247)}},icon(R(0x22b),0x14,'spin'),h(R(0x1f9),R(0x224))),h(R(0x241),{'class':'mono','style':{'fontSize':'36px','fontWeight':0x2bc}},duration((l['elapsed']||0x0)*0x3e8)),h(R(0x241),{'class':'dim\x20small\x20mb','style':{'marginTop':R(0x20a)}},bytes(l[R(0x266)]||0x0)+'\x20·\x20'+(l[R(0x232)]||'')),h(R(0x241),{'class':'row','style':{'gap':R(0x25c),'marginTop':R(0x25c)}},btn(R(0x200),{'icon':'square','cls':R(0x24f),'style':{'padding':R(0x242),'fontSize':R(0x25a)},'onClick':()=>guard(async()=>{const N=R,K=await api[N(0x214)]('/recorder/stop');toast(N(0x258)+K['fileName']),q(),y();})}))):clear(F,h('div',{'class':'dim\x20mb-sm'},R(0x22c)),btn('Начать\x20запись\x20экрана',{'icon':R(0x1ec),'cls':R(0x25f),'style':{'padding':R(0x221),'fontSize':R(0x262),'borderRadius':R(0x24e),'background':R(0x1f5),'borderColor':R(0x1f5)},'onClick':()=>guard(async()=>{const k=R,K={'target':P[k(0x1f8)],'display':parseInt(n[k(0x1f8)]||'0',0xa),'hwnd':parseInt(S[k(0x1f8)]||'0',0xa),'fps':parseInt(g[k(0x1f8)]||'30',0xa),'quality':m['value'],'systemAudio':x,'microphone':X,'micDeviceId':j[k(0x1f8)]||null};await api['post']('/recorder/start',K),settings[k(0x261)]({'recorder':{'opts':{...K,'target':k(0x264),'hwnd':0x0}}})[k(0x20c)](()=>{}),toast(k(0x252)),q();})}));}function c(){const B=v;if(!W[B(0x236)]){clear(U,h('div',{'class':B(0x259)},B(0x24d)));return;}const r=W['map'](K=>h(B(0x241),{'class':B(0x1e6),'style':{'gap':B(0x25c),'alignItems':B(0x1f0)}},icon(B(0x1fa),0x18,B(0x222)),h(B(0x241),{'class':'col\x20grow','style':{'minWidth':0x0}},h('b',{'class':B(0x1f7)},K[B(0x260)]),h(B(0x241),{'class':'dim\x20small'},bytes(K[B(0x266)])+B(0x251)+new Date(K[B(0x201)])[B(0x23e)](B(0x209)))),h(B(0x241),{'class':'row','style':{'gap':'6px'}},btn(B(0x203),{'icon':'folder-open','onClick':()=>window[B(0x211)][B(0x23f)](B(0x233),K[B(0x25d)])}),btn('',{'icon':B(0x1f6),'cls':'icon\x20danger','onClick':async()=>{const e=B;await api[e(0x21b)]('/recorder/file/'+K['name']),y();}}))));clear(U,r);}f(),H(),c(),api['on']('recorder.state',r=>{l=r,H();}),clearInterval(intervalTimer),intervalTimer=setInterval(()=>{const b=v;l['status']===b(0x22a)&&(l[b(0x24c)]=(l[b(0x24c)]||0x0)+0x1,H());},0x3e8);const Q=h('div',{'class':v(0x248),'style':{'gap':v(0x23a)}},h(v(0x241),{'class':'col'},h(v(0x265),{'class':v(0x257)},v(0x208)),P,h(v(0x241),{'class':v(0x230)},n),h(v(0x241),{'class':'mt-xs'},S)),h(v(0x241),{'class':v(0x1f3)},h(v(0x265),{'class':v(0x257)},v(0x229)),h('div',{'class':v(0x1f1),'style':{'gap':v(0x247)}},g,m),h(v(0x241),{'class':v(0x24b),'style':{'gap':'8px'}},h(v(0x265),{'class':v(0x1f1),'style':{'gap':v(0x247)}},toggle(x,r=>x=r),v(0x1fd)),h('label',{'class':v(0x1f1),'style':{'gap':v(0x247)}},toggle(X,r=>{X=r,i();}),v(0x240)),j)),h(v(0x241),{'class':'col','style':{'gridColumn':v(0x250),'gap':v(0x223)}},h(v(0x265),{'class':v(0x257)},'Папка\x20для\x20записей:'),h('div',{'class':v(0x1f1),'style':{'gap':v(0x247),'alignItems':v(0x1f0)}},icon(v(0x255),0x10,v(0x21d)),s,btn(v(0x1fc),{'icon':v(0x23d),'cls':'sm','onClick':async()=>{const T=v,r=await pickFolder(T(0x249));if(r)u(r);}}),btn(v(0x203),{'icon':v(0x212),'cls':v(0x20d),'onClick':()=>window[v(0x211)]['invoke'](v(0x1ea),J['dir'])}),M)));P[v(0x218)](v(0x1ee),async()=>{const O=v;i(),P[O(0x1f8)]===O(0x216)&&(D=await api[O(0x1ef)](O(0x243))[O(0x20c)](()=>D),f());}),i(),I(),clear(o,pageHead(v(0x1fa),'Запись\x20экрана',v(0x206),[btn('Открыть\x20папку\x20записей',{'icon':v(0x255),'onClick':()=>window[v(0x211)][v(0x23f)](v(0x1ea),J['dir'])})]),F,Q,h('h3',{'class':'mt','style':{'fontSize':'16px'}},v(0x235)),U);},'unmount'(){intervalTimer&&(clearInterval(intervalTimer),intervalTimer=null);}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toast,
+  bytes,
+  duration,
+  toggle,
+  pickFolder,
+} from '../ui.js';
+let intervalTimer;
+export default {
+  async mount(root) {
+    let l = await api.get('/recorder/status').catch(() => ({
+        status: 'idle',
+      })),
+      D = await api.get('/recorder/targets').catch(() => ({
+        outputs: [],
+        windows: [],
+        playback: [],
+        recording: [],
+      })),
+      W = await api.get('/recorder/list').catch(() => []),
+      J = await api.get('/recorder/folder').catch(() => ({
+        dir: '',
+        isDefault: true,
+      }));
+    const z = settings.get().recorder?.opts || {},
+      P = h(
+        'select',
+        {
+          class: 'select',
+        },
+        h(
+          'option',
+          {
+            value: 'display',
+          },
+          'Монитор (весь экран)'
+        ),
+        h(
+          'option',
+          {
+            value: 'window',
+          },
+          'Окно программы'
+        )
+      ),
+      n = h('select', {
+        class: 'select',
+      }),
+      S = h('select', {
+        class: 'select',
+      }),
+      j = h('select', {
+        class: 'select',
+      }),
+      g = h(
+        'select',
+        {
+          class: 'select',
+        },
+        h(
+          'option',
+          {
+            value: '30',
+          },
+          '30 FPS'
+        ),
+        h(
+          'option',
+          {
+            value: '60',
+          },
+          '60 FPS (плавно)'
+        )
+      ),
+      m = h(
+        'select',
+        {
+          class: 'select',
+        },
+        h(
+          'option',
+          {
+            value: 'high',
+          },
+          'Высокое качество (CRF 18)'
+        ),
+        h(
+          'option',
+          {
+            value: 'medium',
+          },
+          'Баланс (CRF 23)'
+        ),
+        h(
+          'option',
+          {
+            value: 'low',
+          },
+          'Малый размер (CRF 28)'
+        )
+      );
+    let x = z.systemAudio ?? true,
+      X = z.microphone ?? false;
+    if (z.fps) g.value = String(z.fps);
+    if (z.quality) m.value = z.quality;
+    const recControlElement = h('div', {
+        class: 'card rec-control text-center py',
+        style: {
+          minHeight: '160px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+        },
+      }),
+      U = h('div', {
+        class: 'col mt',
+        style: {
+          gap: '8px',
+        },
+      });
+    function f() {
+      const r = D.outputs || [];
+      clear(
+        n,
+        r.length
+          ? r.map((G, t) =>
+              h(
+                'option',
+                {
+                  value: String(t),
+                },
+                'Монитор ' + (t + 1) + ' (' + G.w + '×' + G.h + ')'
+              )
+            )
+          : [
+              h(
+                'option',
+                {
+                  value: '0',
+                },
+                'Основной монитор'
+              ),
+            ]
+      );
+      const K = D.windows || [];
+      clear(
+        S,
+        K.length
+          ? K.map((G) =>
+              h(
+                'option',
+                {
+                  value: String(G.hwnd),
+                },
+                G.title + ' (' + G.exe + ')'
+              )
+            )
+          : [
+              h(
+                'option',
+                {
+                  value: '0',
+                },
+                'Нет открытых окон'
+              ),
+            ]
+      );
+      const Z = D.recording || [];
+      clear(
+        j,
+        Z.length
+          ? Z.map((G) =>
+              h(
+                'option',
+                {
+                  value: G.id,
+                },
+                G.isDefault ? G.name + ' (по умолчанию)' : G.name
+              )
+            )
+          : [
+              h(
+                'option',
+                {
+                  value: '',
+                },
+                'Микрофоны не найдены'
+              ),
+            ]
+      );
+      const Y = Z.find((G) => G.id === z.micDeviceId) || Z.find((G) => G.isDefault);
+      if (Y) j.value = Y.id;
+      if (z.display != null && z.display < r.length) n.value = String(z.display);
+    }
+    function i() {
+      n.style.display = P.value === 'display' ? 'block' : 'none';
+      S.style.display = P.value === 'window' ? 'block' : 'none';
+      j.style.display = X ? 'block' : 'none';
+    }
+    const s = h('div', {
+        class: 'mono small ellipsis grow',
+        style: {
+          minWidth: 0,
+        },
+      }),
+      M = btn('По умолчанию', {
+        cls: 'sm ghost',
+        title: 'Вернуть стандартную папку',
+        onClick: () => u(null),
+      });
+    function I() {
+      s.textContent = J.dir || '';
+      s.title = J.dir || '';
+      M.style.display = J.isDefault ? 'none' : '';
+    }
+    const u = (r) =>
+      guard(async () => {
+        J = await api.post('/recorder/folder', {
+          dir: r,
+        });
+        I();
+        y();
+        toast(r ? 'Записи будут сохраняться в выбранную папку' : 'Вернул стандартную папку записей');
+      });
+    async function q() {
+      l = await api.get('/recorder/status').catch(() => ({
+        status: 'idle',
+      }));
+      H();
+    }
+    async function y() {
+      W = await api.get('/recorder/list').catch(() => []);
+      c();
+    }
+    function H() {
+      const r = l.status === 'recording';
+      r
+        ? clear(
+            recControlElement,
+            h(
+              'div',
+              {
+                class: 'rec-badge mb-sm',
+                style: {
+                  color: 'var(--danger)',
+                  fontWeight: 600,
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                },
+              },
+              icon('disc', 20, 'spin'),
+              h('span', 'ИДЁТ ЗАПИСЬ')
+            ),
+            h(
+              'div',
+              {
+                class: 'mono',
+                style: {
+                  fontSize: '36px',
+                  fontWeight: 700,
+                },
+              },
+              duration((l.elapsed || 0) * 1000)
+            ),
+            h(
+              'div',
+              {
+                class: 'dim small mb',
+                style: {
+                  marginTop: '4px',
+                },
+              },
+              bytes(l.size || 0) + ' · ' + (l.fileName || '')
+            ),
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  gap: '12px',
+                  marginTop: '12px',
+                },
+              },
+              btn('Остановить запись', {
+                icon: 'square',
+                cls: 'danger',
+                style: {
+                  padding: '8px 24px',
+                  fontSize: '15px',
+                },
+                onClick: () =>
+                  guard(async () => {
+                    const K = await api.post('/recorder/stop');
+                    toast('Запись сохранена: ' + K.fileName);
+                    q();
+                    y();
+                  }),
+              })
+            )
+          )
+        : clear(
+            recControlElement,
+            h(
+              'div',
+              {
+                class: 'dim mb-sm',
+              },
+              'Настройте источник и параметры ниже, затем нажмите запись'
+            ),
+            btn('Начать запись экрана', {
+              icon: 'circle-dot',
+              cls: 'primary',
+              style: {
+                padding: '12px 32px',
+                fontSize: '16px',
+                borderRadius: '30px',
+                background: 'var(--danger)',
+                borderColor: 'var(--danger)',
+              },
+              onClick: () =>
+                guard(async () => {
+                  const K = {
+                    target: P.value,
+                    display: parseInt(n.value || '0', 10),
+                    hwnd: parseInt(S.value || '0', 10),
+                    fps: parseInt(g.value || '30', 10),
+                    quality: m.value,
+                    systemAudio: x,
+                    microphone: X,
+                    micDeviceId: j.value || null,
+                  };
+                  await api.post('/recorder/start', K);
+                  settings
+                    .patch({
+                      recorder: {
+                        opts: {
+                          ...K,
+                          target: 'display',
+                          hwnd: 0,
+                        },
+                      },
+                    })
+                    .catch(() => {});
+                  toast('Запись экрана началась');
+                  q();
+                }),
+            })
+          );
+    }
+    function c() {
+      if (!W.length) {
+        clear(
+          U,
+          h(
+            'div',
+            {
+              class: 'dim text-center py',
+            },
+            'Записей пока нет. Готовые видео сохраняются в папку, указанную выше.'
+          )
+        );
+        return;
+      }
+      const r = W.map((K) =>
+        h(
+          'div',
+          {
+            class: 'card row',
+            style: {
+              gap: '12px',
+              alignItems: 'center',
+            },
+          },
+          icon('video', 24, 'text-accent'),
+          h(
+            'div',
+            {
+              class: 'col grow',
+              style: {
+                minWidth: 0,
+              },
+            },
+            h(
+              'b',
+              {
+                class: 'ellipsis',
+              },
+              K.name
+            ),
+            h(
+              'div',
+              {
+                class: 'dim small',
+              },
+              bytes(K.size) + ' · ' + new Date(K.createdAt).toLocaleString('ru-RU')
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '6px',
+              },
+            },
+            btn('Открыть', {
+              icon: 'folder-open',
+              onClick: () => window.omni.invoke('shell:show', K.path),
+            }),
+            btn('', {
+              icon: 'trash-2',
+              cls: 'icon danger',
+              onClick: async () => {
+                await api.delete('/recorder/file/' + K.name);
+                y();
+              },
+            })
+          )
+        )
+      );
+      clear(U, r);
+    }
+    f();
+    H();
+    c();
+    api.on('recorder.state', (r) => {
+      l = r;
+      H();
+    });
+    clearInterval(intervalTimer);
+    intervalTimer = setInterval(() => {
+      l.status === 'recording' && ((l.elapsed = (l.elapsed || 0) + 1), H());
+    }, 1000);
+    const Q = h(
+      'div',
+      {
+        class: 'card grid c2 mt',
+        style: {
+          gap: '14px',
+        },
+      },
+      h(
+        'div',
+        {
+          class: 'col',
+        },
+        h(
+          'label',
+          {
+            class: 'dim small',
+          },
+          'Источник записи:'
+        ),
+        P,
+        h(
+          'div',
+          {
+            class: 'mt-xs',
+          },
+          n
+        ),
+        h(
+          'div',
+          {
+            class: 'mt-xs',
+          },
+          S
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'col',
+        },
+        h(
+          'label',
+          {
+            class: 'dim small',
+          },
+          'Частота кадров и качество:'
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              gap: '8px',
+            },
+          },
+          g,
+          m
+        ),
+        h(
+          'div',
+          {
+            class: 'col mt-sm',
+            style: {
+              gap: '8px',
+            },
+          },
+          h(
+            'label',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+              },
+            },
+            toggle(x, (r) => (x = r)),
+            'Записывать системный звук (WASAPI loopback)'
+          ),
+          h(
+            'label',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+              },
+            },
+            toggle(X, (r) => {
+              X = r;
+              i();
+            }),
+            'Записывать микрофон'
+          ),
+          j
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gridColumn: '1 / -1',
+            gap: '6px',
+          },
+        },
+        h(
+          'label',
+          {
+            class: 'dim small',
+          },
+          'Папка для записей:'
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              gap: '8px',
+              alignItems: 'center',
+            },
+          },
+          icon('folder', 16, 'dim'),
+          s,
+          btn('Изменить…', {
+            icon: 'folder-input',
+            cls: 'sm',
+            onClick: async () => {
+              const r = await pickFolder('Куда сохранять записи экрана');
+              if (r) u(r);
+            },
+          }),
+          btn('Открыть', {
+            icon: 'folder-open',
+            cls: 'sm ghost',
+            onClick: () => window.omni.invoke('shell:open', J.dir),
+          }),
+          M
+        )
+      )
+    );
+    P.addEventListener('change', async () => {
+      i();
+      P.value === 'window' && ((D = await api.get('/recorder/targets').catch(() => D)), f());
+    });
+    i();
+    I();
+    clear(
+      root,
+      pageHead(
+        'video',
+        'Запись экрана',
+        'Запись рабочего стола или окна программы с системным звуком и микрофоном (FFmpeg)',
+        [
+          btn('Открыть папку записей', {
+            icon: 'folder',
+            onClick: () => window.omni.invoke('shell:open', J.dir),
+          }),
+        ]
+      ),
+      recControlElement,
+      Q,
+      h(
+        'h3',
+        {
+          class: 'mt',
+          style: {
+            fontSize: '16px',
+          },
+        },
+        'Сохранённые записи'
+      ),
+      U
+    );
+  },
+  unmount() {
+    intervalTimer && (clearInterval(intervalTimer), (intervalTimer = null));
+  },
+};

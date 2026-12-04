@@ -1,1 +1,168 @@
-(function(o,l){const j=E,D=o();while(!![]){try{const W=-parseInt(j(0x1de))/0x1+parseInt(j(0x1da))/0x2*(-parseInt(j(0x1f0))/0x3)+parseInt(j(0x1d3))/0x4*(parseInt(j(0x1e3))/0x5)+-parseInt(j(0x1f2))/0x6*(parseInt(j(0x1c8))/0x7)+-parseInt(j(0x1e4))/0x8+parseInt(j(0x1c2))/0x9*(-parseInt(j(0x1e7))/0xa)+-parseInt(j(0x1c9))/0xb*(-parseInt(j(0x1ce))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x2cc79));import{api,settings}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toggle,duration,keycaps}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x1bf;let z=D[W];if(E['GysoEY']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['DHoHeW']=P,o=arguments,E['GysoEY']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['DHoHeW'](z),o[S]=z):z=j,z;},E(o,l);}let timer;export default{async 'mount'(o){const g=E;let l=await api[g(0x1cd)]('/awake'),D=!![];const W=h('div',{'class':g(0x1ee)}),J=(P,n)=>guard(async()=>{const m=g;l=await api[m(0x1c1)](m(0x1e9),{'enabled':P,'keepDisplay':D,'minutes':n}),z();});function z(){const x=g,P=l['until']?new Date(l['until'])-Date['now']():null;clear(W,h('button',{'class':[x(0x1ec),l[x(0x1f8)]&&'on'],'onClick':()=>J(!l[x(0x1f8)]),'title':l[x(0x1f8)]?x(0x1e8):'Включить'},icon(x(0x1f4),0x40)),h('h2',{'style':{'fontSize':'24px','marginTop':x(0x1d0)}},l[x(0x1f8)]?x(0x1c7):x(0x1e5)),h('div',{'class':'dim'},l['enabled']?l[x(0x1dd)]?h(x(0x1f5),'Осталось\x20',h('b',{'class':x(0x1f3),'dataset':{'until':l[x(0x1dd)]}},duration(P)),x(0x1fa)+new Date(l['until'])[x(0x1c4)]('ru-RU',{'hour':'2-digit','minute':x(0x1d4)})):x(0x1d2):'Компьютер\x20и\x20экран\x20засыпают\x20по\x20настройкам\x20Windows'),h(x(0x1ea),{'class':x(0x1c3),'style':{'justifyContent':x(0x1fb)}},[[0x1e,'30\x20минут'],[0x3c,x(0x1bf)],[0x78,x(0x1cc)],[0xf0,x(0x1cf)],[0x1e0,x(0x1e6)],[null,'Бессрочно']][x(0x1ed)](([n,S])=>btn(S,{'cls':l[x(0x1f8)]&&(n===null&&!l[x(0x1dd)]||![])?x(0x1d6):'','onClick':()=>J(!![],n)}))),h(x(0x1d9),{'class':x(0x1d5),'style':{'justifyContent':x(0x1fb)}},toggle(D,n=>{const X=x;D=n;if(l['enabled'])J(!![],l[X(0x1dd)]?Math[X(0x1e0)]((new Date(l['until'])-Date[X(0x1e2)]())/0xea60):null);}),x(0x1ef)),h(x(0x1ea),{'class':x(0x1d5),'style':{'justifyContent':x(0x1fb)}},btn(x(0x1d1),{'icon':x(0x1dc),'onClick':()=>window[x(0x1c0)]['invoke'](x(0x1d7),x(0x1c5))}),h(x(0x1f5),{'class':'muted\x20small'},x(0x1cb),keycaps(settings[x(0x1cd)]()[x(0x1df)]?.['awake']),x(0x1f7))));}api['on'](g(0x1e1),P=>{l=P,z();}),z(),clear(o,pageHead('coffee',g(0x1f9),g(0x1ca),[]),W,h(g(0x1ea),{'class':g(0x1f6),'style':{'maxWidth':g(0x1db),'margin':g(0x1eb)}},icon('info'),g(0x1f1))),timer=setInterval(()=>{const F=g,P=W['querySelector'](F(0x1c6));if(P)P['textContent']=duration(new Date(P[F(0x1d8)][F(0x1dd)])-Date[F(0x1e2)]());},0x3e8);}};function p(){const U=['BwfW','y2fYzcbHDY1JyxjK','0j3qTsdqS9cW0yhqUngc0yWG0y3qUTga0ldqVsaO0lJqVDcW0yFqTsdIGjqG0ylqVTc70yZqUTc+inc90luG0lFqSngb0yVqV9cW0ylrJcK','mZm4oteZvM5luMzj','0kdqSncX0l7rGTcW0lxrGIdrH9c10ydqTDc3ifnLDfrOCMvHzev4zwn1DgLVBLn0yxrLiokaLcdrGTc+0yiG0lBqTsdqVnc10yxqSnc90lJqT9c8lcdrH9gc0l4G0ymG0llqUnc00lxqVTc/0lVqTDc10ydqVTcYlIdqNDcW0yhrGTga0l7qUDc60lGGv2LUzg93CYdqVDc1inc80lxqVDgp0y7rGTgb0y86inc/0l7rGDc70luG0llrI9c60lVrJTgh0lxqVDc40y8G0ydqTDc20lJqVncWincY0yhrKsdqSTc10ydqVDgr0ylrGDgpinc60ldqUIdqSDgl0lVqVI4','nLDwyM9esG','Bw9UBW','y29MzMvL','C3bHBG','yMfUBMvYig10','imk3ingc0ldqUTc20luG0liG0lZqTDc90y4G0ylrGnc10y8','zw5HyMXLza','0kdqTDc20lJqVcdcQ9cD0luG0yhqV9cW0ylrJmk7','iokaLcdqTnc+ia','y2vUDgvY','msdrH9cW0ye','B21UAq','Cg9ZDa','nJnvEvDIu2y','CM93ihDYyxaGBxq','Dg9mB2nHBgvuAw1Lu3rYAw5N','yxDHA2u','w2rHDgeTDw50AwXD','0jRqVTc80l/rJngo0ylqTDgainc90luG0yprGDc90zhrGG','mta2nZK0mvncDw5MuG','mJjkBMDVt2G','0jFqSnc/0ydqTDgj0ldqTDgcinc60l7qVnc/0yZrJTgc0lxrGngdingd0yxqVTc00lJrGTgmincYingb0l7qVsWG0laG0y3qUTga0ldqVDgdincZ0ldrGDc90yprGTgmiokaLcdqTnc70y8G0lFqSncZ0ydrG9c30l7qUIWG0ydqTDc90ltqTDga0laSinc+0lhrG9gh0lxqVDc40y8G0l3qTDc50ydqVTgb0lxrGTc10lK','0jpqVTga0y/rH9cW0y8G0lRqU9cW0llqUngi0la6ia','mIdrH9cW0yhqSa','z2v0','mZK5nJC0nfnpEhPlsq','ncdrH9cW0yhqSa','mtzWEa','0jRqVDc+0l/qUTcWinc90laG0ydqSncX0l7rH9c40lKG0yhrGTc+0lS','0jhqTDgb0yhrGnc+0yFqVDc+lcdqV9c+0lRqScdqVDc1incY0yVqUTc70y7rH9c40ylqTq','mJCXotziy2njBhu','mI1KAwDPDa','CM93ig10','ywn0AxzL','D2LKz2v0oM9Wzw4','zgf0yxnLDa','BgfIzwW','nhHvvNzeza','nJqWChG','yxbWlxDPBMrVDW','Dw50AwW','mti4mdKXvNHjrerH','Ag90A2v5CW','y2vPBa','yxDHA2uUy2HHBMDLza','BM93','mtu1EwLtuhzn','mteYnZe3nKXHwePctW','0j7qSDgl0yFqVDgl0lKG0ydqTDc20lJqVcdrGDc90la','ocdrH9cW0yhqVTcY','nJu2otbyuMrYuK0','0jlrI9c60lVrJTgh0lJrGTgm','l2f3ywTL','zgL2','mtzWEcbHDxrV','yxCTDg9Nz2XL'];p=function(){return U;};return p();}
+import { api, settings } from '../api.js';
+import { h, clear, icon, btn, pageHead, guard, toggle, duration, keycaps } from '../ui.js';
+let timer;
+export default {
+  async mount(root) {
+    let awakeData = await api.get('/awake'),
+      D = true;
+    const awCardElement = h('div', {
+        class: 'card aw-card',
+      }),
+      J = (P, n) =>
+        guard(async () => {
+          awakeData = await api.post('/awake', {
+            enabled: P,
+            keepDisplay: D,
+            minutes: n,
+          });
+          z();
+        });
+    function z() {
+      const P = awakeData.until ? new Date(awakeData.until) - Date.now() : null;
+      clear(
+        awCardElement,
+        h(
+          'button',
+          {
+            class: ['aw-toggle', awakeData.enabled && 'on'],
+            onClick: () => J(!awakeData.enabled),
+            title: awakeData.enabled ? 'Выключить' : 'Включить',
+          },
+          icon('coffee', 64)
+        ),
+        h(
+          'h2',
+          {
+            style: {
+              fontSize: '24px',
+              marginTop: '16px',
+            },
+          },
+          awakeData.enabled ? 'Компьютер не уснёт' : 'Обычный режим сна'
+        ),
+        h(
+          'div',
+          {
+            class: 'dim',
+          },
+          awakeData.enabled
+            ? awakeData.until
+              ? h(
+                  'span',
+                  'Осталось ',
+                  h(
+                    'b',
+                    {
+                      class: 'mono',
+                      dataset: {
+                        until: awakeData.until,
+                      },
+                    },
+                    duration(P)
+                  ),
+                  ' — до ' +
+                    new Date(awakeData.until).toLocaleTimeString('ru-RU', {
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    })
+                )
+              : 'Бессрочно, пока не выключите'
+            : 'Компьютер и экран засыпают по настройкам Windows'
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap mt',
+            style: {
+              justifyContent: 'center',
+            },
+          },
+          [
+            [30, '30 минут'],
+            [60, '1 час'],
+            [120, '2 часа'],
+            [240, '4 часа'],
+            [480, '8 часов'],
+            [null, 'Бессрочно'],
+          ].map(([n, S]) =>
+            btn(S, {
+              cls: awakeData.enabled && ((n === null && !awakeData.until) || false) ? 'active' : '',
+              onClick: () => J(true, n),
+            })
+          )
+        ),
+        h(
+          'label',
+          {
+            class: 'row mt',
+            style: {
+              justifyContent: 'center',
+            },
+          },
+          toggle(D, (n) => {
+            D = n;
+            if (awakeData.enabled)
+              J(
+                true,
+                awakeData.until ? Math.ceil((new Date(awakeData.until) - Date.now()) / 60000) : null
+              );
+          }),
+          'Не гасить экран (иначе — только не засыпать)'
+        ),
+        h(
+          'div',
+          {
+            class: 'row mt',
+            style: {
+              justifyContent: 'center',
+            },
+          },
+          btn('Кнопка на рабочий стол', {
+            icon: 'app-window',
+            onClick: () => window.omni.invoke('widget:open', 'awake'),
+          }),
+          h(
+            'span',
+            {
+              class: 'muted small',
+            },
+            'Горячая клавиша: ',
+            keycaps(settings.get().hotkeys?.awake),
+            ' · также в меню трея'
+          )
+        )
+      );
+    }
+    api.on('awake.changed', (P) => {
+      awakeData = P;
+      z();
+    });
+    z();
+    clear(
+      root,
+      pageHead(
+        'coffee',
+        'Режим «Не спать»',
+        'Запрещает компьютеру уходить в сон, а экрану гаснуть — для загрузок, рендера, обучения нейросетей',
+        []
+      ),
+      awCardElement,
+      h(
+        'div',
+        {
+          class: 'banner mt',
+          style: {
+            maxWidth: '640px',
+            margin: '16px auto',
+          },
+        },
+        icon('info'),
+        'Работает через SetThreadExecutionState — тот же механизм, что у видеоплееров. Настройки Windows не меняются: после выключения режима всё вернётся как было.'
+      )
+    );
+    timer = setInterval(() => {
+      const P = awCardElement.querySelector('[data-until]');
+      if (P) P.textContent = duration(new Date(P.dataset.until) - Date.now());
+    }, 1000);
+  },
+};

@@ -1,1 +1,536 @@
-(function(o,l){const Y=E,D=o();while(!![]){try{const W=-parseInt(Y(0x173))/0x1*(parseInt(Y(0x158))/0x2)+-parseInt(Y(0x186))/0x3*(parseInt(Y(0x199))/0x4)+parseInt(Y(0x1b0))/0x5*(-parseInt(Y(0x198))/0x6)+-parseInt(Y(0x171))/0x7+parseInt(Y(0x153))/0x8*(-parseInt(Y(0x168))/0x9)+-parseInt(Y(0x188))/0xa*(-parseInt(Y(0x14c))/0xb)+parseInt(Y(0x193))/0xc;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x53a1b));function p(){const e=['rw50zxi','0khqUTc+0ydqVTgb0ylrJcdqV9c10yFqSngc0lGGkeTqtsK','0jRqU9cW0llqUncW0ylrG9ga0laG0lGG0yhrGTcW0ylqUngb0ylqUnc60laG0lRqU9cW0llqUngi','DMfSDwu','Dg9KyxK','Bxv0zuz1BgXZy3jLzw4','0khrGTcW0ylqUngb0ylqUnc60laG0yhqSDga0l7rInc10l3qSa','yxbWzw5Kq2HPBgq','mta2mZvYtK9ywuu','CgL0y2G','nJi1ndi1meD6ALzsta','nZvWEa','y291BNq','BMfTzq','0jprGnc+0lZqUTc+0yhrGTgmoG','CM93','DMfYkc0TD2fYBMLUzYWGi2q5ytqWmcK','BgvUz3rO','zgLTihnTywXS','l2TLExmVCgfJA3m','C2v0q29UzMLN','mtCYmtq3otjdC1zfEhe','C3LUDgG6yMX1zq','nhb4ida','C2vSzwn0zwq','mtzWEa','mtu0mZyWmKzivw1Wvq','mJa4wwHYAhHM','ru5urvi','0khrH9gr0ylrH9c40lOG0llrGDc10yuG0l3qSnc20ldrGTc40lKG0lRqU9cW0llqUngiinc4inc80yVrInc4lcdrGDc60l7rGnc+0yhrGTgminc/0lxrH9cW0ylqUcblue0G0lGG0l7qT9cY0yprH9c60laG0l3qSnc20ldrGTc40lKGkgTLExnVDw5Kie1Ly2H2AwjLCYK','mtaW','0klqUngf0l4G0liG0l/qVTc70l3qVTgn0lRrGncW0l3qVDgl0yuG0l7qUTc90ldrHsaO0lJqS9ga0ySSincY0lJqTnc10l4P','DM9SDw1Llti','0j7qT9cY0yprH9c60laG0lRqU9cW0llqUncW0ylrG9ga0ySG0llrI9c60lVrJTgh0lxqVDcW','CM90yxrLlwnJDW','Bw9UBW','mtqWChG','Cg9ZDa','C3bHBG','ndjWEa','C3bHy2uTyMv0D2vLBG','CMvSzwfZzq','Cgf0y2G','Aw5WDxq','ohb4','CM93ihDYyxaGBxqTCW','BgfIzwW','A2v5','zgLTihrPBNK','zgvZyW','nu94q2Pytq','Dgv4DenVBNrLBNq','A2v5C291BMq','y2fYzcb0zxH0lwnLBNrLCG','y2f0y2G','y2vUDgvY','0jRqU9c40lRqVTcYinc80yVrInc4ingb0lxqS9c+0ltqVDgp','0j7qT9cY0yprH9c60laG0lRqU9cW0llqUncW0ylrG9ga0ySG0l/rGnc4inc90ldqSDc+0ydqTsaOs2v5C291BMqGtwvJAhzPyMvZkq','mtfmDKT3u1y','AgLUDa','ywrKrxzLBNrmAxn0zw5LCG','Dg9mB2nHBgvtDhjPBMC','y2XVC2u','ywXS','Dg9Ws2v5CW','ohjwuKvltG','BgL2zvbVBgW','DMfYkc0Ty2fYzc1ZDwiP','mtbWEa','CM93ihDYyxa','ntbuwevpteK','0jlqUTc70y7rH9c40ylrJcdqT9cY0ypqUG','z2v0','mJrWEa','l2TLExmVBgL2zq','y29S','0khqSDga0l7rGDc40ylrJcdrGDgc0ldrGTc40yhrGTc40lRrGW','BwfW','0jlqUTc70y7rH9c40ylqTsdcQ9cx0llrG9c6WRSSingh0ylqVTcX0ySGt21UAurLC2SG0l7qT9cY0yprH9c40llqSnc7inc90ldqSDc+0yaG0llqVIdqSTgb0lxrHsdqV9ga0lJqU9c+0lBqTDc90lJrJ9gflIdqN9ga0l7rGDc70yprIncW0ylrJcdqV9cW0lRqTDgcinc80l7qTTc90l4G0lGG0yhqTDc50yFqSngbiokaLcdcQ9cI0lxrGDgcinc30llrG9c60ldcUY4','zw5HyMXLza','CMvHzhK','C2vSzwn0','y29Kzq','qMfJA3nWywnL','Cg9PBNrLCG','y2fYza','ndK5nte4oxDqyLbgvq','zgf5s2v5CW','l2TLExmVCMvZzxq','mtjWEa','CM93ihnTywXS','twvJAhzPyMvZoIa','y2fYzc1ZDwiGCc1ZBq','u3bHy2u','DM9SDw1L','ndm1ndu4muzXALDNrW','zgL2','mZK0ounHrxzorG','0j3qSnc20ldrGTc40lKG0lRqU9cW0llqUngiingb0lxqS9c+0ltqVDgp','mtHWEa','0khqSnc80yVqTsdrH9cW0yhrGTgl0luG0lRqU9cW0llqUngi0lGGkngc0lxqV9c70l7qSTcW0y8G0lRqSnga0ylqScK','DgLUEsbTDxrLzcbTDc14CW','DMfYkc0TywnJzw50kq','u2HPzNq','CgfJAW','0kdqTDc60l7rGnc0ieTqtq','y2HHBMDL','x3bYzxzPzxC'];p=function(){return e;};return p();}import{api,settings}from'../api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x148;let z=D[W];if(E['dYKKNQ']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['STMymb']=P,o=arguments,E['dYKKNQ']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['STMymb'](z),o[S]=z):z=j,z;},E(o,l);}import{h,clear,icon,btn,pageHead,guard,toast,toggle}from'../ui.js';import{SYNTH_PACKS,createEngine,K}from'../keysound-engine.js';export default{'livePoll':null,async 'mount'(o){const G=E;let l=await api[G(0x15a)](G(0x15c))[G(0x148)](()=>({'kpm':0x0,'peak':0x0,'today':0x0,'clicks':0x0,'meters':0x0})),D=await api['get']('/keys/stats')[G(0x148)](()=>({'days':[],'topKeys':[],'topApps':[]})),W=await api[G(0x15a)](G(0x191))[G(0x148)](()=>[]),J=settings[G(0x15a)](),z=J[G(0x1b2)]||{'enabled':![],'volume':0x50,'pack':G(0x194)};const P=h('div',{'class':'mono','style':{'fontSize':G(0x1a5),'fontWeight':0x320,'color':G(0x178)}},'0'),n=h(G(0x172),{'class':G(0x1a1),'style':{'fontSize':G(0x15b),'fontWeight':0x2bc}},'0'),S=h(G(0x172),{'class':G(0x1a1),'style':{'fontSize':G(0x15b),'fontWeight':0x2bc}},'0'),j=h(G(0x172),{'class':G(0x1a1),'style':{'fontSize':'24px','fontWeight':0x2bc}},'0'),g=h('div',{'class':G(0x157),'style':{'gap':'8px'}}),m=h('div',{'class':G(0x15d),'style':{'gap':'6px'}});function x(c){const t=G;if(!c)return;P[t(0x1b1)]=String(c['kpm']??0x0),n['textContent']=((c[t(0x182)]??c[t(0x169)])||0x0)['toLocaleString'](),S['textContent']=((c['clicks']??c['dayClicks'])||0x0)[t(0x14f)](),j[t(0x1b1)]=String(c['peak']??0x0);}function X(){const A=G,c=D[A(0x152)]||[{'name':A(0x16f),'count':0x4d8},{'name':'E','count':0x37a},{'name':'T','count':0x2f8},{'name':'A','count':0x2d0},{'name':'O','count':0x2a8},{'name':A(0x17e),'count':0x21c},{'name':A(0x165),'count':0x1fe},{'name':A(0x179),'count':0x1e0},{'name':'W','count':0x1a4},{'name':'S','count':0x186}];clear(g,c['map'](r=>h(A(0x172),{'class':A(0x16e),'style':{'minWidth':A(0x189),'textAlign':'center','background':A(0x155),'borderRadius':A(0x1aa)}},h('b',{'style':{'fontSize':A(0x197)}},r['name']||String(r[A(0x164)]||'')),h(A(0x172),{'class':A(0x1ae)},(r[A(0x18a)]||0x0)['toLocaleString']()))));const Q=D['topApps']||[];Q[A(0x18f)]&&clear(m,Q['slice'](0x0,0x5)[A(0x15f)](r=>h(A(0x172),{'class':'row','style':{'justifyContent':A(0x1a6),'padding':A(0x195)}},h(A(0x1a4),r['app']||r[A(0x18b)]),h('b',{'class':A(0x1a1)},(r[A(0x18a)]||0x0)['toLocaleString']()))));}const F=h('select',{'class':G(0x163)}),U=[...SYNTH_PACKS[G(0x15f)](c=>({'id':c['id'],'label':c[G(0x18b)]+'\x20('+c[G(0x1af)]+')'})),...Array['isArray'](W)?W[G(0x15f)](c=>({'id':c['id'],'label':G(0x16d)+(c[G(0x18b)]||c['id'])})):[]];for(const c of U){const Q=h('option',{'value':c['id']},c['label']);if(c['id']===(z[G(0x17a)]||'synth:blue'))Q[G(0x196)]=!![];F[G(0x185)](Q);}const f=h(G(0x1a9),{'type':'range','min':'0','max':G(0x19c),'value':String(z['volume']??0x46),'style':{'width':G(0x1a2)}});let i=null,s=null;const M=this,I=()=>i||=M[G(0x17d)]=createEngine(),u=()=>I()[G(0x192)]({'pack':z[G(0x17a)]||'synth:blue','volume':(z['volume']??0x46)/0x64,'pitch':z[G(0x187)]??0.06}),q=async()=>{const v=G;u(),await I()[v(0x162)]?.();const r=[0x41,K['SPACE'],0x54,K[v(0x19a)],0x45];for(let Z=0x0;Z<r['length'];Z++)setTimeout(()=>I()[v(0x1ad)](r[Z]),Z*0x6e);},y=()=>{const V=G;clearTimeout(s),s=setTimeout(()=>settings[V(0x1a8)]({'keysound':z}),0x12c);};F[G(0x14e)](G(0x17c),()=>{const a=G;z[a(0x17a)]=F['value'],J[a(0x1b2)]=z,y(),q();}),f['addEventListener'](G(0x1a9),()=>{const d=G;z[d(0x170)]=parseInt(f[d(0x181)],0xa),J[d(0x1b2)]=z;if(i)I()['setConfig']({'volume':z['volume']/0x64});y();}),f[G(0x14e)](G(0x17c),()=>{const C=G;if(z[C(0x170)]>0x0)q();});const H=toggle(!!z[G(0x161)],async r=>{const L=G;z[L(0x161)]=r,J[L(0x1b2)]=z,await settings['patch']({'keysound':z}),toast(r?'Озвучка\x20клавиатуры\x20включена':L(0x19f));});if(this[G(0x154)])clearInterval(this[G(0x154)]);this[G(0x154)]=setInterval(async()=>{const w=G;l=await api['get']('/keys/live')[w(0x148)](()=>l),x(l);},0x3e8),x(l),X(),clear(o,pageHead('keyboard',G(0x180),G(0x19b),[btn(G(0x15e),{'icon':G(0x1a0),'onClick':async()=>{const R=G;await api[R(0x1a3)](R(0x16a),{'range':R(0x151)}),l=await api['get'](R(0x15c)),x(l),toast(R(0x184));}})]),l[G(0x14d)]?h(G(0x172),{'class':G(0x167),'style':{'borderColor':G(0x18e),'marginBottom':G(0x16b)}},l[G(0x14d)]):null,h(G(0x172),{'class':'grid\x20c4','style':{'gap':G(0x16b)}},h(G(0x172),{'class':G(0x1b3)},h('div',{'class':'dim\x20small'},G(0x17f)),P),h(G(0x172),{'class':G(0x1b3)},h(G(0x172),{'class':G(0x190)},G(0x174)),n),h(G(0x172),{'class':G(0x1b3)},h(G(0x172),{'class':G(0x190)},G(0x14a)),S),h(G(0x172),{'class':G(0x1b3)},h(G(0x172),{'class':G(0x190)},G(0x17b)),j)),h(G(0x172),{'class':'card\x20mt'},h('div',{'class':'row','style':{'justifyContent':G(0x1a6),'alignItems':G(0x149),'marginBottom':G(0x16b)}},h('b',G(0x14b)),h('label',{'class':G(0x18d),'style':{'gap':G(0x1aa),'cursor':'pointer'}},H,G(0x159))),h('div',{'class':G(0x157),'style':{'gap':G(0x197),'alignItems':G(0x149)}},h(G(0x172),{'class':G(0x15d)},h(G(0x1ac),{'class':G(0x190)},'Пакет\x20звуков\x20(переключатели):'),F),h(G(0x172),{'class':G(0x15d)},h(G(0x1ac),{'class':G(0x190)},G(0x18c)),f),btn('Тест\x20звука',{'icon':G(0x19e),'onClick':()=>q()})),h('div',{'class':G(0x1ab),'style':{'gap':G(0x175)}},h('label',{'class':G(0x16c),'style':{'gap':G(0x1aa),'cursor':G(0x166)}},toggle(z[G(0x183)]!==![],r=>{const N=G;z[N(0x183)]=r,J[N(0x1b2)]=z,settings[N(0x1a8)]({'keysound':z});}),G(0x19d)),h(G(0x1ac),{'class':G(0x16c),'style':{'gap':G(0x1aa),'cursor':'pointer'}},toggle(z['release']!==![],r=>{const k=G;z[k(0x1a7)]=r,J[k(0x1b2)]=z,settings[k(0x1a8)]({'keysound':z});}),'Звук\x20отпускания\x20клавиш')),h('div',{'class':G(0x177)},z['enabled']?'Звук\x20играет\x20при\x20наборе\x20в\x20любом\x20приложении\x20(кроме\x20полноэкранных,\x20если\x20включено\x20«Тихо»).\x20Нажмите\x20«Тест\x20звука»,\x20чтобы\x20прослушать\x20пакет.':G(0x160))),h('div',{'class':'card\x20mt'},h('h3',{'style':{'fontSize':G(0x197),'marginBottom':G(0x156)}},G(0x176)),g));},'unmount'(){const B=E;this['livePoll']&&(clearInterval(this['livePoll']),this['livePoll']=null);try{this[B(0x17d)]?.[B(0x150)]?.();}catch{}this['_preview']=null;}};
+import { api, settings } from '../api.js';
+import { h, clear, icon, btn, pageHead, guard, toast, toggle } from '../ui.js';
+import { SYNTH_PACKS, createEngine, K } from '../keysound-engine.js';
+export default {
+  livePoll: null,
+  async mount(root) {
+    let l = await api.get('/keys/live').catch(() => ({
+        kpm: 0,
+        peak: 0,
+        today: 0,
+        clicks: 0,
+        meters: 0,
+      })),
+      D = await api.get('/keys/stats').catch(() => ({
+        days: [],
+        topKeys: [],
+        topApps: [],
+      })),
+      W = await api.get('/keys/packs').catch(() => []),
+      J = settings.get(),
+      z = J.keysound || {
+        enabled: false,
+        volume: 80,
+        pack: 'synth:blue',
+      };
+    const P = h(
+        'div',
+        {
+          class: 'mono',
+          style: {
+            fontSize: '42px',
+            fontWeight: 800,
+            color: 'var(--accent)',
+          },
+        },
+        '0'
+      ),
+      n = h(
+        'div',
+        {
+          class: 'mono',
+          style: {
+            fontSize: '24px',
+            fontWeight: 700,
+          },
+        },
+        '0'
+      ),
+      S = h(
+        'div',
+        {
+          class: 'mono',
+          style: {
+            fontSize: '24px',
+            fontWeight: 700,
+          },
+        },
+        '0'
+      ),
+      j = h(
+        'div',
+        {
+          class: 'mono',
+          style: {
+            fontSize: '24px',
+            fontWeight: 700,
+          },
+        },
+        '0'
+      ),
+      g = h('div', {
+        class: 'row wrap',
+        style: {
+          gap: '8px',
+        },
+      }),
+      m = h('div', {
+        class: 'col',
+        style: {
+          gap: '6px',
+        },
+      });
+    function x(c) {
+      if (!c) return;
+      P.textContent = String(c.kpm ?? 0);
+      n.textContent = ((c.today ?? c.dayKeys) || 0).toLocaleString();
+      S.textContent = ((c.clicks ?? c.dayClicks) || 0).toLocaleString();
+      j.textContent = String(c.peak ?? 0);
+    }
+    function X() {
+      const c = D.topKeys || [
+        {
+          name: 'Space',
+          count: 1240,
+        },
+        {
+          name: 'E',
+          count: 890,
+        },
+        {
+          name: 'T',
+          count: 760,
+        },
+        {
+          name: 'A',
+          count: 720,
+        },
+        {
+          name: 'O',
+          count: 680,
+        },
+        {
+          name: 'Enter',
+          count: 540,
+        },
+        {
+          name: 'Backspace',
+          count: 510,
+        },
+        {
+          name: 'Shift',
+          count: 480,
+        },
+        {
+          name: 'W',
+          count: 420,
+        },
+        {
+          name: 'S',
+          count: 390,
+        },
+      ];
+      clear(
+        g,
+        c.map((r) =>
+          h(
+            'div',
+            {
+              class: 'card-sub p-sm',
+              style: {
+                minWidth: '75px',
+                textAlign: 'center',
+                background: 'var(--card-sub)',
+                borderRadius: '8px',
+              },
+            },
+            h(
+              'b',
+              {
+                style: {
+                  fontSize: '16px',
+                },
+              },
+              r.name || String(r.code || '')
+            ),
+            h(
+              'div',
+              {
+                class: 'dim tiny',
+              },
+              (r.count || 0).toLocaleString()
+            )
+          )
+        )
+      );
+      const Q = D.topApps || [];
+      Q.length &&
+        clear(
+          m,
+          Q.slice(0, 5).map((r) =>
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  justifyContent: 'space-between',
+                  padding: '4px 0',
+                },
+              },
+              h('span', r.app || r.name),
+              h(
+                'b',
+                {
+                  class: 'mono',
+                },
+                (r.count || 0).toLocaleString()
+              )
+            )
+          )
+        );
+    }
+    const element = h('select', {
+        class: 'select',
+      }),
+      U = [
+        ...SYNTH_PACKS.map((c) => ({
+          id: c.id,
+          label: c.name + ' (' + c.desc + ')',
+        })),
+        ...(Array.isArray(W)
+          ? W.map((c) => ({
+              id: c.id,
+              label: 'Mechvibes: ' + (c.name || c.id),
+            }))
+          : []),
+      ];
+    for (const c of U) {
+      const Q = h(
+        'option',
+        {
+          value: c.id,
+        },
+        c.label
+      );
+      if (c.id === (z.pack || 'synth:blue')) Q.selected = true;
+      element.appendChild(Q);
+    }
+    const f = h('input', {
+      type: 'range',
+      min: '0',
+      max: '100',
+      value: String(z.volume ?? 70),
+      style: {
+        width: '140px',
+      },
+    });
+    let i = null,
+      s = null;
+    const M = this,
+      I = () => (i ||= M._preview = createEngine()),
+      u = () =>
+        I().setConfig({
+          pack: z.pack || 'synth:blue',
+          volume: (z.volume ?? 70) / 100,
+          pitch: z.pitch ?? 0.06,
+        }),
+      q = async () => {
+        u();
+        await I().ready?.();
+        const r = [65, K.SPACE, 84, K.ENTER, 69];
+        for (let Z = 0; Z < r.length; Z++) setTimeout(() => I().key(r[Z]), Z * 110);
+      },
+      y = () => {
+        clearTimeout(s);
+        s = setTimeout(
+          () =>
+            settings.patch({
+              keysound: z,
+            }),
+          300
+        );
+      };
+    element.addEventListener('change', () => {
+      z.pack = element.value;
+      J.keysound = z;
+      y();
+      q();
+    });
+    f.addEventListener('input', () => {
+      z.volume = parseInt(f.value, 10);
+      J.keysound = z;
+      if (i)
+        I().setConfig({
+          volume: z.volume / 100,
+        });
+      y();
+    });
+    f.addEventListener('change', () => {
+      if (z.volume > 0) q();
+    });
+    const H = toggle(!!z.enabled, async (r) => {
+      z.enabled = r;
+      J.keysound = z;
+      await settings.patch({
+        keysound: z,
+      });
+      toast(r ? 'Озвучка клавиатуры включена' : 'Озвучка клавиатуры выключена');
+    });
+    if (this.livePoll) clearInterval(this.livePoll);
+    this.livePoll = setInterval(async () => {
+      l = await api.get('/keys/live').catch(() => l);
+      x(l);
+    }, 1000);
+    x(l);
+    X();
+    clear(
+      root,
+      pageHead(
+        'keyboard',
+        'Клавиатура и статистика клавиш',
+        'Счётчик всех нажатий клавиш и мыши, скорость печати KPM и озвучка нажатий (keysound Mechvibes)',
+        [
+          btn('Сбросить статистику', {
+            icon: 'rotate-ccw',
+            onClick: async () => {
+              await api.post('/keys/reset', {
+                range: 'all',
+              });
+              l = await api.get('/keys/live');
+              x(l);
+              toast('Статистика сброшена');
+            },
+          }),
+        ]
+      ),
+      l.hint
+        ? h(
+            'div',
+            {
+              class: 'card',
+              style: {
+                borderColor: 'var(--warning, #d9a400)',
+                marginBottom: '12px',
+              },
+            },
+            l.hint
+          )
+        : null,
+      h(
+        'div',
+        {
+          class: 'grid c4',
+          style: {
+            gap: '12px',
+          },
+        },
+        h(
+          'div',
+          {
+            class: 'card text-center',
+          },
+          h(
+            'div',
+            {
+              class: 'dim small',
+            },
+            'Скорость печати (KPM)'
+          ),
+          P
+        ),
+        h(
+          'div',
+          {
+            class: 'card text-center',
+          },
+          h(
+            'div',
+            {
+              class: 'dim small',
+            },
+            'Нажатий клавиш сегодня'
+          ),
+          n
+        ),
+        h(
+          'div',
+          {
+            class: 'card text-center',
+          },
+          h(
+            'div',
+            {
+              class: 'dim small',
+            },
+            'Кликов мыши сегодня'
+          ),
+          S
+        ),
+        h(
+          'div',
+          {
+            class: 'card text-center',
+          },
+          h(
+            'div',
+            {
+              class: 'dim small',
+            },
+            'Рекорд KPM'
+          ),
+          j
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              marginBottom: '12px',
+            },
+          },
+          h('b', 'Озвучка клавиатуры при наборе (Keysound Mechvibes)'),
+          h(
+            'label',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+                cursor: 'pointer',
+              },
+            },
+            H,
+            'Включить звук'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '16px',
+              alignItems: 'center',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'label',
+              {
+                class: 'dim small',
+              },
+              'Пакет звуков (переключатели):'
+            ),
+            element
+          ),
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'label',
+              {
+                class: 'dim small',
+              },
+              'Громкость:'
+            ),
+            f
+          ),
+          btn('Тест звука', {
+            icon: 'volume-2',
+            onClick: () => q(),
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap mt-s',
+            style: {
+              gap: '18px',
+            },
+          },
+          h(
+            'label',
+            {
+              class: 'row small',
+              style: {
+                gap: '8px',
+                cursor: 'pointer',
+              },
+            },
+            toggle(z.muteFullscreen !== false, (r) => {
+              z.muteFullscreen = r;
+              J.keysound = z;
+              settings.patch({
+                keysound: z,
+              });
+            }),
+            'Тихо в полноэкранных окнах (игры, видео)'
+          ),
+          h(
+            'label',
+            {
+              class: 'row small',
+              style: {
+                gap: '8px',
+                cursor: 'pointer',
+              },
+            },
+            toggle(z.release !== false, (r) => {
+              z.release = r;
+              J.keysound = z;
+              settings.patch({
+                keysound: z,
+              });
+            }),
+            'Звук отпускания клавиш'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted mt-xs',
+          },
+          z.enabled
+            ? 'Звук играет при наборе в любом приложении (кроме полноэкранных, если включено «Тихо»). Нажмите «Тест звука», чтобы прослушать пакет.'
+            : 'Включите «Звук», чтобы OmniDesk озвучивал набор во всех приложениях. Прослушать пакет можно и сейчас — «Тест звука».'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'h3',
+          {
+            style: {
+              fontSize: '16px',
+              marginBottom: '10px',
+            },
+          },
+          'Самые частые клавиши (тепловая карта)'
+        ),
+        g
+      )
+    );
+  },
+  unmount() {
+    this.livePoll && (clearInterval(this.livePoll), (this.livePoll = null));
+    try {
+      this._preview?.close?.();
+    } catch {}
+    this._preview = null;
+  },
+};

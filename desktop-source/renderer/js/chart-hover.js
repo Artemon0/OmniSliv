@@ -1,1 +1,264 @@
-const u=E;(function(o,l){const I=E,D=o();while(!![]){try{const W=parseInt(I(0x185))/0x1+parseInt(I(0x1c8))/0x2+parseInt(I(0x1b6))/0x3+parseInt(I(0x1c5))/0x4*(-parseInt(I(0x17d))/0x5)+parseInt(I(0x1c9))/0x6*(parseInt(I(0x1b9))/0x7)+-parseInt(I(0x1a5))/0x8+parseInt(I(0x16c))/0x9*(-parseInt(I(0x172))/0xa);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x274f2));const MONTHS=['янв.',u(0x177),u(0x1a4),u(0x1be),u(0x195),u(0x166),u(0x18f),u(0x1bf),'сент.','окт.',u(0x1cc),u(0x187)],WEEKDAYS=['вс','пн','вт','ср','чт','пт','сб'];let layer=null,mouse=null,raf=0x0,pulse=0x0;function p(){const d=['BNvSBfrLEhq','BgvMDa','Cg9PBNrLCMrVD24','C3vI','zg9JDw1LBNrfBgvTzw50','BwfW','Dgv4Da','yM9KEq','y2XPzw50wq','C2XPy2u','DgLTzq','x19JAgfYDa','C2vYAwvZ','0lOG0l/rGnc10lqU','mJmXodmXvePTA3bQ','y2GTBMfTzq','0yeG0l3qSngh0ldqU9cW','mZe4nwzVuhvhAa','CMLNAhq','z2v0twLUDxrLCW','BgvUz3rO','CgfKu3rHCNq','0ldqV9galG','0ldqSTcZlG','y2XHC3nmAxn0','C2HPzNq','Dgv4DenVBNrLBNq','z2v0tw9UDgG','y2GTza','mtGYotj4yvHzzxq','y2XPzw50v2LKDgG','0klqVTgh0lRqSca','ntG5nJiWr3HouKLz','mZiYmMnWqLjkDa','y2GTAgvHza','DgLTzxm','0l3qVTgp0leU','D2LKDgG','zg90CW','zgL2','z2v0rgf0zq','BwLU','imk3ia','CMvTB3zL','0lJrJTc9lG','y2XPzw50sgvPz2H0','z2v0rNvSBfLLyxi','z2v0u2vJB25KCW','CMf3','zwXLBwvUDezYB21qB2LUDa','mte4ntnnsu9Su0m','BwfPBG','0yhqTDcZ0l7qTnc90y8','CNuTuLu','y29SB3i','zM9YrwfJAa','mtq1meLbEMrOsW','BgfIzwW','C2LNBG','B2zMC2v0sgvPz2H0','C3r5Bgu','0ytqTDcY0yaU','y3jLyxrLvgv4De5Vzgu','AgvPz2H0','zgvSDge','ingbinc90ldqT9cW0lq','z2v0sg91CNm','mJKWEvv5rhPz','DgLW','D2HLBG','CgXVDa','C2nYB2XS','BgLUzq','yxv0BW','y2GTDMfS','mtK2mdG2EufVzvHe','zxzLCNK','0ltqTDc6lG','zg93BG','y2GTzgvSDge','zgLY','DgLTzu1Vzgu','ywjZ','Dg9mB2nHBgvtDhjPBMC','y2GTBgLUzq','0lJrJTc7lG','y2GTC3vI','ywrKrxzLBNrmAxn0zw5LCG','y2XPzw50wa','C2LNBKnVBg9YCW','Bwf4','0lZqSngp','y3jLyxrLrwXLBwvUDa','y2GTCM93','ChvZAa','C2v0uhjVCgvYDhK','Bw91C2u','zgzTDa','0jFqVDcW0yFqTDc90lJqTq','ywrK','C3zNlNnWyxjRlMHHCY1OB3zLCG','Dg9W','ls1J','0l3qTDgcinc00ldqVDc90yVrHq','CM91BMq','y2GTD2HLBG','0lZqSngalG','mtu2mJm5mLzsB1jHAG','zM10','zgf0zq'];p=function(){return d;};return p();}export function bindChart(o,l){const q=u;o[q(0x1b3)]=l,o['classList'][q(0x19d)]('has-hover'),install();}export function timeline(o=0x3c){const H=u,l={'t':[],'v':[],'push'(D,W=Date['now']()){const y=E;l['t']['push'](W),l['v'][y(0x198)](D);while(l['t'][y(0x1bc)]>o){l['t']['shift'](),l['v'][y(0x1c1)]();}return l;},'col':D=>D===undefined?l['v'][H(0x1b1)]():l['v'][H(0x1ad)](W=>W==null?null:W[D])};return l;}const p2=o=>String(o)[u(0x1bd)](0x2,'0'),sameDay=(o,l)=>o['getFullYear']()===l[u(0x168)]()&&o['getMonth']()===l[u(0x1c3)]()&&o[u(0x162)]()===l[u(0x162)]();function fmtDate(o,l){const c=u;return WEEKDAYS[o['getDay']()]+',\x20'+o[c(0x162)]()+'\x20'+MONTHS[o['getMonth']()]+(l?'\x20'+o[c(0x168)]():'');}function fmtWhen(o,l,D){const Q=u,W=new Date(o),J=new Date();if(l===Q(0x1a7))return{'main':fmtDate(W,W[Q(0x168)]()!==J[Q(0x168)]()||D>0xc8*0x5265c00),'sub':''};const z=D<0x1e*0xea60,P=p2(W[Q(0x17c)]())+':'+p2(W[Q(0x1bb)]())+(z?':'+p2(W['getSeconds']()):''),n=sameDay(W,J)?Q(0x16e):fmtDate(W,W[Q(0x168)]()!==J['getFullYear']()),S=Math[Q(0x1a2)]((Date['now']()-o)/0x3e8),j=S<0x2?'только\x20что':S<0x5a?S+Q(0x17b):S<0x1518?Math['round'](S/0x3c)+'\x20мин\x20назад':'';return{'main':P,'sub':[n,j]['filter'](Boolean)['join'](Q(0x164))};}const numRu=(o,l=0x2)=>Number(o)[u(0x18d)](u(0x16f),{'maximumFractionDigits':l});function fmtDelta(o,l,D){const r=u;if(o==null||l==null)return null;const W=o-l,J=l!==0x0?W/Math['abs'](l)*0x64:null,z=W>0x0?'+':W<0x0?'−':'±',P=Math[r(0x18c)](W),n=D['pp']?numRu(P,P<0xa?0x1:0x0)+'\x20п.п.':(D[r(0x19b)]||D['fmt'])(P),S=J==null||!isFinite(J)?'':'\x20('+z+numRu(Math[r(0x18c)](J),Math[r(0x18c)](J)<0xa?0x2:0x1)+'%)';return{'text':''+z+n+S,'dir':Math[r(0x174)](W)};}const prevValue=(o,l)=>{for(let D=l-0x1;D>=0x0;D--)if(o[D]!=null)return o[D];return null;},firstValue=o=>{for(const l of o)if(l!=null)return l;return null;};function E(o,l){const D=p();return E=function(W,J){W=W-0x15f;let z=D[W];if(E['AcvKNl']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['NZLptW']=P,o=arguments,E['AcvKNl']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['NZLptW'](z),o[S]=z):z=j,z;},E(o,l);}function el(o,l=document[u(0x1af)]){const K=u,D=document[K(0x196)](K(0x161));return D['className']=o,l['appendChild'](D),D;}function install(){const Z=u;if(layer)return;layer={'line':el(Z(0x18e)),'tip':el('ch-tip'),'dots':[]};const o=()=>{if(!raf)return;cancelAnimationFrame(raf['a']),clearTimeout(raf['t']),raf=0x0,update();},l=()=>{if(!raf)raf={'a':requestAnimationFrame(o),'t':setTimeout(o,0x32)};};document[Z(0x191)]('pointermove',D=>{const Y=Z;mouse={'x':D[Y(0x192)],'y':D['clientY']},l();},{'passive':!![]}),document[Z(0x191)](Z(0x181),l,{'capture':!![],'passive':!![]}),document['documentElement']['addEventListener']('pointerleave',()=>{mouse=null,hide();}),window[Z(0x191)]('blur',()=>{mouse=null,hide();}),document[Z(0x191)](Z(0x1aa),D=>{const G=Z;if(D['pointerType']!==G(0x19a))mouse={'x':D[G(0x192)],'y':D[G(0x1b0)]};l();},{'passive':!![]});}function hide(){const t=u;if(!layer)return;layer[t(0x182)][t(0x1c0)][t(0x165)]('on'),layer[t(0x17e)]['classList'][t(0x165)]('on');for(const o of layer[t(0x160)])o['classList'][t(0x165)]('on');pulse&&(clearInterval(pulse),pulse=0x0);}function update(){const A=u;if(!mouse)return hide();const o=document[A(0x16b)](mouse['x'],mouse['y']),l=o?.['closest']?.(A(0x19e)),D=l?.[A(0x1b3)];if(!D||D['n']<0x1)return hide();const W=l['getBoundingClientRect']();if(!W[A(0x15f)]||!W[A(0x179)])return hide();const J=Math[A(0x163)](0x1,Math[A(0x194)](0x0,(mouse['x']-W[A(0x1a9)])/W['width'])),z=D['n']>0x1?Math[A(0x1a2)](J*(D['n']-0x1)):0x0,P=W[A(0x1a9)]+(D['n']>0x1?z/(D['n']-0x1):0.5)*W['width'],n=W[A(0x179)]/D['height'],{line:S,tip:j}=layer;S[A(0x176)]['left']=Math[A(0x1a2)](P)+'px',S['style']['top']=W[A(0x19f)]+'px',S[A(0x176)][A(0x179)]=W[A(0x179)]+'px',S[A(0x1c0)]['add']('on');const g=D[A(0x1b4)]['filter'](m=>m[A(0x180)]!==![]);while(layer[A(0x160)][A(0x1bc)]<g['length'])layer[A(0x160)][A(0x198)](el('ch-dot'));layer[A(0x160)][A(0x171)]((m,x)=>{const h=A,X=g[x],F=X?.['ys'][z];if(!X||F==null||X[h(0x16a)][z]==null)return m[h(0x1c0)][h(0x165)]('on');m[h(0x176)]['left']=P+'px',m['style'][h(0x19f)]=W['top']+F*n+'px',m[h(0x176)][h(0x199)](h(0x1a0),X[h(0x170)]),m[h(0x1c0)]['add']('on');}),renderTip(D,z),place(j,W,P);if(!pulse)pulse=setInterval(update,0xfa);}function renderTip(o,l){const v=u,D=layer[v(0x17e)];D['textContent']='';const W=o[v(0x1cb)]?.[l];if(W!=null){const J=o[v(0x1cb)][v(0x1bc)]>0x1?Math['abs'](o[v(0x1cb)]['at'](-0x1)-o['times'][0x0]):0x0;let z=o[v(0x18b)]||'auto';if(z===v(0x183))z=o[v(0x1cb)][v(0x186)](S=>{const V=v,j=new Date(S);return!j['getHours']()&&!j[V(0x1bb)]()&&!j[V(0x169)]();})?v(0x1a7):v(0x1b2);const P=o[v(0x17f)]?o[v(0x17f)](W,l):fmtWhen(W,z,J),n=el(v(0x1ca),D);el(v(0x1a3),n)['textContent']=P[v(0x16d)];if(P[v(0x1ab)])el(v(0x190),n)[v(0x1c2)]=P[v(0x1ab)];}else el(v(0x1ca),D)[v(0x1c2)]=v(0x1c7)+(l+0x1)+'\x20из\x20'+o['n'];for(const S of o[v(0x1b4)]){const j=S[v(0x16a)][l],g=el(v(0x197),D),m=el(v(0x1b7),g),x=el('ch-sw',m);x[v(0x176)][v(0x199)](v(0x1a0),S[v(0x170)]),m['appendChild'](document[v(0x178)](S[v(0x173)]||v(0x19c))),el(v(0x184),g)['textContent']=j==null?S[v(0x1a8)]||v(0x1a1):S[v(0x1a6)](j);if(j==null||S[v(0x17a)]===![])continue;const X=[[v(0x1b5),l>0x0?fmtDelta(j,prevValue(S[v(0x16a)],l),S):null],[v(0x1b8),l>0x0?fmtDelta(j,firstValue(S[v(0x16a)]),S):null]];for(const [F,U]of X){if(!U)continue;const f=el(v(0x189),D);el('ch-k',f)[v(0x1c2)]=F;const M=el(v(0x1c4),f);M[v(0x1c2)]=U[v(0x1ae)];if(o[v(0x193)]&&U['dir'])M['classList'][v(0x19d)](U[v(0x18a)]>0x0?'up':v(0x188));}}D['classList'][v(0x19d)]('on');}function place(o,l,D){const a=u,W=o['offsetWidth'],J=o[a(0x175)],z=document['documentElement'][a(0x1c6)],P=document[a(0x1ac)][a(0x167)];let n=D-W/0x2;const S=W<=l[a(0x15f)]?l['left']:Math['max'](0x6,l[a(0x1ba)]-W),j=W<=l['width']?l[a(0x1ba)]-W:Math[a(0x163)](z-W-0x6,l['left']);n=Math[a(0x163)](Math[a(0x194)](n,Math[a(0x163)](S,j)),Math[a(0x194)](S,j)),n=Math[a(0x163)](Math[a(0x194)](0x6,n),z-W-0x6);let g=l[a(0x19f)]-J-0x8;if(g<0x6)g=l['bottom']+0x8;if(g+J>P-0x6)g=Math[a(0x194)](0x6,Math[a(0x163)](l['top']+0x6,P-J-0x6));o[a(0x176)][a(0x1a9)]=Math[a(0x1a2)](n)+'px',o['style'][a(0x19f)]=Math[a(0x1a2)](g)+'px';}
+const MONTHS = [
+    'янв.',
+    'февр.',
+    'мар.',
+    'апр.',
+    'мая',
+    'июн.',
+    'июл.',
+    'авг.',
+    'сент.',
+    'окт.',
+    'нояб.',
+    'дек.',
+  ],
+  WEEKDAYS = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+let layer = null,
+  mouse = null,
+  raf = 0,
+  pulse = 0;
+export function bindChart(element, l) {
+  element.__chart = l;
+  element.classList.add('has-hover');
+  install();
+}
+export function timeline(o = 60) {
+  const l = {
+    t: [],
+    v: [],
+    push(D, W = Date.now()) {
+      l.t.push(W);
+      l.v.push(D);
+      while (l.t.length > o) {
+        l.t.shift();
+        l.v.shift();
+      }
+      return l;
+    },
+    col: (D) => (D === undefined ? l.v.slice() : l.v.map((W) => (W == null ? null : W[D]))),
+  };
+  return l;
+}
+const p2 = (o) => String(o).padStart(2, '0'),
+  sameDay = (o, l) =>
+    o.getFullYear() === l.getFullYear() && o.getMonth() === l.getMonth() && o.getDate() === l.getDate();
+function fmtDate(o, l) {
+  return (
+    WEEKDAYS[o.getDay()] +
+    ', ' +
+    o.getDate() +
+    ' ' +
+    MONTHS[o.getMonth()] +
+    (l ? ' ' + o.getFullYear() : '')
+  );
+}
+function fmtWhen(o, l, D) {
+  const date = new Date(o),
+    date2 = new Date();
+  if (l === 'date')
+    return {
+      main: fmtDate(date, date.getFullYear() !== date2.getFullYear() || D > 200 * 86400000),
+      sub: '',
+    };
+  const z = D < 30 * 60000,
+    P = p2(date.getHours()) + ':' + p2(date.getMinutes()) + (z ? ':' + p2(date.getSeconds()) : ''),
+    n = sameDay(date, date2) ? 'сегодня' : fmtDate(date, date.getFullYear() !== date2.getFullYear()),
+    S = Math.round((Date.now() - o) / 1000),
+    j =
+      S < 2 ? 'только что' : S < 90 ? S + ' с назад' : S < 5400 ? Math.round(S / 60) + ' мин назад' : '';
+  return {
+    main: P,
+    sub: [n, j].filter(Boolean).join(' · '),
+  };
+}
+const numRu = (o, l = 2) =>
+  Number(o).toLocaleString('ru-RU', {
+    maximumFractionDigits: l,
+  });
+function fmtDelta(o, l, D) {
+  if (o == null || l == null) return null;
+  const W = o - l,
+    J = l !== 0 ? (W / Math.abs(l)) * 100 : null,
+    z = W > 0 ? '+' : W < 0 ? '−' : '±',
+    P = Math.abs(W),
+    n = D.pp ? numRu(P, P < 10 ? 1 : 0) + ' п.п.' : (D.dfmt || D.fmt)(P),
+    S = J == null || !isFinite(J) ? '' : ' (' + z + numRu(Math.abs(J), Math.abs(J) < 10 ? 2 : 1) + '%)';
+  return {
+    text: '' + z + n + S,
+    dir: Math.sign(W),
+  };
+}
+const prevValue = (o, l) => {
+    for (let D = l - 1; D >= 0; D--) if (o[D] != null) return o[D];
+    return null;
+  },
+  firstValue = (o) => {
+    for (const l of o) if (l != null) return l;
+    return null;
+  };
+function el(o, element = document.body) {
+  const D = document.createElement('div');
+  D.className = o;
+  element.appendChild(D);
+  return D;
+}
+function install() {
+  if (layer) return;
+  layer = {
+    line: el('ch-line'),
+    tip: el('ch-tip'),
+    dots: [],
+  };
+  const o = () => {
+      if (!raf) return;
+      cancelAnimationFrame(raf.a);
+      clearTimeout(raf.t);
+      raf = 0;
+      update();
+    },
+    l = () => {
+      if (!raf)
+        raf = {
+          a: requestAnimationFrame(o),
+          t: setTimeout(o, 50),
+        };
+    };
+  document.addEventListener(
+    'pointermove',
+    (event) => {
+      mouse = {
+        x: event.clientX,
+        y: event.clientY,
+      };
+      l();
+    },
+    {
+      passive: true,
+    }
+  );
+  document.addEventListener('scroll', l, {
+    capture: true,
+    passive: true,
+  });
+  document.documentElement.addEventListener('pointerleave', () => {
+    mouse = null;
+    hide();
+  });
+  window.addEventListener('blur', () => {
+    mouse = null;
+    hide();
+  });
+  document.addEventListener(
+    'pointerdown',
+    (event) => {
+      if (event.pointerType !== 'mouse')
+        mouse = {
+          x: event.clientX,
+          y: event.clientY,
+        };
+      l();
+    },
+    {
+      passive: true,
+    }
+  );
+}
+function hide() {
+  if (!layer) return;
+  layer.line.classList.remove('on');
+  layer.tip.classList.remove('on');
+  for (const element of layer.dots) element.classList.remove('on');
+  pulse && (clearInterval(pulse), (pulse = 0));
+}
+function update() {
+  if (!mouse) return hide();
+  const o = document.elementFromPoint(mouse.x, mouse.y),
+    l = o?.closest?.('svg.spark.has-hover'),
+    chart = l?.__chart;
+  if (!chart || chart.n < 1) return hide();
+  const W = l.getBoundingClientRect();
+  if (!W.width || !W.height) return hide();
+  const J = Math.min(1, Math.max(0, (mouse.x - W.left) / W.width)),
+    z = chart.n > 1 ? Math.round(J * (chart.n - 1)) : 0,
+    P = W.left + (chart.n > 1 ? z / (chart.n - 1) : 0.5) * W.width,
+    n = W.height / chart.height,
+    { line: line, tip: tip } = layer;
+  line.style.left = Math.round(P) + 'px';
+  line.style.top = W.top + 'px';
+  line.style.height = W.height + 'px';
+  line.classList.add('on');
+  const g = chart.series.filter((m) => m.plot !== false);
+  while (layer.dots.length < g.length) layer.dots.push(el('ch-dot'));
+  layer.dots.forEach((element, x) => {
+    const X = g[x],
+      F = X?.ys[z];
+    if (!X || F == null || X.raw[z] == null) return element.classList.remove('on');
+    element.style.left = P + 'px';
+    element.style.top = W.top + F * n + 'px';
+    element.style.setProperty('--c', X.color);
+    element.classList.add('on');
+  });
+  renderTip(chart, z);
+  place(tip, W, P);
+  if (!pulse) pulse = setInterval(update, 250);
+}
+function renderTip(o, l) {
+  const tip = layer.tip;
+  tip.textContent = '';
+  const W = o.times?.[l];
+  if (W != null) {
+    const J = o.times.length > 1 ? Math.abs(o.times.at(-1) - o.times[0]) : 0;
+    let z = o.timeMode || 'auto';
+    if (z === 'auto')
+      z = o.times.every((S) => {
+        const date = new Date(S);
+        return !date.getHours() && !date.getMinutes() && !date.getSeconds();
+      })
+        ? 'date'
+        : 'time';
+    const P = o.when ? o.when(W, l) : fmtWhen(W, z, J),
+      n = el('ch-head', tip);
+    el('ch-when', n).textContent = P.main;
+    if (P.sub) el('ch-sub', n).textContent = P.sub;
+  } else el('ch-head', tip).textContent = 'Точка ' + (l + 1) + ' из ' + o.n;
+  for (const S of o.series) {
+    const j = S.raw[l],
+      g = el('ch-row', tip),
+      element = el('ch-name', g),
+      x = el('ch-sw', element);
+    x.style.setProperty('--c', S.color);
+    element.appendChild(document.createTextNode(S.label || 'Значение'));
+    el('ch-val', g).textContent = j == null ? S.nullText || 'нет данных' : S.fmt(j);
+    if (j == null || S.delta === false) continue;
+    const X = [
+      ['к пред.', l > 0 ? fmtDelta(j, prevValue(S.raw, l), S) : null],
+      ['с начала', l > 0 ? fmtDelta(j, firstValue(S.raw), S) : null],
+    ];
+    for (const [F, U] of X) {
+      if (!U) continue;
+      const f = el('ch-delta', tip);
+      el('ch-k', f).textContent = F;
+      const element2 = el('ch-d', f);
+      element2.textContent = U.text;
+      if (o.signColors && U.dir) element2.classList.add(U.dir > 0 ? 'up' : 'down');
+    }
+  }
+  tip.classList.add('on');
+}
+function place(o, l, D) {
+  const offsetWidth = o.offsetWidth,
+    offsetHeight = o.offsetHeight,
+    clientWidth = document.documentElement.clientWidth,
+    clientHeight = document.documentElement.clientHeight;
+  let n = D - offsetWidth / 2;
+  const S = offsetWidth <= l.width ? l.left : Math.max(6, l.right - offsetWidth),
+    j = offsetWidth <= l.width ? l.right - offsetWidth : Math.min(clientWidth - offsetWidth - 6, l.left);
+  n = Math.min(Math.max(n, Math.min(S, j)), Math.max(S, j));
+  n = Math.min(Math.max(6, n), clientWidth - offsetWidth - 6);
+  let g = l.top - offsetHeight - 8;
+  if (g < 6) g = l.bottom + 8;
+  if (g + offsetHeight > clientHeight - 6)
+    g = Math.max(6, Math.min(l.top + 6, clientHeight - offsetHeight - 6));
+  o.style.left = Math.round(n) + 'px';
+  o.style.top = Math.round(g) + 'px';
+}

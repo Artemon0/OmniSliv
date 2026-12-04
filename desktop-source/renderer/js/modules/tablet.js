@@ -1,1 +1,1176 @@
-function p(){const p6=['mtiZDffOBLv0','0jhrGncW0l3qTnc80ldrG9gn0ya','Ag9Sza','0j7rGTc80lxqVDc40ylrJa','0lZrI9gi0yW','BM93','z3jVDW','Bxv0zwqGC21HBgW','Bw91C2u','z2v0q29HBgvZy2vKrxzLBNrZ','0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60lG','WRS/cTcF0lVqSnc90yJqTDgcinc90laG0y3rGTc+0lWG0yprGDgc0ydqVTc50yhrGTcY0luG0l/qTDga0lxrGDgc0ldqVDc10yiG0ydqSncX0l7rGTcW0ylrJcdrGDga0ldqT9gdlIdqN9c+0ltqUTc70y7rH9c40ylrJcdrGDc90l7qSTcWiokaLcdqVDc+0llrI9c8iffslDc60l7qTnc+0lWU','Aw5MBW','A2v5CW','CxiTyM94igjPzW','BgLUzvrV','CM91BMq','0khqUnc90ylqTDgc0lJrH9c10yhqUTc+0luG0l/qTDga0l4G0l3qTDc00l7rGDgc0ypqV9c90l4G0liG0y3rGTc+0lKGv2LUzg93CYaO0l3rG9c20l3qScbxAw5KB3DZideWide4mdKG0lJqU9c4inc90l7qSTc10luPiokaLcdrGnc40yhqVTcY0ldqVDc40luG0lJqTngr0yiG0lZrI9gi0yZrJIWG0lhqTDc3inc90ldqTTc40lZqSc4','y2fYzcbJB2W','0j3qSnga0lJrGDgd0lNrGTc1inc30ltqTDgb0yWG0yeG0ylqTDc70lxrHnc+0l3qSa','Bw92zvrV','z2v0qM91BMrPBMDdBgLLBNrszwn0','BgfIzwW','ChjLC3n1CMu','0klqTDc70lxrHnc+0l0G0lJqU9c4inc/0lVqSnc90yJqTDgciokaLcdqUTcW0lOG0lprGncW0ytqUngh0lxrGDc60lJqUsdqV9c70ldqVDgi0lxrGJOG0ydqUngb0ypqUDgc0luG0l/qSnc70yZrHTc10lWG0lJqU9c4ingb0ylqUnc70yprGDc+0lWG0yeG0l3qSnc20lJqVnc+0lWG0liGugHVDg9ZAg9WlcblCML0ysdqUcdqTnga0ypqS9c40yuG0l/rGnc+0lprGncW0lZqVncW0yu','mtm1otHsq0HoBMi','inc80lJqVsdqVDcW0lFqSnc0','CM93','0jiG0yFrKDc8inga0lJrGDgd0lxrGTc1','imk3inga0lJrGDgd0lxrGG','Bw9UBYbLBgXPChnPCYbNCM93','Dg9gAxHLza','z2v0','0jRqSnc6inc/0l7qU9gm0lFqVTcY0ldrGTgm0yhrJW','0jprGncW0ytqUngh0lxrGDc60lJqUsdqV9c70ldqVDgi0lxrGG','0khqUTcW0yFqUncY0ldrJIdqUcdrG9gb0ylqSnc90ldqSTc70lJqSTcW0y4G4Ocuinc/0l7qTngc0llqTDga0ltqUngc0luG0lFqSnc/0ydqVTgbifDPBMrVD3m','8j+uJsdqLncY0laG0l/qSnc70yZrHTcWiokaLcdqV9ga0lJqSDc70lJqT9c40ylrJcdqUcdrGDc00llqUnc90yprGTgmoIdrGTc10lVqTDge0l7qVsdrGnc40yhrG9c10yiG0liG0llrI9cX0ydqSnc90l3rG9goingh0ldrGDgc0yWG0y3qUTga0ldqVDcWlcdrGTc+0yFqVDc+0yhrGTgminga0ldrGDgc0zhrGI4G4QsIiokaLcdqSTgb0y8G0l7qSDc70ldrGDgc0yWU','y2fYzcbJB2WGC2HHCMuTB2zM','ChvZAa','0j/qVTc00lRqU9go0yFqTDc90l46ia','C3bHBG','yNv0Dg9UCW','q3rYBcTtAgLMDcTolcbuywiSiey1lcbcCMfJA2v0tgvMDokaPG','BgLNAhrIDwXI','0jRqVDc+0l/qUTcW','Aw5Uzxjive1m','CgvUzgLUzW','Bxv0zwq','C21HBgWGy29S','CxiTy29Kzq','BgLZDa','0l3qScdrGDcY0y/qT9c4','DMLYDhvHBa','C2v0ug9PBNrLCKnHChr1CMu','yMfUBMvYihDHCM4','icJqSTc40ydrGTgd0ldqU9gm0l3rI9c5kq','Dg9W','0jtqU9gpingn0ylqVTcZ0l4G0l7qTnc40l0G0ydqSnc3inc90ypqTTc10l0G0ltrGncW0lNqSTc10yaG0llqUnga0ylrG9cW0lVrJnc90l7qS9c+inc80l7qVDc40ylqVTga0laG4OcuincX0lxrGDc/0lVqSngc0l3rI9c5ifbHCNnLyYbwAxj0DwfSierPC3bSyxKGrhjPDMvYicJqTDcZ0l4G0lJrGDc/0l7qU9gm0lFrG9go0yiGugfYC2vJinc4inc00ydrG9cZ0lJqTsdqV9ga0l7qS9ga0ldqVnc80ySPlIdqODc60ldrH9c40llqSnc10ylrGDgpingbinc+0ytqUngg0lJqSnc70yZqVDc+0lpqVIdrGDcW0lNrGTcWifbHCNnLyYWG0l/rGnc+0llqTDga0y/qTDgc0yhrJYdqV9c+0ltqV9c40yhrJc4G0j/qTDga0lxqT9cW0lprGngd0lFqUTcWinc90luG0l3rG9c20l3qSc4','zhjHD2LUzW','DgfIBgv0','CgvUlwXPBMu','nZbWEa','z2vUzxjPyW','ChjLC2v0CW','l3rHyMXLDc9KAxnWBgf5lwrYAxzLCG','CNuTuLu','zMLSDgvY','0j3qScdrGTc10lVqTDge0l7qVDc1incYinc80lxqVDgoimkR0jpqTnc1inga0lJrGDc+0llqSngc0yZcUYdqSTgl0lhqTDga0lJrGTc1imkR8j+tSsdqNDc+0llrI9c5ingn0lRrGncW0l3cUYdIGjqGv2LUzg93CYdqV9c+0lVrG9gh0lJrGIdqTDgj0zeG0l7qTnc40l0G0lZqVTc90lJrGTc+0yaSinga0ldqSDc+0yFqUnc5ingb0ylqVTc7inga0ldrGDgi0lJrGnc40ylrGDgpinc90laG0ylqTDc70lxrHnc+0l0UincH0lRqVTc70yZqUTc+ingc0lxqU9c10ytqVTc90l7qSIdIGjqG0yhrGTc+0lVrJnc60l4G0l3qVTcY0yVrHsdrJDc60ydqSnc90l7qSI4G0j7rGTc60lVrJTgh0lJqU9c4ingc0lxqU9c10ytqVTc9iokaLcdqVnc+0l3qUngc0l7rGcdqUngb0yFqTDc30ldqTDgclG','zg90lwXPDMu','B2jZzxj2zq','l3rHyMXLDc9MAxjLD2fSBa','C2HPzwXKlwnOzwnR','DgfIBgv0lNn0yxrL','0khqVTc/0ydrJ9gh0yWG0ylqTDc70lxrHnc+0l0G0lJqU9c4inc/0lVqSnc90yJqTDgc','y29S','yNjVA2vU','ywrKrxzLBNrmAxn0zw5LCG','0khrGTga0ldqVDc40yBqScdqV9c70ldqVDgi0lxrGTcWinc+0ylqUTga0yVrGTcW','CMvHzhK','4PID77IpincF0ldqU9gm0yBqTDc8ingc0l7qTTc1inc80l7qTTc90l46inc90ldqTTc40lWG0lFqSncY0lJrGDc40yiG0l7rGIdrGDc60l7rGnc+0yhrGTc4lIdqLDgb0lVqUcdrGnc40yhrG9c10ylqTsdrGDgc0lJqU9gd0yhqVTc8iokaLcdqSTgl0lRqU9go0yFqUngc0luGWQVqOnc40yhqVTcY0ldrGTgminc/0ldqU9gm0yBqTDc8WRSSinc4inc70ldqTnc+0l3rJcdqVDc1inc/0l7qVnc10yJqSnc10yiU','0khqVTc/0ydrJ9gh0yWG0lxrIDgringd0yhrGTga0l7qUDgb0ylqSTc+','0jtqVTcX0ldqSTc40ylrJa','C21HBgW','0jxrGDc70lGG0ylqTDc70lxrHnc+0l0G0l3qTsdqVTgc0lRrGngl0llqSnc10yiG0yhrGTga0ldqVDc40yBrGYdIGjqG0lhrGncW0l3qTnc80ldrG9gn0yaGv2LUzg93CYdqSDc70l7qUTc40ydrG9c10yiG0llrHDc+0ltrJ9gj0lJqTsdqV9c+0ltqUTc70y7rH9c10l3qUngpicJrH9cW0yhrGTc+incYimkR0l7qSDgj0lxrGDgc0llqTDc90l3qVTc5WRSG0yhqTDgc0lGPlG','0khqVTgf0ydqSnc90lJrGTgm','DgLSDfK','y2XPzw50wq','DxjS','0jRqVTc0inc+0ltqVDc+0ydqSnc30l7qSTgl0lK6inc00lxqUDgb0ylqSTgd0lxrGIa','l3rHyMXLDc9KzxzPy2vZlW','0jRqSnc6incYincZ0l7rGngp0yFqUngfinc60lVqSncY0lJrIncW0yuGt21UAurLC2S6ien0CMWSiefSDcWGu2HPzNqSifDPBIWG0lhrG9c60llrIYWGrJhIGjngmtiSifnWywnLlcbuywiSievZyW','ywrKCMvZC2vZ','ingi0ylrGnc40yxqVTcY','DgLUEsbTDxrLza','0j7rGTc80lxqVDcW','C21HBgWGBxv0zwq','AM9PBG','nte5ody3meLyBvz4vG','0l/qSnc70lxrHG','BNvTyMvY','zMLUza','yMfUBMvY','0kdqSnc30ydqTDgi0lJrGTgm','0jtqVTgb0ylrG9c/inc00lVrJYbpBw5PrgvZAYdrGncW0lFrGnc10yJrKDc9','CgX1CW','0jtqVTcX0ldqSTgm0ylqTsdrGDcY0l7qUdOG0l3qVTcY0yVqUsdrGDc70l7qUsWG0yhqVnc10l3qScdqUTc40yhrGTc4lcdqVTgc0ydqSnc20lxqVDc40luG0yxqVTc70yhrGTcWiokaLcdqV9c+0y/qSTgp0ylrGDgpinc90laG0l/qSnc90lxqU9c4ingc0lxqU9c10ytqVTc90laG0l/qVTgb0lVqTsdqUTc90l7qV9c+0lOG0l/rGnc+0lprGncW0lZqVngllG','DgLSDfG','Cg9PBNrLCM1VDMu','Bw9Kzq','0jJqVngpingd0yhrGTga0l7qUDgb0ylqSTcW','0j3qVTcY0ldrJYdqUTc90l7qV9c60laG0l/qSnc90lxqU9c4','0jZqVTc4inc60l3qVTc/0lRqUa','mJHNwNjPBwK','mJm2nZi4vePxD0fh','0khqVTgh0lxrGTcW0l3qUnc1inc60lVqSncY0lJrIa','Cg9PBNrLCNvW','C3vJy2vZCW','C2v0lxjVDW','8j+QNYdcQ9cq0lRrGTc40llqVDc+0luG0l7qUTc90l7cUYdIGjqG0l7qSDc70ldrGDgc0yWG0l/qVTc00yhrGTga0ldqUncY0ldqTDgc0yhrJYdqV9c+0lqG0l/rGnc+0lprGncW0lZqVngdlcdqSIdqUTc+0ylqVTga0l7qUsdrGnc40yhrG9c10ylqTs4G0jJqU9c4incY0yVqSDc10ydqUngc0luG0lZqVTc90lJrGTc+0yaU','0j3qTsdqVDcWingb0llrJ9c30lG','BgfZDeLW','C3rYB2TLu3r5Bgu','0j/rGnc+0lprGncW0lZqVncW','0jRqSnc6inc/0l7qTnc/0lJrGDgl0llqSngc0yW','zwXSAxbZAxm','y2iTzg90lw9MzG','0jVrKDcZ0lRqUnc5ingb0lxrGncY0lxrGcdrGncW0lhqVTgc0ldqTDgclcdqV9c+0lRqScdqT9cW0l/rG9gj0lxqVsbpBw5PrgvZAYaO0liG0ylqVTc8ingh0lJrGDc70luG0yhqSTgr0ydqVDgd0ylrI9c8incYingc0ydqTDc5ks4G0klqVTc70yZqUTc+incY0ldrIncWinc70l7qUTcW0lVrJnc90ldrJYdrGDc10ylrJc4','yxjLyq','mta5mdC4nxnZD3Lfra','0jFqSnc/0l7qU9c90lJrGTc1inc/0l7qTnc/0lJrGDgminc4ingb0l7rH9c10ylqSnc90lJqTq','mtG2ngTqsfPVrq','Cg93zxi','C291CMnLlw92zxi','0j/qTDga0lxqUnc80lxqVDc+0llqSngc0yW','imk3inc00lxrGnc20ldrGTgm','0khrGTc40lVrG9gbingbinc90ldqTTc40lZqVTc8inc4inc90ldqUTc70l7qVDc+0lWSinc70ldrGDgc0lJqUIdqVTcX0ydqSngc0l3rI9c8inc60l7qVDgg0l7qVcWG0lRqVDc+0l/qUTc4inc/0ydqVTcZ0ydqSnc80lZrIYdqV9c+0lqG0ydrG9c60l7qUtOG0l7rGTc80lxqVDc40ylrJcWG0ydqSnc30lZqTDgainc60lJrGDgc0lGSinga0ypqUTcWlcdqV9c40l/qTDgc0lRqSc4G0j3qScdrGTc10lVqTDge0l7qVDc1incY0lJqTnc90l4G0y3qUTga0ldqVsdqUTc+0lZqV9gm0y7rGTc10ydqScdIGjqG0yNqUnc/0lRqVTc8inc/0ydqUncX0lVqUnc20ldqTDgc0luG0l3rG9c20l3qVTc1inc80lxrGDgc0l4Uincr0lxqTYdqV9ga0lJqU9c+0lBqTDc90lJqUtOG0l7qTnc40l0G0ydqSnc3inc+0ylrGDc60ldqVDc40ydqVTcY0ldrGTgmiffslG','AwnVBG','C3rYB2TLCW','WRSG4Ocuingc0lxqU9c10ytqVTc9lcdrGDc60l7rGnc10luG0llrGDc10lpqVIWG0lxqS9c+inc90luG0ypqSTc40ltqUngclG','otyYmtjNwhPSBNG','Cg9ZDa','Bw9KzwW','0j/qVTgp0llqUngc0yhrJYdqVTc00l3qVTga0ldqT9c+0llrI9c5iffslDc60l7qTc4G0kprGDgc0ydqVTc50yhrGTcY0l4G0yeG0y3rGTc40lWG0lRqU9go0yFqVTc8ingb0lZqVTc20lxrGIdrGnc40yhqVTcY0ldrGTgminc90laG0lRqVTc80l/rJngo0ylqTDga0luG4Ocuinc+0ylqSTgp0lFqSngc0yWG0lxqS9c+inc80l7qTTc90l4G0liG0yhqV9c40yhqUTc1ingb0l/rGncW0llqSc4','0l7qSDga0ldrGTc90yVqVcdqUTc+0l3rHTc+0lWG0l/qTDga0laGkfDPBMrVD3mGsw5Rks4','0j7rGTgb0lRqSnc90lJrGngd0lNrGTc1inc60ldqVnc10ydqVTc5ingc0lxqU9c10ytqVTc90laG0lJqU9c4inc/0lVqSnc90yJqTDgc0la','0lpqVTgc0l7qSTc+','0j/qVTga0yi','CgvUy2LS','Cgf0y2G','0jlrI9cX0ydqSnc9incY0lJrGngc0ypqSnc70yZqVDgl0lKG0ldqTncW0l/rGTc10yaGWQS','0kprGDgc0ldqVDc+0llqUngc0yWG0ltrGncW0lNqSTc10ya','y2vUDgvY','C2HHCMuTAgvYBW','CNvUBMLUzW','AxrLBq','0j/qVTc60ldqT9gl0llqSngc0yWG0y3qUTga0ldqVsdqVDcWingd0yhrGTga0l7qUDgb0ylqSTc1','mtC3m2jQtNnIwG','Dw5SAw5R','y2fUDMfZ','D2LKDgG','C2XPy2u','CgvU','ugfPBNqUtKvuinc/0l7qVDc40lZqSnc10yiG0l/qTDga0l4Gv2LUzg93CYdrGDcW0lW7inc90ldqTTc40lWG0llqU9c40y/qTDgcinc90laG0yJqUnga0lJqVDgdinc60lJrGDgc0lxqUsdrGsdqSTc60lVrJTgh0zhqVDc90l7qUsdrH9gd0llrGDgc0llqUngc0lxqU9gm0l3qVTgb0ylrJngolG','C3f1yxjLlxbSDxm','C20Gz2HVC3qGzgfUz2vY','0j7rGTcY0y/qT9cW0ylrJcdcQW','zgL2','0klqTDc70lxrHnc+0l0G0lRqSnc6incY0ylqVTga0l7qUsdrJDc60ydqSnc9','BgvUz3rO','0l/qTDga0l4','iokaLca','Dg9mB2nHBgveyxrLu3rYAw5N','DgfIlxrLC3q','CgvUrxjYB3i','0kprGDgc0ydqVTc50yhrGTcY0la','0jlrI9gi0lu','l3fY','Cg9PBNrLCLr5Cgu','BwLZC2LUzW','0jdqTnga0lxrGsWG0lRqVTgc0l7rGngl0lKG0ypqSTc40ltqUngcingc0lxqU9c10ytqVTc9oIbxAs1gAsdrGTc+0lpqVIdqTTc1inga0l7rG9gc0lxrGncW','WRaGlYa','0jRqVDc+0l/qUTcWinc/0ldqVDc10lVqUa','0j7rGTcY0y/qT9cW0ylrJa','C2HVCNq','BgvMDa','zMLYzxDHBgW','C29Tzq','BNvTzxjPyW','DhjPBq','D2fUDfbVCNq','0j/qVTc00l/qUngb0yW','zxjHC2vY','0kdqSngb0l/qVTc70l7qTTc10l3qUnc1inc4inc80ldrGDgi0ylqSncXinc90l7qSTc+0lpqVIdrJDc60ydqSnc90laG0lZqTDc90y/rJTgc0yhrJYdqUTcW0lOG0ymG0l7qSDgl0yFqVDc+0lpqVIdqVnc+0l3qUngc0l7rGncWoIdcQ9cF0ldrGncW0lZqTDgc0ydrIYdIHPiG0khqUngb0ylqTDc80laG4OAsincu0lJrGDc/0lVqTDc5WRSU','B25SAw5L','0j/rGnc+0lprGncW0lZqVnglingbinc/0l7qTnc00lxrGnc20lRqVTc5ifDPBMrVD3mGsw5Rinc/0l7qU9gd0yFqSngcinc90ldqTTc40lWG0yhqSnc80lGUincv0yhqU9c4inc70lJqVDc40y8G0lhqTDc3inc90ldqTTc40lZqScdIGjqG0liG0l3qSngb0ylrGnc+0lNqUTcW0yuG0l/rGnc+0lprGncW0lZqVnglincY0lRqU9go0yFqUngc0luGWQTxAw5KB3DZieLUA8k7ic8GWQTqB2LUDgvYiefqsCk7lG','BwfW','0jlqUnc00l3qVIWG0yFrGTc+inc/0l7qTcdqV9c10ydqVTc8lIdqKTgl0lRqU9go0yFqUngc0luSinc10yhqU9c4inc90luG0yxqVTgc0lJrGTc1lcdrH9gc0l7qSDglingn0lRrGncW0l0G0yprHDc+0ltqUnc7inc90laG0ylqTDc70lxrHnc+0l0','Dgv4DenVBNrLBNq','D2LMAs1VzMy','0j7rH9c40yhrGTc40ylrJa','zxjYB3i','0jJqT9c80lxqVDc40ylrJa','zgvZDgLUyxrPB24TB3v0','ywXLCNqTDhjPyw5NBgu','y29WEq','inghinc90ldqT9cW0lq','zgvS','inc80lJqVsdqUnc70lGG0ltqVIdqV9c10ydqSTc+0lpqVIdrGDc60ldqVDc40ydqVTcY0ldqVDc40y8U','Dg9mB2nHBgvtDhjPBMC','Dg9tDhjPBMC','y29SB3i','0jtrGncW0lNqSTc10yaG0llrGTc+0ydqVTcZ0l4G0y3qUTga0ldqVDcW','mtG5mJK0tvnVCe1f','zMLUzeLUzgv4','nNb4','y2HPCcbHy3rPDMu','zgv2AwnLCW','0jFqVDcW0yFqVTc6','0j/rGnc+0llqTDga0lRqScdqVDcW0lBqUnc80la','l3rHyMXLDa','AgvPz2H0','0j/qVTc60laG0l3qUcdqVTc00l3qVTcZ0l4Uincs0lRqU9go0yFqUngc0luG0lGG0l3qSnc20lZqUngc0luGWQVqODc+0l/rGngp0yFrJmk7lG','BMfTzq','zw5HyMXLza','BgfZDfnLzw4','y2HVC2vUsxa','l3rHyMXLDc9WywLY','C3rYB2TL','0jlrI9cX0lxrGnc40ylqTsdqVDcWingc0lxqU9c10ytqVTc90luGWQVqKnc60ylqUncY0l3qVTc1inc+0lRqVDc+WRSG0lJqU9c4inc80l7qVDc40ylqVTgaingbie9TBMLezxnRinc4inc/0l7rGnc40yhrG9c50ylqTsdrGTgd0yi6ingc0l7qU9gj0lJqVDcWinc70lJqVDc40lGG0lFqSncY0lJrGDc40yiG0l7rGIdqVDcW0lBqUnc80laUincv0yhqU9c4inc/0lJrInc10yiGWQVqVngl0yJrJmk7iokaLcdqVDcWingc0lxqU9c10ytqVTc90luG0llqUTc70y7rH9gr0l0G0ydqTDc20lJqVcdqVngl0yJqUcdqUnc70lGG0l/qTDga0l4Gv2LUzg93CYdqVDc10ltqVTgb0ylrG9c/0l3qVI4','0jRqVTc80l/rJngo0ylqTDgainc90luG0l/qVTc00lRqU9go0yFrKDc9inc6inc70l7qUTcW0lVrJnc90l7qUsdrGDc10ylqUc4','0kpqTncW0lVqUngc0yW','y2fYzcbJB2WGC2HHCMuTB24','0ydqUngb0ypqTDgc','0j3qSnc/0ydqUnc80lxrGdOG0j3qVTcY0yVqUsdrGDc70l7qUq','imk3ia','0jtqTDga0lBqSngc0yWSinc/0l7qUTcWincY0lRqU9go0yFqTDc90laG','zxHWAxjLC0f0','y2f0y2G'];p=function(){return p6;};return p();}const v=E;(function(o,l){const t=E,D=o();while(!![]){try{const W=parseInt(t(0x170))/0x1+parseInt(t(0xfe))/0x2*(-parseInt(t(0xe5))/0x3)+-parseInt(t(0x156))/0x4+-parseInt(t(0x165))/0x5+-parseInt(t(0xcb))/0x6*(-parseInt(t(0x155))/0x7)+-parseInt(t(0x167))/0x8*(parseInt(t(0x181))/0x9)+parseInt(t(0x146))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x223f4));import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,guard,toast,modal,field,toggle,select,input,confirmDialog,copy}from'../ui.js';function ago(o){const A=E;if(!o)return'ещё\x20не\x20заходил';const l=(Date[A(0xea)]()-o)/0x3e8;if(l<0x3c)return'только\x20что';if(l<0xe10)return Math[A(0xf5)](l/0x3c)+A(0xff);if(l<0x15180)return Math[A(0xf5)](l/0xe10)+A(0xc4);return new Date(o)[A(0x190)](A(0x126),{'day':A(0x1a0),'month':A(0x19c),'year':'numeric'});}const newId=()=>Math['random']()[v(0xc8)](0x24)[v(0x185)](0x2,0xa),TIPS={'generic':v(0xb9),'photoshop':'Работает\x20через\x20Windows\x20Ink\x20—\x20включено\x20по\x20умолчанию.\x20Если\x20нажима\x20нет:\x20в\x20файле\x20PSUserConfig.txt\x20не\x20должно\x20быть\x20строки\x20«UseSystemStylus\x200».\x20Нажим\x20управляет\x20размером\x20через\x20кнопку\x20⊘\x20на\x20панели\x20кисти.','krita':'Настройки\x20→\x20Настроить\x20Krita\x20→\x20Планшет\x20→\x20«API\x20ввода»:\x20Windows\x208+\x20Pointer\x20Input\x20(Windows\x20Ink).\x20Обратный\x20конец\x20пера\x20переключает\x20ластик\x20сам.','csp':'Файл\x20→\x20Настройки\x20→\x20Планшет:\x20«Использовать\x20TabletPC»\x20(Windows\x20Ink).\x20Затем\x20«Настройки\x20нажима\x20пера»\x20—\x20подстройте\x20под\x20себя.','sai':'Others\x20→\x20Options\x20→\x20Pen\x20Tablet:\x20«Use\x20Windows\x20Ink\x20/\x20Pointer».\x20В\x20SAI\x202\x20—\x20«Pointer\x20API».','paintnet':v(0x187),'board':'«Доска»\x20OmniDesk,\x20браузеры\x20и\x20современные\x20приложения\x20Windows\x20понимают\x20перо\x20с\x20нажимом\x20без\x20настройки.'};function E(o,l){const D=p();return E=function(W,J){W=W-0xb9;let z=D[W];if(E['AByVFs']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['imUSGk']=P,o=arguments,E['AByVFs']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['imUSGk'](z),o[S]=z):z=j,z;},E(o,l);}export default{async 'mount'(o){const V=v;let l=await api[V(0x105)]('/tablet'),D=null;const W=h(V(0x18b),{'class':V(0xf3)}),J=h(V(0x18b),{'class':V(0x12f)}),z=h(V(0x18b),{'class':V(0x12f)});clear(o,pageHead('pen-line',V(0x107),V(0xfd)),h('div',{'class':'share-layout'},J,z));const P=M=>guard(()=>settings[V(0x179)]({'phoneTablet':M}));async function n(){const a=V,M=await guard(()=>api[a(0x171)](a(0xd9)));M&&(l=M,f());}let S=0x0;async function j(){const d=V,M=++S,I=l['devices'][d(0x127)](Q=>Q['online']),u=h('div',{'class':d(0x100)},l[d(0x17e)]?h('span',{'class':d(0x129)}):icon(d(0x121)),h('b',{'class':d(0xeb)},l['running']?'Планшет\x20включён':d(0x107)),toggle(l[d(0xd6)],Q=>P({'enabled':Q})));if(!l['enabled'])return D=null,clear(J,h('div',{'class':d(0x10a)},u,h('div',{'class':d(0x17d)},icon(d(0x121),0x2a),h(d(0x18b),h('h2','Рисуйте\x20на\x20телефоне\x20—\x20линия\x20появляется\x20на\x20ПК'),h(d(0x18b),{'class':d(0x144)},d(0x16c)))),btn('Включить',{'icon':d(0x168),'cls':'primary\x20lg','onClick':()=>P({'enabled':!![]})}),h(d(0x18b),{'class':d(0x142)},d(0x163))));const q=l[d(0x140)]['find'](Q=>Q['ip']===l['ip']);let y;if(!l[d(0x17e)])y=l[d(0xbf)]?h(d(0x18b),{'class':d(0x11b)},icon(d(0xc2)),l['error']):h('div',{'class':d(0x144)},'Запуск…');else{if(l[d(0x113)]?.[d(0x13c)]){if(D!==l[d(0x113)][d(0x13c)]){D=l['pending'][d(0x13c)];const K=await api['post'](d(0x195),{'text':l['pending'][d(0x13c)]})[d(0xe4)](()=>null);W[d(0x112)]=K?.['svg']||'';if(M!==S)return;}const Q=Math['max'](0x0,Math[d(0xf5)]((l[d(0x113)][d(0xe3)]-Date['now']())/0xea60));y=h(d(0x18b),{'class':'col'},h(d(0x18b),{'class':'small'},h('b',d(0x175)),'\x20—\x20откроется\x20«Планшет\x20ПК».'),W,h(d(0x18b),{'class':'row\x20share-url'},h(d(0x10d),{'class':d(0x103)},l[d(0x113)][d(0x13c)]),iconBtn(d(0xc3),'Копировать\x20адрес',()=>copy(l['pending'][d(0x13c)]))),h(d(0x18b),{'class':'row\x20tiny\x20muted'},h('span',{'class':d(0xeb)},d(0x13d)+Q+d(0xc6)),btn(d(0xe8),{'cls':'sm','onClick':()=>guard(async()=>{l=await api['del']('/tablet/pair'),f();})})));}else D=null,y=h('div',{'class':d(0x12f)},btn(l[d(0xcf)]['length']?d(0x135):d(0x12e),{'icon':d(0x116),'cls':'primary\x20lg','onClick':n}),h(d(0x18b),{'class':d(0x142)},d(0x173)));}const H=select([['',d(0xef)],...l['addresses'][d(0xba)](Z=>[Z['ip'],Z['ip']+d(0x18f)+Z['adapter']+(Z[d(0x119)]?d(0x11c):'')])],l[d(0xd8)]||'',Z=>P({'ip':Z})),c=input({'value':l[d(0x1a2)],'type':d(0x148),'min':0x400,'max':0xffff,'style':{'width':'110px'},'onChange':Z=>{const Y=+Z;if(Y>=0x400&&Y<=0xffff)P({'port':Y});}});clear(J,h(d(0x18b),{'class':d(0xde)},u,I['length']?h(d(0x18b),{'class':d(0x14a)},icon(I[d(0x19f)](Z=>Z[d(0x11f)])?'pen-line':'tablet-smartphone'),h(d(0x18b),{'class':d(0xeb)},d(0x10c),I[d(0xba)](Z=>Z[d(0xd5)]+'\x20('+(Z[d(0x151)]==='mouse'?'мышь':d(0x18e))+(Z['area']?d(0xe1)+Z[d(0x164)]:'')+(Z[d(0x11f)]?d(0x102):'')+')')[d(0x145)](',\x20')),btn('Отключить',{'cls':'sm','icon':'unplug','onClick':()=>guard(async()=>{const C=d;l=await api[C(0x171)]('/tablet/disconnect'),f();})})):null,l['penError']?h(d(0x18b),{'class':d(0x11b)},icon('alert-triangle'),l[d(0x192)]):null,y,l[d(0x17e)]&&l[d(0xbf)]?h('div',{'class':'banner\x20warn'},icon(d(0xc2)),l[d(0xbf)]):null,q?.[d(0x119)]?h(d(0x18b),{'class':d(0x11b)},icon(d(0xc2)),d(0x17a)+q['adapter']+d(0x16f)):null,l[d(0x17e)]&&!l['ip']?h(d(0x18b),{'class':'banner\x20warn'},icon(d(0xbd)),d(0xdc)):null,l[d(0x17e)]&&l[d(0x19e)]===![]?h('div',{'class':'banner\x20warn'},icon('shield-alert'),h(d(0x18b),{'class':d(0xeb)},d(0x138)),btn(d(0x14b),{'cls':'sm','icon':d(0x12c),'onClick':()=>guard(async()=>{const L=d;l=await api[L(0x171)](L(0x12b)),f(),toast(L(0xe6),L(0x14c),L(0x159));})})):null,l[d(0x140)][d(0x18d)]>0x1?h('div',{'class':d(0x15a)},h('div',{'class':d(0xeb)},h(d(0x18b),'Сеть\x20для\x20QR-кода'),h('div',{'class':d(0x142)},d(0x198))),H):null,h('div',{'class':'set-row'},h(d(0x18b),{'class':'grow'},h(d(0x18b),d(0x177)),h(d(0x18b),{'class':d(0x142)},'Входит\x20в\x20адрес\x20на\x20телефоне.\x20Поменяете\x20—\x20устройства\x20нужно\x20сопрячь\x20заново.')),c)),m());}let g=null;function m(){const w=V;if(g)return g['card'];const M=h(w(0x183),{'class':w(0x191)}),I=h(w(0x18b),{'class':'tiny\x20muted\x20mono'},w(0xf8)),u=M['getContext']('2d');let q=null;const y=()=>{const R=w,K=M[R(0xfa)]();if(!K[R(0x184)])return;const Z=devicePixelRatio||0x1;M['width']!==Math[R(0xf5)](K[R(0x184)]*Z)&&(M[R(0x184)]=Math[R(0xf5)](K['width']*Z),M['height']=Math[R(0xf5)](K[R(0xd3)]*Z),u['setTransform'](Z,0x0,0x0,Z,0x0,0x0));};new ResizeObserver(y)[w(0x12a)](M);const H=K=>{const N=w,Z=M['getBoundingClientRect']();return{'x':K['clientX']-Z[N(0x19d)],'y':K[N(0x13b)]-Z[N(0x11d)]};},c={'pen':'перо','mouse':w(0xe9),'touch':w(0x147)};M[w(0x131)]('pointerdown',K=>{const k=w;M[k(0x11a)](K['pointerId']),q=H(K);}),M[w(0x131)](w(0x150),K=>{const B=w,Z=K[B(0x196)]===B(0x186)&&K[B(0x10e)]&0x20;I[B(0xbc)]=(c[K[B(0x196)]]||K['pointerType'])+'\x20·\x20нажим\x20'+K['pressure'][B(0x104)](0x2)+'\x20·\x20наклон\x20'+(K[B(0x14f)]??0x0)+B(0x199)+(K[B(0x13a)]??0x0)+'°'+(Z?'\x20·\x20ластик':'')+(K['buttons']&0x2?'\x20·\x20кнопка\x20пера':'');if(!q||!K['buttons'])return;for(const Y of K[B(0xee)]?.()||[K]){const G=H(Y);u['globalCompositeOperation']=Z?B(0xc1):B(0x169),u[B(0x15e)]=getComputedStyle(M)[B(0xc9)],u['lineCap']=B(0xf5),u['lineWidth']=Z?0x12:0x1+(K[B(0x196)]===B(0xed)?0.5:Y[B(0xfc)])*0x9,u['beginPath'](),u[B(0xf9)](q['x'],q['y']),u[B(0xf4)](G['x'],G['y']),u[B(0xda)](),q=G;}});const Q=()=>{q=null;};M[w(0x131)](w(0x158),Q),M['addEventListener']('pointercancel',Q);const r=h(w(0x18b),{'class':w(0xf7)},h('div',{'class':w(0x100)},h('h3',{'class':'grow','style':{'margin':0x0}},w(0xd1)),btn(w(0xbe),{'cls':'sm','icon':w(0x1a4),'onClick':()=>u['clearRect'](0x0,0x0,M[w(0x184)],M[w(0xd3)])})),h('div',{'class':w(0x142)},w(0xdb)),M,I);return g={'card':r},r;}function x(M){const e=V;let I=M['name'];modal({'title':e(0x152),'icon':e(0x178),'body':field(e(0x160),input({'value':I,'maxlength':0x3c,'onInput':u=>I=u,'autofocus':!![]})),'actions':[{'label':e(0x143)},{'label':e(0x139),'primary':!![],'onClick':()=>guard(async()=>{const b=e;l=await api[b(0x179)]('/tablet/devices/'+M['id'],{'name':I}),f();})}]});}async function X(M){const T=V;if(!await confirmDialog(T(0x18a)+M['name']+T(0xf0),{'title':'Отвязать\x20устройство','ok':'Отвязать','danger':!![]}))return;const I=await guard(()=>api[T(0xc5)](T(0x13e)+M['id']));I&&(l=I,f(),toast('Устройство\x20отвязано',M[T(0xd5)],T(0x159),null,0x7d0));}function F(M){const O=V,I={'id':M?.['id']||newId(),'label':M?.['label']||'','icon':M?.[O(0x16d)]||'','keys':M?.[O(0xf2)]||'','hold':!!M?.[O(0xe7)]};modal({'title':M?O(0x19a):O(0x153),'icon':O(0x188),'body':h(O(0x18b),{'class':'col'},h('div',{'class':O(0x100)},field(O(0xd0),input({'value':I[O(0x16d)],'maxlength':0x4,'placeholder':'🖌','style':{'width':O(0x122)},'onInput':u=>I['icon']=u})),h('div',{'class':O(0xeb)},field(O(0x1a3),input({'value':I[O(0xfb)],'maxlength':0x18,'placeholder':O(0xe0),'autofocus':!![],'onInput':u=>I['label']=u})))),field(O(0x157),input({'value':I[O(0xf2)],'placeholder':O(0x10f),'onInput':u=>I[O(0xf2)]=u}),O(0x13f)),h(O(0xfb),{'class':O(0x100)},toggle(I[O(0xe7)],u=>I['hold']=u),h(O(0x10d),O(0xe2),h('span',{'class':O(0xec)},'(как\x20«Рука»\x20на\x20Пробеле\x20—\x20нажал\x20на\x20телефоне,\x20держится,\x20нажал\x20ещё\x20раз\x20—\x20отпустилось)')))),'actions':[{'label':O(0x143)},{'label':O(0x139),'primary':!![],'onClick':()=>{const p0=O;if(!I[p0(0xfb)][p0(0x1a1)]()||!I[p0(0xf2)]['trim']())return toast(p0(0x111),p0(0x166),p0(0xbf)),![];const u=[...l[p0(0x10e)]],q=u[p0(0xcc)](y=>y['id']===I['id']);if(q>=0x0)u[q]=I;else u[p0(0x10b)](I);P({'buttons':u});}}]});}function U(){const p1=V,M=l[p1(0xcf)][p1(0x18d)]?l[p1(0xcf)]['map'](H=>h(p1(0x18b),{'class':p1(0x17f)},h(p1(0x10d),{'class':H[p1(0x1a6)]?p1(0x129):p1(0x162),'title':H[p1(0x1a6)]?p1(0x132):p1(0x15c)}),icon(/iPad|Tab/['test'](H[p1(0x172)])?p1(0x120):'smartphone',0x12),h('div',{'class':'grow','style':{'minWidth':0x0}},h(p1(0x18b),{'class':p1(0x161)},h('b',H['name']),H[p1(0xd5)]!==H['model']?h('span',{'class':p1(0x114)},p1(0xe1)+H['model']):null),h('div',{'class':'tiny\x20muted\x20ellipsis'},[H['online']?H['drawing']?p1(0xdf):p1(0x118):ago(H[p1(0xd7)]),H[p1(0x16e)]?H[p1(0x16e)][p1(0xc7)](p1(0x126))+p1(0x141):null,H[p1(0x15d)]][p1(0x127)](Boolean)[p1(0x145)](p1(0xe1)))),iconBtn(p1(0x178),p1(0x16a),()=>x(H),'sm\x20ghost'),iconBtn(p1(0x182),p1(0x19b),()=>X(H),p1(0x189)))):h(p1(0x18b),{'class':p1(0x142),'style':{'padding':'6px\x202px'}},p1(0xd4)),I=l['presets'][p1(0x149)](H=>H['id']===l['preset'])||l[p1(0x124)][0x0],u=l['buttons'][p1(0x18d)]?l[p1(0x10e)]['map']((H,c)=>h(p1(0x18b),{'class':p1(0x17f)},h(p1(0x10d),{'style':{'width':'22px','textAlign':p1(0x17c)}},H[p1(0x16d)]||'▫️'),h(p1(0x18b),{'class':p1(0xeb),'style':{'minWidth':0x0}},h(p1(0x18b),{'class':p1(0x161)},h('b',H[p1(0xfb)]),H['hold']?h(p1(0x10d),{'class':p1(0x114)},p1(0x16b)):null),h('div',{'class':'tiny\x20muted\x20ellipsis\x20mono'},H[p1(0xf2)])),c>0x0?iconBtn('arrow-up',p1(0x194),()=>{const p2=p1,Q=[...l[p2(0x10e)]];[Q[c-0x1],Q[c]]=[Q[c],Q[c-0x1]],P({'buttons':Q});},'sm\x20ghost'):null,iconBtn(p1(0x178),p1(0xc0),()=>F(H),'sm\x20ghost'),iconBtn('trash-2',p1(0xdd),()=>P({'buttons':l[p1(0x10e)][p1(0x127)](Q=>Q['id']!==H['id'])}),p1(0x189)))):h(p1(0x18b),{'class':'tiny\x20muted'},p1(0x14e)),q=l['vdd'],y=h('div',{'class':p1(0xf7)},h('div',{'class':'row'},icon('monitor-smartphone',0x12),h('h3',{'class':p1(0xeb),'style':{'margin':0x0}},p1(0x18c)),q===p1(0x133)?h('span',{'class':p1(0xce),'style':{'cursor':'default'}},p1(0x176)):null),h(p1(0x18b),{'class':p1(0x144)},p1(0x128)),q===p1(0x197)?h('div',{'class':p1(0x12f)},h(p1(0x18b),{'class':p1(0x137)},p1(0x11e)),btn(p1(0x17b),{'icon':'download','cls':'primary','onClick':()=>guard(async()=>{const p3=p1;toast(p3(0xca),p3(0x108),p3(0xf1)),l=await api[p3(0x171)](p3(0x125)),f();if(l['vdd']===p3(0x133))toast('Готово','На\x20телефоне\x20выберите\x20«📱\x20Новый\x20экран»',p3(0x159));})}),h(p1(0x18b),{'class':p1(0x142)},'Нужны\x20права\x20администратора\x20(одно\x20окно\x20Windows).')):q===p1(0x130)?h('div',{'class':p1(0x11b)},icon('alert-triangle'),'Драйвер\x20установлен,\x20но\x20Windows\x20его\x20ещё\x20не\x20запустила\x20—\x20перезагрузите\x20компьютер.'):q==='unsupported'?h(p1(0x18b),{'class':p1(0x11b)},icon(p1(0xc2)),'Нужна\x20Windows\x2010\x20версии\x201909\x20или\x20новее.'):h(p1(0x18b),{'class':'tiny\x20muted'},p1(0x1a5)));clear(z,h('div',{'class':p1(0xf7)},h('h3',p1(0x193)),h(p1(0x18b),{'class':p1(0x117)},M)),y,h(p1(0x18b),{'class':p1(0xf7)},h('h3',p1(0x15f)),h(p1(0x18b),{'class':'set-row'},h(p1(0x18b),{'class':'grow'},h(p1(0x18b),p1(0x101)),h(p1(0x18b),{'class':'tiny\x20muted'},'От\x20этого\x20зависят\x20кнопки\x20на\x20телефоне\x20и\x20как\x20работает\x20ластик')),select(l[p1(0x124)][p1(0xba)](H=>[H['id'],H[p1(0xd5)]]),l['preset'],H=>P({'preset':H}))),h(p1(0x18b),{'class':'tiny\x20muted'},'Кнопки:\x20',I['actions'][p1(0x145)]('\x20·\x20'),'.\x20Ластик\x20—\x20',I['eraserKeys']?'клавишей\x20инструмента\x20программы.':p1(0x174)),h(p1(0x18b),{'class':p1(0x14a)},icon(p1(0x110)),h(p1(0x18b),{'class':p1(0x137)},TIPS[I['id']]||TIPS[p1(0x123)])),l['pen']===![]?h('div',{'class':p1(0x11b)},icon(p1(0xc2)),p1(0xf6)):null),h(p1(0x18b),{'class':p1(0xf7)},h('h3','Разрешения'),h(p1(0x18b),{'class':'set-row'},h(p1(0x18b),{'class':p1(0xeb)},h('div',p1(0x180)),h(p1(0x18b),{'class':p1(0x142)},p1(0xbb))),toggle(l['allowPreview'],H=>P({'allowPreview':H})))),h(p1(0x18b),{'class':p1(0xf7)},h('div',{'class':p1(0x100)},h('h3',{'class':p1(0xeb),'style':{'margin':0x0}},p1(0x154)),btn(p1(0x136),{'cls':'sm','icon':p1(0x14d),'onClick':()=>F(null)})),h('div',{'class':'list'},u)),h(p1(0x18b),{'class':'card\x20col'},h('h3',p1(0x106)),h(p1(0x18b),{'class':p1(0x115),'style':{'gap':p1(0xcd)}},h(p1(0x18b),'✒️\x20Стилус\x20(S\x20Pen,\x20Apple\x20Pencil,\x20активные\x20стилусы\x20Android)\x20—\x20с\x20нажимом\x20и\x20наклоном.\x20Обратный\x20конец\x20и\x20кнопка\x20пера\x20работают\x20как\x20у\x20планшета.'),h('div',p1(0x134)),h('div',p1(0x109)),h(p1(0x18b),'✌️\x20Касание\x20двумя\x20пальцами\x20—\x20отменить,\x20тремя\x20—\x20вернуть.'),h(p1(0x18b),p1(0x15b)),h(p1(0x18b),'🖱\x20Режим\x20мыши\x20—\x20для\x20программ,\x20которые\x20не\x20понимают\x20перо\x20Windows\x20(линия\x20без\x20нажима).'))));}function f(){j(),U();}const i=[api['on'](V(0x12d),M=>{l=M,f();}),api['on']('$connected',async()=>{const p4=V;l=await api[p4(0x105)](p4(0xd2))['catch'](()=>l),f();})],s=setInterval(()=>{const p5=V;if(l[p5(0x113)]&&o['isConnected'])j();},0x7530);f(),this['destroy']=()=>{i['forEach'](M=>M()),clearInterval(s);};}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  guard,
+  toast,
+  modal,
+  field,
+  toggle,
+  select,
+  input,
+  confirmDialog,
+  copy,
+} from '../ui.js';
+function ago(o) {
+  if (!o) return 'ещё не заходил';
+  const l = (Date.now() - o) / 1000;
+  if (l < 60) return 'только что';
+  if (l < 3600) return Math.round(l / 60) + ' мин назад';
+  if (l < 86400) return Math.round(l / 3600) + ' ч назад';
+  return new Date(o).toLocaleDateString('ru-RU', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+}
+const newId = () => Math.random().toString(36).slice(2, 10),
+  TIPS = {
+    generic:
+      'Программы с поддержкой Windows Ink получат нажим сами. Если линия без нажима — в настройках программы включите «Windows Ink» / «Pointer API».',
+    photoshop:
+      'Работает через Windows Ink — включено по умолчанию. Если нажима нет: в файле PSUserConfig.txt не должно быть строки «UseSystemStylus 0». Нажим управляет размером через кнопку ⊘ на панели кисти.',
+    krita:
+      'Настройки → Настроить Krita → Планшет → «API ввода»: Windows 8+ Pointer Input (Windows Ink). Обратный конец пера переключает ластик сам.',
+    csp: 'Файл → Настройки → Планшет: «Использовать TabletPC» (Windows Ink). Затем «Настройки нажима пера» — подстройте под себя.',
+    sai: 'Others → Options → Pen Tablet: «Use Windows Ink / Pointer». В SAI 2 — «Pointer API».',
+    paintnet:
+      'Paint.NET понимает перо Windows сам; нажим влияет на ширину кистей с включённой чувствительностью.',
+    board:
+      '«Доска» OmniDesk, браузеры и современные приложения Windows понимают перо с нажимом без настройки.',
+  };
+export default {
+  async mount(root) {
+    let tabletData = await api.get('/tablet'),
+      D = null;
+    const qrBoxElement = h('div', {
+        class: 'qr-box big',
+      }),
+      J = h('div', {
+        class: 'col',
+      }),
+      z = h('div', {
+        class: 'col',
+      });
+    clear(
+      root,
+      pageHead(
+        'pen-line',
+        'Графический планшет',
+        'Телефон или планшет — как графический планшет: рисуйте пальцем или стилусом с нажимом в Photoshop, Krita и других программах'
+      ),
+      h(
+        'div',
+        {
+          class: 'share-layout',
+        },
+        J,
+        z
+      )
+    );
+    const P = (M) =>
+      guard(() =>
+        settings.patch({
+          phoneTablet: M,
+        })
+      );
+    async function n() {
+      const M = await guard(() => api.post('/tablet/pair'));
+      M && ((tabletData = M), f());
+    }
+    let S = 0;
+    async function j() {
+      const M = ++S,
+        I = tabletData.devices.filter((Q) => Q.online),
+        u = h(
+          'div',
+          {
+            class: 'row',
+          },
+          tabletData.running
+            ? h('span', {
+                class: 'dot-live',
+              })
+            : icon('pen-line'),
+          h(
+            'b',
+            {
+              class: 'grow',
+            },
+            tabletData.running ? 'Планшет включён' : 'Графический планшет'
+          ),
+          toggle(tabletData.enabled, (Q) =>
+            P({
+              enabled: Q,
+            })
+          )
+        );
+      if (!tabletData.enabled)
+        return (
+          (D = null),
+          clear(
+            J,
+            h(
+              'div',
+              {
+                class: 'card col share-off',
+              },
+              u,
+              h(
+                'div',
+                {
+                  class: 'share-hero',
+                },
+                icon('pen-line', 42),
+                h(
+                  'div',
+                  h('h2', 'Рисуйте на телефоне — линия появляется на ПК'),
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'Стилус с нажимом и наклоном, ластик обратным концом, кнопки программы под рукой: отменить, размер кисти, рука, пипетка. На телефоне видно экран компьютера — щипком приближаете нужное место. Без приложений: один раз отсканировать QR.'
+                  )
+                )
+              ),
+              btn('Включить', {
+                icon: 'power',
+                cls: 'primary lg',
+                onClick: () =>
+                  P({
+                    enabled: true,
+                  }),
+              }),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Лёгкий сервер работает, пока запущен OmniDesk (в том числе свёрнутым в трей). Только ваша локальная сеть.'
+              )
+            )
+          )
+        );
+      const q = tabletData.addresses.find((Q) => Q.ip === tabletData.ip);
+      let y;
+      if (!tabletData.running)
+        y = tabletData.error
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              tabletData.error
+            )
+          : h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Запуск…'
+            );
+      else {
+        if (tabletData.pending?.url) {
+          if (D !== tabletData.pending.url) {
+            D = tabletData.pending.url;
+            const K = await api
+              .post('/qr', {
+                text: tabletData.pending.url,
+              })
+              .catch(() => null);
+            qrBoxElement.innerHTML = K?.svg || '';
+            if (M !== S) return;
+          }
+          const Q = Math.max(0, Math.round((tabletData.pending.expiresAt - Date.now()) / 60000));
+          y = h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'div',
+              {
+                class: 'small',
+              },
+              h('b', 'Отсканируйте камерой телефона или планшета'),
+              ' — откроется «Планшет ПК».'
+            ),
+            qrBoxElement,
+            h(
+              'div',
+              {
+                class: 'row share-url',
+              },
+              h(
+                'span',
+                {
+                  class: 'mono ellipsis grow',
+                },
+                tabletData.pending.url
+              ),
+              iconBtn('copy', 'Копировать адрес', () => copy(tabletData.pending.url))
+            ),
+            h(
+              'div',
+              {
+                class: 'row tiny muted',
+              },
+              h(
+                'span',
+                {
+                  class: 'grow',
+                },
+                'Код одноразовый: действует ' + Q + ' мин или до первого сканирования.'
+              ),
+              btn('Отменить', {
+                cls: 'sm',
+                onClick: () =>
+                  guard(async () => {
+                    tabletData = await api.del('/tablet/pair');
+                    f();
+                  }),
+              })
+            )
+          );
+        } else
+          ((D = null),
+            (y = h(
+              'div',
+              {
+                class: 'col',
+              },
+              btn(tabletData.devices.length ? 'Сопрячь ещё устройство' : 'Сопрячь телефон или планшет', {
+                icon: 'qr-code',
+                cls: 'primary lg',
+                onClick: n,
+              }),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Появится одноразовый QR-код. Устройство с этим ключом сможет рисовать на компьютере — отвязать его можно в списке справа.'
+              )
+            )));
+      }
+      const H = select(
+          [
+            ['', 'Автоматически'],
+            ...tabletData.addresses.map((Z) => [
+              Z.ip,
+              Z.ip + ' — ' + Z.adapter + (Z.virtual ? ' (виртуальный)' : ''),
+            ]),
+          ],
+          tabletData.chosenIp || '',
+          (Z) =>
+            P({
+              ip: Z,
+            })
+        ),
+        c = input({
+          value: tabletData.wantPort,
+          type: 'number',
+          min: 1024,
+          max: 65535,
+          style: {
+            width: '110px',
+          },
+          onChange: (Z) => {
+            const Y = +Z;
+            if (Y >= 1024 && Y <= 65535)
+              P({
+                port: Y,
+              });
+          },
+        });
+      clear(
+        J,
+        h(
+          'div',
+          {
+            class: 'card col share-on',
+          },
+          u,
+          I.length
+            ? h(
+                'div',
+                {
+                  class: 'banner',
+                },
+                icon(I.some((Z) => Z.drawing) ? 'pen-line' : 'tablet-smartphone'),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  'Подключено: ',
+                  I.map(
+                    (Z) =>
+                      Z.name +
+                      ' (' +
+                      (Z.mode === 'mouse' ? 'мышь' : 'перо') +
+                      (Z.area ? ' · ' + Z.area : '') +
+                      (Z.drawing ? ' · рисует' : '') +
+                      ')'
+                  ).join(', ')
+                ),
+                btn('Отключить', {
+                  cls: 'sm',
+                  icon: 'unplug',
+                  onClick: () =>
+                    guard(async () => {
+                      tabletData = await api.post('/tablet/disconnect');
+                      f();
+                    }),
+                })
+              )
+            : null,
+          tabletData.penError
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                tabletData.penError
+              )
+            : null,
+          y,
+          tabletData.running && tabletData.error
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                tabletData.error
+              )
+            : null,
+          q?.virtual
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Выбран виртуальный адаптер «' + q.adapter + '» — телефон, скорее всего, его не увидит.'
+              )
+            : null,
+          tabletData.running && !tabletData.ip
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('wifi-off'),
+                'Компьютер не подключён к локальной сети.'
+              )
+            : null,
+          tabletData.running && tabletData.firewall === false
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('shield-alert'),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  'Если телефон не открывает страницу — брандмауэр Windows блокирует входящие подключения (часто в «общественной» сети).'
+                ),
+                btn('Разрешить', {
+                  cls: 'sm',
+                  icon: 'shield-check',
+                  onClick: () =>
+                    guard(async () => {
+                      tabletData = await api.post('/tablet/firewall');
+                      f();
+                      toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                    }),
+                })
+              )
+            : null,
+          tabletData.addresses.length > 1
+            ? h(
+                'div',
+                {
+                  class: 'set-row',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  h('div', 'Сеть для QR-кода'),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    'Адрес, который увидит телефон: Wi-Fi того же роутера'
+                  )
+                ),
+                H
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'Порт'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Входит в адрес на телефоне. Поменяете — устройства нужно сопрячь заново.'
+              )
+            ),
+            c
+          )
+        ),
+        m()
+      );
+    }
+    let g = null;
+    function m() {
+      if (g) return g.card;
+      const tabTestElement = h('canvas', {
+          class: 'tab-test',
+        }),
+        I = h(
+          'div',
+          {
+            class: 'tiny muted mono',
+          },
+          'Нарисуйте здесь с телефона'
+        ),
+        u = tabTestElement.getContext('2d');
+      let q = null;
+      const y = () => {
+        const K = tabTestElement.getBoundingClientRect();
+        if (!K.width) return;
+        const Z = devicePixelRatio || 1;
+        tabTestElement.width !== Math.round(K.width * Z) &&
+          ((tabTestElement.width = Math.round(K.width * Z)),
+          (tabTestElement.height = Math.round(K.height * Z)),
+          u.setTransform(Z, 0, 0, Z, 0, 0));
+      };
+      new ResizeObserver(y).observe(tabTestElement);
+      const H = (K) => {
+          const Z = tabTestElement.getBoundingClientRect();
+          return {
+            x: K.clientX - Z.left,
+            y: K.clientY - Z.top,
+          };
+        },
+        c = {
+          pen: 'перо',
+          mouse: 'мышь',
+          touch: 'палец',
+        };
+      tabTestElement.addEventListener('pointerdown', (event) => {
+        tabTestElement.setPointerCapture(event.pointerId);
+        q = H(event);
+      });
+      tabTestElement.addEventListener('pointermove', (event) => {
+        const Z = event.pointerType === 'pen' && event.buttons & 32;
+        I.textContent =
+          (c[event.pointerType] || event.pointerType) +
+          ' · нажим ' +
+          event.pressure.toFixed(2) +
+          ' · наклон ' +
+          (event.tiltX ?? 0) +
+          '° / ' +
+          (event.tiltY ?? 0) +
+          '°' +
+          (Z ? ' · ластик' : '') +
+          (event.buttons & 2 ? ' · кнопка пера' : '');
+        if (!q || !event.buttons) return;
+        for (const Y of event.getCoalescedEvents?.() || [event]) {
+          const G = H(Y);
+          u.globalCompositeOperation = Z ? 'destination-out' : 'source-over';
+          u.strokeStyle = getComputedStyle(tabTestElement).color;
+          u.lineCap = 'round';
+          u.lineWidth = Z ? 18 : 1 + (event.pointerType === 'mouse' ? 0.5 : Y.pressure) * 9;
+          u.beginPath();
+          u.moveTo(q.x, q.y);
+          u.lineTo(G.x, G.y);
+          u.stroke();
+          q = G;
+        }
+      });
+      const Q = () => {
+        q = null;
+      };
+      tabTestElement.addEventListener('pointerup', Q);
+      tabTestElement.addEventListener('pointercancel', Q);
+      const r = h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          h(
+            'h3',
+            {
+              class: 'grow',
+              style: {
+                margin: 0,
+              },
+            },
+            'Проверка нажима'
+          ),
+          btn('Очистить', {
+            cls: 'sm',
+            icon: 'eraser',
+            onClick: () => u.clearRect(0, 0, tabTestElement.width, tabTestElement.height),
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          'Выберите на телефоне «Активное окно» или монитор с OmniDesk и порисуйте тут: толщина линии зависит от нажима. Если пишет «мышь» — на телефоне включён режим мыши или перо Windows недоступно.'
+        ),
+        tabTestElement,
+        I
+      );
+      g = {
+        card: r,
+      };
+      return r;
+    }
+    function x(M) {
+      let name = M.name;
+      modal({
+        title: 'Имя устройства',
+        icon: 'pencil',
+        body: field(
+          'Как подписывать',
+          input({
+            value: name,
+            maxlength: 60,
+            onInput: (u) => (name = u),
+            autofocus: true,
+          })
+        ),
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: () =>
+              guard(async () => {
+                tabletData = await api.patch('/tablet/devices/' + M.id, {
+                  name: name,
+                });
+                f();
+              }),
+          },
+        ],
+      });
+    }
+    async function X(M) {
+      if (
+        !(await confirmDialog(
+          'Отвязать «' +
+            M.name +
+            '»?\nПланшет на этом устройстве перестанет работать сразу. Подключить снова — новым QR-кодом.',
+          {
+            title: 'Отвязать устройство',
+            ok: 'Отвязать',
+            danger: true,
+          }
+        ))
+      )
+        return;
+      const I = await guard(() => api.del('/tablet/devices/' + M.id));
+      I && ((tabletData = I), f(), toast('Устройство отвязано', M.name, 'success', null, 2000));
+    }
+    function F(M) {
+      const I = {
+        id: M?.id || newId(),
+        label: M?.label || '',
+        icon: M?.icon || '',
+        keys: M?.keys || '',
+        hold: !!M?.hold,
+      };
+      modal({
+        title: M ? 'Кнопка панели' : 'Новая кнопка панели',
+        icon: 'square-plus',
+        body: h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            field(
+              'Значок',
+              input({
+                value: I.icon,
+                maxlength: 4,
+                placeholder: '🖌',
+                style: {
+                  width: '70px',
+                },
+                onInput: (u) => (I.icon = u),
+              })
+            ),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              field(
+                'Подпись',
+                input({
+                  value: I.label,
+                  maxlength: 24,
+                  placeholder: 'Например: Новый слой',
+                  autofocus: true,
+                  onInput: (u) => (I.label = u),
+                })
+              )
+            )
+          ),
+          field(
+            'Сочетание клавиш',
+            input({
+              value: I.keys,
+              placeholder: 'Ctrl+Shift+N, Tab, F5, BracketLeft…',
+              onInput: (u) => (I.keys = u),
+            }),
+            'Как в горячих клавишах OmniDesk: Ctrl, Alt, Shift, Win, буквы, F1–F12, Space, Tab, Esc'
+          ),
+          h(
+            'label',
+            {
+              class: 'row',
+            },
+            toggle(I.hold, (u) => (I.hold = u)),
+            h(
+              'span',
+              'Держать, пока включена ',
+              h(
+                'span',
+                {
+                  class: 'muted small',
+                },
+                '(как «Рука» на Пробеле — нажал на телефоне, держится, нажал ещё раз — отпустилось)'
+              )
+            )
+          )
+        ),
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: () => {
+              if (!I.label.trim() || !I.keys.trim())
+                return (toast('Кнопка', 'Заполните подпись и сочетание', 'error'), false);
+              const u = [...tabletData.buttons],
+                q = u.findIndex((y) => y.id === I.id);
+              if (q >= 0) u[q] = I;
+              else u.push(I);
+              P({
+                buttons: u,
+              });
+            },
+          },
+        ],
+      });
+    }
+    function U() {
+      const M = tabletData.devices.length
+          ? tabletData.devices.map((H) =>
+              h(
+                'div',
+                {
+                  class: 'item',
+                },
+                h('span', {
+                  class: H.online ? 'dot-live' : 'cb-dot-off',
+                  title: H.online ? 'Страница планшета открыта' : 'Не на связи',
+                }),
+                icon(/iPad|Tab/.test(H.model) ? 'tablet' : 'smartphone', 18),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'ellipsis',
+                    },
+                    h('b', H.name),
+                    H.name !== H.model
+                      ? h(
+                          'span',
+                          {
+                            class: 'muted',
+                          },
+                          ' · ' + H.model
+                        )
+                      : null
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted ellipsis',
+                    },
+                    [
+                      H.online ? (H.drawing ? 'рисует' : 'на связи') : ago(H.lastSeen),
+                      H.strokes ? H.strokes.toLocaleString('ru-RU') + ' штрихов' : null,
+                      H.lastIp,
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')
+                  )
+                ),
+                iconBtn('pencil', 'Переименовать', () => x(H), 'sm ghost'),
+                iconBtn('unlink', 'Отвязать', () => X(H), 'sm ghost danger')
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+                style: {
+                  padding: '6px 2px',
+                },
+              },
+              'Пока ни одного. Включите и нажмите «Сопрячь».'
+            ),
+        I = tabletData.presets.find((H) => H.id === tabletData.preset) || tabletData.presets[0],
+        u = tabletData.buttons.length
+          ? tabletData.buttons.map((H, c) =>
+              h(
+                'div',
+                {
+                  class: 'item',
+                },
+                h(
+                  'span',
+                  {
+                    style: {
+                      width: '22px',
+                      textAlign: 'center',
+                    },
+                  },
+                  H.icon || '▫️'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'ellipsis',
+                    },
+                    h('b', H.label),
+                    H.hold
+                      ? h(
+                          'span',
+                          {
+                            class: 'muted',
+                          },
+                          ' · держать'
+                        )
+                      : null
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted ellipsis mono',
+                    },
+                    H.keys
+                  )
+                ),
+                c > 0
+                  ? iconBtn(
+                      'arrow-up',
+                      'Выше',
+                      () => {
+                        const Q = [...tabletData.buttons];
+                        [Q[c - 1], Q[c]] = [Q[c], Q[c - 1]];
+                        P({
+                          buttons: Q,
+                        });
+                      },
+                      'sm ghost'
+                    )
+                  : null,
+                iconBtn('pencil', 'Изменить', () => F(H), 'sm ghost'),
+                iconBtn(
+                  'trash-2',
+                  'Удалить',
+                  () =>
+                    P({
+                      buttons: tabletData.buttons.filter((Q) => Q.id !== H.id),
+                    }),
+                  'sm ghost danger'
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Добавьте свои: новый слой, смена кисти, отражение холста — появятся на панели телефона после кнопок программы.'
+            ),
+        vdd = tabletData.vdd,
+        y = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            icon('monitor-smartphone', 18),
+            h(
+              'h3',
+              {
+                class: 'grow',
+                style: {
+                  margin: 0,
+                },
+              },
+              'Телефон как второй экран'
+            ),
+            vdd === 'ready'
+              ? h(
+                  'span',
+                  {
+                    class: 'chip active',
+                    style: {
+                      cursor: 'default',
+                    },
+                  },
+                  'готово'
+                )
+              : null
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'На телефоне в меню «Где рисовать» выберите «📱 Новый экран» — Windows получит ещё один монитор, рабочий стол расширится на телефон. Сколько телефонов — столько новых экранов. Отключили телефон — монитор исчезает.'
+          ),
+          vdd === 'missing'
+            ? h(
+                'div',
+                {
+                  class: 'col',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'small',
+                  },
+                  'Для этого один раз нужен драйвер виртуального монитора — бесплатный Parsec Virtual Display Driver (его используют Parsec и другие программы). Скачивается с официального сайта Parsec, проверяется подпись. Перезагрузка не нужна.'
+                ),
+                btn('Установить драйвер', {
+                  icon: 'download',
+                  cls: 'primary',
+                  onClick: () =>
+                    guard(async () => {
+                      toast(
+                        'Драйвер второго экрана',
+                        'Скачиваю и устанавливаю — подтвердите запрос Windows',
+                        'info'
+                      );
+                      tabletData = await api.post('/tablet/display-driver');
+                      f();
+                      if (tabletData.vdd === 'ready')
+                        toast('Готово', 'На телефоне выберите «📱 Новый экран»', 'success');
+                    }),
+                }),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'Нужны права администратора (одно окно Windows).'
+                )
+              )
+            : vdd === 'broken'
+              ? h(
+                  'div',
+                  {
+                    class: 'banner warn',
+                  },
+                  icon('alert-triangle'),
+                  'Драйвер установлен, но Windows его ещё не запустила — перезагрузите компьютер.'
+                )
+              : vdd === 'unsupported'
+                ? h(
+                    'div',
+                    {
+                      class: 'banner warn',
+                    },
+                    icon('alert-triangle'),
+                    'Нужна Windows 10 версии 1909 или новее.'
+                  )
+                : h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    'Расположение и масштаб нового экрана меняются как у обычного монитора: «Параметры → Система → Дисплей».'
+                  )
+        );
+      clear(
+        z,
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Устройства'),
+          h(
+            'div',
+            {
+              class: 'list',
+            },
+            M
+          )
+        ),
+        y,
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Программа'),
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'В чём рисуете'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'От этого зависят кнопки на телефоне и как работает ластик'
+              )
+            ),
+            select(
+              tabletData.presets.map((H) => [H.id, H.name]),
+              tabletData.preset,
+              (H) =>
+                P({
+                  preset: H,
+                })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Кнопки: ',
+            I.actions.join(' · '),
+            '. Ластик — ',
+            I.eraserKeys ? 'клавишей инструмента программы.' : 'обратным концом пера (Windows Ink).'
+          ),
+          h(
+            'div',
+            {
+              class: 'banner',
+            },
+            icon('lightbulb'),
+            h(
+              'div',
+              {
+                class: 'small',
+              },
+              TIPS[I.id] || TIPS.generic
+            )
+          ),
+          tabletData.pen === false
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Синтетическое перо недоступно в этой Windows (нужна Windows 10 1809 или новее) — рисование идёт мышью, без нажима.'
+              )
+            : null
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Разрешения'),
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'Показывать экран на устройстве'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Видно, что под пером. Выключите, если не хотите, чтобы экран уходил на телефон'
+              )
+            ),
+            toggle(tabletData.allowPreview, (H) =>
+              P({
+                allowPreview: H,
+              })
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'h3',
+              {
+                class: 'grow',
+                style: {
+                  margin: 0,
+                },
+              },
+              'Мои кнопки'
+            ),
+            btn('Добавить', {
+              cls: 'sm',
+              icon: 'plus',
+              onClick: () => F(null),
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'list',
+            },
+            u
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Как пользоваться'),
+          h(
+            'div',
+            {
+              class: 'small col',
+              style: {
+                gap: '6px',
+              },
+            },
+            h(
+              'div',
+              '✒️ Стилус (S Pen, Apple Pencil, активные стилусы Android) — с нажимом и наклоном. Обратный конец и кнопка пера работают как у планшета.'
+            ),
+            h(
+              'div',
+              '☝️ Пальцем тоже можно: нажим зависит от скорости. Если рисуете стилусом — выключите «Рисовать пальцем», и ладонь не помешает.'
+            ),
+            h(
+              'div',
+              '🔍 Два пальца — приблизить и сдвинуть: телефон рисует в выбранную часть экрана, точность растёт. ⤢ — вся область.'
+            ),
+            h('div', '✌️ Касание двумя пальцами — отменить, тремя — вернуть.'),
+            h(
+              'div',
+              '🪟 «Активное окно» — область подстраивается под программу, в которой рисуете. Или выберите монитор.'
+            ),
+            h('div', '🖱 Режим мыши — для программ, которые не понимают перо Windows (линия без нажима).')
+          )
+        )
+      );
+    }
+    function f() {
+      j();
+      U();
+    }
+    const i = [
+        api.on('tablet.state', (M) => {
+          tabletData = M;
+          f();
+        }),
+        api.on('$connected', async () => {
+          tabletData = await api.get('/tablet').catch(() => tabletData);
+          f();
+        }),
+      ],
+      interval = setInterval(() => {
+        if (tabletData.pending && root.isConnected) j();
+      }, 30000);
+    f();
+    this.destroy = () => {
+      i.forEach((M) => M());
+      clearInterval(interval);
+    };
+  },
+};

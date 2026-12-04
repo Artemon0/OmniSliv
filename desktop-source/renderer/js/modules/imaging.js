@@ -1,1 +1,898 @@
-(function(o,l){const a=E,D=o();while(!![]){try{const W=parseInt(a(0x23e))/0x1+parseInt(a(0x20c))/0x2+parseInt(a(0x1ee))/0x3*(parseInt(a(0x27a))/0x4)+parseInt(a(0x205))/0x5*(parseInt(a(0x299))/0x6)+parseInt(a(0x26a))/0x7*(parseInt(a(0x243))/0x8)+parseInt(a(0x21f))/0x9+-parseInt(a(0x27c))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x43412));import{api}from'../api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x1e4;let z=D[W];if(E['MLVncX']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['BnsseH']=P,o=arguments,E['MLVncX']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['BnsseH'](z),o[S]=z):z=j,z;},E(o,l);}function p(){const p6=['BgvUz3rO','yMfUBMvYihDHCM4','zxjYB3i','tgLUDxG','AxnV','0ktqU9c10yJqUTcWoIa','t01osujpt1q','0khqVTcX0lJrGncW0y7IGky','zM9SzgvYlxnLyxjJAa','z3jVDW','zM9SzgvYlw9Wzw4','0jFqSnc/0lJrGDcW0ylrJa','lMLZBW','ChjL','0j3qSnc/0lJrInc40ylqTtOG0kpqLncq0jVqMncI0kW','0jJrIDgdinc/0l7rGDc70lxqTnc90y7rJIdqSTc10ydrGDc40y4G0l3qScdqVTge0lJrHTc40ldqU9gm0l3qVTc8ingb0ldqUDgc0lxIGky','0j7qSDc90l7qSTc40ylrJa','mte4mdi3nxfRD3buwq','Dgv4DenVBNrLBNq','Aw52B2TL','svnpinc40lVqUcbjtuCG4OcuifDPBMrVD3mSieXPBNv4lcdrG9gc0lJqU9c40ylrIY4','C21HBgWGBxv0zwqGzwXSAxbZAxm','AxnVlNbYB2DYzxnZ','0kmGtwLJCM9ZB2z0inc90lxrGIdqV9c+0yhrGTc+0y/qVDc90yVrHsdqV9ga0y/qVngl0yuG0yhrGDgl0lVqVTc6inc90laGsvnplcdqV9c+0y3rGTc+0lZrGYdrGDc60ldrH9c40llqSnc10ylrGDgpinc10zeG0l7rHnc40yBqUncW0lVrJnc90ldrJYdqV9ga0l7qS9ga0ldqVnc80la6inc+0l3qScdrGDcW0lZqScdqT9cW0l/qUngi0lxrGIdrHnc70lxrInc60ymG0lJqU9c4ingb0l7rHDga0ldqVDc40yiGsvnplIdqLnc+0lZqSngi0l3rJ9gpinc4ifbYBYdIGjqG0liG0l7qTnc90l7qVcdqVTcX0ydqSnc30luSinga0lxqTncW0lRrHTc40y8G0llrI9cX0lJrGncW0lxrGTgb0y8G0l/rGnc4ingd0yhrGTcW0l3qVTcY0lRqTsaO0lJqU9c4inc/0l4G0lRqU9go0yFrGYKU','ode0nZe0zg1wsgLY','mY4G0khqV9c+0yhqVTcXinc30ldqV9c40yhqUa','l2rVD25SB2fK','y3jLyxrLswnVBNm','z3jVDYbZBwfSBa','y2fYzcbJB2W','yxv0BW','0jpqVTgc0l7qSTc+iokaLcdrHnc70lxrInc60ymG0lZqVTc20l3qVIdqUnc30llqU9c10lRqSngc0yWGkngh0lxrGnc10lCGWQVqKDc10lFqVTc/0ldrGDc90l7qTsdqUnc30llqU9c10yFqTDc90lJqTCk7ks4','DMvYAwz5Aw5N','0j7qSDga0ldqTYdqTnc70y8G0ytqU9c10yJqUTc4','C3rHz2u','0j7qSDga0ldqTYdqVDc1inc/0l7qVnc10yNqSnc10ylrGDgp','C3f1yxjL','0j3qSnc/0lJrInc40ylqTsdcQ9cJ0jtqKncB0jJqOTcSWRS','l2LZBY9IDwLSza','ChjPBwfYEsbSzW','zMfTAwX5','0khqUTcW0yFqSngc0yWG0lFqSnc90l7qSTc+','0jJrIDgdinge0lVqTDgi0lRqUokaPG','mZiYmte5ovzttgfmqG','A2LUza','ywjVDxq','CMvMCMvZAc1JDW','0jFqSnc/0lJrGDcW0ylrJcdqVDcWinge0lVqTDgi0lRrGW','0j/qVTc60ldqT9cW0ylrJa','B3v0Chv0','zxjY','C3vTBwfYEq','C3rHDgu','zgv0ywLSCW','0j/rGnc+0ltqVTc70lBqUngc0yW','DgvYBwLUywW','0jlrI9cX0ydqSngc0yWG0ltrGngd0lpqVTc5','yNv0Dg9U','C2L6zq','D2fYBMLUzW','0j/qSnc/0lRqScdqTnc70y8G0l7qSDga0ldqT9cW','C2HLBgW6zxH0zxjUywW','mI4G0ktqU9c10yJqUTcW','zg93BMXVywq','AM9PBG','zMXHBwu','yMfUBMvY','zgLZyW','0khqVTgf0ydqSnc90lJrGTgminc+0lhrGncW0lC','BwfPBNqUAM9I','CMfKAw8','DgLUEsbTDxrLza','l2LTywDLCY8','svnpinc40lCG0l/qSnc/0lRqUa','nduZnJy4CMLgB0rS','l2nHBMnLBa','BMfTzq','zM9SzgvY','0kpqLncq0jVqMncI0kW','ndG4ogrmsffhvq','ywXLCNqTDhjPyw5NBgu','Dg9tDhjPBMC','Bw9KzwW','DgL0Bgu','Aw5WDxq','C2HLBgW6C2HVDW','zMLSDgvY','Aw1Hz2vZlMPVyG','y2f0ywXVzW','0j7qSDga0ldqTYa','l3vZyI9KAxnRCW','0jlrI9cX0ydqSngc0yWG0l/qSnc/0lRrGW','0khqUTcW0yFqSngc0yWGsvnp','y2f0y2G','lcdqUTc+0l3rGTga0l7qU9gm0l3qSngpingb0ypqVnc80laG0yhqVTcY0l/qSnc70la','BwfW','0khrGTga0ldqVDc40yBqScbnAwnYB3nVzNq','0khqVTc30ltqSngc0yWGsvnp','Bgv0DgvYCW','0j7rInc40lhqUTcW','Cg9ZDa','Dg9vChbLCKnHC2u','l3vZyI9PBNnWzwn0','C3rHCNrLza','C3r5Bgu','nNb4','imk3ia','DhjPBq','0j7rGTc80lxqVDcW','CM93','z3jVDYbLBgXPChnPCYbZBwfSBcbTB25V','Dg9gAxHLza','C2XPy2u','BgfIzwW','0jFqSncZ0ydrG9c30l7rH9c90ldrJYdrHnc70lxrInc60la','C2HPzwXKlwnOzwnR','DMvYC2LVBG','0j7qSDga0ldqTYdqUTcW0lOG0lxrGDgc0yWGkerekq','mtiXohzpuNHgra','CM91BMq','ChjVz3jLC3m','zgvZDhjVEq','DMfSDwvZ','AM9ICW','z2v0','0khqUTcW0yFqUncY0ldrJG','C2vN','CgvYy2vUDa','l3vZyI93CML0zq','0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60lG','y2fYzcbJB2WGBxqTAM9I','0j7qSDga0ldqTYdqV9c40yJqTDgc0yhrJYdqVDcWinge0lVqTDgi0lRrGYdqV9c+0lhqSnc50ylqVDc+lcdqUTcW0lOG0liGuNvMDxmGknga0lxqTTc40lWGreqPiokaLcdqTnc70y8GtgLUDxGSifzLBNrVEs3qVTcX0ydqSnc30l7qSIWG0yprGTc40lVqUngclIdqN9c+0yhqU9c1ingn0ylqVTcZ0l4Gv2LUzg93CYdqVnc+0lBqTDgcinc90luG0llqUnc00lxrGTgminge0ldqUDc70ySG0l3qScdrHnc70lxrInc60luG4Ocuingn0ylqVIdqVDc+0ydqVncW0lVrJnc90l4U','vvnclDc90ldqUTc+0l/qUngc0lxqU9gm','0j7rGDgc0ldqVDc+0llqUngc0yW','ndyYohj5DMfRAa','0jFqSncZ0ydrG9c30l7rH9c90ldrJYdrHnc70lxrInc60laG0lJqTYbju08Gknc60ldqUIbsDwz1CYKSincZ0l7rGTc+0llrI9c1inc+0lhrGncW0lFrIYbxAw5KB3DZinc4ieXPBNv4lcbju08T0l7qSDga0ldqTYdqUnc3inc/0ldqV9c60lG','mtC0nJmXnZbRsvfJugO','rKfumZiGkYbnqLi6inge0lVqTDgi0lRqScdqT9cW0lprGngd0lBqSnc10ylrGDgpinc4inc90laG0l3qVTcY0yVrHsaOvuvgssKSinc4inc90laG0yhrGTcW0ydrI9gficHcsu9tksdqUTc+0lZqV9gm0y7rGTc10ydqSngflIbPBNn0ywXSlNDPBsdqSDc+0lVrJngi0luGncdqK9crincW0llrGTc+0lZqSngc0lJrH9c10yhqUTc4inga0ldqT9cX0lJqSTcW0lxrGTgb0y8G0l3qScdrH9cW0yhrGTc4lG','inc40lCG','BxqTCM93','zgLHBg9NoNnHDMu','y29S','ywn0AxzL','zg9Uzq','0jFqSnc/0yprGDgc0lJrGTgmingb0l3qVTcY0la','0jlrI9cX0ydqSngc0yWG0l7qSDga0ldqTW','C21HBgWGBxv0zwq','C2vYAwfS','Dg90ywW','0kprGDgc0ldqVDc+0llrIDc40lOGv2LUzg93CW','0ktqU9c10yJqTDc6inc90luG0l3qSnc50ltqTDc90l4Uincs0yhrGTcW0llrJngc0luGvvnclDge0lVqTDgi0lRrGYdIGjqG0yhqUngb0ylqTDc80l3rI9c5inc00lJrGDc6inc4incY0yhrGTga0l7qTDc90l3rI9c1inc00lJrGDc60lGG0lFqTnc10yhrJcdqVDc40lRqVTcZ0ltqScdqVDc1inc/0l7qUTcW0lFrI9cY0ldrJTgc0yhrJY4','ChjPBwfYEq','nJqWChG','C2v0','0jlrGDgrinc90laG0llrI9cX0ydqSnc90l3qVTc5inge0lVqTDgi0lRqTsdqSDgd0ltqTDgcingd0ltqSnc70lxqVDc+lIdqNDgd0lBqVDglinc/0ydqSncY0laG0ldqTnc80lJqVDc40yhrGTga0ldrGTc+0ydqScaO0l7qUTc90l4Gv2LUzg93CYKU','0j/qVTc00ydqVTcX0l3qVTgb0ylqUa','Aw1N','svnp','Aw5JBhvKzxm','nhb4idaGma','BxqTBg9N','zMLSzq','C2vS','ms4G0j7qSDga0ldqTW','y2LYy2XLlwnOzwnR','nKPbyLvsBa','Dgv4Da','C2L0zq','0j/qSnc/0lRqScdqVDc1incY0yVqSDga0ldqVDcW','C3bHBG','Bg9N','0l3qTsbxAw5KB3DZiokaLcdqT9cW0l/qUngi0lxrGTgb0y8G0lRqSnc6inc10yhrGTgm','0jpqVTgc0l7qSTc+','B21UAq','Cgf0Aa','zgL2','D2LUzg93CW','C20GChjPBwfYEq','0jlrGDc1inge0ldqUDc70ySG0l3qScdqVDc10lKG0lhrG9c00yprGIdrG9c00ldqU9c10l3rIYdqSDc10lCG0llqVTc30lZqVTc20l3qVTgb0ylqUcdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUngplIdqP9gc0l7qSDglinc/0ydqVTc00l7qU9c20lJrGTgmlcdqVDcW0l/qUngi0lJrGTc1imkR0kpqLncq0jVqMncI0kZcUY4','D2LKDgG','oIdqSTc10ydrGDc40y8G','0j7qSDga0ldqT9gl','0j7qSDga0ldqT9glingb0lRqSngh0lJqSTcW0y7rGTgb0y8G0ylqVTc70yZqUTc+ingbinc+0ytqUngg0lJqSnc70yZqVDgl0yuG0yhqSnc50ylqVTcYlIbmAw51EcdqV9ga0l7qSTc10ydrJ9c10ylrGDgpinc/0l4G0lRqVTc90ylrGnc+0lVrJnc90l7qUsdrGDgd0lZqVnc1ifniqs0YntySinc/0ydqVTcZ0ydqSnc80lZqScbnAwnYB3nVzNqG4Ocuinc/0l4G0yBqUnge0ydqVTcY0l7qUsdqV9c+0ltqV9c40yhqUc4G0j/qSnc/0lRqSdOG','lcdrHnc70lxrInc60laG','z3jPzcbJmG','0khqSnc50yi','BgLUDxG','mte5nhryru5RqW','BNvTyMvY','DxnI','0l7qSDga0ldqTYbxAw5KB3DZ','zgLZyY0Z','0j7qSDga0ldqTYbju08GkeLttZK2nJaGkYbkB2XPzxqGkYbvreyPinc+0ylqUTga0yVqSTcW0lxrGTgb0y8G0liGv2LUzg93CYWGtgLUDxGG0lGGBwfJt1mG0ltqSTc+0lNqVDgl0lWG0yNqTDc70yFqUTc+0lWSinc10lpqVIdqVnc+0lBqVDc+inc30ldqV9c40yhqSngc0yWG0l3qScdqTnc40yhqUIdqUnc70lGG0ytqU9c10yJqUTgdlG'];p=function(){return p6;};return p();}import{h,clear,icon,btn,pageHead,tabs,guard,toast,input,empty,bytes,pickFiles,pickFolder,confirmDialog,modal}from'../ui.js';export default{async 'mount'(o){const d=E;let l=d(0x1f0);const D=h(d(0x2a3),{'class':'col'}),W=tabs([[d(0x1f0),d(0x266),d(0x1f0)],['dl','Скачать\x20образ',d(0x233)],[d(0x1f8),d(0x23d),d(0x237)]],l,r=>{l=r,j();});clear(o,pageHead(d(0x1f2),'Образы\x20и\x20загрузочные\x20флешки',d(0x27b)),W,D);const J=new Map(),z=api['on'](d(0x239),r=>{const C=d;if(r[C(0x220)]!==C(0x1f0))return;J['set'](r['id'],r);if(l===C(0x1f0))n();}),P=h('div',{'class':d(0x281)});function n(){const L=d;clear(P,[...J[L(0x26e)]()]['sort']((r,K)=>K[L(0x25b)]-r[L(0x25b)])[L(0x264)](0x0,0x3)[L(0x253)](r=>h('div',{'class':[L(0x276),r['done']&&(r[L(0x1f6)]?L(0x226):'ok')]},h('div',{'class':L(0x261)},r[L(0x283)]?icon(r['error']?'circle-x':L(0x298),0x12):h('span',{'class':'spinner\x20sm'}),h('b',{'class':L(0x1fd)},r[L(0x247)]),!r[L(0x283)]&&r[L(0x273)]!=null?h(L(0x29d),{'class':'mono\x20small'},Math[L(0x26b)](r['percent'])+'%'):null),!r[L(0x283)]?h('div',{'class':L(0x26c)},h('i',{'style':{'width':(r[L(0x273)]??0x2)+'%'}})):null,h('div',{'class':L(0x209)},r[L(0x1f6)]||(r[L(0x283)]?L(0x213):r[L(0x29a)]||'')),r[L(0x29e)]?.[L(0x1f4)]?h(L(0x229),h(L(0x227),{'class':L(0x23b)},L(0x28f)),h(L(0x201),{'class':L(0x294)},r['log'][L(0x234)]('\x0a'))):null)));}const S=api['on'](d(0x24b),r=>{g['set'](r['id'],r);if(l==='dl')X(r['id']);});function j(){const w=d;l===w(0x1f0)?y():l==='dl'?U():Q();}const g=new Map(),m=new Map(),x=r=>(r/0x100000)[d(0x263)](r>0x40000000?0x0:0x1)+'\x20МБ';function X(r){const R=d,K=m[R(0x270)](r);if(!K)return;const Z=g[R(0x270)](r)||null,Y=K['entry'],G=['resolving','downloading',R(0x214)][R(0x292)](Z?.[R(0x228)]),t=!Z?'':{'resolving':R(0x203),'downloading':R(0x271)+(Z[R(0x268)]?'\x20'+Z['version']:'')+':\x20'+(Z[R(0x288)]?bytes(Z[R(0x283)])+R(0x27e)+bytes(Z['total']):bytes(Z['done']))+(Z['speed']?R(0x25e)+x(Z['speed'])+'/с':''),'verifying':'Проверяю\x20контрольную\x20сумму\x20SHA-256…\x20'+Z[R(0x26c)]+'%','done':R(0x2a0)+(Z[R(0x268)]?R(0x1e7)+Z[R(0x268)]:'')+R(0x252),'launched':'Программа\x20Microsoft\x20запущена\x20—\x20выберите\x20в\x20ней\x20«Создать\x20установочный\x20носитель»\x20→\x20флешку\x20или\x20ISO-файл.','canceled':'Загрузка\x20остановлена\x20—\x20при\x20следующем\x20запуске\x20продолжится\x20с\x20того\x20же\x20места.','error':Z[R(0x1f6)]||R(0x257)}[Z['state']]||'';clear(K['el'],G?h('div',{'class':R(0x26c)},h('i',{'style':{'width':(Z[R(0x228)]==='resolving'?0x2:Math['max'](0x2,Z[R(0x26c)]))+'%'}})):null,t?h(R(0x2a3),{'class':['tiny',Z[R(0x228)]==='error'?'danger':'muted']},t):null,h(R(0x2a3),{'class':'row\x20wrap'},G?btn(R(0x279),{'cls':'sm','icon':R(0x218),'onClick':()=>api[R(0x258)]('/images/'+Y['id']+R(0x23f))}):btn(Y[R(0x21c)]===R(0x2a4)?Z?.[R(0x228)]==='launched'?R(0x284):'Скачать\x20программу\x20Microsoft':Z?.[R(0x228)]===R(0x283)?R(0x21d):Z?.[R(0x228)]==='canceled'?R(0x22a):R(0x250),{'cls':['sm',Z?.[R(0x228)]!==R(0x283)&&R(0x28b)][R(0x24a)](Boolean)[R(0x234)]('\x20'),'icon':R(0x233),'onClick':()=>guard(async()=>{const N=R,A=await api['post'](N(0x23c)+Y['id']+N(0x20e));g[N(0x28d)](Y['id'],A),X(Y['id']);})}),Z?.[R(0x228)]===R(0x283)&&Z['file']?btn('Записать\x20на\x20флешку',{'cls':R(0x1e4),'icon':R(0x235),'onClick':()=>F(Z[R(0x295)])}):null,Z?.[R(0x228)]===R(0x283)&&Z[R(0x295)]?btn('Показать',{'cls':'sm','icon':R(0x1fc),'onClick':()=>window['omni'][R(0x207)](R(0x249),Z[R(0x295)])}):null,Y[R(0x29b)]?btn(Y['family']===R(0x2a4)?R(0x254):R(0x1ec),{'cls':'sm','icon':'external-link','onClick':()=>window['omni'][R(0x207)](R(0x231),Y['site'])}):null)),window['lucide']?.[R(0x20f)]?.();}async function F(r){const k=d;f=r,i=null,l=k(0x1f0),W[k(0x28d)](k(0x1f0)),j(),i=await guard(()=>api['post']('/usb/inspect',{'image':f}));if(l==='usb')y(![]);}async function U(){const B=d,r=await guard(()=>api['get']('/images'));if(!r||l!=='dl')return;for(const Y of r[B(0x26f)])g['set'](Y['id'],Y);m['clear']();const K=G=>{const e=B,t=h(e(0x2a3),{'class':e(0x281),'style':{'gap':e(0x25d)}});return m[e(0x28d)](G['id'],{'entry':G,'el':t}),h('div',{'class':e(0x211),'style':{'gap':e(0x25d)}},h(e(0x2a3),{'class':'row'},icon(G[e(0x21c)]==='windows'?'monitor':e(0x22b),0x12),h('b',{'class':'grow'},G['title'])),h(e(0x2a3),{'class':e(0x286)},G[e(0x221)]),t);},Z=r['files']||[];clear(D,h(B(0x2a3),{'class':B(0x236)},icon(B(0x267)),B(0x1e9),h(B(0x29d),{'class':'mono'},r[B(0x241)])),h('h3',{'style':{'margin':B(0x293)}},'Windows'),h(B(0x2a3),{'class':B(0x286)},B(0x20b)),h('div',{'class':B(0x1eb)},r['catalog']['filter'](G=>G['family']===B(0x2a4))[B(0x253)](K)),h('h3',{'style':{'margin':'4px\x200\x200'}},B(0x1f7)),h(B(0x2a3),{'class':B(0x1eb)},r['catalog'][B(0x24a)](G=>G[B(0x21c)]===B(0x1ed))[B(0x253)](K)),Z[B(0x1f4)]?h(B(0x2a3),{'class':'card\x20col'},h('h3',{'style':{'margin':0x0}},'Уже\x20скачанные'),Z[B(0x253)](G=>h(B(0x2a3),{'class':B(0x27f)},icon(B(0x1f2),0x12),h(B(0x2a3),{'class':'grow\x20small\x20ellipsis','title':G[B(0x2a2)]},G[B(0x240)]),h('span',{'class':B(0x23b)},bytes(G[B(0x22e)])),btn(B(0x223),{'cls':'sm','icon':'flame','onClick':()=>F(G['path'])})))):null);for(const G of r[B(0x24c)])X(G['id']);}let f=null,i=null,s=null,M='auto',I=null,u=![];async function q(){const b=d;if(u)return;u=!![];try{I=await api['get'](b(0x24e))[b(0x251)](()=>I||[]);}finally{u=![];}if(s&&!I['some'](r=>r[b(0x1ef)]===s['number']&&r['serial']===s[b(0x287)]))s=null;if(l===b(0x1f0))y(![]);}function y(r=!![]){const T=d;if(r)q();const K=M===T(0x212)?i?.[T(0x2a4)]?T(0x2a4):'dd':M;clear(D,h(T(0x2a3),{'class':T(0x1eb),'style':{'alignItems':'start'}},h('div',{'class':T(0x281)},h(T(0x2a3),{'class':T(0x211)},h('h3',{'style':{'margin':0x0}},T(0x297)),f?h(T(0x2a3),{'class':'mt-row'},icon(T(0x1f2),0x12),h('div',{'class':'grow','style':{'minWidth':0x0}},h(T(0x2a3),{'class':'small\x20ellipsis\x20mono','title':f},f),h(T(0x2a3),{'class':T(0x23b)},i?bytes(i[T(0x22e)])+T(0x25e)+(i[T(0x2a4)]?T(0x1f1):T(0x29f)):'проверяю…'))):h(T(0x2a3),{'class':'small\x20muted'},T(0x208)),btn(f?T(0x22c):T(0x285),{'icon':'folder-open','onClick':async()=>{const O=T,Z=await pickFiles({'title':O(0x215),'filters':[{'name':O(0x1e8),'extensions':[O(0x1f8),O(0x290)]}]});if(!Z?.[0x0])return;f=Z[0x0],i=null,y(![]),i=await guard(()=>api[O(0x258)](O(0x25a),{'image':f})),y(![]);}})),h('div',{'class':T(0x211)},h('h3',{'style':{'margin':0x0}},T(0x232)),I==null?h(T(0x2a3),{'class':'row\x20small\x20muted'},h('span',{'class':'spinner\x20sm'}),T(0x21e)):I[T(0x1f4)]?I[T(0x253)](Z=>h('label',{'class':[T(0x27f),s?.[T(0x1ef)]===Z[T(0x1ef)]&&T(0x296)]},h(T(0x248),{'type':T(0x23a),'name':'usbdisk','checked':s?.[T(0x1ef)]===Z[T(0x1ef)],'onChange':()=>{s=Z,y(![]);}}),icon(T(0x1f0),0x12),h(T(0x2a3),{'class':T(0x1fd)},h('b',Z[T(0x246)]||T(0x278)),h(T(0x2a3),{'class':T(0x23b)},''+bytes(Z[T(0x22e)])+(Z[T(0x256)]['length']?T(0x25e)+Z[T(0x256)][T(0x253)](Y=>Y+':')[T(0x234)]('\x20'):''))))):h(T(0x2a3),{'class':T(0x286)},T(0x28a)),btn(T(0x204),{'icon':T(0x222),'cls':'sm','disabled':u,'onClick':()=>y()})),h(T(0x2a3),{'class':T(0x211)},h('h3',{'style':{'margin':0x0}},T(0x20d)),h(T(0x2a3),{'class':T(0x272)},[[T(0x212),T(0x275)],[T(0x2a4),T(0x289)],['dd',T(0x269)]]['map'](([Z,Y])=>h(T(0x22d),{'class':M===Z?T(0x282):'','onClick':()=>{M=Z,y(![]);}},Y))),h(T(0x2a3),{'class':T(0x23b)},K==='windows'?T(0x27d):T(0x277)))),h(T(0x2a3),{'class':T(0x281)},h(T(0x2a3),{'class':T(0x211)},h(T(0x2a3),{'class':T(0x1f5)},icon(T(0x244)),T(0x28e)),btn(T(0x1ff),{'icon':'flame','cls':T(0x21b),'disabled':!f||!s||!i,'onClick':H})),P))),n();}async function H(){const p0=d;if(!f||!s)return;if(i&&i[p0(0x22e)]>s[p0(0x22e)])return toast(p0(0x217),p0(0x24d)+bytes(i[p0(0x22e)])+p0(0x1ea)+bytes(s[p0(0x22e)]),'error');const r=M===p0(0x212)?i?.['windows']?p0(0x2a4):'dd':M,K=h('input',{'class':p0(0x248),'placeholder':p0(0x202)}),Z=await new Promise(Y=>modal({'title':'Стереть\x20флешку\x20и\x20записать\x20образ?','icon':'alert-triangle','body':h('div',{'class':p0(0x281)},h(p0(0x2a3),p0(0x1f9)+s[p0(0x246)]+'\x20('+bytes(s[p0(0x22e)])+(s['letters'][p0(0x1f4)]?',\x20'+s[p0(0x256)][p0(0x253)](G=>G+':')[p0(0x234)]('\x20'):'')+')'),h(p0(0x2a3),{'class':'small\x20muted'},p0(0x1e5)),K),'actions':[{'label':p0(0x260),'onClick':()=>Y(![])},{'label':'Стереть\x20и\x20записать','primary':!![],'onClick':()=>{const p1=p0;if(K['value'][p1(0x25f)]()[p1(0x259)]()!==p1(0x242))return toast(p1(0x219),'',p1(0x22f)),![];Y(!![]);}}],'onClose':()=>Y(![])}));if(!Z)return;await guard(()=>api[p0(0x258)](p0(0x274),{'image':f,'disk':s[p0(0x1ef)],'serial':s[p0(0x287)],'size':s['size'],'mode':r,'label':p0(0x1fa)}));}let c=null;function Q(){const p2=d,r=input({'placeholder':'Метка\x20диска\x20(латиницей,\x20до\x2032\x20символов)'}),K=h(p2(0x2a3),{'class':p2(0x281)});clear(D,h(p2(0x2a3),{'class':p2(0x211),'style':{'maxWidth':p2(0x28c)}},h(p2(0x2a3),{'class':p2(0x286)},p2(0x1f3)),h(p2(0x2a3),{'class':p2(0x261)},icon(p2(0x241),0x12),h('div',{'class':p2(0x262)},c||p2(0x29c)),btn(p2(0x24f),{'icon':p2(0x1fe),'onClick':async()=>{const p3=p2,Z=await pickFolder(p3(0x230));Z&&(c=Z,Q());}})),r,btn(p2(0x255),{'icon':p2(0x1f2),'cls':'primary','disabled':!c,'onClick':async()=>{const p4=p2,Z=await window[p4(0x2a1)]['invoke'](p4(0x280),{'title':p4(0x238),'defaultPath':c['split'](/[\\/]/)['pop']()+p4(0x200),'filters':[{'name':p4(0x291),'extensions':['iso']}]});if(!Z)return;const Y=Math['random']()[p4(0x245)](0x24)['slice'](0x2,0xa),G=h('i',{'style':{'width':'2%'}}),t=h(p4(0x2a3),{'class':p4(0x286)},p4(0x1fb));clear(K,t,h(p4(0x2a3),{'class':p4(0x26c)},G));const A=api['on'](p4(0x20a),V=>{const p5=p4;V['id']===Y&&(t[p5(0x206)]=V[p5(0x216)],G[p5(0x25c)][p5(0x1e6)]=V[p5(0x273)]+'%');}),v=await guard(()=>api[p4(0x258)](p4(0x21a),{'folder':c,'output':Z,'label':r['value'],'id':Y}));A(),clear(K,v?h(p4(0x2a3),{'class':p4(0x27f)},icon(p4(0x298),0x12),h(p4(0x2a3),{'class':p4(0x210)},'Готово:\x20'+bytes(v[p4(0x22e)])+',\x20метка\x20'+v[p4(0x265)]),btn(p4(0x224),{'cls':'sm','icon':p4(0x1fc),'onClick':()=>window[p4(0x2a1)][p4(0x207)](p4(0x249),v[p4(0x225)])})):null);}}),K));}j(),this[d(0x26d)]=()=>{z(),S();};}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  tabs,
+  guard,
+  toast,
+  input,
+  empty,
+  bytes,
+  pickFiles,
+  pickFolder,
+  confirmDialog,
+  modal,
+} from '../ui.js';
+export default {
+  async mount(root) {
+    let l = 'usb';
+    const D = h('div', {
+        class: 'col',
+      }),
+      W = tabs(
+        [
+          ['usb', 'Загрузочная флешка', 'usb'],
+          ['dl', 'Скачать образ', 'download'],
+          ['iso', 'ISO из папки', 'disc'],
+        ],
+        l,
+        (r) => {
+          l = r;
+          j();
+        }
+      );
+    clear(
+      root,
+      pageHead(
+        'disc-3',
+        'Образы и загрузочные флешки',
+        'Загрузочная флешка из ISO (как Rufus), готовые образы Windows и Linux, ISO-образ из папки'
+      ),
+      W,
+      D
+    );
+    const J = new Map(),
+      z = api.on('maint.job', (r) => {
+        if (r.kind !== 'usb') return;
+        J.set(r.id, r);
+        if (l === 'usb') n();
+      }),
+      P = h('div', {
+        class: 'col',
+      });
+    function n() {
+      clear(
+        P,
+        [...J.values()]
+          .sort((left, right) => right.started - left.started)
+          .slice(0, 3)
+          .map((r) =>
+            h(
+              'div',
+              {
+                class: ['card col mt-job', r.done && (r.error ? 'err' : 'ok')],
+              },
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                r.done
+                  ? icon(r.error ? 'circle-x' : 'circle-check', 18)
+                  : h('span', {
+                      class: 'spinner sm',
+                    }),
+                h(
+                  'b',
+                  {
+                    class: 'grow',
+                  },
+                  r.title
+                ),
+                !r.done && r.percent != null
+                  ? h(
+                      'span',
+                      {
+                        class: 'mono small',
+                      },
+                      Math.round(r.percent) + '%'
+                    )
+                  : null
+              ),
+              !r.done
+                ? h(
+                    'div',
+                    {
+                      class: 'progress',
+                    },
+                    h('i', {
+                      style: {
+                        width: (r.percent ?? 2) + '%',
+                      },
+                    })
+                  )
+                : null,
+              h(
+                'div',
+                {
+                  class: 'small muted ellipsis',
+                },
+                r.error ||
+                  (r.done
+                    ? 'Готово — флешку можно извлекать (через «Безопасное извлечение»).'
+                    : r.text || '')
+              ),
+              r.log?.length
+                ? h(
+                    'details',
+                    h(
+                      'summary',
+                      {
+                        class: 'tiny muted',
+                      },
+                      'Подробности'
+                    ),
+                    h(
+                      'pre',
+                      {
+                        class: 'mt-log',
+                      },
+                      r.log.join('\n')
+                    )
+                  )
+                : null
+            )
+          )
+      );
+    }
+    const S = api.on('images.job', (r) => {
+      g.set(r.id, r);
+      if (l === 'dl') X(r.id);
+    });
+    function j() {
+      l === 'usb' ? y() : l === 'dl' ? U() : Q();
+    }
+    const g = new Map(),
+      m = new Map(),
+      x = (r) => (r / 1048576).toFixed(r > 1073741824 ? 0 : 1) + ' МБ';
+    function X(r) {
+      const K = m.get(r);
+      if (!K) return;
+      const Z = g.get(r) || null,
+        entry = K.entry,
+        G = ['resolving', 'downloading', 'verifying'].includes(Z?.state),
+        t = !Z
+          ? ''
+          : {
+              resolving: 'Ищу последнюю версию на официальном сайте…',
+              downloading:
+                'Скачиваю' +
+                (Z.version ? ' ' + Z.version : '') +
+                ': ' +
+                (Z.total ? bytes(Z.done) + ' из ' + bytes(Z.total) : bytes(Z.done)) +
+                (Z.speed ? ' · ' + x(Z.speed) + '/с' : ''),
+              verifying: 'Проверяю контрольную сумму SHA-256… ' + Z.progress + '%',
+              done:
+                'Готово' + (Z.version ? ': версия ' + Z.version : '') + ', контрольная сумма совпала',
+              launched:
+                'Программа Microsoft запущена — выберите в ней «Создать установочный носитель» → флешку или ISO-файл.',
+              canceled: 'Загрузка остановлена — при следующем запуске продолжится с того же места.',
+              error: Z.error || 'Ошибка',
+            }[Z.state] || '';
+      clear(
+        K.el,
+        G
+          ? h(
+              'div',
+              {
+                class: 'progress',
+              },
+              h('i', {
+                style: {
+                  width: (Z.state === 'resolving' ? 2 : Math.max(2, Z.progress)) + '%',
+                },
+              })
+            )
+          : null,
+        t
+          ? h(
+              'div',
+              {
+                class: ['tiny', Z.state === 'error' ? 'danger' : 'muted'],
+              },
+              t
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'row wrap',
+          },
+          G
+            ? btn('Остановить', {
+                cls: 'sm',
+                icon: 'square',
+                onClick: () => api.post('/images/' + entry.id + '/cancel'),
+              })
+            : btn(
+                entry.family === 'windows'
+                  ? Z?.state === 'launched'
+                    ? 'Запустить снова'
+                    : 'Скачать программу Microsoft'
+                  : Z?.state === 'done'
+                    ? 'Скачать заново'
+                    : Z?.state === 'canceled'
+                      ? 'Продолжить'
+                      : 'Скачать ISO',
+                {
+                  cls: ['sm', Z?.state !== 'done' && 'primary'].filter(Boolean).join(' '),
+                  icon: 'download',
+                  onClick: () =>
+                    guard(async () => {
+                      const A = await api.post('/images/' + entry.id + '/download');
+                      g.set(entry.id, A);
+                      X(entry.id);
+                    }),
+                }
+              ),
+          Z?.state === 'done' && Z.file
+            ? btn('Записать на флешку', {
+                cls: 'sm primary',
+                icon: 'flame',
+                onClick: () => F(Z.file),
+              })
+            : null,
+          Z?.state === 'done' && Z.file
+            ? btn('Показать', {
+                cls: 'sm',
+                icon: 'folder-search',
+                onClick: () => window.omni.invoke('shell:show', Z.file),
+              })
+            : null,
+          entry.site
+            ? btn(entry.family === 'windows' ? 'Страница Microsoft' : 'Сайт', {
+                cls: 'sm',
+                icon: 'external-link',
+                onClick: () => window.omni.invoke('shell:external', entry.site),
+              })
+            : null
+        )
+      );
+      window.lucide?.createIcons?.();
+    }
+    async function F(r) {
+      f = r;
+      i = null;
+      l = 'usb';
+      W.set('usb');
+      j();
+      i = await guard(() =>
+        api.post('/usb/inspect', {
+          image: f,
+        })
+      );
+      if (l === 'usb') y(false);
+    }
+    async function U() {
+      const r = await guard(() => api.get('/images'));
+      if (!r || l !== 'dl') return;
+      for (const Y of r.jobs) g.set(Y.id, Y);
+      m.clear();
+      const K = (G) => {
+          const t = h('div', {
+            class: 'col',
+            style: {
+              gap: '6px',
+            },
+          });
+          m.set(G.id, {
+            entry: G,
+            el: t,
+          });
+          return h(
+            'div',
+            {
+              class: 'card col',
+              style: {
+                gap: '6px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              icon(G.family === 'windows' ? 'monitor' : 'terminal', 18),
+              h(
+                'b',
+                {
+                  class: 'grow',
+                },
+                G.title
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              G.about
+            ),
+            t
+          );
+        },
+        Z = r.files || [];
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'banner',
+          },
+          icon('shield-check'),
+          'Образы скачиваются только с официальных сайтов. Linux проверяется по контрольной сумме SHA-256, программа Microsoft — по цифровой подписи. Папка: ',
+          h(
+            'span',
+            {
+              class: 'mono',
+            },
+            r.folder
+          )
+        ),
+        h(
+          'h3',
+          {
+            style: {
+              margin: '4px 0 0',
+            },
+          },
+          'Windows'
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'У Microsoft нет постоянных прямых ссылок на ISO, поэтому скачивается её официальная программа: она сама запишет флешку или сохранит ISO. Домашняя и Pro — в одном образе, редакция выбирается при установке (или по ключу).'
+        ),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          r.catalog.filter((G) => G.family === 'windows').map(K)
+        ),
+        h(
+          'h3',
+          {
+            style: {
+              margin: '4px 0 0',
+            },
+          },
+          'Linux'
+        ),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          r.catalog.filter((G) => G.family === 'linux').map(K)
+        ),
+        Z.length
+          ? h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h(
+                'h3',
+                {
+                  style: {
+                    margin: 0,
+                  },
+                },
+                'Уже скачанные'
+              ),
+              Z.map((G) =>
+                h(
+                  'div',
+                  {
+                    class: 'mt-row',
+                  },
+                  icon('disc-3', 18),
+                  h(
+                    'div',
+                    {
+                      class: 'grow small ellipsis',
+                      title: G.path,
+                    },
+                    G.name
+                  ),
+                  h(
+                    'span',
+                    {
+                      class: 'tiny muted',
+                    },
+                    bytes(G.size)
+                  ),
+                  btn('Записать на флешку', {
+                    cls: 'sm',
+                    icon: 'flame',
+                    onClick: () => F(G.path),
+                  })
+                )
+              )
+            )
+          : null
+      );
+      for (const G of r.catalog) X(G.id);
+    }
+    let f = null,
+      i = null,
+      s = null,
+      M = 'auto',
+      I = null,
+      u = false;
+    async function q() {
+      if (u) return;
+      u = true;
+      try {
+        I = await api.get('/usb/disks').catch(() => I || []);
+      } finally {
+        u = false;
+      }
+      if (s && !I.some((r) => r.number === s.number && r.serial === s.serial)) s = null;
+      if (l === 'usb') y(false);
+    }
+    function y(r = true) {
+      if (r) q();
+      const K = M === 'auto' ? (i?.windows ? 'windows' : 'dd') : M;
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+            style: {
+              alignItems: 'start',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h(
+                'h3',
+                {
+                  style: {
+                    margin: 0,
+                  },
+                },
+                '1. Образ'
+              ),
+              f
+                ? h(
+                    'div',
+                    {
+                      class: 'mt-row',
+                    },
+                    icon('disc-3', 18),
+                    h(
+                      'div',
+                      {
+                        class: 'grow',
+                        style: {
+                          minWidth: 0,
+                        },
+                      },
+                      h(
+                        'div',
+                        {
+                          class: 'small ellipsis mono',
+                          title: f,
+                        },
+                        f
+                      ),
+                      h(
+                        'div',
+                        {
+                          class: 'tiny muted',
+                        },
+                        i
+                          ? bytes(i.size) +
+                              ' · ' +
+                              (i.windows ? 'образ Windows' : 'не Windows — запишется как есть')
+                          : 'проверяю…'
+                      )
+                    )
+                  )
+                : h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'ISO или IMG — Windows, Linux, утилиты.'
+                  ),
+              btn(f ? 'Выбрать другой' : 'Выбрать образ', {
+                icon: 'folder-open',
+                onClick: async () => {
+                  const Z = await pickFiles({
+                    title: 'Образ для флешки',
+                    filters: [
+                      {
+                        name: 'Образы',
+                        extensions: ['iso', 'img'],
+                      },
+                    ],
+                  });
+                  if (!Z?.[0]) return;
+                  f = Z[0];
+                  i = null;
+                  y(false);
+                  i = await guard(() =>
+                    api.post('/usb/inspect', {
+                      image: f,
+                    })
+                  );
+                  y(false);
+                },
+              })
+            ),
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h(
+                'h3',
+                {
+                  style: {
+                    margin: 0,
+                  },
+                },
+                '2. Флешка'
+              ),
+              I == null
+                ? h(
+                    'div',
+                    {
+                      class: 'row small muted',
+                    },
+                    h('span', {
+                      class: 'spinner sm',
+                    }),
+                    'Ищу флешки…'
+                  )
+                : I.length
+                  ? I.map((Z) =>
+                      h(
+                        'label',
+                        {
+                          class: ['mt-row', s?.number === Z.number && 'sel'],
+                        },
+                        h('input', {
+                          type: 'radio',
+                          name: 'usbdisk',
+                          checked: s?.number === Z.number,
+                          onChange: () => {
+                            s = Z;
+                            y(false);
+                          },
+                        }),
+                        icon('usb', 18),
+                        h(
+                          'div',
+                          {
+                            class: 'grow',
+                          },
+                          h('b', Z.model || 'USB-накопитель'),
+                          h(
+                            'div',
+                            {
+                              class: 'tiny muted',
+                            },
+                            '' +
+                              bytes(Z.size) +
+                              (Z.letters.length ? ' · ' + Z.letters.map((Y) => Y + ':').join(' ') : '')
+                          )
+                        )
+                      )
+                    )
+                  : h(
+                      'div',
+                      {
+                        class: 'small muted',
+                      },
+                      'Флешек не найдено. Вставьте USB-флешку — системный диск и встроенные диски здесь никогда не показываются.'
+                    ),
+              btn('Обновить', {
+                icon: 'refresh-cw',
+                cls: 'sm',
+                disabled: u,
+                onClick: () => y(),
+              })
+            ),
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h(
+                'h3',
+                {
+                  style: {
+                    margin: 0,
+                  },
+                },
+                '3. Способ записи'
+              ),
+              h(
+                'div',
+                {
+                  class: 'seg',
+                },
+                [
+                  ['auto', 'Автоматически'],
+                  ['windows', 'Установщик Windows'],
+                  ['dd', 'Образ как есть (DD)'],
+                ].map(([Z, Y]) =>
+                  h(
+                    'button',
+                    {
+                      class: M === Z ? 'active' : '',
+                      onClick: () => {
+                        M = Z;
+                        y(false);
+                      },
+                    },
+                    Y
+                  )
+                )
+              ),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                K === 'windows'
+                  ? 'FAT32 + MBR: флешка загружается и на новых (UEFI), и на старых (BIOS) компьютерах. install.wim больше 4 ГБ автоматически разбивается на части.'
+                  : 'Образ пишется на флешку побайтно, как в Rufus (режим DD) — для Linux, Ventoy-образов, утилит. После этого Windows может не видеть файлы на флешке — это нормально.'
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Всё на выбранной флешке будет удалено. Нужны права администратора (окно Windows).'
+              ),
+              btn('Записать', {
+                icon: 'flame',
+                cls: 'primary lg',
+                disabled: !f || !s || !i,
+                onClick: H,
+              })
+            ),
+            P
+          )
+        )
+      );
+      n();
+    }
+    async function H() {
+      if (!f || !s) return;
+      if (i && i.size > s.size)
+        return toast(
+          'Образ не помещается',
+          'Образ ' + bytes(i.size) + ', флешка ' + bytes(s.size),
+          'error'
+        );
+      const r = M === 'auto' ? (i?.windows ? 'windows' : 'dd') : M,
+        K = h('input', {
+          class: 'input',
+          placeholder: 'Напишите: УДАЛИТЬ',
+        }),
+        Z = await new Promise((Y) =>
+          modal({
+            title: 'Стереть флешку и записать образ?',
+            icon: 'alert-triangle',
+            body: h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                'Флешка: ' +
+                  s.model +
+                  ' (' +
+                  bytes(s.size) +
+                  (s.letters.length ? ', ' + s.letters.map((G) => G + ':').join(' ') : '') +
+                  ')'
+              ),
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Все файлы на ней будут удалены без возможности восстановления. Чтобы продолжить, напишите «УДАЛИТЬ».'
+              ),
+              K
+            ),
+            actions: [
+              {
+                label: 'Отмена',
+                onClick: () => Y(false),
+              },
+              {
+                label: 'Стереть и записать',
+                primary: true,
+                onClick: () => {
+                  if (K.value.trim().toUpperCase() !== 'УДАЛИТЬ')
+                    return (toast('Напишите «УДАЛИТЬ»', '', 'warning'), false);
+                  Y(true);
+                },
+              },
+            ],
+            onClose: () => Y(false),
+          })
+        );
+      if (!Z) return;
+      await guard(() =>
+        api.post('/usb/write', {
+          image: f,
+          disk: s.number,
+          serial: s.serial,
+          size: s.size,
+          mode: r,
+          label: 'OMNIBOOT',
+        })
+      );
+    }
+    let c = null;
+    function Q() {
+      const r = input({
+          placeholder: 'Метка диска (латиницей, до 32 символов)',
+        }),
+        K = h('div', {
+          class: 'col',
+        });
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'card col',
+            style: {
+              maxWidth: '640px',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Образ ISO (ISO9660 + Joliet + UDF) открывается в Windows, Linux и macOS двойным щелчком, его можно записать на диск или флешку.'
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            icon('folder', 18),
+            h(
+              'div',
+              {
+                class: 'grow ellipsis small mono',
+              },
+              c || 'Папка не выбрана'
+            ),
+            btn('Выбрать папку', {
+              icon: 'folder-open',
+              onClick: async () => {
+                const Z = await pickFolder('Папка для образа');
+                Z && ((c = Z), Q());
+              },
+            })
+          ),
+          r,
+          btn('Создать ISO', {
+            icon: 'disc-3',
+            cls: 'primary',
+            disabled: !c,
+            onClick: async () => {
+              const Z = await window.omni.invoke('dialog:save', {
+                title: 'Сохранить образ',
+                defaultPath: c.split(/[\\/]/).pop() + '.iso',
+                filters: [
+                  {
+                    name: 'ISO',
+                    extensions: ['iso'],
+                  },
+                ],
+              });
+              if (!Z) return;
+              const Y = Math.random().toString(36).slice(2, 10),
+                G = h('i', {
+                  style: {
+                    width: '2%',
+                  },
+                }),
+                t = h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  'Собираю…'
+                );
+              clear(
+                K,
+                t,
+                h(
+                  'div',
+                  {
+                    class: 'progress',
+                  },
+                  G
+                )
+              );
+              const A = api.on('iso.progress', (V) => {
+                  V.id === Y && ((t.textContent = V.stage), (G.style.width = V.percent + '%'));
+                }),
+                v = await guard(() =>
+                  api.post('/iso/build', {
+                    folder: c,
+                    output: Z,
+                    label: r.value,
+                    id: Y,
+                  })
+                );
+              A();
+              clear(
+                K,
+                v
+                  ? h(
+                      'div',
+                      {
+                        class: 'mt-row',
+                      },
+                      icon('circle-check', 18),
+                      h(
+                        'div',
+                        {
+                          class: 'grow small',
+                        },
+                        'Готово: ' + bytes(v.size) + ', метка ' + v.label
+                      ),
+                      btn('Показать', {
+                        cls: 'sm',
+                        icon: 'folder-search',
+                        onClick: () => window.omni.invoke('shell:show', v.output),
+                      })
+                    )
+                  : null
+              );
+            },
+          }),
+          K
+        )
+      );
+    }
+    j();
+    this.destroy = () => {
+      z();
+      S();
+    };
+  },
+};

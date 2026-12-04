@@ -1,1 +1,1902 @@
-const S=E;(function(o,l){const P=E,D=o();while(!![]){try{const W=-parseInt(P(0x23c))/0x1+parseInt(P(0x216))/0x2+parseInt(P(0x39c))/0x3*(parseInt(P(0x1d2))/0x4)+parseInt(P(0x1f2))/0x5*(parseInt(P(0x338))/0x6)+-parseInt(P(0x2f1))/0x7*(parseInt(P(0x24b))/0x8)+-parseInt(P(0x1c1))/0x9+parseInt(P(0x1f1))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x2c285));function p(){const m=['0l7qSDgj0lxqTsaOC3rVCMuP','C3rVCMu','mdK6mda','BM90rM91BMq','ChjVy2vZCW','tIdrGncW0lC','0jtqShX5zxmGoYdqNDc10yj8BM8k0khqSnc50yj8Ahr0Chm6lY9LEgfTCgXLlMnVBq','BMfTzq','0j7qSDgk0lxqUTgcoIaUAhDUzcWGlNrPDgXLlcaUChjVy2vZCYWGlNbPza','D2vIAg9VAW','CMvWBgfJzq','zNvUy3rPB24','0jxrGDc70lGG0liG0llqTDgc0lRqTsdcQ9c/0l7qV9ga0l7qSDc+0llqSngc0yZcUYdqVTgi0lJqSDc60laG4OcuincY0yVqV9c+0lVqVDc40ylrGDgpimkR0lxrGDc70lGG0l7rInc40lhqUTcWWRSSingc0lxqUTgb0yiG0l7rInc40lhqUTc4incYinc/0lxrGnc10lZqTDc90l3qVTc5igvYCM9YlG','Bwf0y2G','ue9tva','rgLZy29Yza','0j3qTsdqVDcW0yFqUnc90ldrGTgmlcdqV9c+0lRqScdqUnc00zhrGIdqV9ga0l7rInc70yVqUsdqT9cW0l/rG9gb0lO','0ktqSnc50lSSingb0yhrI9c70lRqScdqUnc70lGGzMLSzv9Pza','0j/qVIdqVTc00l3qVTc80ymG0liG0yhrGTga0l7qUTc1imkR0lJqVngpoTc+0l/qUngb0ldqVDc40lxcUYWGWQSHWRSG0l/qVTgb0lVqTsdqUnc80lxqVDc4iokaLcdqVTcX0y/qT9cW0ylqTDc70yZqVDgl0lKUincx0l3qSngh0lxqVDc40y8G4Ocuigv2zw50lM9WDgLVBNmU0lJqVngp','8j+rJsdIGjqG0l/rG9gb0ylqVJOG0lVrJTcX0ldrJW','A2LUzhm','y2XPy2S','y2XPCa','0j/rGnc+0llqSnc50ltqTDgalcdqVnc+0ltqTDc70yWG0lGG0lRqU9go0yFqUcdIGjqG0lJqTYdqVnc+0ltrG9c70y8GWQVqMncyincW0yhrGDc40yhrGTc10l3rGSk7lG','zxzLBNqUzgLY','CMvTB3zLs2v5yM9HCMq','D2fPDa','vgvSzwDYyw06inc/0ydqUngb0lVqSnc70lGG0ytqSnc50lS','CgLJAW','0jRqSnc20ltrI9c1idq1inc80lJqVDgd0yiG4OcuimkR0llrGDgc0ldqVDgminc4inga0ldqT9c+0lZqVDc40yhrJmk7','0j/qVTc80l3qUngc0yWG0l/qVTgb0lVqTDc00l3qUngfingb0l7qVTcX0yNqTDc90lJqUsaOmcdIGjqG0lhqTDc3inc/0ldqVngp0ylqUcK','zxHWCG','zM9SzgvYlwLUChv0','E3TLDMvUDc5WyxrOFx0','0l3qTsdqT9cW0ltqSnc90l4','ywXLCNq','0j/rGnc+0lRrGngd0ylqUngc0yWG0lRqVTc70lxrGDc+','0jlqUnc00lJrGIdrGTc+0lVrJnc60l4G0ldqSTgc0l7rGcaO0ltqU9gpinc60l7qVncW0l3qTcK','0j3qSnc/0lxrH9cW0ylqSngc0yWG0ylqTDc60yhrGG','0jlqTDcX0yxrG9c6icHivfrqlDc30ldqV9ga0l7rGsK','C3LZDgvT','Bgv2zwW','vgvSzwDYyw06inc/0ydqUncY0lxrGTgb0ylqSTc40luG0lGG0y3rHDc+','ywrK','0klqUnc/','zxzLBNqUBgfIzwW','zxzLBNqUzhjPDMu','0l/rG9gb0ylqVIdIGjqGAwqG0ypqT9c70la','0kdqSnc30lZqTDgc0lRqSa','DgvSzwDYyw0UCgHVDg8','vgvSzwDYyw06inc/0ypqU9gm0yiG0j/qMG','zxzLBNqUzMLSzu5HBwu','zxzLBNqUz3vPBgrjza','CgmUAg90A2v5','0jRqVTc80ldqVDc00la','0j/qVTc00l/qUngb0yW','BwvZC2fNzs1JAxjJBgu','zMfPBa','0ktqSnc50lS','zxzLBNqUChjVy2vZCW','zxzLBNqUB3b0Aw9UCW','0jlrGDc1inc80l7qVDc40ylqVTga0yS','0j7rGTcY0lxrGTc+0lWG0l3qScdrGDc+0l7qSDgj0lxqVDc40lu','0jFqSnc/0yprGDgc0lJrGTgmincX0l7rGTcW','0yprGDc70l7qSTc40luG0l3qTsdqT9cW0ltqSnc90l4','B2n0ywDVBG','0lRqSnc20ltrI9c1ia','zxzLBNqUANnVBG','Bw92zq','0l/rG9gb0ylqVIdIGjqG0lVrJTcX0ldrJYdqUTc90l7qV9c60la','zxzLBNqUyxjNCW','0j/rGnc+0yFqUngc0ldrGTgminge0ldqUDc7','0j/qVIdrGncW0yhqV9c40yhqSnc90lJrJG','yM9KEq','0jRqU9c40lRqVTcYinc/0l7qTnga0y/qTa','0jJqMcdqUcdqTncW0l3qVDgl0lu','zxzLBNqUA2LUza','0khqUTc+0lVrJnc60l4','0jRqSnga0ylqVTgh0lRqSdOG0yBqSTc10yi','DgvSzwDYyw0UDgv4Da','0khqVTgf0ydqSnc90lJrGTgmincYinge0ldqUDc7','CgmUzMLSzs5VCa','0kpqSTc10ltqVTc80lVqTDc90lJqTq','r0vu','mZG3nty0zKjjr0vv','BgfU','0j/qVTc70yZqT9c+0llqSngc0lxqU9gmicHjrcK','iDc/0ydqUncY0lxrGIdIGjqG0l/rG9gb0ylqVJOG0lVrJTcX0l7qTq','0jFqSncZ0l7qU9c+0llqVTc6','0lZqUnc9','CgmUDhLWzq','D2LUlMH3BMq','0j7rGTcY0lxrGIdqSTc10lhrHDgd0lRrGYaVincX0l7rGTgd','y29Yzs5Tyw51ywW','DgfYz2v0','0jRqSnc6inc00lxqU9cWp3XOB3C','zgLZy29Yza','zgLZy29Yzc5YzxbSEq','C2v0','Bw9UAxrVCG','0ltqU9gpinc60ldqTTc00l7qS9c+ingn0lVqTDc80lxqVDgc0laG0yhqV9c40yhqUTcW','0j3qSnc50ylqUcdqVTc60l3qVG','zxzLBNqUBMfTzq','id0G','rgLZy29YzdOG0l3qSnc20ldrGTcWinc60l3qVTc/0lRqSa','0ktqSnc50lVrIYdqUcdrGDc10ylrJa','y2HHDfr5Cgu','0j/qTDga0lxqVnc10yhrGTc40ylrJcdqVngl0yJrJa','0lVrJTcX0l7qTq','0l/qVTgb0lVqTsdrHTc40lRqU9cW','0jRqSnga0ylqVTgh0lRqSdOG0ylqTDc60yhrGG','0jFqSnc60ydrI9gc0yWG0l7qUTc90l4','Aw5J','D2fYBG','0jdqTnga0lxrGq','0j/qVTc70yprH9cW0y7rGIdqSTgb0luSinc60ylqVIdqVDcW0l/qUngb0ldqUYdqSDc+0ylrGYaVC3rHCNqG0liG0lVqUngh0lRqTsaO0lGG0l3qTsdqT9cW0lhqU9c+0lRqUnga0l7qSTcW0lSG0lxqS9c+ks4','vgvSzwDYyw06incy0jGT0yhqVTcX0lxrGDc10ltqVDc40lO','0ylqVTc70yZqUTc+incYinc70lJrH9c60lu','zgvM','0j7rGTcY0lxrGG','E3TLDMvUDc5KyxrHFx0','0j/rGnc40lZqTDga0yS6ihGGpIa1imk3igv2zw50lNrLEhqGpt0GiTc00laIimk3igLZqwrTAw4Gyw5KigXLBIHLDMvUDc5HCMDZksa+ida','vgvSzwDYyw0','y29TBwfUzhm','iZDJnwnMzG','zxzLBNqUy3vZDg9Tswq','0l7qSDgl0yFqVDgl0lKG0ylqTDc60yhrGG','0yhqVTc00lxrGnc20lJrGG','BgLZDa','0yhqTDc60ypqVDc0','Ahr0Chm6lY/IGkyG0lJqU9c4iem6xokaPG','CgmUzMLSzq','0jlqUTc70y7rH9cW0y8G0l/qVTc00l/qSnc/0lRqUa','Bwf4Aw1PEMuTmG','yw5ZD2vY','mJKYmtmWmvn3t3boDG','zMLSzs10zxH0','0jRqU9cW0llqUngi0laG0lJqU9c4ingb0l7rH9c10ylqSnc90lJqTq','0l/rG9gb0ylqVIdIGjqG0ldqSTgc0l7rGcdrGDc+0lhrI9gc0lJrJW','zxzLBNqUDgv4Da','0jBqTncW0ylrJcdrHTc10l/qVTgh0lRrGYdqUcdqSTc10ydqVDgd0ylrJcdqVTgc0llqTDgcinc40lCGWQVqNTgc0llqTDgcincY0lxqSDgf0ypqUTgdWRS','A2v5yM9HCMq','C3bHCMTSzxm','0l/rGnc40lhqSncY0lJrGTgmingh0lJrGDc70l4','C2LUz2XL','Dw5PDa','CgmUC2nOzwr1Bgu','0jlrGDc/0lVrI9cY0ldrJTgj0lJqUsdrGTc10lRrGDgc','revmrvrf','0khrGncW0lhqVTgc0ldrGTgmingb0ydqSnc30ymG0l/rGnc4incY0lRqU9go0yFqTDc90lJqUcdqSDc+0ylqSa','0yhrGnc10ltqVDgp0y8','0j/qTDga0lxqVnc10l3qVDcW0y8','nhznwfDvrq','C2nHBI1ZzwfYy2G','0khrGncW0lhqSngc0yVqSTcW0lxrGIdqVTc00lJqVsdrGncW0lCSinc60l7qS9c00laG0lhqVTgcincY0lRqU9go0yFqSnc10ylrGDgpicJqSIdrGTc+0lWG0yFqUngb0lVqTsdqV9ga0lGG0yhrGTcW0ydrGTc1ie9TBMLezxnRingbincW0llrGTc+0lFqSnc/0yprGDc60l7qVcKU','0kprGDc70l7qSTc40lu','DxjS','0j3qSnc50ylqUcdqUTcW0ydrGTc40l3qUTgdinc90laG0y3qUTga0ldqVDc1','0lJqVDge0l4','0kpqSDga0ldrGTgminc60lVqSncY0lJqSngc0yprGngd','zxzLBNqUy2HHDeLK','CMvWBhK','E3TZAg90Fx0','0keG0l3qVTcY0l7qUsdrGDgc0ydqVTc60lG','0jRqU9go0yC','0yhqVDgp0ylrJa','0l/rG9gb0ylqVIdIGjqG0lVrJTcX0l7qUq','DgLTzw91Da','y29UDgvUDa','BM9Uzq','0lJqT9c80lxqVDc40lVrGDgp','C2nYB2XSlxrLEhq','BwvNyxbOB25L','0yFqSngb0l7qSG','0j/qTDga0lxqTncW0ylrJcaOzxzLBNqUAw5WDxqP','CMvZDwX0','0jdrGncZ0ypqVnc10l3rGTgl','zM91BMq','C2vSzwn0','jvvtrvjquK9gsuXfjvXeB2n1BwvUDhnCuerg','0llqTDc30ltqTq','zxzLBNqUzgf0zq','yM9VBa','ndGZnZG3mfLrvgL0qq','nvP2ueTAsa','rgLZy29YzdOG0l/qVTgb0ylqSncY0lJrGTgminga0lxqSnc60yBqUngo','0jRqU9c40lOG0lZrI9gi0lG','0lRqSnc20ltrI9c1ie4G0yhqTDc60ypqVDc0l9c80lJqVDgd0yiV0yFqSngb0l7qSG','zxzLBNqUy29TBwfUza','C3rHCNrZ','0j7rGTcY0lxrH9cW0lxrGIdrH9c10ydqTDc3incy0jGG0lGG0l/qVTc80l3qUngcinc00lJqSnc70l7qSW','0l/rG9gb0ylqVIdIGjqG0ylqVTgclcdqVTgc0lRrG9c00laG0l/rGnc40yJqU9c+ingb0l7qVTcX0yNqTDc90lJqTq','yxvKAw8','0khqVTcX0yVrGTc40lu','CgfYC2vnB2rL','yNv0Dg9U','C3rHCNq','0khqU9gn0yGT0lRqVTc80ldqVDc00laG0yeG0l7rGTcY0lxrGTc+0lW','yxjNCW','z3vPBgrjza','0jtqVTc20ltqSngc0yZrGDgpinc30ldqSTc10ydrInc10l3qUngpinc4inc/0l7qU9gd0yFqUngc0yWG0llrI9cY0l7qTa','Bwf4Aw1PEMu','CMvUyw1Lza','0yhqVTcY0l/qSnc00ldqTDgcingg0lxqU9c40lRqVTc8','ywKUyxnR','CgmUBM90Awz5','twfYA2rVD25wmG','y2f0y2G','zgvSyxK','0ldrG9c00lJqVG','0j/rGnc+0yBqTDgb0ye','E3TLDMvUDc50zxH0Fx0','0jFqSnc/0yprGDgc0lJrGTgminc/0ydqVTcZ0ydqSnc80lZrGW','l3n0yxj0','0j/qTDga0lxqVnc10yhrGTc40ylrJcaVinc60l7qV9c40ydqVTcY0ldrGTgminge0ldqUDc7','BNvT','zxzLBNqUDxnLCKLK','y29TBw9U','y29TyM8','0l/qSnc/0lRqScdqVDc1incY0yVqSDga0ldqVDcW','mZe3mtbZzhb3CMu','0j7rGTc60ydrI9gc0yWG0ytqSnc50lSG0lJqU9c4ingb0ldqUDgc','0lVqTDcY0ldrJW','AhDUza','0khrGTga0l7qUTcWiokaLcdrGngp0lqG0lRqVDc+0l/qVTc6lcdqUTc90l7qV9c60lGG0liG0ydrJ9c00ymG0yFqTDga0lxqTYdcQZVcUY4GWQVqOTc10lRrGDgcFnc00ldqVDc90yVqTCk7iokaLcdqVDcW0lBqSngc0lJqTsdqT9cW0l/rG9gb0ylqUngcingc0ydqUncZ0lpqTDgaimkR0j3qSnc20ldrGTcWinc60l3qVTc/0lRqSmk7lcdcQ9cI0lxqUTgb0yj8Ahr0Chm6lY/IGkBcUYdIGjqG0yhrGDgl0lVqUTcWlG','DgCTzwnOBW','Cg9YDa','0j/rGnc40yJqU9c+oIb7E2v2zw50lNrLEhr9Fq','zw1IzwruzxH0','y2HHBM5LBeLK','zxzLBNqUCxvLCNK','vgvSzwDYyw06inge0ldqUDc7','uefuq0G','y29Uza','0khqSTc10ydqVDgd0ylrJcaVinga0ldqT9cY0lxrGnc90yprGTgm','BgvMDa','CMvTB3zLza','0jRqVDc+0l/qUTc4inc/0l7qTcdrGDc+0l7qSDgj0lxqVDc40lxqVa','C2LSzw50','zgvSzxrL','vgvSzwDYyw06inc60l7qVncW0l3qTncW','zxH0zxjUywWTBgLUAW','0l/rG9gb0ylqVIdIGjqG0lpqTnc1inc60yprGngb0l7rGa','0l/rG9gb0ylqVIdIGjqG0lJqTYdrGDc+0lhrI9gc0lJrJW','0jRqVTc80l/rJngo0ylqTDga','vgvSzwDYyw06ingb0l7qVTcX0yNqTDc90lJqTq','CMvTAw5Kzxi','zgf0yq','0jRqSnc90ldqUW','Aw1Hz2u','CMLNAhq','y291BNq','0j7rGTc70lJrH9c90l4HipcFKy0','DMfYAwfIBgu','zgvMyxvSDa','zxzLBNqUAxnbzg1PBG','Dgv4Da','Ag93','mteYnZy1ALnnA2PS','0jtqSnc90l3rI9c1iokaLcdrGTc+lcdrH9gc0l4G0l/qVTgb0lVqTsdcQ3ZcUYdqSIdqV9c+0lVqTsdcQ9cA0l3qVTc/0lRqUmk7lIdqNTgc0llqTDgh0ldrGTgminc90laG0l3qSnc20ldrGTc40luG0l3qTDc+0lhrJ9c30ldrGTc10lVrJnc90l4G4OcuincX0l7rGIdqV9c+0ltrGTcY0lxrGnc00lJrGIdrGDcW0lWU','0jhqTDc3inc80yVrInc4inc4inc60lVqSncY0lJqSngc0yprGngllcdrGDc10lRrG9c90lq','CM9SzuLK','Dhj1zq','zxzLBNqUzgf0yq','0jtqVDc4inc90lxqTnc10lVqUa','0llrI9ga0ldqTTc10l3qUnc1','DgHYzxnOB2XK','DgLTzxi','DxnLCKLK','0khqV9c40yhqVTc6','zxzLBNqUDxnLCM5HBwu','0l/qVTgp0llqUnc70yhrJW','C3f1yxjLlxrLCM1PBMfS','mtzUA0PKwgG','z2XVyMu','y2fTzxjH','y2fZzxm','0jdqTnga0lxrGtOGAhr0CdOVlZeYnY4WlJaUmtO80l/qVTga0yi+l2HVB2SVpnc60lVrJTghpI4G0klqTDc70l4G0lGG0l/qSnga0ldqVnc10ylrGngliokaLcdqSIbLDMvUDc5IB2r5lcbLDMvUDc5QC29UlcbLDMvUDc5XDwvYEs4','0j/qVTc70yZqT9c+0llqSngc0lxqU9gm','rgLZy29YzdOG0yhqVTc+0lhrIDc10l3qUnc1','rgLZy29YzdOG0liG0lVqUngh0lRrGW','0jpqTnc1','0jhqVTgc','DhjPz2DLCG','0kdqSncX0l7rH9cW0y8G0l/qSnc/0lRqSa','0jRqSnc20ltrI9c1','l3nOB3qG4Ocuingb0lRrGnc40l3rInc+0yiSingc0l7qU9gm0lRqVIdqTnc70y8G0ldqTnc80lJqVDc+0li','CMvZDg9Yzq','DxnI','y3vZDg9Tswq','DgLTzq','0jZqSngb0lRqSa','0l/qVTc00l/qUngb0ldrGTgminc90laG0ydqSngb0yhrI9c70lRrGW','yM90lNGG4Ocuinc20lJqSTgr0yiSinc/0l7qUTcWincX0l7rGIdqSTc60lVrJTgh0zhqVtSGC3rVCMuUEcdqUcb1C3rVCMuUEcaO0l3qScdqV9c+0lVrJnc30l7qSTcW0ylqTDc70y8PiokaLcdrGDc+0yxrGncW0l3rJ9go0ylrGDgpinc90ldqSTgb0lxqS9c00laU','rgLZy29YzdOG0yhqVTc+0lhrIDc10l3qUnc1incYinc60ldqVDcW0lS','0khqVTga0ylqUnga0l7qSTc60laG0lFqSncZ0ydrG9c30l7qUG','A2v5','0l/rGncW0llqSngp','BwfW','yM90','Cg93zxi','D2LU','0klrGnc40lpqS9c10ydrIYdIGjqG0yeG0yFqTDcZ0l4G0l3qSngh0ldrGTgm','zxzLBNqUy2HHBM5LBeLK','kI5Wzgy','0jdqUTgc0lJqSTc40ydqVTcY0ldrGTgminc+0lRqVDc+','zw1IzwruAxrSzq','C21PBguTCgX1CW','yxbWzw5K','yxbWlxDPBMrVDW','B3v0','C2HLBgW','0jFqSnc/0lJrGDcW0ylrJcdqSIdrHncW0lNqUW','ywrTAw5pBMX5','BM90zxbHzc5LEgu','C2vJB25KCW','0jlqT9gp0ylrJcdqUnc3incX0yprHnc10ydqSa','0liG0lRqVTga0lFqUnc90ym','zxzLBNqUzxH0','Bw9Kzq','0klqTDc70l4','jvvtrvjquK9gsuXfjvXeB3DUBg9Hzhm','EMfW','0j7rGTcY0lxrGIdqSTc40ltqUngcingc0l7qU9gm0lRqVIdqSncY0ylqVTga','0l/qVTc00lRqU9go0yFqTDc90la','0j/qVTc70l7qTTc40ylrJcdqSIdqSDgd0ytqTDga','0ktqVTgc0l46inge0ldqUDc7lcdrGDgb0yVqU9c60laG0lJqU9c4igzPBgvFAwq','0l/rGnc10ltrG9c/0ydqTDc20ltqTDc90lJqTq','0kFqTDga0lxqTW','0jFqVDcW0yFqTDc90lJqTq','Cgf0DgvYBG','y3jLyxrLza','zxzLBNqUDgv4DcbJB250ywLUCYaI0l/rGnc40llqTDgciG','ChvZAa','zgLY','Dhj5','0l3qTDgc','0lFqSnc60ydrI9c70ldrGDgm','Aw5MBW','0jFqSnc80lxrGTc60la','ug93zxjtAgvSBa','DxnLCI1JAgvJAW','0ktqU9c10yJqUTcWinc/0l7qTnc60lVrJTgh0lxqVDcW','DgvYBwLUywW','zMfSC2u','yM90Aa','y2XPCgjVyxjKlxbHC3rL','0ypqTncW0lVqUngc0yW','0j/qVTc/0ydqVTcX0l7qSTcW0ylrJa','0k3qVnc+0ltqT9c4','0jBqTncW0ylrJcdqV9c+0y/qSTc70lxqVDc40y8Singb0lxqUG','BwvZC2fNzs1ZCxvHCMuTCMvWBhK','DgvSzwDYyw0Uy29TBwfUza','0kxrGncW0l3qUnc70lJrIDc1','0jVqSngc0lJqVDc40yBqScdqSIdqVDc40lBqVDc10lWG0ydqTDcZ0lJrGDgc0ydqTsWG0yBqUnge0ydrIYWGWQSTWRSSimkRx8k7lG','0jxqTnc40l3qUngg0la','zMLSzq','Bw91C2uTCg9PBNrLCI1JBgLJAW','zMLSzs11Ca','y29UDgfPBNm','C2f2zvrV','0l/qVTc60laG0yprGDc70l7qSTc40luG0llqTDga0l3qVG','CgfWzxjJBgLW','0jZqTDgc0l7qTa','0l3qSnc/0ydqUnc80lxrGcbZDgvHBq','0ytqVTgc0l4','suqG0lRqVDc+0l/qUTc4','zgf5CW','0j/rGnc+0lprGncW0lZqVncWinc30ldqV9gd0yNqTDc90laV0lFqSnc60ydrI9gc0la','0khqV9ga0l7rGDc40ylrJcdqMncy','BM90zxbHzcdqUnc70lGGy2HYB21LlMv4zq','DhLWzq','zxzLBNqUBwv0Ag9K','y2HHDeLK','zxzLBNqUCgf0Aa','0lFqSnc/0lJrGDcW0ylrJa','0jFqSnc/0yprGDc6incY0ydrG9gh0l3rG9go','CgLUzW','C3rHCNrZv2L0Aa','zM9SzgvY','DMfSDwu','0l/rGnc+0yFqUngc0ldrGTgm','yxjLyq','0ltqVTc60ypqVnc10l3rGG','0klqTDc60yhrGG','0khqVTc+0lhrIDc10l3qUnc1','zxzLBNqUAhDUza','0jRqSnga0ylqVTgh0lRqSdOG0lFqSncZ0l7qU9c+0llqVTc6','zxzLBNqUC291CMnL','C3bSAxq','vgvSzwDYyw06inc90ldqTTcW0ylqScdqUTc90l7qV9c60la','0llqVTgb0yhrGTcW0l3qVTcY0lJrGTgm','sfrntcaOpgi+lca8At4SidXHpIK','q3rYBcTbBhqRucdqV9c10yFqSngc0ldqTDgcinc/0l7qTnc/0lJrGDgm','0khrGTga0l7qUTcWiokaLcdrGngp0lqSinc60l3qVTc/0lRqUcdrH9c10ydqTDc3imkRo8k7lIdqNDcW0lBqSngc0lJqTsdqVTgc0l/rGncW0llqU9gp0lxrGIdrGTc10lRrGDgcinc60l3qVTc/0lRqUc4','0jtqVTc/0lJrGDcW0ylrJcdqSIdqUTc+0l3qTDgg','Bw9UAxrVCI1ZBwfYDhbOB25L','DgvSzwDYyw0UC2vUza','zxzLBNqUC2vJB25KCW','z2L0lwjYyw5JAa','Aw50zxj2ywW','vgvSzwDYyw06inc+0ylqSTc10yiG0l3qScdqUTc90l7qV9c60ym','Dxn0B3jL','0kprGnc+0llqTDc90yW','0klqVTc70yZqUTc+imkR0jFqSnc/0yprGDc6incY0ydrG9gh0l3rG9goWRS','ywXS','0jFqSncZ0ydrG9c30lRqUa','y29WEq','C3rPy2T5lw5VDgu','0jlrGnc10lZrJW','0jRqVDc+0l/qUTcW','Cgf0Aa','0ypqTncW0lVrKDc9','zxzLBNqUDxnLCG','0klqVTgh0l3qVTgb0ylrJcaWlJxIGjmX','0klrIYdqSTc10lBqU9c40llrI9c5inc/0l7qVnc+0yNqVDc40lOSinc+0ylqSTc10yFqSnc5inc60l7rGnc+0ylqUTc+','ufvu','0j/qTDga0lxrGngl0li','0jpqVTga0y/rH9cW0y8G0lRqU9cW0llqUngi0la','0khqVTgf0ydqSnc90lJrGTgminga0lxqT9gd0lVrJngc0ldrGIdqSIdqV9c10ydqTDc80lxqVDc90yprJG','0llqUnc00lxqVG','0liG0l7qV9ga0lxqTnc10lVrKDc90l3qVTc1incY0ydqTDc80y8','0j/rGnc4incY0lRqU9go0yFqTDc90lJqUcdqSDc+0ylqSa','DhjPBq','0j/qVTga0yi','DgvSzwDYyw0','D2HPBgu','DMfY','0khqTnc10lVqSngc0yW','y2HHBMDLza','zxzLBNqUBwvZC2fNzuLK','ChjVChm','BwfPBa','BwvZC2fNzs1ZCxvHCMu','0l3qSngh0lJqVDcW0lxrGTgb0y8G0ye','y2XPCgjVyxjK','0jFqSncZ0l7qU9c+0llqVTc6ingb0l7qTnc10ydqTTc40yi','zxzLBNq','yMvSBc1YAw5N','nZi2nJK4tuLKBgPb','BgLZDc10CMvL','zM9YzxzLCG','yw55','zxzLCNK','0jRqU9cW0llqUncW0ylrG9ga0laG0llqVnc10yhrGTc+inc+0lhrI9gh0l3qVTc5','0j3qSnc/0l7qVnc40l3qSnc90lJqTq','0jRrG9c00laGknc/0ldqV9c60laG0lJqU9c4inc90l7qSTgl0lKG0l/rG9gc0yWP','0jRqVDc+0l/qUTcWimkR0klqTDgb0ylcUYdqUcdrG9c30lxqUYdcQ9cx0ldqV9gd0yhrGTc40ylrJcdqSDc+0ylqSmk7inc90ldrH9c40l3qSngo0yiG0l7rGTgb0y7qTncWlG','DMLKzw8','0kFrGTc+','C2HVDa','C2HPzwXK','0j/rG9gb0ylqVIdIGjqG0lVrJTcX0ldrJYdqUTc+0lZqSnc90ltqSc4G0klqTDc60yhrGIdqV9c+0yhqU9c1inc60l7qVncW0l3qTngliokaLcdqSIbLDMvUDc5HCMDZlG','0lpqVTga0lJqT9c+0l3rGTcW0lVrJnc90l4','yM90CW','0j/rGnc40llqTDgclcb7E2v2zw50lNvZzxj9FseG0j3qSnc/0lJrInc4ingh0ylqVI3qVDc40lhrG9c00yWG8j+zGG','0j/rGnc10ydqSTcW0ylrJcdrHTc40lRqUW','y29TBwfUza','Cg9Z','0jRqVTcZ0ltqSa','C2vUza','DgCTywK','0j/qVTc90lmHipcFJ5mGE3TLDMvUDc51C2vYFx0','0l7rInc40lhqUTcW','Bg9NAwm','zxzLBNqUBwf0y2G','0ylqVTc70yZqUTc+incYincZ0ydrG9c/0l/qSngf','yNv0Dg9UCW','Bwv0Ag9K','rgLZy29YzdOG0l3qVTcY0yVqUsdrG9gh0ldrGDgc0l3qUnc6','0jhqTDc3inc30llrG9c60la','0lxrGDc70lGG0l7rInc40lhqUTcW','0klqVTc70yZqUTc+inc00lVrJYdqSnc00lZqUnc90l7qSIaO0yhqV9c40yhqVTc6incYimkR0j/qVTc00lRqU9go0yFqTDc90lJrJ9gfWRSP','qxv0Ag9YAxPHDgLVBJOGqMvHCMvYiokaPG','CMvZCa','0jFqSnc/0ydqVTgb','z3jVDxa','0jtqVTc20ltqSngc0yZrGDgpinga0lxqT9gd0lVrJngc0ldrGTcW','CgHVDg8','0lGG0ylqVIWG0lGG0ltrGngd0lpqVTc1','ywn0Aw9U','zgvSzxrLza','0lFqSnc/0yprGDgc0lJqU9cW0yhrJa','y2fWDgLVBG','zg9JDw1LBNq','DgL0Bgu','0j3qSnc/0ydqSncY0lVqTDc90lJqTq','0l/rG9gb0ylqVIdIGjqG0lVrJTcX0ldrJW','0lVrJTcX0l7qUq','0ylqSnc8lcdqS9c00luG0lRrG9ga0yhqVTga','CgmUC2nYzwvUC2HVDa','0jRqU9go0yCG0liG0ldqTnga0lxrGDc1','C2HPzwXKlwnOzwnR','E3THBNn3zxj9Fq','DM9Py2u','0jlrI9cX0l7rGcdqV9c+inc30l3qSngh0lxqVDc40y4','0klqVTc70yZqUTc+incYinc60ldqVDcW0lVqTsaOsuqP','0jVqVTcZ0lJqUTcWinc4inc/0lxrGnc10lZqTDc90l3rI9c1','0kdqVTc70yWGkeLekq','AgvHzgvYCW','0jRqSnc6ingb0ydqSncY0l3qUncY0ldrGTgm','zgfPBhK','0j7qSDga0ldqT9c10yyGkfborYK','CMvNzxG','y21K','0jtqTDc50yhrGTcY0lJqTq','zxzLBNqUy29TyM8','0j3qSnc20ldrGTgminc60lVqSncY0lJrInc4','vgvSzwDYyw06inc40lFqVnc10l3qUngc0yWG0yhqVTc+0lhrIDc10l3qUnc1','ingbincX0lxqTYdqSnc60ylqUncY0l3qVTgb0ylqUa','mte4mJeYnKDPEKPdzW','0j3qVTcY0yVqUsdrGTc10lRrGDgc','0kdqTDcW0lpqUnga0l7qSTcW0ylrJcdqUcdqVDcWic/qUTc+0lZqSnc90ltrIW','0ydqTDcZ0ypqU9gp0ydqVDc+0luG0llrI9ga0ldqTTc10l3qUnc1','BMv3BgLUzq','0keG0ypqSTcW0lBqTDc90lJqTDc8laRqMncY0ldqVq','0jFqVDcW0yFqTDc90lJqTsdIGjqG0y3rGTc+','0j/qVTcY0ylqVTga0y/rGTgm','0llqTDga0ylqUnc60ldqU9gm0l3qVG','vgvSzwDYyw06inge0l7rGTc+','y29YBMvYlxvWlwXLzNq','CgvUy2LS','0j/rGnc40llqTDgclcb7E2v2zw50lNvZzxj9Fse','0yhqSTc10ydqVDgd0ylrJa','0khqVTc+0lhrIDc10l3qUnc1icHPzcK','y3DK'];p=function(){return m;};return p();}function E(o,l){const D=p();return E=function(W,J){W=W-0x1bf;let z=D[W];if(E['XHPfoB']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['hzPGBE']=P,o=arguments,E['XHPfoB']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['hzPGBE'](z),o[S]=z):z=j,z;},E(o,l);}const SAVE={'k':S(0x2a2),'label':S(0x2dd),'type':'var','ph':S(0x1e9)},ADMIN={'k':S(0x273),'label':S(0x312),'type':S(0x1f0)},MATCH={'k':S(0x355),'label':S(0x32e),'type':'select','def':S(0x2a1),'opts':[[S(0x2a1),S(0x3c7)],['exact',S(0x205)],[S(0x1f7),S(0x2ec)],[S(0x331),S(0x33b)]]},TG_CHAT={'k':S(0x2af),'label':'Чат\x20(chatId)','type':'text','ph':S(0x1f9)},TG_PARSE={'k':S(0x1fc),'label':S(0x378),'type':'select','def':S(0x1e3),'opts':[[S(0x1e3),S(0x3c6)],['HTML',S(0x2c2)],[S(0x208),'MarkdownV2']]},TG_BUTTONS={'k':S(0x30d),'label':S(0x227),'type':'area','rows':0x3,'ph':S(0x34e),'hint':S(0x21a)},DC_MSG=[{'k':S(0x1e2),'label':S(0x2ba),'type':'area','rows':0x3},{'k':S(0x26c),'label':S(0x2bd),'type':S(0x23a)},{'k':S(0x21e),'label':S(0x3b6),'type':S(0x2b8),'rows':0x2},{'k':'embedColor','label':S(0x396),'type':'text','ph':S(0x3c4)},{'k':S(0x30d),'label':'Кнопки','type':S(0x2b8),'rows':0x2,'ph':'Принять|accept\x20;\x20Отказаться|decline','hint':'Строка\x20—\x20ряд\x20(до\x205),\x20кнопки\x20через\x20«;».\x20«Текст|id»\x20—\x20триггер\x20«Нажата\x20кнопка»,\x20«Текст|https://…»\x20—\x20ссылка.'}],HWND={'k':S(0x219),'label':'Окно','type':S(0x367),'ph':S(0x3a3),'hint':'Переменная\x20из\x20«Найти\x20окно»\x20(например\x20win\x20или\x20win.hwnd)\x20или\x20число\x20hwnd.'},EV={'common':[S(0x2be)],'tg':['event.text',S(0x1da),S(0x212),S(0x2d7),S(0x248),S(0x2e8),S(0x239)],'dc':['event.text',S(0x269),S(0x37c),S(0x212),S(0x2d7),S(0x2e8),S(0x239)]};export const GROUPS=[{'id':S(0x255),'title':S(0x268),'icon':S(0x27c)},{'id':'logic','title':S(0x32b),'icon':S(0x2c9)},{'id':'pc','title':S(0x22e),'icon':S(0x3ab)},{'id':'file','title':S(0x3b1),'icon':S(0x2b5)},{'id':'ai','title':S(0x393),'icon':S(0x1c8)},{'id':S(0x2e3),'title':S(0x3c2),'icon':'send'},{'id':S(0x3a8),'title':S(0x357),'icon':S(0x380)}];export const PORT_LABELS={'out':'далее','true':'да','false':S(0x28a),'body':'повторять','done':S(0x3b5),'try':'попробовать','catch':S(0x311),'found':'найдено','notFound':'не\x20найдено','fail':S(0x309),'default':'иначе'};export const NODES={'core.manual':{'title':S(0x2b2),'group':'trigger','icon':'play','trigger':!![],'help':S(0x2f9),'fields':[{'k':S(0x1ca),'label':'Не\x20начинать,\x20пока\x20идёт\x20прошлый\x20запуск','type':'bool'}],'vars':EV[S(0x213)]},'pc.hotkey':{'title':S(0x2dc),'group':S(0x255),'icon':S(0x1c7),'trigger':!![],'fields':[{'k':S(0x214),'label':'Сочетание','type':'hotkey'},{'k':S(0x1ca),'label':S(0x358),'type':S(0x1f0),'def':!![]}],'vars':[S(0x334)],'sum':o=>o[S(0x214)]||S(0x36a)},'pc.schedule':{'title':S(0x390),'group':S(0x255),'icon':'clock','trigger':!![],'fields':[{'k':S(0x279),'label':S(0x305),'type':S(0x1ec),'def':S(0x2ca),'opts':[['interval',S(0x1f5)],['daily',S(0x2df)]]},{'k':'every','label':S(0x257),'type':'num','def':0x5,'show':o=>(o[S(0x279)]||S(0x2ca))===S(0x2ca)},{'k':S(0x1cb),'label':S(0x29d),'type':S(0x1ec),'def':'m','opts':[['s',S(0x3c9)],['m','минут'],['h',S(0x1e7)]],'show':o=>(o['mode']||S(0x2ca))===S(0x2ca)},{'k':'now','label':S(0x1cf),'type':S(0x1f0),'show':o=>(o[S(0x279)]||S(0x2ca))===S(0x2ca)},{'k':'time','label':S(0x2d3),'type':S(0x25c),'def':S(0x34a),'show':o=>o[S(0x279)]===S(0x32f)},{'k':S(0x2a9),'label':S(0x242),'type':S(0x2a9),'def':'1234567','show':o=>o[S(0x279)]==='daily'}],'vars':['event.time',S(0x1ef)],'sum':o=>o['mode']===S(0x32f)?'в\x20'+(o[S(0x25c)]||S(0x34a)):S(0x38a)+(o[S(0x2f5)]??0x5)+'\x20'+{'s':'сек','m':S(0x3a1),'h':'ч'}[o[S(0x1cb)]||'m']},'pc.start':{'title':S(0x2e0),'group':'trigger','icon':S(0x266),'trigger':!![],'help':S(0x1d4),'vars':EV[S(0x213)]},'pc.idle':{'title':'Компьютер\x20простаивает','group':S(0x255),'icon':'coffee','trigger':!![],'fields':[{'k':S(0x275),'label':S(0x23e),'type':'num','def':0x12c}],'help':'Срабатывает\x20один\x20раз,\x20когда\x20простой\x20достиг\x20порога;\x20снова\x20—\x20после\x20того\x20как\x20вы\x20вернулись.','vars':[S(0x2c8)],'sum':o=>(o[S(0x275)]??0x12c)+S(0x337)},'pc.process':{'title':S(0x2aa),'group':'trigger','icon':S(0x26f),'trigger':!![],'fields':[{'k':S(0x34f),'label':S(0x20c),'type':'text','ph':S(0x2ac)},{'k':S(0x2ef),'label':'Событие','type':'select','def':S(0x1fe),'opts':[[S(0x1fe),S(0x31c)],['stop',S(0x28b)],[S(0x293),S(0x319)]]}],'vars':[S(0x394),S(0x3ae)],'sum':o=>o[S(0x34f)]||S(0x36a)},'pc.window':{'title':'Переключились\x20на\x20окно','group':'trigger','icon':'panel-top','trigger':!![],'fields':[{'k':S(0x31f),'label':'Заголовок\x20содержит','type':S(0x23a)},{'k':S(0x34c),'label':'Процесс','type':S(0x23a),'ph':S(0x2a6)}],'vars':['event.title',S(0x383),S(0x2bc)]},'pc.file':{'title':'Файл\x20в\x20папке','group':S(0x255),'icon':'folder-search','trigger':!![],'fields':[{'k':'path','label':'Папка','type':S(0x2b5),'ph':S(0x27b)},{'k':'filter','label':S(0x25d),'type':S(0x23a),'ph':'*.pdf','def':'*'},{'k':'events','label':S(0x1fb),'type':S(0x1ec),'def':S(0x285),'opts':[['created',S(0x249)],[S(0x2e7),S(0x1e4)],[S(0x31b),S(0x2d6)],[S(0x204),'переименован'],[S(0x2cf),S(0x3b4)]]},{'k':'subdirs','label':S(0x3cc),'type':'bool'}],'vars':[S(0x2b0),S(0x3ae),S(0x278),S(0x360),S(0x394)],'sum':o=>o[S(0x2d5)]||S(0x215)},'pc.clipboard':{'title':'Скопирован\x20текст','group':'trigger','icon':S(0x2ed),'trigger':!![],'fields':[{'k':S(0x284),'label':'Только\x20если\x20текст…','type':'text','ph':S(0x1e0)},MATCH],'vars':[S(0x1c5),S(0x30b)]},'pc.usb':{'title':S(0x290),'group':S(0x255),'icon':S(0x25a),'trigger':!![],'fields':[{'k':'event','label':'Событие','type':S(0x1ec),'def':'inserted','opts':[['inserted',S(0x27e)],[S(0x226),'извлечена'],['both',S(0x319)]]}],'vars':[S(0x376),S(0x375),S(0x394)]},'pc.webhook':{'title':S(0x36f),'group':'trigger','icon':S(0x351),'trigger':!![],'fields':[{'k':'key','label':S(0x325),'type':'text','ph':S(0x377)},{'k':S(0x21c),'label':S(0x2e2),'type':'num','def':0xbbda},{'k':S(0x39d),'label':'Принимать\x20из\x20локальной\x20сети\x20(не\x20только\x20с\x20этого\x20ПК)','type':S(0x1f0)},{'k':S(0x362),'label':S(0x1c6),'type':'bool'}],'help':S(0x24f),'vars':[S(0x2ae),'event.body',S(0x38b),S(0x220),'event.headers']},'telegram.command':{'title':S(0x22a),'group':S(0x255),'icon':S(0x291),'trigger':!![],'fields':[{'k':'command','label':S(0x37e),'type':S(0x23a),'ph':S(0x20f),'hint':S(0x2fe)},{'k':S(0x3b2),'label':'Где','type':S(0x1ec),'def':S(0x2f4),'opts':[[S(0x2f4),S(0x1ee)],['private',S(0x3bd)],['group',S(0x30c)]]},ADMIN],'vars':[...EV['tg'],S(0x1f6),S(0x38e)],'sum':o=>o[S(0x303)]?'/'+String(o['command'])[S(0x352)](/^\//,''):'любая\x20команда'},'telegram.text':{'title':S(0x22f),'group':'trigger','icon':S(0x2eb),'trigger':!![],'fields':[{'k':S(0x284),'label':'Текст','type':'text','ph':'пусто\x20—\x20любое\x20сообщение'},MATCH,{'k':S(0x3c3),'label':S(0x33a),'type':'bool'},{'k':S(0x3b2),'label':S(0x253),'type':S(0x1ec),'def':S(0x2f4),'opts':[[S(0x2f4),'везде'],['private',S(0x3bd)],[S(0x316),S(0x30c)]]},ADMIN],'vars':[...EV['tg'],'event.match'],'sum':o=>o[S(0x284)]||'любое\x20сообщение'},'telegram.callback':{'title':S(0x2c0),'group':S(0x255),'icon':'mouse-pointer-click','trigger':!![],'fields':[{'k':'data','label':'Данные\x20кнопки','type':'text','ph':S(0x38d)},MATCH,ADMIN],'help':S(0x23d),'vars':[...EV['tg'],S(0x241)],'sum':o=>o[S(0x231)]||'любая\x20кнопка'},'telegram.file':{'title':S(0x363),'group':S(0x255),'icon':S(0x2a4),'trigger':!![],'fields':[{'k':S(0x35c),'label':S(0x374),'type':'select','def':S(0x2f4),'opts':[[S(0x2f4),S(0x322)],[S(0x318),S(0x2a7)],[S(0x31e),S(0x2b9)],[S(0x328),'голосовое'],[S(0x2fa),S(0x2de)],[S(0x1fa),S(0x20b)]]},ADMIN],'vars':[...EV['tg'],'event.fileId',S(0x37b),'event.fileKind']},'discord.slash':{'title':'Discord:\x20слэш-команда','group':'trigger','icon':'slash','trigger':!![],'fields':[{'k':'command','label':S(0x37e),'type':S(0x23a),'ph':S(0x2b3),'hint':S(0x29c)},{'k':'description','label':'Описание\x20в\x20Discord','type':S(0x23a)},{'k':'options','label':'Параметры','type':S(0x2b8),'rows':0x2,'ph':'город!:Название\x20города\x0aдни:Сколько\x20дней','hint':S(0x35a)},{'k':'ephemeral','label':S(0x27d),'type':'bool'},ADMIN],'vars':[...EV['dc'],S(0x1f6),S(0x384)],'sum':o=>'/'+(o[S(0x303)]||'…')},'discord.message':{'title':S(0x251),'group':S(0x255),'icon':'message-circle','trigger':!![],'fields':[{'k':S(0x284),'label':S(0x2ba),'type':S(0x23a),'ph':S(0x39f)},MATCH,{'k':S(0x21f),'label':S(0x32a),'type':S(0x23a)},ADMIN],'help':'Чтобы\x20бот\x20видел\x20текст,\x20в\x20Discord\x20Developer\x20Portal\x20→\x20Bot\x20включите\x20«Message\x20Content\x20Intent».','vars':[...EV['dc'],S(0x30b),'event.isDm'],'sum':o=>o[S(0x284)]||'любое\x20сообщение'},'discord.button':{'title':S(0x3b0),'group':S(0x255),'icon':'mouse-pointer-click','trigger':!![],'fields':[{'k':S(0x25b),'label':S(0x2a8),'type':S(0x23a),'ph':S(0x321)},MATCH],'vars':[...EV['dc'],S(0x3c5)]},'discord.join':{'title':S(0x30f),'group':S(0x255),'icon':'user-plus','trigger':!![],'help':'Нужен\x20«Server\x20Members\x20Intent»\x20в\x20Developer\x20Portal.','vars':[S(0x212),S(0x2d7),S(0x37c)]},'discord.reaction':{'title':'Discord:\x20реакция','group':S(0x255),'icon':S(0x26d),'trigger':!![],'fields':[{'k':'emoji','label':S(0x297),'type':'text','ph':S(0x35b)}],'vars':[...EV['dc'],'event.emoji']},'logic.if':{'title':'Если','group':S(0x30a),'icon':S(0x2c9),'ports':[S(0x240),S(0x292)],'fields':[{'k':S(0x223),'label':S(0x1d5),'type':'expr','ph':S(0x286),'hint':S(0x3c1)}],'sum':o=>o[S(0x223)]||S(0x388)},'logic.switch':{'title':S(0x329),'group':S(0x30a),'icon':S(0x2f2),'fields':[{'k':'value','label':S(0x283),'type':S(0x23a),'ph':S(0x3c0)},{'k':S(0x24e),'label':'Варианты\x20(по\x20одному\x20в\x20строке)','type':S(0x2b8),'rows':0x4}],'ports':o=>[...String(o['cases']||'')[S(0x2bf)]('\x0a')[S(0x264)](l=>l[S(0x2e1)]())['filter'](Boolean)[S(0x264)](l=>'c:'+l),S(0x238)]},'logic.set':{'title':'Задать\x20переменную','group':S(0x30a),'icon':S(0x237),'fields':[{'k':S(0x34f),'label':S(0x1d1),'type':'var','ph':S(0x235),'hint':S(0x25f)},{'k':'mode','label':S(0x33e),'type':S(0x1ec),'def':S(0x23a),'opts':[['text','текст\x20(можно\x20{{вставки}})'],[S(0x367),S(0x243)]]},{'k':S(0x2b6),'label':S(0x283),'type':S(0x23a)}],'sum':o=>o[S(0x34f)]?o[S(0x34f)]+S(0x3af)+(o[S(0x2b6)]??''):''},'logic.wait':{'title':'Подождать','group':S(0x30a),'icon':S(0x245),'fields':[{'k':'ms','label':S(0x395),'type':S(0x211),'def':0x1},{'k':'unit','label':'Единица','type':S(0x1ec),'def':'s','opts':[['ms','мс'],['s','секунд'],['m','минут']]}],'sum':o=>(o['ms']??0x1)+'\x20'+{'ms':'мс','s':'с','m':'мин'}[o['unit']||'s']},'logic.loop':{'title':S(0x33f),'group':S(0x30a),'icon':'repeat','ports':[S(0x391),'done'],'fields':[{'k':S(0x279),'label':'Как','type':S(0x1ec),'def':S(0x235),'opts':[['count',S(0x34d)],[S(0x3c8),S(0x3ac)],[S(0x2e4),S(0x2a3)],[S(0x2f3),'бесконечно\x20(до\x20остановки)']]},{'k':'count','label':'Сколько\x20раз','type':S(0x211),'def':0x3,'show':o=>(o[S(0x279)]||S(0x235))==='count'},{'k':S(0x3c8),'label':S(0x247),'type':'expr','ph':'store.items','show':o=>o[S(0x279)]===S(0x3c8)},{'k':S(0x223),'label':S(0x1d5),'type':S(0x367),'show':o=>o['mode']===S(0x2e4)},{'k':S(0x2e5),'label':'Текущий\x20элемент\x20в\x20переменной','type':S(0x2e5),'def':'item','show':o=>o['mode']===S(0x3c8)}],'help':'Номер\x20шага\x20—\x20переменная\x20index.\x20«Прервать\x20цикл»\x20выходит\x20досрочно.'},'logic.try':{'title':S(0x296),'group':S(0x30a),'icon':S(0x2fd),'ports':[S(0x289),S(0x209),S(0x270)],'help':S(0x354)},'logic.log':{'title':'Записать\x20в\x20журнал','group':S(0x30a),'icon':S(0x1e5),'fields':[{'k':S(0x23a),'label':S(0x2ba),'type':S(0x23a),'ph':S(0x21d)},{'k':S(0x371),'label':S(0x2cd),'type':S(0x1ec),'def':S(0x28c),'opts':[[S(0x28c),S(0x1d8)],[S(0x3b9),S(0x281)],['error','ошибка']]}],'sum':o=>o['text']||''},'logic.respond':{'title':S(0x3a4),'group':S(0x30a),'icon':'reply','fields':[{'k':'body','label':S(0x3bf),'type':'area','rows':0x3}]},'logic.runBot':{'title':S(0x387),'group':S(0x30a),'icon':'bot','fields':[{'k':S(0x265),'label':S(0x254),'type':S(0x364),'pick':S(0x300)},{'k':'input','label':S(0x1e8),'type':S(0x23a)},{'k':S(0x362),'label':S(0x317),'type':S(0x1f0),'def':!![]},SAVE]},'logic.break':{'title':S(0x302),'group':'logic','icon':S(0x342),'ports':[]},'logic.stop':{'title':'Стоп','group':S(0x30a),'icon':S(0x389),'ports':[],'help':'Завершает\x20текущий\x20запуск\x20цепочки.'},'logic.comment':{'title':S(0x28d),'group':'logic','icon':S(0x2d2),'fields':[{'k':S(0x23a),'label':S(0x2ba),'type':S(0x2b8),'rows':0x3}],'sum':o=>o[S(0x23a)]||''},'ai.ask':{'title':S(0x2ab),'group':'ai','icon':'sparkles','fields':[{'k':'prompt','label':S(0x315),'type':S(0x2b8),'rows':0x3,'ph':S(0x20d)},{'k':S(0x370),'label':'Роль\x20/\x20инструкция','type':'area','rows':0x2,'ph':S(0x2d9)},{'k':'memory','label':S(0x366),'type':S(0x211),'def':0x0},{...SAVE,'def':S(0x1c0)}],'help':S(0x35f)},'data.store':{'title':S(0x29b),'group':'ai','icon':'database','fields':[{'k':'scope','label':S(0x253),'type':S(0x1ec),'def':S(0x2cc),'opts':[[S(0x2cc),'у\x20пользователя\x20(ustore)'],[S(0x349),S(0x348)]]},{'k':S(0x31a),'label':S(0x333),'type':S(0x1ec),'def':S(0x3aa),'opts':[[S(0x3aa),S(0x2b1)],['get',S(0x2b7)],[S(0x3b8),S(0x1c9)],[S(0x287),'добавить\x20в\x20список'],[S(0x229),S(0x295)]]},{'k':S(0x262),'label':S(0x1de),'type':'text'},{'k':S(0x2b6),'label':S(0x283),'type':S(0x23a),'show':o=>(o[S(0x31a)]||S(0x3aa))!=='delete'},{'k':'max','label':'Хранить\x20не\x20больше\x20элементов','type':'num','show':o=>o[S(0x31a)]==='push'},SAVE],'sum':o=>(o[S(0x31a)]||S(0x3aa))+'\x20'+(o['scope']||S(0x2cc))+'.'+(o[S(0x262)]||'?')},'pc.notify':{'title':S(0x39a),'group':'pc','icon':'bell','fields':[{'k':'title','label':S(0x3a0),'type':'text'},{'k':S(0x23a),'label':S(0x2ba),'type':'area','rows':0x2}],'sum':o=>o[S(0x31f)]||o[S(0x23a)]||''},'pc.type':{'title':S(0x36e),'group':'pc','icon':'type','fields':[{'k':S(0x23a),'label':S(0x2ba),'type':S(0x2b8),'rows':0x3},{'k':S(0x20a),'label':'Пауза\x20между\x20символами,\x20мс','type':S(0x211),'def':0xa}],'sum':o=>o[S(0x23a)]||''},'pc.key':{'title':S(0x335),'group':'pc','icon':S(0x1c7),'fields':[{'k':S(0x262),'label':S(0x1c3),'type':'hotkey','hint':'Например\x20Enter,\x20Ctrl+C,\x20Alt+Tab,\x20Win+D'},{'k':'repeat','label':'Повторить\x20раз','type':S(0x211),'def':0x1}],'sum':o=>o[S(0x262)]||''},'pc.click':{'title':S(0x1f4),'group':'pc','icon':S(0x29f),'fields':[{'k':S(0x1fd),'label':S(0x2d4),'type':'select','def':S(0x225),'opts':[[S(0x225),S(0x218)],[S(0x234),S(0x263)],['middle',S(0x1d0)]]},{'k':'x','label':'X','type':S(0x23a),'ph':'пусто\x20—\x20где\x20курсор','pickXY':!![]},{'k':'y','label':'Y','type':S(0x23a),'ph':S(0x22c)},{'k':S(0x235),'label':S(0x392),'type':S(0x211),'def':0x1}],'sum':o=>o['x']||o['y']?'('+(o['x']||'·')+',\x20'+(o['y']||'·')+')':S(0x323)},'pc.move':{'title':S(0x3b3),'group':'pc','icon':'move','fields':[{'k':'x','label':'X','type':S(0x23a),'pickXY':!![]},{'k':'y','label':'Y','type':S(0x23a)}],'sum':o=>'('+(o['x']??0x0)+',\x20'+(o['y']??0x0)+')'},'pc.scroll':{'title':S(0x36c),'group':'pc','icon':'mouse','fields':[{'k':'amount','label':'Щелчков\x20(минус\x20—\x20вниз)','type':S(0x211),'def':-0x3},{'k':S(0x288),'label':S(0x320),'type':S(0x1ec),'def':'v','opts':[['v',S(0x340)],['h',S(0x2ff)]]}]},'pc.run':{'title':S(0x20e),'group':'pc','icon':S(0x24a),'ports':[S(0x270),S(0x381)],'fields':[{'k':S(0x332),'label':'Программа\x20или\x20команда','type':'file','ph':S(0x274)},{'k':S(0x200),'label':S(0x1ea),'type':S(0x23a)},{'k':S(0x271),'label':S(0x282),'type':'select','def':S(0x1e3),'opts':[[S(0x1e3),'напрямую'],[S(0x332),'cmd'],['powershell',S(0x28e)]]},{'k':S(0x347),'label':S(0x256),'type':'folder'},{'k':S(0x362),'label':S(0x202),'type':S(0x1f0)},{'k':S(0x1e1),'label':'Не\x20дольше,\x20сек','type':'num','def':0x12c,'show':o=>o['wait']},{...SAVE,'show':o=>o[S(0x362)],'hint':'Объект:\x20.exitCode,\x20.stdout,\x20.stderr'}],'sum':o=>o[S(0x332)]||''},'pc.open':{'title':S(0x217),'group':'pc','icon':S(0x22b),'fields':[{'k':S(0x3a6),'label':'Путь\x20или\x20адрес','type':S(0x29e),'ph':S(0x3ca)}],'sum':o=>o[S(0x3a6)]||''},'pc.window.find':{'title':S(0x3ad),'group':'pc','icon':S(0x26f),'ports':[S(0x1eb),S(0x34b)],'fields':[{'k':S(0x31f),'label':S(0x2ee),'type':S(0x23a),'pickWin':!![]},{'k':S(0x34c),'label':S(0x20c),'type':S(0x23a)},{...SAVE,'def':S(0x267),'hint':S(0x350)}]},'pc.window.focus':{'title':S(0x26b),'group':'pc','icon':'focus','fields':[HWND]},'pc.window.state':{'title':S(0x224),'group':'pc','icon':S(0x1bf),'fields':[HWND,{'k':'state','label':S(0x2e6),'type':'select','def':'restore','opts':[[S(0x259),S(0x2c1)],[S(0x203),'развернуть'],['minimize',S(0x345)]]}]},'pc.window.close':{'title':S(0x3b7),'group':'pc','icon':'x-square','fields':[HWND]},'pc.screenshot':{'title':'Снимок\x20экрана','group':'pc','icon':S(0x24d),'fields':[{'k':'all','label':S(0x385),'type':S(0x1f0)},{'k':S(0x29e),'label':S(0x398),'type':'text','ph':'пусто\x20—\x20Изображения\x5cOmniDesk\x20Bots'},{...SAVE,'def':S(0x2fc),'hint':'Путь\x20к\x20PNG\x20—\x20его\x20можно\x20отправить\x20«Telegram:\x20фото».'}]},'pc.findImage':{'title':S(0x1d7),'group':'pc','icon':S(0x1d3),'ports':['found',S(0x34b)],'fields':[{'k':'image','label':S(0x330),'type':S(0x29e)},{'k':S(0x244),'label':S(0x2d8),'type':S(0x211),'def':0.85},{'k':S(0x362),'label':S(0x298),'type':S(0x211),'def':0x0},{'k':S(0x35d),'label':'Кликнуть\x20по\x20найденному','type':S(0x1f0)},{...SAVE,'def':S(0x304),'hint':'Объект:\x20.x,\x20.y\x20(центр),\x20.w,\x20.h'}]},'pc.clipboard.get':{'title':S(0x276),'group':'pc','icon':S(0x294),'fields':[{...SAVE,'def':S(0x35e)}]},'pc.clipboard.set':{'title':S(0x27f),'group':'pc','icon':'clipboard-copy','fields':[{'k':S(0x23a),'label':S(0x2ba),'type':S(0x2b8),'rows':0x2}]},'pc.file.read':{'title':S(0x38f),'group':S(0x29e),'icon':S(0x1c2),'fields':[{'k':S(0x2d5),'label':'Файл','type':'file'},{...SAVE,'def':S(0x23a)}]},'pc.file.write':{'title':S(0x272),'group':S(0x29e),'icon':'file-pen','fields':[{'k':S(0x2d5),'label':S(0x382),'type':'text','ph':'C:\x5cжурнал.txt'},{'k':'text','label':'Текст','type':S(0x2b8),'rows':0x3},{'k':S(0x26e),'label':S(0x2c5),'type':S(0x1f0),'def':!![]},{'k':S(0x33c),'label':S(0x1dd),'type':S(0x1f0),'def':!![]}]},'pc.file.op':{'title':S(0x210),'group':S(0x29e),'icon':'folder-input','fields':[{'k':'op','label':'Действие','type':S(0x1ec),'def':S(0x38c),'opts':[[S(0x38c),'переместить'],[S(0x2d1),'копировать'],['delete',S(0x277)]]},{'k':'from','label':S(0x2fb),'type':S(0x23a),'ph':S(0x369)},{'k':'to','label':S(0x2f8),'type':S(0x2b5),'show':o=>(o['op']||S(0x38c))!==S(0x229)},SAVE]},'pc.http':{'title':'HTTP-запрос','group':S(0x29e),'icon':S(0x24c),'ports':[S(0x270),'fail'],'fields':[{'k':S(0x30e),'label':S(0x2a5),'type':'select','def':S(0x39b),'opts':[['GET','GET'],[S(0x356),S(0x356)],[S(0x2da),'PUT'],[S(0x222),'PATCH'],[S(0x1ce),S(0x1ce)]]},{'k':'url','label':S(0x3ba),'type':'text','ph':'https://api.example.com/…'},{'k':S(0x32d),'label':'Заголовки','type':S(0x2b8),'rows':0x2,'ph':S(0x313)},{'k':S(0x391),'label':S(0x27a),'type':S(0x2b8),'rows':0x3,'show':o=>(o[S(0x30e)]||S(0x39b))!==S(0x39b)},{...SAVE,'def':S(0x314),'hint':'Объект:\x20.status,\x20.ok,\x20.body,\x20.json'}],'sum':o=>(o[S(0x30e)]||S(0x39b))+'\x20'+(o[S(0x1d6)]||'')},'telegram.send':{'title':S(0x22f),'group':S(0x2e3),'icon':'send','fields':[{'k':S(0x23a),'label':S(0x2ba),'type':S(0x2b8),'rows':0x4,'ph':S(0x344)},TG_CHAT,TG_PARSE,TG_BUTTONS,{'k':S(0x1c7),'label':S(0x2f6),'type':S(0x2b8),'rows':0x2,'ph':'Помощь\x20;\x20Настройки','hint':S(0x2c4)},{'k':S(0x361),'label':S(0x1d9),'type':'bool'},{'k':S(0x1db),'label':S(0x386),'type':S(0x1f0)},{'k':S(0x228),'label':S(0x310),'type':S(0x1f0)},SAVE],'sum':o=>o['text']||''},'telegram.photo':{'title':S(0x341),'group':S(0x2e3),'icon':S(0x233),'fields':[{'k':'photo','label':S(0x280),'type':'file','ph':S(0x1dc)},{'k':S(0x31d),'label':S(0x37f),'type':S(0x23a)},TG_CHAT,TG_BUTTONS,SAVE]},'telegram.document':{'title':S(0x221),'group':S(0x2e3),'icon':S(0x2a0),'fields':[{'k':S(0x29e),'label':S(0x359),'type':'file'},{'k':'caption','label':'Подпись','type':S(0x23a)},TG_CHAT,SAVE]},'telegram.edit':{'title':S(0x336),'group':S(0x2e3),'icon':S(0x343),'fields':[{'k':'text','label':S(0x339),'type':'area','rows':0x3},{'k':'messageId','label':S(0x346),'type':S(0x23a),'ph':'пусто\x20—\x20то,\x20под\x20которым\x20нажали\x20кнопку'},TG_CHAT,TG_PARSE,TG_BUTTONS]},'telegram.answer':{'title':S(0x2cb),'group':S(0x2e3),'icon':S(0x299),'fields':[{'k':S(0x23a),'label':S(0x1cd),'type':S(0x23a)},{'k':S(0x36b),'label':'Окном,\x20а\x20не\x20подсказкой','type':S(0x1f0)}]},'telegram.broadcast':{'title':'Telegram:\x20рассылка','group':S(0x2e3),'icon':S(0x1e6),'fields':[{'k':'text','label':S(0x2ba),'type':S(0x2b8),'rows':0x3},SAVE],'help':S(0x3bb)},'telegram.subscribe':{'title':'Telegram:\x20подписка','group':S(0x2e3),'icon':S(0x28f),'fields':[{'k':S(0x31a),'label':S(0x333),'type':S(0x1ec),'def':S(0x373),'opts':[[S(0x373),S(0x25e)],['remove','отписать']]},TG_CHAT]},'discord.reply':{'title':'Discord:\x20ответить','group':'discord','icon':'reply','fields':[...DC_MSG,{'k':'ephemeral','label':S(0x36d),'type':S(0x1f0)},SAVE],'sum':o=>o[S(0x1e2)]||o[S(0x26c)]||''},'discord.send':{'title':S(0x260),'group':S(0x3a8),'icon':S(0x306),'fields':[{'k':'channelId','label':'Канал\x20(ID)','type':S(0x23a),'ph':'пусто\x20—\x20канал\x20события'},...DC_MSG,SAVE],'sum':o=>o[S(0x1e2)]||o[S(0x26c)]||''},'discord.dm':{'title':S(0x252),'group':S(0x3a8),'icon':S(0x2ea),'fields':[{'k':S(0x246),'label':S(0x39e),'type':S(0x23a),'ph':'пусто\x20—\x20автор\x20события'},...DC_MSG]},'discord.react':{'title':S(0x1f3),'group':S(0x3a8),'icon':S(0x26d),'fields':[{'k':'emoji','label':S(0x297),'type':S(0x23a),'ph':'👍'},{'k':S(0x21f),'label':S(0x232),'type':S(0x23a),'ph':S(0x22d)},{'k':'messageId','label':S(0x2bb),'type':'text','ph':S(0x22d)}]},'discord.role':{'title':'Discord:\x20роль','group':S(0x3a8),'icon':S(0x326),'fields':[{'k':'action','label':'Действие','type':S(0x1ec),'def':'add','opts':[[S(0x373),'выдать'],['remove',S(0x1df)]]},{'k':S(0x23f),'label':S(0x32c),'type':S(0x23a)},{'k':S(0x246),'label':S(0x250),'type':S(0x23a),'ph':S(0x1c4)},{'k':S(0x201),'label':'Сервер','type':S(0x23a),'ph':S(0x22d)}]}};export function portsOf(o){const j=S,l=NODES[o[j(0x2ad)]];if(!l)return[j(0x270)];const D=l['ports'];if(typeof D===j(0x353))return D(o[j(0x2e9)]||{});return D||['out'];}export const portLabel=o=>o[S(0x2b4)]('c:')?o['slice'](0x2):PORT_LABELS[o]||o;export function defaults(o){const g=S,l={};for(const D of NODES[o]?.['fields']||[])if(D[g(0x3be)]!==undefined)l[D['k']]=D['def'];return l;}const n=(o,l,D,W,J={},z)=>({'id':o,'type':l,'x':D,'y':W,'label':z,'props':{...defaults(l),...J}}),e=(o,l,D=S(0x270))=>({'from':o,'port':D,'to':l});export const TEMPLATES=[{'id':'empty','title':'Пустой\x20бот','icon':S(0x29e),'desc':S(0x2ce),'make':()=>({'nodes':[n('t1',S(0x3a5),0x50,0x3c)],'edges':[]})},{'id':S(0x230),'title':S(0x2f7),'icon':S(0x2f0),'desc':S(0x365),'make':()=>({'nodes':[n('t1',S(0x1cc),0x50,0x3c,{'every':0x2d,'unit':'m'}),n('a1',S(0x207),0x50,0xdc,{'title':S(0x2db),'text':'Встань,\x20разомнись\x20и\x20попей\x20воды\x20💧'})],'edges':[e('t1','a1')]})},{'id':'hotkey-text','title':'Шаблон\x20текста\x20по\x20клавише','icon':'keyboard','desc':S(0x2c3),'make':()=>({'nodes':[n('t1',S(0x37d),0x50,0x3c,{'combo':'Ctrl+Alt+P'}),n('a1',S(0x3a2),0x50,0xdc,{'text':S(0x33d)})],'edges':[e('t1','a1')]})},{'id':'downloads','title':S(0x261),'icon':S(0x368),'desc':'PDF\x20из\x20«Загрузок»\x20→\x20«Документы\x5cPDF»','make':()=>({'nodes':[n('t1',S(0x3cb),0x50,0x3c,{'path':'%USERPROFILE%\x5cDownloads','filter':S(0x26a),'events':'created'}),n('a1',S(0x399),0x50,0xf0,{'op':S(0x38c),'from':S(0x369),'to':S(0x1ed)}),n('a2',S(0x207),0x50,0x190,{'title':S(0x2d0),'text':'Перенёс\x20{{event.name}}'})],'edges':[e('t1','a1'),e('a1','a2')]})},{'id':S(0x21b),'title':S(0x372),'icon':S(0x306),'desc':'/start\x20и\x20ответ\x20на\x20любое\x20сообщение','make':()=>({'nodes':[n('t1',S(0x29a),0x3c,0x3c,{'command':S(0x1fe)}),n('a1',S(0x2c7),0x3c,0xf0,{'text':S(0x301),'buttons':S(0x3a7)}),n('t2',S(0x397),0x154,0x3c),n('a2','telegram.send',0x154,0xf0,{'text':'Ты\x20написал:\x20{{event.text}}','reply':!![]}),n('t3','telegram.callback',0x26c,0x3c,{'data':S(0x23b)}),n('a3','telegram.send',0x26c,0xf0,{'text':S(0x236)})],'edges':[e('t1','a1'),e('t2','a2'),e('t3','a3')]})},{'id':S(0x307),'title':S(0x3bc),'icon':S(0x1c8),'desc':S(0x1f8),'make':()=>({'nodes':[n('t1',S(0x397),0x50,0x3c),n('a1',S(0x206),0x50,0xe6,{'prompt':S(0x20d),'system':'Ты\x20дружелюбный\x20помощник.\x20Отвечай\x20кратко,\x20по-русски.','memory':0xa,'saveTo':'answer'}),n('a2','telegram.send',0x50,0x1ae,{'text':S(0x327),'reply':!![]})],'edges':[e('t1','a1'),e('a1','a2')]})},{'id':'tg-pc','title':S(0x37a),'icon':S(0x2c6),'desc':S(0x258),'make':()=>({'nodes':[n('t1',S(0x29a),0x50,0x3c,{'command':'shot','adminOnly':!![]}),n('a1',S(0x324),0x50,0xf0,{'saveTo':'shot'}),n('a2',S(0x379),0x50,0x190,{'photo':S(0x1dc),'caption':'Экран\x20в\x20{{now}}'})],'edges':[e('t1','a1'),e('a1','a2')]})},{'id':'dc-ping','title':'Discord:\x20/ping','icon':'message-circle','desc':S(0x1ff),'make':()=>({'nodes':[n('t1','discord.slash',0x50,0x3c,{'command':'ping','description':'Проверить\x20бота'}),n('a1',S(0x3a9),0x50,0x104,{'content':S(0x308)})],'edges':[e('t1','a1')]})}];
+const SAVE = {
+    k: 'saveTo',
+    label: 'Сохранить результат в переменную',
+    type: 'var',
+    ph: 'result',
+  },
+  ADMIN = {
+    k: 'adminOnly',
+    label: 'Только для админов (список в «Подключениях»)',
+    type: 'bool',
+  },
+  MATCH = {
+    k: 'match',
+    label: 'Как сравнивать',
+    type: 'select',
+    def: 'contains',
+    opts: [
+      ['contains', 'содержит'],
+      ['exact', 'совпадает целиком'],
+      ['starts', 'начинается с'],
+      ['regex', 'регулярное выражение'],
+    ],
+  },
+  TG_CHAT = {
+    k: 'chatId',
+    label: 'Чат (chatId)',
+    type: 'text',
+    ph: 'пусто — тот, откуда пришло сообщение',
+  },
+  TG_PARSE = {
+    k: 'parseMode',
+    label: 'Разметка',
+    type: 'select',
+    def: 'none',
+    opts: [
+      ['none', 'обычный текст'],
+      ['HTML', 'HTML (<b>, <i>, <a>)'],
+      ['MarkdownV2', 'MarkdownV2'],
+    ],
+  },
+  TG_BUTTONS = {
+    k: 'buttons',
+    label: 'Кнопки под сообщением',
+    type: 'area',
+    rows: 3,
+    ph: 'Да|yes ; Нет|no\nСайт|https://example.com',
+    hint: 'Строка — ряд кнопок, кнопки в ряду через «;». «Текст|данные» — нажатие запустит триггер «Нажата кнопка», «Текст|https://…» — ссылка.',
+  },
+  DC_MSG = [
+    {
+      k: 'content',
+      label: 'Текст',
+      type: 'area',
+      rows: 3,
+    },
+    {
+      k: 'embedTitle',
+      label: 'Карточка: заголовок',
+      type: 'text',
+    },
+    {
+      k: 'embedText',
+      label: 'Карточка: текст',
+      type: 'area',
+      rows: 2,
+    },
+    {
+      k: 'embedColor',
+      label: 'Карточка: цвет',
+      type: 'text',
+      ph: '#7c5cff',
+    },
+    {
+      k: 'buttons',
+      label: 'Кнопки',
+      type: 'area',
+      rows: 2,
+      ph: 'Принять|accept ; Отказаться|decline',
+      hint: 'Строка — ряд (до 5), кнопки через «;». «Текст|id» — триггер «Нажата кнопка», «Текст|https://…» — ссылка.',
+    },
+  ],
+  HWND = {
+    k: 'hwnd',
+    label: 'Окно',
+    type: 'expr',
+    ph: 'win.hwnd',
+    hint: 'Переменная из «Найти окно» (например win или win.hwnd) или число hwnd.',
+  },
+  EV = {
+    common: ['event.source'],
+    tg: [
+      'event.text',
+      'event.chatId',
+      'event.userId',
+      'event.user',
+      'event.username',
+      'event.messageId',
+      'event.isAdmin',
+    ],
+    dc: [
+      'event.text',
+      'event.channelId',
+      'event.guildId',
+      'event.userId',
+      'event.user',
+      'event.messageId',
+      'event.isAdmin',
+    ],
+  };
+export const GROUPS = [
+  {
+    id: 'trigger',
+    title: 'Триггеры — с чего начать',
+    icon: 'zap',
+  },
+  {
+    id: 'logic',
+    title: 'Логика и переменные',
+    icon: 'git-branch',
+  },
+  {
+    id: 'pc',
+    title: 'Компьютер',
+    icon: 'monitor',
+  },
+  {
+    id: 'file',
+    title: 'Файлы и сеть',
+    icon: 'folder',
+  },
+  {
+    id: 'ai',
+    title: 'ИИ и данные',
+    icon: 'sparkles',
+  },
+  {
+    id: 'telegram',
+    title: 'Telegram',
+    icon: 'send',
+  },
+  {
+    id: 'discord',
+    title: 'Discord',
+    icon: 'message-circle',
+  },
+];
+export const PORT_LABELS = {
+  out: 'далее',
+  true: 'да',
+  false: 'нет',
+  body: 'повторять',
+  done: 'после цикла',
+  try: 'попробовать',
+  catch: 'если ошибка',
+  found: 'найдено',
+  notFound: 'не найдено',
+  fail: 'ошибка',
+  default: 'иначе',
+};
+export const NODES = {
+  'core.manual': {
+    title: 'Запуск вручную',
+    group: 'trigger',
+    icon: 'play',
+    trigger: true,
+    help: 'Кнопка «Тест» и узел «Запустить бота» начинают отсюда.',
+    fields: [
+      {
+        k: 'single',
+        label: 'Не начинать, пока идёт прошлый запуск',
+        type: 'bool',
+      },
+    ],
+    vars: EV.common,
+  },
+  'pc.hotkey': {
+    title: 'Горячая клавиша',
+    group: 'trigger',
+    icon: 'keyboard',
+    trigger: true,
+    fields: [
+      {
+        k: 'combo',
+        label: 'Сочетание',
+        type: 'hotkey',
+      },
+      {
+        k: 'single',
+        label: 'Не начинать, пока идёт прошлый запуск',
+        type: 'bool',
+        def: true,
+      },
+    ],
+    vars: ['event.combo'],
+    sum: (o) => o.combo || 'не задано',
+  },
+  'pc.schedule': {
+    title: 'По расписанию',
+    group: 'trigger',
+    icon: 'clock',
+    trigger: true,
+    fields: [
+      {
+        k: 'mode',
+        label: 'Когда',
+        type: 'select',
+        def: 'interval',
+        opts: [
+          ['interval', 'каждые N секунд/минут/часов'],
+          ['daily', 'в определённое время'],
+        ],
+      },
+      {
+        k: 'every',
+        label: 'Каждые',
+        type: 'num',
+        def: 5,
+        show: (o) => (o.mode || 'interval') === 'interval',
+      },
+      {
+        k: 'unit',
+        label: 'Единица',
+        type: 'select',
+        def: 'm',
+        opts: [
+          ['s', 'секунд'],
+          ['m', 'минут'],
+          ['h', 'часов'],
+        ],
+        show: (o) => (o.mode || 'interval') === 'interval',
+      },
+      {
+        k: 'now',
+        label: 'Сработать сразу при включении бота',
+        type: 'bool',
+        show: (o) => (o.mode || 'interval') === 'interval',
+      },
+      {
+        k: 'time',
+        label: 'Время',
+        type: 'time',
+        def: '09:00',
+        show: (o) => o.mode === 'daily',
+      },
+      {
+        k: 'days',
+        label: 'Дни недели',
+        type: 'days',
+        def: '1234567',
+        show: (o) => o.mode === 'daily',
+      },
+    ],
+    vars: ['event.time', 'event.date'],
+    sum: (o) =>
+      o.mode === 'daily'
+        ? 'в ' + (o.time || '09:00')
+        : 'каждые ' +
+          (o.every ?? 5) +
+          ' ' +
+          {
+            s: 'сек',
+            m: 'мин',
+            h: 'ч',
+          }[o.unit || 'm'],
+  },
+  'pc.start': {
+    title: 'При включении бота',
+    group: 'trigger',
+    icon: 'power',
+    trigger: true,
+    help: 'Срабатывает один раз, когда бот включается (в том числе при старте OmniDesk с автозапуском).',
+    vars: EV.common,
+  },
+  'pc.idle': {
+    title: 'Компьютер простаивает',
+    group: 'trigger',
+    icon: 'coffee',
+    trigger: true,
+    fields: [
+      {
+        k: 'seconds',
+        label: 'Без мыши и клавиатуры, секунд',
+        type: 'num',
+        def: 300,
+      },
+    ],
+    help: 'Срабатывает один раз, когда простой достиг порога; снова — после того как вы вернулись.',
+    vars: ['event.seconds'],
+    sum: (o) => (o.seconds ?? 300) + ' с без активности',
+  },
+  'pc.process': {
+    title: 'Программа запущена/закрыта',
+    group: 'trigger',
+    icon: 'app-window',
+    trigger: true,
+    fields: [
+      {
+        k: 'name',
+        label: 'Процесс',
+        type: 'text',
+        ph: 'notepad или chrome.exe',
+      },
+      {
+        k: 'event',
+        label: 'Событие',
+        type: 'select',
+        def: 'start',
+        opts: [
+          ['start', 'запустилась'],
+          ['stop', 'закрылась'],
+          ['both', 'и то, и другое'],
+        ],
+      },
+    ],
+    vars: ['event.kind', 'event.name'],
+    sum: (o) => o.name || 'не задано',
+  },
+  'pc.window': {
+    title: 'Переключились на окно',
+    group: 'trigger',
+    icon: 'panel-top',
+    trigger: true,
+    fields: [
+      {
+        k: 'title',
+        label: 'Заголовок содержит',
+        type: 'text',
+      },
+      {
+        k: 'process',
+        label: 'Процесс',
+        type: 'text',
+        ph: 'например steam',
+      },
+    ],
+    vars: ['event.title', 'event.process', 'event.hwnd'],
+  },
+  'pc.file': {
+    title: 'Файл в папке',
+    group: 'trigger',
+    icon: 'folder-search',
+    trigger: true,
+    fields: [
+      {
+        k: 'path',
+        label: 'Папка',
+        type: 'folder',
+        ph: '%USERPROFILE%\\Downloads',
+      },
+      {
+        k: 'filter',
+        label: 'Маска',
+        type: 'text',
+        ph: '*.pdf',
+        def: '*',
+      },
+      {
+        k: 'events',
+        label: 'Событие',
+        type: 'select',
+        def: 'created',
+        opts: [
+          ['created', 'появился'],
+          ['changed', 'изменился'],
+          ['deleted', 'удалён'],
+          ['renamed', 'переименован'],
+          ['all', 'любое'],
+        ],
+      },
+      {
+        k: 'subdirs',
+        label: 'Включая подпапки',
+        type: 'bool',
+      },
+    ],
+    vars: ['event.path', 'event.name', 'event.ext', 'event.dir', 'event.kind'],
+    sum: (o) => o.path || 'папка не выбрана',
+  },
+  'pc.clipboard': {
+    title: 'Скопирован текст',
+    group: 'trigger',
+    icon: 'clipboard',
+    trigger: true,
+    fields: [
+      {
+        k: 'pattern',
+        label: 'Только если текст…',
+        type: 'text',
+        ph: 'пусто — любой',
+      },
+      MATCH,
+    ],
+    vars: ['event.text', 'event.match'],
+  },
+  'pc.usb': {
+    title: 'Флешка подключена',
+    group: 'trigger',
+    icon: 'usb',
+    trigger: true,
+    fields: [
+      {
+        k: 'event',
+        label: 'Событие',
+        type: 'select',
+        def: 'inserted',
+        opts: [
+          ['inserted', 'подключена'],
+          ['removed', 'извлечена'],
+          ['both', 'и то, и другое'],
+        ],
+      },
+    ],
+    vars: ['event.drive', 'event.label', 'event.kind'],
+  },
+  'pc.webhook': {
+    title: 'Вебхук (HTTP-запрос)',
+    group: 'trigger',
+    icon: 'webhook',
+    trigger: true,
+    fields: [
+      {
+        k: 'key',
+        label: 'Ключ в адресе',
+        type: 'text',
+        ph: 'пусто — id узла',
+      },
+      {
+        k: 'port',
+        label: 'Порт',
+        type: 'num',
+        def: 48090,
+      },
+      {
+        k: 'lan',
+        label: 'Принимать из локальной сети (не только с этого ПК)',
+        type: 'bool',
+      },
+      {
+        k: 'wait',
+        label: 'Ждать цепочку и вернуть ответ из «Ответ вебхуку»',
+        type: 'bool',
+      },
+    ],
+    help: 'Адрес: http://127.0.0.1:<порт>/hook/<ключ>. Тело и параметры — в event.body, event.json, event.query.',
+    vars: ['event.method', 'event.body', 'event.json', 'event.query', 'event.headers'],
+  },
+  'telegram.command': {
+    title: 'Telegram: команда',
+    group: 'trigger',
+    icon: 'terminal',
+    trigger: true,
+    fields: [
+      {
+        k: 'command',
+        label: 'Команда',
+        type: 'text',
+        ph: '/start',
+        hint: 'Пусто — любая команда. Текст после команды — в event.args.',
+      },
+      {
+        k: 'chatType',
+        label: 'Где',
+        type: 'select',
+        def: 'any',
+        opts: [
+          ['any', 'везде'],
+          ['private', 'только в личке'],
+          ['group', 'только в группах'],
+        ],
+      },
+      ADMIN,
+    ],
+    vars: [...EV.tg, 'event.command', 'event.args'],
+    sum: (o) => (o.command ? '/' + String(o.command).replace(/^\//, '') : 'любая команда'),
+  },
+  'telegram.text': {
+    title: 'Telegram: сообщение',
+    group: 'trigger',
+    icon: 'message-square',
+    trigger: true,
+    fields: [
+      {
+        k: 'pattern',
+        label: 'Текст',
+        type: 'text',
+        ph: 'пусто — любое сообщение',
+      },
+      MATCH,
+      {
+        k: 'commands',
+        label: 'Реагировать и на /команды',
+        type: 'bool',
+      },
+      {
+        k: 'chatType',
+        label: 'Где',
+        type: 'select',
+        def: 'any',
+        opts: [
+          ['any', 'везде'],
+          ['private', 'только в личке'],
+          ['group', 'только в группах'],
+        ],
+      },
+      ADMIN,
+    ],
+    vars: [...EV.tg, 'event.match'],
+    sum: (o) => o.pattern || 'любое сообщение',
+  },
+  'telegram.callback': {
+    title: 'Telegram: нажата кнопка',
+    group: 'trigger',
+    icon: 'mouse-pointer-click',
+    trigger: true,
+    fields: [
+      {
+        k: 'data',
+        label: 'Данные кнопки',
+        type: 'text',
+        ph: 'пусто — любая кнопка',
+      },
+      MATCH,
+      ADMIN,
+    ],
+    help: 'Данные — то, что после «|» в поле «Кнопки». Отвечать на нажатие необязательно — бот подтвердит сам.',
+    vars: [...EV.tg, 'event.data'],
+    sum: (o) => o.data || 'любая кнопка',
+  },
+  'telegram.file': {
+    title: 'Telegram: прислали файл',
+    group: 'trigger',
+    icon: 'paperclip',
+    trigger: true,
+    fields: [
+      {
+        k: 'kinds',
+        label: 'Тип',
+        type: 'select',
+        def: 'any',
+        opts: [
+          ['any', 'любой'],
+          ['photo', 'фото'],
+          ['document', 'документ'],
+          ['voice', 'голосовое'],
+          ['video', 'видео'],
+          ['audio', 'аудио'],
+        ],
+      },
+      ADMIN,
+    ],
+    vars: [...EV.tg, 'event.fileId', 'event.fileName', 'event.fileKind'],
+  },
+  'discord.slash': {
+    title: 'Discord: слэш-команда',
+    group: 'trigger',
+    icon: 'slash',
+    trigger: true,
+    fields: [
+      {
+        k: 'command',
+        label: 'Команда',
+        type: 'text',
+        ph: 'ping',
+        hint: 'Латиница в нижнем регистре, цифры, «-», «_».',
+      },
+      {
+        k: 'description',
+        label: 'Описание в Discord',
+        type: 'text',
+      },
+      {
+        k: 'options',
+        label: 'Параметры',
+        type: 'area',
+        rows: 2,
+        ph: 'город!:Название города\nдни:Сколько дней',
+        hint: 'По одному в строке «имя:описание», «!» после имени — обязательный. Значения — event.options.имя',
+      },
+      {
+        k: 'ephemeral',
+        label: 'Ответ видит только автор',
+        type: 'bool',
+      },
+      ADMIN,
+    ],
+    vars: [...EV.dc, 'event.command', 'event.options'],
+    sum: (o) => '/' + (o.command || '…'),
+  },
+  'discord.message': {
+    title: 'Discord: сообщение',
+    group: 'trigger',
+    icon: 'message-circle',
+    trigger: true,
+    fields: [
+      {
+        k: 'pattern',
+        label: 'Текст',
+        type: 'text',
+        ph: '!привет — пусто: любое',
+      },
+      MATCH,
+      {
+        k: 'channelId',
+        label: 'Только в канале (ID)',
+        type: 'text',
+      },
+      ADMIN,
+    ],
+    help: 'Чтобы бот видел текст, в Discord Developer Portal → Bot включите «Message Content Intent».',
+    vars: [...EV.dc, 'event.match', 'event.isDm'],
+    sum: (o) => o.pattern || 'любое сообщение',
+  },
+  'discord.button': {
+    title: 'Discord: нажата кнопка',
+    group: 'trigger',
+    icon: 'mouse-pointer-click',
+    trigger: true,
+    fields: [
+      {
+        k: 'customId',
+        label: 'ID кнопки',
+        type: 'text',
+        ph: 'пусто — любая',
+      },
+      MATCH,
+    ],
+    vars: [...EV.dc, 'event.customId'],
+  },
+  'discord.join': {
+    title: 'Discord: новый участник',
+    group: 'trigger',
+    icon: 'user-plus',
+    trigger: true,
+    help: 'Нужен «Server Members Intent» в Developer Portal.',
+    vars: ['event.userId', 'event.user', 'event.guildId'],
+  },
+  'discord.reaction': {
+    title: 'Discord: реакция',
+    group: 'trigger',
+    icon: 'smile-plus',
+    trigger: true,
+    fields: [
+      {
+        k: 'emoji',
+        label: 'Эмодзи',
+        type: 'text',
+        ph: '👍 — пусто: любая',
+      },
+    ],
+    vars: [...EV.dc, 'event.emoji'],
+  },
+  'logic.if': {
+    title: 'Если',
+    group: 'logic',
+    icon: 'git-branch',
+    ports: ['true', 'false'],
+    fields: [
+      {
+        k: 'cond',
+        label: 'Условие',
+        type: 'expr',
+        ph: 'event.text contains "привет"',
+        hint: 'Примеры: x > 5 · event.text == "да" · isAdmin and len(event.args) > 0',
+      },
+    ],
+    sum: (o) => o.cond || 'условие не задано',
+  },
+  'logic.switch': {
+    title: 'Выбор по значению',
+    group: 'logic',
+    icon: 'list-tree',
+    fields: [
+      {
+        k: 'value',
+        label: 'Значение',
+        type: 'text',
+        ph: '{{event.data}}',
+      },
+      {
+        k: 'cases',
+        label: 'Варианты (по одному в строке)',
+        type: 'area',
+        rows: 4,
+      },
+    ],
+    ports: (o) => [
+      ...String(o.cases || '')
+        .split('\n')
+        .map((l) => l.trim())
+        .filter(Boolean)
+        .map((l) => 'c:' + l),
+      'default',
+    ],
+  },
+  'logic.set': {
+    title: 'Задать переменную',
+    group: 'logic',
+    icon: 'variable',
+    fields: [
+      {
+        k: 'name',
+        label: 'Переменная',
+        type: 'var',
+        ph: 'count',
+        hint: 'bot.x — живёт, пока бот включён; store.x и ustore.x (на пользователя) — сохраняются навсегда.',
+      },
+      {
+        k: 'mode',
+        label: 'Значение — это',
+        type: 'select',
+        def: 'text',
+        opts: [
+          ['text', 'текст (можно {{вставки}})'],
+          ['expr', 'выражение'],
+        ],
+      },
+      {
+        k: 'value',
+        label: 'Значение',
+        type: 'text',
+      },
+    ],
+    sum: (o) => (o.name ? o.name + ' = ' + (o.value ?? '') : ''),
+  },
+  'logic.wait': {
+    title: 'Подождать',
+    group: 'logic',
+    icon: 'timer',
+    fields: [
+      {
+        k: 'ms',
+        label: 'Сколько',
+        type: 'num',
+        def: 1,
+      },
+      {
+        k: 'unit',
+        label: 'Единица',
+        type: 'select',
+        def: 's',
+        opts: [
+          ['ms', 'мс'],
+          ['s', 'секунд'],
+          ['m', 'минут'],
+        ],
+      },
+    ],
+    sum: (o) =>
+      (o.ms ?? 1) +
+      ' ' +
+      {
+        ms: 'мс',
+        s: 'с',
+        m: 'мин',
+      }[o.unit || 's'],
+  },
+  'logic.loop': {
+    title: 'Повторять',
+    group: 'logic',
+    icon: 'repeat',
+    ports: ['body', 'done'],
+    fields: [
+      {
+        k: 'mode',
+        label: 'Как',
+        type: 'select',
+        def: 'count',
+        opts: [
+          ['count', 'N раз'],
+          ['list', 'для каждого элемента списка'],
+          ['while', 'пока условие верно'],
+          ['forever', 'бесконечно (до остановки)'],
+        ],
+      },
+      {
+        k: 'count',
+        label: 'Сколько раз',
+        type: 'num',
+        def: 3,
+        show: (o) => (o.mode || 'count') === 'count',
+      },
+      {
+        k: 'list',
+        label: 'Список',
+        type: 'expr',
+        ph: 'store.items',
+        show: (o) => o.mode === 'list',
+      },
+      {
+        k: 'cond',
+        label: 'Условие',
+        type: 'expr',
+        show: (o) => o.mode === 'while',
+      },
+      {
+        k: 'var',
+        label: 'Текущий элемент в переменной',
+        type: 'var',
+        def: 'item',
+        show: (o) => o.mode === 'list',
+      },
+    ],
+    help: 'Номер шага — переменная index. «Прервать цикл» выходит досрочно.',
+  },
+  'logic.try': {
+    title: 'Попробовать',
+    group: 'logic',
+    icon: 'shield',
+    ports: ['try', 'catch', 'out'],
+    help: 'Если в ветке «попробовать» ошибка — выполнится «если ошибка», текст ошибки в переменной error.',
+  },
+  'logic.log': {
+    title: 'Записать в журнал',
+    group: 'logic',
+    icon: 'scroll-text',
+    fields: [
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'text',
+        ph: 'Пришло: {{event.text}}',
+      },
+      {
+        k: 'level',
+        label: 'Уровень',
+        type: 'select',
+        def: 'info',
+        opts: [
+          ['info', 'инфо'],
+          ['warn', 'предупреждение'],
+          ['error', 'ошибка'],
+        ],
+      },
+    ],
+    sum: (o) => o.text || '',
+  },
+  'logic.respond': {
+    title: 'Ответ вебхуку / боту',
+    group: 'logic',
+    icon: 'reply',
+    fields: [
+      {
+        k: 'body',
+        label: 'Ответ',
+        type: 'area',
+        rows: 3,
+      },
+    ],
+  },
+  'logic.runBot': {
+    title: 'Запустить бота',
+    group: 'logic',
+    icon: 'bot',
+    fields: [
+      {
+        k: 'bot',
+        label: 'Бот',
+        type: 'pick',
+        pick: 'bots',
+      },
+      {
+        k: 'input',
+        label: 'Передать (event.input)',
+        type: 'text',
+      },
+      {
+        k: 'wait',
+        label: 'Дождаться результата',
+        type: 'bool',
+        def: true,
+      },
+      SAVE,
+    ],
+  },
+  'logic.break': {
+    title: 'Прервать цикл',
+    group: 'logic',
+    icon: 'corner-up-left',
+    ports: [],
+  },
+  'logic.stop': {
+    title: 'Стоп',
+    group: 'logic',
+    icon: 'octagon',
+    ports: [],
+    help: 'Завершает текущий запуск цепочки.',
+  },
+  'logic.comment': {
+    title: 'Заметка',
+    group: 'logic',
+    icon: 'sticky-note',
+    fields: [
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 3,
+      },
+    ],
+    sum: (o) => o.text || '',
+  },
+  'ai.ask': {
+    title: 'Спросить ИИ',
+    group: 'ai',
+    icon: 'sparkles',
+    fields: [
+      {
+        k: 'prompt',
+        label: 'Запрос',
+        type: 'area',
+        rows: 3,
+        ph: '{{event.text}}',
+      },
+      {
+        k: 'system',
+        label: 'Роль / инструкция',
+        type: 'area',
+        rows: 2,
+        ph: 'Ты вежливый помощник, отвечай коротко',
+      },
+      {
+        k: 'memory',
+        label: 'Помнить последних сообщений (0 — без памяти)',
+        type: 'num',
+        def: 0,
+      },
+      {
+        ...SAVE,
+        def: 'answer',
+      },
+    ],
+    help: 'Провайдер, модель и ключи — из модуля «ИИ ассистент».',
+  },
+  'data.store': {
+    title: 'Хранилище',
+    group: 'ai',
+    icon: 'database',
+    fields: [
+      {
+        k: 'scope',
+        label: 'Где',
+        type: 'select',
+        def: 'ustore',
+        opts: [
+          ['ustore', 'у пользователя (ustore)'],
+          ['store', 'общее (store)'],
+        ],
+      },
+      {
+        k: 'action',
+        label: 'Действие',
+        type: 'select',
+        def: 'set',
+        opts: [
+          ['set', 'записать'],
+          ['get', 'прочитать'],
+          ['inc', 'прибавить число'],
+          ['push', 'добавить в список'],
+          ['delete', 'удалить'],
+        ],
+      },
+      {
+        k: 'key',
+        label: 'Ключ',
+        type: 'text',
+      },
+      {
+        k: 'value',
+        label: 'Значение',
+        type: 'text',
+        show: (o) => (o.action || 'set') !== 'delete',
+      },
+      {
+        k: 'max',
+        label: 'Хранить не больше элементов',
+        type: 'num',
+        show: (o) => o.action === 'push',
+      },
+      SAVE,
+    ],
+    sum: (o) => (o.action || 'set') + ' ' + (o.scope || 'ustore') + '.' + (o.key || '?'),
+  },
+  'pc.notify': {
+    title: 'Уведомление',
+    group: 'pc',
+    icon: 'bell',
+    fields: [
+      {
+        k: 'title',
+        label: 'Заголовок',
+        type: 'text',
+      },
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 2,
+      },
+    ],
+    sum: (o) => o.title || o.text || '',
+  },
+  'pc.type': {
+    title: 'Напечатать текст',
+    group: 'pc',
+    icon: 'type',
+    fields: [
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 3,
+      },
+      {
+        k: 'delay',
+        label: 'Пауза между символами, мс',
+        type: 'num',
+        def: 10,
+      },
+    ],
+    sum: (o) => o.text || '',
+  },
+  'pc.key': {
+    title: 'Нажать клавиши',
+    group: 'pc',
+    icon: 'keyboard',
+    fields: [
+      {
+        k: 'key',
+        label: 'Клавиша или сочетание',
+        type: 'hotkey',
+        hint: 'Например Enter, Ctrl+C, Alt+Tab, Win+D',
+      },
+      {
+        k: 'repeat',
+        label: 'Повторить раз',
+        type: 'num',
+        def: 1,
+      },
+    ],
+    sum: (o) => o.key || '',
+  },
+  'pc.click': {
+    title: 'Клик мыши',
+    group: 'pc',
+    icon: 'mouse-pointer-click',
+    fields: [
+      {
+        k: 'button',
+        label: 'Кнопка',
+        type: 'select',
+        def: 'left',
+        opts: [
+          ['left', 'левая'],
+          ['right', 'правая'],
+          ['middle', 'средняя'],
+        ],
+      },
+      {
+        k: 'x',
+        label: 'X',
+        type: 'text',
+        ph: 'пусто — где курсор',
+        pickXY: true,
+      },
+      {
+        k: 'y',
+        label: 'Y',
+        type: 'text',
+        ph: 'пусто — где курсор',
+      },
+      {
+        k: 'count',
+        label: 'Кликов подряд',
+        type: 'num',
+        def: 1,
+      },
+    ],
+    sum: (o) => (o.x || o.y ? '(' + (o.x || '·') + ', ' + (o.y || '·') + ')' : 'там, где курсор'),
+  },
+  'pc.move': {
+    title: 'Переместить мышь',
+    group: 'pc',
+    icon: 'move',
+    fields: [
+      {
+        k: 'x',
+        label: 'X',
+        type: 'text',
+        pickXY: true,
+      },
+      {
+        k: 'y',
+        label: 'Y',
+        type: 'text',
+      },
+    ],
+    sum: (o) => '(' + (o.x ?? 0) + ', ' + (o.y ?? 0) + ')',
+  },
+  'pc.scroll': {
+    title: 'Прокрутить колесо',
+    group: 'pc',
+    icon: 'mouse',
+    fields: [
+      {
+        k: 'amount',
+        label: 'Щелчков (минус — вниз)',
+        type: 'num',
+        def: -3,
+      },
+      {
+        k: 'dir',
+        label: 'Направление',
+        type: 'select',
+        def: 'v',
+        opts: [
+          ['v', 'вертикально'],
+          ['h', 'горизонтально'],
+        ],
+      },
+    ],
+  },
+  'pc.run': {
+    title: 'Запустить программу',
+    group: 'pc',
+    icon: 'square-terminal',
+    ports: ['out', 'fail'],
+    fields: [
+      {
+        k: 'cmd',
+        label: 'Программа или команда',
+        type: 'file',
+        ph: 'notepad.exe',
+      },
+      {
+        k: 'args',
+        label: 'Аргументы',
+        type: 'text',
+      },
+      {
+        k: 'shell',
+        label: 'Через',
+        type: 'select',
+        def: 'none',
+        opts: [
+          ['none', 'напрямую'],
+          ['cmd', 'cmd'],
+          ['powershell', 'PowerShell'],
+        ],
+      },
+      {
+        k: 'cwd',
+        label: 'Рабочая папка',
+        type: 'folder',
+      },
+      {
+        k: 'wait',
+        label: 'Дождаться завершения и получить вывод',
+        type: 'bool',
+      },
+      {
+        k: 'timeout',
+        label: 'Не дольше, сек',
+        type: 'num',
+        def: 300,
+        show: (o) => o.wait,
+      },
+      {
+        ...SAVE,
+        show: (o) => o.wait,
+        hint: 'Объект: .exitCode, .stdout, .stderr',
+      },
+    ],
+    sum: (o) => o.cmd || '',
+  },
+  'pc.open': {
+    title: 'Открыть файл или сайт',
+    group: 'pc',
+    icon: 'external-link',
+    fields: [
+      {
+        k: 'target',
+        label: 'Путь или адрес',
+        type: 'file',
+        ph: 'https://… или C:\\…',
+      },
+    ],
+    sum: (o) => o.target || '',
+  },
+  'pc.window.find': {
+    title: 'Найти окно',
+    group: 'pc',
+    icon: 'app-window',
+    ports: ['found', 'notFound'],
+    fields: [
+      {
+        k: 'title',
+        label: 'Заголовок содержит',
+        type: 'text',
+        pickWin: true,
+      },
+      {
+        k: 'process',
+        label: 'Процесс',
+        type: 'text',
+      },
+      {
+        ...SAVE,
+        def: 'win',
+        hint: 'Объект: .hwnd, .title, .process, .pid',
+      },
+    ],
+  },
+  'pc.window.focus': {
+    title: 'Активировать окно',
+    group: 'pc',
+    icon: 'focus',
+    fields: [HWND],
+  },
+  'pc.window.state': {
+    title: 'Свернуть / развернуть',
+    group: 'pc',
+    icon: 'maximize-2',
+    fields: [
+      HWND,
+      {
+        k: 'state',
+        label: 'Сделать',
+        type: 'select',
+        def: 'restore',
+        opts: [
+          ['restore', 'восстановить'],
+          ['maximize', 'развернуть'],
+          ['minimize', 'свернуть'],
+        ],
+      },
+    ],
+  },
+  'pc.window.close': {
+    title: 'Закрыть окно',
+    group: 'pc',
+    icon: 'x-square',
+    fields: [HWND],
+  },
+  'pc.screenshot': {
+    title: 'Снимок экрана',
+    group: 'pc',
+    icon: 'camera',
+    fields: [
+      {
+        k: 'all',
+        label: 'Все мониторы',
+        type: 'bool',
+      },
+      {
+        k: 'file',
+        label: 'Сохранить в файл',
+        type: 'text',
+        ph: 'пусто — Изображения\\OmniDesk Bots',
+      },
+      {
+        ...SAVE,
+        def: 'shot',
+        hint: 'Путь к PNG — его можно отправить «Telegram: фото».',
+      },
+    ],
+  },
+  'pc.findImage': {
+    title: 'Найти картинку на экране',
+    group: 'pc',
+    icon: 'scan-search',
+    ports: ['found', 'notFound'],
+    fields: [
+      {
+        k: 'image',
+        label: 'Образец (PNG)',
+        type: 'file',
+      },
+      {
+        k: 'threshold',
+        label: 'Точность 0.5–1',
+        type: 'num',
+        def: 0.85,
+      },
+      {
+        k: 'wait',
+        label: 'Ждать появления, сек',
+        type: 'num',
+        def: 0,
+      },
+      {
+        k: 'click',
+        label: 'Кликнуть по найденному',
+        type: 'bool',
+      },
+      {
+        ...SAVE,
+        def: 'pos',
+        hint: 'Объект: .x, .y (центр), .w, .h',
+      },
+    ],
+  },
+  'pc.clipboard.get': {
+    title: 'Взять из буфера',
+    group: 'pc',
+    icon: 'clipboard-paste',
+    fields: [
+      {
+        ...SAVE,
+        def: 'clip',
+      },
+    ],
+  },
+  'pc.clipboard.set': {
+    title: 'Положить в буфер',
+    group: 'pc',
+    icon: 'clipboard-copy',
+    fields: [
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 2,
+      },
+    ],
+  },
+  'pc.file.read': {
+    title: 'Прочитать файл',
+    group: 'file',
+    icon: 'file-text',
+    fields: [
+      {
+        k: 'path',
+        label: 'Файл',
+        type: 'file',
+      },
+      {
+        ...SAVE,
+        def: 'text',
+      },
+    ],
+  },
+  'pc.file.write': {
+    title: 'Записать в файл',
+    group: 'file',
+    icon: 'file-pen',
+    fields: [
+      {
+        k: 'path',
+        label: 'Файл',
+        type: 'text',
+        ph: 'C:\\журнал.txt',
+      },
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 3,
+      },
+      {
+        k: 'append',
+        label: 'Дописать в конец',
+        type: 'bool',
+        def: true,
+      },
+      {
+        k: 'newline',
+        label: 'С новой строки',
+        type: 'bool',
+        def: true,
+      },
+    ],
+  },
+  'pc.file.op': {
+    title: 'Переместить / копировать файл',
+    group: 'file',
+    icon: 'folder-input',
+    fields: [
+      {
+        k: 'op',
+        label: 'Действие',
+        type: 'select',
+        def: 'move',
+        opts: [
+          ['move', 'переместить'],
+          ['copy', 'копировать'],
+          ['delete', 'в корзину'],
+        ],
+      },
+      {
+        k: 'from',
+        label: 'Что',
+        type: 'text',
+        ph: '{{event.path}}',
+      },
+      {
+        k: 'to',
+        label: 'Куда (папка или новый путь)',
+        type: 'folder',
+        show: (o) => (o.op || 'move') !== 'delete',
+      },
+      SAVE,
+    ],
+  },
+  'pc.http': {
+    title: 'HTTP-запрос',
+    group: 'file',
+    icon: 'globe',
+    ports: ['out', 'fail'],
+    fields: [
+      {
+        k: 'method',
+        label: 'Метод',
+        type: 'select',
+        def: 'GET',
+        opts: [
+          ['GET', 'GET'],
+          ['POST', 'POST'],
+          ['PUT', 'PUT'],
+          ['PATCH', 'PATCH'],
+          ['DELETE', 'DELETE'],
+        ],
+      },
+      {
+        k: 'url',
+        label: 'Адрес',
+        type: 'text',
+        ph: 'https://api.example.com/…',
+      },
+      {
+        k: 'headers',
+        label: 'Заголовки',
+        type: 'area',
+        rows: 2,
+        ph: 'Authorization: Bearer …',
+      },
+      {
+        k: 'body',
+        label: 'Тело',
+        type: 'area',
+        rows: 3,
+        show: (o) => (o.method || 'GET') !== 'GET',
+      },
+      {
+        ...SAVE,
+        def: 'resp',
+        hint: 'Объект: .status, .ok, .body, .json',
+      },
+    ],
+    sum: (o) => (o.method || 'GET') + ' ' + (o.url || ''),
+  },
+  'telegram.send': {
+    title: 'Telegram: сообщение',
+    group: 'telegram',
+    icon: 'send',
+    fields: [
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 4,
+        ph: 'Привет, {{event.user}}!',
+      },
+      TG_CHAT,
+      TG_PARSE,
+      TG_BUTTONS,
+      {
+        k: 'keyboard',
+        label: 'Клавиатура вместо обычной',
+        type: 'area',
+        rows: 2,
+        ph: 'Помощь ; Настройки',
+        hint: 'Строка — ряд, кнопки через «;». Нажатие отправляет текст кнопки.',
+      },
+      {
+        k: 'removeKeyboard',
+        label: 'Убрать клавиатуру',
+        type: 'bool',
+      },
+      {
+        k: 'reply',
+        label: 'Ответом на сообщение',
+        type: 'bool',
+      },
+      {
+        k: 'silent',
+        label: 'Без звука',
+        type: 'bool',
+      },
+      SAVE,
+    ],
+    sum: (o) => o.text || '',
+  },
+  'telegram.photo': {
+    title: 'Telegram: фото',
+    group: 'telegram',
+    icon: 'image',
+    fields: [
+      {
+        k: 'photo',
+        label: 'Фото: файл, ссылка или file_id',
+        type: 'file',
+        ph: '{{shot}}',
+      },
+      {
+        k: 'caption',
+        label: 'Подпись',
+        type: 'text',
+      },
+      TG_CHAT,
+      TG_BUTTONS,
+      SAVE,
+    ],
+  },
+  'telegram.document': {
+    title: 'Telegram: файл',
+    group: 'telegram',
+    icon: 'file-up',
+    fields: [
+      {
+        k: 'file',
+        label: 'Файл, ссылка или file_id',
+        type: 'file',
+      },
+      {
+        k: 'caption',
+        label: 'Подпись',
+        type: 'text',
+      },
+      TG_CHAT,
+      SAVE,
+    ],
+  },
+  'telegram.edit': {
+    title: 'Telegram: изменить сообщение',
+    group: 'telegram',
+    icon: 'pencil',
+    fields: [
+      {
+        k: 'text',
+        label: 'Новый текст',
+        type: 'area',
+        rows: 3,
+      },
+      {
+        k: 'messageId',
+        label: 'Сообщение (id)',
+        type: 'text',
+        ph: 'пусто — то, под которым нажали кнопку',
+      },
+      TG_CHAT,
+      TG_PARSE,
+      TG_BUTTONS,
+    ],
+  },
+  'telegram.answer': {
+    title: 'Telegram: ответ на кнопку',
+    group: 'telegram',
+    icon: 'message-square-reply',
+    fields: [
+      {
+        k: 'text',
+        label: 'Всплывающий текст',
+        type: 'text',
+      },
+      {
+        k: 'alert',
+        label: 'Окном, а не подсказкой',
+        type: 'bool',
+      },
+    ],
+  },
+  'telegram.broadcast': {
+    title: 'Telegram: рассылка',
+    group: 'telegram',
+    icon: 'megaphone',
+    fields: [
+      {
+        k: 'text',
+        label: 'Текст',
+        type: 'area',
+        rows: 3,
+      },
+      SAVE,
+    ],
+    help: 'Получают все, кто написал боту /start в личке (и не заблокировал его).',
+  },
+  'telegram.subscribe': {
+    title: 'Telegram: подписка',
+    group: 'telegram',
+    icon: 'user-check',
+    fields: [
+      {
+        k: 'action',
+        label: 'Действие',
+        type: 'select',
+        def: 'add',
+        opts: [
+          ['add', 'подписать на рассылку'],
+          ['remove', 'отписать'],
+        ],
+      },
+      TG_CHAT,
+    ],
+  },
+  'discord.reply': {
+    title: 'Discord: ответить',
+    group: 'discord',
+    icon: 'reply',
+    fields: [
+      ...DC_MSG,
+      {
+        k: 'ephemeral',
+        label: 'Видит только автор (для команд)',
+        type: 'bool',
+      },
+      SAVE,
+    ],
+    sum: (o) => o.content || o.embedTitle || '',
+  },
+  'discord.send': {
+    title: 'Discord: сообщение в канал',
+    group: 'discord',
+    icon: 'send',
+    fields: [
+      {
+        k: 'channelId',
+        label: 'Канал (ID)',
+        type: 'text',
+        ph: 'пусто — канал события',
+      },
+      ...DC_MSG,
+      SAVE,
+    ],
+    sum: (o) => o.content || o.embedTitle || '',
+  },
+  'discord.dm': {
+    title: 'Discord: в личку',
+    group: 'discord',
+    icon: 'mail',
+    fields: [
+      {
+        k: 'userId',
+        label: 'Пользователь (ID)',
+        type: 'text',
+        ph: 'пусто — автор события',
+      },
+      ...DC_MSG,
+    ],
+  },
+  'discord.react': {
+    title: 'Discord: поставить реакцию',
+    group: 'discord',
+    icon: 'smile-plus',
+    fields: [
+      {
+        k: 'emoji',
+        label: 'Эмодзи',
+        type: 'text',
+        ph: '👍',
+      },
+      {
+        k: 'channelId',
+        label: 'Канал',
+        type: 'text',
+        ph: 'пусто — из события',
+      },
+      {
+        k: 'messageId',
+        label: 'Сообщение',
+        type: 'text',
+        ph: 'пусто — из события',
+      },
+    ],
+  },
+  'discord.role': {
+    title: 'Discord: роль',
+    group: 'discord',
+    icon: 'shield-check',
+    fields: [
+      {
+        k: 'action',
+        label: 'Действие',
+        type: 'select',
+        def: 'add',
+        opts: [
+          ['add', 'выдать'],
+          ['remove', 'снять'],
+        ],
+      },
+      {
+        k: 'roleId',
+        label: 'Роль (ID)',
+        type: 'text',
+      },
+      {
+        k: 'userId',
+        label: 'Пользователь',
+        type: 'text',
+        ph: 'пусто — автор события',
+      },
+      {
+        k: 'guildId',
+        label: 'Сервер',
+        type: 'text',
+        ph: 'пусто — из события',
+      },
+    ],
+  },
+};
+export function portsOf(o) {
+  const l = NODES[o.type];
+  if (!l) return ['out'];
+  const ports = l.ports;
+  if (typeof ports === 'function') return ports(o.props || {});
+  return ports || ['out'];
+}
+export const portLabel = (o) => (o.startsWith('c:') ? o.slice(2) : PORT_LABELS[o] || o);
+export function defaults(o) {
+  const l = {};
+  for (const D of NODES[o]?.fields || []) if (D.def !== undefined) l[D.k] = D.def;
+  return l;
+}
+const n = (o, l, D, W, J = {}, z) => ({
+    id: o,
+    type: l,
+    x: D,
+    y: W,
+    label: z,
+    props: {
+      ...defaults(l),
+      ...J,
+    },
+  }),
+  e = (o, l, D = 'out') => ({
+    from: o,
+    port: D,
+    to: l,
+  });
+export const TEMPLATES = [
+  {
+    id: 'empty',
+    title: 'Пустой бот',
+    icon: 'file',
+    desc: 'Только «Запуск вручную»',
+    make: () => ({
+      nodes: [n('t1', 'core.manual', 80, 60)],
+      edges: [],
+    }),
+  },
+  {
+    id: 'reminder',
+    title: 'Напоминание',
+    icon: 'bell-ring',
+    desc: 'Каждые 45 минут — «встань и разомнись»',
+    make: () => ({
+      nodes: [
+        n('t1', 'pc.schedule', 80, 60, {
+          every: 45,
+          unit: 'm',
+        }),
+        n('a1', 'pc.notify', 80, 220, {
+          title: 'Перерыв',
+          text: 'Встань, разомнись и попей воды 💧',
+        }),
+      ],
+      edges: [e('t1', 'a1')],
+    }),
+  },
+  {
+    id: 'hotkey-text',
+    title: 'Шаблон текста по клавише',
+    icon: 'keyboard',
+    desc: 'Ctrl+Alt+P печатает подпись',
+    make: () => ({
+      nodes: [
+        n('t1', 'pc.hotkey', 80, 60, {
+          combo: 'Ctrl+Alt+P',
+        }),
+        n('a1', 'pc.type', 80, 220, {
+          text: 'С уважением,\nИван',
+        }),
+      ],
+      edges: [e('t1', 'a1')],
+    }),
+  },
+  {
+    id: 'downloads',
+    title: 'Сортировка загрузок',
+    icon: 'folder-input',
+    desc: 'PDF из «Загрузок» → «Документы\\PDF»',
+    make: () => ({
+      nodes: [
+        n('t1', 'pc.file', 80, 60, {
+          path: '%USERPROFILE%\\Downloads',
+          filter: '*.pdf',
+          events: 'created',
+        }),
+        n('a1', 'pc.file.op', 80, 240, {
+          op: 'move',
+          from: '{{event.path}}',
+          to: '%USERPROFILE%\\Documents\\PDF',
+        }),
+        n('a2', 'pc.notify', 80, 400, {
+          title: 'Загрузки',
+          text: 'Перенёс {{event.name}}',
+        }),
+      ],
+      edges: [e('t1', 'a1'), e('a1', 'a2')],
+    }),
+  },
+  {
+    id: 'tg-echo',
+    title: 'Telegram: приветствие и эхо',
+    icon: 'send',
+    desc: '/start и ответ на любое сообщение',
+    make: () => ({
+      nodes: [
+        n('t1', 'telegram.command', 60, 60, {
+          command: 'start',
+        }),
+        n('a1', 'telegram.send', 60, 240, {
+          text: 'Привет, {{event.user}}! Напиши что-нибудь 🙂',
+          buttons: 'Как дела?|how',
+        }),
+        n('t2', 'telegram.text', 340, 60),
+        n('a2', 'telegram.send', 340, 240, {
+          text: 'Ты написал: {{event.text}}',
+          reply: true,
+        }),
+        n('t3', 'telegram.callback', 620, 60, {
+          data: 'how',
+        }),
+        n('a3', 'telegram.send', 620, 240, {
+          text: 'Отлично! 👍',
+        }),
+      ],
+      edges: [e('t1', 'a1'), e('t2', 'a2'), e('t3', 'a3')],
+    }),
+  },
+  {
+    id: 'tg-ai',
+    title: 'Telegram: ИИ-собеседник',
+    icon: 'sparkles',
+    desc: 'Отвечает через ИИ и помнит диалог',
+    make: () => ({
+      nodes: [
+        n('t1', 'telegram.text', 80, 60),
+        n('a1', 'ai.ask', 80, 230, {
+          prompt: '{{event.text}}',
+          system: 'Ты дружелюбный помощник. Отвечай кратко, по-русски.',
+          memory: 10,
+          saveTo: 'answer',
+        }),
+        n('a2', 'telegram.send', 80, 430, {
+          text: '{{answer}}',
+          reply: true,
+        }),
+      ],
+      edges: [e('t1', 'a1'), e('a1', 'a2')],
+    }),
+  },
+  {
+    id: 'tg-pc',
+    title: 'Telegram: пульт ПК',
+    icon: 'monitor-smartphone',
+    desc: '/shot — скриншот, только для админов',
+    make: () => ({
+      nodes: [
+        n('t1', 'telegram.command', 80, 60, {
+          command: 'shot',
+          adminOnly: true,
+        }),
+        n('a1', 'pc.screenshot', 80, 240, {
+          saveTo: 'shot',
+        }),
+        n('a2', 'telegram.photo', 80, 400, {
+          photo: '{{shot}}',
+          caption: 'Экран в {{now}}',
+        }),
+      ],
+      edges: [e('t1', 'a1'), e('a1', 'a2')],
+    }),
+  },
+  {
+    id: 'dc-ping',
+    title: 'Discord: /ping',
+    icon: 'message-circle',
+    desc: 'Слэш-команда с ответом',
+    make: () => ({
+      nodes: [
+        n('t1', 'discord.slash', 80, 60, {
+          command: 'ping',
+          description: 'Проверить бота',
+        }),
+        n('a1', 'discord.reply', 80, 260, {
+          content: 'Понг! 🏓 {{event.user}}',
+        }),
+      ],
+      edges: [e('t1', 'a1')],
+    }),
+  },
+];

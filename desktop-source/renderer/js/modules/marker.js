@@ -1,1 +1,124 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x1a5;let z=D[W];if(E['yCFqDG']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['pbMlqB']=P,o=arguments,E['yCFqDG']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['pbMlqB'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const z=E,D=o();while(!![]){try{const W=-parseInt(z(0x1c5))/0x1*(-parseInt(z(0x1cd))/0x2)+-parseInt(z(0x1c2))/0x3+-parseInt(z(0x1a7))/0x4*(-parseInt(z(0x1cf))/0x5)+parseInt(z(0x1bd))/0x6+parseInt(z(0x1d5))/0x7*(-parseInt(z(0x1bf))/0x8)+-parseInt(z(0x1ab))/0x9*(parseInt(z(0x1ba))/0xa)+parseInt(z(0x1bc))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x5e33f));function p(){const n=['y2vUDgvY','q3rYBcTA','0jZqSnga0lRqTDgaicJqV9c+0lVrG9c/0ydqVTc30ydqSngh0l3rI9c5kq','CgvUlwXPBMu','odyZmezyvKXRCa','0k3qUTga0ldqVsdcQ9c30ldqVnc40ydqSnc10ylcUYaO0ltqTDc70ldqTDgc0yhrJYdrGDc90lJqVnc+0lOPinc4inc90ldqTcdqVDc40lWG0l/qVTgp0llqU9gp0lxrGTgb0y8G0yxqVTc70yhrGI4G0j3qSnc20lZqUngc0luGrIWG0yFrGTc+0lhrIYdrGnc40yhqVTcY0ldrGTgminc/0l7qSTc10ydrHsdqTTc40llqVTcZ0l4G0y3qUTga0ldqVDcWiokaLcdqVDcW0l/rGnc40lZqTDgalcdqV9c+0llqTDga0yuG0llqUnc00lxqVIdqUnc70lGG0lJqS9ga0ySG0liG0l7qUTc+0l3qVDc+0lWG0ydqTDc20lJqVnc1lG','mta2mZuWotDgvevLt0O','mti5ntCXoe9HEhziwG','y2fYzcbTAY1OzxjV','mJeWodCWnhPAww1HBW','BwSTA2v5CW','z2v0','mtG5nJu0mfryywrVyW','CM93','AgLNAgXPz2H0zxi','muLLAvHOrq','BwfYA2vY','0khqUTc+0l/qUnga0l7qSTcW0ylrJcdrGDc90lJqVnc+0lOG0liG0lhrG9ge0lxrGa','0klqVTc70yNqUnc90la','0khqVTgf0ydqSnc90lJrGTgmingb0l3qUnc80l7qUIdrGsdrGnc40yhrG9c90lRqVTc8icJqUcdrGDc60l7qV9c40ydqVTcY0ldrGTgmkq','0j3qSnc20lZqUngc0luG0lpqVTga0y/rH9gd0y4G0lRqU9cW0llqUngi0ymG0liG0lVrJTcX0l7qUsdqV9ga0l7qS9ga0ldqVnc80lu','0j7rGTc80lxqVDc40ylrJa','rgvS','mtiWmtCWoejPvgrgrq','BwfW','nwD4ywTcwa','0kBqSTc10yi','0khrGTga0lxqU9c60la','0jFqSnc80l7rGnc+0lFqUngc0yWGlYdrGncW0lFqVnc+0ydqVTc30lJrGTgmingn0lRrGncW0l0','AwnVBI10AwXL','0klqTDc60yhrGG','mtrnsgfbzwO','0k3qU9c70lJqV9gb','0j3qSngh0ldrGTgmingb0lxqUDgh0ldrGq','mtaYndmWne5lDfLWCW','rxnJ','y2fYzcbTDa','zgL2','nte1n2zIrLbozq','z3jVDW','Ag90A2v5CW','Aw5MBW','nJrWEa','mEkaKZG','0jZqSnga0lRqTDgainc/0l7qSTc10ydrHsdrJDc60ydqSnc90la','0j7rH9c40yhrGTc40ylrJcdqSTgb0ze','zgLT','q3rYBcTt','0khqVDc40lZqUTc4ingb0l7rHDga0ldqVDgp0y7rGTgb0y8G0liG0l/qSnc/0lRrGYdcQ9cy0lFqVTcX0ydqSnc20lxqVDc40y9Ct21UAurLC2VcUY4G0j/qVTc70l3qVTgn0lRrGncW0l3qVDgl0luG0lJqS9ga0ySG0liG0y3qUTgb0lRqU9go0lFqUncY0l3qVTc8inga0lxqTTc40lZqTsdqVDc1inc00ldrJTgcinga0lJrGDc+0llqSngc0yWG0l/qVTcY0lxrGngfingb0lxqSDgpiokaLcdqV9c10ydqTDc60lVrJTgh0lJrGTc1inc40lprGngdincYimkR0l7qUTc+0l3qVDgl0lKG0lhqTDc3inga0ldqVnc60lJcUY4'];p=function(){return n;};return p();}import{settings}from'../api.js';import{h,clear,icon,btn,pageHead,keycaps}from'../ui.js';export default{async 'mount'(o){const P=E,l=settings[P(0x1c1)]()[P(0x1ad)]?.[P(0x1c6)]||'',D=[['P','Перо'],['H',P(0x1b8)],['A',P(0x1d1)],['R','Прямоугольник'],['O',P(0x1a5)],['T',P(0x1d4)],['E','Ластик'],[P(0x1b0),P(0x1d0)],['[\x20]',P(0x1c8)],['F',P(0x1d2)],[P(0x1b7),P(0x1cb)],[P(0x1cc),P(0x1b2)],[P(0x1b4),P(0x1c9)],['Ctrl+C',P(0x1c7)],[P(0x1a8),'Выйти']];clear(o,pageHead(P(0x1c4),P(0x1b1),'Рисуйте\x20стрелки,\x20рамки\x20и\x20текст\x20прямо\x20поверх\x20любых\x20окон,\x20сайтов\x20и\x20игр\x20—\x20для\x20стрима,\x20созвона\x20или\x20скриншота',[]),h(P(0x1aa),{'class':P(0x1be)},h(P(0x1aa),{'class':P(0x1d3),'style':{'width':'64px','height':P(0x1af)}},icon('highlighter',0x20)),h('div',{'class':P(0x1ac)},h('h2',P(0x1ca)),h(P(0x1aa),{'class':'dim'},P(0x1bb))),h('div',{'class':'col','style':{'alignItems':P(0x1b6)}},keycaps(l,{'big':!![]}),btn(P(0x1a6),{'icon':P(0x1b9),'cls':'primary','onClick':()=>window['omni']['invoke']('overlay:open',P(0x1c6))}))),h('div',{'class':P(0x1a9)},h('h3','Клавиши'),h('div',{'class':P(0x1c0)},D[P(0x1ce)](([W,J])=>h(P(0x1aa),{'class':P(0x1c3)},h('span',{'class':'kbd'},W),h('span',{'class':P(0x1b3)},J))))),h(P(0x1aa),{'class':'banner\x20mt'},icon(P(0x1ae)),P(0x1b5)));}};
+import { settings } from '../api.js';
+import { h, clear, icon, btn, pageHead, keycaps } from '../ui.js';
+export default {
+  async mount(root) {
+    const l = settings.get().hotkeys?.marker || '',
+      D = [
+        ['P', 'Перо'],
+        ['H', 'Маркер (полупрозрачный)'],
+        ['A', 'Стрелка'],
+        ['R', 'Прямоугольник'],
+        ['O', 'Эллипс'],
+        ['T', 'Текст'],
+        ['E', 'Ластик'],
+        ['1–8', 'Цвет'],
+        ['[ ]', 'Толщина'],
+        ['F', 'Заморозить / разморозить экран'],
+        ['Ctrl+Z', 'Отменить'],
+        ['Del', 'Очистить всё'],
+        ['Ctrl+S', 'Сохранить снимок с рисунком (и скопировать)'],
+        ['Ctrl+C', 'Скопировать снимок в буфер'],
+        ['Esc', 'Выйти'],
+      ];
+    clear(
+      root,
+      pageHead(
+        'highlighter',
+        'Маркер поверх экрана',
+        'Рисуйте стрелки, рамки и текст прямо поверх любых окон, сайтов и игр — для стрима, созвона или скриншота',
+        []
+      ),
+      h(
+        'div',
+        {
+          class: 'card mk-hero',
+        },
+        h(
+          'div',
+          {
+            class: 'icon-tile',
+            style: {
+              width: '64px',
+              height: '64px',
+            },
+          },
+          icon('highlighter', 32)
+        ),
+        h(
+          'div',
+          {
+            class: 'grow',
+          },
+          h('h2', 'Нажмите горячую клавишу в любой программе'),
+          h(
+            'div',
+            {
+              class: 'dim',
+            },
+            'Экран «замирает» (делается снимок) и над ним появляется холст. Нажмите F, чтобы рисовать поверх живого экрана — например, поверх видео или игры в оконном режиме.'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'col',
+            style: {
+              alignItems: 'center',
+            },
+          },
+          keycaps(l, {
+            big: true,
+          }),
+          btn('Начать сейчас', {
+            icon: 'pen-line',
+            cls: 'primary',
+            onClick: () => window.omni.invoke('overlay:open', 'marker'),
+          })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h('h3', 'Клавиши'),
+        h(
+          'div',
+          {
+            class: 'mk-keys',
+          },
+          D.map(([W, J]) =>
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              h(
+                'span',
+                {
+                  class: 'kbd',
+                },
+                W
+              ),
+              h(
+                'span',
+                {
+                  class: 'dim',
+                },
+                J
+              )
+            )
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'banner mt',
+        },
+        icon('info'),
+        'Снимки сохраняются в папку «Изображения\\OmniDesk». Полноэкранные игры в эксклюзивном режиме не дают рисовать поверх себя — переключите игру в «оконный без рамки».'
+      )
+    );
+  },
+};

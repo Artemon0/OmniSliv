@@ -1,1 +1,1474 @@
-const p7=E;(function(o,l){const p6=E,D=o();while(!![]){try{const W=parseInt(p6(0x1a4))/0x1+-parseInt(p6(0x1d1))/0x2*(-parseInt(p6(0x1c3))/0x3)+-parseInt(p6(0x268))/0x4*(parseInt(p6(0x1e5))/0x5)+parseInt(p6(0x1f5))/0x6+-parseInt(p6(0x254))/0x7*(parseInt(p6(0x1b4))/0x8)+parseInt(p6(0x24c))/0x9*(parseInt(p6(0x227))/0xa)+parseInt(p6(0x1f6))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x4a1fe));import{api,settings}from'../api.js';function p(){const pv=['BgvUz3rO','CM93ihnTywXS','B25dAgfUz2u','yxvKAw8UDgfSAW','z2f0zq','0j/rGnc+0lhqScdqT9cW0l/qUngb0ldqVDcW','qsdIGjqG0l7rGnc40lpqUnc90ldqUW','AM9PBG','0khqU9gl0yJqSngc0yWG0yhqTDcX0y8','Chr0','l2f1zgLVl21PEgvY','Cg9ZDa','yxjYB3CTDxa','zhj5','vKiTq0fcteuG0yprGDgc0ldqVDc+0llqU9c10l0Uia','yxvKAw8Uzgv2AwnLCW','0khqSTc+0lG','CMvJB3jKAw5N','C3vJy2vZCW','0khqVTgf0ydqSnc90lJrGTgminc60ldqUIdrGDcY0l7qUEkaPG','mJyXnZC5ngfYr1b2sW','B3v0Chv0r2fPBG','y2HHAw4','0j3qUngh0lxqS9c+inc90luG0l3qSnc50ltqTDc90l4','0jpqVTc70l7rGsdqSG','0khqTDc50yFqSngbia','Bgf0zw5JEq','nNb4','oti3nZG3AMDAD1no','0jlqVTc50yhrH9c10l3qTnc20lxrGa','l2f1zgLVl3bYzxnLDhm','y2XLyw4','0khqU9c10ltrG9go0yNqUnc5incZ0l7qU9c+0ye','zgv2AwnLCW','0khqVTgf0ydqSnc90lJrGTgm','CM93','0jFqSnc/0lJrGDgm4OcM','yMfKz2u','inc00je','A2v5','l2f1zgLVl3zVAwnLl3rLC3qVCgXHEq','y2f0zwDVCNK','C20GChjPBwfYEq','0jRqVDc+0l/qUTcWinga0ldrHTc40lGG0lGG0yhqVTgh0lxrGTcW0l3qUngp','y2f0y2G','AhbM','l2f1zgLVl2vMzMvJDhm','yMfKz2uGD2fYBG','nffRwLvgCq','Aw5WDxq','zxLLlw9MzG','yxuTCg93zxi','Dg9mB3DLCKnHC2u','Dg9gAxHLza','CM91BMq','0llrI9cY0l7qTcdqT9cY0ypqUTcWifDPBMrVD3mG4OcuimkR','zMLUza','v2LUzg93CYdqVDc1inc00ldrKDgcinc/0ydqVTcZ0ydqSnc80lZqSnc8inc/0l7qTnc80lxrInc40llqSngc0yWG0lFqSTgd0lOG0liG0l3qSngb0ylqVTgp0yNqUnc5inc80lJqUTga0l7rHnc+0l0G0lhqTDc3inc00ydqSnc50llqTDga0laUincr0lxrGDc/0lVqSngc0l3rI9c5ifzclunbqKXfinc00l7qSDcW0llqU9gp0lxrGIdrG9gb0ylrGnc+0lNrGDgc0llqVIdcQ0nbqKXfie91Dhb1Dmk7oIbpBw5PrgvZAYdqVTgc0l/rGncW0llqU9gp0lxrGIdrGTgd0ltqScdqS9c+0lVqVTgbinc4inc30llrG9c60lGG0yhqSngd0l3qTnc/0ldqTncWlcdqScdqSIbeAxnJB3jKl9c40lprGnc1incY0ySG0llrI9cX0lJrGncW0lxrGTc1inc10lpqVIdqVnc40lRrGnc+0ytqVTc90l7qVc4Gt21UAurLC2SG0yhqSnc8ingb0lRqSngh0lJqSTcW0lxrGIdqTnga0ldqUDcY0lxrGcdrGsdqVTge0lJrHTc40ldqU9gm0l3qVTcZ0l4G0yhqSnc50ylqScb2yI1HDwrPBY5JB20G0lGG0l/rGnc+0llqTDga0y/qTDgcinc/0l7qTnc/0lJrGDgmincW0llrGTc+0ydqSc4','zxLL','l2f1zgLVl3zIy2fIBguVAw5ZDgfSBa','BwLU','Aw5WDxroyw1L','Bw9UAxrVCKLK','q0fcteuGt3v0Chv0','C3rLCa','Dw5PDa','0jiG0llrI9gf0l7qTa','0kprGDc40lVqTDc90lJqTq','B25UEa','0jdqSTgc0l46ifzclunbqKXficJqVDc1inc90ldqUDc00lxqVsK','0kprGDgc0ydqVTc50yhrGTcY0l4G0l/qVIdrG9c80l7qU9gh0ldqVDc40y4','0j/qVIdrG9c80l7qU9gh0ldqVDc40y4','DM9Py2u','C3rYAw5NAwz5','0jlrGDc10lpqTncWincYingn0ytqUnga0lu','0jprGnc+0lZqUTc+0yhrGTgmingb0lxqSDc1','z2v0','C21HBgWGBxv0zwqGzwXSAxbZAxm','z3jVDW','l2f1zgLVl3bYzxnLDhmV','0j/qVTc60laG0lFqSnc20ldrGTcW','0khqSTc10ydqVDgd0ylrJa','Aw5ZDgfSBgvK','zgvM','y2fWDhvYzq','l2f1zgLVl3zVAwnLl3bYzxnLDa','0l3qSnc30l3qSngh0lJrGTgm','DgLUEsbTDxrLzcbNCM93igvSBgLWC2LZ','0jpqVTc70l7rGsdcQW','D2v0','0jlrI9gi0lu','ChjVz3jLC3m','yxuTChjLC2v0CW','y2HHBMDLza','yxuTBgjSig11DgvK','CgXHEq','zg93BMXVywq','DMfSDwu','CM93ihDYyxaGyxuTy2HHAw5SAw5L','kYdqLnc+0lhqSncY0lJrGTgmingn0ytrHnc10lRrGUkaPG','zg93BMXVywrPBMC','BwfW','yxvKAw8UChjLC2v0','0khrJTc00laG0yprHDc+0ltqUngcinc+0lhrGncW0lhqVTgc0ldqVDc90yVqUsdqS9c+0lVqVTgblIdqLnc70y8GrgLZy29Yzc/qUncZ0yaG4OcuienbqKXfieLUChv0lG','DgvZDa','yNLWyxnZ','0lpqVTcY0l7rGnc40ylqTq','CMvHzhK','l2f1zgLVl2rLDMLJzxm','8j+oMsdqSIdrJDge0lJrGnc1','Dgv4DenVBNrLBNq','ChjPBwfYEq','AwnVBG','Bgf1BMnOzwq','z2HVC3qGzgfUz2vY','y2LYy2XL','yxjYB3CTzg93BG','yxuTC3rHCG','yMLN','iokgKIa','y29Sigf1lxn0yxr1CW','BMv4DfbYzxnLDa','CM90yxrLlwnJDW','C2f2zq','C20Gz2HVC3q','zMLSDgvY','y29S','Ag9Sza','0jZqUnc60ydqVTge0l7qVsbxAw5KB3DZinc/0l4G0ypqVnc+0lVrH9cW0l3qUngo','inc80ye7inc/0l7qU9c90ldrJYdqT9cW0ltqTDga0lBqUTcWingbincX0yprHnc10ydqSnc80lGG0yprGDgc0ydqVTc50yhrGTcYiokaLcdqVDcWinc40l3qTnc40lRqSngc0l7rGnc1ingb0llqTDga0yxrGY4','y2HLy2STy2LYy2XLlti','zMf2B3jPDgu','0kprGDgc0ydqVTc50yhrGTcY0laGv2LUzg93CW','AgLUDa','0kFrGTc+0lhrIYbeAxnJB3jKlcbuzwXLz3jHBsdqUcdqUncZ0ydrIYdrGDc70yVrIncW0lVqUcdqUnc30lZqTDc90zhqVDc90yVqUsdqS9c+0lVqVTgbinc4inc30llrG9c60lGSinc90ypqTTc10l0G0ltrGncW0lNqSTc10yaGvKiTq0fcteu','AgfZvgvZDa','yxuTzM9YBq','nJy3odzPq25HDeK','yNv0Dg9U','y2LYy2XLlwrVDa','0jiG0lJqT9cX0ydqSnc90l3qVTc1icJqV9c+ingb0l7rH9c10ylqSnc90lJrJIdcQ9gb0lVqTDc00yprJTgj0lJqUsdqS9c+0lVqVTgbWRSG0l/qTDga0lxqUTc70y7rH9cW0y7rGTgb0y8G0lJqT9cX0ydqSnc90l3rI9c1kq','0lZqUnc60ydqVTge0l7qVsbxAw5KB3DZiokaLcdcQW','yxvKAw8UDM9Py2u','yNrUihnTigf1lwHR','0kFqUngb0ylqUTcWincZ0l7qU9c+0yhqSa','0j3qSnc20ldqUYdIGjqG0llqUTc7l9cY0yVqUTc7','y2fYzc1OzwfK','0khqSDga0l7rGDc40ylrJa','ChvZAa','yNvPBhrPBG','l2f1zgLVl3zVAwnLl3n0yxj0','0l3qUnc20luGodaG0jprHIdIGjqG0yhrGTc+0lSSincY0lxqVDgc0lJqU9gp0ylqVTgalcdcQ9cX0ypqSDc90lxqVDc40lxcUW','imk3ingb0lVrI9gi0ymG0yhqTDcX0y8','mtzdvfDSuLa','ywn0Aw9UCW','mtbWEa','0jlqUTc70y7rH9c40ylrJcdqSTc+0lNrGDgh0lxqVDc00lBqTDga','0j/rGnc+0lhqScbbl0i','y29TChjLC3nVCG','B3b0Aw9UCW','Dg9Nz2XL','ywn0AxzL','C3bSAwnL','B3v0Chv0tMfTzq','yxv0B1n0yxj0','B21UAq','0lZqVTc70yFqUngc','CM93ihDYyxa','mteZnJq1mxD5rLPYza','zgvUB2LZzufTB3vUDa','y2XPy2S','zxH0zxjUywWTBgLUAW','0jlqVTc50yhrH9c10l3qTnc20lxrGcdqSTgl0lRqU9go0yFqTDc9','zgvMyxvSDhm','zMXLEc1LBMq','0khrGnc10lCG0lprG9c70la','zMXVDW','0jFqSnc/0lJrInc40ylqTsa1ingb0lxqUTgd0l3qTcWG0lFqSngc0lxqVcdrGDga0ldqSTc90lJrGTc1inc+0ydqUncZ0lJqVDcW0lSG0lGG0lpqVTc70l7rGsdrGsdrJDge0ytqTDc60ylqVTc8iokaLcdrGDc10lhqTsdqSIdqVDcW0yprInc90lJqUTc4icJqSIdqSTgl0yxqVTc0inc90luG0yprHDc+0ltqUngcks4','0j3qScdqVTgb0l3qVTcY0luGWQS','C3bHBG','B3v0Chv0sxndywjSzq','C3bHCMTSzxm','mKjhCNDzCW','0kpqSDga0ldrGTgm','Bxv0zwq','icJqVnc+0lKP','0j3qSngb0ylrGnc+0lJrGTgm','yxvKAw8UDgvZDa','y2HHAw5myxrLBMn5','l2f1zgLVl3zVAwnLl2nOywLU','AgvHzhbOB25LCW','yxuTzNG','Ahr0Chm6lY92yI1HDwrPBY5JB20Vq2fIBguV','C2XPzgvYCY1OB3jPEM9UDgfS','0j/rGnc+0llqTDga0lJrGTgmingb0l3qVTcY0la','0kprGDgc0ldqVDc+0llqUngc0yWGvKiTq0fcteu','zMXHDe1HCa','Bg9Hza','yxvKAw8','0ydqVTcY0l3qSngpincZ0ydqVTc80lRqVTgb0ylrJdOG0ylqUngf0l7qTsdqS9ga0l7qVngh0luSinc60ydqUnc6ingc0lJrInc1','C2v0','C3f1yxjL','mJi3odq3nxDbqujzrW','y2fIBgu','0jpqVTc70l7rGDcW','DgL0Bgu','Aw52B2TL','0j3qSnc30llqSnc90lJqTsdrGDcY0l7qTDcZ0l4G0lpqVTc70l7rGDcW','CMvUzgvY','0jdqSTgc0l46ia','B3bLBKzPBgu','0jlqTDga0l3rG9c7oIa','zgL2','l2f1zgLVl2zPEc1KzwzHDwX0CW','nhb4','lIdqMnc70lGG0l3qSnc30l3qSngh0yZrGTc1inc10lpqVIdqV9ga0lJqU9c+0lBqTDc90lJrJIdqSIdcQ9cC0lJqUTgi0lxrGnc1WRSGkncC0lJqUTga0l7rHnc+0l0G0l/rGnc40lVqVTc20lxqVDc40y8PlG','y2HPCa','DhLWzq','mtmZmZKWmMTWDw9mqW','nZiXnJu1rwvZD3nd','AwrSzq','0khrGncW0llqVDc40ylqTsbbinc4iei','0kBqTDc/0l7rH9c60laG0ltqVTcX0ldqSTc70y/qTDgcia','WRSUincsierPC2nVCMqSifrLBgvNCMfTinc40lVqUcdqUncZ0ydqTsdqSTgl0lhqTDga0lJrGTc1inc80lJqUTga0l7rHnc+0l3qVTc8ia','zgfUz2vY','B2zM','l2f1zgLVl3zIy2fIBguVzg93BMXVywq','vKiTq0fcteuG0yhrGTcW0lSG0yprGDgc0ydqVTc50yhrGTcY0l7qVcbxAw5KB3DZinc/0l4G0ypqVnc+0lVrH9cW0l3qUngo','0kprGDgc0ldqVDc+0llrIDc40lOG0l7rGTc60ydrI9gclIa','Bw9UAxrVCG','yMfUBMvYig9RlwjHBM5LCG','DgLUEsbTDxrLza','zxjYB3i','CgfYC2u','DMfYkc0TD2fYBIK','0k3rHnge0lxqUTgc0yS','yxuTCgfYyw1Z','iokaLca','0jpqVTc70l7rGsdqVDc1inc+0lhrGncW0lhqSngc0yVqSTcW0lxrGTgb0y8Sinc80lJqUTga0l7rHnc+0l0G0l3qTsdqT9cW0l3rJ9gc','BgfIzwW','BMfTzq','yMfUBMvYihDHCM4TyMfUBMvY','C20Gz3jVDW','Bwf4','l2f1zgLVl3zVAwnLl3rLC3qVD2f2p3DOAwnOpxDLDa','B3v0Chv0CW','yxuTBgv2zwXZ','4Ocuinc80ye','ywrKrxzLBNrmAxn0zw5LCG','yxuTCg5HBwuGzwXSAxbZAxm','DgHLBG','CMfKAw8','DhjPBq','0kpqTncW0lVqUngc0yW','Aw5WDxrjza','l2f1zgLVl3zIy2fIBgu','C21HBgW','0j/qVTcY0ylqVTga0lJrGTgm','B3v0Chv0','C21HBgWGBxv0zwq','0jZqTDc90y/rGTgminc90lxrH9c10lpqVG','0jhqTDc3ingd0yhrGTcW0l3qVTcY0lRqUcdqVnc+0lBqVDc+inc/0l7qV9ga0l7qSDc+0llqSngc0yWGWQTtDgvHBsbtDhjLyw1PBMCGtwLJCM9WAg9UzCk7oIdqSTgl0lhqTDga0lJrGTc1incY0yVrHDc+0ltqVTc8imkR','mNb4','C3rHDgu','yxuTCgfYyw0GD2LKzq','l2f1zgLVl3zVAwnL','Ag90A2v5','0j/qVTc40yhqUIdqS9c+0lVqVTgb0ldIGky','mtbjwxzvshG','Cgf0y2G','ChjLC2v0','0k3rHnge0lxqUTgc0ySG0llqUTc70y7rH9c10l3rIW','0ktqSnc50lVIGky','y2fYza','0jlrI9c60lVrJTgh0lJrGTgmincY0l7qUDgb0yFqTDc90ltqTTc10ya','DgfSA2LUzW','DgLUEsbTDxrLzcbLBgXPChnPCW','ywXS','CgfYyw1Z','yxuTCgfYyw0','Dw5KBY0Y','B3v0Chv0swq','0jlqUTc70y7rH9c40ylrJcaVincY0yVqUTc70y7rH9c40ylrJcdqSTc+0lNrGDgh0lxqVDc00lBqTDga','Ag90A2v5CW','z3jPzcbHDs1NCMLK'];p=function(){return pv;};return p();}import{h,clear,icon,btn,iconBtn,select,toggle,seg,guard,toast,promptDialog,confirmDialog,keycaps,input,debounce}from'../ui.js';import{recordHotkey}from'../hotkey-recorder.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x18c;let z=D[W];if(E['gWfgio']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['TFAhjZ']=P,o=arguments,E['gWfgio']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['TFAhjZ'](z),o[S]=z):z=j,z;},E(o,l);}import{meter,slider}from'../audio-mixer.js';const CABLE_URL=p7(0x1db),voiceCfg=()=>settings[p7(0x284)]()[p7(0x1e1)]?.[p7(0x280)]||{},audioHk=()=>settings[p7(0x284)]()[p7(0x1e1)]?.[p7(0x236)]||{},patchVoice=o=>guard(()=>settings[p7(0x228)]({'audio':{'voice':o}})),shortName=o=>String(o||'')['replace'](/\s*\((?:High Definition Audio|Realtek.*?|NVIDIA.*?)\)\s*$/i,'');export function hotkeyButton(o,l,D){const p8=p7,W=h(p8(0x1a5),{'class':p8(0x1aa),'type':p8(0x1a5),'title':'Нажмите,\x20чтобы\x20назначить\x20сочетание'},keycaps(l,{'empty':'назначить'}));return W[p8(0x213)](p8(0x1c5),async()=>{const p9=p8,J=await recordHotkey({'title':o,'current':l});if(J===null)return;await D(J),clear(W,keycaps(J,{'empty':p9(0x28e)}));}),W;}const deepClone=o=>JSON[p7(0x204)](JSON[p7(0x281)](o??null));export function voicePane(o){const pp=p7;let l=null,D=[],W=[],J=[],z=null,P=![],n='',S='',j=null,g=![];const m=meter(pp(0x191)),x=meter(pp(0x191)),X=h(pp(0x1ef),{'class':pp(0x193)}),F=h(pp(0x1ef),{'class':pp(0x199)}),U=h(pp(0x1ef),{'class':pp(0x199)}),f=h(pp(0x1ef),{'class':'col'}),i=h(pp(0x1ef),{'class':pp(0x199)}),s=h(pp(0x1ef),{'class':pp(0x199)}),M=h('div',{'class':'col'}),I=h(pp(0x1ef)),u=h(pp(0x1ce),{'class':'badge','title':'Микрофон\x20→\x20эффекты\x20→\x20выход.\x20Discord\x20и\x20игры\x20добавляют\x20свою\x20задержку\x20сети.'},'—\x20мс'),q=h('span',{'class':pp(0x25d)},pp(0x2a2));clear(o,h(pp(0x1ef),{'class':'col\x20au-voice'},I,h(pp(0x1ef),{'class':pp(0x237)},h(pp(0x1ef),{'class':pp(0x22c)},X,h(pp(0x1ef),{'class':pp(0x211)},h(pp(0x1ef),{'class':pp(0x239)},h('span',{'class':pp(0x296)},'Микрофон'),m),h(pp(0x1ef),{'class':'row\x20small'},h(pp(0x1ce),{'class':pp(0x296)},pp(0x27a)),x)),F),h(pp(0x1ef),{'class':pp(0x22c)},h(pp(0x1ef),{'class':pp(0x1ad)},icon(pp(0x1d0)),h('h3',pp(0x1ab)),h(pp(0x1ef),{'class':'actions'},h(pp(0x1ce),{'class':pp(0x202)},'до\x20эффектов'))),U)),h(pp(0x1ef),{'class':pp(0x22c)},s),h(pp(0x1ef),{'class':'card'},M),h(pp(0x1ef),{'class':'grid\x20au-grid'},h('div',{'class':pp(0x22c)},h(pp(0x1ef),{'class':'card-head'},icon(pp(0x216)),h('h3',pp(0x263))),f),h(pp(0x1ef),{'class':pp(0x22c)},h('div',{'class':'card-head'},icon(pp(0x1d9)),h('h3',pp(0x1b8))),i))));async function y(){const pE=pp,[B,e,b,T]=await Promise[pE(0x230)]([api['get'](pE(0x224)),api[pE(0x284)](pE(0x2a4))['then'](O=>[...(O['inputs']||[])[pE(0x29d)](p0=>({...p0,'flow':pE(0x28c)})),...(O[pE(0x210)]||[])[pE(0x29d)](p0=>({...p0,'flow':'render'}))])[pE(0x264)](()=>api[pE(0x284)](pE(0x242))[pE(0x215)](O=>O[pE(0x259)])[pE(0x264)](()=>[])),api['get'](pE(0x256)),J['length']?J:api[pE(0x284)](pE(0x266))]);l=B,D=e,W=b,J=T;if(!l[pE(0x1e6)]?.['installed'])j=await api['get'](pE(0x21a))['catch'](()=>null);c();}const H=async()=>{const po=pp;l=await api[po(0x284)](po(0x224)),r(),Y();};function c(){Q(),r(),Y(),G(),w(),N(),t(),a();}function Q(){const pl=pp;if(l[pl(0x1e6)]?.['installed']){clear(I,h(pl(0x1ef),{'class':pl(0x201)},icon(pl(0x19d)),h(pl(0x1ef),{'class':'grow'},h('b',pl(0x246)),'Голос\x20идёт\x20в\x20«'+l[pl(0x1e6)]['inputName']+pl(0x1fa),h('b','«'+(l[pl(0x1e6)]['outputName']||pl(0x277))+'»'),pl(0x1f2))));return;}const B=D[pl(0x270)](T=>T[pl(0x1cb)]===pl(0x1eb)&&/Steam Streaming Microphone/i[pl(0x2a0)](T[pl(0x20b)])),e=j||{'state':pl(0x1f7)};e['state']===pl(0x1f7)&&!g&&(g=!![],api[pl(0x243)](pl(0x1fd))['then'](T=>{j=T,Q();})['catch'](()=>{}));const b=e['state']===pl(0x29c)?h(pl(0x1ef),{'class':pl(0x239)},h('span',{'class':'spinner'}),'Скачиваю\x20VB-CABLE\x20с\x20vb-audio.com'+(e[pl(0x293)]?pl(0x208)+e['progress']+'%':'')+'…'):e['state']===pl(0x2a3)?btn(pl(0x1de),{'cls':pl(0x262),'icon':pl(0x298),'onClick':()=>guard(async()=>{const pD=pl;j=await api[pD(0x243)](pD(0x273)),Q();})}):e[pl(0x222)]===pl(0x18c)?h(pl(0x1ef),{'class':'small'},h('b',pl(0x1ff)),'Нажмите\x20в\x20нём\x20«Install\x20Driver»,\x20дождитесь\x20сообщения\x20об\x20успехе\x20и\x20перезагрузите\x20компьютер\x20—\x20после\x20этого\x20OmniDesk\x20сам\x20направит\x20голос\x20в\x20кабель.'):e[pl(0x222)]===pl(0x203)?h(pl(0x1ef),{'class':'row\x20wrap'},h('span',{'class':pl(0x21b),'style':{'color':'var(--warn)'}},e[pl(0x203)]||'Не\x20удалось\x20скачать'),btn(pl(0x21c),{'cls':'sm','icon':'refresh-cw','onClick':()=>guard(async()=>{const pW=pl;j=await api[pW(0x243)](pW(0x1fd)),Q();})})):null;clear(I,h(pl(0x1ef),{'class':pl(0x20c)},icon('cable'),h('div',{'class':'grow\x20col','style':{'gap':pl(0x253)}},h('b',pl(0x1a1)),h(pl(0x1ef),pl(0x271)),b,h(pl(0x1ef),{'class':pl(0x202)},'После\x20установки\x20и\x20перезагрузки:\x20Discord/Telegram/игра\x20→\x20Микрофон\x20→\x20«CABLE\x20Output».\x20Свой\x20звук\x20и\x20наушники\x20не\x20трогаются.'),B?h(pl(0x1ef),{'class':pl(0x21e)},pl(0x220),B['name'],'»,\x20а\x20в\x20программе\x20—\x20микрофон\x20«Microphone\x20(Steam\x20Streaming\x20Microphone)».\x20Он\x20заметно\x20громче\x20—\x20уменьшите\x20«Выход».'):null,h(pl(0x1ef),{'class':pl(0x25b)},btn(pl(0x1dd),{'cls':'sm','icon':'refresh-cw','onClick':y}),btn('Сайт\x20VB-Audio',{'cls':pl(0x197),'icon':pl(0x1c6),'onClick':()=>window[pl(0x1c0)][pl(0x1e9)]('shell:external',CABLE_URL)})))));}function r(){const pJ=pp,B=l['running'];clear(X,h(pJ(0x1ef),{'class':pJ(0x25b)},h('button',{'class':[pJ(0x26b),B&&'on'],'title':B?pJ(0x22d):pJ(0x1b7),'onClick':()=>guard(async()=>{const pz=pJ;l=await api[pz(0x243)](B?'/audio/voice/stop':pz(0x1b1)),r(),N();})},icon('power',0x1a)),h(pJ(0x1ef),{'class':'grow\x20col','style':{'gap':pJ(0x221)}},h('b',B?'Войсченджер\x20работает':pJ(0x1c7)),h(pJ(0x1ef),{'class':pJ(0x285)},B?shortName(l['input'])+pJ(0x192)+(l['output']?shortName(l['output']):'никуда\x20(нет\x20кабеля)')+(l['monitor']&&voiceCfg()[pJ(0x200)]?pJ(0x1b3):''):pJ(0x209)),l['error']?h(pJ(0x1ef),{'class':pJ(0x21b),'style':{'color':pJ(0x205)}},l[pJ(0x203)]):null,K()),h(pJ(0x1ef),{'class':pJ(0x199),'style':{'alignItems':pJ(0x1c9),'gap':pJ(0x1f1)}},B?u:null,B&&voiceCfg()[pJ(0x241)]&&voiceCfg()['ptt']!==pJ(0x1fc)?q:null,voiceCfg()['bypass']?h('span',{'class':pJ(0x267)},'эффекты\x20выкл.'):null))),u[pJ(0x2a6)]=l[pJ(0x252)]?l[pJ(0x252)]+'\x20мс':pJ(0x212),Z(l[pJ(0x22e)]);}function K(){const pP=pp,B=l[pP(0x1c8)];if(!B||!B[pP(0x1cf)]&&!B['inputIsCable'])return null;const e=[B[pP(0x1cf)]?pP(0x26f)+shortName(B[pP(0x1be)])+'»':null,B['inputIsCable']?pP(0x1a8)+shortName(B[pP(0x275)])+'»':null][pP(0x198)](Boolean)[pP(0x23f)](',\x20');return h(pP(0x1ef),{'class':'banner\x20warn','style':{'marginTop':pP(0x253)}},icon('alert-triangle'),h(pP(0x1ef),{'class':pP(0x286)},h('b',pP(0x1fe)),h('div',{'class':pP(0x21b)},pP(0x251)+e+'.\x20Из-за\x20этого\x20Discord\x20играет\x20голос\x20собеседника\x20прямо\x20в\x20кабель,\x20и\x20собеседники\x20слышат\x20сами\x20себя\x20(или\x20появляется\x20эхо).\x20Кабель\x20нужно\x20выбирать\x20только\x20микрофоном\x20в\x20Discord/Zoom.')),btn('Исправить',{'cls':pP(0x262),'icon':'wrench','onClick':()=>guard(async()=>{const pn=pP,b=await api[pn(0x243)](pn(0x1f0));toast(pn(0x19f),b['changed']['length']?pn(0x1ee)+b[pn(0x295)][pn(0x23f)](',\x20'):pn(0x21f),'success'),l=await api['get']('/audio/voice'),r();})}));}function Z(B){const pS=pp;q['textContent']=B?pS(0x2a5):pS(0x1c1),q['className']='badge\x20'+(B?'ok':'');}function Y(){const pj=pp,B=voiceCfg(),e=D['filter'](p2=>p2[pj(0x1cb)]===pj(0x28c)),b=D[pj(0x198)](p2=>p2[pj(0x1cb)]===pj(0x1eb)),T=b['find'](p2=>p2['cable']&&/input/i[pj(0x2a0)](p2[pj(0x20b)])),O=select([['',pj(0x19b)],...e['map'](p2=>[p2['id'],shortName(p2[pj(0x20b)])])],B[pj(0x219)]||'',p2=>patchVoice({'inputId':p2})['then'](H)),p0=select([['',T?pj(0x1ec)+shortName(T[pj(0x20b)]):pj(0x27d)],...b['map'](p2=>[p2['id'],shortName(p2[pj(0x20b)])])],B[pj(0x234)]||'',p2=>patchVoice({'outputId':p2})[pj(0x215)](H)),p1=select([['',pj(0x27e)],...b['filter'](p2=>!p2[pj(0x1e6)])[pj(0x29d)](p2=>[p2['id'],shortName(p2[pj(0x20b)])])],B[pj(0x276)]||'',p2=>patchVoice({'monitorId':p2}));clear(F,h(pj(0x1ef),{'class':pj(0x1a3)},h(pj(0x20a),'Микрофон'),O,h('label',{'title':pj(0x29f)},pj(0x250)),p0,h(pj(0x20a),pj(0x240)),h(pj(0x1ef),{'class':pj(0x25b)},toggle(!!B[pj(0x200)],p2=>patchVoice({'monitor':p2})),p1),h(pj(0x20a),pj(0x283)),slider({'value':Math[pj(0x26e)]((B['monitorVolume']??0.8)*0x64),'max':0x96,'onInput':p2=>patchVoice({'monitorVolume':p2/0x64})}),h('label','Выход'),slider({'value':B[pj(0x24d)]??0x0,'min':-0x18,'max':0xc,'step':0.5,'fmt':p2=>''+(p2>0x0?'+':'')+p2+'\x20дБ','onInput':p2=>patchVoice({'outputGain':p2})})),h('label',{'class':'row\x20small'},toggle(!!B[pj(0x1bf)],p2=>patchVoice({'autoStart':p2})),'Включать\x20при\x20запуске\x20OmniDesk'));}function G(){const pg=pp,B=voiceCfg();clear(U,h(pg(0x1ef),{'class':pg(0x1a3)},h('label',pg(0x27b)),slider({'value':B['inputGain']??0x0,'min':-0xc,'max':0x1e,'step':0.5,'fmt':e=>''+(e>0x0?'+':'')+e+pg(0x25e),'onInput':e=>patchVoice({'inputGain':e})}),h('label',pg(0x1ca)),h(pg(0x1ef),{'class':pg(0x239)},toggle(B[pg(0x265)]!==![],e=>patchVoice({'hpf':e})),h('span',{'class':'muted'},pg(0x1b2))),h(pg(0x20a),'Шумодав'),h('div',{'class':pg(0x25b)},toggle(B['denoise']!==![],e=>patchVoice({'denoise':e})),slider({'value':B[pg(0x1c4)]??0x37,'onInput':e=>patchVoice({'denoiseAmount':e})})),h(pg(0x20a),'Гейт'),h(pg(0x1ef),{'class':pg(0x25b)},toggle(B[pg(0x23c)]!==![],e=>patchVoice({'gate':e})),slider({'value':B['gateThreshold']??-0x34,'min':-0x50,'max':-0xa,'fmt':e=>e+pg(0x25e),'onInput':e=>patchVoice({'gateThreshold':e})})),h('label','Компрессор'),h(pg(0x1ef),{'class':pg(0x239)},toggle(!!B[pg(0x1b9)],e=>patchVoice({'compressor':e})),h('span',{'class':pg(0x1d3)},pg(0x1e2)))),h('div',{'class':pg(0x202)},'Гейт\x20закрывает\x20микрофон\x20в\x20паузах\x20(порог\x20—\x20где\x20«тишина»\x20на\x20индикаторе).\x20Шумодав\x20убирает\x20постоянный\x20фон.'));}function t(){const pm=pp,B=voiceCfg()[pm(0x229)]||'clean',e=[...new Set(W['map'](p0=>p0[pm(0x261)]))],b=n[pm(0x217)]()[pm(0x26c)](),T=W[pm(0x198)](p0=>(!S||(S==='★'?p0['favorite']:p0[pm(0x261)]===S))&&(!b||(p0[pm(0x20b)]+'\x20'+p0[pm(0x1a0)]+'\x20'+p0[pm(0x261)])[pm(0x26c)]()['includes'](b))),O=input({'value':n,'placeholder':pm(0x226),'cls':'sm','onInput':debounce(p0=>{n=p0,t(),O['focus']();},0x96)});clear(s,h(pm(0x1ef),{'class':pm(0x1ad)},icon('drama'),h('h3',pm(0x1e7)),h('div',{'class':'actions'},O,btn(voiceCfg()[pm(0x2a1)]?'Эффекты\x20выключены':pm(0x22a),{'cls':'sm\x20'+(voiceCfg()[pm(0x2a1)]?pm(0x1fb):''),'icon':voiceCfg()[pm(0x2a1)]?pm(0x26a):pm(0x272),'onClick':()=>patchVoice({'bypass':!voiceCfg()[pm(0x2a1)]})[pm(0x215)](()=>{t(),r();})}))),h('div',{'class':pm(0x1c2),'style':{'marginBottom':pm(0x1b6)}},[['','Все'],['★','★\x20Избранные'],...e[pm(0x29d)](p0=>[p0,p0])]['map'](([p0,p1])=>h(pm(0x1ce),{'class':[pm(0x1f3),S===p0&&pm(0x1bc)],'onClick':()=>{S=p0,t();}},p1))),h(pm(0x1ef),{'class':pm(0x294)},T[pm(0x29d)](p0=>h(pm(0x1ef),{'class':['au-preset',p0['id']===B&&pm(0x1bc)],'title':p0[pm(0x1a0)],'onClick':()=>guard(async()=>{const px=pm;await api['post'](px(0x28d),{'id':p0['id']}),await settings[px(0x1e0)](),z=null,P=![],t(),a(),H();})},icon(p0['icon']||'mic',0x16),h(pm(0x1ef),{'class':'grow'},h(pm(0x1ef),{'class':pm(0x214)},p0[pm(0x20b)]),h(pm(0x1ef),{'class':pm(0x22f)},p0['builtin']?p0[pm(0x261)]:'свой')),p0[pm(0x225)]?h('span',{'class':pm(0x202)},keycaps(p0[pm(0x225)])):null,h(pm(0x1ce),{'class':[pm(0x190),p0[pm(0x19e)]&&'on'],'title':pm(0x1a7),'onClick':p1=>{p1['stopPropagation'](),A(p0,{'favorite':!p0['favorite']});}},icon('star',0xe)))),T[pm(0x238)]?null:h(pm(0x1ef),{'class':pm(0x21e)},pm(0x24f))));}async function A(B,e){await guard(async()=>{const pX=E;await api[pX(0x243)]('/audio/presets',{...B,...e}),W=await api['get'](pX(0x256)),t(),a();});}const v=debounce(()=>api[pp(0x243)](pp(0x1d8),{'chain':z})[pp(0x264)](()=>{}),0x3c),V=()=>W['find'](B=>B['id']===(voiceCfg()[pp(0x229)]||pp(0x257)));function a(){const pF=pp,B=V();if(!B){clear(M);return;}if(!z)z=deepClone(B[pF(0x24e)]||[]);const e=JSON['stringify'](z)!==JSON[pF(0x281)](B[pF(0x24e)]||[]),b=select([['',pF(0x29b)],...J[pF(0x29d)](T=>[T[pF(0x1f4)],T[pF(0x1e8)]])],'',T=>{const pU=pF;if(!T)return;z[pU(0x1af)]({'type':T,'on':!![],'params':{}}),P=!![],v(),a();},'sm');clear(M,h(pF(0x1ef),{'class':'card-head'},icon(B['icon']||'mic'),h('h3',B[pF(0x20b)]),h(pF(0x1ce),{'class':'small\x20muted'},B['hint']),h(pF(0x1ef),{'class':pF(0x1b5)},hotkeyButton(pF(0x290)+B['name']+'»',B[pF(0x225)],T=>A(B,{'hotkey':T})),e?btn(pF(0x1ae),{'cls':'sm','icon':pF(0x233),'onClick':()=>{const pf=pF;z=deepClone(B[pf(0x24e)]),api[pf(0x243)](pf(0x1d8),{'chain':null}),a();}}):null,!B['builtin']&&e?btn(pF(0x25a),{'cls':pF(0x262),'icon':pF(0x196),'onClick':()=>C(B,![])}):null,btn(pF(0x24b),{'cls':'sm','icon':'copy-plus','onClick':()=>C(B,!![])}),!B[pF(0x1b0)]?iconBtn('trash-2','Удалить\x20пресет',()=>L(B),pF(0x18d)):null,btn(P?pF(0x289):pF(0x1d5),{'cls':'sm','icon':P?'chevron-up':pF(0x1dc),'onClick':()=>{P=!P,a();}}))),h('div',{'class':pF(0x29a)},z['length']?z[pF(0x29d)]((T,O)=>{const pi=pF,p0=J['find'](p1=>p1['type']===T[pi(0x1f4)]);return h(pi(0x1ce),{'class':[pi(0x1f3),T['on']!==![]&&pi(0x1bc)],'title':p0?.[pi(0x1a0)],'onClick':()=>{T['on']=T['on']===![],v(),a();}},icon(p0?.['icon']||pi(0x18e),0xc),p0?.[pi(0x1e8)]||T['type']);})[pF(0x1df)]((T,O)=>[O?h(pF(0x1ce),{'class':pF(0x1d3)},'→'):null,T]):h(pF(0x1ce),{'class':pF(0x21e)},'Без\x20эффектов\x20—\x20только\x20чистка\x20голоса'),b),P?h(pF(0x1ef),{'class':'au-fxlist'},z[pF(0x29d)]((T,O)=>d(T,O))):null);}function d(B,e){const ps=pp,b=J[ps(0x270)](p0=>p0[ps(0x1f4)]===B[ps(0x1f4)]);if(!b)return null;B['params']||={};const T=p0=>{const p1=e+p0;if(p1<0x0||p1>=z['length'])return;[z[e],z[p1]]=[z[p1],z[e]],v(),a();},O=b['params'][ps(0x29d)](p0=>{const pM=ps,p1=B['params'][p0[pM(0x25f)]]??p0[pM(0x28b)],p2=p3=>{const pI=pM;B['params'][p0[pI(0x25f)]]=p3,v();};if(p0['text']){const p3=input({'value':p1||'','placeholder':'C:\x5cmodels\x5cvoice.onnx','cls':pM(0x20d),'onChange':p4=>p2(p4)});return h('div',{'class':pM(0x223)},h('label',p0[pM(0x1e8)]),h(pM(0x1ef),{'class':'row'},p3,btn(pM(0x22b),{'cls':'sm','onClick':async()=>{const pu=pM,p4=await window[pu(0x1c0)][pu(0x1e9)]('dialog:open',{'properties':[pu(0x1ed)],'filters':[{'name':'ONNX','extensions':[pu(0x27c)]}]});p4?.[0x0]&&(p3[pu(0x299)]=p4[0x0],p2(p4[0x0]));}})));}if(p0[pM(0x1ba)])return h(pM(0x1ef),{'class':'au-param'},h('label',p0[pM(0x1e8)]),seg(p0['options'][pM(0x29d)]((p4,p5)=>[p5,p4]),Number(p1),p4=>{p2(Number(p4));}));return h(pM(0x1ef),{'class':pM(0x232)},h(pM(0x20a),p0[pM(0x1e8)]),slider({'value':p1,'min':p0[pM(0x274)],'max':p0[pM(0x20e)],'step':p0[pM(0x278)],'fmt':p4=>''+Number(p4)[pM(0x26d)](p0[pM(0x278)]<0x1?p0[pM(0x278)]<0.1?0x2:0x1:0x0)+(p0[pM(0x279)]?'\x20'+p0[pM(0x279)]:''),'onInput':p2}));});return h(ps(0x1ef),{'class':[ps(0x1da),B['on']===![]&&ps(0x1fc)]},h('div',{'class':'row'},toggle(B['on']!==![],p0=>{B['on']=p0,v(),a();}),icon(b[ps(0x2a8)],0x10),h('b',b[ps(0x1e8)]),h(ps(0x1ce),{'class':ps(0x28f)},b[ps(0x1a0)]),iconBtn(ps(0x244),ps(0x292),()=>T(-0x1)),iconBtn(ps(0x18f),'Ниже',()=>T(0x1)),iconBtn(ps(0x195),ps(0x27f),()=>{const pq=ps;B[pq(0x231)]={},v(),a();}),iconBtn('x',ps(0x1d2),()=>{const py=ps;z[py(0x1bd)](e,0x1),v(),a();})),h(ps(0x1ef),{'class':ps(0x207)},O));}async function C(B,e){const pH=pp;let b=B[pH(0x20b)];if(e){b=await promptDialog(pH(0x1ea),B['builtin']?B[pH(0x20b)]+pH(0x1d4):B[pH(0x20b)]+'\x202');if(!b)return;}await guard(async()=>{const pc=pH,T=await api['post'](pc(0x256),{'id':e?'':B['id'],'name':b,'category':pc(0x248),'icon':B[pc(0x2a8)],'hint':e?pc(0x1cd)+B[pc(0x20b)]+'»':B[pc(0x1a0)],'chain':z,'hotkey':e?'':B[pc(0x225)],'favorite':B[pc(0x19e)]});W=await api[pc(0x284)]('/audio/presets'),await api[pc(0x243)](pc(0x28d),{'id':T['id']}),await settings['load'](),z=null,toast('Голос\x20сохранён',b,'success'),t(),a();});}async function L(B){const pQ=pp;if(!await confirmDialog('Удалить\x20голос\x20«'+B[pQ(0x20b)]+'»?',{'danger':!![],'ok':pQ(0x218)}))return;await guard(async()=>{const pr=pQ;await api['del'](pr(0x287)+B['id']),await api['post'](pr(0x28d),{'id':pr(0x257)}),await settings['load'](),W=await api[pr(0x284)](pr(0x256)),z=null,t(),a();});}function w(){const pK=pp,B=voiceCfg(),e=audioHk(),b=T=>O=>guard(()=>settings['patch']({'audio':{'hotkeys':{[T]:O}}}));clear(f,h('div',{'class':pK(0x1c2)},seg([[pK(0x1fc),pK(0x282)],[pK(0x19a),pK(0x288)],[pK(0x1bb),pK(0x1ac)]],B['ptt']||'off',T=>patchVoice({'ptt':T})[pK(0x215)](H))),h(pK(0x1ef),{'class':pK(0x1a3)},h(pK(0x20a),'Рация'),hotkeyButton('Кнопка\x20рации\x20(push-to-talk)',e[pK(0x241)],b(pK(0x241))),h(pK(0x20a),pK(0x255)),hotkeyButton(pK(0x235),e[pK(0x280)],b(pK(0x280))),h(pK(0x20a),pK(0x206)),hotkeyButton('Эффекты\x20вкл/выкл\x20(чистый\x20голос)',e['bypass'],b(pK(0x2a1))),h('label',pK(0x258)),hotkeyButton('Следующий\x20голос\x20(из\x20избранных)',e[pK(0x194)],b(pK(0x194)))),h(pK(0x1ef),{'class':'tiny\x20muted'},'Сочетания\x20работают\x20в\x20любых\x20программах\x20и\x20играх.\x20Клавиша\x20рации\x20«съедается»\x20—\x20игре\x20она\x20не\x20придёт.\x20Звуки\x20саундпада\x20играют\x20и\x20при\x20выключенной\x20рации.'));}let R='';function N(){const pZ=pp,B=R===pZ(0x249);clear(i,h(pZ(0x1ef),{'class':'small\x20muted'},pZ(0x1cc)),h(pZ(0x1ef),{'class':'row\x20wrap'},btn(B?pZ(0x25c):'Записать\x205\x20с',{'cls':pZ(0x2a7),'icon':B?'loader':pZ(0x1a6),'disabled':B,'onClick':()=>guard(async()=>{const pY=pZ;await api[pY(0x243)]('/audio/voice/test',{'seconds':0x5}),R='recording',N(),H();})}),btn(pZ(0x23e),{'icon':pZ(0x297),'disabled':!l[pZ(0x1a2)]||B,'onClick':()=>guard(()=>api['post']('/audio/voice/test/play',{'which':pZ(0x245)}))}),btn('B\x20—\x20с\x20эффектом',{'icon':'play','disabled':!l[pZ(0x1a2)]||B,'onClick':()=>guard(()=>api['post'](pZ(0x260),{'which':pZ(0x291)}))}),iconBtn(pZ(0x1e4),'Стоп',()=>api[pZ(0x243)]('/audio/voice/test/stop')),l['hasTest']?h('a',{'class':'btn\x20sm\x20ghost','href':api['url'](pZ(0x20f)),'download':'omnidesk-voice.wav','title':'Сохранить\x20пробу\x20с\x20эффектом\x20в\x20WAV'},icon(pZ(0x298)),'WAV'):null),h('div',{'class':pZ(0x202)},pZ(0x1f9)+(l[pZ(0x1d7)]??0x0)+pZ(0x19c)));}const k=[api['on']('audio.level',B=>{const pG=pp;m[pG(0x1e3)](B[pG(0x269)]),x[pG(0x1e3)](B[pG(0x21d)]),u[pG(0x2a6)]=B['latency']+'\x20мс',Z(B[pG(0x22e)]);}),api['on'](pp(0x1a9),B=>{l=B,r(),N();}),api['on'](pp(0x23b),B=>Z(B[pp(0x22e)])),api['on'](pp(0x1d6),async B=>{const pt=pp;R=B[pt(0x222)],l=await api[pt(0x284)](pt(0x224)),N();if(B[pt(0x222)]===pt(0x2a3))toast(pt(0x23d),pt(0x1f8),pt(0x24a),null,0x7d0);}),api['on'](pp(0x29e),async()=>{const pA=pp;await settings[pA(0x1e0)](),z=null,t(),a();}),api['on'](pp(0x247),()=>y()),api['on']('vbcable.state',B=>{const ph=pp;j=B;if(!l?.[ph(0x1e6)]?.[ph(0x28a)])Q();}),settings[pp(0x23a)](()=>{if(!l)return;r();})];return{'load':y,'destroy':()=>k['forEach'](B=>B())};}
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  select,
+  toggle,
+  seg,
+  guard,
+  toast,
+  promptDialog,
+  confirmDialog,
+  keycaps,
+  input,
+  debounce,
+} from '../ui.js';
+import { recordHotkey } from '../hotkey-recorder.js';
+import { meter, slider } from '../audio-mixer.js';
+const CABLE_URL = 'https://vb-audio.com/Cable/',
+  voiceCfg = () => settings.get().audio?.voice || {},
+  audioHk = () => settings.get().audio?.hotkeys || {},
+  patchVoice = (o) =>
+    guard(() =>
+      settings.patch({
+        audio: {
+          voice: o,
+        },
+      })
+    ),
+  shortName = (o) =>
+    String(o || '').replace(/\s*\((?:High Definition Audio|Realtek.*?|NVIDIA.*?)\)\s*$/i, '');
+export function hotkeyButton(o, l, D) {
+  const auHkButton = h(
+    'button',
+    {
+      class: 'btn sm au-hk',
+      type: 'button',
+      title: 'Нажмите, чтобы назначить сочетание',
+    },
+    keycaps(l, {
+      empty: 'назначить',
+    })
+  );
+  auHkButton.addEventListener('click', async () => {
+    const J = await recordHotkey({
+      title: o,
+      current: l,
+    });
+    if (J === null) return;
+    await D(J);
+    clear(
+      auHkButton,
+      keycaps(J, {
+        empty: 'назначить',
+      })
+    );
+  });
+  return auHkButton;
+}
+const deepClone = (o) => JSON.parse(JSON.stringify(o ?? null));
+export function voicePane(o) {
+  let l = null,
+    D = [],
+    W = [],
+    J = [],
+    z = null,
+    P = false,
+    n = '',
+    S = '',
+    j = null,
+    g = false;
+  const m = meter('big'),
+    x = meter('big'),
+    auStatusElement = h('div', {
+      class: 'col au-status',
+    }),
+    F = h('div', {
+      class: 'col',
+    }),
+    U = h('div', {
+      class: 'col',
+    }),
+    f = h('div', {
+      class: 'col',
+    }),
+    i = h('div', {
+      class: 'col',
+    }),
+    s = h('div', {
+      class: 'col',
+    }),
+    M = h('div', {
+      class: 'col',
+    }),
+    I = h('div'),
+    u = h(
+      'span',
+      {
+        class: 'badge',
+        title: 'Микрофон → эффекты → выход. Discord и игры добавляют свою задержку сети.',
+      },
+      '— мс'
+    ),
+    q = h(
+      'span',
+      {
+        class: 'badge',
+      },
+      'говорите'
+    );
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'col au-voice',
+      },
+      I,
+      h(
+        'div',
+        {
+          class: 'grid au-grid',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          auStatusElement,
+          h(
+            'div',
+            {
+              class: 'au-levels',
+            },
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              h(
+                'span',
+                {
+                  class: 'au-lbl muted',
+                },
+                'Микрофон'
+              ),
+              m
+            ),
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              h(
+                'span',
+                {
+                  class: 'au-lbl muted',
+                },
+                'В выход'
+              ),
+              x
+            )
+          ),
+          F
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('sparkles'),
+            h('h3', 'Чистка голоса'),
+            h(
+              'div',
+              {
+                class: 'actions',
+              },
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                'до эффектов'
+              )
+            )
+          ),
+          U
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card',
+        },
+        s
+      ),
+      h(
+        'div',
+        {
+          class: 'card',
+        },
+        M
+      ),
+      h(
+        'div',
+        {
+          class: 'grid au-grid',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('radio'),
+            h('h3', 'Кнопка рации и сочетания')
+          ),
+          f
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('headphones'),
+            h('h3', 'Проба A/B')
+          ),
+          i
+        )
+      )
+    )
+  );
+  async function y() {
+    const [B, e, b, T] = await Promise.all([
+      api.get('/audio/voice'),
+      api
+        .get('/audio/devices')
+        .then((O) => [
+          ...(O.inputs || []).map((p0) => ({
+            ...p0,
+            flow: 'capture',
+          })),
+          ...(O.outputs || []).map((p0) => ({
+            ...p0,
+            flow: 'render',
+          })),
+        ])
+        .catch(() =>
+          api
+            .get('/audio/mixer')
+            .then((O) => O.devices)
+            .catch(() => [])
+        ),
+      api.get('/audio/presets'),
+      J.length ? J : api.get('/audio/effects'),
+    ]);
+    l = B;
+    D = e;
+    W = b;
+    J = T;
+    if (!l.cable?.installed) j = await api.get('/audio/vbcable').catch(() => null);
+    c();
+  }
+  const H = async () => {
+    l = await api.get('/audio/voice');
+    r();
+    Y();
+  };
+  function c() {
+    Q();
+    r();
+    Y();
+    G();
+    w();
+    N();
+    t();
+    a();
+  }
+  function Q() {
+    if (l.cable?.installed) {
+      clear(
+        I,
+        h(
+          'div',
+          {
+            class: 'banner ok-banner',
+          },
+          icon('check-circle-2'),
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h('b', 'VB-CABLE установлен. '),
+            'Голос идёт в «' +
+              l.cable.inputName +
+              '». В Discord, Telegram или игре выберите микрофоном ',
+            h('b', '«' + (l.cable.outputName || 'CABLE Output') + '»'),
+            '. Или назначьте его приложению в «Микшере» (Микрофон приложения).'
+          )
+        )
+      );
+      return;
+    }
+    const B = D.find((T) => T.flow === 'render' && /Steam Streaming Microphone/i.test(T.name)),
+      e = j || {
+        state: 'idle',
+      };
+    e.state === 'idle' &&
+      !g &&
+      ((g = true),
+      api
+        .post('/audio/vbcable/download')
+        .then((T) => {
+          j = T;
+          Q();
+        })
+        .catch(() => {}));
+    const b =
+      e.state === 'downloading'
+        ? h(
+            'div',
+            {
+              class: 'row small',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Скачиваю VB-CABLE с vb-audio.com' + (e.progress ? ' — ' + e.progress + '%' : '') + '…'
+          )
+        : e.state === 'ready'
+          ? btn('Установить VB-CABLE', {
+              cls: 'sm primary',
+              icon: 'download',
+              onClick: () =>
+                guard(async () => {
+                  j = await api.post('/audio/vbcable/install');
+                  Q();
+                }),
+            })
+          : e.state === 'launched'
+            ? h(
+                'div',
+                {
+                  class: 'small',
+                },
+                h('b', 'Установщик открыт. '),
+                'Нажмите в нём «Install Driver», дождитесь сообщения об успехе и перезагрузите компьютер — после этого OmniDesk сам направит голос в кабель.'
+              )
+            : e.state === 'error'
+              ? h(
+                  'div',
+                  {
+                    class: 'row wrap',
+                  },
+                  h(
+                    'span',
+                    {
+                      class: 'small',
+                      style: {
+                        color: 'var(--warn)',
+                      },
+                    },
+                    e.error || 'Не удалось скачать'
+                  ),
+                  btn('Повторить', {
+                    cls: 'sm',
+                    icon: 'refresh-cw',
+                    onClick: () =>
+                      guard(async () => {
+                        j = await api.post('/audio/vbcable/download');
+                        Q();
+                      }),
+                  })
+                )
+              : null;
+    clear(
+      I,
+      h(
+        'div',
+        {
+          class: 'banner warn-banner',
+        },
+        icon('cable'),
+        h(
+          'div',
+          {
+            class: 'grow col',
+            style: {
+              gap: '6px',
+            },
+          },
+          h(
+            'b',
+            'Чтобы Discord, Telegram и игры слышали изменённый голос и звуки, нужен драйвер VB-CABLE'
+          ),
+          h(
+            'div',
+            'Windows не даёт программам подмешивать звук в настоящий микрофон без драйвера. Бесплатный VB-CABLE добавляет устройство «CABLE Output»: OmniDesk отправляет туда голос и звуки саундпада, а в Discord/игре вы выбираете его микрофоном. OmniDesk сам скачивает драйвер с официального сайта vb-audio.com и проверяет подпись автора.'
+          ),
+          b,
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'После установки и перезагрузки: Discord/Telegram/игра → Микрофон → «CABLE Output». Свой звук и наушники не трогаются.'
+          ),
+          B
+            ? h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Без установки можно попробовать «Steam Streaming Microphone»: выберите выходом «',
+                B.name,
+                '», а в программе — микрофон «Microphone (Steam Streaming Microphone)». Он заметно громче — уменьшите «Выход».'
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Проверить снова', {
+              cls: 'sm',
+              icon: 'refresh-cw',
+              onClick: y,
+            }),
+            btn('Сайт VB-Audio', {
+              cls: 'sm ghost',
+              icon: 'external-link',
+              onClick: () => window.omni.invoke('shell:external', CABLE_URL),
+            })
+          )
+        )
+      )
+    );
+  }
+  function r() {
+    const running = l.running;
+    clear(
+      auStatusElement,
+      h(
+        'div',
+        {
+          class: 'row',
+        },
+        h(
+          'button',
+          {
+            class: ['au-power', running && 'on'],
+            title: running ? 'Выключить войсченджер' : 'Включить войсченджер',
+            onClick: () =>
+              guard(async () => {
+                l = await api.post(running ? '/audio/voice/stop' : '/audio/voice/start');
+                r();
+                N();
+              }),
+          },
+          icon('power', 26)
+        ),
+        h(
+          'div',
+          {
+            class: 'grow col',
+            style: {
+              gap: '2px',
+            },
+          },
+          h('b', running ? 'Войсченджер работает' : 'Войсченджер выключен'),
+          h(
+            'div',
+            {
+              class: 'small muted ellipsis',
+            },
+            running
+              ? shortName(l.input) +
+                  ' → ' +
+                  (l.output ? shortName(l.output) : 'никуда (нет кабеля)') +
+                  (l.monitor && voiceCfg().monitor ? ' · слышу себя' : '')
+              : 'Голос не обрабатывается, микрофон не занят'
+          ),
+          l.error
+            ? h(
+                'div',
+                {
+                  class: 'small',
+                  style: {
+                    color: 'var(--warn)',
+                  },
+                },
+                l.error
+              )
+            : null,
+          K()
+        ),
+        h(
+          'div',
+          {
+            class: 'col',
+            style: {
+              alignItems: 'flex-end',
+              gap: '4px',
+            },
+          },
+          running ? u : null,
+          running && voiceCfg().ptt && voiceCfg().ptt !== 'off' ? q : null,
+          voiceCfg().bypass
+            ? h(
+                'span',
+                {
+                  class: 'badge warn',
+                },
+                'эффекты выкл.'
+              )
+            : null
+        )
+      )
+    );
+    u.textContent = l.latency ? l.latency + ' мс' : '— мс';
+    Z(l.talking);
+  }
+  function K() {
+    const defaults = l.defaults;
+    if (!defaults || (!defaults.outputIsCable && !defaults.inputIsCable)) return null;
+    const e = [
+      defaults.outputIsCable ? 'вывод звука Windows — «' + shortName(defaults.outputName) + '»' : null,
+      defaults.inputIsCable ? 'микрофон Windows — «' + shortName(defaults.inputName) + '»' : null,
+    ]
+      .filter(Boolean)
+      .join(', ');
+    return h(
+      'div',
+      {
+        class: 'banner warn',
+        style: {
+          marginTop: '6px',
+        },
+      },
+      icon('alert-triangle'),
+      h(
+        'div',
+        {
+          class: 'grow',
+        },
+        h('b', 'VB-CABLE стал устройством Windows по умолчанию'),
+        h(
+          'div',
+          {
+            class: 'small',
+          },
+          'Сейчас ' +
+            e +
+            '. Из-за этого Discord играет голос собеседника прямо в кабель, и собеседники слышат сами себя (или появляется эхо). Кабель нужно выбирать только микрофоном в Discord/Zoom.'
+        )
+      ),
+      btn('Исправить', {
+        cls: 'sm primary',
+        icon: 'wrench',
+        onClick: () =>
+          guard(async () => {
+            const b = await api.post('/audio/fix-defaults');
+            toast(
+              'Устройства Windows',
+              b.changed.length ? 'Вернул: ' + b.changed.join(', ') : 'Менять нечего',
+              'success'
+            );
+            l = await api.get('/audio/voice');
+            r();
+          }),
+      })
+    );
+  }
+  function Z(B) {
+    q.textContent = B ? '🎙 в эфире' : 'молчит';
+    q.className = 'badge ' + (B ? 'ok' : '');
+  }
+  function Y() {
+    const B = voiceCfg(),
+      e = D.filter((p2) => p2.flow === 'capture'),
+      b = D.filter((p2) => p2.flow === 'render'),
+      T = b.find((p2) => p2.cable && /input/i.test(p2.name)),
+      O = select(
+        [['', 'Микрофон Windows по умолчанию'], ...e.map((p2) => [p2.id, shortName(p2.name)])],
+        B.inputId || '',
+        (p2) =>
+          patchVoice({
+            inputId: p2,
+          }).then(H)
+      ),
+      p0 = select(
+        [
+          ['', T ? 'Авто: ' + shortName(T.name) : 'Авто: VB-CABLE (не найден)'],
+          ...b.map((p2) => [p2.id, shortName(p2.name)]),
+        ],
+        B.outputId || '',
+        (p2) =>
+          patchVoice({
+            outputId: p2,
+          }).then(H)
+      ),
+      p1 = select(
+        [
+          ['', 'Устройство по умолчанию'],
+          ...b.filter((p2) => !p2.cable).map((p2) => [p2.id, shortName(p2.name)]),
+        ],
+        B.monitorId || '',
+        (p2) =>
+          patchVoice({
+            monitorId: p2,
+          })
+      );
+    clear(
+      F,
+      h(
+        'div',
+        {
+          class: 'au-form',
+        },
+        h('label', 'Микрофон'),
+        O,
+        h(
+          'label',
+          {
+            title: 'Сюда уходит обработанный голос. Для Discord/игр — CABLE Input.',
+          },
+          'Голос в'
+        ),
+        p0,
+        h('label', 'Слышать себя'),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          toggle(!!B.monitor, (p2) =>
+            patchVoice({
+              monitor: p2,
+            })
+          ),
+          p1
+        ),
+        h('label', 'Громкость себе'),
+        slider({
+          value: Math.round((B.monitorVolume ?? 0.8) * 100),
+          max: 150,
+          onInput: (p2) =>
+            patchVoice({
+              monitorVolume: p2 / 100,
+            }),
+        }),
+        h('label', 'Выход'),
+        slider({
+          value: B.outputGain ?? 0,
+          min: -24,
+          max: 12,
+          step: 0.5,
+          fmt: (p2) => '' + (p2 > 0 ? '+' : '') + p2 + ' дБ',
+          onInput: (p2) =>
+            patchVoice({
+              outputGain: p2,
+            }),
+        })
+      ),
+      h(
+        'label',
+        {
+          class: 'row small',
+        },
+        toggle(!!B.autoStart, (p2) =>
+          patchVoice({
+            autoStart: p2,
+          })
+        ),
+        'Включать при запуске OmniDesk'
+      )
+    );
+  }
+  function G() {
+    const B = voiceCfg();
+    clear(
+      U,
+      h(
+        'div',
+        {
+          class: 'au-form',
+        },
+        h('label', 'Усиление'),
+        slider({
+          value: B.inputGain ?? 0,
+          min: -12,
+          max: 30,
+          step: 0.5,
+          fmt: (e) => '' + (e > 0 ? '+' : '') + e + ' дБ',
+          onInput: (e) =>
+            patchVoice({
+              inputGain: e,
+            }),
+        }),
+        h('label', 'Срез гула'),
+        h(
+          'div',
+          {
+            class: 'row small',
+          },
+          toggle(B.hpf !== false, (e) =>
+            patchVoice({
+              hpf: e,
+            })
+          ),
+          h(
+            'span',
+            {
+              class: 'muted',
+            },
+            'ниже 80 Гц — стол, вентилятор, «бубнение»'
+          )
+        ),
+        h('label', 'Шумодав'),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          toggle(B.denoise !== false, (e) =>
+            patchVoice({
+              denoise: e,
+            })
+          ),
+          slider({
+            value: B.denoiseAmount ?? 55,
+            onInput: (e) =>
+              patchVoice({
+                denoiseAmount: e,
+              }),
+          })
+        ),
+        h('label', 'Гейт'),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          toggle(B.gate !== false, (e) =>
+            patchVoice({
+              gate: e,
+            })
+          ),
+          slider({
+            value: B.gateThreshold ?? -52,
+            min: -80,
+            max: -10,
+            fmt: (e) => e + ' дБ',
+            onInput: (e) =>
+              patchVoice({
+                gateThreshold: e,
+              }),
+          })
+        ),
+        h('label', 'Компрессор'),
+        h(
+          'div',
+          {
+            class: 'row small',
+          },
+          toggle(!!B.compressor, (e) =>
+            patchVoice({
+              compressor: e,
+            })
+          ),
+          h(
+            'span',
+            {
+              class: 'muted',
+            },
+            'ровная громкость: тихое громче, крик тише'
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'tiny muted',
+        },
+        'Гейт закрывает микрофон в паузах (порог — где «тишина» на индикаторе). Шумодав убирает постоянный фон.'
+      )
+    );
+  }
+  function t() {
+    const B = voiceCfg().preset || 'clean',
+      e = [...new Set(W.map((p0) => p0.category))],
+      b = n.trim().toLowerCase(),
+      T = W.filter(
+        (p0) =>
+          (!S || (S === '★' ? p0.favorite : p0.category === S)) &&
+          (!b || (p0.name + ' ' + p0.hint + ' ' + p0.category).toLowerCase().includes(b))
+      ),
+      O = input({
+        value: n,
+        placeholder: 'Поиск голоса…',
+        cls: 'sm',
+        onInput: debounce((p0) => {
+          n = p0;
+          t();
+          O.focus();
+        }, 150),
+      });
+    clear(
+      s,
+      h(
+        'div',
+        {
+          class: 'card-head',
+        },
+        icon('drama'),
+        h('h3', 'Голоса'),
+        h(
+          'div',
+          {
+            class: 'actions',
+          },
+          O,
+          btn(voiceCfg().bypass ? 'Эффекты выключены' : 'Эффекты включены', {
+            cls: 'sm ' + (voiceCfg().bypass ? 'danger' : ''),
+            icon: voiceCfg().bypass ? 'eye-off' : 'eye',
+            onClick: () =>
+              patchVoice({
+                bypass: !voiceCfg().bypass,
+              }).then(() => {
+                t();
+                r();
+              }),
+          })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'row wrap',
+          style: {
+            marginBottom: '10px',
+          },
+        },
+        [['', 'Все'], ['★', '★ Избранные'], ...e.map((p0) => [p0, p0])].map(([p0, p1]) =>
+          h(
+            'span',
+            {
+              class: ['chip', S === p0 && 'active'],
+              onClick: () => {
+                S = p0;
+                t();
+              },
+            },
+            p1
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'au-presets',
+        },
+        T.map((p0) =>
+          h(
+            'div',
+            {
+              class: ['au-preset', p0.id === B && 'active'],
+              title: p0.hint,
+              onClick: () =>
+                guard(async () => {
+                  await api.post('/audio/voice/preset', {
+                    id: p0.id,
+                  });
+                  await settings.load();
+                  z = null;
+                  P = false;
+                  t();
+                  a();
+                  H();
+                }),
+            },
+            icon(p0.icon || 'mic', 22),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h(
+                'div',
+                {
+                  class: 'au-pname ellipsis',
+                },
+                p0.name
+              ),
+              h(
+                'div',
+                {
+                  class: 'tiny muted ellipsis',
+                },
+                p0.builtin ? p0.category : 'свой'
+              )
+            ),
+            p0.hotkey
+              ? h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  keycaps(p0.hotkey)
+                )
+              : null,
+            h(
+              'span',
+              {
+                class: ['au-star', p0.favorite && 'on'],
+                title: 'В избранное (по сочетанию «следующий голос» переключаются избранные)',
+                onClick: (p1) => {
+                  p1.stopPropagation();
+                  A(p0, {
+                    favorite: !p0.favorite,
+                  });
+                },
+              },
+              icon('star', 14)
+            )
+          )
+        ),
+        T.length
+          ? null
+          : h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Ничего не найдено'
+            )
+      )
+    );
+  }
+  async function A(B, e) {
+    await guard(async () => {
+      await api.post('/audio/presets', {
+        ...B,
+        ...e,
+      });
+      W = await api.get('/audio/presets');
+      t();
+      a();
+    });
+  }
+  const v = debounce(
+      () =>
+        api
+          .post('/audio/voice/chain', {
+            chain: z,
+          })
+          .catch(() => {}),
+      60
+    ),
+    V = () => W.find((B) => B.id === (voiceCfg().preset || 'clean'));
+  function a() {
+    const B = V();
+    if (!B) {
+      clear(M);
+      return;
+    }
+    if (!z) z = deepClone(B.chain || []);
+    const e = JSON.stringify(z) !== JSON.stringify(B.chain || []),
+      b = select(
+        [['', '+ Добавить эффект…'], ...J.map((T) => [T.type, T.title])],
+        '',
+        (T) => {
+          if (!T) return;
+          z.push({
+            type: T,
+            on: true,
+            params: {},
+          });
+          P = true;
+          v();
+          a();
+        },
+        'sm'
+      );
+    clear(
+      M,
+      h(
+        'div',
+        {
+          class: 'card-head',
+        },
+        icon(B.icon || 'mic'),
+        h('h3', B.name),
+        h(
+          'span',
+          {
+            class: 'small muted',
+          },
+          B.hint
+        ),
+        h(
+          'div',
+          {
+            class: 'actions',
+          },
+          hotkeyButton('Голос «' + B.name + '»', B.hotkey, (T) =>
+            A(B, {
+              hotkey: T,
+            })
+          ),
+          e
+            ? btn('Сбросить', {
+                cls: 'sm',
+                icon: 'undo-2',
+                onClick: () => {
+                  z = deepClone(B.chain);
+                  api.post('/audio/voice/chain', {
+                    chain: null,
+                  });
+                  a();
+                },
+              })
+            : null,
+          !B.builtin && e
+            ? btn('Сохранить', {
+                cls: 'sm primary',
+                icon: 'save',
+                onClick: () => C(B, false),
+              })
+            : null,
+          btn('Сохранить как свой…', {
+            cls: 'sm',
+            icon: 'copy-plus',
+            onClick: () => C(B, true),
+          }),
+          !B.builtin ? iconBtn('trash-2', 'Удалить пресет', () => L(B), 'ghost danger') : null,
+          btn(P ? 'Свернуть' : 'Настроить', {
+            cls: 'sm',
+            icon: P ? 'chevron-up' : 'sliders-horizontal',
+            onClick: () => {
+              P = !P;
+              a();
+            },
+          })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'row wrap au-chainline',
+        },
+        z.length
+          ? z
+              .map((T, O) => {
+                const p0 = J.find((p1) => p1.type === T.type);
+                return h(
+                  'span',
+                  {
+                    class: ['chip', T.on !== false && 'active'],
+                    title: p0?.hint,
+                    onClick: () => {
+                      T.on = T.on === false;
+                      v();
+                      a();
+                    },
+                  },
+                  icon(p0?.icon || 'circle', 12),
+                  p0?.title || T.type
+                );
+              })
+              .flatMap((T, O) => [
+                O
+                  ? h(
+                      'span',
+                      {
+                        class: 'muted',
+                      },
+                      '→'
+                    )
+                  : null,
+                T,
+              ])
+          : h(
+              'span',
+              {
+                class: 'small muted',
+              },
+              'Без эффектов — только чистка голоса'
+            ),
+        b
+      ),
+      P
+        ? h(
+            'div',
+            {
+              class: 'au-fxlist',
+            },
+            z.map((T, O) => d(T, O))
+          )
+        : null
+    );
+  }
+  function d(B, e) {
+    const b = J.find((p0) => p0.type === B.type);
+    if (!b) return null;
+    B.params ||= {};
+    const T = (p0) => {
+        const p1 = e + p0;
+        if (p1 < 0 || p1 >= z.length) return;
+        [z[e], z[p1]] = [z[p1], z[e]];
+        v();
+        a();
+      },
+      O = b.params.map((p0) => {
+        const p1 = B.params[p0.key] ?? p0.def,
+          p2 = (p3) => {
+            B.params[p0.key] = p3;
+            v();
+          };
+        if (p0.text) {
+          const p3 = input({
+            value: p1 || '',
+            placeholder: 'C:\\models\\voice.onnx',
+            cls: 'sm grow',
+            onChange: (p4) => p2(p4),
+          });
+          return h(
+            'div',
+            {
+              class: 'au-param wide',
+            },
+            h('label', p0.title),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              p3,
+              btn('Файл…', {
+                cls: 'sm',
+                onClick: async () => {
+                  const p4 = await window.omni.invoke('dialog:open', {
+                    properties: ['openFile'],
+                    filters: [
+                      {
+                        name: 'ONNX',
+                        extensions: ['onnx'],
+                      },
+                    ],
+                  });
+                  p4?.[0] && ((p3.value = p4[0]), p2(p4[0]));
+                },
+              })
+            )
+          );
+        }
+        if (p0.options)
+          return h(
+            'div',
+            {
+              class: 'au-param',
+            },
+            h('label', p0.title),
+            seg(
+              p0.options.map((p4, p5) => [p5, p4]),
+              Number(p1),
+              (p4) => {
+                p2(Number(p4));
+              }
+            )
+          );
+        return h(
+          'div',
+          {
+            class: 'au-param',
+          },
+          h('label', p0.title),
+          slider({
+            value: p1,
+            min: p0.min,
+            max: p0.max,
+            step: p0.step,
+            fmt: (p4) =>
+              '' +
+              Number(p4).toFixed(p0.step < 1 ? (p0.step < 0.1 ? 2 : 1) : 0) +
+              (p0.unit ? ' ' + p0.unit : ''),
+            onInput: p2,
+          })
+        );
+      });
+    return h(
+      'div',
+      {
+        class: ['au-fx', B.on === false && 'off'],
+      },
+      h(
+        'div',
+        {
+          class: 'row',
+        },
+        toggle(B.on !== false, (p0) => {
+          B.on = p0;
+          v();
+          a();
+        }),
+        icon(b.icon, 16),
+        h('b', b.title),
+        h(
+          'span',
+          {
+            class: 'tiny muted grow ellipsis',
+          },
+          b.hint
+        ),
+        iconBtn('arrow-up', 'Выше', () => T(-1)),
+        iconBtn('arrow-down', 'Ниже', () => T(1)),
+        iconBtn('rotate-ccw', 'По умолчанию', () => {
+          B.params = {};
+          v();
+          a();
+        }),
+        iconBtn('x', 'Убрать', () => {
+          z.splice(e, 1);
+          v();
+          a();
+        })
+      ),
+      h(
+        'div',
+        {
+          class: 'au-params',
+        },
+        O
+      )
+    );
+  }
+  async function C(B, e) {
+    let name = B.name;
+    if (e) {
+      name = await promptDialog('Название своего голоса', B.builtin ? B.name + ' (мой)' : B.name + ' 2');
+      if (!name) return;
+    }
+    await guard(async () => {
+      const T = await api.post('/audio/presets', {
+        id: e ? '' : B.id,
+        name: name,
+        category: 'Свои',
+        icon: B.icon,
+        hint: e ? 'На основе «' + B.name + '»' : B.hint,
+        chain: z,
+        hotkey: e ? '' : B.hotkey,
+        favorite: B.favorite,
+      });
+      W = await api.get('/audio/presets');
+      await api.post('/audio/voice/preset', {
+        id: T.id,
+      });
+      await settings.load();
+      z = null;
+      toast('Голос сохранён', name, 'success');
+      t();
+      a();
+    });
+  }
+  async function L(B) {
+    if (
+      !(await confirmDialog('Удалить голос «' + B.name + '»?', {
+        danger: true,
+        ok: 'Удалить',
+      }))
+    )
+      return;
+    await guard(async () => {
+      await api.del('/audio/presets/' + B.id);
+      await api.post('/audio/voice/preset', {
+        id: 'clean',
+      });
+      await settings.load();
+      W = await api.get('/audio/presets');
+      z = null;
+      t();
+      a();
+    });
+  }
+  function w() {
+    const B = voiceCfg(),
+      e = audioHk(),
+      b = (T) => (O) =>
+        guard(() =>
+          settings.patch({
+            audio: {
+              hotkeys: {
+                [T]: O,
+              },
+            },
+          })
+        );
+    clear(
+      f,
+      h(
+        'div',
+        {
+          class: 'row wrap',
+        },
+        seg(
+          [
+            ['off', 'Всегда в эфире'],
+            ['hold', 'Пока зажата'],
+            ['toggle', 'Нажал — вкл/выкл'],
+          ],
+          B.ptt || 'off',
+          (T) =>
+            patchVoice({
+              ptt: T,
+            }).then(H)
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'au-form',
+        },
+        h('label', 'Рация'),
+        hotkeyButton('Кнопка рации (push-to-talk)', e.ptt, b('ptt')),
+        h('label', 'Войсченджер'),
+        hotkeyButton('Включить / выключить войсченджер', e.voice, b('voice')),
+        h('label', 'Эффекты'),
+        hotkeyButton('Эффекты вкл/выкл (чистый голос)', e.bypass, b('bypass')),
+        h('label', 'Следующий голос'),
+        hotkeyButton('Следующий голос (из избранных)', e.nextPreset, b('nextPreset'))
+      ),
+      h(
+        'div',
+        {
+          class: 'tiny muted',
+        },
+        'Сочетания работают в любых программах и играх. Клавиша рации «съедается» — игре она не придёт. Звуки саундпада играют и при выключенной рации.'
+      )
+    );
+  }
+  let R = '';
+  function N() {
+    const B = R === 'recording';
+    clear(
+      i,
+      h(
+        'div',
+        {
+          class: 'small muted',
+        },
+        'Запишите 5 секунд, затем сравните оригинал и голос с эффектом — себе в наушники (в выход не уходит).'
+      ),
+      h(
+        'div',
+        {
+          class: 'row wrap',
+        },
+        btn(B ? 'Запись…' : 'Записать 5 с', {
+          cls: 'primary',
+          icon: B ? 'loader' : 'circle-dot',
+          disabled: B,
+          onClick: () =>
+            guard(async () => {
+              await api.post('/audio/voice/test', {
+                seconds: 5,
+              });
+              R = 'recording';
+              N();
+              H();
+            }),
+        }),
+        btn('A — оригинал', {
+          icon: 'play',
+          disabled: !l.hasTest || B,
+          onClick: () =>
+            guard(() =>
+              api.post('/audio/voice/test/play', {
+                which: 'dry',
+              })
+            ),
+        }),
+        btn('B — с эффектом', {
+          icon: 'play',
+          disabled: !l.hasTest || B,
+          onClick: () =>
+            guard(() =>
+              api.post('/audio/voice/test/play', {
+                which: 'wet',
+              })
+            ),
+        }),
+        iconBtn('square', 'Стоп', () => api.post('/audio/voice/test/stop')),
+        l.hasTest
+          ? h(
+              'a',
+              {
+                class: 'btn sm ghost',
+                href: api.url('/audio/voice/test/wav?which=wet'),
+                download: 'omnidesk-voice.wav',
+                title: 'Сохранить пробу с эффектом в WAV',
+              },
+              icon('download'),
+              'WAV'
+            )
+          : null
+      ),
+      h(
+        'div',
+        {
+          class: 'tiny muted',
+        },
+        'Цепочка добавляет ' +
+          (l.chainLatency ?? 0) +
+          ' мс; полная задержка с буферами устройств — на индикаторе сверху.'
+      )
+    );
+  }
+  const k = [
+    api.on('audio.level', (B) => {
+      m.set(B.input);
+      x.set(B.output);
+      u.textContent = B.latency + ' мс';
+      Z(B.talking);
+    }),
+    api.on('audio.voice', (B) => {
+      l = B;
+      r();
+      N();
+    }),
+    api.on('audio.talk', (B) => Z(B.talking)),
+    api.on('audio.test', async (B) => {
+      R = B.state;
+      l = await api.get('/audio/voice');
+      N();
+      if (B.state === 'ready') toast('Проба записана', 'Сравните A и B', 'success', null, 2000);
+    }),
+    api.on('audio.preset', async () => {
+      await settings.load();
+      z = null;
+      t();
+      a();
+    }),
+    api.on('audio.devices', () => y()),
+    api.on('vbcable.state', (B) => {
+      j = B;
+      if (!l?.cable?.installed) Q();
+    }),
+    settings.onChange(() => {
+      if (!l) return;
+      r();
+    }),
+  ];
+  return {
+    load: y,
+    destroy: () => k.forEach((B) => B()),
+  };
+}

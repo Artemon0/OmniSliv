@@ -1,1 +1,297 @@
-const a=E;function E(o,l){const D=p();return E=function(W,J){W=W-0x6a;let z=D[W];if(E['FqEtNV']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['WwpTFE']=P,o=arguments,E['FqEtNV']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['WwpTFE'](z),o[S]=z):z=j,z;},E(o,l);}function p(){const e=['0jhrG9c00lxrGIdqVDcW0lFqVDcW0yFqTDc90l46','rxnJyxbL','C2L6zq','CMvTB3zLrxzLBNrmAxn0zw5LCG','BgfIzwW','nJuYmZm1txDYt1vX','BgvUz3rO','Bw9KywWTyMfJAW','CMvTB3zL','mJy1ndq0odvgCvDTsee','0j7rH9c40yhrGTc40ylrJa','A2mTCgX1CW','ndqXmti5nun3D3nJAG','0kdqSnc30lVqUngh0ldrGTgminc70lxqSTgl0luG0lGG0l/rGncW0llrI9c1inc60lVqSncY0lJrInc4','Aw5JBhvKzxm','Bw9KywWGAgSTBw9KywW','zgLZywjSzwq','AgfZ','AM9PBG','y2HLy2S','l2HVDgTLExm','AgSTD2fYBIbZBwfSBca','ywrKrxzLBNrmAxn0zw5LCG','zxjHC2vY','nJu0odq5yKfprLHp','Bxv0zwqGC21HBgW','zgL2','DgvZDa','DgLUEsbTDxrLza','Bw91C2vKB3DU','ywn0AxzL','mZyXodC5mez3zfHmrG','DgHLBG','zgvSzxrL','z2HVC3qGzgfUz2vY','C3bHBG','BwfW','ntqZndeYDNjvBxLf','iokgKIa','0khqVTgf0ydqSnc90lJrGTgm','DhLWzq','ndbdD1jvrgK','m2PVrwvHtG','ChjLDMvUDerLzMf1Bhq','Cg9ZDa','zw50CMLLCW','mtC5ndi1rMXvqK13','A2v5zg93BG','AgSTy2HHCNmGCM93ihDYyxa','AgSTD2fYBIbZBwfSBa','CM93ihnTywXSigHRlxnPzgu','A2v5Dxa','AgSTBgL2zq','ndHxsw9hEu8','yM9KEq','0l3qUngh0lxqS9c+','Dg9vChbLCKnHC2u','0j3qSnc20lZqUngc0luG0yhqVTgh0lxrGTcW0l3qUnc1inc60lVqSncY0lJrIokaPG','Ag90A2v5lNjLyW','0j7rGTc80lxqVDcW','y3rYBeTLEq','z2v0','y29Kzq','CMvWzwf0','y2f0y2G','rxnJiokaLcdqVTgc0lZqTDc90laUincF0l7qUTcWinc+0lRqVDc+inc+0ylqUTga0yVrGTc+lcdqVDcW0lBqSngc0lJrJYdqVDc40lRrG9c00laG0lhqVTc70yZrInc1inc90luG0yprHDc+0ltrJ9gclG','yxbWzw5Kq2HPBgq','nLvdswzmCa','A2v5','Bxv0zwq','C29Tzq','ywX0s2v5','l2HVDgTLExmVCMvJB3jK','CMvWBgfJzq'];p=function(){return e;};return p();}(function(o,l){const V=E,D=o();while(!![]){try{const W=-parseInt(V(0x72))/0x1+-parseInt(V(0x92))/0x2*(parseInt(V(0x97))/0x3)+parseInt(V(0x96))/0x4*(parseInt(V(0x9b))/0x5)+-parseInt(V(0xb0))/0x6*(parseInt(V(0x79))/0x7)+-parseInt(V(0xa2))/0x8*(parseInt(V(0x85))/0x9)+-parseInt(V(0x8c))/0xa+parseInt(V(0x76))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x665f2));import{api}from'./api.js';import{h,clear,icon,btn,toggle,keycaps,keyLabel,isModToken,hotkeyTokens,hotkeyText,tokenOfCode}from'./ui.js';const BARE_OK=/^(F\d+|Pause|ScrollLock|PrintScreen|Insert|Apps|Num.+|Media.+|Volume.+)$/,plain=o=>o[a(0x6c)](/^[LR](?=Ctrl|Alt|Shift|Win)/,'');export async function recordHotkey({title:o,current:current='',used:used={}}){const d=a,l=await api[d(0xaa)](d(0x81))[d(0x8d)](g=>g[d(0x8b)])[d(0xad)](()=>![]);let D=hotkeyTokens(current)[d(0xb3)](g=>/^[LR](Ctrl|Alt|Shift|Win)$/[d(0x88)](g)),W=new Set(),J=[],z=null,P=[],n=[],S=hotkeyTokens(current),j=![];return new Promise(g=>{const C=d,x=h('div',{'class':C(0xa1)}),X=h(C(0x87),{'class':'hk-order\x20small'}),F=h(C(0x87),{'class':C(0x9d)}),U=h(C(0x87),{'class':'hk-result'}),f=h(C(0x87),{'class':C(0x9e)}),i=btn(C(0x94),{'cls':'primary','icon':C(0x80),'onClick':()=>r(hotkeyText(S))}),s=h('div',{'class':C(0x74)}),M=toggle(D,Z=>{D=Z,I(),q();});function I(){const L=C;if(!z)return;S=[...P[L(0x91)](Z=>D?Z:plain(Z)),z];}function u(){const w=C,Z=S['at'](-0x1);return!!Z&&!isModToken(Z)&&(S['length']>0x1||BARE_OK[w(0x88)](Z));}function q(){const R=C,Z=W[R(0x6f)]?[...J]:z?[...J]:[];clear(x,Z[R(0x73)]?Z[R(0x91)]((A,v)=>[v?h('span',{'class':R(0x78)},'+'):null,h('kbd',{'class':['kc','big',W[R(0x7e)](A)&&'down']},keyLabel(A))]):h(R(0x90),{'class':R(0xb2)},l?R(0xa6):'Нажмите\x20сочетание\x20клавиш\x20(окно\x20должно\x20быть\x20активным)…')),clear(X,J[R(0x73)]>0x1?['Порядок\x20нажатия:\x20',J[R(0x91)](keyLabel)[R(0x7f)](R(0x93))]:''),clear(F,n['length']&&z?[h(R(0x90),{'class':R(0x86)},'Символы\x20на\x20клавише\x20'+keyLabel(z)+':'),...n[R(0x91)](t=>h(R(0x90),{'class':'hk-char'},h('b',t['ch']),h('small',t['lang'])))]:null),clear(U,h('span',{'class':R(0x86)},R(0x6d)),keycaps(S,{'empty':R(0xa4),'big':!![]}));const Y=hotkeyText(S),G=Object[R(0x9a)](used)['find'](([t])=>t&&hotkeyText(hotkeyTokens(t))===Y)?.[0x1];f['textContent']=!u()&&S['length']?'Нужен\x20хотя\x20бы\x20один\x20модификатор\x20(Ctrl,\x20Alt,\x20Shift,\x20Win)\x20—\x20иначе\x20клавиша\x20перестанет\x20работать\x20при\x20наборе\x20текста.':G?'Это\x20сочетание\x20уже\x20назначено\x20на\x20«'+G+'»\x20—\x20там\x20оно\x20будет\x20снято.':'',f['className']=R(0x82)+(G&&u()?'info':''),i[R(0x7d)]=!u();}function y({token:Z,down:Y,chars:G=[],cancel:t}){const N=C;if(j)return;if(t)return r(null);if(!Z)return;if(Y){!W[N(0x6f)]&&(J=[],z=null,n=[],P=[]);W['add'](Z);if(!J[N(0x7b)](Z))J['push'](Z);!isModToken(Z)&&(z=Z,n=G,P=[...W]['filter'](isModToken),I());}else W[N(0x8e)](Z);q();}const H=Z=>{const k=C;Z[k(0x98)](),Z['stopPropagation']();if(Z[k(0x95)]===k(0x9c)&&Z[k(0xac)])return;if(Z[k(0x95)]===k(0x9c)&&Z['code']===k(0x6e)&&!Z[k(0xa9)]&&!Z[k(0x6a)]&&!Z['shiftKey']&&!Z['metaKey'])return y({'cancel':!![]});const Y=tokenOfCode(Z[k(0xab)]);y({'token':Y,'down':Z[k(0x95)]===k(0x9c),'chars':Z[k(0xb1)][k(0x73)]===0x1?[{'lang':'','ch':Z['key'][k(0xa5)]()}]:[]});},c=api['on'](C(0xa7),y);if(l)api[C(0x99)](C(0x6b),{'on':!![]})['catch'](()=>{});else window[C(0x83)](C(0x9c),H,!![]),window[C(0x83)]('keyup',H,!![]);const Q=l?setInterval(()=>api['post']('/hotkeys/record',{'on':!![]})[C(0xad)](()=>{}),0x2710):null;function r(Z){const B=C;if(j)return;j=!![],c(),clearInterval(Q);if(l)api[B(0x99)](B(0x6b),{'on':![]})[B(0xad)](()=>{});window['removeEventListener']('keydown',H,!![]),window[B(0x70)](B(0xa0),H,!![]),s[B(0x75)](),g(Z);}const K=h('div',{'class':C(0x7c)},h(C(0x87),{'class':'m-head'},icon('keyboard'),o),h('div',{'class':'m-body\x20col'},x,X,F,h(C(0x71),{'class':C(0x9f)},M,h(C(0x90),C(0x7a)),h(C(0x90),{'class':'muted'},'(Left\x20Ctrl\x20≠\x20Right\x20Ctrl)')),U,f,h(C(0x87),{'class':C(0x89)},C(0xae))),h(C(0x87),{'class':'m-foot'},btn(C(0x77),{'cls':C(0x8f),'icon':C(0x84),'onClick':()=>r('')}),h(C(0x87),{'class':'grow'}),btn(C(0xa8),{'onClick':()=>r(null)}),i));s['appendChild'](K),s['addEventListener'](C(0x8a),Z=>{if(Z['target']===s)r(null);}),document[C(0xa3)][C(0xaf)](s),q();});}
+import { api } from './api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  toggle,
+  keycaps,
+  keyLabel,
+  isModToken,
+  hotkeyTokens,
+  hotkeyText,
+  tokenOfCode,
+} from './ui.js';
+const BARE_OK = /^(F\d+|Pause|ScrollLock|PrintScreen|Insert|Apps|Num.+|Media.+|Volume.+)$/,
+  plain = (o) => o.replace(/^[LR](?=Ctrl|Alt|Shift|Win)/, '');
+export async function recordHotkey({ title: title, current = '', used = {} }) {
+  const l = await api
+    .get('/hotkeys')
+    .then((g) => g.active)
+    .catch(() => false);
+  let D = hotkeyTokens(current).some((g) => /^[LR](Ctrl|Alt|Shift|Win)$/.test(g)),
+    W = new Set(),
+    J = [],
+    z = null,
+    P = [],
+    n = [],
+    S = hotkeyTokens(current),
+    j = false;
+  return new Promise((g) => {
+    const hkLiveElement = h('div', {
+        class: 'hk-live',
+      }),
+      hkOrderElement = h('div', {
+        class: 'hk-order small',
+      }),
+      hkCharsElement = h('div', {
+        class: 'hk-chars row wrap',
+      }),
+      hkResultElement = h('div', {
+        class: 'hk-result',
+      }),
+      hkWarnElement = h('div', {
+        class: 'hk-warn small',
+      }),
+      i = btn('Сохранить', {
+        cls: 'primary',
+        icon: 'check',
+        onClick: () => r(hotkeyText(S)),
+      }),
+      modalBackElement = h('div', {
+        class: 'modal-back',
+      }),
+      M = toggle(D, (Z) => {
+        D = Z;
+        I();
+        q();
+      });
+    function I() {
+      if (!z) return;
+      S = [...P.map((Z) => (D ? Z : plain(Z))), z];
+    }
+    function u() {
+      const Z = S.at(-1);
+      return !!Z && !isModToken(Z) && (S.length > 1 || BARE_OK.test(Z));
+    }
+    function q() {
+      const Z = W.size ? [...J] : z ? [...J] : [];
+      clear(
+        hkLiveElement,
+        Z.length
+          ? Z.map((A, v) => [
+              v
+                ? h(
+                    'span',
+                    {
+                      class: 'kc-plus',
+                    },
+                    '+'
+                  )
+                : null,
+              h(
+                'kbd',
+                {
+                  class: ['kc', 'big', W.has(A) && 'down'],
+                },
+                keyLabel(A)
+              ),
+            ])
+          : h(
+              'span',
+              {
+                class: 'muted',
+              },
+              l ? 'Нажмите сочетание клавиш…' : 'Нажмите сочетание клавиш (окно должно быть активным)…'
+            )
+      );
+      clear(hkOrderElement, J.length > 1 ? ['Порядок нажатия: ', J.map(keyLabel).join(' → ')] : '');
+      clear(
+        hkCharsElement,
+        n.length && z
+          ? [
+              h(
+                'span',
+                {
+                  class: 'muted small',
+                },
+                'Символы на клавише ' + keyLabel(z) + ':'
+              ),
+              ...n.map((t) =>
+                h(
+                  'span',
+                  {
+                    class: 'hk-char',
+                  },
+                  h('b', t.ch),
+                  h('small', t.lang)
+                )
+              ),
+            ]
+          : null
+      );
+      clear(
+        hkResultElement,
+        h(
+          'span',
+          {
+            class: 'muted small',
+          },
+          'Будет назначено:'
+        ),
+        keycaps(S, {
+          empty: 'ничего',
+          big: true,
+        })
+      );
+      const Y = hotkeyText(S),
+        G = Object.entries(used).find(([t]) => t && hotkeyText(hotkeyTokens(t)) === Y)?.[1];
+      hkWarnElement.textContent =
+        !u() && S.length
+          ? 'Нужен хотя бы один модификатор (Ctrl, Alt, Shift, Win) — иначе клавиша перестанет работать при наборе текста.'
+          : G
+            ? 'Это сочетание уже назначено на «' + G + '» — там оно будет снято.'
+            : '';
+      hkWarnElement.className = 'hk-warn small ' + (G && u() ? 'info' : '');
+      i.disabled = !u();
+    }
+    function y({ token: token, down: down, chars: G = [], cancel: cancel }) {
+      if (j) return;
+      if (cancel) return r(null);
+      if (!token) return;
+      if (down) {
+        !W.size && ((J = []), (z = null), (n = []), (P = []));
+        W.add(token);
+        if (!J.includes(token)) J.push(token);
+        !isModToken(token) && ((z = token), (n = G), (P = [...W].filter(isModToken)), I());
+      } else W.delete(token);
+      q();
+    }
+    const H = (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        if (event.type === 'keydown' && event.repeat) return;
+        if (
+          event.type === 'keydown' &&
+          event.code === 'Escape' &&
+          !event.ctrlKey &&
+          !event.altKey &&
+          !event.shiftKey &&
+          !event.metaKey
+        )
+          return y({
+            cancel: true,
+          });
+        const Y = tokenOfCode(event.code);
+        y({
+          token: Y,
+          down: event.type === 'keydown',
+          chars:
+            event.key.length === 1
+              ? [
+                  {
+                    lang: '',
+                    ch: event.key.toUpperCase(),
+                  },
+                ]
+              : [],
+        });
+      },
+      c = api.on('hotkey.rec', y);
+    if (l)
+      api
+        .post('/hotkeys/record', {
+          on: true,
+        })
+        .catch(() => {});
+    else (window.addEventListener('keydown', H, true), window.addEventListener('keyup', H, true));
+    const Q = l
+      ? setInterval(
+          () =>
+            api
+              .post('/hotkeys/record', {
+                on: true,
+              })
+              .catch(() => {}),
+          10000
+        )
+      : null;
+    function r(Z) {
+      if (j) return;
+      j = true;
+      c();
+      clearInterval(Q);
+      if (l)
+        api
+          .post('/hotkeys/record', {
+            on: false,
+          })
+          .catch(() => {});
+      window.removeEventListener('keydown', H, true);
+      window.removeEventListener('keyup', H, true);
+      modalBackElement.remove();
+      g(Z);
+    }
+    const hkModalElement = h(
+      'div',
+      {
+        class: 'modal hk-modal',
+      },
+      h(
+        'div',
+        {
+          class: 'm-head',
+        },
+        icon('keyboard'),
+        title
+      ),
+      h(
+        'div',
+        {
+          class: 'm-body col',
+        },
+        hkLiveElement,
+        hkOrderElement,
+        hkCharsElement,
+        h(
+          'label',
+          {
+            class: 'row small hk-side',
+          },
+          M,
+          h('span', 'Различать левые и правые клавиши'),
+          h(
+            'span',
+            {
+              class: 'muted',
+            },
+            '(Left Ctrl ≠ Right Ctrl)'
+          )
+        ),
+        hkResultElement,
+        hkWarnElement,
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          'Esc — отмена. Пока окно открыто, нажатия никуда больше не уходят.'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'm-foot',
+        },
+        btn('Очистить', {
+          cls: 'ghost danger',
+          icon: 'eraser',
+          onClick: () => r(''),
+        }),
+        h('div', {
+          class: 'grow',
+        }),
+        btn('Отмена', {
+          onClick: () => r(null),
+        }),
+        i
+      )
+    );
+    modalBackElement.appendChild(hkModalElement);
+    modalBackElement.addEventListener('mousedown', (event) => {
+      if (event.target === modalBackElement) r(null);
+    });
+    document.body.appendChild(modalBackElement);
+    q();
+  });
+}

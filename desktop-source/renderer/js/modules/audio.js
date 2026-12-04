@@ -1,1 +1,95 @@
-const P=E;(function(o,l){const z=E,D=o();while(!![]){try{const W=-parseInt(z(0x1f1))/0x1*(parseInt(z(0x1fe))/0x2)+parseInt(z(0x20e))/0x3*(-parseInt(z(0x208))/0x4)+-parseInt(z(0x204))/0x5*(-parseInt(z(0x1ee))/0x6)+parseInt(z(0x20a))/0x7+parseInt(z(0x1fa))/0x8*(parseInt(z(0x20b))/0x9)+-parseInt(z(0x207))/0xa*(parseInt(z(0x212))/0xb)+parseInt(z(0x202))/0xc*(-parseInt(z(0x20f))/0xd);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x710bd));import{h,clear,pageHead,tabs}from'../ui.js';import{mixerView}from'../audio-mixer.js';import{voicePane}from'./audio-voice.js';import{padPane}from'./audio-pad.js';import{translatePane}from'./audio-translate.js';function p(){const g=['Bg9Hza','ntD1rhzizNi','mJzStMvMA1y','BwL4zxi','AgLKzgvU','odiYmZi3thPQuwLS','BgfUz3vHz2vZ','0khqSngd0l3qTnc/0ldqTa','CM9VDa','mtu4mZK0q1zvEMHi','0jlqVTc50yhrH9c10l3qTnc20lxrGa','zMLSDgvY','mZe4nJfWrK9Tt04','C2v0sxrLBq','y2f0y2G','yxvKAw8TBgLUzxm','DM9Py2u','0jZqUnc60yJqTDga','Dg9Nz2XL','zw50CMLLCW','DhjHBNnSyxrL','mtaXotq0zhzYsKHt','zxjYB3i','AgLKzq','DMLLDW','nfjmvxLOuq','C29Tzq','DgfI','0jdrG9c00lJqVI3rGDgc0ypqTnc40y8','ndyYndGWAKPuCgnM','CgfK','mtm1uezHtKPb','yxvKAw8TDgfI','z2v0sxrLBq','otb5B1DSuxG','ndi3mJrmtwncEhK','0jprGnc+0lZqUTc+0yhrGTgminc4ingd0yhrGTga0l7qUDgb0ylqSTcWinc60ldqTTc00l7qS9c+inc/0ydqUnc70l7qTTc10l3qUngpicHqDwXZzuf1zgLVic8GugLWzvDPCMuPlIdqKTc+0lNrGDgh0lxqVDc00lBqTDgainc4ingb0ldrG9c90ltqV9cW0lqG0l/qVTc60laG0lxrGDgc0yWG0ylqVTc70yZqUTc+incYifDPBMrVD3m','nti3oduYnu14u2zsvG','ouzZrNjlDa','D2LU'];p=function(){return g;};return p();}import{OS}from'../registry.js';const ALL_TABS=[[P(0x210),P(0x1f6),'sliders-vertical'],[P(0x1f5),P(0x1ef),P(0x1f4)],['translate','Живой\x20перевод',P(0x213)],[P(0x203),P(0x214),'layout-grid']],TABS=OS==='win'?ALL_TABS:ALL_TABS[P(0x1f0)](([o])=>o==='mixer');let tab=P(0x210);try{tab=localStorage[P(0x206)](P(0x205))||'mixer';}catch{}let panes={},active=![],tabsEl;function E(o,l){const D=p();return E=function(W,J){W=W-0x1ed;let z=D[W];if(E['nPdfTN']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['ZMsBxR']=P,o=arguments,E['nPdfTN']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['ZMsBxR'](z),o[S]=z):z=j,z;},E(o,l);}function select(o){const n=P;if(!TABS[n(0x1ff)](([l])=>l===o))o='mixer';tab=o;try{localStorage[n(0x1f2)](n(0x205),o);}catch{}for(const [l,D]of Object[n(0x1f8)](panes))D['root']['classList'][n(0x1f7)](n(0x211),l!==o);tabsEl?.['set'](o);if(o==='mixer'&&active)panes['mixer']['view']['show']();else panes[n(0x210)]['view'][n(0x1fc)]();if(o==='voice')panes[n(0x1f5)][n(0x1fd)][n(0x20d)]()[n(0x1f3)](console[n(0x1fb)]);if(o==='pad')panes[n(0x203)][n(0x1fd)]['load']()[n(0x1f3)](console[n(0x1fb)]);if(o===n(0x1f9))panes['translate']['view']['load']()[n(0x1f3)](console[n(0x1fb)]);}export default{async 'mount'(o,{params:l}={}){const S=P,D=()=>h('div',{'class':S(0x211)});panes={'mixer':{'root':D()},'voice':{'root':D()},'translate':{'root':D()},'pad':{'root':D()}},panes['mixer'][S(0x1fd)]=mixerView(panes['mixer'][S(0x1ed)]);if(OS===S(0x20c))panes[S(0x1f5)][S(0x1fd)]=voicePane(panes[S(0x1f5)][S(0x1ed)]),panes[S(0x203)][S(0x1fd)]=padPane(panes['pad']['root']),panes['translate']['view']=translatePane(panes[S(0x1f9)][S(0x1ed)]);else{const W={'load':async()=>{}};panes[S(0x1f5)][S(0x1fd)]=W,panes[S(0x203)][S(0x1fd)]=W,panes[S(0x1f9)][S(0x1fd)]=W;}tabsEl=tabs(TABS,tab,J=>select(J)),clear(o,pageHead('audio-waveform',S(0x201),OS===S(0x20c)?'Громкость\x20и\x20устройства\x20каждого\x20приложения,\x20изменение\x20голоса\x20для\x20Discord/Telegram/игр\x20и\x20саундпад\x20—\x20на\x20одном\x20звуковом\x20движке':S(0x209)),tabsEl,panes[S(0x210)][S(0x1ed)],panes['voice']['root'],panes['translate'][S(0x1ed)],panes[S(0x203)][S(0x1ed)]),active=!![],select(l?.[S(0x200)]||tab);},'show'(o){active=!![],select(o?.['tab']||tab);},'hide'(){const j=P;active=![],panes[j(0x210)]?.[j(0x1fd)][j(0x1fc)]();}};
+import { h, clear, pageHead, tabs } from '../ui.js';
+import { mixerView } from '../audio-mixer.js';
+import { voicePane } from './audio-voice.js';
+import { padPane } from './audio-pad.js';
+import { translatePane } from './audio-translate.js';
+import { OS } from '../registry.js';
+const ALL_TABS = [
+    ['mixer', 'Микшер', 'sliders-vertical'],
+    ['voice', 'Войсченджер', 'audio-lines'],
+    ['translate', 'Живой перевод', 'languages'],
+    ['pad', 'Саундпад', 'layout-grid'],
+  ],
+  TABS = OS === 'win' ? ALL_TABS : ALL_TABS.filter(([o]) => o === 'mixer');
+let tab = 'mixer';
+try {
+  tab = localStorage.getItem('audio-tab') || 'mixer';
+} catch {}
+let panes = {},
+  active = false,
+  tabsEl;
+function select(o) {
+  if (!TABS.some(([l]) => l === o)) o = 'mixer';
+  tab = o;
+  try {
+    localStorage.setItem('audio-tab', o);
+  } catch {}
+  for (const [l, D] of Object.entries(panes)) D.root.classList.toggle('hidden', l !== o);
+  tabsEl?.set(o);
+  if (o === 'mixer' && active) panes.mixer.view.show();
+  else panes.mixer.view.hide();
+  if (o === 'voice') panes.voice.view.load().catch(console.error);
+  if (o === 'pad') panes.pad.view.load().catch(console.error);
+  if (o === 'translate') panes.translate.view.load().catch(console.error);
+}
+export default {
+  async mount(root, { params: params } = {}) {
+    const D = () =>
+      h('div', {
+        class: 'hidden',
+      });
+    panes = {
+      mixer: {
+        root: D(),
+      },
+      voice: {
+        root: D(),
+      },
+      translate: {
+        root: D(),
+      },
+      pad: {
+        root: D(),
+      },
+    };
+    panes.mixer.view = mixerView(panes.mixer.root);
+    if (OS === 'win')
+      ((panes.voice.view = voicePane(panes.voice.root)),
+        (panes.pad.view = padPane(panes.pad.root)),
+        (panes.translate.view = translatePane(panes.translate.root)));
+    else {
+      const W = {
+        load: async () => {},
+      };
+      panes.voice.view = W;
+      panes.pad.view = W;
+      panes.translate.view = W;
+    }
+    tabsEl = tabs(TABS, tab, (J) => select(J));
+    clear(
+      root,
+      pageHead(
+        'audio-waveform',
+        'Аудио-студия',
+        OS === 'win'
+          ? 'Громкость и устройства каждого приложения, изменение голоса для Discord/Telegram/игр и саундпад — на одном звуковом движке'
+          : 'Громкость и устройства каждого приложения (PulseAudio / PipeWire). Войсченджер и саундпад пока есть только в Windows'
+      ),
+      tabsEl,
+      panes.mixer.root,
+      panes.voice.root,
+      panes.translate.root,
+      panes.pad.root
+    );
+    active = true;
+    select(params?.tab || tab);
+  },
+  show(params) {
+    active = true;
+    select(params?.tab || tab);
+  },
+  hide() {
+    active = false;
+    panes.mixer?.view.hide();
+  },
+};

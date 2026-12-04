@@ -1,1 +1,1581 @@
-const pZ=E;(function(o,l){const pK=E,D=o();while(!![]){try{const W=parseInt(pK(0x227))/0x1*(-parseInt(pK(0x222))/0x2)+parseInt(pK(0x229))/0x3*(-parseInt(pK(0x2ba))/0x4)+-parseInt(pK(0x1f5))/0x5*(-parseInt(pK(0x2a6))/0x6)+-parseInt(pK(0x201))/0x7+-parseInt(pK(0x280))/0x8+-parseInt(pK(0x2a0))/0x9*(parseInt(pK(0x20f))/0xa)+-parseInt(pK(0x24f))/0xb*(-parseInt(pK(0x286))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xe0323));import{settings}from'../api.js';import{h,clear,icon,btn,iconBtn,input,empty,seg,toast}from'../ui.js';import{loadGeo,countryName,timeIn,dateIn,offsetMin,utcLabel,diffLabel,isNight,LOCAL_TZ,zoneCity,zoneName,merc,needsShift,countryPath,countryBounds,projectCity,nightPath,CONTINENTS,inContinent}from'../geo.js';const ZONES=Intl[pZ(0x1f1)]?Intl['supportedValuesOf'](pZ(0x21c)):[],plural=(o,l,D,W)=>{const J=o%0xa,z=o%0x64;return J===0x1&&z!==0xb?l:J>=0x2&&J<=0x4&&(z<0xc||z>0xe)?D:W;};let geoForNames=null;loadGeo()['then'](o=>{geoForNames=o;});function legacyLabel(o){const pY=pZ,l=zoneCity(o);return geoForNames?.[pY(0x27c)][pY(0x290)](D=>D['tz']===o&&D['en']===l)?.[pY(0x235)]||l;}export const myClocks=()=>(settings[pZ(0x263)]()['clocks']||[])[pZ(0x257)](o=>typeof o===pZ(0x258)?{'tz':o,'label':legacyLabel(o),'sub':''}:o);const saveClocks=o=>settings[pZ(0x22d)]({'clocks':o});export async function addClock(o){const pG=pZ,l=myClocks();if(l[pG(0x2a8)](D=>D['tz']===o['tz']&&D[pG(0x255)]===o[pG(0x255)]))return toast('Уже\x20в\x20ваших\x20часах',o[pG(0x255)]);await saveClocks([...l,o]),toast('Добавлено\x20в\x20мои\x20часы',o[pG(0x255)]+pG(0x2b1)+timeIn(o['tz']),pG(0x28d));}const cityEntry=o=>({'tz':o['tz'],'label':o[pZ(0x235)],'sub':countryName(o['a2'])});export const zoneHue=o=>((offsetMin(o)/0x3c+0xc)*0xf+0xc8)%0x168;function p(){const EF=['y2XHC3nmAxn0','y20Tzg90','D20Tzg90','DhjHBNnSyxrLka','z2v0','0jpqVTga0l7qTcdqUnc70lGG0ydqTDcZ0lJqVTc94OcM','y20TBgfIzwW','zgL2','yM94','BgvMDa','D20TB3v0','C3r5Bgu','C21HBgWGBxv0zwq','B2jZzxj2zq','y29S','mtbWEa','D20Ty291BNrYEq','C2vJ','BgfZDenOAwXK','C2v0qxr0CMLIDxrL','0j3qSnc50ltqUngc0luG0lpqVTga0l7qTcWG0yhrGTga0ldqVDgdinc40lVqUcdqV9c+0y/rGsdqSIdrGDgc0ydqVTc60luG0l/qVTc40yhqUTcWinc4inc00l7qSDcW0llrJngc0luG0lxqS9c+incYingb0llqVTc4ingh0ldrGDgllIdqMnc70lGG0l7rGTc60ydqVTc50ylqTsdqSTc60lVqSnc00lRrGYdcQ9cA0ldrGngc0ldcUY4','CxvLCNLtzwXLy3rVCKfSBa','y20TBgLZDa','ywrKrxzLBNrmAxn0zw5LCG','imk3ia','y3nZvgv4Da','BwLUzq','yxjYB3CTBgvMDa','CM93ig1IihDYyxa','y2L0AwvZ','BM93','CMvTB3zL','D20TBgfIzwXZ','mtiYmde4mZj2uK5zAKe','y20TEM9Uzq','mtjWEa','0jiG0lhqSnc30luG0l3qTDgcincZ0l7rGnc+0ltqVTcYingn0ylqVTc5ingb0ylrGncW0l3rIW','B2zM','EM9VBq','mtaXmtzMvK9zD3i','DhjHBNnMB3jT','0jlrGDc1inc/0l7rJ9gb0la','zMLYC3rdAgLSza','D20TAg9ZDa','0lpqVTga0l7qTncW','D2HLzwW','C3vJy2vZCW','ywrK','D20TBMLNAhq','zMLUza','BgvUz3rO','otbWEa','C20Gz2HVC3q','y2vUDgvY','ChG7Dg9WoG','idCWjsa1nsuP','y2fYzcbJBs1ZAwrL','DgfYz2v0','CM93','yMLN','AM9PBG','EM9VBs1VDxq','y29SB3iTzg90','nNb4','C3rVCfbYB3bHz2f0Aw9U','oxP1q2vmDa','ChjLDMvUDerLzMf1Bhq','Bxv0zwqGC21HBgWGBxq','AgfZ','C29YDa','Dg9Nz2XL','odK1ofPYsevwzq','C3vU','C29Tzq','D20TC3rHz2u','Cg9PBNrLCMrVD24','0jpqVTga0l7qTcWG0yhrGTga0ldqVDcWinc40lVqUcdrH9cW0yhqVTcY0l7qUsdqV9c+0y/rGsdIGjqG0l3qSnc/0ydqUnc80lxrGdOG0klqVTc60lJqVIWG0jhrGncW0lFqUnc70lJrJYWGvvrdkZu','ChjLC2vYDMvbC3bLy3rsyxrPBW','D20TBgfIzwW','EM9VBs1PBG','D29YBgq','D2LKDgG','iokaLca','0yFqSngb0l7qSTgl0yuG0l/qVTgp0yhqSa','D20TBgvNzw5KihnTywXS','y2XVy2S','DgLJAW','D20TDgLW','Cg9W','Dg9W','DgHLBG','ndC1nKrstgjbwa','y2XPzw50wq','y20TBgf5B3v0ig10lxm','AgvPz2H0','Dg9mB3DLCKnHC2u','D2mTCM93','ChGSia','D20TC3zNignVDw50CNK','y20Tzg90ihnTywXS','C2vS','CMLNAhq','BgvMDdO','0j3qUngh0lxqS9c+inc90luG0l3qSnc50ltqTDc90l4','yMXVy2S','ywjZ','ingc0yVrGs4','zxHW','C2v0','BMLNAhq','yxbWzw5Kq2HPBgq','0lRqU9c40lOG4Ocuinc60ldrGngc0laG0yhrGTga0ldqVDgl','zgLZCgXHEq','nhb4','C3vWCg9YDgvKvMfSDwvZt2y','w2rHDgeTzgf0zv0','CMvZAxPL','zgvZDhjVEq','mtuZnw5lDe15tG','Cg9PBNrLCNvW','Cgf0Aa','D2mTz3jVDxa','DgLUEsbTDxrLza','y3jLyxrLrwXLBwvUDe5t','zML0','z3jVDW','D2mTDgLTzsbTB25V','zwXSAxbZAxm','zgf0zq','lMnTlxnPzgu','mZi5mZC0nuP4tK9owG','DgLUEsbTDxrLzcbLBgXPChnPCW','Bw91C2vTB3zL','idC1jsa1ocuP','ls16Aa','BM9KzvzHBhvL','yxbWzw5K','C2XPy2u','y2XPzw50wa','0j/qVTc/0ydqVTcX0ypqUDgc0luG0l/qVI3qSnc90lpqU9c40lNrGDc60lG6incYincX0ldqT9c1idCG0ylrI9gb0y/rHYdqS9c+0ydqVTc00l7qSG','0j/rGnc40lhqU9c40lFqUngc0yW','CM93ihDYyxaGz3jVDW','C3bHBG','Aw5JBhvKzxm','ntaYnta2mhLJB3vIuW','D20TBgvN','z3jPzcbHDxrV','EM9Uzxm','Bw9UBYb3yY16B25LlxrPBwu','0yFqSngb0l7qSTc+0lKG0l/qVTgp0ye','0j7rGTc00ldqU9c40ylrJa','BM9Uzq','D20TC3zN','DMLLD0jVEa','CMvWBgfJzq','Bw91C2vSzwf2zq','0yBqSTc10yiG4Ocuingh0ldrGDc+0llqVTc5inc/0l7rJ9gblcdrGTc10l3rJcdIGjqG0lpqTnc1ingb0lxqUDgh0ldrGsdqVDc+0yFrJcdcTYdqUTc+0lVqTDgb0l4G4Ocuinc80ldrGDgi0ylqSncXimk3inc60lVqUnc6inc/0l4G0yhrGTga0ldqVDc1iokaLcdqTDgrincZ0l7rGnc+0ltqScdqUcdqSTga0lxqVngp','DgLTzvPVBMu','y20TAxrLBq','zw1WDhK','Bwf4','yNLjC28','0yFqSngb0l7qSTgl0yuG0l/qVTgp0yhqVTcY','ntu2uvDxrM9W','Ee1PzfLnAwqGBwvLDa','Bxv0zwqGC21HBgW','AhnSka','y2XPy2S','mJm0mvjcq2LNsq','y3jLyxrLvgv4De5Vzgu','mZu3m2zoCgn6EG','Bw92Aw5N','0khrGTga0ldqVDgl','CM93igjLDhDLzw4GC21HBgW','Cgf0y2G','y291BNrYAwvZ','zhjHz2DPBMC','Bw9UBW','Dgv4DenVBNrLBNq','Bwf4Aw1PEMu','y2HPCa','0jlqTDgb0yWG0lZqUnga','BMfTzq','C2vHCMnO','C2v0uhjVCgvYDhK','w2rHDgeTDhPD','AxnbCNjHEq','z2v0qM91BMrPBMDdBgLLBNrszwn0','y2XVC2vZDa','0jRqSnga0ylqScdqVnc40ydqSa','ChjVDG','zMLSDgvY','CgX1CW','y2XHC3noyw1L','zgf0yxnLDa','Ahr0CdOVl3D3DY53mY5VCMCVmJaWmc9ZDMC','mtiWChG','lNDTlwnVDw50CNK','Bw91C2vVDMvY','C2vHCMnOlxG','CxvLCNLtzwXLy3rVCG','y2XHC3m','AgLKzgvU','zgvSDgfz','0kFqSngb0l7qSTgl0luG0l/qVTgp0yhqSa','C3bPBM5LCG','zwXSAxbZAxmGD2mTy2L0Eq','Bg9ZDhbVAw50zxjJyxb0DxjL','nJu1nZfuC0XgBg4','0jiG0lZqVTc4ingh0ldrGDgl','ChvZAa','yNv0Dg9U','C21HBgW','C3zN','BgfIzwW','BwLU','BwfW','C3rYAw5N','ChGPihnJywXLka','B25JBgLJAW','D20TC3rHz2uGy20TC3rHz2u','CM93ig1I','DhjPBq','zgvSDgfnB2rL'];p=function(){return EF;};return p();}export function worldTab(o,{openWidget:l}){const pt=pZ;let D='mine',W='',J=null;const z=h(pt(0x266)),P=input({'placeholder':pt(0x2ab),'cls':pt(0x1fc),'onInput':g=>{const pA=pt;W=g[pA(0x25d)]();if(W)D=pA(0x236);else D=pA(0x279);n[pA(0x1eb)](D),j();}}),n=seg([[pt(0x279),'Мои\x20часы'],['zones',pt(0x288)]],D,g=>{D=g,j();});clear(o,h(pt(0x266),{'class':'row\x20mb'},icon(pt(0x236)),P,n),z),loadGeo()[pt(0x2b9)](m=>{J=m;if(D==='mine')j();});const S=(g,m)=>h(pt(0x266),{'class':['card\x20wc-card',isNight(g['tz'])&&pt(0x1ec)],'style':{'--zh':zoneHue(g['tz'])}},h(pt(0x266),{'class':'row\x20between'},h('div',{'style':{'minWidth':0x0}},h('b',{'class':pt(0x24d)},g['label']),h(pt(0x266),{'class':pt(0x202)},g['sub']||zoneName(g['tz']))),h(pt(0x266),{'class':'row'},iconBtn('app-window','На\x20рабочий\x20стол',()=>l(pt(0x2b4),{'zones':[{'tz':g['tz'],'label':g[pt(0x255)]}]}),'sm\x20ghost'),m>=0x0?iconBtn('x','Убрать',()=>saveClocks(myClocks()[pt(0x23e)]((X,F)=>F!==m))['then'](j),pt(0x293)):null)),h(pt(0x266),{'class':pt(0x1fd),'dataset':{'tz':g['tz'],'sec':'1'}},timeIn(g['tz'],new Date(),{'seconds':!![]})),h(pt(0x266),{'class':pt(0x22c)},h(pt(0x20d),{'class':pt(0x299)},icon(isNight(g['tz'])?'moon':pt(0x2a7),0xe),h(pt(0x20d),{'dataset':{'date':g['tz']}},dateIn(g['tz']))),h(pt(0x20d),{'class':'muted'},utcLabel(offsetMin(g['tz']))+pt(0x277)+diffLabel(g['tz']))));async function j(){const ph=pt;if(D===ph(0x279)){const i=myClocks();clear(z,h(ph(0x266),{'class':ph(0x211)},S({'tz':LOCAL_TZ,'label':'Здесь','sub':'Местное\x20время\x20·\x20'+zoneName(LOCAL_TZ)},-0x1),i[ph(0x257)](S)),i['length']?null:h('div',{'class':ph(0x2a2)},ph(0x273)));return;}J||=await loadGeo();if(D===ph(0x212))return clear(z,zonesTable(J,addClock));const g=W[ph(0x2be)](),m=J[ph(0x27c)][ph(0x23e)](s=>s['name'][ph(0x2be)]()['includes'](g)||s['en'][ph(0x2be)]()[ph(0x20e)](g))[ph(0x208)](0x0,0x28),X=J[ph(0x22e)][ph(0x23e)](s=>s['n'][ph(0x2be)]()[ph(0x20e)](g)||s['e'][ph(0x2be)]()[ph(0x20e)](g))['slice'](0x0,0x8),F=ZONES[ph(0x23e)](s=>s[ph(0x2be)]()[ph(0x20e)](g)||utcLabel(offsetMin(s))[ph(0x2be)]()[ph(0x219)]('−','-')===g[ph(0x219)]('−','-'))[ph(0x208)](0x0,0x14),U=(s,M,I,u)=>h('div',{'class':ph(0x2bf)},h('span',{'class':ph(0x29d),'style':{'background':ph(0x225)+zoneHue(I)+ph(0x296)}}),h('div',{'class':ph(0x1fc),'style':{'minWidth':0x0}},h('b',{'class':ph(0x1fe)},s),h('div',{'class':ph(0x202)},M)),h(ph(0x20d),{'class':'mono\x20wc-row-time','dataset':{'tz':I}},timeIn(I)),h(ph(0x20d),{'class':ph(0x26b),'style':{'width':ph(0x243),'textAlign':ph(0x2c4)}},diffLabel(I)),iconBtn(ph(0x23f),ph(0x250),u,'sm')),f=s=>zoneGroups(J['cities'][ph(0x23e)](M=>M['a2']===s));clear(z,X[ph(0x291)]?[h(ph(0x266),{'class':'wc-group'},ph(0x22b)),X[ph(0x257)](s=>{const pv=ph,M=f(s['a']),I=J[pv(0x27c)][pv(0x290)](u=>u['a2']===s['a'])?.['tz'];return I?U(s['n'],M[pv(0x291)]>0x1?M[pv(0x291)]+'\x20'+plural(M['length'],pv(0x214),pv(0x2b2),pv(0x221))+':\x20'+M[pv(0x257)](u=>u[pv(0x27c)][0x0]['name']+'\x20'+utcLabel(u[pv(0x284)]))[pv(0x208)](0x0,0x5)[pv(0x29b)](',\x20')+(M['length']>0x5?'…':''):zoneName(I),I,()=>addClock({'tz':I,'label':s['n'],'sub':zoneName(I)})):null;})]:null,m[ph(0x291)]?[h(ph(0x266),{'class':'wc-group'},'Города'),m[ph(0x257)](s=>U(s[ph(0x235)],[s[ph(0x23d)],countryName(s['a2']),s['ru']&&s['en']!==s['ru']?s['en']:''][ph(0x23e)](Boolean)['join']('\x20·\x20'),s['tz'],()=>addClock(cityEntry(s))))]:null,F[ph(0x291)]?[h(ph(0x266),{'class':ph(0x1f8)},ph(0x24b)),F[ph(0x257)](s=>U(s,zoneName(s)+ph(0x277)+utcLabel(offsetMin(s)),s,()=>addClock({'tz':s,'label':zoneCity(s),'sub':zoneName(s)})))]:null,!X['length']&&!m[ph(0x291)]&&!F[ph(0x291)]?empty(ph(0x246),ph(0x1e6),ph(0x20a)):null);}return j(),{'tick':()=>tickTimes(z),'redraw':j};}function zonesTable(o,l){const pV=pZ,D=new Map(),W=new Date();for(const J of o[pV(0x27c)]){const z=offsetMin(J['tz'],W);if(!D['has'](z))D[pV(0x1eb)](z,{'off':z,'tz':J['tz'],'cities':[]});const P=D['get'](z);if(P['cities'][pV(0x291)]<0x7)P[pV(0x27c)][pV(0x251)](J);}return h(pV(0x266),{'class':pV(0x26d),'style':{'gap':pV(0x1f0)}},[...D['values']()][pV(0x2a4)]((n,S)=>n[pV(0x284)]-S['off'])[pV(0x257)](n=>h(pV(0x266),{'class':['wc-zone',n[pV(0x284)]===offsetMin(LOCAL_TZ,W)&&'here']},h(pV(0x20d),{'class':'wc-zone-off','style':{'--zh':zoneHue(n['tz'])}},utcLabel(n[pV(0x284)])),h(pV(0x20d),{'class':pV(0x213),'dataset':{'tz':n['tz']}},timeIn(n['tz'])),h('span',{'class':'small\x20muted','style':{'width':pV(0x292)}},dateIn(n['tz'])),h(pV(0x266),{'class':pV(0x20c),'style':{'gap':pV(0x1f0)}},n['cities'][pV(0x257)](S=>h(pV(0x20d),{'class':pV(0x233),'title':countryName(S['a2'])+'\x20·\x20добавить\x20в\x20мои\x20часы','onClick':()=>l(cityEntry(S))},S[pV(0x235)]))))));}function tickTimes(o){const pa=pZ,l=new Date();for(const D of o['querySelectorAll'](pa(0x238)))D[pa(0x231)]=timeIn(D[pa(0x241)]['tz'],l,{'seconds':!!D[pa(0x241)][pa(0x270)]});for(const W of o[pa(0x274)](pa(0x1f2)))W[pa(0x231)]=dateIn(W[pa(0x241)][pa(0x1ff)],l);}export function mapTab(o){const pd=pZ;let l=null,D=null;const W=h('div',{'class':pd(0x28a)});clear(o,W);let J=null;async function z(){J?.['destroy']?.(),l||=await loadGeo(),D=null,J=worldMap(W,l,n=>P(n));}function P(n){const pC=pd;J?.[pC(0x1f4)]?.(),D=n,J=countryMap(W,l,n,z);}return clear(W,h(pd(0x266),{'class':pd(0x21e)},h(pd(0x20d),{'class':pd(0x24c)}),'Загружаю\x20карту…')),z(),{'tick':()=>J?.[pd(0x2b5)](),'open':n=>l&&l['byIso'][pd(0x263)](n)&&P(l[pd(0x220)][pd(0x263)](n))};}const mainZone=(o,l)=>o['cities']['find'](D=>D['a2']===l)?.['tz'];function panZoom(o,{x1:l,y1:D,x2:W,y2:J},z,{wrap:wrap=0x0,stage:stage=o}={}){const pL=pZ,P=W-l,n=J-D;let S={'x':l,'y':D,'w':P,'h':n};const j=(y,H,c)=>Math['max'](H,Math[pL(0x256)](c,y));function g(){if(wrap){if(S['h']>n){const y=n/S['h'];S['w']*=y,S['h']=n;}S['y']=j(S['y'],D,J-S['h']);while(S['x']+S['w']/0x2>l+wrap)S['x']-=wrap;while(S['x']+S['w']/0x2<l)S['x']+=wrap;}else{if(S['w']>P*0x3&&S['h']>n*0x3){const H=Math['max'](P*0x3/S['w'],n*0x3/S['h']);S['w']*=H,S['h']*=H;}S['x']=j(S['x'],l-S['w']*0.7,W-S['w']*0.3),S['y']=j(S['y'],D-S['h']*0.7,J-S['h']*0.3);}}let m=0x0,X=0x0,F=![];const U=()=>{const pw=pL;m=0x0,g(),o[pw(0x272)](pw(0x218),S['x']+'\x20'+S['y']+'\x20'+S['w']+'\x20'+S['h']),z?.(S,F);},f=(y=![])=>{const pR=pL;clearTimeout(X);if(y){F=!![],stage['classList'][pR(0x28e)]('moving');if(!m)m=requestAnimationFrame(U);X=setTimeout(()=>{const pN=pR;F=![],stage['classList'][pN(0x27e)](pN(0x22a)),m&&(cancelAnimationFrame(m),m=0x0),U();},0x8c);}else F=![],stage[pR(0x25f)][pR(0x27e)](pR(0x22a)),m&&(cancelAnimationFrame(m),m=0x0),U();},i=()=>{const pk=pL,y=o[pk(0x23a)]();if(!y[pk(0x2b0)]||!y[pk(0x2bd)])return;const H=wrap?y['height']/n:Math['min'](y['width']/P,y['height']/n);S={'w':y[pk(0x2b0)]/H,'h':y[pk(0x2bd)]/H,'x':(l+W)/0x2-y[pk(0x2b0)]/H/0x2,'y':(D+J)/0x2-y[pk(0x2bd)]/H/0x2},f();},s=(y,H,c,Q=!![])=>{const pB=pL,K=o['getBoundingClientRect']();if(!K[pB(0x2b0)])return;g();const Z=S['x']+(H-K[pB(0x268)])/K[pB(0x2b0)]*S['w'],Y=S['y']+(c-K['top'])/K[pB(0x2bd)]*S['h'],G=Math[pB(0x21f)](0.3,S['w']/y),t=G/S['w'];S={'x':Z-(Z-S['x'])*t,'y':Y-(Y-S['y'])*t,'w':G,'h':S['h']*t},f(Q);};stage[pL(0x276)](pL(0x28c),y=>{const pe=pL;y[pe(0x2a1)]();const H=y[pe(0x25e)]===0x1?y[pe(0x24a)]*0x21:y[pe(0x24a)];s(Math[pe(0x1ea)](-Math[pe(0x21f)](-0x12c,Math['min'](0x12c,H))*0.0018),y['clientX'],y['clientY']);},{'passive':![]}),stage[pL(0x276)]('dblclick',y=>{const pb=pL;if(!y[pb(0x298)][pb(0x23b)]?.('.cm-label,\x20.cm-dot'))s(0x2,y['clientX'],y[pb(0x2bb)]);});let M=null,I=![];stage[pL(0x276)](pL(0x2aa),y=>{const pT=pL;if(y[pT(0x252)]===0x0)M={'x':y['clientX'],'y':y['clientY'],'vb':{...S},'moving':![],'id':y['pointerId']};}),stage['addEventListener']('pointermove',y=>{const pO=pL;if(!M)return;const H=y[pO(0x209)]-M['x'],c=y['clientY']-M['y'];if(!M['moving']){if(Math[pO(0x1e8)](H)+Math['abs'](c)<0x5)return;M['moving']=!![];try{stage['setPointerCapture'](M['id']);}catch{}o[pO(0x25f)][pO(0x28e)](pO(0x22f));}const Q=o[pO(0x23a)]();S={...S,'x':M['vb']['x']-H/Q[pO(0x2b0)]*S['w'],'y':M['vb']['y']-c/Q['height']*S['h']};const K=S['x'];g();if(wrap&&Math[pO(0x1e8)](S['x']-K)>0x1)M={...M,'x':y[pO(0x209)],'y':y[pO(0x2bb)],'vb':{...S}};f(!![]);});const u=()=>{const E0=pL;M?.[E0(0x22a)]&&(I=!![],setTimeout(()=>{I=![];},0x0)),o[E0(0x25f)]['remove'](E0(0x22f)),M=null;};stage[pL(0x276)](pL(0x1f6),u),stage[pL(0x276)]('pointercancel',u),stage['addEventListener'](pL(0x24e),u),stage[pL(0x276)](pL(0x226),y=>{const E1=pL;I&&(y[E1(0x29f)](),y['preventDefault']());},!![]),new ResizeObserver(()=>i())[pL(0x26c)](o);let q=0x0;return{'fit':i,'zoom':y=>{const E2=pL,H=o[E2(0x23a)]();s(y,H[E2(0x268)]+H[E2(0x2b0)]/0x2,H[E2(0x2b8)]+H['height']/0x2,![]);},'center':(H,c,Q)=>{const r=Q/S['w'];S={'w':Q,'h':S['h']*r,'x':H-Q/0x2,'y':c-S['h']*r/0x2},f();},'show'(y){const E3=pL,H=o['getBoundingClientRect']();if(!H[E3(0x2b0)]||!H[E3(0x2bd)])return;const c=Math[E3(0x256)](H[E3(0x2b0)]/(y['x2']-y['x1']),H['height']/(y['y2']-y['y1'])),Q={'w':H[E3(0x2b0)]/c,'h':H[E3(0x2bd)]/c};Q['x']=(y['x1']+y['x2'])/0x2-Q['w']/0x2,Q['y']=(y['y1']+y['y2'])/0x2-Q['h']/0x2;if(wrap){while(Q['x']-S['x']>wrap/0x2)Q['x']-=wrap;}if(wrap){while(S['x']-Q['x']>wrap/0x2)Q['x']+=wrap;}const K={...S},Z=performance['now']();cancelAnimationFrame(q);const Y=G=>{const A=Math['min'](0x1,(G-Z)/0x140),v=0x1-(0x1-A)**0x3;S={'x':K['x']+(Q['x']-K['x'])*v,'y':K['y']+(Q['y']-K['y'])*v,'w':K['w']+(Q['w']-K['w'])*v,'h':K['h']+(Q['h']-K['h'])*v};if(A<0x1)f(!![]),q=requestAnimationFrame(Y);else f();};q=requestAnimationFrame(Y);},'get':()=>S};}function E(o,l){const D=p();return E=function(W,J){W=W-0x1e6;let z=D[W];if(E['vKigsL']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['jXijgh']=P,o=arguments,E['vKigsL']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['jXijgh'](z),o[S]=z):z=j,z;},E(o,l);}function labelLayer(o,l,{wrap:wrap=0x0}={}){let D=null,W=0x0,J=0x0;const z=P=>{const E4=E;cancelAnimationFrame(W),W=0x0,J=performance[E4(0x27d)](),o['style']['transform']='',l(),D=P?{...P}:null;};return(P,n,S)=>{const E5=E;if(!n||!D||!S?.[E5(0x2b0)])return z(P);const j=D['w']/P['w'];if(j>3.2||j<0.3){if(!W&&performance[E5(0x27d)]()-J>0xa0)W=requestAnimationFrame(()=>z(P));if(W)return;}let g=D['x'];if(wrap){while(g-P['x']>wrap/0x2)g-=wrap;while(P['x']-g>wrap/0x2)g+=wrap;}const m=(g-P['x'])/P['w']*S[E5(0x2b0)],X=(D['y']-P['y'])/P['h']*S[E5(0x2bd)];o['style'][E5(0x287)]=E5(0x262)+m+E5(0x2c0)+X+E5(0x259)+j+')';};}let worldContinent=pZ(0x2af);function worldMap(o,l,D){const E6=pZ,W='http://www.w3.org/2000/svg',J=document[E6(0x1fa)](W,E6(0x254));J['setAttribute']('class',E6(0x217)),J[E6(0x272)](E6(0x2ac),E6(0x223));const z=document[E6(0x1fa)](W,'g'),P=h(E6(0x266),{'class':E6(0x2b6)}),n=h(E6(0x266),{'class':E6(0x2b3)}),S=l[E6(0x27c)][E6(0x23e)](V=>V['ru'])[E6(0x208)](0x0,0x3c);let j=worldContinent;const g=()=>j==='world'?S:l[E6(0x27c)][E6(0x23e)](V=>V['ru']&&inContinent(j,V['a2']))[E6(0x208)](0x0,0x46);for(const V of l[E6(0x22e)]){const a=document['createElementNS'](W,E6(0x1f7));a[E6(0x272)]('d',countryPath(V,{'step':0x2,'shift':needsShift(V)}));const d=mainZone(l,V['a']);a[E6(0x272)]('class',E6(0x26f)),a[E6(0x241)]['a2']=V['a'];if(d)a['style']['setProperty'](E6(0x205),zoneHue(d));z[E6(0x207)](a);}const m=document['createElementNS'](W,E6(0x1f7));m['setAttribute'](E6(0x248),E6(0x28f)),z[E6(0x207)](m);const X=0x168,F=[-0x1,0x1][E6(0x257)](C=>{const E7=E6,L=z['cloneNode'](!![]);return L[E7(0x272)](E7(0x287),E7(0x262)+C*X+'\x200)'),L;});J[E6(0x207)](F[0x0],z,F[0x1]);const U=C=>l['byIso']['get'](C?.[E6(0x23b)]?.(E6(0x244))?.[E6(0x241)]['a2']);let f=null;J[E6(0x276)](E6(0x245),C=>{const E8=E6,L=U(C[E8(0x298)]);if(!L||L===f)return;f=L;const w=zoneGroups(l[E8(0x27c)][E8(0x23e)](R=>R['a2']===L['a']));clear(P,h('b',L['n']),w['slice'](0x0,0x6)[E8(0x257)](R=>h(E8(0x266),{'class':E8(0x22c),'style':{'gap':E8(0x282)}},h('span',{'class':E8(0x1fe)},w[E8(0x291)]>0x1?R[E8(0x27c)][0x0]['name']:utcLabel(R[E8(0x284)])),h('b',{'class':E8(0x230),'dataset':{'tz':R['tz']}},timeIn(R['tz'])))),w[E8(0x291)]>0x6?h(E8(0x266),{'class':E8(0x1f9)},'и\x20ещё\x20'+(w[E8(0x291)]-0x6)):null,h('div',{'class':'tiny\x20muted'},E8(0x1ee))),P[E8(0x26a)][E8(0x1ef)]=E8(0x1e7);}),J[E6(0x276)](E6(0x203),C=>{const E9=E6;if(!U(C[E9(0x298)])||J[E9(0x25f)]['contains']('dragging')){P[E9(0x26a)][E9(0x1ef)]='none',f=null;return;}const L=o[E9(0x23a)]();P['style']['display']=E9(0x1e7),P[E9(0x26a)][E9(0x268)]=Math['min'](C[E9(0x209)]-L[E9(0x268)]+0xe,L[E9(0x2b0)]-0xdc)+'px',P[E9(0x26a)][E9(0x2b8)]=C['clientY']-L[E9(0x2b8)]+0xe+'px';}),J[E6(0x276)](E6(0x21a),()=>{const Ep=E6;P[Ep(0x26a)][Ep(0x1ef)]=Ep(0x216),f=null;}),J[E6(0x276)](E6(0x226),C=>{const L=U(C['target']);if(L)D(L);});const i=h('div',{'class':E6(0x27f)}),s=h(E6(0x266),{'class':E6(0x2a9)}),[M]=merc(-0xb4,0x0),[,I]=merc(0x0,0x52),[u]=merc(0xb4,0x0),[,q]=merc(0x0,-0x3a),y=labelLayer(i,()=>K(),{'wrap':X}),H=panZoom(J,{'x1':M,'y1':I,'x2':u,'y2':q},(C,L)=>y(C,L,J['getBoundingClientRect']()),{'wrap':X,'stage':s}),Q=[],r=[];function K(){const EE=E6,C=J['getBoundingClientRect'](),L=H?.[EE(0x263)]();if(!L||!C[EE(0x2b0)])return;const w=[];let R=0x0,N=0x0;const k=(e,b)=>{const Eo=EE;let T=Q[R++];!T&&(T=h(Eo(0x20d),{'class':Eo(0x261)}),i['appendChild'](T),Q[Eo(0x251)](T)),T[Eo(0x26a)]['cssText']=Eo(0x2c5)+e+Eo(0x295)+b+'px',T[Eo(0x249)]=![];},B=(e,T)=>{const El=EE;let O=r[N++];!O&&(O=h(El(0x20d),{'class':El(0x2ad)},document[El(0x228)](''),h('b',{})),i[El(0x1ed)](O),r[El(0x251)](O));O['style'][El(0x278)]='left:'+e['x']+'px;top:'+e['y']+'px',O[El(0x289)][El(0x206)]=T[El(0x235)]+'\x20';const p0=O[El(0x271)];p0[El(0x241)]['tz']=T['tz'],p0[El(0x231)]=timeIn(T['tz']),O[El(0x249)]=![];};for(const e of g()){for(const b of[-X,0x0,X]){const [T,O]=projectCity(e),p0=T+b,p1=(p0-L['x'])/L['w']*C['width'],p2=(O-L['y'])/L['h']*C[EE(0x2bd)];if(p1<0x0||p2<0x0||p1>C[EE(0x2b0)]||p2>C[EE(0x2bd)])continue;const p3={'x':p1+0x5,'y':p2-0x9,'w':e[EE(0x235)]['length']*6.5+0x2c,'h':0x12};k(p1,p2);if(w['some'](p4=>p3['x']<p4['x']+p4['w']&&p3['x']+p3['w']>p4['x']&&p3['y']<p4['y']+p4['h']&&p3['y']+p3['h']>p4['y']))continue;w[EE(0x251)](p3),B(p3,e);}}for(let p4=R;p4<Q['length'];p4++)Q[p4]['hidden']=!![];for(let p5=N;p5<r['length'];p5++)r[p5]['hidden']=!![];}const Z=()=>{const ED=E6,C=nightPath();for(const L of[z,...F])L[ED(0x247)]('.wm-night')[ED(0x272)]('d',C);};Z();const Y=[...new Set(l['cities']['map'](C=>offsetMin(C['tz'])))]['sort']((C,L)=>C-L)[E6(0x23e)](C=>C%0x3c===0x0);clear(n,Y[E6(0x257)](C=>{const EW=E6,L=l[EW(0x27c)][EW(0x290)](w=>offsetMin(w['tz'])===C)['tz'];return h(EW(0x20d),{'class':EW(0x210),'style':{'--zh':zoneHue(L)},'title':utcLabel(C)},h('i'),h(EW(0x20d),{'dataset':{'tz':L}},timeIn(L)));}));function G(C,L){const EJ=E6;j=worldContinent=C,t['set'](C);for(const p0 of[z,...F])for(const p1 of p0[EJ(0x274)](EJ(0x244)))p1['classList'][EJ(0x2a5)](EJ(0x269),!inContinent(C,p1[EJ(0x241)]['a2']));const w=CONTINENTS[EJ(0x290)](p2=>p2['id']===C);if(!w?.[EJ(0x267)])return H['fit'](),K();const [R,N,k,B]=w['box'],[e,b]=merc(R,N),[T,O]=merc(k,B);if(L)H[EJ(0x1fb)]();H['show']({'x1':e,'y1':b,'x2':T,'y2':O}),K();}const t=seg(CONTINENTS[E6(0x257)](C=>[C['id'],C[E6(0x235)]]),j,C=>G(C));clear(o,h('div',{'class':E6(0x25c)},h('h3',{'style':{'margin':0x0}},E6(0x23c)),h(E6(0x20d),{'class':E6(0x26b)},E6(0x21b)),h('div',{'class':'grow'}),iconBtn('zoom-in',E6(0x20b),()=>H[E6(0x285)](1.5)),iconBtn(E6(0x29c),E6(0x215),()=>H[E6(0x285)](0x1/1.5)),iconBtn(E6(0x232),E6(0x234),()=>G(E6(0x2af)))),h(E6(0x266),{'class':'row\x20mb\x20wrap'},t),(s['append'](J,i,P),s),n);const A=fitHeight([s],0x22);requestAnimationFrame(()=>j===E6(0x2af)?H[E6(0x1fb)]():G(j,!![]));let v=0x0;return{'destroy':A,'tick'(){tickTimes(o);if(++v%0x3c===0x0)Z();}};}function countryMap(l,D,W,J){const Ez=pZ,z=Ez(0x242),P=needsShift(W),n=D[Ez(0x27c)]['filter'](t=>t['a2']===W['a']),S=zoneGroups(n);let j='',g=null;const m=document[Ez(0x1fa)](z,Ez(0x254));m[Ez(0x272)](Ez(0x248),Ez(0x2c1)),m[Ez(0x272)]('preserveAspectRatio',Ez(0x223));let X=countryBounds(W,P);if(n[Ez(0x291)]>0x5){const t=n['map'](d=>projectCity(d,P)),A=Math[Ez(0x256)](...t[Ez(0x257)](d=>d[0x0])),v=Math[Ez(0x21f)](...t[Ez(0x257)](d=>d[0x0])),V=Math[Ez(0x256)](...t['map'](d=>d[0x1])),a=Math[Ez(0x21f)](...t[Ez(0x257)](d=>d[0x1]));if((v-A)*(a-V)<(X['x2']-X['x1'])*(X['y2']-X['y1'])*0.25){const d=(v-A)*0.12+0.5,C=(a-V)*0.12+0.5;X={'x1':A-d,'x2':v+d,'y1':V-C,'y2':a+C};}}const F=Math[Ez(0x21f)](X['x2']-X['x1'],X['y2']-X['y1'])*0.06,U={'x1':X['x1']-F,'y1':X['y1']-F,'x2':X['x2']+F,'y2':X['y2']+F},f=D[Ez(0x22e)][Ez(0x23e)](L=>L!==W&&intersects(countryBounds(L,P),{'x1':U['x1']-0x14,'y1':U['y1']-0x14,'x2':U['x2']+0x14,'y2':U['y2']+0x14}));for(const L of f){const w=document[Ez(0x1fa)](z,Ez(0x1f7));w['setAttribute']('d',countryPath(L,{'shift':P})),w[Ez(0x272)](Ez(0x248),'cm-near'),m[Ez(0x207)](w);}const i=document[Ez(0x1fa)](z,'path');i['setAttribute']('d',countryPath(W,{'shift':P})),i['setAttribute'](Ez(0x248),'cm-country'),m['append'](i);const s=h(Ez(0x266),{'class':Ez(0x27f)}),M=h(Ez(0x266),{'class':Ez(0x275)}),I=h(Ez(0x266),{'class':'row\x20wrap','style':{'gap':Ez(0x29e)}},S['map'](R=>h(Ez(0x20d),{'class':Ez(0x281),'style':{'--zh':zoneHue(R['tz'])},'title':R[Ez(0x27c)]['slice'](0x0,0xc)[Ez(0x257)](N=>N[Ez(0x235)])[Ez(0x29b)](',\x20')},h('i'),h(Ez(0x20d),{'class':Ez(0x1fe),'style':{'maxWidth':'220px'}},S[Ez(0x291)]>0x1?R[Ez(0x27c)][Ez(0x208)](0x0,0x2)[Ez(0x257)](N=>N[Ez(0x235)])[Ez(0x29b)](',\x20'):zoneName(R['tz'])),h('b',{'class':Ez(0x230),'dataset':{'tz':R['tz']}},timeIn(R['tz'])),h(Ez(0x253),utcLabel(R[Ez(0x284)]))))),u=h(Ez(0x266),{'class':Ez(0x25b)}),q=labelLayer(s,()=>r()),y=panZoom(m,U,(R,N)=>q(R,N,m[Ez(0x23a)]()),{'stage':u}),H=[],Q=[];function r(){const EP=Ez,R=m[EP(0x23a)](),N=y?.[EP(0x263)]();if(!N||!R[EP(0x2b0)])return;const k=(p6,p7,p8=0x2)=>p7[EP(0x2a8)](p9=>p6['x']<p9['x']+p9['w']+p8&&p6['x']+p6['w']+p8>p9['x']&&p6['y']<p9['y']+p9['h']+p8&&p6['y']+p6['h']+p8>p9['y']),B=[],e=[],T=[],O=[],p0=[];for(const p6 of n){const [p7,p8]=projectCity(p6,P),p9=(p7-N['x'])/N['w']*R[EP(0x2b0)],pp=(p8-N['y'])/N['h']*R[EP(0x2bd)];if(p9<-0x14||pp<-0x14||p9>R['width']+0x14||pp>R[EP(0x2bd)]+0x14)continue;p0[EP(0x251)]({'x':p6,'px':p9,'py':pp});}p0[EP(0x2a4)]((pE,po)=>(po['x']===g)-(pE['x']===g));for(const pE of p0){const {x:po,px:pl,py:pD}=pE,pW=po[EP(0x2b7)]>0xf4240,pJ=po[EP(0x235)]['length']*(pW?0x8:0x7)+0x3a,pP=pW?0x1a:0x16,pn={'x':pl-0x5,'y':pD-0x5,'w':0xa,'h':0xa};let pS=null;if(T['length']<0x8c&&!k(pn,B,0x0))for(const [pj,pg]of[[pl+0x8,pD-pP/0x2],[pl-pJ-0x8,pD-pP/0x2],[pl-pJ/0x2,pD-pP-0x7],[pl-pJ/0x2,pD+0x7]]){const pm={'x':pj,'y':pg,'w':pJ,'h':pP};if(pj<0x2||pg<0x2||pj+pJ>R[EP(0x2b0)]-0x2||pg+pP>R['height']-0x2)continue;if(!k(pm,B)&&!k(pm,e,0x1)){pS=pm;break;}}if(po===g&&!pS)pS={'x':pl+0x8,'y':pD-pP/0x2,'w':pJ,'h':pP};if(pS)B[EP(0x251)](pS),e[EP(0x251)](pn),T[EP(0x251)]({...pE,'box':pS,'big':pW});else O['push'](pE);}const p1=pX=>'hsl('+zoneHue(pX['tz'])+EP(0x204);let p2=0x0,p3=0x0;const p4=(pX,pF,pU,pf,pi,ps)=>{const En=EP;let pM=H[p2++];return!pM&&(pM=h(En(0x20d),{}),s[En(0x1ed)](pM),H[En(0x251)](pM)),pM[En(0x249)]=![],pM[En(0x240)]=Array[En(0x239)](pX)?pX['filter'](Boolean)['join']('\x20'):pX,pM[En(0x26a)][En(0x268)]=pF+'px',pM[En(0x26a)][En(0x2b8)]=pU+'px',pM['style']['background']=pf,pM['title']=pi||'',pM[En(0x25a)]=ps||null,pM;};let p5=0x0;for(const pX of O){if(p5>0x190)break;if(k({'x':pX['px']-0x3,'y':pX['py']-0x3,'w':0x6,'h':0x6},B,0x0))continue;p5++,p4(EP(0x2c2),pX['px'],pX['py'],p1(pX['x']),pX['x'][EP(0x235)]+'\x20—\x20'+timeIn(pX['x']['tz']),()=>Z(pX['x']));}for(const {x:pF,px:pU,py:pf,big:pi}of T){const ps=pF===g;p4([EP(0x260),pi&&EP(0x29a),ps&&EP(0x2c3)],pU,pf,p1(pF),'',null);}for(const {x:pM,box:pI,big:pu}of T){const pq=pM===g;let pH=Q[p3++];!pH&&(pH=h(EP(0x20d),{'class':EP(0x265)},h(EP(0x20d),{'class':EP(0x1fe)}),h('b',{'class':EP(0x230)})),s['appendChild'](pH),Q[EP(0x251)](pH));pH['hidden']=![],pH['className']=[EP(0x265),pu&&EP(0x29a),pq&&'sel'][EP(0x23e)](Boolean)['join']('\x20'),pH[EP(0x26a)]['left']=pI['x']+'px',pH[EP(0x26a)][EP(0x2b8)]=pI['y']+'px',pH[EP(0x26a)][EP(0x237)]('--zc',p1(pM)),pH[EP(0x25a)]=()=>Z(pM),pH['firstChild'][EP(0x231)]=pM[EP(0x235)];const pc=pH['lastChild'];pc['textContent']=timeIn(pM['tz']),pc[EP(0x241)]['tz']=pM['tz'];}for(let pQ=p2;pQ<H[EP(0x291)];pQ++)H[pQ]['hidden']=!![];for(let pr=p3;pr<Q['length'];pr++)Q[pr][EP(0x249)]=!![];}function K(){const ES=Ez,R=j[ES(0x2be)](),N=n[ES(0x23e)](k=>!R||k[ES(0x235)]['toLowerCase']()[ES(0x20e)](R)||k['en'][ES(0x2be)]()[ES(0x20e)](R)||k[ES(0x23d)][ES(0x2be)]()[ES(0x20e)](R))[ES(0x208)](0x0,0x12c);clear(M,N['map'](k=>h(ES(0x266),{'class':[ES(0x21d),g===k&&'sel'],'onClick':()=>Z(k)},h(ES(0x20d),{'class':ES(0x29d),'style':{'background':ES(0x225)+zoneHue(k['tz'])+'\x2075%\x2058%)'}}),h(ES(0x266),{'class':ES(0x1fc),'style':{'minWidth':0x0}},h(ES(0x266),{'class':ES(0x1fe)},k[ES(0x235)]),h(ES(0x266),{'class':ES(0x202)},[k['prov'],k[ES(0x2b7)]?(k[ES(0x2b7)]/0x3e8)['toFixed'](0x0)+ES(0x1e9):''][ES(0x23e)](Boolean)[ES(0x29b)](ES(0x277)))),h('b',{'class':'mono','dataset':{'tz':k['tz']}},timeIn(k['tz'])),iconBtn(ES(0x23f),'В\x20мои\x20часы',B=>{const Ej=ES;B[Ej(0x29f)](),addClock(cityEntry(k));},'sm\x20ghost'))),N[ES(0x291)]?null:h('div',{'class':'muted\x20small','style':{'padding':ES(0x26e)}},n[ES(0x291)]?'Ничего\x20не\x20найдено':ES(0x283)));}function Z(R){const Eg=Ez;g=R;const [N,k]=projectCity(R,P),B=y[Eg(0x263)]();y[Eg(0x294)](N,k,Math[Eg(0x256)](B['w'],(U['x2']-U['x1'])/0x3)),K();}const Y=input({'placeholder':Ez(0x264),'onInput':R=>{j=R,K();}});clear(l,h(Ez(0x266),{'class':Ez(0x27b)},btn(Ez(0x23c),{'icon':Ez(0x27a),'cls':'sm','onClick':J}),h('h2',{'style':{'margin':0x0}},W['n']),h(Ez(0x20d),{'class':Ez(0x224)},n[Ez(0x291)]+'\x20'+plural(n['length'],'город',Ez(0x28b),'городов')+Ez(0x277)+S[Ez(0x291)]+'\x20'+plural(S[Ez(0x291)],'часовой\x20пояс','часовых\x20пояса',Ez(0x221))),h('div',{'class':Ez(0x1fc)}),iconBtn(Ez(0x2ae),Ez(0x20b),()=>y[Ez(0x285)](1.5)),iconBtn(Ez(0x29c),Ez(0x215),()=>y[Ez(0x285)](0x1/1.5)),iconBtn(Ez(0x232),'Вся\x20страна',()=>y[Ez(0x1fb)]())),I,h(Ez(0x266),{'class':Ez(0x2bc)},(u[Ez(0x207)](m,s),u),h(Ez(0x266),{'class':Ez(0x297)},Y,M))),K();const G=fitHeight([u,l[Ez(0x247)](Ez(0x200))]);return requestAnimationFrame(()=>y[Ez(0x1fb)]()),{'tick':()=>tickTimes(l),'destroy':G};}function fitHeight(o,l=0x0){const Ex=pZ,D=()=>{const Em=E,W=o[0x0][Em(0x23a)]()[Em(0x2b8)];if(!W)return;for(const J of o)J['style']['height']=Math[Em(0x21f)](0x168,innerHeight-W-0x18-l)+'px';};return requestAnimationFrame(D),addEventListener(Ex(0x1f3),D),()=>removeEventListener(Ex(0x1f3),D);}function zoneGroups(o){const EX=pZ,l=new Date(),D=new Map();for(const W of o){const J=offsetMin(W['tz'],l);if(!D[EX(0x2a3)](J))D['set'](J,{'off':J,'tz':W['tz'],'cities':[]});D[EX(0x263)](J)[EX(0x27c)][EX(0x251)](W);}return[...D['values']()][EX(0x2a4)]((z,P)=>z['off']-P[EX(0x284)]);}const intersects=(o,l)=>o['x1']<l['x2']&&o['x2']>l['x1']&&o['y1']<l['y2']&&o['y2']>l['y1'];
+import { settings } from '../api.js';
+import { h, clear, icon, btn, iconBtn, input, empty, seg, toast } from '../ui.js';
+import {
+  loadGeo,
+  countryName,
+  timeIn,
+  dateIn,
+  offsetMin,
+  utcLabel,
+  diffLabel,
+  isNight,
+  LOCAL_TZ,
+  zoneCity,
+  zoneName,
+  merc,
+  needsShift,
+  countryPath,
+  countryBounds,
+  projectCity,
+  nightPath,
+  CONTINENTS,
+  inContinent,
+} from '../geo.js';
+const ZONES = Intl.supportedValuesOf ? Intl.supportedValuesOf('timeZone') : [],
+  plural = (o, l, D, W) => {
+    const J = o % 10,
+      z = o % 100;
+    return J === 1 && z !== 11 ? l : J >= 2 && J <= 4 && (z < 12 || z > 14) ? D : W;
+  };
+let geoForNames = null;
+loadGeo().then((o) => {
+  geoForNames = o;
+});
+function legacyLabel(o) {
+  const l = zoneCity(o);
+  return geoForNames?.cities.find((D) => D.tz === o && D.en === l)?.name || l;
+}
+export const myClocks = () =>
+  (settings.get().clocks || []).map((o) =>
+    typeof o === 'string'
+      ? {
+          tz: o,
+          label: legacyLabel(o),
+          sub: '',
+        }
+      : o
+  );
+const saveClocks = (o) =>
+  settings.patch({
+    clocks: o,
+  });
+export async function addClock(o) {
+  const l = myClocks();
+  if (l.some((D) => D.tz === o.tz && D.label === o.label)) return toast('Уже в ваших часах', o.label);
+  await saveClocks([...l, o]);
+  toast('Добавлено в мои часы', o.label + ' — ' + timeIn(o.tz), 'success');
+}
+const cityEntry = (o) => ({
+  tz: o.tz,
+  label: o.name,
+  sub: countryName(o.a2),
+});
+export const zoneHue = (o) => ((offsetMin(o) / 60 + 12) * 15 + 200) % 360;
+export function worldTab(o, { openWidget: openWidget }) {
+  let D = 'mine',
+    W = '',
+    J = null;
+  const z = h('div'),
+    P = input({
+      placeholder: 'Город, страна или часовой пояс — например: Токио, Бразилия, UTC+5',
+      cls: 'grow',
+      onInput: (g) => {
+        W = g.trim();
+        if (W) D = 'search';
+        else D = 'mine';
+        n.set(D);
+        j();
+      },
+    }),
+    n = seg(
+      [
+        ['mine', 'Мои часы'],
+        ['zones', 'Все пояса'],
+      ],
+      D,
+      (g) => {
+        D = g;
+        j();
+      }
+    );
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'row mb',
+      },
+      icon('search'),
+      P,
+      n
+    ),
+    z
+  );
+  loadGeo().then((m) => {
+    J = m;
+    if (D === 'mine') j();
+  });
+  const S = (g, m) =>
+    h(
+      'div',
+      {
+        class: ['card wc-card', isNight(g.tz) && 'night'],
+        style: {
+          '--zh': zoneHue(g.tz),
+        },
+      },
+      h(
+        'div',
+        {
+          class: 'row between',
+        },
+        h(
+          'div',
+          {
+            style: {
+              minWidth: 0,
+            },
+          },
+          h(
+            'b',
+            {
+              class: 'ellipsis wc-city',
+            },
+            g.label
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted ellipsis',
+            },
+            g.sub || zoneName(g.tz)
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          iconBtn(
+            'app-window',
+            'На рабочий стол',
+            () =>
+              openWidget('clock', {
+                zones: [
+                  {
+                    tz: g.tz,
+                    label: g.label,
+                  },
+                ],
+              }),
+            'sm ghost'
+          ),
+          m >= 0
+            ? iconBtn(
+                'x',
+                'Убрать',
+                () => saveClocks(myClocks().filter((X, F) => F !== m)).then(j),
+                'sm ghost'
+              )
+            : null
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'wc-time mono',
+          dataset: {
+            tz: g.tz,
+            sec: '1',
+          },
+        },
+        timeIn(g.tz, new Date(), {
+          seconds: true,
+        })
+      ),
+      h(
+        'div',
+        {
+          class: 'row between small',
+        },
+        h(
+          'span',
+          {
+            class: 'row',
+          },
+          icon(isNight(g.tz) ? 'moon' : 'sun', 14),
+          h(
+            'span',
+            {
+              dataset: {
+                date: g.tz,
+              },
+            },
+            dateIn(g.tz)
+          )
+        ),
+        h(
+          'span',
+          {
+            class: 'muted',
+          },
+          utcLabel(offsetMin(g.tz)) + ' · ' + diffLabel(g.tz)
+        )
+      )
+    );
+  async function j() {
+    if (D === 'mine') {
+      const i = myClocks();
+      clear(
+        z,
+        h(
+          'div',
+          {
+            class: 'grid auto',
+          },
+          S(
+            {
+              tz: LOCAL_TZ,
+              label: 'Здесь',
+              sub: 'Местное время · ' + zoneName(LOCAL_TZ),
+            },
+            -1
+          ),
+          i.map(S)
+        ),
+        i.length
+          ? null
+          : h(
+              'div',
+              {
+                class: 'muted small mt',
+              },
+              'Найдите город, страну или пояс в строке поиска и добавьте его в свои часы. Или откройте вкладку «Карта».'
+            )
+      );
+      return;
+    }
+    J ||= await loadGeo();
+    if (D === 'zones') return clear(z, zonesTable(J, addClock));
+    const g = W.toLowerCase(),
+      m = J.cities
+        .filter((s) => s.name.toLowerCase().includes(g) || s.en.toLowerCase().includes(g))
+        .slice(0, 40),
+      X = J.countries
+        .filter((s) => s.n.toLowerCase().includes(g) || s.e.toLowerCase().includes(g))
+        .slice(0, 8),
+      F = ZONES.filter(
+        (s) =>
+          s.toLowerCase().includes(g) ||
+          utcLabel(offsetMin(s)).toLowerCase().replace('−', '-') === g.replace('−', '-')
+      ).slice(0, 20),
+      U = (s, M, I, u) =>
+        h(
+          'div',
+          {
+            class: 'wc-row',
+          },
+          h('span', {
+            class: 'color-dot',
+            style: {
+              background: 'hsl(' + zoneHue(I) + ' 70% 55%)',
+            },
+          }),
+          h(
+            'div',
+            {
+              class: 'grow',
+              style: {
+                minWidth: 0,
+              },
+            },
+            h(
+              'b',
+              {
+                class: 'ellipsis',
+              },
+              s
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted ellipsis',
+              },
+              M
+            )
+          ),
+          h(
+            'span',
+            {
+              class: 'mono wc-row-time',
+              dataset: {
+                tz: I,
+              },
+            },
+            timeIn(I)
+          ),
+          h(
+            'span',
+            {
+              class: 'small muted',
+              style: {
+                width: '120px',
+                textAlign: 'right',
+              },
+            },
+            diffLabel(I)
+          ),
+          iconBtn('plus', 'В мои часы', u, 'sm')
+        ),
+      f = (s) => zoneGroups(J.cities.filter((M) => M.a2 === s));
+    clear(
+      z,
+      X.length
+        ? [
+            h(
+              'div',
+              {
+                class: 'wc-group',
+              },
+              'Страны'
+            ),
+            X.map((s) => {
+              const M = f(s.a),
+                I = J.cities.find((u) => u.a2 === s.a)?.tz;
+              return I
+                ? U(
+                    s.n,
+                    M.length > 1
+                      ? M.length +
+                          ' ' +
+                          plural(M.length, 'часовой пояс', 'часовых пояса', 'часовых поясов') +
+                          ': ' +
+                          M.map((u) => u.cities[0].name + ' ' + utcLabel(u.off))
+                            .slice(0, 5)
+                            .join(', ') +
+                          (M.length > 5 ? '…' : '')
+                      : zoneName(I),
+                    I,
+                    () =>
+                      addClock({
+                        tz: I,
+                        label: s.n,
+                        sub: zoneName(I),
+                      })
+                  )
+                : null;
+            }),
+          ]
+        : null,
+      m.length
+        ? [
+            h(
+              'div',
+              {
+                class: 'wc-group',
+              },
+              'Города'
+            ),
+            m.map((s) =>
+              U(
+                s.name,
+                [s.prov, countryName(s.a2), s.ru && s.en !== s.ru ? s.en : '']
+                  .filter(Boolean)
+                  .join(' · '),
+                s.tz,
+                () => addClock(cityEntry(s))
+              )
+            ),
+          ]
+        : null,
+      F.length
+        ? [
+            h(
+              'div',
+              {
+                class: 'wc-group',
+              },
+              'Часовые пояса'
+            ),
+            F.map((s) =>
+              U(s, zoneName(s) + ' · ' + utcLabel(offsetMin(s)), s, () =>
+                addClock({
+                  tz: s,
+                  label: zoneCity(s),
+                  sub: zoneName(s),
+                })
+              )
+            ),
+          ]
+        : null,
+      !X.length && !m.length && !F.length
+        ? empty('search-x', 'Ничего не найдено', 'Попробуйте по-английски: в базе 7 тысяч городов')
+        : null
+    );
+  }
+  j();
+  return {
+    tick: () => tickTimes(z),
+    redraw: j,
+  };
+}
+function zonesTable(o, l) {
+  const D = new Map(),
+    date = new Date();
+  for (const J of o.cities) {
+    const z = offsetMin(J.tz, date);
+    if (!D.has(z))
+      D.set(z, {
+        off: z,
+        tz: J.tz,
+        cities: [],
+      });
+    const P = D.get(z);
+    if (P.cities.length < 7) P.cities.push(J);
+  }
+  return h(
+    'div',
+    {
+      class: 'col',
+      style: {
+        gap: '4px',
+      },
+    },
+    [...D.values()]
+      .sort((left, right) => left.off - right.off)
+      .map((n) =>
+        h(
+          'div',
+          {
+            class: ['wc-zone', n.off === offsetMin(LOCAL_TZ, date) && 'here'],
+          },
+          h(
+            'span',
+            {
+              class: 'wc-zone-off',
+              style: {
+                '--zh': zoneHue(n.tz),
+              },
+            },
+            utcLabel(n.off)
+          ),
+          h(
+            'span',
+            {
+              class: 'mono wc-zone-time',
+              dataset: {
+                tz: n.tz,
+              },
+            },
+            timeIn(n.tz)
+          ),
+          h(
+            'span',
+            {
+              class: 'small muted',
+              style: {
+                width: '90px',
+              },
+            },
+            dateIn(n.tz)
+          ),
+          h(
+            'div',
+            {
+              class: 'row wrap grow',
+              style: {
+                gap: '4px',
+              },
+            },
+            n.cities.map((S) =>
+              h(
+                'span',
+                {
+                  class: 'chip',
+                  title: countryName(S.a2) + ' · добавить в мои часы',
+                  onClick: () => l(cityEntry(S)),
+                },
+                S.name
+              )
+            )
+          )
+        )
+      )
+  );
+}
+function tickTimes(o) {
+  const date = new Date();
+  for (const D of o.querySelectorAll('[data-tz]'))
+    D.textContent = timeIn(D.dataset.tz, date, {
+      seconds: !!D.dataset.sec,
+    });
+  for (const W of o.querySelectorAll('[data-date]')) W.textContent = dateIn(W.dataset.date, date);
+}
+export function mapTab(o) {
+  let l = null,
+    D = null;
+  const wmHostElement = h('div', {
+    class: 'wm-host',
+  });
+  clear(o, wmHostElement);
+  let J = null;
+  async function z() {
+    J?.destroy?.();
+    l ||= await loadGeo();
+    D = null;
+    J = worldMap(wmHostElement, l, (n) => P(n));
+  }
+  function P(n) {
+    J?.destroy?.();
+    D = n;
+    J = countryMap(wmHostElement, l, n, z);
+  }
+  clear(
+    wmHostElement,
+    h(
+      'div',
+      {
+        class: 'empty',
+      },
+      h('span', {
+        class: 'spinner',
+      }),
+      'Загружаю карту…'
+    )
+  );
+  z();
+  return {
+    tick: () => J?.tick(),
+    open: (n) => l && l.byIso.get(n) && P(l.byIso.get(n)),
+  };
+}
+const mainZone = (o, l) => o.cities.find((D) => D.a2 === l)?.tz;
+function panZoom(element, { x1: l, y1: D, x2: W, y2: J }, z, { wrap = 0, stage = element } = {}) {
+  const P = W - l,
+    n = J - D;
+  let S = {
+    x: l,
+    y: D,
+    w: P,
+    h: n,
+  };
+  const j = (y, H, c) => Math.max(H, Math.min(c, y));
+  function g() {
+    if (wrap) {
+      if (S.h > n) {
+        const y = n / S.h;
+        S.w *= y;
+        S.h = n;
+      }
+      S.y = j(S.y, D, J - S.h);
+      while (S.x + S.w / 2 > l + wrap) S.x -= wrap;
+      while (S.x + S.w / 2 < l) S.x += wrap;
+    } else {
+      if (S.w > P * 3 && S.h > n * 3) {
+        const H = Math.max((P * 3) / S.w, (n * 3) / S.h);
+        S.w *= H;
+        S.h *= H;
+      }
+      S.x = j(S.x, l - S.w * 0.7, W - S.w * 0.3);
+      S.y = j(S.y, D - S.h * 0.7, J - S.h * 0.3);
+    }
+  }
+  let m = 0,
+    X = 0,
+    F = false;
+  const U = () => {
+      m = 0;
+      g();
+      element.setAttribute('viewBox', S.x + ' ' + S.y + ' ' + S.w + ' ' + S.h);
+      z?.(S, F);
+    },
+    f = (y = false) => {
+      clearTimeout(X);
+      if (y) {
+        F = true;
+        stage.classList.add('moving');
+        if (!m) m = requestAnimationFrame(U);
+        X = setTimeout(() => {
+          F = false;
+          stage.classList.remove('moving');
+          m && (cancelAnimationFrame(m), (m = 0));
+          U();
+        }, 140);
+      } else
+        ((F = false), stage.classList.remove('moving'), m && (cancelAnimationFrame(m), (m = 0)), U());
+    },
+    i = () => {
+      const y = element.getBoundingClientRect();
+      if (!y.width || !y.height) return;
+      const H = wrap ? y.height / n : Math.min(y.width / P, y.height / n);
+      S = {
+        w: y.width / H,
+        h: y.height / H,
+        x: (l + W) / 2 - y.width / H / 2,
+        y: (D + J) / 2 - y.height / H / 2,
+      };
+      f();
+    },
+    s = (y, H, c, Q = true) => {
+      const K = element.getBoundingClientRect();
+      if (!K.width) return;
+      g();
+      const Z = S.x + ((H - K.left) / K.width) * S.w,
+        Y = S.y + ((c - K.top) / K.height) * S.h,
+        G = Math.max(0.3, S.w / y),
+        t = G / S.w;
+      S = {
+        x: Z - (Z - S.x) * t,
+        y: Y - (Y - S.y) * t,
+        w: G,
+        h: S.h * t,
+      };
+      f(Q);
+    };
+  stage.addEventListener(
+    'wheel',
+    (event) => {
+      event.preventDefault();
+      const H = event.deltaMode === 1 ? event.deltaY * 33 : event.deltaY;
+      s(Math.exp(-Math.max(-300, Math.min(300, H)) * 0.0018), event.clientX, event.clientY);
+    },
+    {
+      passive: false,
+    }
+  );
+  stage.addEventListener('dblclick', (event) => {
+    if (!event.target.closest?.('.cm-label, .cm-dot')) s(2, event.clientX, event.clientY);
+  });
+  let M = null,
+    I = false;
+  stage.addEventListener('pointerdown', (event) => {
+    if (event.button === 0)
+      M = {
+        x: event.clientX,
+        y: event.clientY,
+        vb: {
+          ...S,
+        },
+        moving: false,
+        id: event.pointerId,
+      };
+  });
+  stage.addEventListener('pointermove', (event) => {
+    if (!M) return;
+    const H = event.clientX - M.x,
+      c = event.clientY - M.y;
+    if (!M.moving) {
+      if (Math.abs(H) + Math.abs(c) < 5) return;
+      M.moving = true;
+      try {
+        stage.setPointerCapture(M.id);
+      } catch {}
+      element.classList.add('dragging');
+    }
+    const Q = element.getBoundingClientRect();
+    S = {
+      ...S,
+      x: M.vb.x - (H / Q.width) * S.w,
+      y: M.vb.y - (c / Q.height) * S.h,
+    };
+    const K = S.x;
+    g();
+    if (wrap && Math.abs(S.x - K) > 1)
+      M = {
+        ...M,
+        x: event.clientX,
+        y: event.clientY,
+        vb: {
+          ...S,
+        },
+      };
+    f(true);
+  });
+  const u = () => {
+    M?.moving &&
+      ((I = true),
+      setTimeout(() => {
+        I = false;
+      }, 0));
+    element.classList.remove('dragging');
+    M = null;
+  };
+  stage.addEventListener('pointerup', u);
+  stage.addEventListener('pointercancel', u);
+  stage.addEventListener('lostpointercapture', u);
+  stage.addEventListener(
+    'click',
+    (event) => {
+      I && (event.stopPropagation(), event.preventDefault());
+    },
+    true
+  );
+  new ResizeObserver(() => i()).observe(element);
+  let q = 0;
+  return {
+    fit: i,
+    zoom: (y) => {
+      const H = element.getBoundingClientRect();
+      s(y, H.left + H.width / 2, H.top + H.height / 2, false);
+    },
+    center: (H, c, Q) => {
+      const r = Q / S.w;
+      S = {
+        w: Q,
+        h: S.h * r,
+        x: H - Q / 2,
+        y: c - (S.h * r) / 2,
+      };
+      f();
+    },
+    show(params) {
+      const H = element.getBoundingClientRect();
+      if (!H.width || !H.height) return;
+      const c = Math.min(H.width / (params.x2 - params.x1), H.height / (params.y2 - params.y1)),
+        Q = {
+          w: H.width / c,
+          h: H.height / c,
+        };
+      Q.x = (params.x1 + params.x2) / 2 - Q.w / 2;
+      Q.y = (params.y1 + params.y2) / 2 - Q.h / 2;
+      if (wrap) {
+        while (Q.x - S.x > wrap / 2) Q.x -= wrap;
+      }
+      if (wrap) {
+        while (S.x - Q.x > wrap / 2) Q.x += wrap;
+      }
+      const K = {
+          ...S,
+        },
+        Z = performance.now();
+      cancelAnimationFrame(q);
+      const Y = (G) => {
+        const A = Math.min(1, (G - Z) / 320),
+          v = 1 - (1 - A) ** 3;
+        S = {
+          x: K.x + (Q.x - K.x) * v,
+          y: K.y + (Q.y - K.y) * v,
+          w: K.w + (Q.w - K.w) * v,
+          h: K.h + (Q.h - K.h) * v,
+        };
+        if (A < 1) (f(true), (q = requestAnimationFrame(Y)));
+        else f();
+      };
+      q = requestAnimationFrame(Y);
+    },
+    get: () => S,
+  };
+}
+function labelLayer(o, l, { wrap = 0 } = {}) {
+  let D = null,
+    W = 0,
+    J = 0;
+  const z = (P) => {
+    cancelAnimationFrame(W);
+    W = 0;
+    J = performance.now();
+    o.style.transform = '';
+    l();
+    D = P
+      ? {
+          ...P,
+        }
+      : null;
+  };
+  return (P, n, S) => {
+    if (!n || !D || !S?.width) return z(P);
+    const j = D.w / P.w;
+    if (j > 3.2 || j < 0.3) {
+      if (!W && performance.now() - J > 160) W = requestAnimationFrame(() => z(P));
+      if (W) return;
+    }
+    let g = D.x;
+    if (wrap) {
+      while (g - P.x > wrap / 2) g -= wrap;
+      while (P.x - g > wrap / 2) g += wrap;
+    }
+    const m = ((g - P.x) / P.w) * S.width,
+      X = ((D.y - P.y) / P.h) * S.height;
+    o.style.transform = 'translate(' + m + 'px, ' + X + 'px) scale(' + j + ')';
+  };
+}
+let worldContinent = 'world';
+function worldMap(o, l, D) {
+  const W = 'http://www.w3.org/2000/svg',
+    element = document.createElementNS(W, 'svg');
+  element.setAttribute('class', 'wm-svg');
+  element.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  const z = document.createElementNS(W, 'g'),
+    wmTipElement = h('div', {
+      class: 'wm-tip',
+    }),
+    wmLegendElement = h('div', {
+      class: 'wm-legend small',
+    }),
+    S = l.cities.filter((V) => V.ru).slice(0, 60);
+  let j = worldContinent;
+  const g = () =>
+    j === 'world' ? S : l.cities.filter((V) => V.ru && inContinent(j, V.a2)).slice(0, 70);
+  for (const V of l.countries) {
+    const a = document.createElementNS(W, 'path');
+    a.setAttribute(
+      'd',
+      countryPath(V, {
+        step: 2,
+        shift: needsShift(V),
+      })
+    );
+    const d = mainZone(l, V.a);
+    a.setAttribute('class', 'wm-country');
+    a.dataset.a2 = V.a;
+    if (d) a.style.setProperty('--zh', zoneHue(d));
+    z.append(a);
+  }
+  const m = document.createElementNS(W, 'path');
+  m.setAttribute('class', 'wm-night');
+  z.append(m);
+  const X = 360,
+    F = [-1, 1].map((C) => {
+      const L = z.cloneNode(true);
+      L.setAttribute('transform', 'translate(' + C * X + ' 0)');
+      return L;
+    });
+  element.append(F[0], z, F[1]);
+  const U = (C) => l.byIso.get(C?.closest?.('.wm-country')?.dataset.a2);
+  let f = null;
+  element.addEventListener('mouseover', (event) => {
+    const L = U(event.target);
+    if (!L || L === f) return;
+    f = L;
+    const w = zoneGroups(l.cities.filter((R) => R.a2 === L.a));
+    clear(
+      wmTipElement,
+      h('b', L.n),
+      w.slice(0, 6).map((R) =>
+        h(
+          'div',
+          {
+            class: 'row between small',
+            style: {
+              gap: '12px',
+            },
+          },
+          h(
+            'span',
+            {
+              class: 'ellipsis',
+            },
+            w.length > 1 ? R.cities[0].name : utcLabel(R.off)
+          ),
+          h(
+            'b',
+            {
+              class: 'mono',
+              dataset: {
+                tz: R.tz,
+              },
+            },
+            timeIn(R.tz)
+          )
+        )
+      ),
+      w.length > 6
+        ? h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'и ещё ' + (w.length - 6)
+          )
+        : null,
+      h(
+        'div',
+        {
+          class: 'tiny muted',
+        },
+        'клик — карта страны'
+      )
+    );
+    wmTipElement.style.display = 'block';
+  });
+  element.addEventListener('mousemove', (event) => {
+    if (!U(event.target) || element.classList.contains('dragging')) {
+      wmTipElement.style.display = 'none';
+      f = null;
+      return;
+    }
+    const L = o.getBoundingClientRect();
+    wmTipElement.style.display = 'block';
+    wmTipElement.style.left = Math.min(event.clientX - L.left + 14, L.width - 220) + 'px';
+    wmTipElement.style.top = event.clientY - L.top + 14 + 'px';
+  });
+  element.addEventListener('mouseleave', () => {
+    wmTipElement.style.display = 'none';
+    f = null;
+  });
+  element.addEventListener('click', (event) => {
+    const L = U(event.target);
+    if (L) D(L);
+  });
+  const wmLabelsElement = h('div', {
+      class: 'wm-labels',
+    }),
+    wmStageElement = h('div', {
+      class: 'wm-stage',
+    }),
+    [M] = merc(-180, 0),
+    [, I] = merc(0, 82),
+    [u] = merc(180, 0),
+    [, q] = merc(0, -58),
+    y = labelLayer(wmLabelsElement, () => K(), {
+      wrap: X,
+    }),
+    H = panZoom(
+      element,
+      {
+        x1: M,
+        y1: I,
+        x2: u,
+        y2: q,
+      },
+      (C, L) => y(C, L, element.getBoundingClientRect()),
+      {
+        wrap: X,
+        stage: wmStageElement,
+      }
+    ),
+    Q = [],
+    r = [];
+  function K() {
+    const C = element.getBoundingClientRect(),
+      L = H?.get();
+    if (!L || !C.width) return;
+    const w = [];
+    let R = 0,
+      N = 0;
+    const k = (e, b) => {
+        let T = Q[R++];
+        !T &&
+          ((T = h('span', {
+            class: 'wm-dot',
+          })),
+          wmLabelsElement.appendChild(T),
+          Q.push(T));
+        T.style.cssText = 'left:' + e + 'px;top:' + b + 'px';
+        T.hidden = false;
+      },
+      B = (e, T) => {
+        let O = r[N++];
+        !O &&
+          ((O = h(
+            'span',
+            {
+              class: 'wm-label',
+            },
+            document.createTextNode(''),
+            h('b', {})
+          )),
+          wmLabelsElement.appendChild(O),
+          r.push(O));
+        O.style.cssText = 'left:' + e.x + 'px;top:' + e.y + 'px';
+        O.firstChild.nodeValue = T.name + ' ';
+        const p0 = O.lastChild;
+        p0.dataset.tz = T.tz;
+        p0.textContent = timeIn(T.tz);
+        O.hidden = false;
+      };
+    for (const e of g()) {
+      for (const b of [-X, 0, X]) {
+        const [T, O] = projectCity(e),
+          p0 = T + b,
+          p1 = ((p0 - L.x) / L.w) * C.width,
+          p2 = ((O - L.y) / L.h) * C.height;
+        if (p1 < 0 || p2 < 0 || p1 > C.width || p2 > C.height) continue;
+        const p3 = {
+          x: p1 + 5,
+          y: p2 - 9,
+          w: e.name.length * 6.5 + 44,
+          h: 18,
+        };
+        k(p1, p2);
+        if (
+          w.some(
+            (p4) => p3.x < p4.x + p4.w && p3.x + p3.w > p4.x && p3.y < p4.y + p4.h && p3.y + p3.h > p4.y
+          )
+        )
+          continue;
+        w.push(p3);
+        B(p3, e);
+      }
+    }
+    for (let p4 = R; p4 < Q.length; p4++) Q[p4].hidden = true;
+    for (let p5 = N; p5 < r.length; p5++) r[p5].hidden = true;
+  }
+  const Z = () => {
+    const C = nightPath();
+    for (const L of [z, ...F]) L.querySelector('.wm-night').setAttribute('d', C);
+  };
+  Z();
+  const Y = [...new Set(l.cities.map((C) => offsetMin(C.tz)))]
+    .sort((left, right) => left - right)
+    .filter((C) => C % 60 === 0);
+  clear(
+    wmLegendElement,
+    Y.map((C) => {
+      const L = l.cities.find((w) => offsetMin(w.tz) === C).tz;
+      return h(
+        'span',
+        {
+          class: 'wm-leg',
+          style: {
+            '--zh': zoneHue(L),
+          },
+          title: utcLabel(C),
+        },
+        h('i'),
+        h(
+          'span',
+          {
+            dataset: {
+              tz: L,
+            },
+          },
+          timeIn(L)
+        )
+      );
+    })
+  );
+  function G(C, L) {
+    j = worldContinent = C;
+    t.set(C);
+    for (const p0 of [z, ...F])
+      for (const p1 of p0.querySelectorAll('.wm-country'))
+        p1.classList.toggle('wm-out', !inContinent(C, p1.dataset.a2));
+    const w = CONTINENTS.find((p2) => p2.id === C);
+    if (!w?.box) return (H.fit(), K());
+    const [R, N, k, B] = w.box,
+      [e, b] = merc(R, N),
+      [T, O] = merc(k, B);
+    if (L) H.fit();
+    H.show({
+      x1: e,
+      y1: b,
+      x2: T,
+      y2: O,
+    });
+    K();
+  }
+  const t = seg(
+    CONTINENTS.map((C) => [C.id, C.name]),
+    j,
+    (C) => G(C)
+  );
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'row mb',
+      },
+      h(
+        'h3',
+        {
+          style: {
+            margin: 0,
+          },
+        },
+        'Карта мира'
+      ),
+      h(
+        'span',
+        {
+          class: 'small muted',
+        },
+        'цвет — часовой пояс, тень — где сейчас ночь · колесо — масштаб · клик по стране — её города и время'
+      ),
+      h('div', {
+        class: 'grow',
+      }),
+      iconBtn('zoom-in', 'Приблизить', () => H.zoom(1.5)),
+      iconBtn('zoom-out', 'Отдалить', () => H.zoom(1 / 1.5)),
+      iconBtn('maximize', 'Весь мир', () => G('world'))
+    ),
+    h(
+      'div',
+      {
+        class: 'row mb wrap',
+      },
+      t
+    ),
+    (wmStageElement.append(element, wmLabelsElement, wmTipElement), wmStageElement),
+    wmLegendElement
+  );
+  const A = fitHeight([wmStageElement], 34);
+  requestAnimationFrame(() => (j === 'world' ? H.fit() : G(j, true)));
+  let v = 0;
+  return {
+    destroy: A,
+    tick() {
+      tickTimes(o);
+      if (++v % 60 === 0) Z();
+    },
+  };
+}
+function countryMap(l, D, W, J) {
+  const z = 'http://www.w3.org/2000/svg',
+    P = needsShift(W),
+    n = D.cities.filter((t) => t.a2 === W.a),
+    S = zoneGroups(n);
+  let j = '',
+    g = null;
+  const m = document.createElementNS(z, 'svg');
+  m.setAttribute('class', 'wm-svg country');
+  m.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  let X = countryBounds(W, P);
+  if (n.length > 5) {
+    const t = n.map((d) => projectCity(d, P)),
+      A = Math.min(...t.map((d) => d[0])),
+      v = Math.max(...t.map((d) => d[0])),
+      V = Math.min(...t.map((d) => d[1])),
+      a = Math.max(...t.map((d) => d[1]));
+    if ((v - A) * (a - V) < (X.x2 - X.x1) * (X.y2 - X.y1) * 0.25) {
+      const d = (v - A) * 0.12 + 0.5,
+        C = (a - V) * 0.12 + 0.5;
+      X = {
+        x1: A - d,
+        x2: v + d,
+        y1: V - C,
+        y2: a + C,
+      };
+    }
+  }
+  const F = Math.max(X.x2 - X.x1, X.y2 - X.y1) * 0.06,
+    U = {
+      x1: X.x1 - F,
+      y1: X.y1 - F,
+      x2: X.x2 + F,
+      y2: X.y2 + F,
+    },
+    f = D.countries.filter(
+      (L) =>
+        L !== W &&
+        intersects(countryBounds(L, P), {
+          x1: U.x1 - 20,
+          y1: U.y1 - 20,
+          x2: U.x2 + 20,
+          y2: U.y2 + 20,
+        })
+    );
+  for (const L of f) {
+    const w = document.createElementNS(z, 'path');
+    w.setAttribute(
+      'd',
+      countryPath(L, {
+        shift: P,
+      })
+    );
+    w.setAttribute('class', 'cm-near');
+    m.append(w);
+  }
+  const i = document.createElementNS(z, 'path');
+  i.setAttribute(
+    'd',
+    countryPath(W, {
+      shift: P,
+    })
+  );
+  i.setAttribute('class', 'cm-country');
+  m.append(i);
+  const wmLabelsElement = h('div', {
+      class: 'wm-labels',
+    }),
+    cmListElement = h('div', {
+      class: 'cm-list',
+    }),
+    I = h(
+      'div',
+      {
+        class: 'row wrap',
+        style: {
+          gap: '6px',
+        },
+      },
+      S.map((R) =>
+        h(
+          'span',
+          {
+            class: 'cm-zone',
+            style: {
+              '--zh': zoneHue(R.tz),
+            },
+            title: R.cities
+              .slice(0, 12)
+              .map((N) => N.name)
+              .join(', '),
+          },
+          h('i'),
+          h(
+            'span',
+            {
+              class: 'ellipsis',
+              style: {
+                maxWidth: '220px',
+              },
+            },
+            S.length > 1
+              ? R.cities
+                  .slice(0, 2)
+                  .map((N) => N.name)
+                  .join(', ')
+              : zoneName(R.tz)
+          ),
+          h(
+            'b',
+            {
+              class: 'mono',
+              dataset: {
+                tz: R.tz,
+              },
+            },
+            timeIn(R.tz)
+          ),
+          h('small', utcLabel(R.off))
+        )
+      )
+    ),
+    wmStageElement = h('div', {
+      class: 'wm-stage cm-stage',
+    }),
+    q = labelLayer(wmLabelsElement, () => r()),
+    y = panZoom(m, U, (R, N) => q(R, N, m.getBoundingClientRect()), {
+      stage: wmStageElement,
+    }),
+    H = [],
+    Q = [];
+  function r() {
+    const R = m.getBoundingClientRect(),
+      N = y?.get();
+    if (!N || !R.width) return;
+    const k = (p6, p7, p8 = 2) =>
+        p7.some(
+          (p9) =>
+            p6.x < p9.x + p9.w + p8 &&
+            p6.x + p6.w + p8 > p9.x &&
+            p6.y < p9.y + p9.h + p8 &&
+            p6.y + p6.h + p8 > p9.y
+        ),
+      B = [],
+      e = [],
+      T = [],
+      O = [],
+      p0 = [];
+    for (const p6 of n) {
+      const [p7, p8] = projectCity(p6, P),
+        p9 = ((p7 - N.x) / N.w) * R.width,
+        pp = ((p8 - N.y) / N.h) * R.height;
+      if (p9 < -20 || pp < -20 || p9 > R.width + 20 || pp > R.height + 20) continue;
+      p0.push({
+        x: p6,
+        px: p9,
+        py: pp,
+      });
+    }
+    p0.sort((left, po) => (po.x === g) - (left.x === g));
+    for (const pE of p0) {
+      const { x: po, px: pl, py: pD } = pE,
+        pW = po.pop > 1000000,
+        pJ = po.name.length * (pW ? 8 : 7) + 58,
+        pP = pW ? 26 : 22,
+        pn = {
+          x: pl - 5,
+          y: pD - 5,
+          w: 10,
+          h: 10,
+        };
+      let pS = null;
+      if (T.length < 140 && !k(pn, B, 0))
+        for (const [pj, pg] of [
+          [pl + 8, pD - pP / 2],
+          [pl - pJ - 8, pD - pP / 2],
+          [pl - pJ / 2, pD - pP - 7],
+          [pl - pJ / 2, pD + 7],
+        ]) {
+          const pm = {
+            x: pj,
+            y: pg,
+            w: pJ,
+            h: pP,
+          };
+          if (pj < 2 || pg < 2 || pj + pJ > R.width - 2 || pg + pP > R.height - 2) continue;
+          if (!k(pm, B) && !k(pm, e, 1)) {
+            pS = pm;
+            break;
+          }
+        }
+      if (po === g && !pS)
+        pS = {
+          x: pl + 8,
+          y: pD - pP / 2,
+          w: pJ,
+          h: pP,
+        };
+      if (pS)
+        (B.push(pS),
+          e.push(pn),
+          T.push({
+            ...pE,
+            box: pS,
+            big: pW,
+          }));
+      else O.push(pE);
+    }
+    const p1 = (pX) => 'hsl(' + zoneHue(pX.tz) + ' 75% 58%)';
+    let p2 = 0,
+      p3 = 0;
+    const p4 = (pX, pF, pU, pf, pi, ps) => {
+      let pM = H[p2++];
+      !pM && ((pM = h('span', {})), wmLabelsElement.appendChild(pM), H.push(pM));
+      pM.hidden = false;
+      pM.className = Array.isArray(pX) ? pX.filter(Boolean).join(' ') : pX;
+      pM.style.left = pF + 'px';
+      pM.style.top = pU + 'px';
+      pM.style.background = pf;
+      pM.title = pi || '';
+      pM.onclick = ps || null;
+      return pM;
+    };
+    let p5 = 0;
+    for (const pX of O) {
+      if (p5 > 400) break;
+      if (
+        k(
+          {
+            x: pX.px - 3,
+            y: pX.py - 3,
+            w: 6,
+            h: 6,
+          },
+          B,
+          0
+        )
+      )
+        continue;
+      p5++;
+      p4('cm-dot small', pX.px, pX.py, p1(pX.x), pX.x.name + ' — ' + timeIn(pX.x.tz), () => Z(pX.x));
+    }
+    for (const { x: pF, px: pU, py: pf, big: pi } of T) {
+      const ps = pF === g;
+      p4(['cm-dot', pi && 'big', ps && 'sel'], pU, pf, p1(pF), '', null);
+    }
+    for (const { x: pM, box: box, big: pu } of T) {
+      const pq = pM === g;
+      let pH = Q[p3++];
+      !pH &&
+        ((pH = h(
+          'span',
+          {
+            class: 'cm-label',
+          },
+          h('span', {
+            class: 'ellipsis',
+          }),
+          h('b', {
+            class: 'mono',
+          })
+        )),
+        wmLabelsElement.appendChild(pH),
+        Q.push(pH));
+      pH.hidden = false;
+      pH.className = ['cm-label', pu && 'big', pq && 'sel'].filter(Boolean).join(' ');
+      pH.style.left = box.x + 'px';
+      pH.style.top = box.y + 'px';
+      pH.style.setProperty('--zc', p1(pM));
+      pH.onclick = () => Z(pM);
+      pH.firstChild.textContent = pM.name;
+      const pc = pH.lastChild;
+      pc.textContent = timeIn(pM.tz);
+      pc.dataset.tz = pM.tz;
+    }
+    for (let pQ = p2; pQ < H.length; pQ++) H[pQ].hidden = true;
+    for (let pr = p3; pr < Q.length; pr++) Q[pr].hidden = true;
+  }
+  function K() {
+    const R = j.toLowerCase(),
+      N = n
+        .filter(
+          (k) =>
+            !R ||
+            k.name.toLowerCase().includes(R) ||
+            k.en.toLowerCase().includes(R) ||
+            k.prov.toLowerCase().includes(R)
+        )
+        .slice(0, 300);
+    clear(
+      cmListElement,
+      N.map((k) =>
+        h(
+          'div',
+          {
+            class: ['cm-item', g === k && 'sel'],
+            onClick: () => Z(k),
+          },
+          h('span', {
+            class: 'color-dot',
+            style: {
+              background: 'hsl(' + zoneHue(k.tz) + ' 75% 58%)',
+            },
+          }),
+          h(
+            'div',
+            {
+              class: 'grow',
+              style: {
+                minWidth: 0,
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'ellipsis',
+              },
+              k.name
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted ellipsis',
+              },
+              [k.prov, k.pop ? (k.pop / 1000).toFixed(0) + ' тыс.' : ''].filter(Boolean).join(' · ')
+            )
+          ),
+          h(
+            'b',
+            {
+              class: 'mono',
+              dataset: {
+                tz: k.tz,
+              },
+            },
+            timeIn(k.tz)
+          ),
+          iconBtn(
+            'plus',
+            'В мои часы',
+            (event) => {
+              event.stopPropagation();
+              addClock(cityEntry(k));
+            },
+            'sm ghost'
+          )
+        )
+      ),
+      N.length
+        ? null
+        : h(
+            'div',
+            {
+              class: 'muted small',
+              style: {
+                padding: '10px',
+              },
+            },
+            n.length ? 'Ничего не найдено' : 'В базе нет городов этой страны'
+          )
+    );
+  }
+  function Z(R) {
+    g = R;
+    const [N, k] = projectCity(R, P),
+      B = y.get();
+    y.center(N, k, Math.min(B.w, (U.x2 - U.x1) / 3));
+    K();
+  }
+  const Y = input({
+    placeholder: 'Город или регион…',
+    onInput: (R) => {
+      j = R;
+      K();
+    },
+  });
+  clear(
+    l,
+    h(
+      'div',
+      {
+        class: 'row mb wrap',
+      },
+      btn('Карта мира', {
+        icon: 'arrow-left',
+        cls: 'sm',
+        onClick: J,
+      }),
+      h(
+        'h2',
+        {
+          style: {
+            margin: 0,
+          },
+        },
+        W.n
+      ),
+      h(
+        'span',
+        {
+          class: 'muted small',
+        },
+        n.length +
+          ' ' +
+          plural(n.length, 'город', 'города', 'городов') +
+          ' · ' +
+          S.length +
+          ' ' +
+          plural(S.length, 'часовой пояс', 'часовых пояса', 'часовых поясов')
+      ),
+      h('div', {
+        class: 'grow',
+      }),
+      iconBtn('zoom-in', 'Приблизить', () => y.zoom(1.5)),
+      iconBtn('zoom-out', 'Отдалить', () => y.zoom(1 / 1.5)),
+      iconBtn('maximize', 'Вся страна', () => y.fit())
+    ),
+    I,
+    h(
+      'div',
+      {
+        class: 'cm-layout mt-s',
+      },
+      (wmStageElement.append(m, wmLabelsElement), wmStageElement),
+      h(
+        'div',
+        {
+          class: 'card cm-side',
+        },
+        Y,
+        cmListElement
+      )
+    )
+  );
+  K();
+  const G = fitHeight([wmStageElement, l.querySelector('.cm-side')]);
+  requestAnimationFrame(() => y.fit());
+  return {
+    tick: () => tickTimes(l),
+    destroy: G,
+  };
+}
+function fitHeight(o, l = 0) {
+  const D = () => {
+    const top = o[0].getBoundingClientRect().top;
+    if (!top) return;
+    for (const J of o) J.style.height = Math.max(360, innerHeight - top - 24 - l) + 'px';
+  };
+  requestAnimationFrame(D);
+  addEventListener('resize', D);
+  return () => removeEventListener('resize', D);
+}
+function zoneGroups(o) {
+  const date = new Date(),
+    D = new Map();
+  for (const W of o) {
+    const J = offsetMin(W.tz, date);
+    if (!D.has(J))
+      D.set(J, {
+        off: J,
+        tz: W.tz,
+        cities: [],
+      });
+    D.get(J).cities.push(W);
+  }
+  return [...D.values()].sort((left, right) => left.off - right.off);
+}
+const intersects = (o, l) => o.x1 < l.x2 && o.x2 > l.x1 && o.y1 < l.y2 && o.y2 > l.y1;

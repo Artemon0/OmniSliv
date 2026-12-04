@@ -1,1 +1,280 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x6f;let z=D[W];if(E['ZljdSp']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['GLGZSY']=P,o=arguments,E['ZljdSp']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['GLGZSY'](z),o[S]=z):z=j,z;},E(o,l);}function p(){const C=['yxvKAw9PBNb1Da','mJmYmZy4nM5qrxjeEq','mtK5ndi2mfnUCfLeza','zM9YrwfJAa','mtyWmZu1thzwrgjt','mJuYnJm4nhLVrNb5ra','y29S','mtm0nduYntzsvgPmBvq','C3rVCa','y29UBMvJDa','Bwf4','mtbTEuPSrxm','z2v0u2v0DgLUz3m','AgvHCMq','0l3qTsdqVTgc0lRrGngl0llqSnc10ylrGDgp','ndbXzuLjsK8','BgfIzwW','ywjZ','z2v0vxnLCK1LzgLH','C3bHBG','ywXLCNqTDhjPyw5NBgu','mJGXotbmD3bTBKK','BgvUz3rO','B21UAs1TAwm','zMLSDgvY','CMvTB3zLsxrLBq','ChvZAa','zwXSAxbZAxm','0jZqUnc60ydqVTge0l7qVq','A2LUza','D2LKDgG','y2XVC2u','C3r5Bgu','z2v0qxvKAw9uCMfJA3m','0l/qVIdrG9c80l7qU9gh0ldqVDc40y4','z2v0rMXVyxruAw1Lrg9TywLUrgf0yq','zxjYB3i','BwvZC2fNzq','zMz0u2L6zq','0lFqSTgd0lOG0l3qTsdqUnc00zhrGIdIGjqG0y3rGTc+0yiG0l3qTsdqV9c+0ltqVTc50ltrKDgc','0l/rGnc+0llqTDga0y/rJUkaPG','ntm5mvDTs2DPta','BM93','zgvMyxvSDa','zgv2AwnLswq','yMfY','Dgv4DenVBNrLBNq','BwLJlwX2Ba','yMfUBMvYihDHCM4','BM90zq','z2v0sxrLBq','zgL2','zw51BwvYyxrLrgv2AwnLCW','nhb4','z2v0vhjHy2TZ','0yhqU9gl0yJqUngcincY0ldrGq','ywn0AxzL','BwLJ','y29TBxvUAwnHDgLVBNm','BwLJlxjVDW','0jZqUnc60ydqVTge0l7qVDglinc90luG0l3qSnc50ltqTDc90yS','ntq3mZuWDKPgq05d','0khqUTcW0lBqUngc0luG0yFrGTc+lDc90lJqSDgd0ltrJdOG0ymG0l3rG9c20l3qVTcZ0l4G0lZqUnc60ydqVTge0l7qVDcWinc/0l7qU9c+0yhqUTcWincX0ypqTnc10yiG0ltqSTc40lpqSngc0yZrGDgplIdqNDcW0lBqVnc40ylqTsdqVDcWinc90lxqS9c+lcdrH9gc0l7qSDglincY0yVqSDga0ldrGTgmlG','mtrnA3bbDwe','ntiWChG','BwvKAwfezxzPy2vZ','BwLJlwX2Bc1MAwXS','0j7rGTc80lxqVDcW','0jZqUnc60ydqVTge0l7qVsdcQW','Bg9Nmta'];p=function(){return C;};return p();}const q=E;(function(o,l){const u=E,D=o();while(!![]){try{const W=-parseInt(u(0x89))/0x1*(-parseInt(u(0x90))/0x2)+-parseInt(u(0x86))/0x3+parseInt(u(0x87))/0x4+-parseInt(u(0x94))/0x5*(parseInt(u(0x7c))/0x6)+parseInt(u(0x7e))/0x7*(parseInt(u(0x8a))/0x8)+-parseInt(u(0xae))/0x9*(-parseInt(u(0x9a))/0xa)+-parseInt(u(0x8c))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xda3a3));import{h,icon,modal,toast}from'./ui.js';const KEY=q(0x9c);export const savedMic=()=>{const y=q;try{return localStorage[y(0x71)](KEY)||'';}catch{return'';}};const saveMic=o=>{const H=q;try{o?localStorage['setItem'](KEY,o):localStorage[H(0x9e)](KEY);}catch{}};export async function micList(){const c=q;let o=(await navigator[c(0x80)][c(0x73)]())[c(0x9d)](l=>l[c(0xa2)]===c(0x85));if(o[c(0x9b)]&&!o[0x0][c(0x95)]){try{(await navigator['mediaDevices']['getUserMedia']({'audio':!![]}))['getTracks']()[c(0x88)](l=>l['stop']());}catch{}o=(await navigator[c(0x80)][c(0x73)]())['filter'](l=>l[c(0xa2)]===c(0x85));}return o['filter'](l=>l[c(0xb1)]!==c(0x79));}export async function openMic(o={}){const l=savedMic();if(l)try{return await navigator['mediaDevices']['getUserMedia']({'audio':{...o,'deviceId':{'exact':l}}});}catch{saveMic('');}return navigator['mediaDevices']['getUserMedia']({'audio':o});}export function meter(o){const Q=q,l=new AudioContext(),D=l['createAnalyser']();D[Q(0xab)]=0x400,l['createMediaStreamSource'](o)[Q(0x8e)](D);const W=new Float32Array(D['fftSize']),J={'heard':![],'level'(){const r=Q;D[r(0xa8)](W);let z=0x0;for(const P of W){const n=Math[r(0x96)](P);if(n>z)z=n;}if(z>0x0)J[r(0x92)]=!![];return z;},'close'(){const K=Q;l[K(0xa4)]()['catch'](()=>{});}};return J;}const RAW={'echoCancellation':![],'noiseSuppression':![],'autoGainControl':![]};export async function rawMeter(o){const Z=q,l=o[Z(0xa6)]()[0x0]?.[Z(0x91)]()[Z(0xb1)];try{const D=await navigator[Z(0x80)][Z(0x97)]({'audio':{...RAW,...l?{'deviceId':{'exact':l}}:{}}}),W=meter(D),J=W[Z(0xa4)];return W['close']=()=>{const Y=Z;J(),D['getTracks']()[Y(0x88)](z=>z[Y(0x8d)]());},W;}catch{return meter(o);}}const levelPct=o=>Math[q(0x8f)](0x0,Math['min'](0x64,(0x14*Math[q(0x84)](Math[q(0x8f)](o,0.00001))+0x3c)/0x3c*0x64));export function pickMic({reason:o}={}){return new Promise(async l=>{const G=E;let D=[];try{D=await micList();}catch(x){return toast('Нет\x20доступа\x20к\x20микрофону',x[G(0xaa)],G(0xa9)),l(null);}if(!D['length'])return toast(G(0x7b),'Подключите\x20микрофон\x20и\x20попробуйте\x20ещё\x20раз','warning'),l(null);const W=savedMic()||G(0xb0),J=[];let z=![];const P=X=>{const t=G;if(z)return;z=!![];for(const F of J){F['m']?.[t(0xa4)](),F['s']?.[t(0x75)]()['forEach'](U=>U[t(0x8d)]());}cancelAnimationFrame(j),l(X);},n=D['map'](X=>{const A=G,F=h(A(0x72),{'class':A(0x81)}),U=h(A(0x98),{'class':'tiny\x20muted'},A(0xad)),f=h(A(0x72),{'class':[A(0x7a),X[A(0xb1)]===W&&A(0x77)],'onClick':()=>{const v=A;saveMic(X[v(0xb1)]===v(0xb0)?'':X[v(0xb1)]),P(X[v(0xb1)]),m['close']();}},icon(X[A(0xb1)]===W?'circle-check':'mic',0x10),h(A(0x72),{'class':'grow','style':{'minWidth':0x0}},h(A(0x72),{'class':A(0xa0)},X[A(0x95)]||A(0xa1)),U),h(A(0x72),{'class':A(0xb4)},F)),i={'d':X,'bar':F,'note':U,'s':null,'m':null,'max':0x0};return J[A(0x9f)](i),navigator[A(0x80)][A(0x97)]({'audio':{...RAW,'deviceId':{'exact':X['deviceId']}}})['then'](M=>{const V=A;if(z)return M[V(0x75)]()['forEach'](I=>I['stop']());i['s']=M,i['m']=meter(M);})['catch'](()=>{const a=A;i[a(0x70)][a(0xb3)]=a(0x93);}),f;}),S=performance[G(0xaf)]();let j=0x0;const g=()=>{const d=G;for(const X of J){if(!X['m'])continue;const F=X['m']['level']();X[d(0x8f)]=Math[d(0x8f)](X[d(0x8f)]*0.97,F),X[d(0xb2)][d(0xa5)][d(0xa3)]=levelPct(X[d(0x8f)])+'%';if(performance[d(0xaf)]()-S>0x5dc)X[d(0x70)]['textContent']=!X['m']['heard']?d(0xac):X[d(0x8f)]>0.02?d(0x76):'тихо\x20—\x20скажите\x20что-нибудь';}j=requestAnimationFrame(g);};j=requestAnimationFrame(g);const m=modal({'title':'Микрофон\x20для\x20записи','icon':G(0x78),'onClose':()=>P(null),'body':h('div',{'class':G(0x8b),'style':{'gap':'8px','minWidth':'420px','maxWidth':G(0x7f)}},o?h('div',{'class':G(0x6f)},icon(G(0x99)),o):null,h(G(0x72),{'class':'small\x20muted'},G(0x7d)),h(G(0x72),{'class':G(0x8b),'style':{'gap':G(0x74)}},n)),'actions':[{'label':G(0x82)}]});});}export const silentMicText=o=>q(0x83)+(o||q(0xa7))+'»\x20не\x20передаёт\x20звук\x20—\x20запись\x20получается\x20пустой.\x20Выберите\x20другой\x20микрофон.';
+import { h, icon, modal, toast } from './ui.js';
+const KEY = 'omni-mic';
+export const savedMic = () => {
+  try {
+    return localStorage.getItem(KEY) || '';
+  } catch {
+    return '';
+  }
+};
+const saveMic = (o) => {
+  try {
+    o ? localStorage.setItem(KEY, o) : localStorage.removeItem(KEY);
+  } catch {}
+};
+export async function micList() {
+  let o = (await navigator.mediaDevices.enumerateDevices()).filter((l) => l.kind === 'audioinput');
+  if (o.length && !o[0].label) {
+    try {
+      (
+        await navigator.mediaDevices.getUserMedia({
+          audio: true,
+        })
+      )
+        .getTracks()
+        .forEach((l) => l.stop());
+    } catch {}
+    o = (await navigator.mediaDevices.enumerateDevices()).filter((l) => l.kind === 'audioinput');
+  }
+  return o.filter((l) => l.deviceId !== 'communications');
+}
+export async function openMic(o = {}) {
+  const l = savedMic();
+  if (l)
+    try {
+      return await navigator.mediaDevices.getUserMedia({
+        audio: {
+          ...o,
+          deviceId: {
+            exact: l,
+          },
+        },
+      });
+    } catch {
+      saveMic('');
+    }
+  return navigator.mediaDevices.getUserMedia({
+    audio: o,
+  });
+}
+export function meter(o) {
+  const l = new AudioContext(),
+    D = l.createAnalyser();
+  D.fftSize = 1024;
+  l.createMediaStreamSource(o).connect(D);
+  const W = new Float32Array(D.fftSize),
+    J = {
+      heard: false,
+      level() {
+        D.getFloatTimeDomainData(W);
+        let z = 0;
+        for (const P of W) {
+          const n = Math.abs(P);
+          if (n > z) z = n;
+        }
+        if (z > 0) J.heard = true;
+        return z;
+      },
+      close() {
+        l.close().catch(() => {});
+      },
+    };
+  return J;
+}
+const RAW = {
+  echoCancellation: false,
+  noiseSuppression: false,
+  autoGainControl: false,
+};
+export async function rawMeter(o) {
+  const deviceId = o.getAudioTracks()[0]?.getSettings().deviceId;
+  try {
+    const D = await navigator.mediaDevices.getUserMedia({
+        audio: {
+          ...RAW,
+          ...(deviceId
+            ? {
+                deviceId: {
+                  exact: deviceId,
+                },
+              }
+            : {}),
+        },
+      }),
+      W = meter(D),
+      close = W.close;
+    W.close = () => {
+      close();
+      D.getTracks().forEach((z) => z.stop());
+    };
+    return W;
+  } catch {
+    return meter(o);
+  }
+}
+const levelPct = (o) =>
+  Math.max(0, Math.min(100, ((20 * Math.log10(Math.max(o, 0.00001)) + 60) / 60) * 100));
+export function pickMic({ reason: reason } = {}) {
+  return new Promise(async (l) => {
+    let D = [];
+    try {
+      D = await micList();
+    } catch (error) {
+      toast('Нет доступа к микрофону', error.message, 'error');
+      return l(null);
+    }
+    if (!D.length)
+      return (
+        toast('Микрофоны не найдены', 'Подключите микрофон и попробуйте ещё раз', 'warning'),
+        l(null)
+      );
+    const W = savedMic() || 'default',
+      J = [];
+    let z = false;
+    const P = (X) => {
+        if (z) return;
+        z = true;
+        for (const F of J) {
+          F.m?.close();
+          F.s?.getTracks().forEach((U) => U.stop());
+        }
+        cancelAnimationFrame(j);
+        l(X);
+      },
+      n = D.map((X) => {
+        const micLvlFillElement = h('div', {
+            class: 'mic-lvl-fill',
+          }),
+          U = h(
+            'span',
+            {
+              class: 'tiny muted',
+            },
+            'проверяю…'
+          ),
+          f = h(
+            'div',
+            {
+              class: ['mic-row', X.deviceId === W && 'active'],
+              onClick: () => {
+                saveMic(X.deviceId === 'default' ? '' : X.deviceId);
+                P(X.deviceId);
+                m.close();
+              },
+            },
+            icon(X.deviceId === W ? 'circle-check' : 'mic', 16),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'ellipsis',
+                },
+                X.label || 'Микрофон'
+              ),
+              U
+            ),
+            h(
+              'div',
+              {
+                class: 'mic-lvl',
+              },
+              micLvlFillElement
+            )
+          ),
+          i = {
+            d: X,
+            bar: micLvlFillElement,
+            note: U,
+            s: null,
+            m: null,
+            max: 0,
+          };
+        J.push(i);
+        navigator.mediaDevices
+          .getUserMedia({
+            audio: {
+              ...RAW,
+              deviceId: {
+                exact: X.deviceId,
+              },
+            },
+          })
+          .then((M) => {
+            if (z) return M.getTracks().forEach((I) => I.stop());
+            i.s = M;
+            i.m = meter(M);
+          })
+          .catch(() => {
+            i.note.textContent = 'не открывается';
+          });
+        return f;
+      }),
+      S = performance.now();
+    let j = 0;
+    const g = () => {
+      for (const X of J) {
+        if (!X.m) continue;
+        const F = X.m.level();
+        X.max = Math.max(X.max * 0.97, F);
+        X.bar.style.width = levelPct(X.max) + '%';
+        if (performance.now() - S > 1500)
+          X.note.textContent = !X.m.heard
+            ? 'звук не идёт — этот не подойдёт'
+            : X.max > 0.02
+              ? 'слышит вас'
+              : 'тихо — скажите что-нибудь';
+      }
+      j = requestAnimationFrame(g);
+    };
+    j = requestAnimationFrame(g);
+    const m = modal({
+      title: 'Микрофон для записи',
+      icon: 'mic',
+      onClose: () => P(null),
+      body: h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '8px',
+            minWidth: '420px',
+            maxWidth: '520px',
+          },
+        },
+        reason
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              reason
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Скажите что-нибудь: у нужного микрофона полоска будет двигаться. Нажмите на него, чтобы выбрать.'
+        ),
+        h(
+          'div',
+          {
+            class: 'col',
+            style: {
+              gap: '4px',
+            },
+          },
+          n
+        )
+      ),
+      actions: [
+        {
+          label: 'Отмена',
+        },
+      ],
+    });
+  });
+}
+export const silentMicText = (o) =>
+  'Микрофон «' +
+  (o || 'по умолчанию') +
+  '» не передаёт звук — запись получается пустой. Выберите другой микрофон.';

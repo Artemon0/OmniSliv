@@ -1,1 +1,267 @@
-const f=E;(function(o,l){const F=E,D=o();while(!![]){try{const W=-parseInt(F(0x1ce))/0x1+parseInt(F(0x1f2))/0x2+-parseInt(F(0x207))/0x3+parseInt(F(0x1d1))/0x4*(parseInt(F(0x20d))/0x5)+-parseInt(F(0x1f8))/0x6+-parseInt(F(0x1cd))/0x7+-parseInt(F(0x1e1))/0x8*(-parseInt(F(0x20c))/0x9);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x687bc));let data=null;export async function loadGeo(){const U=E;if(data)return data;const [{default:o},{default:l}]=await Promise[U(0x1d3)]([import(U(0x1dd)),import(U(0x1c6))]),D=new Map(o[U(0x1ca)](J=>[J['a'],J])),W=l['map'](([J,z,P,n,S,j,g,m])=>({'en':J,'ru':z,'name':z||J,'a2':P,'lat':n,'lng':S,'tz':j,'pop':g,'prov':m}));return data={'countries':o,'byIso':D,'cities':W},data;}export const countryName=o=>data?.[f(0x1fb)][f(0x1f3)](o)?.['n']||o;const fmtCache=new Map();function fmt(o,l,D){const i=f,W=o+'|'+l;if(!fmtCache[i(0x1e8)](W))fmtCache[i(0x213)](W,new Intl[(i(0x1fe))](i(0x1c7),{'timeZone':o,...D}));return fmtCache['get'](W);}export const LOCAL_TZ=Intl[f(0x1fe)]()[f(0x209)]()['timeZone'];export function timeIn(o,l=new Date(),{seconds:seconds=![],h12:h12=![]}={}){const s=f;return fmt(o,'t'+seconds+h12,{'hour':'2-digit','minute':s(0x1f6),...seconds?{'second':'2-digit'}:{},'hour12':h12})['format'](l);}export const dateIn=(o,l=new Date())=>fmt(o,'d',{'weekday':'short','day':f(0x1e7),'month':f(0x1f0)})['format'](l);export function offsetMin(o,l=new Date()){const M=f,D=Object['fromEntries'](fmt(o,M(0x1e2),{'hourCycle':M(0x1c9),'year':M(0x1e7),'month':'numeric','day':M(0x1e7),'hour':'numeric','minute':M(0x1e7)})['formatToParts'](l)[M(0x1ca)](J=>[J[M(0x1fa)],J['value']])),W=Date['UTC'](+D[M(0x1e4)],+D['month']-0x1,+D[M(0x1d6)],+D[M(0x20f)]%0x18,+D[M(0x205)]);return Math[M(0x1eb)]((W-Math['floor'](l[M(0x1dc)]()/0xea60)*0xea60)/0xea60);}export function utcLabel(o){const I=f,l=o<0x0?'−':'+',D=Math['abs'](o);return'UTC'+l+Math[I(0x206)](D/0x3c)+(D%0x3c?':'+String(D%0x3c)[I(0x1f9)](0x2,'0'):'');}export function diffLabel(o,l=new Date()){const u=f,D=offsetMin(o,l)-offsetMin(LOCAL_TZ,l);if(!D)return'как\x20у\x20вас';const W=Math[u(0x1d9)](D);return(''+(D>0x0?'+':'−')+(Math['floor'](W/0x3c)?Math[u(0x206)](W/0x3c)+'\x20ч':'')+(W%0x3c?'\x20'+W%0x3c+'\x20мин':''))[u(0x212)]();}export function hourIn(o,l=new Date()){const q=f,D=Object['fromEntries'](fmt(o,'hm',{'hourCycle':q(0x1c9),'hour':q(0x1e7),'minute':q(0x1e7)})[q(0x1f4)](l)['map'](W=>[W['type'],W['value']]));return+D['hour']%0x18+ +D[q(0x205)]/0x3c;}export const isNight=(o,l)=>{const D=hourIn(o,l);return D<0x6||D>=0x15;};export const zoneCity=o=>o[f(0x1e0)]('/')[f(0x1ec)]()['replace'](/_/g,'\x20');export function zoneName(o){const y=f;try{return new Intl[(y(0x1fe))]('ru-RU',{'timeZone':o,'timeZoneName':y(0x204)})['formatToParts'](new Date())[y(0x203)](l=>l[y(0x1fa)]===y(0x201))?.[y(0x1e9)]||o;}catch{return o;}}const RAD=Math['PI']/0xb4;export const merc=(o,l)=>[o,-Math[f(0x1df)](Math[f(0x1d4)](Math['PI']/0x4+Math['max'](-0x55,Math[f(0x1cc)](0x55,l))*RAD/0x2))/RAD];export function needsShift(o){const H=f;let l=0x3e7,D=-0x3e7;for(const W of o['p'])for(const J of W)for(let z=0x0;z<J[H(0x1c8)];z+=0x2){l=Math['min'](l,J[z]),D=Math[H(0x1db)](D,J[z]);}return D-l>0x4650;}function p(){const Z=['DMfSDwu','quCGquKGqvCGqKiGqKWGqK0GqLeGqLmGqLOGq0eGq1iGq1uGq1CGre0Gre8Gr0qGr0WGr1aGr1qGse4GsfqGsK0Gs04Gs1KGtemGtuyGtveGtvmGtvGGtKKGueeGue0GufiGu1yGu1GGvemGvfqGvvmGvKmGvKCGvKK','CM91BMq','Cg9W','0k7qTI4G0jdqVnc10ydqUnc60la','0khqTDcYlIdqKnc80lxrGnc40lRqSa','D29YBgq','C2HVCNq','zxvYyxnPyq','mta1nJiWnMTTsuXrua','z2v0','zM9YBwf0vg9qyxj0CW','z2v0vvrdrgf0zq','mI1KAwDPDa','Bg5N','nJu3mZG0D0TUAfHT','CgfKu3rHCNq','DhLWzq','yNLjC28','qviGqK8GqLiGq0WGq08GrumGrKSGr0yGr1KGueuGufKGu1iGvvKGvKu','Dg9gAxHLza','rgf0zvrPBwvgB3jTyxq','y29Z','vvrd','DgLTzvPVBMvoyw1L','z2v0vvrdu2vJB25KCW','zMLUza','Bg9Uz0DLBMvYAwm','BwLUDxrL','zMXVB3i','mJK4mJbzAvr3B2e','B2nLyw5Pyq','CMvZB2X2zwrpChrPB25Z','z2v0vvrdtwLUDxrLCW','qu8GqKyGqKKGqKOGqLCGq0qGq0yGq0CGq0KGq00Gq1yGreOGrfOGruCGruGGrviGrvqGr0eGr0GGr00Gr04Gr1eGr1CGs0uGs00GtfiGtfmGtfKGtueGtuCGtuWGtviGtvuGtvCGtvOGtKeGtKuGtKCGuKuGuLCGu0mGu0qGu0GGu0WGu04Gu08Gu1mGu1qGu1OGveqGveCGve4GvfOGvuCGwvqGwKeGwK0GwLC','ovPzwKnuqq','mJC2mdG1BuLiqLnt','z2v0vvrdrNvSBfLLyxi','Ag91CG','yxrHBG','yxnPyq','DhjPBq','C2v0','lI4Vzgf0ys9JAxrPzxmUANm','CNuTuLu','BgvUz3rO','AdiZ','BwfW','C29Tzq','BwLU','ndq4nJyZnMnZsKX0CW','ode4mJm3uhH5sfbj','C2fTzxjPy2e','quuGquyGqu0GqvOGqKqGqKGGqK4GqLqGq04Gr0uGseSGsuqGsuWGsu4GsveGsviGsK8GsLaGs0CGs0GGs1aGs1iGs1CGs1OGteeGteiGteSGtu0Gtu4Gtu8GtvyGtvKGtLaGt00GueGGueSGufmGuueGuLuGu0eGu0CGu1KGveGGveOGveWGve0GvfiGvfCGvvOGvK4Gwuu','ngnYBeLPtG','0jdrHnga0lJqUTcW','ywXS','DgfU','z2v0vvrdtw9UDgG','zgf5','tde4mca','0jlqTDgb0yWG0lZqUnga','ywjZ','tc0XodaG','Bwf4','z2v0vgLTzq','lI4Vzgf0ys9JB3vUDhjPzxmUANm','0jxqSTga0ldqT9c40y8','Bg9N','C3bSAxq','mteZody2nJrhDefszNK','CgfYDhm','0jdqT9c40y8','EwvHCG','zxvYB3bL','Bgf0','BNvTzxjPyW','AgfZ'];p=function(){return Z;};return p();}function E(o,l){const D=p();return E=function(W,J){W=W-0x1c6;let z=D[W];if(E['cTYCOU']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['cQuRYo']=P,o=arguments,E['cTYCOU']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['cQuRYo'](z),o[S]=z):z=j,z;},E(o,l);}const lonFix=(o,l)=>l&&o<0x0?o+0x168:o;export function countryPath(o,{shift:shift=![],step:step=0x1}={}){const c=f;let l='';for(const D of o['p']){for(const W of D){const J=W[c(0x1c8)]/0x2,z=J>0x190?step:0x1;let P=null;for(let S=0x0;S<J;S+=z){const j=lonFix(W[S*0x2]/0x64,shift),[g,m]=merc(j,W[S*0x2+0x1]/0x64),X=P!==null&&Math[c(0x1d9)](j-P)>0xb4;l+=''+(P===null||X?'M':'L')+g['toFixed'](0x2)+'\x20'+m[c(0x1fd)](0x2),P=j;}l+='Z';}}return l;}export function countryBounds(o,l){const Q=f;let D=Infinity,W=Infinity,J=-Infinity,z=-Infinity;for(const P of o['p'])for(const n of P)for(let S=0x0;S<n[Q(0x1c8)];S+=0x2){const [j,g]=merc(lonFix(n[S]/0x64,l),n[S+0x1]/0x64);D=Math[Q(0x1cc)](D,j),J=Math[Q(0x1db)](J,j),W=Math['min'](W,g),z=Math[Q(0x1db)](z,g);}return{'x1':D,'y1':W,'x2':J,'y2':z};}export const projectCity=(o,l)=>merc(lonFix(o[f(0x1f7)],l),o[f(0x1e6)]);const C=o=>new Set(o[f(0x1e0)]('\x20'));export const CONTINENTS=[{'id':f(0x1ef),'name':f(0x1d8)},{'id':f(0x1f1),'name':f(0x1de),'box':[-0x19,0x4e,0xbe,-0xb],'parts':['europe','asia']},{'id':f(0x1e5),'name':'Европа','box':[-0x19,71.5,0x2d,0x22],'a2':C('AD\x20AL\x20AT\x20AX\x20BA\x20BE\x20BG\x20BY\x20CH\x20CY\x20CZ\x20DE\x20DK\x20EE\x20ES\x20FI\x20FO\x20FR\x20GB\x20GG\x20GI\x20GR\x20HR\x20HU\x20IE\x20IM\x20IS\x20IT\x20JE\x20LI\x20LT\x20LU\x20LV\x20MC\x20MD\x20ME\x20MK\x20MT\x20NL\x20NO\x20PL\x20PT\x20RO\x20RS\x20RU\x20SE\x20SI\x20SJ\x20SK\x20SM\x20UA\x20VA\x20XK')},{'id':f(0x211),'name':f(0x1e3),'box':[0x19,0x4e,0xbe,-0xb],'a2':C(f(0x1d0))},{'id':'africa','name':f(0x1d2),'box':[-0x1a,0x26,0x3a,-0x24],'a2':C(f(0x20b))},{'id':'namerica','name':f(0x1ee),'box':[-0xaa,0x4b,-0x32,0x6],'a2':C(f(0x1ea))},{'id':f(0x1cf),'name':f(0x1ed),'box':[-0x5c,0xd,-0x21,-0x38],'a2':C(f(0x1fc))},{'id':f(0x208),'name':'Океания','box':[0x6e,0x3,0xc8,-0x32],'a2':C('AS\x20AU\x20CK\x20FJ\x20FM\x20GU\x20KI\x20MH\x20MP\x20NC\x20NF\x20NR\x20NU\x20NZ\x20PF\x20PG\x20PN\x20PW\x20SB\x20TK\x20TO\x20TV\x20VU\x20WF\x20WS')}];export function inContinent(o,l){const r=f,D=CONTINENTS['find'](W=>W['id']===o);if(!D||D['id']==='world')return!![];if(D['parts'])return D[r(0x1e2)][r(0x1cb)](W=>inContinent(W,l));return D['a2']['has'](l);}export function nightPath(o=new Date()){const K=f,l=(Date[K(0x200)](o[K(0x20e)](),o[K(0x1d5)](),o[K(0x1f5)]())-Date[K(0x200)](o[K(0x20e)](),0x0,0x0))/0x5265c00,D=-23.44*Math['cos'](0x2*Math['PI']/0x16d*(l+0xa))*RAD,W=o['getUTCHours']()+o[K(0x20a)]()/0x3c+o[K(0x202)]()/0xe10,J=(0xc-W)*0xf,z=[];for(let n=-0xb4;n<=0xb4;n+=0x2){const S=Math[K(0x210)](-Math[K(0x1ff)]((n-J)*RAD)/Math[K(0x1d4)](D))/RAD;z['push'](merc(n,S));}const P=D>0x0?merc(0x0,-0x55)[0x1]:merc(0x0,0x55)[0x1];return'M'+z[K(0x1ca)](([j,g])=>j[K(0x1fd)](0x1)+'\x20'+g['toFixed'](0x1))['join']('L')+K(0x1d7)+P[K(0x1fd)](0x1)+K(0x1da)+P[K(0x1fd)](0x1)+'Z';}
+let data = null;
+export async function loadGeo() {
+  if (data) return data;
+  const [{ default: o }, { default: l }] = await Promise.all([
+      import('../data/countries.js'),
+      import('../data/cities.js'),
+    ]),
+    D = new Map(o.map((J) => [J.a, J])),
+    W = l.map(([J, z, P, n, S, j, g, m]) => ({
+      en: J,
+      ru: z,
+      name: z || J,
+      a2: P,
+      lat: n,
+      lng: S,
+      tz: j,
+      pop: g,
+      prov: m,
+    }));
+  data = {
+    countries: o,
+    byIso: D,
+    cities: W,
+  };
+  return data;
+}
+export const countryName = (o) => data?.byIso.get(o)?.n || o;
+const fmtCache = new Map();
+function fmt(o, l, D) {
+  const W = o + '|' + l;
+  if (!fmtCache.has(W))
+    fmtCache.set(
+      W,
+      new Intl.DateTimeFormat('ru-RU', {
+        timeZone: o,
+        ...D,
+      })
+    );
+  return fmtCache.get(W);
+}
+export const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
+export function timeIn(o, l = new Date(), { seconds = false, h12 = false } = {}) {
+  return fmt(o, 't' + seconds + h12, {
+    hour: '2-digit',
+    minute: '2-digit',
+    ...(seconds
+      ? {
+          second: '2-digit',
+        }
+      : {}),
+    hour12: h12,
+  }).format(l);
+}
+export const dateIn = (o, l = new Date()) =>
+  fmt(o, 'd', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
+  }).format(l);
+export function offsetMin(o, l = new Date()) {
+  const D = Object.fromEntries(
+      fmt(o, 'parts', {
+        hourCycle: 'h23',
+        year: 'numeric',
+        month: 'numeric',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: 'numeric',
+      })
+        .formatToParts(l)
+        .map((J) => [J.type, J.value])
+    ),
+    W = Date.UTC(+D.year, +D.month - 1, +D.day, +D.hour % 24, +D.minute);
+  return Math.round((W - Math.floor(l.getTime() / 60000) * 60000) / 60000);
+}
+export function utcLabel(o) {
+  const l = o < 0 ? '−' : '+',
+    D = Math.abs(o);
+  return 'UTC' + l + Math.floor(D / 60) + (D % 60 ? ':' + String(D % 60).padStart(2, '0') : '');
+}
+export function diffLabel(o, l = new Date()) {
+  const D = offsetMin(o, l) - offsetMin(LOCAL_TZ, l);
+  if (!D) return 'как у вас';
+  const W = Math.abs(D);
+  return (
+    '' +
+    (D > 0 ? '+' : '−') +
+    (Math.floor(W / 60) ? Math.floor(W / 60) + ' ч' : '') +
+    (W % 60 ? ' ' + (W % 60) + ' мин' : '')
+  ).trim();
+}
+export function hourIn(o, l = new Date()) {
+  const D = Object.fromEntries(
+    fmt(o, 'hm', {
+      hourCycle: 'h23',
+      hour: 'numeric',
+      minute: 'numeric',
+    })
+      .formatToParts(l)
+      .map((W) => [W.type, W.value])
+  );
+  return (+D.hour % 24) + +D.minute / 60;
+}
+export const isNight = (o, l) => {
+  const D = hourIn(o, l);
+  return D < 6 || D >= 21;
+};
+export const zoneCity = (o) => o.split('/').pop().replace(/_/g, ' ');
+export function zoneName(o) {
+  try {
+    return (
+      new Intl.DateTimeFormat('ru-RU', {
+        timeZone: o,
+        timeZoneName: 'longGeneric',
+      })
+        .formatToParts(new Date())
+        .find((l) => l.type === 'timeZoneName')?.value || o
+    );
+  } catch {
+    return o;
+  }
+}
+const RAD = Math.PI / 180;
+export const merc = (o, l) => [
+  o,
+  -Math.log(Math.tan(Math.PI / 4 + (Math.max(-85, Math.min(85, l)) * RAD) / 2)) / RAD,
+];
+export function needsShift(o) {
+  let l = 999,
+    D = -999;
+  for (const W of o.p)
+    for (const J of W)
+      for (let z = 0; z < J.length; z += 2) {
+        l = Math.min(l, J[z]);
+        D = Math.max(D, J[z]);
+      }
+  return D - l > 18000;
+}
+const lonFix = (o, l) => (l && o < 0 ? o + 360 : o);
+export function countryPath(o, { shift = false, step = 1 } = {}) {
+  let l = '';
+  for (const D of o.p) {
+    for (const W of D) {
+      const J = W.length / 2,
+        z = J > 400 ? step : 1;
+      let P = null;
+      for (let S = 0; S < J; S += z) {
+        const j = lonFix(W[S * 2] / 100, shift),
+          [g, m] = merc(j, W[S * 2 + 1] / 100),
+          X = P !== null && Math.abs(j - P) > 180;
+        l += '' + (P === null || X ? 'M' : 'L') + g.toFixed(2) + ' ' + m.toFixed(2);
+        P = j;
+      }
+      l += 'Z';
+    }
+  }
+  return l;
+}
+export function countryBounds(o, l) {
+  let D = Infinity,
+    W = Infinity,
+    J = -Infinity,
+    z = -Infinity;
+  for (const P of o.p)
+    for (const n of P)
+      for (let S = 0; S < n.length; S += 2) {
+        const [j, g] = merc(lonFix(n[S] / 100, l), n[S + 1] / 100);
+        D = Math.min(D, j);
+        J = Math.max(J, j);
+        W = Math.min(W, g);
+        z = Math.max(z, g);
+      }
+  return {
+    x1: D,
+    y1: W,
+    x2: J,
+    y2: z,
+  };
+}
+export const projectCity = (o, l) => merc(lonFix(o.lng, l), o.lat);
+const C = (o) => new Set(o.split(' '));
+export const CONTINENTS = [
+  {
+    id: 'world',
+    name: 'Весь мир',
+  },
+  {
+    id: 'eurasia',
+    name: 'Евразия',
+    box: [-25, 78, 190, -11],
+    parts: ['europe', 'asia'],
+  },
+  {
+    id: 'europe',
+    name: 'Европа',
+    box: [-25, 71.5, 45, 34],
+    a2: C(
+      'AD AL AT AX BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GG GI GR HR HU IE IM IS IT JE LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SJ SK SM UA VA XK'
+    ),
+  },
+  {
+    id: 'asia',
+    name: 'Азия',
+    box: [25, 78, 190, -11],
+    a2: C(
+      'AE AF AM AZ BD BH BN BT CN GE HK ID IL IN IQ IR JO JP KG KH KP KR KW KZ LA LB LK MM MN MO MV MY NP OM PH PK PS QA RU SA SG SY TH TJ TL TM TR TW UZ VN YE'
+    ),
+  },
+  {
+    id: 'africa',
+    name: 'Африка',
+    box: [-26, 38, 58, -36],
+    a2: C(
+      'AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EG EH ER ET GA GH GM GN GQ GW KE KM LR LS LY MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SH SL SN SO SS ST SZ TD TG TN TZ UG YT ZA ZM ZW'
+    ),
+  },
+  {
+    id: 'namerica',
+    name: 'Сев. Америка',
+    box: [-170, 75, -50, 6],
+    a2: C(
+      'AG AI AW BB BL BM BQ BS BZ CA CR CU CW DM DO GD GL GP GT HN HT JM KN KY LC MF MQ MS MX NI PA PM PR SV SX TC TT US VC VG VI'
+    ),
+  },
+  {
+    id: 'samerica',
+    name: 'Юж. Америка',
+    box: [-92, 13, -33, -56],
+    a2: C('AR BO BR CL CO EC FK GF GY PE PY SR UY VE'),
+  },
+  {
+    id: 'oceania',
+    name: 'Океания',
+    box: [110, 3, 200, -50],
+    a2: C('AS AU CK FJ FM GU KI MH MP NC NF NR NU NZ PF PG PN PW SB TK TO TV VU WF WS'),
+  },
+];
+export function inContinent(o, l) {
+  const D = CONTINENTS.find((W) => W.id === o);
+  if (!D || D.id === 'world') return true;
+  if (D.parts) return D.parts.some((W) => inContinent(W, l));
+  return D.a2.has(l);
+}
+export function nightPath(o = new Date()) {
+  const l =
+      (Date.UTC(o.getUTCFullYear(), o.getUTCMonth(), o.getUTCDate()) -
+        Date.UTC(o.getUTCFullYear(), 0, 0)) /
+      86400000,
+    D = -23.44 * Math.cos(((2 * Math.PI) / 365) * (l + 10)) * RAD,
+    W = o.getUTCHours() + o.getUTCMinutes() / 60 + o.getUTCSeconds() / 3600,
+    J = (12 - W) * 15,
+    z = [];
+  for (let n = -180; n <= 180; n += 2) {
+    const S = Math.atan(-Math.cos((n - J) * RAD) / Math.tan(D)) / RAD;
+    z.push(merc(n, S));
+  }
+  const P = D > 0 ? merc(0, -85)[1] : merc(0, 85)[1];
+  return (
+    'M' +
+    z.map(([j, g]) => j.toFixed(1) + ' ' + g.toFixed(1)).join('L') +
+    'L180 ' +
+    P.toFixed(1) +
+    'L-180 ' +
+    P.toFixed(1) +
+    'Z'
+  );
+}

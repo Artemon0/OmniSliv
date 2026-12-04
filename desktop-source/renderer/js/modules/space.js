@@ -1,1 +1,547 @@
-(function(o,l){const V=E,D=o();while(!![]){try{const W=parseInt(V(0x22a))/0x1+-parseInt(V(0x1e3))/0x2+-parseInt(V(0x215))/0x3+-parseInt(V(0x1fd))/0x4+-parseInt(V(0x1d4))/0x5+parseInt(V(0x1f7))/0x6+parseInt(V(0x230))/0x7*(parseInt(V(0x20b))/0x8);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x1d05a));import{api,qs}from'../api.js';import{h,clear,icon,btn,pageHead,bytes,num,guard,pickFolder,progress,ctxMenu,confirmDialog,toast,dirName,PSEP}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x1cd;let z=D[W];if(E['UXjFJd']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['xEbkuJ']=P,o=arguments,E['UXjFJd']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['xEbkuJ'](z),o[S]=z):z=j,z;},E(o,l);}function squarify(o,l,D,W,J){const a=E,z=[],P=o[a(0x1cf)]((U,f)=>U+f['size'],0x0);if(!P||W<=0x0||J<=0x0)return z;const S=W*J/P,j=o[a(0x220)](U=>U[a(0x20e)]>0x0)[a(0x1db)](U=>({'item':U,'area':U[a(0x20e)]*S}));let g=[],m={'x':l,'y':D,'w':W,'h':J};const X=(U,f)=>{const d=a,i=U[d(0x1cf)]((u,q)=>u+q[d(0x23f)],0x0),M=Math[d(0x248)](...U[d(0x1db)](u=>u[d(0x23f)])),I=Math['min'](...U[d(0x1db)](u=>u['area']));return Math['max'](f*f*M/(i*i),i*i/(f*f*I));},F=U=>{const C=a,f=U[C(0x1cf)]((i,M)=>i+M[C(0x23f)],0x0);if(m['w']>=m['h']){const i=f/m['h'];let M=m['y'];for(const I of U){const u=I['area']/ i;z['push']({'item':I[C(0x1df)],'x':m['x'],'y':M,'w':i,'h':u}),M+=u;}m={'x':m['x']+i,'y':m['y'],'w':m['w']-i,'h':m['h']};}else{const q=f/m['w'];let H=m['x'];for(const c of U){const Q=c[C(0x23f)]/q;z['push']({'item':c[C(0x1df)],'x':H,'y':m['y'],'w':Q,'h':q}),H+=Q;}m={'x':m['x'],'y':m['y']+q,'w':m['w'],'h':m['h']-q};}};for(const U of j){const f=Math['min'](m['w'],m['h']);if(!g[a(0x1d9)]||X([...g,U],f)<=X(g,f))g['push'](U);else F(g),g=[U];}if(g['length'])F(g);return z;}export default{async 'mount'(o,{navigate:l,params:D}){const L=E;let W=null,J=[],z=null;const P=h('canvas',{'class':L(0x1e6)}),n=P['getContext']('2d'),S=h(L(0x1fb),{'class':'sp-tip\x20hidden'}),j=h('div',{'class':L(0x1dc)}),g=h(L(0x1fb),{'class':'col'}),m=h(L(0x1fb)),x=h('div',{'class':'row\x20wrap'});clear(o,pageHead(L(0x226),L(0x1e9),L(0x20d),[btn(L(0x201),{'icon':'folder-search','onClick':async()=>{const H=await pickFolder();if(H)F(H);}})]),x,m,h('div',{'class':L(0x241)},h(L(0x1fb),{'class':'card\x20sp-map'},j,h(L(0x1fb),{'class':L(0x1f0)},P,S)),h('div',{'class':'card','style':{'maxHeight':'72vh','overflow':L(0x23d)}},h('h3','Самое\x20тяжёлое'),g)));async function X(){const w=L,H=await api[w(0x1ee)](w(0x1ef));clear(x,H[w(0x220)](c=>c[w(0x1eb)])[w(0x1db)](c=>h(w(0x1fb),{'class':'card\x20tight\x20hover\x20sp-drive','onClick':()=>F(c[w(0x207)])},h(w(0x1fb),{'class':w(0x209)},icon(w(0x1d1),0x10),h('b',c[w(0x207)]),h('span',{'class':w(0x1f9)},c[w(0x1f6)])),progress(0x64-c[w(0x1e5)]/c['total']*0x64),h(w(0x1fb),{'class':w(0x1e2)},bytes(c[w(0x23c)]-c['free'])+w(0x229)+bytes(c[w(0x23c)])))));}async function F(H){const R=L;await guard(()=>api[R(0x22e)](R(0x222),{'path':H}));}function U(H){const N=L;if(!H)return clear(m);if(H[N(0x211)]==='running')clear(m,h(N(0x1fb),{'class':N(0x232)},h(N(0x21d),{'class':N(0x1f4)}),h('b',N(0x243)),h(N(0x21d),{'class':N(0x1d2)},num(H['files'])+N(0x1d7)+bytes(H[N(0x228)])),h('span',{'class':'tiny\x20muted\x20ellipsis\x20grow'},H[N(0x223)]||''),btn('Стоп',{'cls':'sm','onClick':()=>api[N(0x22e)]('/space/cancel')})));else clear(m);}async function f(H){const k=L;W=await api[k(0x1ee)](k(0x200)+qs({'path':H,'depth':0x2}))[k(0x1fe)](c=>{const B=k;return toast(B(0x1e1),c['message'],B(0x238)),null;}),s();}const i=H=>(H*0x2f+0xfa)%0x168;function s(){const e=L;if(!W){clear(g,h(e(0x1fb),{'class':e(0x1d2)},'Выберите\x20диск\x20или\x20папку')),clear(j),n['clearRect'](0x0,0x0,P[e(0x1e7)],P[e(0x20f)]);return;}const H=W[e(0x21c)][e(0x1e8)](/[\\/]/)[e(0x220)](Boolean);let c=PSEP==='/'?'/':'';clear(j,H[e(0x1db)]((r,K)=>{const b=e;c+=r+PSEP;const Z=c;return[K?icon(b(0x21b),0xc):null,h('span',{'class':'ex-crumb','onClick':()=>f(PSEP==='/'?Z['length']>0x1?Z['slice'](0x0,-0x1):Z:Z[b(0x1d9)]===0x3?Z:Z['slice'](0x0,-0x1))},r)];}),h(e(0x21d),{'class':'muted'},'\x20—\x20'+bytes(W[e(0x20e)])+',\x20'+num(W['files'])+'\x20файлов'));const Q=(W[e(0x234)]||[])[e(0x220)](r=>r[e(0x20e)]>0x0);clear(g,Q['slice'](0x0,0x3c)['map']((r,K)=>h(e(0x1fb),{'class':e(0x233),'onClick':()=>r['isDir']&&!r[e(0x245)]&&f(r['path']),'onContextmenu':Z=>q(Z,r)},h(e(0x1fb),{'class':'row\x20small'},icon(r['isDir']?e(0x20c):e(0x225),0xe),h(e(0x21d),{'class':e(0x1f8)},r[e(0x207)]),h('b',bytes(r[e(0x20e)]))),h('div',{'class':e(0x244)},h('i',{'style':{'width':r['size']/W['size']*0x64+'%','background':e(0x1d5)+i(K)+e(0x240)}}))))),M();}function M(){const T=L,c=devicePixelRatio||0x1,Q=P[T(0x204)],r=P[T(0x1f5)];P['width']=Q*c,P[T(0x20f)]=r*c,n['setTransform'](c,0x0,0x0,c,0x0,0x0),n[T(0x1cd)](0x0,0x0,Q,r),J=[];if(!W)return;const K=squarify((W[T(0x234)]||[])[T(0x220)](Z=>Z[T(0x20e)]>0x0),0x0,0x0,Q,r);K[T(0x1ec)]((Z,Y)=>{const O=T,G=Z[O(0x1df)],t=i(Y);J[O(0x249)]({...Z,'depth':0x0}),n['fillStyle']=G[O(0x245)]?O(0x237):O(0x1d5)+t+'\x2055%\x20'+(G[O(0x1fa)]?0x20:0x2a)+'%)',n[O(0x24c)](Z['x'],Z['y'],Z['w'],Z['h']);if(G[O(0x1fa)]&&G[O(0x234)]?.['length']&&Z['w']>0x3c&&Z['h']>0x32){const A=squarify(G['children']['filter'](v=>v['size']>0x0),Z['x']+0x3,Z['y']+0x14,Z['w']-0x6,Z['h']-0x17);for(const v of A){J[O(0x249)]({...v,'depth':0x1,'parent':G}),n['fillStyle']=O(0x1d5)+t+O(0x24a)+(v[O(0x1df)][O(0x1fa)]?0x2e:0x3a)+'%)',n[O(0x24c)](v['x']+0.5,v['y']+0.5,Math[O(0x248)](0x0,v['w']-0x1),Math[O(0x248)](0x0,v['h']-0x1));if(v['w']>0x46&&v['h']>0x16)I(v['item'][O(0x207)],bytes(v[O(0x1df)][O(0x20e)]),v['x']+0x4,v['y']+0x3,v['w']-0x8,0xb);}}n[O(0x23a)]=O(0x231),n['lineWidth']=0x1,n[O(0x21f)](Z['x']+0.5,Z['y']+0.5,Z['w']-0x1,Z['h']-0x1);if(Z['w']>0x32&&Z['h']>0x10)I(G['name'],bytes(G[O(0x20e)]),Z['x']+0x5,Z['y']+0x4,Z['w']-0xa,12.5,!![]);}),z&&(n[T(0x23a)]=T(0x1ea),n[T(0x1f2)]=0x2,n['strokeRect'](z['x']+0x1,z['y']+0x1,z['w']-0x2,z['h']-0x2));}function I(H,c,Q,r,K,Z,Y){const p0=L;n['font']=(Y?0x258:0x190)+'\x20'+Z+p0(0x1f3),n[p0(0x1d8)]=p0(0x1e4),n[p0(0x208)]='rgba(255,255,255,.95)';let G=H+'\x20\x20'+c;if(n['measureText'](G)['width']>K)G=H;while(G[p0(0x1d9)]>0x1&&n[p0(0x206)](G)['width']>K)G=G[p0(0x1d6)](0x0,-0x2);if(G[p0(0x1d9)]>0x1)n[p0(0x212)](G===H||G['endsWith'](c)?G:G+'…',Q,r);}const u=H=>{const p1=L,c=P['getBoundingClientRect'](),Q=H[p1(0x21e)]-c[p1(0x219)],K=H[p1(0x246)]-c[p1(0x1e4)],Z=J[p1(0x220)](Y=>Q>=Y['x']&&Q<=Y['x']+Y['w']&&K>=Y['y']&&K<=Y['y']+Y['h']);return Z[p1(0x22d)]((Y,G)=>G[p1(0x214)]-Y[p1(0x214)])[0x0]||null;};P[L(0x247)]('mousemove',H=>{const p2=L,c=u(H);c!==z&&(z=c,M());if(!c){S[p2(0x1ce)][p2(0x203)]('hidden');return;}const Q=c[p2(0x1df)];clear(S,h('b',Q[p2(0x207)]),h(p2(0x1fb),bytes(Q['size'])+(W[p2(0x20e)]?p2(0x22b)+(Q['size']/W[p2(0x20e)]*0x64)['toFixed'](0x1)+'%':'')),Q[p2(0x217)]>0x1?h(p2(0x1fb),{'class':p2(0x239)},num(Q[p2(0x217)])+p2(0x23b)):null,h(p2(0x1fb),{'class':p2(0x1e2)},Q['path'])),S[p2(0x1ce)][p2(0x1ff)](p2(0x205));const K=P[p2(0x224)]();S['style'][p2(0x219)]=Math['min'](H['clientX']-K[p2(0x219)]+0xe,K['width']-0x104)+'px',S[p2(0x1da)][p2(0x1e4)]=Math['min'](H[p2(0x246)]-K[p2(0x1e4)]+0xe,K[p2(0x20f)]-0x5a)+'px';}),P['addEventListener'](L(0x235),()=>{const p3=L;z=null,S['classList'][p3(0x203)](p3(0x205)),M();}),P[L(0x247)]('click',H=>{const p4=L,c=u(H);if(!c)return;const Q=c[p4(0x1df)]['isDir']&&!c[p4(0x1df)]['synthetic']?c[p4(0x1df)]:c[p4(0x1d3)];if(Q?.[p4(0x1fa)])f(Q[p4(0x21c)]);}),P[L(0x247)](L(0x1e0),H=>{const c=u(H);if(c)q(H,c['item']);});function q(H,c){const p5=L;if(c[p5(0x245)])return;ctxMenu(H,[c['isDir']&&{'label':p5(0x213),'icon':'zoom-in','onClick':()=>f(c['path'])},{'label':'Открыть\x20в\x20проводнике\x20OmniDesk','icon':p5(0x24b),'onClick':()=>l(p5(0x227),{'path':c[p5(0x1fa)]?c[p5(0x21c)]:dirName(c[p5(0x21c)])})},{'label':p5(0x210),'icon':p5(0x202),'onClick':()=>window[p5(0x21a)]['invoke'](p5(0x1d0),c['path'])},'-',{'label':'В\x20корзину','icon':p5(0x221),'danger':!![],'onClick':async()=>{const p6=p5;if(await confirmDialog('Переместить\x20«'+c[p6(0x207)]+p6(0x218)+bytes(c[p6(0x20e)])+')\x20в\x20корзину?',{'ok':p6(0x1fc)}))guard(async()=>{const p7=p6;await api[p7(0x22e)]('/fs/delete',{'paths':[c[p7(0x21c)]]}),toast(p7(0x22f),p7(0x1dd),p7(0x1f1));});}}]);}new ResizeObserver(()=>M())[L(0x22c)](P),api['on'](L(0x20a),H=>{const p8=L;if(H[p8(0x1ed)]!==p8(0x216))return;U(H);if(H[p8(0x211)]==='done')f(null);}),await X();const y=await api['get'](L(0x23e))[L(0x1fe)](()=>null);U(y);if(y?.['state']===L(0x1de))f(null);else s();this[L(0x236)]=F,this[L(0x242)]=D[L(0x21c)];if(D['path'])F(D[L(0x21c)]);},'show'(o){const p9=E;if(o?.[p9(0x21c)]&&o['path']!==this[p9(0x242)])this['start']?.(o[p9(0x21c)]);this[p9(0x242)]=null;}};function p(){const pp=['ChvZAa','idyWjsa','zM9SzgvYlw9Wzw4','zMLSBfjLy3q','y2XLyxjszwn0','y2XHC3nmAxn0','CMvKDwnL','C2HLBgW6C2HVDW','AgfYzc1KCML2zq','Bxv0zwqGC21HBgW','CgfYzw50','mta4otCWnvLLvNbQDG','AhnSka','C2XPy2u','inge0ldqUDc70l7qSIWG','Dgv4DejHC2vSAw5L','BgvUz3rO','C3r5Bgu','BwfW','CM93ihDYyxaGC21HBgW','0jRqSnga0ylqScdqVTcX0l3qVTcY0lJrGTgb0y8G0l/qVTgb0lVqTsdqV9c+0llrGTc+0ydqVDc+0lpqVIdrGDc60ldqVDc40ydqVTcY0ldqVDc40y8','zg9Uzq','AxrLBq','y29UDgv4Dg1LBNu','0j7rInc40lhqUTcW','DgLUEsbTDxrLza','ndq2oti4vM1zuNPQ','Dg9W','zNjLzq','C3aTy2fUDMfZ','D2LKDgG','C3bSAxq','0kdqTDc90ylqS9c10l0G0ltqUngb0lRqVTcY','i2zMzG','CMvHzhK','zM9YrwfJAa','A2LUza','z2v0','l2zZl2rYAxzLCW','C3aTD3jHCa','C3vJy2vZCW','BgLUzvDPzhrO','ChGGu2vNB2uGvuK','C3bPBM5LCG','y2XPzw50sgvPz2H0','BgfIzwW','nta4mZi2AgHHsLzW','zwXSAxbZAxmGz3jVDW','C21HBgWGBxv0zwq','AxneAxi','zgL2','0jiG0lRqVTga0lFqUnc90ym','ntC5odGWt0XIyNno','y2f0y2G','CMvTB3zL','l3nWywnLl25Vzgu/','0jlrI9cX0ydqSngc0yWG0l/qSnc/0lRrGW','zM9SzgvYlxnLyxjJAa','ywrK','y2XPzw50v2LKDgG','AgLKzgvU','BwvHC3vYzvrLEhq','BMfTzq','zMLSBfn0EwXL','CM93','C2nHBI5WCM9NCMvZCW','ndC0mda4whLmruvV','zM9SzgvY','0jRqSnga0ylqScdqT9cW0l3rJ9gc0l7qS9c+inc80lxrGDgc0la6ingh0lxqVcdqSDc+0lVrJngi0luG0l/rGngp0lZqVTgd0lpqVTc70yZqVDc40lOG4Ocuingc0lxqVcdrGTgp0lBqTDc70lxqTsdqV9cW0l/qUTcWinc40lVqUcdrHncW0lNqUY4G0jRqU9c40lOG4OcuincY0l7qUDgc0lGG0liG0l/qSnc/0lRrGYWG0j/qMTcCiokaLcdqTnc10lNrGDgc0llqUngplG','C2L6zq','AgvPz2H0','0j/qVTc60ldqT9cW0ylrJcdqSIdqN9ga0l7qSTc+0ltqVDc40lRqTsbxAw5KB3DZ','C3rHDgu','zMLSBfrLEhq','0j7rGTc60ydrI9gc0yWG0liG0lRqSnga0ylqTq','zgvWDgG','ndy5odC4Cff2BK9L','C3bHy2u','zMLSzxm','WRSGka','BgvMDa','B21UAq','y2HLDNjVBI1YAwDODa','Cgf0Aa','C3bHBG','y2XPzw50wa','C3rYB2TLuMvJDa','zMLSDgvY','DhjHC2GTmG','l3nWywnLl3n0yxj0','y3vYCMvUDa','z2v0qM91BMrPBMDdBgLLBNrszwn0','zMLSzq','y2HHCNqTCgLL','zxHWBg9Yzxi','yNL0zxm','inc30ldqVDgp0ylqVIdqUnc3ia','mti1mZKZAgHVtxf1','imk3ia','B2jZzxj2zq','C29YDa','Cg9ZDa','0kpqTncW0lVqTDc90l4','nZDzCMjxB1C','CMDIysGWldaSmcWUnduP','y2fYzcbTDcbYB3C','C3aTCM93','y2HPBgrYzw4','Bw91C2vSzwf2zq','C3rHCNq','AhnSkdiYmcaXmcuGmZuLkq','zxjYB3i','DgLUEq','C3rYB2TLu3r5Bgu','inge0ldqUDc70l7qSG','Dg90ywW','yxv0BW','l3nWywnLl3n0yxr1CW','yxjLyq','idy1jsa1nsuP','C3aTBgf5B3v0ig10','C2TPCfbHDgG','0khqUTcW0l3qUnga0yprJUkaPG','C3aTyMfY','C3LUDgHLDgLJ','y2XPzw50wq','ywrKrxzLBNrmAxn0zw5LCG','Bwf4'];p=function(){return pp;};return p();}
+import { api, qs } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  bytes,
+  num,
+  guard,
+  pickFolder,
+  progress,
+  ctxMenu,
+  confirmDialog,
+  toast,
+  dirName,
+  PSEP,
+} from '../ui.js';
+function squarify(o, l, D, W, J) {
+  const z = [],
+    P = o.reduce((U, f) => U + f.size, 0);
+  if (!P || W <= 0 || J <= 0) return z;
+  const S = (W * J) / P,
+    j = o
+      .filter((U) => U.size > 0)
+      .map((U) => ({
+        item: U,
+        area: U.size * S,
+      }));
+  let g = [],
+    m = {
+      x: l,
+      y: D,
+      w: W,
+      h: J,
+    };
+  const X = (U, f) => {
+      const i = U.reduce((u, q) => u + q.area, 0),
+        M = Math.max(...U.map((u) => u.area)),
+        I = Math.min(...U.map((u) => u.area));
+      return Math.max((f * f * M) / (i * i), (i * i) / (f * f * I));
+    },
+    F = (U) => {
+      const f = U.reduce((i, M) => i + M.area, 0);
+      if (m.w >= m.h) {
+        const i = f / m.h;
+        let M = m.y;
+        for (const I of U) {
+          const u = I.area / i;
+          z.push({
+            item: I.item,
+            x: m.x,
+            y: M,
+            w: i,
+            h: u,
+          });
+          M += u;
+        }
+        m = {
+          x: m.x + i,
+          y: m.y,
+          w: m.w - i,
+          h: m.h,
+        };
+      } else {
+        const q = f / m.w;
+        let H = m.x;
+        for (const c of U) {
+          const Q = c.area / q;
+          z.push({
+            item: c.item,
+            x: H,
+            y: m.y,
+            w: Q,
+            h: q,
+          });
+          H += Q;
+        }
+        m = {
+          x: m.x,
+          y: m.y + q,
+          w: m.w,
+          h: m.h - q,
+        };
+      }
+    };
+  for (const U of j) {
+    const f = Math.min(m.w, m.h);
+    if (!g.length || X([...g, U], f) <= X(g, f)) g.push(U);
+    else (F(g), (g = [U]));
+  }
+  if (g.length) F(g);
+  return z;
+}
+export default {
+  async mount(root, { navigate: navigate, params: params }) {
+    let W = null,
+      J = [],
+      z = null;
+    const spCanvasElement = h('canvas', {
+        class: 'sp-canvas',
+      }),
+      n = spCanvasElement.getContext('2d'),
+      spTipElement = h('div', {
+        class: 'sp-tip hidden',
+      }),
+      j = h('div', {
+        class: 'row wrap small',
+      }),
+      g = h('div', {
+        class: 'col',
+      }),
+      m = h('div'),
+      x = h('div', {
+        class: 'row wrap',
+      });
+    clear(
+      root,
+      pageHead(
+        'chart-pie',
+        'Рентген дисков',
+        'Карта занятого места: чем больше прямоугольник — тем тяжелее папка или файл. Клик — войти в папку, ПКМ — действия.',
+        [
+          btn('Выбрать папку', {
+            icon: 'folder-search',
+            onClick: async () => {
+              const H = await pickFolder();
+              if (H) F(H);
+            },
+          }),
+        ]
+      ),
+      x,
+      m,
+      h(
+        'div',
+        {
+          class: 'sp-layout mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card sp-map',
+          },
+          j,
+          h(
+            'div',
+            {
+              class: 'sp-wrap',
+            },
+            spCanvasElement,
+            spTipElement
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+            style: {
+              maxHeight: '72vh',
+              overflow: 'auto',
+            },
+          },
+          h('h3', 'Самое тяжёлое'),
+          g
+        )
+      )
+    );
+    async function X() {
+      const drivesData = await api.get('/fs/drives');
+      clear(
+        x,
+        drivesData
+          .filter((c) => c.ready)
+          .map((c) =>
+            h(
+              'div',
+              {
+                class: 'card tight hover sp-drive',
+                onClick: () => F(c.name),
+              },
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                icon('hard-drive', 16),
+                h('b', c.name),
+                h(
+                  'span',
+                  {
+                    class: 'small muted',
+                  },
+                  c.label
+                )
+              ),
+              progress(100 - (c.free / c.total) * 100),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                bytes(c.total - c.free) + ' занято из ' + bytes(c.total)
+              )
+            )
+          )
+      );
+    }
+    async function F(H) {
+      await guard(() =>
+        api.post('/space/start', {
+          path: H,
+        })
+      );
+    }
+    function U(H) {
+      if (!H) return clear(m);
+      if (H.state === 'running')
+        clear(
+          m,
+          h(
+            'div',
+            {
+              class: 'card mt row',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            h('b', 'Сканирую…'),
+            h(
+              'span',
+              {
+                class: 'muted small',
+              },
+              num(H.files) + ' файлов, ' + bytes(H.bytes)
+            ),
+            h(
+              'span',
+              {
+                class: 'tiny muted ellipsis grow',
+              },
+              H.current || ''
+            ),
+            btn('Стоп', {
+              cls: 'sm',
+              onClick: () => api.post('/space/cancel'),
+            })
+          )
+        );
+      else clear(m);
+    }
+    async function f(H) {
+      W = await api
+        .get(
+          '/space/node?' +
+            qs({
+              path: H,
+              depth: 2,
+            })
+        )
+        .catch((error) => {
+          toast('Ошибка', error.message, 'error');
+          return null;
+        });
+      s();
+    }
+    const i = (H) => (H * 47 + 250) % 360;
+    function s() {
+      if (!W) {
+        clear(
+          g,
+          h(
+            'div',
+            {
+              class: 'muted small',
+            },
+            'Выберите диск или папку'
+          )
+        );
+        clear(j);
+        n.clearRect(0, 0, spCanvasElement.width, spCanvasElement.height);
+        return;
+      }
+      const H = W.path.split(/[\\/]/).filter(Boolean);
+      let c = PSEP === '/' ? '/' : '';
+      clear(
+        j,
+        H.map((r, K) => {
+          c += r + PSEP;
+          const Z = c;
+          return [
+            K ? icon('chevron-right', 12) : null,
+            h(
+              'span',
+              {
+                class: 'ex-crumb',
+                onClick: () =>
+                  f(
+                    PSEP === '/'
+                      ? Z.length > 1
+                        ? Z.slice(0, -1)
+                        : Z
+                      : Z.length === 3
+                        ? Z
+                        : Z.slice(0, -1)
+                  ),
+              },
+              r
+            ),
+          ];
+        }),
+        h(
+          'span',
+          {
+            class: 'muted',
+          },
+          ' — ' + bytes(W.size) + ', ' + num(W.files) + ' файлов'
+        )
+      );
+      const Q = (W.children || []).filter((r) => r.size > 0);
+      clear(
+        g,
+        Q.slice(0, 60).map((r, K) =>
+          h(
+            'div',
+            {
+              class: 'sp-row',
+              onClick: () => r.isDir && !r.synthetic && f(r.path),
+              onContextmenu: (Z) => q(Z, r),
+            },
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              icon(r.isDir ? 'folder' : 'file', 14),
+              h(
+                'span',
+                {
+                  class: 'ellipsis grow',
+                },
+                r.name
+              ),
+              h('b', bytes(r.size))
+            ),
+            h(
+              'div',
+              {
+                class: 'sp-bar',
+              },
+              h('i', {
+                style: {
+                  width: (r.size / W.size) * 100 + '%',
+                  background: 'hsl(' + i(K) + ' 65% 55%)',
+                },
+              })
+            )
+          )
+        )
+      );
+      M();
+    }
+    function M() {
+      const c = devicePixelRatio || 1,
+        clientWidth = spCanvasElement.clientWidth,
+        clientHeight = spCanvasElement.clientHeight;
+      spCanvasElement.width = clientWidth * c;
+      spCanvasElement.height = clientHeight * c;
+      n.setTransform(c, 0, 0, c, 0, 0);
+      n.clearRect(0, 0, clientWidth, clientHeight);
+      J = [];
+      if (!W) return;
+      const K = squarify(
+        (W.children || []).filter((Z) => Z.size > 0),
+        0,
+        0,
+        clientWidth,
+        clientHeight
+      );
+      K.forEach((Z, Y) => {
+        const item = Z.item,
+          t = i(Y);
+        J.push({
+          ...Z,
+          depth: 0,
+        });
+        n.fillStyle = item.synthetic
+          ? 'hsl(220 10% 35%)'
+          : 'hsl(' + t + ' 55% ' + (item.isDir ? 32 : 42) + '%)';
+        n.fillRect(Z.x, Z.y, Z.w, Z.h);
+        if (item.isDir && item.children?.length && Z.w > 60 && Z.h > 50) {
+          const A = squarify(
+            item.children.filter((v) => v.size > 0),
+            Z.x + 3,
+            Z.y + 20,
+            Z.w - 6,
+            Z.h - 23
+          );
+          for (const v of A) {
+            J.push({
+              ...v,
+              depth: 1,
+              parent: item,
+            });
+            n.fillStyle = 'hsl(' + t + ' 60% ' + (v.item.isDir ? 46 : 58) + '%)';
+            n.fillRect(v.x + 0.5, v.y + 0.5, Math.max(0, v.w - 1), Math.max(0, v.h - 1));
+            if (v.w > 70 && v.h > 22) I(v.item.name, bytes(v.item.size), v.x + 4, v.y + 3, v.w - 8, 11);
+          }
+        }
+        n.strokeStyle = 'rgba(0,0,0,.45)';
+        n.lineWidth = 1;
+        n.strokeRect(Z.x + 0.5, Z.y + 0.5, Z.w - 1, Z.h - 1);
+        if (Z.w > 50 && Z.h > 16) I(item.name, bytes(item.size), Z.x + 5, Z.y + 4, Z.w - 10, 12.5, true);
+      });
+      z &&
+        ((n.strokeStyle = '#fff'), (n.lineWidth = 2), n.strokeRect(z.x + 1, z.y + 1, z.w - 2, z.h - 2));
+    }
+    function I(H, c, Q, r, K, Z, Y) {
+      n.font = (Y ? 600 : 400) + ' ' + Z + 'px Segoe UI';
+      n.textBaseline = 'top';
+      n.fillStyle = 'rgba(255,255,255,.95)';
+      let G = H + '  ' + c;
+      if (n.measureText(G).width > K) G = H;
+      while (G.length > 1 && n.measureText(G).width > K) G = G.slice(0, -2);
+      if (G.length > 1) n.fillText(G === H || G.endsWith(c) ? G : G + '…', Q, r);
+    }
+    const u = (H) => {
+      const c = spCanvasElement.getBoundingClientRect(),
+        Q = H.clientX - c.left,
+        K = H.clientY - c.top,
+        Z = J.filter((Y) => Q >= Y.x && Q <= Y.x + Y.w && K >= Y.y && K <= Y.y + Y.h);
+      return Z.sort((left, right) => right.depth - left.depth)[0] || null;
+    };
+    spCanvasElement.addEventListener('mousemove', (event) => {
+      const c = u(event);
+      c !== z && ((z = c), M());
+      if (!c) {
+        spTipElement.classList.add('hidden');
+        return;
+      }
+      const item = c.item;
+      clear(
+        spTipElement,
+        h('b', item.name),
+        h(
+          'div',
+          bytes(item.size) + (W.size ? ' · ' + ((item.size / W.size) * 100).toFixed(1) + '%' : '')
+        ),
+        item.files > 1
+          ? h(
+              'div',
+              {
+                class: 'tiny',
+              },
+              num(item.files) + ' файлов'
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          item.path
+        )
+      );
+      spTipElement.classList.remove('hidden');
+      const K = spCanvasElement.getBoundingClientRect();
+      spTipElement.style.left = Math.min(event.clientX - K.left + 14, K.width - 260) + 'px';
+      spTipElement.style.top = Math.min(event.clientY - K.top + 14, K.height - 90) + 'px';
+    });
+    spCanvasElement.addEventListener('mouseleave', () => {
+      z = null;
+      spTipElement.classList.add('hidden');
+      M();
+    });
+    spCanvasElement.addEventListener('click', (event) => {
+      const c = u(event);
+      if (!c) return;
+      const Q = c.item.isDir && !c.item.synthetic ? c.item : c.parent;
+      if (Q?.isDir) f(Q.path);
+    });
+    spCanvasElement.addEventListener('contextmenu', (event) => {
+      const c = u(event);
+      if (c) q(event, c.item);
+    });
+    function q(H, c) {
+      if (c.synthetic) return;
+      ctxMenu(H, [
+        c.isDir && {
+          label: 'Открыть в карте',
+          icon: 'zoom-in',
+          onClick: () => f(c.path),
+        },
+        {
+          label: 'Открыть в проводнике OmniDesk',
+          icon: 'folder-open',
+          onClick: () =>
+            navigate('explorer', {
+              path: c.isDir ? c.path : dirName(c.path),
+            }),
+        },
+        {
+          label: 'Показать в Проводнике Windows',
+          icon: 'folder-search',
+          onClick: () => window.omni.invoke('shell:show', c.path),
+        },
+        '-',
+        {
+          label: 'В корзину',
+          icon: 'trash-2',
+          danger: true,
+          onClick: async () => {
+            if (
+              await confirmDialog('Переместить «' + c.name + '» (' + bytes(c.size) + ') в корзину?', {
+                ok: 'В корзину',
+              })
+            )
+              guard(async () => {
+                await api.post('/fs/delete', {
+                  paths: [c.path],
+                });
+                toast('Удалено', 'Карта обновится после повторного сканирования', 'success');
+              });
+          },
+        },
+      ]);
+    }
+    new ResizeObserver(() => M()).observe(spCanvasElement);
+    api.on('scan.progress', (H) => {
+      if (H.kind !== 'space') return;
+      U(H);
+      if (H.state === 'done') f(null);
+    });
+    await X();
+    const y = await api.get('/space/status').catch(() => null);
+    U(y);
+    if (y?.state === 'done') f(null);
+    else s();
+    this.start = F;
+    this.skipPath = params.path;
+    if (params.path) F(params.path);
+  },
+  show(params) {
+    if (params?.path && params.path !== this.skipPath) this.start?.(params.path);
+    this.skipPath = null;
+  },
+};

@@ -1,1 +1,1099 @@
-const d=E;(function(o,l){const a=E,D=o();while(!![]){try{const W=-parseInt(a(0x198))/0x1*(-parseInt(a(0x1a8))/0x2)+-parseInt(a(0x11c))/0x3+-parseInt(a(0x15f))/0x4*(-parseInt(a(0x205))/0x5)+-parseInt(a(0x1e1))/0x6*(-parseInt(a(0x16b))/0x7)+parseInt(a(0x112))/0x8*(-parseInt(a(0x1e8))/0x9)+parseInt(a(0x1ec))/0xa*(parseInt(a(0x121))/0xb)+parseInt(a(0x126))/0xc*(-parseInt(a(0x11a))/0xd);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x35182));function p(){const p3=['0jRqVTc/0lJrGnc+0llqSngc0yWG0l/rG9gc0yW','DxrPBa','y29Yzxm','0jFqSTgd0lO','DMfYkc0TzgfUz2vYkq','0jtqUngb0lRqUa','DgfIBgu','0jtqSngc0laGqKLpuW','0jlqTDga0yhqUngp','nfjbt2zbva','ChjVy3m','4OAtincF0ydqUngr0lW','0jlqUnc00lxqVTc/0ldqVngp0ylrJa','0jZqVTc00lxqU9gm','y29WEq','D3jPDgvcChm','DhHcChm','BgL2zq','C3LZlNn0yxrZ','zgvZAwDU','0j/qU9cW0ylqSa','mJu5ALPrve9f','0jpqVTc0','0jlrI9c00lxqU9c10l3qVIaOy29TBwL0kq','y2fYzcb0AwDODa','0khqU9c+0yi','Bw9KDwXLCW','yMfKz2u','C2HHCMvKvxnLza','BgfIzwW','BMv0','BwfJ','zgLZA3m','C29YDa','Cg9ZDa','WRSGkfbjrca','B21UAq','yxjJAa','0jZqSngc0lxrGnc40l3rGDc60ldrJYdqV9c70ldrGTcWinc4iejjt1m','imk3ingh0ylqTDc90lJqTsa','0jFqSncY0lxrGngi0lJrGTgminc/0ydqVTgg0lxrGDgbimkR','0jZqVTc90lJrGTc+0ydqUnc90lm','incC0jprHG','BwfW','Aw5JBhvKzxm','DgHYzwfKCW','C291BMq','0j/rGnc+0yBqTDgb0yhrIW','Dg9mB3DLCKnHC2u','0llqUTc70y7rH9c10l3qSa','Bw9UAxrVCI1ZCgvHA2vY','0jJrGDc/0l7qU9gm0lFrG9c10ylrGDgp','imk3inc30ldqV9c40yhrJca','DgfIBguGBxqTCW','0k/qTnga0l4G','Dg90ywW','C3bPBM5LCG','BwvT','y2fWywnPDhK','C21HBgWGBxv0zwqGBxqTCW','BMfTzq','y2f0y2G','zg90BMv0','C3r5Bgu','EwvHCG','0l7rGIdrGDc10ylqUa','ntaZndfxyKHbCKq','0jBqTDc70lxqT9c+','Bxv0zwqGBM93CMfW','mJzWEa','y2XZ','ywn0AxzPDhK','yNvPBgq','zw1WDhK','y2HHCMDPBMC','C3rYAw5NAwz5','zgf0zq','0llrI9c60lVrJTgh0lxqVDcW','incA0je','0kprGDgc0ldqVDc+0llqU9c10l3qSa','C2HLBgW6C2HVDW','0jtrGncW0lNqSTc10ya','nhLpwg1SAW','y3b1','0j7rGTc60ydrI9gc0yWG0ydqSngb0l/qVTc70l7qTTc10l3qUnc1','zgv0ywLSCW','tufd','0jdrGngf0lJrGTc10lRrGTgd0ydqSa','incC0lhqUngcl9gb','yNvZEq','0jdqUTgc0lJqSTc90l7rGDgc0yWG','zMLSDgvY','z3jPzcbJmIbTDa','yM9VDfrPBwu','zw5NAw5LCW','0khrGTcW0ylrG9gb','C2XPy2u','Bg9JywXLq29TCgfYzq','CMvMCMvZAc1JDW','l3n5CY9WCM9JzxnZzxm','zgvKAwnHDgvKvg90ywW','CgfYDa','yxbWlxDPBMrVDW','CM93igjLDhDLzw4GC21HBgW','l3n5CY9KzxzPy2vZ','0j/qVTgc0l7qUTc4','CMvUzgvY','0kFqSngb0ylqVTgc0la','C3bHBG','y29TBwL0tgLTAxq','C3rHDhvZ','0j3qTDgcincW0lRrGTc40llqVDgl0yuG0l/qVTc00lRqU9go0yFqTDc90lJqUq','ywn0Aw9UCW','BwvKAwe','BM93','C2vHCMnO','ic8G','C3rHDhm','0jdqUTgc0lJqSTc90l7rGDgc0yW','Dg9gAxHLza','0khqVTc60lxrGG','nhb4','DgHLywq','0j3qSnc60l7qV9c40ylqTDc70lG','0jFqSncZ0ydrG9c30lRqSa','l3n5CY9ZDgf0Awm','0jZqVTc00ypqU9gm','BwvTB3j5','l3n5CY9ZDgf0CW','z3jPzcbJmG','y29YzxmGBxqTCW','BNvT','DxnI','0jZqSnc60yeUingh0ldrGDgc0l7rGTcW','BwvZC2fNzq','zNvSBa','zgvKAwnHDgvK','D2LKz2v0oM9Wzw4','kt8k0j3qTDgb0l7rHDga0ldqVDgr0l3qVDgl0luG0ltqSnc90l3rI9c1incX0ypqTngd0yiG0l/qVTgc0lxrGngp0l3rIY4','mJa2mdrWr1PvtNm','CgvYy2vUDa','0k/qTnga0laGlYdqV9c+0ylqVTc60lG','CMfT','0jFqSnga0y/qTa','C3bLzwq','z2v0','mZa5mJq5r0fosxbT','i2e3ogjMyq','C2XVDa','BwH6','mteYodCZmgn2vgXTCG','DMvYC2LVBG','AgvHBhrO','yMf0DgvYEq','ChjVzhvJDa','0jhqSngc0ldrGnc10y8','0jFqSncY0lxrGngi0lJrGTgm','qKLpuW','0j7qV9c10ydqSngc0lJqSTc90ldrJYdqV9cW0lZrJ9gc0yW','0klqUnc/ic8G0yFqSngb0ylqVTgc0la','0j7rGDgc0ldqU9c+0yhrJa','DgHLBG','zgv2AwnLCW','Bwf4twH6','0jRqVTc/0lJrGnc+0llqSngc0yWG0l7rGTgh0zhrGIaOsLnptIK','0jdqTncW0l/rGTc10ya','BgvUz3rO','zw5HyMXLza','i2y1owuWyG','0kprGDgc0ydqVTc50yhrGTcY0la','0j/rGnc+0lJqT9cY0l7qTnc40ylqTDc70yW','CNHcChm','0kdqTDc20lJqVa','imk3incY0yhqTDcZ0l4G4OAt','zNjLzq','ntKWndeWvgHlt25y','yM9HCMq','0j7qSDc90l7qSTc40ylrJa','BwvTB3j5lxn0AwnR','DxnLza','zM9SzgvYlw9Wzw4','0j/qSnc80y/rGTgm','0jZqVTc90lJrGTc+0ya','0jtqVTgb0ylrG9c/0l3qVG','mZj0wwrKBLq','0jRrJDgiieWYic8Gtdm','CgLK','AxrLBxm','Bg9Hza','zwXSAxbZAxm','y2fYzc1OzwfK','0khqVTcX0lJrGncW0y4G0lJqVDge0l7rGnc80ldrHTc40y4G0l4G0yhqUngb0ylqTDc80lxIGky','mty3n2zctg95vW','AgfYzc1KCML2zq','nJi0nZK1wLnnvu9d','C29JA2v0','DMfYkc0TD2fYBIK','yMLVCW','iZiYyZu1zq','mJjJtLjYAeG','y2HHCMDL','Cgf0Aa','0j7qSDgj0ldrJYdqV9cW0lZrJ9gc0yW','0khqUngb0ylqTDc80la','nZGWCxzXtLfQ','0j/qVTc40yhqUIdrG9gb0ylrGnc+0lNrGDgc0llqSokaPG','DMLYDhvHBgL6yxrPB24','y29S','C20Gz2HVC3qGAwnVBIbKyw5Nzxi','BgLZDa','C3LZDgvT','D2fYBG','y29TChv0zxi','0jlqUnc00lBqTDgcinc90laG0ydqSncX0l7rH9c40lKG0yhrGTc+0lS','yxzHAwW','BwfUDwzHy3r1CMvY','C3vTBwfYEq','icJrGDcX0l7rGnc60laG','0ihqVnc60l7rGDgc0yWGknc/0ydqVTc10lRrGIaVinge0ldqUTgckq','C21HBgWGBxv0zwq','0khqVTgb0ylqVTgp0l3qUnc1','z3b1','zgvZyW','0jlqUnc00lxqVTc60ldrGngc0yS','ueLe','imk3ia','C2vHCMnOlwjVEcbTyG','y2fYzcb0AwDODcbKzxyTz3jVDxa','C2vHCMnOlwjVEcbNCM93','ChvZAa','0jRqVTc80l/rJngo0ylqTDga','Bxv0zwq','BMv0D29YAW','DMfYkc0TywnJzw50kq','zgL2','yxv0BW','zgLZAW','Aw52B2TL','0j/qVTc70l3qVTc1inc+0l/qUngb0ldqVDc40luG0yhqUngb0ylqTDc80ySG0lGG0lZqVTc90lJrGTc+0ydqUnc90lmG0liG0ydqTDcW0lVrJnc90l7qVcdqSTga0lxqVnc10l3qUa','CM93ig1I','y2fYza','y29TBwL0vg90ywW','y29Yzq','0j/rGnc+0yBqTDgb0yhqVTga','mZiWChG','BhvPza','zw50CMLLCW','0jJqVngp','inc70l7qS9c40yFqTDgb0lRqUngfingp0ltqTDga','DgL0Bgu','zgvKAwnHDgvKvxnLza','0kFqUngc0ldrJIdrGDc/0lJrGDc+0lOG0yprGDgc0ydqVTc50yhrGTcY4OcM'];p=function(){return p3;};return p();}import{api}from'../api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x10b;let z=D[W];if(E['jZNxHT']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['MmPQGe']=P,o=arguments,E['jZNxHT']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['MmPQGe'](z),o[S]=z):z=j,z;},E(o,l);}import{timeline}from'../chart-hover.js';import{h,clear,icon,btn,bytes,speed,pct,num,sparkline,progress,uptime,pageHead,tabs,guard,confirmDialog,input,ctxMenu,copy,kv}from'../ui.js';let visible=![],tab=d(0x167),procTimer;export default{async 'mount'(o){const C=d,l=h('div'),D={'gpu':{},'net':{}};let W=null,J=null;const z=tabs([[C(0x167),C(0x17f),C(0x19d)],['hw',C(0x199),'cpu'],['devices',C(0x1ff),C(0x1da)],[C(0x160),C(0x185),C(0x12b)]],tab,y=>{tab=y,q();});clear(o,pageHead(C(0x1a9),'Компьютер',C(0x148),[btn(C(0x12f),{'icon':C(0x1bc),'onClick':()=>window[C(0x17a)][C(0x147)](C(0x1df),C(0x1cb))})]),z,l),D[C(0x1a9)]=timeline(),D[C(0x18f)]=timeline(),D[C(0x146)]={};let P=null;const n=(y=timeline())=>sparkline(y[C(0x129)](0x0),{'max':0x64,'color':C(0x1fe),'times':y['t'],'label':'Загрузка\x20GPU','fmt':pct,'pp':!![],'series':[{'label':C(0x162),'values':y[C(0x129)](0x1),'raw':y['col'](0x2),'max':0x64,'color':'#a78bfa','fmt':bytes}]}),S=(y=timeline())=>sparkline(y[C(0x129)](0x0),{'color':'#38bdf8','height':0x1e,'times':y['t'],'label':C(0x161),'fmt':speed,'series':[{'label':'↑\x20Отдача','values':y[C(0x129)](0x1),'color':C(0x1fe),'fmt':speed}]}),j=(y=timeline())=>{const L=C,H=sparkline(y[L(0x129)](0x0),{'max':0x64,'color':L(0x1e9),'height':0x1a,'times':y['t'],'label':L(0x1cc),'fmt':pct,'pp':!![],'series':[{'label':'Чтение','raw':y['col'](0x1),'plot':![],'fmt':speed},{'label':'Запись','raw':y[L(0x129)](0x2),'plot':![],'fmt':speed}]});return H['style']['height']=L(0x19b),H[L(0x195)]['marginTop']=L(0x1cf),H;},g=h(C(0x144)),m=y=>{const w=C;if(!y)return;if(y!==P){P=y;const r=Date[w(0x1c8)]();D['cpu']['push']([y[w(0x1a9)]['total'],y[w(0x1a9)][w(0x1eb)]||null],r),D[w(0x18f)][w(0x13f)]([y['mem'][w(0x116)],y[w(0x18f)][w(0x10d)],y[w(0x18f)][w(0x130)]],r);for(const K of y[w(0x137)]||[])(D[w(0x137)][K[w(0x14f)]]||=timeline())[w(0x13f)]([K[w(0x157)],K['dedicatedTotal']?K[w(0x154)]/K['dedicatedTotal']*0x64:0x0,K['dedicatedUsed']],r);for(const Z of y[w(0x174)])(D[w(0x174)][Z['id']]||=timeline())[w(0x13f)]([Z[w(0x201)],Z['txBps']],r);for(const Y of y[w(0x176)])(D['disk'][Y['name']]||=timeline())['push']([Y[w(0x1af)]||0x0,Y['readBps']||0x0,Y[w(0x165)]||0x0],r);}if(tab!==w(0x167))return;const H=D[w(0x1a9)],c=D[w(0x18f)],Q=y['cpu'][w(0x158)][w(0x181)]((G,A)=>h('div',{'class':w(0x14c),'title':w(0x18c)+A+':\x20'+pct(G)},h('i',{'style':{'height':G+'%','background':G>0x55?w(0x15a):G>0x3c?w(0x11e):w(0x143)}})));clear(g,h(w(0x144),{'class':'grid\x20c2'},h(w(0x144),{'class':w(0x14a)},h('div',{'class':'card-head'},icon('cpu'),h('h3',w(0x14d)),h(w(0x144),{'class':'actions'},h('b',pct(y[w(0x1a9)]['total'])))),sparkline(H['col'](0x0),{'max':0x64,'times':H['t'],'label':'Загрузка','fmt':pct,'pp':!![],'series':y['cpu'][w(0x1eb)]?[{'label':w(0x1c1),'raw':H[w(0x129)](0x1),'plot':![],'fmt':G=>num(G)+'\x20МГц'}]:[]}),h(w(0x144),{'class':w(0x1d8)},Q),h(w(0x144),{'class':w(0x191)},y['cpu']['cores'][w(0x1fc)]+w(0x152),y['cpu'][w(0x1eb)]?'\x20·\x20'+num(y[w(0x1a9)][w(0x1eb)])+'\x20/\x20'+num(y['cpu']['maxMhz'])+w(0x180):'','\x20·\x20аптайм\x20'+uptime(y['uptime']))),h(w(0x144),{'class':w(0x14a)},h(w(0x144),{'class':w(0x118)},icon(w(0x10c)),h('h3',w(0x1f4)),h('div',{'class':w(0x1c6)},h('b',pct(y[w(0x18f)][w(0x116)])))),sparkline(c[w(0x129)](0x0),{'max':0x64,'color':w(0x120),'times':c['t'],'label':w(0x1d2),'fmt':pct,'pp':!![],'series':[{'label':w(0x189),'raw':c['col'](0x1),'plot':![],'fmt':bytes},{'label':w(0x111),'raw':c[w(0x129)](0x2),'plot':![],'fmt':bytes}]}),kv('Используется',bytes(y['mem'][w(0x10d)]),w(0x111),bytes(y[w(0x18f)][w(0x130)]),'Всего',bytes(y['mem']['total']),w(0x16d),bytes(y[w(0x18f)][w(0x14b)])+w(0x1ca)+bytes(y[w(0x18f)][w(0x1c3)])))),h(w(0x144),{'class':'grid\x20c2\x20mt'},...(y[w(0x137)]||[])['map'](G=>h(w(0x144),{'class':'card'},h(w(0x144),{'class':w(0x118)},icon('gpu'),h('h3',{'class':'ellipsis'},G['name']),h(w(0x144),{'class':'actions'},h('b',pct(G[w(0x157)])))),n(D['gpu'][G['luid']]),kv(w(0x162),bytes(G['dedicatedUsed'])+w(0x1ca)+bytes(G[w(0x1ba)]),'Общая\x20память',bytes(G[w(0x172)])+w(0x1ca)+bytes(G['sharedTotal']),...Object[w(0x150)](G[w(0x1b4)]||{})[w(0x1b1)](([,A])=>A>0.5)[w(0x177)]((A,v)=>v[0x1]-A[0x1])['slice'](0x0,0x4)['flatMap'](([A,V])=>[A,pct(V)])))),h(w(0x144),{'class':w(0x14a)},h('div',{'class':'card-head'},icon(w(0x11b)),h('h3',w(0x15b))),h('div',{'class':w(0x129)},y[w(0x176)][w(0x181)](G=>h(w(0x144),h('div',{'class':w(0x1bd)},h('b',G['name']+'\x20'+(G[w(0x173)]||'')),h('span',{'class':w(0x141)},bytes(G[w(0x204)])+'\x20свободно\x20из\x20'+bytes(G[w(0x18d)])+'\x20·\x20'+G['fs'])),progress(0x64-G[w(0x204)]/G[w(0x18d)]*0x64),h(w(0x144),{'class':w(0x135)},w(0x1b0)+pct(G[w(0x1af)]),w(0x17d)+speed(G['readBps']),w(0x18a)+speed(G[w(0x165)])),j(D[w(0x146)][G[w(0x192)]])))))),h(w(0x144),{'class':w(0x1b2)},h(w(0x144),{'class':'card'},h(w(0x144),{'class':w(0x118)},icon(w(0x142)),h('h3','Сеть')),h(w(0x144),{'class':w(0x129)},y[w(0x174)][w(0x1fc)]?y['net'][w(0x181)](G=>h('div',h(w(0x144),{'class':w(0x1bd)},h('b',{'class':'ellipsis'},G[w(0x192)]),h('span',{'class':w(0x19a)},'↓\x20'+speed(G[w(0x201)])+'\x20\x20↑\x20'+speed(G[w(0x166)]))),S(D[w(0x174)][G['id']]),h(w(0x144),{'class':'small\x20muted\x20ellipsis'},G[w(0x138)]+w(0x13b)+(G['speed']>0x0?num(G[w(0x1e6)]/0xf4240)+w(0x1ae):'')+w(0x203)+bytes(G['rx'])+'\x20↑'+bytes(G['tx'])))):h(w(0x144),{'class':w(0x141)},w(0x1c5)))),y[w(0x1ef)]?h('div',{'class':w(0x14a)},h('div',{'class':w(0x118)},icon(y['battery'][w(0x1a0)]?'battery-charging':w(0x1ef)),h('h3','Батарея'),h('div',{'class':w(0x1c6)},h('b',y[w(0x1ef)][w(0x1e2)]+'%'))),progress(y['battery'][w(0x1e2)],y['battery'][w(0x1e2)]<0x14?'danger':'ok'),kv('Питание',y[w(0x1ef)]['ac']?w(0x197):'от\x20батареи','Состояние',y[w(0x1ef)][w(0x1a0)]?'заряжается':'—',w(0x1f6),y[w(0x1ef)]['secondsLeft']>0x0?uptime(y[w(0x1ef)]['secondsLeft']):'—')):null));},x=async y=>{const R=C;(!W||y)&&(clear(l,h(R(0x144),{'class':'empty'},h(R(0x1c2),{'class':R(0x18e)}),R(0x119))),W=await api[R(0x1e7)](R(0x1d3)+(y?'?refresh=true':'')));if(tab!=='hw')return;const H=W,c=(r,K,Z)=>h(R(0x144),{'class':R(0x14a)},h('div',{'class':R(0x118)},icon(r),h('h3',K)),Z),Q=()=>JSON[R(0x1a1)](H,null,0x2);clear(l,h(R(0x144),{'class':R(0x149)},btn(R(0x10b),{'icon':R(0x1b8),'onClick':()=>x(!![])}),btn(R(0x1fa),{'icon':'copy','onClick':()=>copy(Q(),'Отчёт\x20скопирован')})),h('div',{'class':R(0x1d7)},c('monitor',R(0x125),kv('ОС',H['os'][R(0x192)]+'\x20'+(H['os']['displayVersion']||''),R(0x15e),H['os'][R(0x1ed)]+R(0x133)+H['os'][R(0x19e)]+')',R(0x1ad),H['os'][R(0x17b)],R(0x140),H['os'][R(0x12e)],'Пользователь',H['os']['user'],'Производитель',H['system'][R(0x131)],R(0x163),H[R(0x12c)]['model'],R(0x1a5),H['os']['installDate'],'Загружена',H['os'][R(0x1b3)],'.NET\x20бэкенда',H[R(0x194)])),c(R(0x1a9),'Процессор',H[R(0x1a9)]['map'](r=>kv(R(0x163),r['name'],R(0x1e3),r['cores']+'\x20/\x20'+r['threads'],R(0x1db),r['maxMhz']?r[R(0x1f9)]+R(0x180):null,R(0x113),(r['l2']?r['l2']+R(0x1a4):'—')+'\x20/\x20'+(r['l3']?r['l3']+'\x20КБ':'—'),R(0x1ce),r[R(0x11d)],'Виртуализация',r[R(0x128)]===!![]?R(0x187):r[R(0x128)]===![]?R(0x1a3):null))),c('layout-grid',R(0x17c),kv(R(0x16a),(H[R(0x206)][R(0x131)]||'')+'\x20'+(H['board'][R(0x1f0)]||''),R(0x15e),H[R(0x206)][R(0x1ed)],R(0x1f3),(H[R(0x11f)]['manufacturer']||'')+'\x20'+(H[R(0x11f)][R(0x1ed)]||''),R(0x15d),H[R(0x11f)][R(0x1a2)])),c('memory-stick','Память\x20—\x20'+bytes(H[R(0x1e4)][R(0x18d)]),h(R(0x144),{'class':'col'},H[R(0x1e4)][R(0x170)][R(0x181)](r=>kv(R(0x16f),r[R(0x1ea)],'Объём',bytes(r[R(0x190)]),R(0x1f5),(r['type']||'')+'\x20'+(r[R(0x1e6)]?r[R(0x1e6)]+R(0x180):''),R(0x1d4),(r[R(0x131)]||'')+'\x20'+(r[R(0x1bb)]||''))))),c('gpu',R(0x139),h(R(0x144),{'class':'col'},H['gpu']['map'](r=>kv(R(0x163),r['name'],'Видеопамять',bytes(r[R(0x1de)]),R(0x124),bytes(r['shared']),R(0x1a7),r['driver']?r['driver']+'\x20('+(r['driverDate']||'')+')':null,R(0x202),r['resolution'])))),c(R(0x11b),R(0x1d1),h(R(0x144),{'class':R(0x129)},H[R(0x176)][R(0x181)](r=>kv(R(0x163),r[R(0x192)],'Тип',r[R(0x1c7)]+R(0x13b)+r['bus'],'Объём',bytes(r['size']),R(0x136),r[R(0x1ee)])))),c(R(0x188),'Мониторы\x20и\x20звук',h(R(0x144),{'class':'col'},...H['monitors'][R(0x181)](r=>kv(R(0x110),r[R(0x192)],R(0x200),r['manufacturer'],R(0x16c),r[R(0x196)])),...H[R(0x184)][R(0x181)](r=>kv(R(0x159),r[R(0x192)],R(0x1b5),r[R(0x1c4)])))),c(R(0x142),'Сетевые\x20адаптеры',h('div',{'class':R(0x129)},H['network']['map'](r=>kv(R(0x1fb),r['name'],R(0x1ac),r[R(0x175)],'Скорость',r['speed']?num(r[R(0x1e6)]/0xf4240)+R(0x1ae):null,'Подключён',r[R(0x1fd)]?'да':'нет')))),H['battery'][R(0x1fc)]?c(R(0x1ef),R(0x1f1),h(R(0x144),{'class':'col'},H[R(0x1ef)][R(0x181)](r=>kv('Модель',r[R(0x192)],R(0x1e5),r[R(0x122)]+'%',R(0x134),(r[R(0x169)]||'—')+'\x20/\x20'+(r[R(0x1dd)]||'—'))))):null));};let X=null;const F=async()=>{const N=C;!X&&(clear(l,h(N(0x144),{'class':'empty'},h(N(0x1c2),{'class':'spinner'}),N(0x155))),X=await api[N(0x1e7)](N(0x1be)));if(tab!==N(0x1f8))return;const y=h('div',{'class':N(0x129)}),H=(c='')=>{const k=N;c=c[k(0x186)](),clear(y,X[k(0x181)](Q=>{const B=k,r=Q[B(0x115)][B(0x1b1)](K=>!c||(K[B(0x192)]+'\x20'+K['manufacturer']+'\x20'+Q[B(0x19c)])[B(0x186)]()[B(0x182)](c));if(!r['length'])return null;return h(B(0x1ab),{'class':B(0x13d),'open':!!c},h(B(0x132),h('b',Q[B(0x19c)]),h(B(0x1c2),{'class':'badge'},r['length'])),h('table',{'class':B(0x18b)},h('tbody',r[B(0x181)](K=>h('tr',h('td',K['name']),h('td',{'class':'muted\x20small'},K['manufacturer']||''),h('td',h('span',{'class':[B(0x171),K[B(0x1c4)]==='OK'?'ok':B(0x12d)]},K[B(0x1c4)]||'—')))))));}));};clear(l,h(N(0x144),{'class':N(0x13c)},icon(N(0x1c9)),input({'placeholder':N(0x127),'onInput':H})),y),H();};let U=C(0x1d5),f='';const i=h('tbody'),s=async()=>{const e=C;if(tab!==e(0x160)||!visible)return;const y=await api[e(0x1e7)](e(0x1b9))[e(0x193)](()=>[]),H=y[e(0x1b1)](c=>!f||c['name'][e(0x186)]()[e(0x182)](f)||(c['title']||'')[e(0x186)]()[e(0x182)](f))[e(0x177)]((c,Q)=>U==='name'?c[e(0x192)][e(0x1b7)](Q['name']):Q[U]-c[U])[e(0x1b6)](0x0,0x12c);clear(i,H[e(0x181)](c=>h('tr',{'onContextmenu':Q=>ctxMenu(Q,[{'label':e(0x1f2),'icon':'x','danger':!![],'onClick':()=>M(c)},{'label':e(0x1aa),'icon':e(0x10e),'onClick':()=>c[e(0x123)]&&window['omni']['invoke'](e(0x1a6),c[e(0x123)])},{'label':e(0x156),'icon':e(0x164),'onClick':()=>c['path']&&copy(c['path'])}])},h('td',h('div',{'class':'ellipsis','style':{'maxWidth':'260px'}},c[e(0x192)])),h('td',{'class':'muted\x20small'},h(e(0x144),{'class':e(0x117),'style':{'maxWidth':e(0x14e)}},c[e(0x153)]||'')),h('td',{'class':'num'},c[e(0x114)]),h('td',{'class':e(0x1d9)},c[e(0x1a9)]?c['cpu'][e(0x1cd)](0x1)+'%':'0%'),h('td',{'class':e(0x1d9)},bytes(c[e(0x1d5)])),h('td',{'class':e(0x1d9)},c[e(0x183)]),h('td',btn('',{'icon':'x','cls':e(0x12a),'title':e(0x1f2),'onClick':()=>M(c)})))));},M=async y=>{const b=C;if(await confirmDialog(b(0x17e)+y[b(0x192)]+b(0x179)+y['pid']+b(0x1e0),{'danger':!![],'ok':b(0x1f2)}))guard(async()=>{const T=b;await api[T(0x178)]('/sys/kill',{'pids':[y[T(0x114)]]}),s();});},I=(y,H,c='')=>h('th',{'class':'sort\x20'+c,'onClick':()=>{U=y,s();}},H),u=()=>{const O=C;clear(l,h(O(0x144),{'class':O(0x149)},h(O(0x144),{'class':O(0x13e)},icon(O(0x1c9)),input({'placeholder':'Фильтр\x20по\x20имени\x20или\x20заголовку\x20окна…','onInput':y=>{const p0=O;f=y[p0(0x186)](),s();}})),btn(O(0x10b),{'icon':'refresh-cw','onClick':s})),h(O(0x144),{'class':O(0x16e),'style':{'padding':0x0,'overflow':O(0x145),'maxHeight':'calc(100vh\x20-\x20250px)'}},h(O(0x15c),{'class':O(0x15c)},h(O(0x1d0),h('tr',I(O(0x192),O(0x151)),h('th','Окно'),h('th',{'class':O(0x1d9)},O(0x13a)),I(O(0x1a9),'ЦП','num'),I(O(0x1d5),O(0x10f),O(0x1d9)),I(O(0x183),O(0x1bf),O(0x1d9)),h('th'))),i))),s();},q=()=>{const p1=C;clearInterval(procTimer);if(tab===p1(0x167))clear(l,g),m(J);else{if(tab==='hw')x()[p1(0x193)](y=>clear(l,h(p1(0x144),{'class':p1(0x19f)},String(y[p1(0x1dc)]))));else{if(tab===p1(0x1f8))F()[p1(0x193)](y=>clear(l,h(p1(0x144),{'class':p1(0x19f)},String(y[p1(0x1dc)]))));else u(),procTimer=setInterval(s,0xbb8);}}};api['on'](C(0x168),y=>{J=y;if(visible)m(y);}),api[C(0x1e7)](C(0x1d6))[C(0x1f7)](y=>{J=y,m(y);}),visible=!![],q(),this[C(0x1c0)]=q;},'show'(){const p2=d;visible=!![];if(tab===p2(0x160))this[p2(0x1c0)]?.();},'hide'(){visible=![],clearInterval(procTimer);}};
+import { api } from '../api.js';
+import { timeline } from '../chart-hover.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  bytes,
+  speed,
+  pct,
+  num,
+  sparkline,
+  progress,
+  uptime,
+  pageHead,
+  tabs,
+  guard,
+  confirmDialog,
+  input,
+  ctxMenu,
+  copy,
+  kv,
+} from '../ui.js';
+let visible = false,
+  tab = 'live',
+  procTimer;
+export default {
+  async mount(root) {
+    const l = h('div'),
+      D = {
+        gpu: {},
+        net: {},
+      };
+    let W = null,
+      J = null;
+    const z = tabs(
+      [
+        ['live', 'Мониторинг', 'activity'],
+        ['hw', 'Железо', 'cpu'],
+        ['devices', 'Устройства', 'usb'],
+        ['procs', 'Процессы', 'list'],
+      ],
+      tab,
+      (y) => {
+        tab = y;
+        q();
+      }
+    );
+    clear(
+      root,
+      pageHead('cpu', 'Компьютер', 'Полное описание системы и мониторинг в реальном времени', [
+        btn('Виджет на рабочий стол', {
+          icon: 'app-window',
+          onClick: () => window.omni.invoke('widget:open', 'stats'),
+        }),
+      ]),
+      z,
+      l
+    );
+    D.cpu = timeline();
+    D.mem = timeline();
+    D.disk = {};
+    let P = null;
+    const n = (y = timeline()) =>
+        sparkline(y.col(0), {
+          max: 100,
+          color: '#f59e0b',
+          times: y.t,
+          label: 'Загрузка GPU',
+          fmt: pct,
+          pp: true,
+          series: [
+            {
+              label: 'Видеопамять',
+              values: y.col(1),
+              raw: y.col(2),
+              max: 100,
+              color: '#a78bfa',
+              fmt: bytes,
+            },
+          ],
+        }),
+      S = (y = timeline()) =>
+        sparkline(y.col(0), {
+          color: '#38bdf8',
+          height: 30,
+          times: y.t,
+          label: '↓ Приём',
+          fmt: speed,
+          series: [
+            {
+              label: '↑ Отдача',
+              values: y.col(1),
+              color: '#f59e0b',
+              fmt: speed,
+            },
+          ],
+        }),
+      j = (y = timeline()) => {
+        const H = sparkline(y.col(0), {
+          max: 100,
+          color: '#a78bfa',
+          height: 26,
+          times: y.t,
+          label: 'Активность',
+          fmt: pct,
+          pp: true,
+          series: [
+            {
+              label: 'Чтение',
+              raw: y.col(1),
+              plot: false,
+              fmt: speed,
+            },
+            {
+              label: 'Запись',
+              raw: y.col(2),
+              plot: false,
+              fmt: speed,
+            },
+          ],
+        });
+        H.style.height = '26px';
+        H.style.marginTop = '4px';
+        return H;
+      },
+      g = h('div'),
+      m = (y) => {
+        if (!y) return;
+        if (y !== P) {
+          P = y;
+          const r = Date.now();
+          D.cpu.push([y.cpu.total, y.cpu.mhz || null], r);
+          D.mem.push([y.mem.load, y.mem.used, y.mem.avail], r);
+          for (const K of y.gpu || [])
+            (D.gpu[K.luid] ||= timeline()).push(
+              [
+                K.util,
+                K.dedicatedTotal ? (K.dedicatedUsed / K.dedicatedTotal) * 100 : 0,
+                K.dedicatedUsed,
+              ],
+              r
+            );
+          for (const Z of y.net) (D.net[Z.id] ||= timeline()).push([Z.rxBps, Z.txBps], r);
+          for (const Y of y.disks)
+            (D.disk[Y.name] ||= timeline()).push([Y.busy || 0, Y.readBps || 0, Y.writeBps || 0], r);
+        }
+        if (tab !== 'live') return;
+        const cpu = D.cpu,
+          mem = D.mem,
+          Q = y.cpu.cores.map((G, A) =>
+            h(
+              'div',
+              {
+                class: 'core',
+                title: 'Ядро ' + A + ': ' + pct(G),
+              },
+              h('i', {
+                style: {
+                  height: G + '%',
+                  background: G > 85 ? 'var(--danger)' : G > 60 ? 'var(--warn)' : 'var(--accent)',
+                },
+              })
+            )
+          );
+        clear(
+          g,
+          h(
+            'div',
+            {
+              class: 'grid c2',
+            },
+            h(
+              'div',
+              {
+                class: 'card',
+              },
+              h(
+                'div',
+                {
+                  class: 'card-head',
+                },
+                icon('cpu'),
+                h('h3', 'Процессор'),
+                h(
+                  'div',
+                  {
+                    class: 'actions',
+                  },
+                  h('b', pct(y.cpu.total))
+                )
+              ),
+              sparkline(cpu.col(0), {
+                max: 100,
+                times: cpu.t,
+                label: 'Загрузка',
+                fmt: pct,
+                pp: true,
+                series: y.cpu.mhz
+                  ? [
+                      {
+                        label: 'Частота',
+                        raw: cpu.col(1),
+                        plot: false,
+                        fmt: (G) => num(G) + ' МГц',
+                      },
+                    ]
+                  : [],
+              }),
+              h(
+                'div',
+                {
+                  class: 'cores mt-s',
+                },
+                Q
+              ),
+              h(
+                'div',
+                {
+                  class: 'small muted mt-s',
+                },
+                y.cpu.cores.length + ' логических ядер',
+                y.cpu.mhz ? ' · ' + num(y.cpu.mhz) + ' / ' + num(y.cpu.maxMhz) + ' МГц' : '',
+                ' · аптайм ' + uptime(y.uptime)
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'card',
+              },
+              h(
+                'div',
+                {
+                  class: 'card-head',
+                },
+                icon('memory-stick'),
+                h('h3', 'Оперативная память'),
+                h(
+                  'div',
+                  {
+                    class: 'actions',
+                  },
+                  h('b', pct(y.mem.load))
+                )
+              ),
+              sparkline(mem.col(0), {
+                max: 100,
+                color: '#22c55e',
+                times: mem.t,
+                label: 'Загрузка',
+                fmt: pct,
+                pp: true,
+                series: [
+                  {
+                    label: 'Используется',
+                    raw: mem.col(1),
+                    plot: false,
+                    fmt: bytes,
+                  },
+                  {
+                    label: 'Доступно',
+                    raw: mem.col(2),
+                    plot: false,
+                    fmt: bytes,
+                  },
+                ],
+              }),
+              kv(
+                'Используется',
+                bytes(y.mem.used),
+                'Доступно',
+                bytes(y.mem.avail),
+                'Всего',
+                bytes(y.mem.total),
+                'Выделено (commit)',
+                bytes(y.mem.commitTotal) + ' / ' + bytes(y.mem.commitLimit)
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2 mt',
+            },
+            ...(y.gpu || []).map((G) =>
+              h(
+                'div',
+                {
+                  class: 'card',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'card-head',
+                  },
+                  icon('gpu'),
+                  h(
+                    'h3',
+                    {
+                      class: 'ellipsis',
+                    },
+                    G.name
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'actions',
+                    },
+                    h('b', pct(G.util))
+                  )
+                ),
+                n(D.gpu[G.luid]),
+                kv(
+                  'Видеопамять',
+                  bytes(G.dedicatedUsed) + ' / ' + bytes(G.dedicatedTotal),
+                  'Общая память',
+                  bytes(G.sharedUsed) + ' / ' + bytes(G.sharedTotal),
+                  ...Object.entries(G.engines || {})
+                    .filter(([, A]) => A > 0.5)
+                    .sort((left, right) => right[1] - left[1])
+                    .slice(0, 4)
+                    .flatMap(([A, V]) => [A, pct(V)])
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'card',
+              },
+              h(
+                'div',
+                {
+                  class: 'card-head',
+                },
+                icon('hard-drive'),
+                h('h3', 'Диски')
+              ),
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                y.disks.map((G) =>
+                  h(
+                    'div',
+                    h(
+                      'div',
+                      {
+                        class: 'row between small',
+                      },
+                      h('b', G.name + ' ' + (G.label || '')),
+                      h(
+                        'span',
+                        {
+                          class: 'muted',
+                        },
+                        bytes(G.free) + ' свободно из ' + bytes(G.total) + ' · ' + G.fs
+                      )
+                    ),
+                    progress(100 - (G.free / G.total) * 100),
+                    h(
+                      'div',
+                      {
+                        class: 'small muted',
+                      },
+                      'Активность ' + pct(G.busy),
+                      ' · чтение ' + speed(G.readBps),
+                      ' · запись ' + speed(G.writeBps)
+                    ),
+                    j(D.disk[G.name])
+                  )
+                )
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2 mt',
+            },
+            h(
+              'div',
+              {
+                class: 'card',
+              },
+              h(
+                'div',
+                {
+                  class: 'card-head',
+                },
+                icon('network'),
+                h('h3', 'Сеть')
+              ),
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                y.net.length
+                  ? y.net.map((G) =>
+                      h(
+                        'div',
+                        h(
+                          'div',
+                          {
+                            class: 'row between small',
+                          },
+                          h(
+                            'b',
+                            {
+                              class: 'ellipsis',
+                            },
+                            G.name
+                          ),
+                          h(
+                            'span',
+                            {
+                              class: 'muted nowrap',
+                            },
+                            '↓ ' + speed(G.rxBps) + '  ↑ ' + speed(G.txBps)
+                          )
+                        ),
+                        S(D.net[G.id]),
+                        h(
+                          'div',
+                          {
+                            class: 'small muted ellipsis',
+                          },
+                          G.desc +
+                            ' · ' +
+                            (G.speed > 0 ? num(G.speed / 1000000) + ' Мбит/с' : '') +
+                            ' · всего ↓' +
+                            bytes(G.rx) +
+                            ' ↑' +
+                            bytes(G.tx)
+                        )
+                      )
+                    )
+                  : h(
+                      'div',
+                      {
+                        class: 'muted',
+                      },
+                      'Нет активных подключений'
+                    )
+              )
+            ),
+            y.battery
+              ? h(
+                  'div',
+                  {
+                    class: 'card',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'card-head',
+                    },
+                    icon(y.battery.charging ? 'battery-charging' : 'battery'),
+                    h('h3', 'Батарея'),
+                    h(
+                      'div',
+                      {
+                        class: 'actions',
+                      },
+                      h('b', y.battery.percent + '%')
+                    )
+                  ),
+                  progress(y.battery.percent, y.battery.percent < 20 ? 'danger' : 'ok'),
+                  kv(
+                    'Питание',
+                    y.battery.ac ? 'от сети' : 'от батареи',
+                    'Состояние',
+                    y.battery.charging ? 'заряжается' : '—',
+                    'Осталось',
+                    y.battery.secondsLeft > 0 ? uptime(y.battery.secondsLeft) : '—'
+                  )
+                )
+              : null
+          )
+        );
+      },
+      x = async (y) => {
+        (!W || y) &&
+          (clear(
+            l,
+            h(
+              'div',
+              {
+                class: 'empty',
+              },
+              h('span', {
+                class: 'spinner',
+              }),
+              'Собираю информацию о системе…'
+            )
+          ),
+          (W = await api.get('/sys/static' + (y ? '?refresh=true' : ''))));
+        if (tab !== 'hw') return;
+        const H = W,
+          c = (r, K, Z) =>
+            h(
+              'div',
+              {
+                class: 'card',
+              },
+              h(
+                'div',
+                {
+                  class: 'card-head',
+                },
+                icon(r),
+                h('h3', K)
+              ),
+              Z
+            ),
+          Q = () => JSON.stringify(H, null, 2);
+        clear(
+          l,
+          h(
+            'div',
+            {
+              class: 'row mb',
+            },
+            btn('Обновить', {
+              icon: 'refresh-cw',
+              onClick: () => x(true),
+            }),
+            btn('Копировать отчёт (JSON)', {
+              icon: 'copy',
+              onClick: () => copy(Q(), 'Отчёт скопирован'),
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2',
+            },
+            c(
+              'monitor',
+              'Система',
+              kv(
+                'ОС',
+                H.os.name + ' ' + (H.os.displayVersion || ''),
+                'Версия',
+                H.os.version + ' (сборка ' + H.os.build + ')',
+                'Архитектура',
+                H.os.arch,
+                'Компьютер',
+                H.os.computer,
+                'Пользователь',
+                H.os.user,
+                'Производитель',
+                H.system.manufacturer,
+                'Модель',
+                H.system.model,
+                'Установлена',
+                H.os.installDate,
+                'Загружена',
+                H.os.bootTime,
+                '.NET бэкенда',
+                H.dotnet
+              )
+            ),
+            c(
+              'cpu',
+              'Процессор',
+              H.cpu.map((r) =>
+                kv(
+                  'Модель',
+                  r.name,
+                  'Ядра / потоки',
+                  r.cores + ' / ' + r.threads,
+                  'Макс. частота',
+                  r.maxMhz ? r.maxMhz + ' МГц' : null,
+                  'Кэш L2 / L3',
+                  (r.l2 ? r.l2 + ' КБ' : '—') + ' / ' + (r.l3 ? r.l3 + ' КБ' : '—'),
+                  'Сокет',
+                  r.socket,
+                  'Виртуализация',
+                  r.virtualization === true
+                    ? 'включена'
+                    : r.virtualization === false
+                      ? 'выключена'
+                      : null
+                )
+              )
+            ),
+            c(
+              'layout-grid',
+              'Материнская плата и BIOS',
+              kv(
+                'Плата',
+                (H.board.manufacturer || '') + ' ' + (H.board.product || ''),
+                'Версия',
+                H.board.version,
+                'BIOS',
+                (H.bios.manufacturer || '') + ' ' + (H.bios.version || ''),
+                'Дата BIOS',
+                H.bios.date
+              )
+            ),
+            c(
+              'memory-stick',
+              'Память — ' + bytes(H.ram.total),
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                H.ram.modules.map((r) =>
+                  kv(
+                    'Слот',
+                    r.slot,
+                    'Объём',
+                    bytes(r.capacity),
+                    'Тип / частота',
+                    (r.type || '') + ' ' + (r.speed ? r.speed + ' МГц' : ''),
+                    'Модуль',
+                    (r.manufacturer || '') + ' ' + (r.part || '')
+                  )
+                )
+              )
+            ),
+            c(
+              'gpu',
+              'Видеокарты',
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                H.gpu.map((r) =>
+                  kv(
+                    'Модель',
+                    r.name,
+                    'Видеопамять',
+                    bytes(r.dedicated),
+                    'Общая память',
+                    bytes(r.shared),
+                    'Драйвер',
+                    r.driver ? r.driver + ' (' + (r.driverDate || '') + ')' : null,
+                    'Режим',
+                    r.resolution
+                  )
+                )
+              )
+            ),
+            c(
+              'hard-drive',
+              'Накопители',
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                H.disks.map((r) =>
+                  kv(
+                    'Модель',
+                    r.name,
+                    'Тип',
+                    r.media + ' · ' + r.bus,
+                    'Объём',
+                    bytes(r.size),
+                    'Состояние',
+                    r.health
+                  )
+                )
+              )
+            ),
+            c(
+              'monitor-speaker',
+              'Мониторы и звук',
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                ...H.monitors.map((r) =>
+                  kv('Монитор', r.name, 'Производитель', r.manufacturer, 'Год', r.year)
+                ),
+                ...H.sound.map((r) => kv('Звук', r.name, 'Статус', r.status))
+              )
+            ),
+            c(
+              'network',
+              'Сетевые адаптеры',
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                H.network.map((r) =>
+                  kv(
+                    'Адаптер',
+                    r.name,
+                    'MAC',
+                    r.mac,
+                    'Скорость',
+                    r.speed ? num(r.speed / 1000000) + ' Мбит/с' : null,
+                    'Подключён',
+                    r.enabled ? 'да' : 'нет'
+                  )
+                )
+              )
+            ),
+            H.battery.length
+              ? c(
+                  'battery',
+                  'Батарея',
+                  h(
+                    'div',
+                    {
+                      class: 'col',
+                    },
+                    H.battery.map((r) =>
+                      kv(
+                        'Модель',
+                        r.name,
+                        'Заряд',
+                        r.charge + '%',
+                        'Ёмкость (проект / факт)',
+                        (r.design || '—') + ' / ' + (r.full || '—')
+                      )
+                    )
+                  )
+                )
+              : null
+          )
+        );
+      };
+    let X = null;
+    const F = async () => {
+      !X &&
+        (clear(
+          l,
+          h(
+            'div',
+            {
+              class: 'empty',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Читаю список устройств…'
+          )
+        ),
+        (X = await api.get('/sys/devices')));
+      if (tab !== 'devices') return;
+      const y = h('div', {
+          class: 'col',
+        }),
+        H = (c = '') => {
+          c = c.toLowerCase();
+          clear(
+            y,
+            X.map((Q) => {
+              const r = Q.items.filter(
+                (K) => !c || (K.name + ' ' + K.manufacturer + ' ' + Q.cls).toLowerCase().includes(c)
+              );
+              if (!r.length) return null;
+              return h(
+                'details',
+                {
+                  class: 'card tight dev-group',
+                  open: !!c,
+                },
+                h(
+                  'summary',
+                  h('b', Q.cls),
+                  h(
+                    'span',
+                    {
+                      class: 'badge',
+                    },
+                    r.length
+                  )
+                ),
+                h(
+                  'table',
+                  {
+                    class: 'table mt-s',
+                  },
+                  h(
+                    'tbody',
+                    r.map((K) =>
+                      h(
+                        'tr',
+                        h('td', K.name),
+                        h(
+                          'td',
+                          {
+                            class: 'muted small',
+                          },
+                          K.manufacturer || ''
+                        ),
+                        h(
+                          'td',
+                          h(
+                            'span',
+                            {
+                              class: ['badge', K.status === 'OK' ? 'ok' : 'warn'],
+                            },
+                            K.status || '—'
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              );
+            })
+          );
+        };
+      clear(
+        l,
+        h(
+          'div',
+          {
+            class: 'search-box mb',
+          },
+          icon('search'),
+          input({
+            placeholder: 'Поиск устройства…',
+            onInput: H,
+          })
+        ),
+        y
+      );
+      H();
+    };
+    let U = 'memory',
+      f = '';
+    const i = h('tbody'),
+      s = async () => {
+        if (tab !== 'procs' || !visible) return;
+        const y = await api.get('/sys/processes').catch(() => []),
+          H = y
+            .filter(
+              (c) => !f || c.name.toLowerCase().includes(f) || (c.title || '').toLowerCase().includes(f)
+            )
+            .sort((left, right) =>
+              U === 'name' ? left.name.localeCompare(right.name) : right[U] - left[U]
+            )
+            .slice(0, 300);
+        clear(
+          i,
+          H.map((c) =>
+            h(
+              'tr',
+              {
+                onContextmenu: (Q) =>
+                  ctxMenu(Q, [
+                    {
+                      label: 'Завершить',
+                      icon: 'x',
+                      danger: true,
+                      onClick: () => M(c),
+                    },
+                    {
+                      label: 'Открыть расположение',
+                      icon: 'folder-open',
+                      onClick: () => c.path && window.omni.invoke('shell:show', c.path),
+                    },
+                    {
+                      label: 'Копировать путь',
+                      icon: 'copy',
+                      onClick: () => c.path && copy(c.path),
+                    },
+                  ]),
+              },
+              h(
+                'td',
+                h(
+                  'div',
+                  {
+                    class: 'ellipsis',
+                    style: {
+                      maxWidth: '260px',
+                    },
+                  },
+                  c.name
+                )
+              ),
+              h(
+                'td',
+                {
+                  class: 'muted small',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'ellipsis',
+                    style: {
+                      maxWidth: '320px',
+                    },
+                  },
+                  c.title || ''
+                )
+              ),
+              h(
+                'td',
+                {
+                  class: 'num',
+                },
+                c.pid
+              ),
+              h(
+                'td',
+                {
+                  class: 'num',
+                },
+                c.cpu ? c.cpu.toFixed(1) + '%' : '0%'
+              ),
+              h(
+                'td',
+                {
+                  class: 'num',
+                },
+                bytes(c.memory)
+              ),
+              h(
+                'td',
+                {
+                  class: 'num',
+                },
+                c.threads
+              ),
+              h(
+                'td',
+                btn('', {
+                  icon: 'x',
+                  cls: 'sm ghost icon danger',
+                  title: 'Завершить',
+                  onClick: () => M(c),
+                })
+              )
+            )
+          )
+        );
+      },
+      M = async (y) => {
+        if (
+          await confirmDialog(
+            'Завершить процесс «' +
+              y.name +
+              '» (PID ' +
+              y.pid +
+              ')?\nНесохранённые данные будут потеряны.',
+            {
+              danger: true,
+              ok: 'Завершить',
+            }
+          )
+        )
+          guard(async () => {
+            await api.post('/sys/kill', {
+              pids: [y.pid],
+            });
+            s();
+          });
+      },
+      I = (y, H, c = '') =>
+        h(
+          'th',
+          {
+            class: 'sort ' + c,
+            onClick: () => {
+              U = y;
+              s();
+            },
+          },
+          H
+        ),
+      u = () => {
+        clear(
+          l,
+          h(
+            'div',
+            {
+              class: 'row mb',
+            },
+            h(
+              'div',
+              {
+                class: 'search-box grow',
+              },
+              icon('search'),
+              input({
+                placeholder: 'Фильтр по имени или заголовку окна…',
+                onInput: (y) => {
+                  f = y.toLowerCase();
+                  s();
+                },
+              })
+            ),
+            btn('Обновить', {
+              icon: 'refresh-cw',
+              onClick: s,
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'card tight',
+              style: {
+                padding: 0,
+                overflow: 'auto',
+                maxHeight: 'calc(100vh - 250px)',
+              },
+            },
+            h(
+              'table',
+              {
+                class: 'table',
+              },
+              h(
+                'thead',
+                h(
+                  'tr',
+                  I('name', 'Имя'),
+                  h('th', 'Окно'),
+                  h(
+                    'th',
+                    {
+                      class: 'num',
+                    },
+                    'PID'
+                  ),
+                  I('cpu', 'ЦП', 'num'),
+                  I('memory', 'Память', 'num'),
+                  I('threads', 'Потоки', 'num'),
+                  h('th')
+                )
+              ),
+              i
+            )
+          )
+        );
+        s();
+      },
+      q = () => {
+        clearInterval(procTimer);
+        if (tab === 'live') (clear(l, g), m(J));
+        else {
+          if (tab === 'hw')
+            x().catch((error) =>
+              clear(
+                l,
+                h(
+                  'div',
+                  {
+                    class: 'empty',
+                  },
+                  String(error.message)
+                )
+              )
+            );
+          else {
+            if (tab === 'devices')
+              F().catch((error) =>
+                clear(
+                  l,
+                  h(
+                    'div',
+                    {
+                      class: 'empty',
+                    },
+                    String(error.message)
+                  )
+                )
+              );
+            else (u(), (procTimer = setInterval(s, 3000)));
+          }
+        }
+      };
+    api.on('sys.stats', (y) => {
+      J = y;
+      if (visible) m(y);
+    });
+    api.get('/sys/stats').then((y) => {
+      J = y;
+      m(y);
+    });
+    visible = true;
+    q();
+    this.render = q;
+  },
+  show() {
+    visible = true;
+    if (tab === 'procs') this.render?.();
+  },
+  hide() {
+    visible = false;
+    clearInterval(procTimer);
+  },
+};

@@ -1,1 +1,1017 @@
-const Z=E;(function(o,l){const K=E,D=o();while(!![]){try{const W=-parseInt(K(0x1d0))/0x1*(parseInt(K(0x1e5))/0x2)+parseInt(K(0x125))/0x3+parseInt(K(0x13e))/0x4*(parseInt(K(0x150))/0x5)+parseInt(K(0x126))/0x6*(parseInt(K(0x149))/0x7)+-parseInt(K(0x121))/0x8*(-parseInt(K(0x179))/0x9)+-parseInt(K(0x194))/0xa*(parseInt(K(0x120))/0xb)+-parseInt(K(0x196))/0xc;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x49d57));import{api,settings}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toast,toggle,seg,select,pickFiles,confirmDialog}from'../ui.js';function p(){const O=['vgfIyMvK','iZDJmMqXmG','ANbN','DgHLBwu','i2zLzdDHyq','neXRtxvStq','BxmTCMfUz2u','0j3qSnc50ylqUcdqUnc90yhrGTga0ypqVnc10l3rGUkaPG','C2nHBgu','ndrWEa','0khqVDc10lm','yw5PBq','zMLSDgvY','0j7qSDgl0yFqVDgl0lK','C2HLBgW6zxH0zxjUywW','0kFrGTc+0lhrIYdrGTc10lRrGDgcingh0lJrGTcW0lVrGDgpinc/0l7qSTc10ydrHsdqVTcX0l7qTDcY','iZfImwuYnW','iZeWyJK4mq','CM93ihDYyxa','DgfYz2v0','C2XPy2u','0jpqTnc1incY0lFrJ9gc0yWGneST0l7qSDc+0lG','Dg9mB3DLCKnHC2u','C2vSzwn0Aw9Uu3rHCNq','Ahr0Chm6lY91BNnWBgfZAc5JB20VDc93ywXSCgfWzxjZ','zgfYAW','mtq1ndyYsMPhAMLm','DgL0Bgu','y29TzNK','0j7qSDgl0yFqVDc+','yxzPzG','0j7rHnc+0ydqVnc70lxqVDc40lu','BMfTzq','y3vZDg9TAxPL','0jdqVDc40lZqSngg0lJqUa','z2XHC3m','D2fYBG','0kdqSnc30lZrI9gc0lJqTsdrGncW0lhqVTgh0lxqS9c+ingb0ylqVTc70laG0lFqScdqVTc60l3qVTc8','y29SB3jZ','0jZrJ9cZ0lRqSngp','AwnVBG','Ahr0Chm6lY93D3CUCgv4zwXZlMnVBs92AwrLB3mV','0jRqVTc80lxrGTgl','l2rLC2SVD2fSBhbHCgvY','0jFqSTgr0lFqTngl','0jprGncW0ytqUngc','y3OTCM93','0l/qVTc60ldqT9cW0l3qVIa','C21HBgWGBxv0zwq','0jlqVTc30lZqVTc20l3qVIWG0l3qScdrGncW0lhqVTgh0lxqVcdrGDgc0l7qU9c1ingb0l/qU9c+0yJqVDc+0lKG0yBqSTc10yiG0lJqU9c4ingb0lVqSnc50lqT0yJqVTgd','y3OTDg9VBhmTC2vHCMnO','ugf0Aa','0jJqVDgb0ylrGngd0lZqTDc90ylrIW','z2LM','C3bHy2u','BgLNAhq','i2u2ztHLzG','CM93','D2f2zxm','z3jHzgLLBNq','iZmXmMu4mq','CMLNAhq','zgL2','C3rHCNm','zgvMyxvSDa','zgvSzxrL','B21UAq','C3jJ','0jRqVTgb0lZqVTgb','iZeZngu0yq','CMfUz2u','zxH0zxjUywWTBgLUAW','BwLJyq','y3OTC3DHDgnO','0khqSTc10yFqTDc90lJqTq','Bw9UBYb0Aw55','BM9Uzq','ywn0AxzL','C3DHDgnO','i2uWzJjMzq','0jFqSnc60ldrGG','C25VDW','mZy5mtKZEKLuDuPI','ofHtzNndDG','y292zxi','0jRqSnc6inc90laG0ydqSncX0l7rH9c10lWG0yhrGTc+0lVqTq','0jlqT9gp0ylrJcdrGTc10lRrG9gj0lJqTsdqVTcX0l7qUcbxAw5KB3DZ','mZaYmZCZzuPIAufS','nJG3mtu2DfnuB3zI','y2XHC3nmAxn0','0j3qTDgc','ywrK','zMXLEc13CMfWoIb3CMfWoYbTyxGTD2LKDgG6ideWmcu','iZbImgyXyq','DgHLBG','jgjVDhrVBq','0j/qU9c+0ylqVDc+','mxb4ihnVBgLKihzHCIGTlwjVCMrLCI0Ykq','zM9UDa','0kBqSTc10ylqSdO','0jlqVDc40lFrGYdqVnc10l3rJG','DgLUEsbTDxrLza','0ktqVTc9','yxvYB3jH','z3jVDxa','zMLYzwzSAwvZ','ywrKrxzLBNrmAxn0zw5LCG','0jlrI9cX0ydqSngc0yWG0llqUnc00lxqVG','0jdqUTgg0lxqVDgc0l3rI9c5ingg0llqTDgc','Bw9Kzq','0jBqUncY0yVqTq','z2XVDW','ndrZuevJAfq','iZbImgyXna','0khqSDga0l7rGDc40ylrJa','DgLUEsbTDxrLzcbLBgXPChnPCW','y2fYzcbJB2W','iZeWmtqXoa','zMLUza','zxzLCNK','0jRqSnga0ylqUnc90lRqSa','yNv0Dg9U','tw9UAxrVCNm','mtrNuLL6Ag0','Bwf0zxjPywW','0kBqTDc70lJqUTc+0lW','0klqTDc80ySSingg0llqTDgc0laSinc+0lhqVTc4inc4inc60ldqUTc40luG0lJqVDgb0ylrGngd0lZqTDc90ylrIYdqV9c+0lRqSnc30yVqSTcW0ylrJa','nNb4','BgvUz3rO','0j/rGnc+0yhrGTc+0ydqVDc+','mJK1mdv5Dg1qtfq','0khqSTc+0lK6','0l/qVTc60ldqT9cW0ylrJcdqS9ga0ypqV9c/0ym','zgLT','y3OTDg9VBa','0klqTDc80laG0l/rGnc40lZqTDc90lxqVDcW','Aw5WDxq','Aw52B2TL','AgLKzgvU','0klqTDc90yWG0lRqSnga0ylqVTgh0lxqUG','yMX1CG','BgLUzwfYlwDYywrPzw50ka','AgfZ','Aw5JBhvKzxm','0jlrI9cX0ydqSngc0yWG0lRqSnga0ylqUnc90lRrGW','C3vJy2vZCW','C2v0u2vSzwn0Aw9UuMfUz2u','C2L6zq','imk3ia','yxnZAwDU','0khqVTc30llqTDc30ltqUngp','y29TzxrZ','twLJysaOv2LUzg93CYaXmsK','B2zM','i2vJzMvMzG','0jlqUnc00lxqVIdqVDc1incY0yVqSDga0ldqVDc+iokaLcdqV9c+0ltqVTc50ltrG9gcig1Wnc93zwjTlcdqU9gd0yFrInc1incX0lxqTYdqT9cY0ypqUTcW','0kBqSTc10ylqScdqUcdqSTc40lq','i2vMndq0na','0khqTDcY0lxrGnc90l7qTsdrGDc40y/qVDc40lu','iZbLytvLoq','0jVqSncY0ldqVDc00la','Cg5N','0jdqSTga0l7rGncW','i2zInZe4nq','i2zMzMzMzG','D2vIBq','iZaZmteXzG','CM91BMq','Cgf0Aa','iZm3nde1mq','z2HVC3q','nte4nduZmwPzu0v6sG','0jFqSnc/0l7qU9c90lJrGTgm','0kdqTDc20lJqVa','i2zKzJjMoa','0lRqSnc6incYifDPBMrVD3m','zwXSAxbZAxm','ohb4','y29SB3i','iZfLmwi0yG','C2HHzg93','0jlqUnc00lxqVG','i2vJndG5oq','y29TCgfJDa','0jdqVDc40lZqSngg0lJrJYdqVTgb0ylqSnc90ldqSTc70lJqSTcW0lxrGTgb0y8Sinc60l7qS9c00laG0l7qUTc90l4G0yhqSTgr0ydqVDgd0ylqVIWG0lGG0l/rGnc4incY0yVqUTc70y7rH9c10l3qVDgl0yuG0ldqVDc40lZqSngg0lJrJ9gflG','DMLKzw8','0j/qVTc60ldqT9cW0ylrJcdqSTgb0lu','0j/qTDga0yhqUnc6','Dgv4DenVBNrLBNq','zw5HyMXLza','0jRqSnga0ylqUnc90lRqUa','y3OTz3jHzhm','0j/rGnc+0lFrGncW0yFqVDc+0yhrGTgminc/0ldqVDc10lVqTDc5','BgL2zq','i2y5nZmXnG','iZe3mweYmG','iZGZmtG0mW','0khqSTc10ylqU9gp0yFqUTc4','ntb1BMzxtKq','i2y0nZjInG','mJuXntGXmNLhqMLywq','iZrJmwq5nq','iZDJnwnMzG','C2v0DgLUz3m','iZfHmduZmW','Bw9UAxrVCNm','0khqSTc10ylqU9gl0lK','y3OTDgDYB3vW','Cgf0y2G','z2v0','BwT2','0jlrGTc+0ydqVTc5','y29UC3rLBgXHDgLVBNm','i2zKzty4yq','mtrWEa','zgvNlca','iZnIodjMnG','0j/qTDga0llrI9c5','y29UDgfPBG','BgfIzwW','0kJrGnc40ytrGG','BM9YBwfS','iZiYzdnLzq','0jZqSngc0lxrGnc40ldqUYdqVTc60l3qSa','inc40lCG','Aw1Hz2u','i2i0ntmWoq','C2LKzwjHCG','0yhqUTga0yVrGTgmincZ0ydrG9c/0l/rGW','ywnJzw50','y3OTChjLC2v0','ihb4','y3OTz3jHza','BwfW','iZfLm2e4yq','iZbImtiYma','mJaWChG','0j7qUTc10ldqVq','DMfSDwu','zM9JDxm','zML0','zgvUC2L0Eq','C3bHBG','0jpqVTgc0l7qSTgl0luG0ylqTDc80yS','y29S','0jpqU9cW0llqVDc+0lu','Bxa0','mNb4','0jlqTDga0l3rG9gc0yWG0l7rHnc+0ydqVnc70lxqVDc40luGt21UAurLC2SG0l/qVIdrG9c80l7qU9gh0ldqVDc40y4/incH0lRrGngl0ylrI9c1inc40l3rGDgc0ydrG9c80lxqVDgc0ySG0yhqVDc+0llqScdqV9c+0y/qSTgp0ylrGDgplG','zMXVDW','0jdqUTga0lJqUYaOv2LUzg93CYaXmsK','0j7qSDc+0lGG0liG0l/rGnc40lVqVTc20lxqVDc40lG','iZG0y2mXnG'];p=function(){return O;};return p();}import{PRESETS,FONTS,presetPatch}from'../theme.js';import{MODULES}from'../registry.js';function E(o,l){const D=p();return E=function(W,J){W=W-0xf5;let z=D[W];if(E['PAQNbt']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['BGZbtc']=P,o=arguments,E['PAQNbt']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['BGZbtc'](z),o[S]=z):z=j,z;},E(o,l);}const GRADIENTS=[['Ночь',Z(0x181),'#0f172a',0x87],[Z(0x1bb),Z(0x16d),Z(0x1b8),0xa0],[Z(0x11e),Z(0x190),Z(0x1cc),0x96],[Z(0x170),Z(0x1dc),Z(0x10a),0x8c],[Z(0x16e),'#a78bfa',Z(0x197),0x87],['Роза',Z(0x195),Z(0x192),0x91],[Z(0xfb),Z(0x177),Z(0x13f),0xb4],['Мята','#5eead4',Z(0x113),0x87],['Песок',Z(0x1a3),Z(0x1b0),0xa0],['Неон',Z(0x19a),Z(0x174),0xa0],['Лёд',Z(0x11d),'#93c5fd',0xa0],[Z(0x189),Z(0x1cf),Z(0x171),0x87]],COLORS=['#0e1016','#111827','#0b1220','#1a1025','#0f1a14','#1c1410','#f4f5f9',Z(0x17c),Z(0x168)],LIVE=[[Z(0x165),Z(0xf8)],[Z(0x104),Z(0x112)],[Z(0x1a2),Z(0x164)],[Z(0x137),Z(0x193)],[Z(0x11f),Z(0x1d5)],[Z(0x135),Z(0x16c)],[Z(0x1c7),'Переливы'],[Z(0x108),'Волны'],[Z(0x10d),Z(0xfa)]],ACCENTS=['#7c5cff',Z(0x1a6),Z(0x1ac),Z(0x1dc),Z(0x1ca),'#f59e0b',Z(0x190),Z(0x16b),Z(0x184),'#a855f7'],BG_EMPTY={'type':Z(0x11a),'src':'','color':null,'gradient':null,'live':null,'colors':null,'dim':0.35,'blur':0x0,'fit':Z(0x122)};export default{async 'mount'(o){const Y=Z,l=()=>settings[Y(0x19f)](),D=()=>l()['look']||{},W=U=>guard(()=>settings[Y(0x19e)](U)),J=U=>W({'look':U}),z=U=>J({'bg':{...BG_EMPTY,...D()['bg']||{},...U,'fromPreset':null}}),P=h(Y(0x10c),{'class':Y(0x1c2),'style':{'gap':Y(0x1a4)}}),n=(U,f,i)=>h('div',{'class':Y(0xfc)},h('div',{'class':Y(0x1c2),'style':{'gap':Y(0x1c5),'minWidth':0x0}},h('b',U),i?h('span',{'class':Y(0x133)},i):null),f),S=(U,f,i,M,I,u)=>{const G=Y,q=h(G(0x1c0),{'class':G(0x119),'style':{'minWidth':G(0x1d4),'textAlign':G(0x10b)}},u(M)),y=h('input',{'type':G(0x114),'min':U,'max':f,'step':i,'value':M,'class':G(0x1d1)});let H;return y[G(0x138)](G(0x156),()=>{const t=G;q[t(0x18a)]=u(+y[t(0x1bc)]),clearTimeout(H),H=setTimeout(()=>I(+y[t(0x1bc)]),0x78);}),h('div',{'class':'row','style':{'gap':G(0x17f),'minWidth':G(0x1ba)}},y,q);};function j(){const A=Y,U=D()['preset']||A(0x10e);return h(A(0x10c),{'class':'card\x20col'},h('h3',{'style':{'margin':0x0}},A(0x1c1)),h(A(0x10c),{'class':'cz-presets'},PRESETS['map'](f=>{const v=A,i={...f[v(0x13b)]===v(0x105)?{'bg':'#f4f5f9','panel':v(0x172),'text':v(0x1db)}:{'bg':'#0e1016','panel':v(0x191),'text':v(0x106)},...f[v(0x1f1)]},M=f['bg']?.['gradient']?v(0x15b)+f['bg'][v(0x109)][0x2]+v(0x1a5)+f['bg'][v(0x109)][0x0]+',\x20'+f['bg'][v(0x109)][0x1]+')':i['bg'];return h('button',{'type':v(0x147),'class':[v(0x1b4),U===f['id']&&'active'],'onClick':async()=>{const V=v;await W(presetPatch(f)),toast(V(0x155),f[V(0x1eb)],'success'),F();}},h(v(0x10c),{'class':v(0x117),'style':{'background':M}},h('span',{'style':{'background':i['panel']}}),h('i',{'style':{'background':f[v(0x1b3)]}})),h('b',f['name']),h(v(0x1c0),{'class':v(0x133)},''+(f[v(0x13b)]===v(0x105)?'светлая':f[v(0x13b)]==='system'?v(0x17d):'тёмная')+(f[v(0x14a)]&&f['material']!=='none'?v(0x162)+f[v(0x14a)]:'')));})));}function g(){const a=Y,U=D();return h(a(0x10c),{'class':a(0x142)},h('h3',{'style':{'margin':0x0}},a(0x16a)),n(a(0x17b),seg([[a(0x1e4),'Тёмный'],[a(0x105),a(0x19c)],['system','Как\x20в\x20Windows']],l()[a(0x1ce)]||a(0x1e4),f=>W({'theme':f})[a(0x12c)](F))),n(a(0x13a),h('div',{'class':'row\x20wrap','style':{'gap':a(0x14d)}},ACCENTS[a(0x1b7)](f=>h(a(0x1c0),{'class':[a(0x11c),l()['accent']===f&&'on'],'style':{'background':f},'title':f,'onClick':()=>W({'accent':f})[a(0x12c)](F)})),h(a(0x156),{'type':a(0x180),'value':l()[a(0x1b3)]||a(0x198),'onChange':f=>W({'accent':f[a(0x1de)]['value']})}))),n(a(0x1ad),select([['none',a(0x1d8)],[a(0x116),a(0x166)],['acrylic',a(0x1c8)],['tabbed',a(0x1cb)]],U[a(0x14a)]||'none',f=>J({'material':f})),a(0x1f0)),n(a(0x18e),S(0x0,0.9,0.05,Number(U[a(0x1ee)])||0x0,f=>J({'glass':f}),f=>Math[a(0x175)](f*0x64)+'%')),n('Размытие\x20за\x20панелями',S(0x0,0x28,0x1,Number(U[a(0x15a)])||0x0,f=>J({'blur':f}),f=>f+a(0x1b5))),n('Скругление\x20углов',S(0x0,0x18,0x1,U['radius']??0xa,f=>J({'radius':f}),f=>f+a(0x1b5))),n(a(0x1aa),select(FONTS,U[a(0x130)]||'',f=>J({'font':f||null}))),n('Масштаб\x20по\x20умолчанию',S(0.7,1.5,0.05,Number(U[a(0x1d3)])||0x1,f=>J({'scale':f}),f=>Math[a(0x175)](f*0x64)+'%')),n('Плотность',seg([[a(0x185),a(0x12e)],['normal',a(0x1e8)],[a(0x1e7),a(0x14f)]],U[a(0x1bf)]||'normal',f=>J({'density':f}))),n(a(0x1ed),toggle(U[a(0x1d6)]?.[a(0x18b)]!==![],f=>J({'anim':{'enabled':f}}))),n(a(0x159),seg([[a(0x11a),a(0x128)],['soft',a(0xf5)],['strong','Сильная'],[a(0x13d),a(0x118)]],U[a(0x182)]||'soft',f=>J({'shadow':f}))));}function m(){const d=Y,U={...BG_EMPTY,...D()['bg']||{}},f=U['type']||d(0x11a);let i;if(f==='color')i=h('div',{'class':d(0x1dd),'style':{'gap':'6px'}},COLORS['map'](M=>h(d(0x1c0),{'class':[d(0x11c),U['color']===M&&'on'],'style':{'background':M,'border':d(0x12f)},'onClick':()=>z({'color':M})[d(0x12c)](F)})),h(d(0x156),{'type':'color','value':U['color']||d(0x143),'onChange':M=>z({'color':M[d(0x1de)][d(0x1bc)]})}));else{if(f===d(0x109)){const M=U[d(0x109)]||GRADIENTS[0x0][d(0x1df)](0x1);i=h(d(0x10c),{'class':d(0x1c2),'style':{'gap':d(0x17f)}},h('div',{'class':d(0x18d)},GRADIENTS[d(0x1b7)](([I,u,q,y])=>h('button',{'type':'button','title':I,'class':[d(0x1b6),M[0x0]===u&&M[0x1]===q&&d(0x11b)],'style':{'background':d(0x15b)+y+d(0x1a5)+u+',\x20'+q+')'},'onClick':()=>z({'gradient':[u,q,y]})[d(0x12c)](F)},h(d(0x1c0),I)))),h(d(0x10c),{'class':'row\x20wrap','style':{'gap':'10px'}},h(d(0x1c0),{'class':d(0xfe)},d(0x151)),h('input',{'type':d(0x180),'value':M[0x0],'onChange':I=>z({'gradient':[I[d(0x1de)]['value'],M[0x1],M[0x2]]})[d(0x12c)](F)}),h(d(0x156),{'type':d(0x180),'value':M[0x1],'onChange':I=>z({'gradient':[M[0x0],I[d(0x1de)]['value'],M[0x2]]})[d(0x12c)](F)}),S(0x0,0x168,0x5,M[0x2]??0x87,I=>z({'gradient':[M[0x0],M[0x1],I]}),I=>I+'°')));}else{if(f==='image'||f===d(0x187))i=h('div',{'class':d(0x1c2),'style':{'gap':'8px'}},h('div',{'class':d(0x1dd),'style':{'gap':d(0x17f)}},btn(f==='image'?d(0x15e):d(0x139),{'icon':'folder-open','onClick':async()=>{const C=d,[I]=await pickFiles({'title':'Обои\x20OmniDesk','filters':f==='image'?[{'name':C(0x18c),'extensions':[C(0x1cd),'jpeg',C(0x16f),'webp',C(0x103),'bmp',C(0x1e9)]}]:[{'name':C(0x183),'extensions':[C(0x1c4),C(0x173),'mov',C(0x1a0)]}]})||[];I&&(await z({'src':I}),F());}}),f===d(0x1af)?btn(d(0x123),{'icon':'monitor','title':d(0x124),'onClick':()=>guard(async()=>{const L=d,I=await api[L(0x19f)](L(0xf9)),u=(I[L(0x19b)]||I[L(0x148)]||[])['map'](q=>q[L(0x176)]||q[L(0x101)])[L(0x144)](Boolean);if(!u)return toast('Не\x20нашёл\x20обои\x20Windows',L(0xff),L(0x1ef));await z({'src':u}),F();})}):null,btn(d(0x1e0),{'icon':d(0x115),'cls':d(0x178),'onClick':()=>window[d(0x110)][d(0x157)](d(0x1d9),f===d(0x1af)?d(0x1e3):d(0xf7))})),h(d(0x10c),{'class':d(0x141)},U[d(0x111)]?U['src']:f===d(0x1af)?'Картинка\x20не\x20выбрана':d(0x169)),n('Заполнение',seg([[d(0x122),d(0x17a)],[d(0x1a8),d(0x14b)]],U[d(0x1be)]||d(0x122),I=>z({'fit':I}))));else{if(f==='live'){const I=U[d(0x1f1)]||[d(0x198),d(0x1ac),d(0x12b)];i=h(d(0x10c),{'class':d(0x1c2),'style':{'gap':d(0x17f)}},Object[d(0x163)](seg(LIVE,U[d(0x18f)]||d(0x135),u=>z({'live':u,'colors':I})[d(0x12c)](F)),{'style':d(0x12a)}),h(d(0x10c),{'class':d(0x1dd),'style':{'gap':'10px'}},h('span',{'class':d(0xfe)},d(0x131)),I[d(0x1b7)]((u,q)=>h('input',{'type':d(0x180),'value':u,'title':[d(0x1a7),d(0x1a1),d(0x134)][q],'onChange':y=>{const w=d,H=[...I];H[q]=y['target']['value'],z({'live':U[w(0x18f)]||'aurora','colors':H})['then'](F);}}))),h(d(0x10c),{'class':'tiny\x20muted'},d(0x186)));}}}}return h(d(0x10c),{'class':'card\x20col'},h('h3',{'style':{'margin':0x0}},d(0x1c9)),seg([['none',d(0x128)],[d(0x180),'Цвет'],[d(0x109),'Градиент'],[d(0x1af),d(0x146)],[d(0x187),d(0x183)],[d(0x18f),d(0x13c)]],f,async u=>{const R=d,q=u===R(0x109)&&!U['gradient']?{'gradient':GRADIENTS[0x0][R(0x1df)](0x1)}:u===R(0x18f)&&!U[R(0x18f)]?{'live':R(0x135),'colors':[R(0x198),R(0x1ac),R(0x12b)]}:u==='color'&&!U[R(0x180)]?{'color':R(0x1b9)}:{};await z({'type':u,...q}),F();}),i,f!==d(0x11a)?n('Затемнение',S(0x0,0.9,0.05,Number(U[d(0x153)]??0.35),u=>z({'dim':u}),u=>Math['round'](u*0x64)+'%'),d(0x1da)):null,f==='image'||f===d(0x187)?n('Размытие\x20обоев',S(0x0,0x1e,0x1,Number(U[d(0x15a)])||0x0,u=>z({'blur':u}),u=>u+d(0x1b5))):null);}let x='';function X(){const N=Y,U=D()[N(0x1b1)]||{},f=new Set(U[N(0x158)]||[]),i=new Set([N(0x199),N(0x1ec),'dashboard']),M=MODULES[N(0x1d7)](y=>!y['window']||!![])[N(0x1d7)](y=>!x||y[N(0x1e6)][N(0x1e1)]()[N(0x15d)](x)||(y['keywords']||'')['toLowerCase']()['includes'](x)),I=[...new Set(M[N(0x1b7)](y=>y[N(0x136)]||N(0x1c3)))],u=(y,H)=>{const k=N,c=new Set(f);for(const Q of y)if(!i['has'](Q))H?c[k(0x129)](Q):c[k(0x10f)](Q);return J({'sidebar':{'hidden':[...c]}})[k(0x12c)](F);},q=h(N(0x156),{'class':N(0x156),'placeholder':N(0x1d2),'value':x,'onInput':y=>{const B=N;x=y['target'][B(0x1bc)][B(0x1e1)]();const H=y[B(0x1de)][B(0x1e2)];F();const c=P['querySelector']('.cz-tools-search');c?.[B(0x1bd)](),c?.[B(0x160)](H,H);}});return q[N(0x127)][N(0x129)](N(0x100)),h(N(0x10c),{'class':'card\x20col'},h(N(0x10c),{'class':N(0x1dd),'style':{'gap':'8px'}},h('h3',{'style':{'margin':0x0},'class':'grow'},N(0x102)),h(N(0x1c0),{'class':'small\x20muted'},N(0xfd)+(MODULES[N(0x14e)]-f[N(0x161)])+N(0x1ae)+MODULES['length']),btn(N(0x188),{'cls':'sm','onClick':()=>J({'sidebar':{'hidden':[]}})[N(0x12c)](F)})),h('div',{'class':N(0x133)},'Выключенные\x20инструменты\x20пропадают\x20из\x20меню\x20и\x20не\x20загружаются.\x20Их\x20по-прежнему\x20можно\x20найти\x20поиском\x20(Ctrl+K).'),q,I['map'](y=>{const e=N,H=M[e(0x1d7)](Q=>(Q[e(0x136)]||e(0x1c3))===y),c=H[e(0x145)](Q=>!f[e(0x15c)](Q['id']));return h(e(0x10c),{'class':e(0x19d)},h(e(0x10c),{'class':e(0x107),'style':{'gap':e(0x17f)}},h('b',{'class':'grow\x20small'},y===e(0x12d)?e(0x132):y),h('a',{'class':'link\x20tiny','onClick':()=>u(H[e(0x1b7)](Q=>Q['id']),c)},c?e(0x1b2):e(0x152))),h(e(0x10c),{'class':'cz-tools'},H['map'](Q=>h(e(0x1a9),{'class':[e(0x154),f[e(0x15c)](Q['id'])&&e(0x167)],'title':i['has'](Q['id'])?'Этот\x20раздел\x20нельзя\x20скрыть':''},toggle(!f[e(0x15c)](Q['id'])||i['has'](Q['id']),r=>u([Q['id']],!r)),icon(Q[e(0xf6)],0xf),h(e(0x1c0),{'class':e(0x17e)},Q[e(0x1e6)])))));}));}function F(){const b=Y;clear(P,j(),h(b(0x10c),{'class':'grid\x20c2','style':{'alignItems':'start'}},g(),m()),X());}clear(o,pageHead('palette',Y(0x1ea),Y(0x14c),[btn('Сбросить\x20всё',{'icon':'rotate-ccw','onClick':async()=>{const T=Y;if(!await confirmDialog(T(0x1c6),{'title':'Сбросить\x20оформление','ok':T(0x140)}))return;await W(presetPatch(PRESETS[0x0])),await J({'font':null,'scale':0x1,'density':T(0x1ab),'anim':{'enabled':!![]},'sidebar':{'hidden':[]}}),toast('Оформление\x20сброшено','',T(0x15f)),F();}})]),P),F();}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toast,
+  toggle,
+  seg,
+  select,
+  pickFiles,
+  confirmDialog,
+} from '../ui.js';
+import { PRESETS, FONTS, presetPatch } from '../theme.js';
+import { MODULES } from '../registry.js';
+const GRADIENTS = [
+    ['Ночь', '#1e1b4b', '#0f172a', 135],
+    ['Океан', '#0ea5e9', '#1e3a8a', 160],
+    ['Закат', '#f97316', '#7c2d12', 150],
+    ['Аврора', '#10b981', '#312e81', 140],
+    ['Лаванда', '#a78bfa', '#4c1d95', 135],
+    ['Роза', '#f472b6', '#831843', 145],
+    ['Графит', '#374151', '#0b0f14', 180],
+    ['Мята', '#5eead4', '#134e4a', 135],
+    ['Песок', '#fde68a', '#b45309', 160],
+    ['Неон', '#1a0533', '#03111f', 160],
+    ['Лёд', '#e0f2fe', '#93c5fd', 160],
+    ['Персик', '#fed7aa', '#fb7185', 135],
+  ],
+  COLORS = [
+    '#0e1016',
+    '#111827',
+    '#0b1220',
+    '#1a1025',
+    '#0f1a14',
+    '#1c1410',
+    '#f4f5f9',
+    '#fdf2f8',
+    '#ecfeff',
+  ],
+  LIVE = [
+    ['comets', 'Кометы'],
+    ['space', 'Космос'],
+    ['constellations', 'Созвездия'],
+    ['fireflies', 'Светлячки'],
+    ['snow', 'Снег'],
+    ['aurora', 'Северное сияние'],
+    ['flow', 'Переливы'],
+    ['waves', 'Волны'],
+    ['stars', 'Звёзды'],
+  ],
+  ACCENTS = [
+    '#7c5cff',
+    '#3b82f6',
+    '#22d3ee',
+    '#10b981',
+    '#84cc16',
+    '#f59e0b',
+    '#f97316',
+    '#ef4444',
+    '#ec4899',
+    '#a855f7',
+  ],
+  BG_EMPTY = {
+    type: 'none',
+    src: '',
+    color: null,
+    gradient: null,
+    live: null,
+    colors: null,
+    dim: 0.35,
+    blur: 0,
+    fit: 'cover',
+  };
+export default {
+  async mount(root) {
+    const l = () => settings.get(),
+      D = () => l().look || {},
+      W = (U) => guard(() => settings.patch(U)),
+      J = (U) =>
+        W({
+          look: U,
+        }),
+      z = (U) =>
+        J({
+          bg: {
+            ...BG_EMPTY,
+            ...(D().bg || {}),
+            ...U,
+            fromPreset: null,
+          },
+        }),
+      P = h('div', {
+        class: 'col',
+        style: {
+          gap: '14px',
+        },
+      }),
+      n = (U, f, i) =>
+        h(
+          'div',
+          {
+            class: 'cz-row',
+          },
+          h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '2px',
+                minWidth: 0,
+              },
+            },
+            h('b', U),
+            i
+              ? h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  i
+                )
+              : null
+          ),
+          f
+        ),
+      S = (U, f, i, M, I, u) => {
+        const q = h(
+            'span',
+            {
+              class: 'mono tiny',
+              style: {
+                minWidth: '44px',
+                textAlign: 'right',
+              },
+            },
+            u(M)
+          ),
+          msRangeElement = h('input', {
+            type: 'range',
+            min: U,
+            max: f,
+            step: i,
+            value: M,
+            class: 'ms-range',
+          });
+        let H;
+        msRangeElement.addEventListener('input', () => {
+          q.textContent = u(+msRangeElement.value);
+          clearTimeout(H);
+          H = setTimeout(() => I(+msRangeElement.value), 120);
+        });
+        return h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              gap: '8px',
+              minWidth: '200px',
+            },
+          },
+          msRangeElement,
+          q
+        );
+      };
+    function j() {
+      const U = D().preset || 'default';
+      return h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'h3',
+          {
+            style: {
+              margin: 0,
+            },
+          },
+          'Готовые темы'
+        ),
+        h(
+          'div',
+          {
+            class: 'cz-presets',
+          },
+          PRESETS.map((f) => {
+            const i = {
+                ...(f.mode === 'light'
+                  ? {
+                      bg: '#f4f5f9',
+                      panel: '#ffffff',
+                      text: '#1b1e27',
+                    }
+                  : {
+                      bg: '#0e1016',
+                      panel: '#171a22',
+                      text: '#e6e8ef',
+                    }),
+                ...f.colors,
+              },
+              M = f.bg?.gradient
+                ? 'linear-gradient(' +
+                  f.bg.gradient[2] +
+                  'deg, ' +
+                  f.bg.gradient[0] +
+                  ', ' +
+                  f.bg.gradient[1] +
+                  ')'
+                : i.bg;
+            return h(
+              'button',
+              {
+                type: 'button',
+                class: ['cz-preset', U === f.id && 'active'],
+                onClick: async () => {
+                  await W(presetPatch(f));
+                  toast('Тема применена', f.name, 'success');
+                  F();
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'cz-swatch',
+                  style: {
+                    background: M,
+                  },
+                },
+                h('span', {
+                  style: {
+                    background: i.panel,
+                  },
+                }),
+                h('i', {
+                  style: {
+                    background: f.accent,
+                  },
+                })
+              ),
+              h('b', f.name),
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                '' +
+                  (f.mode === 'light' ? 'светлая' : f.mode === 'system' ? 'как в Windows' : 'тёмная') +
+                  (f.material && f.material !== 'none' ? ' · ' + f.material : '')
+              )
+            );
+          })
+        )
+      );
+    }
+    function g() {
+      const U = D();
+      return h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'h3',
+          {
+            style: {
+              margin: 0,
+            },
+          },
+          'Цвета и вид'
+        ),
+        n(
+          'Режим',
+          seg(
+            [
+              ['dark', 'Тёмный'],
+              ['light', 'Светлый'],
+              ['system', 'Как в Windows'],
+            ],
+            l().theme || 'dark',
+            (f) =>
+              W({
+                theme: f,
+              }).then(F)
+          )
+        ),
+        n(
+          'Акцентный цвет',
+          h(
+            'div',
+            {
+              class: 'row wrap',
+              style: {
+                gap: '6px',
+              },
+            },
+            ACCENTS.map((f) =>
+              h('span', {
+                class: ['swatch', l().accent === f && 'on'],
+                style: {
+                  background: f,
+                },
+                title: f,
+                onClick: () =>
+                  W({
+                    accent: f,
+                  }).then(F),
+              })
+            ),
+            h('input', {
+              type: 'color',
+              value: l().accent || '#7c5cff',
+              onChange: (f) =>
+                W({
+                  accent: f.target.value,
+                }),
+            })
+          )
+        ),
+        n(
+          'Материал окна',
+          select(
+            [
+              ['none', 'Обычный'],
+              ['mica', 'Mica (Windows 11)'],
+              ['acrylic', 'Акрил (Windows 11)'],
+              ['tabbed', 'Tabbed'],
+            ],
+            U.material || 'none',
+            (f) =>
+              J({
+                material: f,
+              })
+          ),
+          'Размытие рабочего стола за окном'
+        ),
+        n(
+          'Прозрачность панелей',
+          S(
+            0,
+            0.9,
+            0.05,
+            Number(U.glass) || 0,
+            (f) =>
+              J({
+                glass: f,
+              }),
+            (f) => Math.round(f * 100) + '%'
+          )
+        ),
+        n(
+          'Размытие за панелями',
+          S(
+            0,
+            40,
+            1,
+            Number(U.blur) || 0,
+            (f) =>
+              J({
+                blur: f,
+              }),
+            (f) => f + ' px'
+          )
+        ),
+        n(
+          'Скругление углов',
+          S(
+            0,
+            24,
+            1,
+            U.radius ?? 10,
+            (f) =>
+              J({
+                radius: f,
+              }),
+            (f) => f + ' px'
+          )
+        ),
+        n(
+          'Шрифт',
+          select(FONTS, U.font || '', (f) =>
+            J({
+              font: f || null,
+            })
+          )
+        ),
+        n(
+          'Масштаб по умолчанию',
+          S(
+            0.7,
+            1.5,
+            0.05,
+            Number(U.scale) || 1,
+            (f) =>
+              J({
+                scale: f,
+              }),
+            (f) => Math.round(f * 100) + '%'
+          )
+        ),
+        n(
+          'Плотность',
+          seg(
+            [
+              ['compact', 'Плотно'],
+              ['normal', 'Обычно'],
+              ['comfy', 'Просторно'],
+            ],
+            U.density || 'normal',
+            (f) =>
+              J({
+                density: f,
+              })
+          )
+        ),
+        n(
+          'Анимации',
+          toggle(U.anim?.enabled !== false, (f) =>
+            J({
+              anim: {
+                enabled: f,
+              },
+            })
+          )
+        ),
+        n(
+          'Тень карточек',
+          seg(
+            [
+              ['none', 'Нет'],
+              ['soft', 'Мягкая'],
+              ['strong', 'Сильная'],
+              ['glow', 'Свечение'],
+            ],
+            U.shadow || 'soft',
+            (f) =>
+              J({
+                shadow: f,
+              })
+          )
+        )
+      );
+    }
+    function m() {
+      const U = {
+          ...BG_EMPTY,
+          ...(D().bg || {}),
+        },
+        f = U.type || 'none';
+      let i;
+      if (f === 'color')
+        i = h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '6px',
+            },
+          },
+          COLORS.map((M) =>
+            h('span', {
+              class: ['swatch', U.color === M && 'on'],
+              style: {
+                background: M,
+                border: '1px solid var(--border-2)',
+              },
+              onClick: () =>
+                z({
+                  color: M,
+                }).then(F),
+            })
+          ),
+          h('input', {
+            type: 'color',
+            value: U.color || '#101418',
+            onChange: (M) =>
+              z({
+                color: M.target.value,
+              }),
+          })
+        );
+      else {
+        if (f === 'gradient') {
+          const M = U.gradient || GRADIENTS[0].slice(1);
+          i = h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '8px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'cz-grads',
+              },
+              GRADIENTS.map(([I, u, q, y]) =>
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    title: I,
+                    class: ['cz-grad', M[0] === u && M[1] === q && 'active'],
+                    style: {
+                      background: 'linear-gradient(' + y + 'deg, ' + u + ', ' + q + ')',
+                    },
+                    onClick: () =>
+                      z({
+                        gradient: [u, q, y],
+                      }).then(F),
+                  },
+                  h('span', I)
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'row wrap',
+                style: {
+                  gap: '10px',
+                },
+              },
+              h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                'Свой:'
+              ),
+              h('input', {
+                type: 'color',
+                value: M[0],
+                onChange: (I) =>
+                  z({
+                    gradient: [I.target.value, M[1], M[2]],
+                  }).then(F),
+              }),
+              h('input', {
+                type: 'color',
+                value: M[1],
+                onChange: (I) =>
+                  z({
+                    gradient: [M[0], I.target.value, M[2]],
+                  }).then(F),
+              }),
+              S(
+                0,
+                360,
+                5,
+                M[2] ?? 135,
+                (I) =>
+                  z({
+                    gradient: [M[0], M[1], I],
+                  }),
+                (I) => I + '°'
+              )
+            )
+          );
+        } else {
+          if (f === 'image' || f === 'video')
+            i = h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  gap: '8px',
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'row wrap',
+                  style: {
+                    gap: '8px',
+                  },
+                },
+                btn(f === 'image' ? 'Выбрать картинку' : 'Выбрать видео', {
+                  icon: 'folder-open',
+                  onClick: async () => {
+                    const [I] =
+                      (await pickFiles({
+                        title: 'Обои OmniDesk',
+                        filters:
+                          f === 'image'
+                            ? [
+                                {
+                                  name: 'Картинки',
+                                  extensions: ['jpg', 'jpeg', 'png', 'webp', 'gif', 'bmp', 'avif'],
+                                },
+                              ]
+                            : [
+                                {
+                                  name: 'Видео',
+                                  extensions: ['mp4', 'webm', 'mov', 'mkv'],
+                                },
+                              ],
+                      })) || [];
+                    I &&
+                      (await z({
+                        src: I,
+                      }),
+                      F());
+                  },
+                }),
+                f === 'image'
+                  ? btn('Как на рабочем столе', {
+                      icon: 'monitor',
+                      title: 'Взять текущие обои Windows',
+                      onClick: () =>
+                        guard(async () => {
+                          const wallpaperData = await api.get('/desk/wallpaper'),
+                            u = (wallpaperData.monitors || wallpaperData.Monitors || [])
+                              .map((q) => q.path || q.Path)
+                              .find(Boolean);
+                          if (!u)
+                            return toast(
+                              'Не нашёл обои Windows',
+                              'Возможно, на рабочем столе сплошной цвет или слайд-шоу',
+                              'warn'
+                            );
+                          await z({
+                            src: u,
+                          });
+                          F();
+                        }),
+                    })
+                  : null,
+                btn('Где взять 4K-обои', {
+                  icon: 'external-link',
+                  cls: 'ghost',
+                  onClick: () =>
+                    window.omni.invoke(
+                      'shell:external',
+                      f === 'image'
+                        ? 'https://unsplash.com/t/wallpapers'
+                        : 'https://www.pexels.com/videos/'
+                    ),
+                })
+              ),
+              h(
+                'div',
+                {
+                  class: 'tiny muted ellipsis',
+                },
+                U.src
+                  ? U.src
+                  : f === 'image'
+                    ? 'Картинка не выбрана'
+                    : 'Видео не выбрано — подойдут mp4/webm, лучше без звука'
+              ),
+              n(
+                'Заполнение',
+                seg(
+                  [
+                    ['cover', 'Заполнить'],
+                    ['contain', 'Целиком'],
+                  ],
+                  U.fit || 'cover',
+                  (I) =>
+                    z({
+                      fit: I,
+                    })
+                )
+              )
+            );
+          else {
+            if (f === 'live') {
+              const I = U.colors || ['#7c5cff', '#22d3ee', '#0b0f1a'];
+              i = h(
+                'div',
+                {
+                  class: 'col',
+                  style: {
+                    gap: '8px',
+                  },
+                },
+                Object.assign(
+                  seg(LIVE, U.live || 'aurora', (u) =>
+                    z({
+                      live: u,
+                      colors: I,
+                    }).then(F)
+                  ),
+                  {
+                    style: 'flex-wrap: wrap; max-width: 100%',
+                  }
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row wrap',
+                    style: {
+                      gap: '10px',
+                    },
+                  },
+                  h(
+                    'span',
+                    {
+                      class: 'small muted',
+                    },
+                    'Цвета:'
+                  ),
+                  I.map((u, q) =>
+                    h('input', {
+                      type: 'color',
+                      value: u,
+                      title: ['Первый', 'Второй', 'Фон'][q],
+                      onChange: (y) => {
+                        const H = [...I];
+                        H[q] = y.target.value;
+                        z({
+                          live: U.live || 'aurora',
+                          colors: H,
+                        }).then(F);
+                      },
+                    })
+                  )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'Анимация останавливается, когда окно свёрнуто, и при выключенных анимациях.'
+                )
+              );
+            }
+          }
+        }
+      }
+      return h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'h3',
+          {
+            style: {
+              margin: 0,
+            },
+          },
+          'Обои в приложении'
+        ),
+        seg(
+          [
+            ['none', 'Нет'],
+            ['color', 'Цвет'],
+            ['gradient', 'Градиент'],
+            ['image', 'Картинка'],
+            ['video', 'Видео'],
+            ['live', 'Живые'],
+          ],
+          f,
+          async (u) => {
+            const q =
+              u === 'gradient' && !U.gradient
+                ? {
+                    gradient: GRADIENTS[0].slice(1),
+                  }
+                : u === 'live' && !U.live
+                  ? {
+                      live: 'aurora',
+                      colors: ['#7c5cff', '#22d3ee', '#0b0f1a'],
+                    }
+                  : u === 'color' && !U.color
+                    ? {
+                        color: '#0b1220',
+                      }
+                    : {};
+            await z({
+              type: u,
+              ...q,
+            });
+            F();
+          }
+        ),
+        i,
+        f !== 'none'
+          ? n(
+              'Затемнение',
+              S(
+                0,
+                0.9,
+                0.05,
+                Number(U.dim ?? 0.35),
+                (u) =>
+                  z({
+                    dim: u,
+                  }),
+                (u) => Math.round(u * 100) + '%'
+              ),
+              'Чтобы текст читался поверх обоев'
+            )
+          : null,
+        f === 'image' || f === 'video'
+          ? n(
+              'Размытие обоев',
+              S(
+                0,
+                30,
+                1,
+                Number(U.blur) || 0,
+                (u) =>
+                  z({
+                    blur: u,
+                  }),
+                (u) => u + ' px'
+              )
+            )
+          : null
+      );
+    }
+    let x = '';
+    function X() {
+      const U = D().sidebar || {},
+        f = new Set(U.hidden || []),
+        i = new Set(['settings', 'customize', 'dashboard']),
+        M = MODULES.filter((y) => !y.window || true).filter(
+          (y) => !x || y.title.toLowerCase().includes(x) || (y.keywords || '').toLowerCase().includes(x)
+        ),
+        I = [...new Set(M.map((y) => y.group || 'Главное'))],
+        u = (y, H) => {
+          const c = new Set(f);
+          for (const Q of y) if (!i.has(Q)) H ? c.add(Q) : c.delete(Q);
+          return J({
+            sidebar: {
+              hidden: [...c],
+            },
+          }).then(F);
+        },
+        element = h('input', {
+          class: 'input',
+          placeholder: 'Найти инструмент…',
+          value: x,
+          onInput: (y) => {
+            x = y.target.value.toLowerCase();
+            const selectionStart = y.target.selectionStart;
+            F();
+            const czToolsSearchElement = P.querySelector('.cz-tools-search');
+            czToolsSearchElement?.focus();
+            czToolsSearchElement?.setSelectionRange(selectionStart, selectionStart);
+          },
+        });
+      element.classList.add('cz-tools-search');
+      return h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '8px',
+            },
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+              class: 'grow',
+            },
+            'Инструменты'
+          ),
+          h(
+            'span',
+            {
+              class: 'small muted',
+            },
+            'показано ' + (MODULES.length - f.size) + ' из ' + MODULES.length
+          ),
+          btn('Показать все', {
+            cls: 'sm',
+            onClick: () =>
+              J({
+                sidebar: {
+                  hidden: [],
+                },
+              }).then(F),
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          'Выключенные инструменты пропадают из меню и не загружаются. Их по-прежнему можно найти поиском (Ctrl+K).'
+        ),
+        element,
+        I.map((y) => {
+          const H = M.filter((Q) => (Q.group || 'Главное') === y),
+            c = H.every((Q) => !f.has(Q.id));
+          return h(
+            'div',
+            {
+              class: 'cz-tgroup',
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  gap: '8px',
+                },
+              },
+              h(
+                'b',
+                {
+                  class: 'grow small',
+                },
+                y === '$bottom' ? 'Внизу меню' : y
+              ),
+              h(
+                'a',
+                {
+                  class: 'link tiny',
+                  onClick: () =>
+                    u(
+                      H.map((Q) => Q.id),
+                      c
+                    ),
+                },
+                c ? 'скрыть группу' : 'показать группу'
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'cz-tools',
+              },
+              H.map((Q) =>
+                h(
+                  'label',
+                  {
+                    class: ['cz-tool', f.has(Q.id) && 'off'],
+                    title: i.has(Q.id) ? 'Этот раздел нельзя скрыть' : '',
+                  },
+                  toggle(!f.has(Q.id) || i.has(Q.id), (r) => u([Q.id], !r)),
+                  icon(Q.icon, 15),
+                  h(
+                    'span',
+                    {
+                      class: 'ellipsis',
+                    },
+                    Q.title
+                  )
+                )
+              )
+            )
+          );
+        })
+      );
+    }
+    function F() {
+      clear(
+        P,
+        j(),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+            style: {
+              alignItems: 'start',
+            },
+          },
+          g(),
+          m()
+        ),
+        X()
+      );
+    }
+    clear(
+      root,
+      pageHead('palette', 'Оформление', 'Темы, цвета, обои и какие инструменты показывать', [
+        btn('Сбросить всё', {
+          icon: 'rotate-ccw',
+          onClick: async () => {
+            if (
+              !(await confirmDialog(
+                'Вернуть оформление OmniDesk по умолчанию? Скрытые инструменты снова появятся.',
+                {
+                  title: 'Сбросить оформление',
+                  ok: 'Сбросить',
+                }
+              ))
+            )
+              return;
+            await W(presetPatch(PRESETS[0]));
+            await J({
+              font: null,
+              scale: 1,
+              density: 'normal',
+              anim: {
+                enabled: true,
+              },
+              sidebar: {
+                hidden: [],
+              },
+            });
+            toast('Оформление сброшено', '', 'success');
+            F();
+          },
+        }),
+      ]),
+      P
+    );
+    F();
+  },
+};

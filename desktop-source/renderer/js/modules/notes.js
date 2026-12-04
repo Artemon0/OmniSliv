@@ -1,1 +1,1713 @@
-const p3=E;(function(o,l){const p2=E,D=o();while(!![]){try{const W=-parseInt(p2(0x20e))/0x1*(-parseInt(p2(0x233))/0x2)+-parseInt(p2(0x2f4))/0x3+-parseInt(p2(0x25e))/0x4+parseInt(p2(0x298))/0x5+-parseInt(p2(0x2b3))/0x6*(-parseInt(p2(0x2c1))/0x7)+parseInt(p2(0x204))/0x8+-parseInt(p2(0x224))/0x9;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x66316));import{api}from'../api.js';import{OS}from'../registry.js';function p(){const E2=['CM91BMq','iZiYyZu1zq','A2v5zg93BG','m2DW','C2LSzw50','ihbYAw1HCNK','C3bPBM5LCG','icJqUTc+0l/qUngpkq','0jRqVTc0','CgLU','iokaLcdqVDcW0yhrGTga0l7qUDgc0luG0jJqMcdqSIdqVnc+0ltrG9c70luGWQVqMncyincW0yhrGDc40yhrGTc10l3rGSk7lG','0jFqSnc/0lJrGDgl0llqSngc0yWG0lJqTYdqU9go0lhqVTc5inc/0ydqVTcZ0ydqSnc80lZrIZOG0j3qSngb0ylrGnc+0lNqUTc4iokgKIdqK9c+0ydrJ9gh0lJqTsdqUTc70ldqSTc40yJqUcdIHPiGWQVqK9c+0lVqVTgb0l7qSTcW0y8G0lFqSnc80lxrGTc60ldcUY4G0j3qSnc20ldqU9c4iokaLcdqS9c+0llqVTga0lJrGTc1lcdqVDcW0lBqSnc70lGG0lxrIDgringa0ldqTYdIGjqG0lFqSnc80lxrGTc60laG0lpqVTgc0l7qSTcWlG','y2f0y2G','0jlrGDc1','BwfW','zgvSzxrL','0jFqSnc80lxrGTc60lGG0ypqTTc1inc70lxqTTcW0yiG0liG0l/qSnc/0lRqTsdrHDga0ldqVDc40lVqUngj0la6inc/0l7rGDc70luG0yprGDgc0ldqVDc+0llqUTc4ie9TBMLezxnRingb0ldqVcdqTnc+0lhqSncY0lJrGIdqTDgrincYie9IC2LKAwfUinc4inc+0ylqUTga0l7qTDgclG','C20GChjPBwfYEq','D2f2','B2jZ','Aw5WDxq','incK0ldqUDc7ingd0lNqTngr0yiG0liG0lRqVTga0lFqUnc90ymU','CM93ihnTywXSig11DgvK','zxH0zxjUywWTBgLUAW','Dgv4DenVBNrLBNq','y2HLy2TLza','Cg9ZDa','zMXVB3i','AM9PBG','CgLUBMvK','DxbKyxrLzef0','mtrWEa','BwLU','Bg9Nmta','y2HLy2S','t2jZAwrPyw4G0l3qTsdrG9gb0ylqSnc90l7qSTc70lxqVq','l29IC2LKAwfUl2v4Cg9YDa','zg9Uzq','0j7rGTc60ydrI9gc0yWG0liGt2jZAwrPyw4','C2XPy2u','BxaZ','zgLZywjSzwq','mJm1ndm3nuL0reTNAW','C2v0DgLUz3m','ndyWChG','DhjHBNnJCMLIAw5N','0jlrI9cX0ydqSngc0yWG0lZqUnc60ydqVTge0l7qVq','CgvHAW','y3vYCMvUDa','ywXS','iokaLca','0j7qV9ga0lxqTnc10lVrJ9gc0yWG0yhqSnc8','l3zVAwnLBM90zxmVC3rVCa','iokaLcdqT9cY0ypqUIdqVDc1inc40ltrKDgclcdqSTgl0lhqTDga0lJrGTc1inc80lJqUTga0l7rHnc+0l0G0l3qUnc20lu','z3jVDYbZBwfSBa','yNv0Dg9U','y2fYzcbYB3C','DMfYkc0TDgv4Dc0Zkq','Dg9Nz2XL','0jpqVTgc0l7qSTc+','BNqTBgLZDa','twfYA2rVD24Singh0lxqUI3qU9c40yhrGTglifSGxsWG0ylqTDcZ0lGGi9ga0ldqSDc+0ylqScWG0lFqSnc60ydqTDc/0lVqTDc90lJqTsdqUcdrGDgc0lJqUTc10ydrIYdqVDcWinga0ldqSDc+0yFqUnc5ingb0ylqVTc7','CMvS','yM9KEq','0j3qVTcY0ldrJYdqT9cW0lZqTDgc0lRqScaOq3rYBcTokq','0klqTDc60yhrGG','C3rHDgu','DgL0Bgu','l2XPDMv0CG','ndjQD2HjswS','lsbBif0G','C3bHCMTSzxm','0j7rGTc60ydqTDc/0lJrGTgm','DMfYkc0TzgfUz2vYkq','zgvM','0jRrG9ga0yhqUncY','BM90zxmTDMf1Bhq','qwjVCNrfCNjVCG','B3bLBK5VDgu','CgfUzwW','Bw9KzwXZ','0kxrGncW0l3qUnc70lJrIDc1ie9IC2LKAwfUinc90luG0l3qSnc50ltqTDc90l4','BwLJ','mJG4oty3EML4yLz1','CgfKu3rHCNq','AwrSzq','0jZqUnc60ydqVTge0l7qVq','mI1KAwDPDa','l3zVAwnLBM90zxm','mtaWjq','0jFqSncZ0l7qU9c+0llqVTc6','0k3qUTgb0l/qVTga0yiG0liGlM1K','B3b1CW','y2HHBMDL','Bw9KzwW','y2HPCa','C2vSzwn0Aw9Urw5K','DhjPBq','zgv0zwn0zwq','BNqTyM9KEq','Aw5JBhvKzxm','l3zVAwnLBM90zxmVDg9Nz2XL','y29SB3i','DgfNCW','Aw5Zzxj0vgv4Da','0jZqVTc00lxqU9gminga0ldrGDc/0l7qT9c90ldqSTcW0l3qUngpinc90luG0yhqUTcW0yFqSnc90laG4Ocuie9TBMLezxnRinc/0ydqTDc00lVqVTc20lJrGIdrGDc60ldrH9cW0ylrJcdqTDgrinc/0ydqUcdqV9c10ydqSTc+0lKG0lFqSnc/0lJrGDc4lG','l3zVAwnLBM90zxmVBwLJCW','ChjLDMLLDW','0j3qVTcY0ldrJYdqT9cW0lZqTDgc0lRqSa','l3zVAwnLBM90zxmVy2fUy2vS','l2XPDMv0CI9KB3DUBg9Hza','Chv0','BMfTzq','BgLUAW','zMXLEc1ZDgfYDa','0kprGDgc0ldqVDc+0llqUngc0yWGt2jZAwrPyw4','Cgf0y2G','0yhqU9gl0yJqUngcincY0ldrGq','yMfUBMvYihDHCM4','Aw52B2TL','BwvZC2fNzq','l2f1zgLV','ywjVCNq','CM93','zM9YrwfJAa','imk3ia','Bwf0y2G','zgvS','rw5NBgLZAa','Dw5ZAgLMDa','ntiWChG','zxjY','0j/rGnc+0yhqVnc+0ylrGa','zgvMyxvSDa','mtGYmdmYmMXHEKTfrW','Bg9Hza','DgHLBG','y29Kzq','BNqTDM9Py2u','CxvVDgu','Bwf4','incC0jeP','ndqWChG','C25PChbLDa','DgfIBgu','zg93BMXVywq','mtbWEa','l2fPl2nOyxq','0jFqSngh0zhrGnc60l3rG9gc0yVqUq','C2HLBgW6Bgf1BMnOzxi','0khqUTc+0l/qUnga0l7qSTcW0l3qVIdqSIbpBw5PrgvZAW','AgLKzgvU','xsGJD2LRAtO','0j7rGTc60ydrI9cY0ldrJIdrHDga0ldqVDc40lVqUngj0lu','BM90zxmTBw9Kzq','z2v0','nNb4','0kpqUTga0ldrL9c90yhrJnc60la','0jJqMdOG0lRrGncW0ylqUTc+0luG0yhqVTc00lxrGnc20ldqVDc40luG0lGG0lFqSnc00ldrH9c4','l3zVAwnLBM90zxmVzMLSzq','ywrKrxzLBNrmAxn0zw5LCG','z2v0sxrLBq','0kdrG9gb0yhqUTc40lK','0jRqVTc/0lJrGnc+0llqSngc0yW','0kdqSngb0l/qVTc30l3qSngoinga0lxrH9gm4OcM','zxHLy0nVBw1HBMq','BgLZDa','BNqTDM9Py2uTBhzSigDYB3C','0jhqTDc3inc90ldqT9cY0ldqVDc40y8','DM9Py2vUB3rLlMrVBMu','BtrH','0jpqVTc70l7rGDc+0llrI9c1inc30ldqVnc10ylqUTc4','CgHHC2u','0jtrG9cX0lVqUnga0l7qSTcW0ylrJa','0kpqTncW0lVqUngc0yW','Bw9KAwzPzwq','0j/rGnc+0llqTDga0y/rJIdqVnc40lRrGnc+0ytqVTc90ySG4Ocuingb0lRqSnc20lJrGTc1ingh0ylqVI3qVDc40lhrG9c00yZIGky','l3zVAwnLBM90zxmVy29UzMLN','C2v0sxrLBq','zw1WDhKGC21HBgW','CxvLCNLtzwXLy3rVCKfSBa','zM9SzgvY','AxrHBgLJ','zMXHyW','0khqUTcW0yFqUncY0ldrJIbpyNnPzgLHBUkaPIa','lM1K','CMvWBgfJzq','BgfUzW','0jdrG9c00lJqVIdqUnc70lGG0llqUnc00lxqVIdqTnc70y8G0ydqSngb0yJqUnge0ydqVTcY0lRqUa','mNb4','zMLUza','inc30ldqVnc10ylqVTc6iokgKIdqV9cW0l/qUTcWimkR','iokaLcdqVTgb0l3qVTcY0l3qVTc1','inc40lCG','BgL2zxrYlNn0yxrL','0kdqSngb0yJqUnge0ydqVTcY0ldrGTgmincW0ypqTnc40l7rHncW0lNqU+kaPG','Bg9HzgvK','0ylqUngf0l4','0khqUTcW0yFqSngc0yW','ChjVz3jLC3m','ywXLCNqTDhjPyw5NBgu','yxnZAwDU','ntaWChG','DgLUEsbTDxrLza','0j7qSDcW','BM90zxm','zMfPBgvK','BNqTC3bSAxq','zM9JDxm','0jFqSnc60ydrI9gc0yW','l29IC2LKAwfUl2rLBgv0zq','0jFqSnc80lxrGTc60ymG0lJqT9c80lxqVDc40lVqUcdqSIbpyNnPzgLHBG','BM90zwjVB2STDgfICW','Cg9W','BwLJCW','C21HBgWGBxv0zwq','B3bLBMvK','D2fYBMLUzW','0khrGTc40lRqTDgainc90laG0ydqSncX0l7rH9c40lKG0yhrGTc+0lS','l29IC2LKAwfUl2fWCa','ohb4','CMvMCMvZAc1JDW','Aw5ZDgfSBgvK','jNjLBd0','Dgv4Da','C2vJB25KCW','iZnIodjMnG','zw5KC1DPDgG','ywjVDxq','wYbD','0j3qSnc20lZqUngc0luG0l3qScdqVnc40lRrGnc+0ytqVTc9inc4incZ0l7qSTc+0ydqUngc0lu','C3rVCMu','y29UDgv4Dg1LBNu','0kpqTncW0lVqUngc0yWGkncYinc60l7rGnc30lJqVDgdkq','0kFqTDc6lDc70lJrGDgc','D2LKDgG6mtaWjtTQDxn0Awz5lwnVBNrLBNq6y2vUDgvY','y2LYy2XLlwnOzwnR','0jxrIDgr','BM90zwjVB2S','yxv0BW','BM90zq','C2vHCMnO','C2LNBMfS','zMLSzs1HDwrPBW','0lFqSTgd0lOG0l3qTsdqUnc00zhrGIdIGjqG0y3rGTc+0yiG0l3qTsdqV9c+0ltqVTc50ltrKDgc','C2vSzwn0Aw9Uu3rHCNq','0jBqUnga0l3rI9c5','l29IC2LKAwfUl29Wzw4','ChjPBwfYEq','0k/qT9gl0lOG0ydqTDgh0lG','DxjS','Dg9mB2nHBgvuAw1Lu3rYAw5N','y29Sig50lxnYyW','BgvUz3rO','ChvZAa','mZy1mti5nLjWCfruDW','nhb4','0jFqSnc60ydqTDc/0lJrGTgm','BM9Uzq','z2v0qxr0CMLIDxrL','z3jVDW','0jFqSnc80lxrGTc+0lOG0l/qVTc60laG0l3qTDgc','BNqTDgL0Bgu','Aw5ZDgfSBgLUzW','DgLUEsbTDxrLzcbLBgXPChnPCW','mtmWmJe2vuPRu0zt','CMvJ','0j3qSnc20lZqUngc0luSingh0ylqVTcX0ySG0l/qTDga0lxqT9cW0l/qUngb0ldrGTgmingb0llqVTc10lKG0llqTDga0yhqUnc10lKUincy0lVqUcdqSTgl0lhqTDga0lJrGTc1inc30ldqVnc10ylqUTgdinc30ldqVDc+0llqVIdIGjqG0l/qVTc00ylrJ9c90lxrGTgb0y8G0llqTDga0yhqUngpinc40lCGt2jZAwrPyw4U','0khqSnc50yiGB2jZAwrPyw4UBwq','BgfZDeLUzgv4t2y','0j3rG9c20l3qScdqVnc+0ltqTDc70yWG0ydqSngb0l/qVTc30l3qSncY0ldqVDc40y8G0ydqTDgh0lG','BM90zxmTC291CMnL','icJqV9cW0l/qUTcWkq','0jZqVTc00lxqU9gm','BNqTC25PChbLDa','l29IC2LKAwfUl25VDgu','y29SB3iTzg90','y3rYBeTLEq','BwT2','zMXHDe1HCa','C29Tzq','0l3qTsdqVTgc0lRrGngl0llqSnc10ylrGDgp','C3bHBG','0khrGDgl0lVqUTcW','Dg9VBgjHCG','BNqTAxrLBq','BNqTChjLDMLLDYbTza','mJeZmJq2owX5EejjqW','0j3qTsdrGDc+0yxrGncW0l3qTDc90l4','zxjYB3i','D21H','zgL2','cNWG0jRqVTc70l7qVDc60laGFcdqMTc+0lVqVTc90lRqScb8cNWTls18ls0TFaP8ihWGFaO','0khqUTcW0yFqSnc50ylqTsdqTDcZ0l4G0yeGB2jZAwrPyw4UBwqG4Ocuinc30ldqVnc10ylqUTc4inc4ingc0ldqUIdqVTgc0lRrGngl0ylrIYdqT9c00lxrGDgm','mtjWEa','DMfYkc0TB2SP','D2LKz2v0oM9Wzw4','0jRqSnc6incYifDPBMrVD3mGknc80lJqUTga0l7rHnc+0l0G0l/qVIdrG9c80l7qU9gh0ldqVDc40y4P','l29IC2LKAwfUl3zHDwX0CW','y29WEq','Bxa0','y29UzMLN','mtbUru5trg8','0j7rGTc60ydrI9gc0yWG0yxrGncW0l3qUnc70lJrIDc1icJqUnc70lGG0llrI9cX0ydqSnc90l3rG9goinc30ldqVnc10ylqUTgdksdqSIdrGDcW0lZqVTc8inc/0ydqUnc70l7qTTc10l3qUnc4ie9IC2LKAwfU','BNqTzg9J','0jtqVTcX0ldqSTc40ylrJcdqSIdqT9cW0lZqTDgc0lRrGW','A2v5','DgLUEq','0khqUTcW0yFqUncY0ldrJUkaPIa','mtiWChG','DMfSDwu','CMvJB3jKAw5N','l29IC2LKAwfUl2LTCg9YDa','0kBqUngc0ldrGTcW','ywfJ','C3rYAwTLDgHYB3vNAa','Dg90ywW','rw50zxi','cGOTls0k','Bw92','Cgf0Aa','Dg9mB3DLCKnHC2u','0jlrI9cX0lxrGnc40ylqTsdqT9cW0lZqTDgc0lRrGYdqUnc70lGG0yhqVTc30ltqSnc50ylqTsdqVDc+0llrG9go','zwrPDa','y29S','yw1Y','0khqVTgf0ydqSnc90lxqVDc+incYie9IC2LKAwfUia','C2HLBgW6zxH0zxjUywW','AgfZtw9KzwW','C2v0u2vSzwn0Aw9UuMfUz2u','DhjHC2GTmG','CNuTuLu','t2jZAwrPyw4','C29YDa','0jZqVTc00lxqU9gmingb0lRqSngh0ldqVDcW','jMzPBgu9','y2XPy2S','0jJqMdOG0ydqSnc30lhqVTgainc30ldqVnc10ylqUTc4','0k3qUTgb0l/qVTga0ylqUnga0l7qSTcW0l3qVG','l29IC2LKAwfUl25VDgvZp3zHDwX0pq','D2LU','DM9Py2u','yxvKAw8','y2XVC2u','B21UAq','mJqYmde0ogjpwMH2zW','0khqVTgf0ydqSnc90lxqVDc+ia','C3LUyW','ChjLDMvUDerLzMf1Bhq','BNqTDM9Py2uTzg90','DgvZDa','B2jZAwrPyw4','l29IC2LKAwfUl25VDgu/DMf1Bhq9','0khqTnc10lVqSnc5inc60ydqSngc0lRqVTc1ingb0l7qTnc10ydqTTcW0l3qUnc1ingn0ylqVTc5inc30ldqVnc10ylqUTc4icGZltuG0l/rG9c90lRrGTc+0liPlcdqT9cW0ylqTDc8incY0yVqTnc10lVqUcdrGDc/0lJrGDc+0lOG0lFqSnc00ldrHYdqSIdrHnc+0ydqVncW0ylqTsdrH9c10lOT0lVqUngb0ylqScbnyxjRzg93BIaIlsbBif0IlIdqNTgc0llqTDgh0ldqUsdqVDcWingp0lFrI9c60luG0lFqSnc80lxrGTc60lGUcGRqL9cW0lpqVTc70l7qSTc+0lO6ia','0klqSncX0lVqUngg0la','mNb4ihnVBgLKihzHCIGTlxrLEhqTmIK','C3bSAxq','mtbWEcaXmNb4','0j7qSDc90l7qSTc40ylrJcdrGDc/0lJrGDc+0lO','0j/qVTc00lRqU9go0yFqUngc0yWG0l/qSnc/0lRrGY3rHDga0ldqVDc40lVqUngj0lu','C3vJy2vZCW'];p=function(){return E2;};return p();}import{h,clear,icon,btn,iconBtn,input,debounce,relTime,renderMd,confirmDialog,guard,toast,seg,modal,ctxMenu,copy,keyOf,select,pickFolder,pickFiles,bytes}from'../ui.js';const COLORS=['','#7c5cff',p3(0x1e7),p3(0x26f),'#f59e0b','#ef4444','#ec4899'],wikiLinks=o=>String(o||'')[p3(0x328)](/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]+))?\]\]/g,(l,D,W)=>'['+(W||D)[p3(0x2cf)]()+p3(0x306)+encodeURIComponent(D[p3(0x2cf)]())+')'),extractTags=o=>[...new Set((o[p3(0x2ec)](/(^|\s)#([\p{L}\d_-]{2,30})/gu)||[])[p3(0x27c)](l=>l['trim']()[p3(0x295)](0x1)[p3(0x246)]()))],fmtSec=o=>Math[p3(0x289)](o/0x3c)+':'+String(Math[p3(0x289)](o%0x3c))[p3(0x2c2)](0x2,'0'),levelPct=o=>Math[p3(0x2fa)](0x0,Math[p3(0x28e)](0x64,(0x14*Math[p3(0x28f)](Math[p3(0x2fa)](o,0.00001))+0x3c)/0x3c*0x64)),LANGS=[['ru',p3(0x310)],['en',p3(0x2ee)],['uk',p3(0x30b)],[p3(0x1f4),p3(0x2a1)]];function voiceNotes({onDone:o}){const p4=p3;let l={'phase':'idle'},D=null;const W=iconBtn(p4(0x2c0),'Голосовая\x20заметка:\x20говорите\x20—\x20текст\x20появится\x20сам\x20(правый\x20клик\x20—\x20микрофон\x20и\x20язык)',()=>n()),J=h(p4(0x228),{'class':p4(0x2f8),'hidden':!![]}),z=()=>{const p5=p4;J[p5(0x305)]=W[p5(0x305)]||l[p5(0x31a)]===p5(0x2c3)&&!D;},P=()=>{const p6=p4;W['classList'][p6(0x2a8)](p6(0x20f),l['phase']===p6(0x23c));if(l[p6(0x31a)]===p6(0x23c))clear(J,h(p6(0x228),{'class':p6(0x2e9),'style':{'gap':p6(0x1e1)}},h(p6(0x21f),{'class':p6(0x262)}),h('b',fmtSec(l['seconds']||0x0)),h(p6(0x228),{'class':p6(0x315)},h('i',{'style':{'width':levelPct(l['level']||0x0)+'%'}}))),l['mic']?h(p6(0x228),{'class':p6(0x20d)},l[p6(0x2c0)]):null,h(p6(0x228),{'class':'row','style':{'gap':'6px'}},btn(p6(0x2a9),{'icon':p6(0x290),'cls':p6(0x27f),'onClick':()=>guard(()=>api[p6(0x288)](p6(0x2a2)))}),btn('Отмена',{'cls':'sm','onClick':()=>guard(()=>api[p6(0x288)](p6(0x2db)))})));else{if(l[p6(0x31a)]===p6(0x29b))clear(J,h(p6(0x228),{'class':p6(0x2e9),'style':{'gap':p6(0x1e1)}},h(p6(0x21f),{'class':p6(0x274)}),h(p6(0x21f),p6(0x312))));else{if(D)clear(J,h(p6(0x228),{'class':p6(0x2e9),'style':{'gap':p6(0x1e1),'alignItems':p6(0x2e0)}},icon('alert-triangle',0xf),h(p6(0x228),{'class':p6(0x2a4)},D)),h(p6(0x228),{'class':'row','style':{'gap':p6(0x30a)}},btn(p6(0x29c),{'icon':p6(0x299),'cls':'sm','onClick':()=>{D=null,P(),j();}}),btn('Закрыть',{'cls':'sm','onClick':()=>{D=null,P();}})));else clear(J);}}z();};api['on']('voicenote.state',m=>{const p7=p4;if(l[p7(0x31a)]!==p7(0x2c3)&&m[p7(0x31a)]===p7(0x2c3)&&m['error'])D=m[p7(0x226)];l=m,P();}),api['on'](p4(0x317),m=>{D=null,P(),o?.(m['id']);}),api['get']('/voicenotes')[p4(0x2f6)](m=>{l=m,P();})[p4(0x27a)](()=>{}),W['addEventListener'](p4(0x1ed),m=>{const p8=p4;m[p8(0x261)](),j();});async function n(){const p9=p4;if(l[p9(0x31a)]===p9(0x29b))return;if(l[p9(0x31a)]==='idle'){const x=await api[p9(0x309)]('/voicenotes')[p9(0x27a)](()=>null);if(x&&!x[p9(0x24d)])return S();}D=null;const m=await guard(()=>api[p9(0x288)](p9(0x2d3)));m&&(l=m,P());}function S(){const pp=p4,m=h(pp(0x228),{'class':pp(0x249),'style':{'gap':'8px'}}),x=U=>clear(m,(U['models']||[])[pp(0x27c)](f=>{const pE=pp,i=f['download'],s=i&&!i['finished'];return h(pE(0x228),{'class':pE(0x2a6),'style':{'gap':pE(0x300),'padding':pE(0x26a)}},h('div',{'class':'grow'},h('b',f['title']),h(pE(0x228),{'class':pE(0x339)},f[pE(0x1e9)]),s?h(pE(0x228),{'class':pE(0x238)},pE(0x239)+bytes(i[pE(0x293)])+pE(0x32f)+bytes(i[pE(0x241)])+(i[pE(0x1f5)]?pE(0x2a0)+i[pE(0x1f5)]:'')):i?.[pE(0x226)]?h(pE(0x228),{'class':'tiny','style':{'color':pE(0x2b7)}},i[pE(0x226)]):null),f[pE(0x1e3)]?h('span',{'class':'small','style':{'color':pE(0x22c)}},'скачана'):btn(s?'…':pE(0x334),{'cls':'sm'+(f['id']==='good'?pE(0x273):''),'onClick':()=>{const po=pE;if(!s)guard(()=>api[po(0x288)](po(0x2dc),{'id':f['id']}))[po(0x2f6)](M=>M&&x(M));}}));})),X=api['on'](pp(0x330),U=>{const pl=pp;x(U),U['models']?.[pl(0x21d)](f=>f[pl(0x1e3)])&&(X(),F['close'](),toast(pl(0x253),pl(0x1eb),pl(0x26d)));}),F=modal({'title':pp(0x213),'icon':'mic','onClose':()=>X(),'actions':[{'label':pp(0x33f)}],'body':h(pp(0x228),{'class':'col','style':{'gap':pp(0x300),'maxWidth':pp(0x338)}},h(pp(0x228),{'class':'small'},'Речь\x20распознаётся\x20прямо\x20на\x20этом\x20ПК\x20(Whisper)\x20—\x20запись\x20никуда\x20не\x20отправляется.\x20Модель\x20скачивается\x20один\x20раз,\x20та\x20же\x20используется\x20в\x20«Живом\x20переводе».'),m)});api[pp(0x309)](pp(0x2b2))[pp(0x2f6)](x)[pp(0x27a)](U=>clear(m,h(pp(0x228),{'class':'banner\x20warn'},U[pp(0x2e6)])));}function j(){const pD=p4,m=h(pD(0x228),{'class':pD(0x249),'style':{'gap':pD(0x22b),'minWidth':pD(0x2fc),'maxWidth':pD(0x2f0)}},h('div',{'class':pD(0x284),'style':{'gap':pD(0x1e1)}},h('span',{'class':pD(0x274)}),pD(0x31e)));modal({'title':pD(0x319),'icon':pD(0x2c0),'body':m,'actions':[{'label':pD(0x331),'icon':pD(0x1f8),'onClick':()=>g()},{'label':pD(0x2a9),'primary':!![]}]}),Promise[pD(0x29f)]([api[pD(0x309)](pD(0x2d8)),api['get'](pD(0x2c6)),api['get'](pD(0x2b2))])['then'](([x,X,F])=>{const pW=pD,U=X[pW(0x232)]||{},f=q=>guard(()=>api[pW(0x288)](pW(0x31f),q));let i=x[pW(0x29e)]||'';const s=h(pW(0x228),{'class':pW(0x249),'style':{'gap':pW(0x205)}}),M=x[pW(0x344)][pW(0x32c)](q=>q['id']===x[pW(0x2f3)])?.[pW(0x2de)]||'',I=()=>clear(s,[{'id':'','name':pW(0x22e),'def':!![]},...x['mics']]['map'](q=>{const pJ=pW,y=x[pJ(0x344)]['find'](Q=>Q['id']===x[pJ(0x2f3)]),H=q[pJ(0x2b8)]?M+(y?.['silent']?pJ(0x2a3):''):q[pJ(0x33c)]?pJ(0x21e):q['silent']?pJ(0x1f9):q['peak']>0.02?pJ(0x2e3):pJ(0x333),c=q[pJ(0x2b8)]?!!y?.[pJ(0x272)]:q['silent']||q['failed'];return h(pJ(0x228),{'class':['mic-row',i===q['id']&&'active'],'onClick':()=>{i=q['id'],f({'mic':q['id']||null}),I();}},icon(i===q['id']?pJ(0x1f1):pJ(0x2c0),0x10),h(pJ(0x228),{'class':pJ(0x209),'style':{'minWidth':0x0}},h(pJ(0x228),{'class':'ellipsis'},q[pJ(0x2de)]),h(pJ(0x228),{'class':pJ(0x238),'style':{'color':c?'var(--warn)':pJ(0x2a7)}},H)),q[pJ(0x2b8)]?null:h(pJ(0x228),{'class':'mic-lvl'},h(pJ(0x228),{'class':'mic-lvl-fill','style':{'width':levelPct(q['peak']>0x0?q[pJ(0x29d)]:0x0)+'%'}})));}));I();const u=(F[pW(0x2be)]||[])['filter'](q=>q['installed']);clear(m,h(pW(0x228),{'class':pW(0x345)},pW(0x2c4)),s,h('div',{'class':'row','style':{'gap':pW(0x300),'flexWrap':'wrap'}},h(pW(0x228),{'class':pW(0x249),'style':{'gap':'4px'}},h(pW(0x228),{'class':'small\x20muted'},pW(0x1fe)),select(LANGS,U[pW(0x329)]||'ru',q=>f({'lang':q}),'sm')),u[pW(0x202)]>0x1?h(pW(0x228),{'class':pW(0x249),'style':{'gap':pW(0x205)}},h(pW(0x228),{'class':pW(0x345)},pW(0x216)),select([['','Как\x20в\x20живом\x20переводе'],...u[pW(0x27c)](q=>[q['id'],q[pW(0x2b1)]])],U[pW(0x2cc)]||'',q=>f({'model':q||null}),'sm')):null),u[pW(0x202)]?null:h(pW(0x228),{'class':pW(0x2e4)},icon(pW(0x336)),pW(0x2d7)),h(pW(0x228),{'class':'tiny\x20muted'},pW(0x279)));})[pD(0x27a)](x=>clear(m,h(pD(0x228),{'class':pD(0x2e4)},icon('alert-triangle'),x['message'])));}async function g(){const pz=p4,m=await api[pz(0x309)]('/voicenotes')[pz(0x27a)](()=>null);if(m&&!m[pz(0x24d)]){S();return;}const x=await pickFiles({'title':pz(0x32a),'filters':[{'name':'Аудио\x20и\x20видео','extensions':[pz(0x296),pz(0x318),pz(0x280),'ogg',pz(0x2ca),pz(0x23f),pz(0x227),pz(0x325),pz(0x231),'webm',pz(0x21b),pz(0x244),pz(0x24a),pz(0x271)]}]});if(!x?.[pz(0x202)])return;const X=await guard(()=>api['post'](pz(0x30d),{'path':x[0x0]}));X&&(l=X,P());}return{'button':W,'panel':J,'toggle':n,'sync':z};}function E(o,l){const D=p();return E=function(W,J){W=W-0x1de;let z=D[W];if(E['XHqkwT']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['cZEieV']=P,o=arguments,E['XHqkwT']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['cZEieV'](z),o[S]=z):z=j,z;},E(o,l);}function voiceStrip(o){const pP=p3;return h(pP(0x228),{'class':'nt-voice-strip'},icon(pP(0x2c0),0xf),h(pP(0x25b),{'controls':!![],'preload':'metadata','src':api[pP(0x1ff)]('/voicenotes/'+encodeURIComponent(o['id'])+pP(0x2e7))}),o[pP(0x25a)][pP(0x1e6)]?h(pP(0x21f),{'class':pP(0x339)},fmtSec(o[pP(0x25a)]['seconds'])):null);}export default{async 'mount'(o,{params:l}){const pn=p3;let D=[],W=null,J='',z=null,P=localStorage[pn(0x30f)](pn(0x308))||'split',n=localStorage['getItem'](pn(0x214))||pn(0x25d),S=localStorage[pn(0x30f)](pn(0x2ba))||'',j=[];const g=()=>n==='obsidian',m=h('div',{'class':pn(0x201)}),x=h(pn(0x228),{'class':pn(0x2aa)}),X=h(pn(0x228),{'class':'row\x20wrap\x20nt-tags'}),F=h('div',{'class':'nt-editor'}),U=input({'placeholder':'Поиск\x20по\x20заметкам…','onInput':V=>{const pS=pn;J=V[pS(0x246)](),q();}}),f=OS!==pn(0x259)?null:voiceNotes({'onDone':async V=>{if(g())return;await M(),Q(V);}});clear(o,h('div',{'class':'nt'},h(pn(0x228),{'class':'nt-side'},m,h('div',{'class':pn(0x2e9),'style':{'padding':'12px'}},h(pn(0x228),{'class':'search-box\x20grow'},icon(pn(0x1f6)),U),f?.['button'],iconBtn('plus',pn(0x2ae),()=>y(),pn(0x1fd))),f?.[pn(0x2bd)],X,x),F));function i(){const pj=pn,V=j[pj(0x202)]?select(j[pj(0x27c)](a=>[a[pj(0x245)],a['name']+(a[pj(0x2f3)]?pj(0x32e):a[pj(0x2d0)]?'':pj(0x215))]),S,a=>{const pg=pj;S=a,localStorage[pg(0x320)](pg(0x2ba),a),W=null,M(),G();},'sm'):null;if(V)Object[pj(0x337)](V['style'],{'width':'100%','minWidth':'0'});clear(m,h(pj(0x228),{'style':{'padding':'12px\x2012px\x200'}},seg([[pj(0x25d),'OmniDesk'],[pj(0x264),'Obsidian']],n,a=>{const pm=pj;n=a,localStorage[pm(0x320)]('notes-source',a),W=null,M(),G();})),g()&&S?h(pj(0x228),{'style':{'padding':'8px\x2012px\x200'}},Object['assign'](btn(pj(0x294),{'icon':'external-link','cls':'sm','title':pj(0x234),'onClick':()=>s()}),{'style':pj(0x1f0)})):null,g()?h(pj(0x228),{'class':pj(0x2e9),'style':{'padding':'8px\x2012px\x200','gap':pj(0x30a)}},V?h(pj(0x228),{'class':pj(0x209),'style':{'minWidth':'0'}},V):h(pj(0x228),{'class':'grow\x20small\x20muted'},pj(0x2bf)),iconBtn('folder-plus',pj(0x26c),()=>guard(async()=>{const px=pj,a=await pickFolder('Папка\x20хранилища\x20Obsidian');if(!a)return;j=await api[px(0x288)]('/obsidian/vaults',{'path':a}),S=a,localStorage[px(0x320)]('notes-vault',a),M();})),S?iconBtn('more-vertical',pj(0x1f2),a=>ctxMenu(a,[{'label':'Экспортировать\x20заметки\x20OmniDesk\x20сюда','icon':'upload','onClick':()=>guard(async()=>{const pX=pj,d=await api[pX(0x288)](pX(0x292),{'vault':S});toast(pX(0x257),d['count']+pX(0x32d)+d[pX(0x323)]+'»',pX(0x26d)),M();})},{'label':pj(0x26b),'icon':pj(0x1e2),'onClick':()=>M()}])):null):null);}async function s(){const pF=pn,V=await guard(()=>api[pF(0x288)](pF(0x1fc),{'vault':S,'rel':W?.[pF(0x281)]?W['id']:null}));if(!V||V[pF(0x346)])return;const a=await api[pF(0x309)](pF(0x1e0))[pF(0x27a)](()=>({})),d=h('div',{'class':pF(0x345)}),C=R=>clear(d,R['state']==='downloading'?pF(0x326)+(R[pF(0x335)]||0x0)+'%'+(R[pF(0x241)]?'\x20('+Math['round']((R[pF(0x293)]||0x0)/0x100000)+'\x20из\x20'+Math[pF(0x26e)](R['total']/0x100000)+pF(0x2fb):'')+(R['note']?'\x20—\x20'+R['note']:''):R[pF(0x2b0)]===pF(0x20c)?'Идёт\x20установка\x20—\x20следуйте\x20окну\x20установщика\x20Obsidian':R[pF(0x2b0)]==='error'?h(pF(0x21f),{'style':{'color':'var(--warn)'}},R[pF(0x226)]):'');C(a);const L=api['on']('obsidian.app',R=>{const pU=pF;C(R),R['installed']&&R['state']===pU(0x2c3)&&(L(),w[pU(0x25c)](),toast('Obsidian\x20установлен',pU(0x307),'success'),s());}),w=modal({'title':pF(0x291),'icon':pF(0x342),'onClose':()=>L(),'body':h(pF(0x228),{'class':'col','style':{'gap':'8px','maxWidth':pF(0x29a)}},h(pF(0x228),'Чтобы\x20смотреть\x20заметки\x20в\x20самом\x20Obsidian,\x20его\x20нужно\x20установить.\x20OmniDesk\x20скачает\x20последнюю\x20версию\x20с\x20официального\x20GitHub\x20разработчиков\x20(~340\x20МБ),\x20проверит\x20подпись\x20и\x20запустит\x20установку\x20—\x20права\x20администратора\x20не\x20нужны.'),h(pF(0x228),{'class':pF(0x345)},pF(0x27e)),d),'actions':[{'label':pF(0x211),'onClick':()=>{const pf=pF;return window[pf(0x25d)]['invoke'](pf(0x24c),'https://obsidian.md/download'),![];}},{'label':pF(0x2e1),'primary':!![],'onClick':()=>{const pi=pF;return guard(()=>api[pi(0x288)]('/obsidian/app/install'))[pi(0x2f6)](R=>R&&C(R)),![];}}]});}async function M(){const ps=pn;if(g()){j=await api[ps(0x309)](ps(0x22f))[ps(0x27a)](()=>[]);if(!j['some'](d=>d[ps(0x245)]===S))S=j[0x0]?.[ps(0x245)]||'';i();const V=S?await api['get'](ps(0x258)+encodeURIComponent(S))['catch'](d=>{const pM=ps;return toast(pM(0x251),d[pM(0x2e6)],pM(0x226)),[];}):[],a=new Map(D['filter'](d=>d[ps(0x281)]&&d[ps(0x332)])[ps(0x27c)](d=>[d['id'],d]));D=V['map'](d=>a['get'](d['rel'])&&a[ps(0x309)](d[ps(0x2ac)])[ps(0x31d)]===d[ps(0x31d)]?a[ps(0x309)](d[ps(0x2ac)]):{'id':d[ps(0x2ac)],'obs':!![],'title':d[ps(0x2b1)],'body':d[ps(0x2fd)],'tags':d[ps(0x2d5)],'updatedAt':d[ps(0x31d)],'modified':d[ps(0x31d)],'folder':d[ps(0x323)],'loaded':![]});}else i(),D=await api['store'][ps(0x314)](ps(0x33b));q();}async function I(V){const pI=pn,a=j[pI(0x32c)](C=>C[pI(0x245)]===S)?.[pI(0x2de)]||'',d=await window[pI(0x25d)][pI(0x2e5)](pI(0x303),'obsidian://open?vault='+encodeURIComponent(a)+pI(0x254)+encodeURIComponent(V['id']['replace'](/\.md$/i,'')),null);if(!d)toast(pI(0x291),pI(0x22a),'info');}const u=()=>D['filter'](V=>!z||(V[pn(0x2d5)]||[])[pn(0x2d2)](z))['filter'](V=>!J||(V[pn(0x2b1)]+'\x20'+V[pn(0x2ad)])['toLowerCase']()[pn(0x2d2)](J))['sort']((V,d)=>(d[pn(0x28b)]?0x1:0x0)-(V[pn(0x28b)]?0x1:0x0)||d[pn(0x28c)]-V[pn(0x28c)]);function q(){const pu=pn,V=[...new Set(D[pu(0x21c)](d=>d[pu(0x2d5)]||[]))][pu(0x252)]();clear(X,V[pu(0x202)]?[h(pu(0x21f),{'class':['chip',!z&&'active'],'onClick':()=>{z=null,q();}},pu(0x27b)),V[pu(0x27c)](d=>h('span',{'class':[pu(0x2cd),z===d&&'active'],'onClick':()=>{z=z===d?null:d,q();}},'#'+d))]:null);const a=u();clear(x,a[pu(0x202)]?a[pu(0x27c)](d=>h(pu(0x228),{'class':[pu(0x222),W?.['id']===d['id']&&'active'],'style':d['color']?{'borderLeftColor':d[pu(0x2d4)]}:null,'onClick':()=>Q(d['id']),'onContextmenu':C=>ctxMenu(C,d[pu(0x281)]?[{'label':pu(0x294),'icon':'external-link','onClick':()=>I(d)},{'label':'Скопировать\x20в\x20заметки\x20OmniDesk','icon':pu(0x230),'onClick':()=>guard(async()=>{const pq=pu;await api[pq(0x288)](pq(0x23d),{'vault':S,'rels':[d['id']]}),toast(pq(0x304),d[pq(0x2b1)],pq(0x26d));})},'-',{'label':pu(0x1ee),'icon':pu(0x24f),'danger':!![],'onClick':()=>c(d)}]:[{'label':d[pu(0x28b)]?'Открепить':pu(0x206),'icon':pu(0x277),'onClick':()=>H(d,{'pinned':!d[pu(0x28b)]})},{'label':pu(0x1df),'icon':'sticky-note','onClick':()=>window[pu(0x25d)]['invoke'](pu(0x22d),pu(0x1f5),{'noteId':d['id']})},{'label':pu(0x31b),'icon':pu(0x230),'onClick':()=>guard(async()=>{const py=pu;await api[py(0x1ec)]['put'](py(0x33b),{...d,'id':undefined,'title':d[py(0x2b1)]+py(0x275)}),M();})},'-',{'label':'Удалить','icon':pu(0x24f),'danger':!![],'onClick':()=>c(d)}])},h(pu(0x228),{'class':pu(0x2e9)},d[pu(0x28b)]?icon(pu(0x277),0xd):null,d[pu(0x25a)]?icon(pu(0x2c0),0xd):null,h('b',{'class':'ellipsis\x20grow'},d['title']||pu(0x316))),h('div',{'class':pu(0x217)},(d['body']||'')[pu(0x328)](/[#*`>\-\[\]]/g,'')[pu(0x295)](0x0,0x78)||'Пустая\x20заметка'),h(pu(0x228),{'class':'tiny\x20muted'},relTime(d['updatedAt']),d[pu(0x323)]?pu(0x2eb)+d[pu(0x323)]:'',(d['tags']||[])['length']?'\x20·\x20'+d[pu(0x2d5)]['map'](C=>'#'+C)[pu(0x28a)]('\x20'):''))):h('div',{'class':pu(0x321)},icon(pu(0x1f3)),J?'Ничего\x20не\x20найдено':pu(0x20a)));}async function y(V=''){const pH=pn;if(g()){if(!S)return toast('Подключите\x20хранилище\x20Obsidian','',pH(0x1de));const d=await guard(()=>api[pH(0x288)](pH(0x218),{'vault':S,'title':pH(0x316),'text':V}));if(!d)return;return D[pH(0x2ef)]({'id':d[pH(0x2ac)],'obs':!![],'title':d[pH(0x2ac)]['split']('/')['pop']()[pH(0x328)](/\.md$/i,''),'body':V,'tags':[],'updatedAt':d[pH(0x31d)],'modified':d['modified'],'folder':'','loaded':!![]}),Q(d['rel'],!![]);}const a=await guard(()=>api['store'][pH(0x2dd)]('notes',{'title':'','body':V,'tags':[],'pinned':![],'color':''}));if(!a)return;D[pH(0x203)](a),Q(a['id'],!![]);}async function H(V,a){const pc=pn,d=await guard(()=>api['store'][pc(0x2e2)](pc(0x33b),V['id'],a));if(d){Object['assign'](V,d),q();if(W?.['id']===V['id'])G();}}async function c(V){const pQ=pn;if(!await confirmDialog('Удалить\x20заметку\x20«'+(V[pQ(0x2b1)]||pQ(0x316))+'»?'+(V['obs']?pQ(0x283):''),{'danger':!![],'ok':pQ(0x31c)}))return;if(V['obs'])await guard(()=>api[pQ(0x288)](pQ(0x340),{'vault':S,'rel':V['id']}));else await guard(()=>api['store'][pQ(0x2ed)](pQ(0x33b),V['id']));D=D['filter'](a=>a['id']!==V['id']);if(W?.['id']===V['id'])W=null;q(),G();}async function Q(V,a=![]){const pr=pn;W=D[pr(0x32c)](d=>d['id']===V)||null;if(W?.[pr(0x281)]&&!W[pr(0x332)]){const d=await guard(()=>api['get'](pr(0x265)+encodeURIComponent(S)+pr(0x1e4)+encodeURIComponent(V)));if(!d)return W=null,M();Object[pr(0x337)](W,{'body':d[pr(0x1e5)],'modified':d['modified'],'loaded':!![]});}q(),G(a);}function r(V){const pK=pn,a=V['toLowerCase']()[pK(0x328)](/\.md$/,''),d=D[pK(0x32c)](C=>(C[pK(0x2b1)]||'')['toLowerCase']()===a||C['obs']&&C['id']['toLowerCase']()[pK(0x328)](/\.md$/,'')===a||C['obs']&&C['id']['toLowerCase']()[pK(0x1e8)]('/'+a+'.md'));if(d)Q(d['id']);else{if(g())guard(async()=>{const pZ=pK,C=await api['post'](pZ(0x218),{'vault':S,'title':V,'text':''});await M(),Q(C[pZ(0x2ac)],![]);});else toast('Заметка\x20не\x20найдена',V,'info');}}async function K(V,a){const pY=pn;try{const d=await api[pY(0x2dd)](pY(0x218),{'vault':S,'rel':V['id'],'text':V[pY(0x2ad)],'modified':V[pY(0x31d)],'force':a});V[pY(0x31d)]=d[pY(0x31d)],V[pY(0x28c)]=d[pY(0x31d)],V[pY(0x2d5)]=extractTags(V['body']),Y[pY(0x286)]=pY(0x24b)+new Date()[pY(0x200)](pY(0x250),{'hour':'2-digit','minute':pY(0x2c5)}),q();}catch(C){if(!/изменили в Obsidian/[pY(0x263)](C[pY(0x2e6)]))return toast('Не\x20сохранено',C['message'],pY(0x226));toast(pY(0x341),pY(0x210),pY(0x1de),()=>K(V,!![]),0x3a98);}}const Z=debounce(async()=>{const pG=pn;if(!W)return;const V=W;if(V[pG(0x281)])return K(V,![]);V[pG(0x2d5)]=extractTags(V[pG(0x2ad)]);const a=await api[pG(0x1ec)][pG(0x2dd)](pG(0x33b),{'id':V['id'],'title':V[pG(0x2b1)],'body':V[pG(0x2ad)],'tags':V[pG(0x2d5)],'pinned':V['pinned'],'color':V['color'],'voice':V['voice']})[pG(0x27a)](d=>toast(pG(0x225),d[pG(0x2e6)],'error'));a&&(V['updatedAt']=a[pG(0x28c)],Y['textContent']=pG(0x25f)+new Date()[pG(0x200)]('ru-RU',{'hour':pG(0x2c5),'minute':'2-digit'}),q());},0x258),Y=h(pn(0x21f),{'class':pn(0x339)});function G(V){const pt=pn;if(!W)return clear(F,h(pt(0x228),{'class':'empty','style':{'height':pt(0x2c7)}},icon('notebook-pen'),h('b',pt(0x247)),h(pt(0x228),pt(0x2ab)),btn(pt(0x2da),{'icon':'plus','cls':pt(0x1fd),'onClick':()=>y()})));const a=W,d=h(pt(0x282),{'class':pt(0x20b),'placeholder':pt(0x2c8),'value':a[pt(0x2b1)]||'','onInput':()=>{const pA=pt;a[pA(0x2b1)]=d[pA(0x23b)];if(!a[pA(0x281)])Z();}});if(a[pt(0x281)])d[pt(0x30e)]('change',()=>guard(async()=>{const ph=pt,e=await api[ph(0x288)]('/obsidian/rename',{'vault':S,'rel':a['id'],'title':d[ph(0x23b)]});a['id']=e[ph(0x2ac)],a[ph(0x2b1)]=e[ph(0x2ac)][ph(0x269)]('/')[ph(0x343)]()[ph(0x328)](/\.md$/i,''),d[ph(0x23b)]=a['title'],q();}));const C=h('textarea',{'class':pt(0x2d1),'placeholder':'#\x20Начните\x20писать…\x0a\x0a-\x20[\x20]\x20задача\x0a**жирный**,\x20_курсив_,\x20`код`,\x20#тег','value':a[pt(0x2ad)]||'','spellcheck':!![]}),L=h(pt(0x228),{'class':pt(0x223)}),w=()=>{const pv=pt;renderMd(L,wikiLinks(a[pv(0x2ad)])||'*Пусто*'),L[pv(0x322)]('a[href^=\x22#wiki:\x22]')[pv(0x2ea)](e=>e[pv(0x30e)](pv(0x255),b=>{const pV=pv;b['preventDefault'](),r(decodeURIComponent(e[pV(0x208)]('href')[pV(0x295)](0x6)));})),L[pv(0x322)]('input[type=checkbox]')[pv(0x2ea)]((e,b)=>{const pa=pv;e[pa(0x297)]=![],e[pa(0x30e)](pa(0x2cb),()=>{const pd=pa;let T=-0x1;a['body']=a['body'][pd(0x328)](/^(\s*[-*] )\[( |x|X)\]/gm,(O,p0,p1)=>++T===b?p0+'['+(e[pd(0x287)]?'x':'\x20')+']':O),C[pd(0x23b)]=a[pd(0x2ad)],Z();});});};C[pt(0x30e)](pt(0x282),()=>{const pC=pt;a['body']=C[pC(0x23b)],Z();if(P!==pC(0x248))w();}),C[pt(0x30e)](pt(0x270),b=>{const pL=pt;b[pL(0x237)]==='Tab'&&(b['preventDefault'](),document[pL(0x313)](pL(0x2d6),![],'\x20\x20'));if(b[pL(0x237)]===pL(0x242)){const T=C[pL(0x23b)][pL(0x295)](0x0,C['selectionStart']),O=T[pL(0x269)]('\x0a')['pop'](),p0=O[pL(0x2ec)](/^(\s*)([-*] \[[ xX]\] |[-*] |\d+\. )/);if(p0){b[pL(0x261)]();if(O[pL(0x2cf)]()===p0[0x2][pL(0x2cf)]()){document[pL(0x313)](pL(0x27d));return;}const p1=p0[0x2][pL(0x2ec)](/^\d+/)?+p0[0x2]['match'](/^\d+/)[0x0]+0x1+'.\x20':p0[0x2][pL(0x328)](/\[[xX]\]/,pL(0x1ea));document[pL(0x313)]('insertText',![],'\x0a'+p0[0x1]+p1);}}});const R=(b,T=b)=>{const pw=pt,O=C[pw(0x1fa)],p0=C[pw(0x2ce)];C['focus'](),document[pw(0x313)](pw(0x2d6),![],b+C[pw(0x23b)]['slice'](O,p0)+T);},N=e=>{const pR=pt;C[pR(0x33e)]();const b=C[pR(0x1fa)],T=C['value'][pR(0x212)]('\x0a',b-0x1)+0x1;C[pR(0x24e)](T,T),document[pR(0x313)]('insertText',![],e);},k=h('div',{'class':'row'},COLORS[pt(0x27c)](e=>h(pt(0x21f),{'class':pt(0x219),'title':'Цвет','style':{'background':e||'var(--border-2)','width':pt(0x28d),'height':pt(0x28d),'cursor':'pointer','outline':(a[pt(0x2d4)]||'')===e?pt(0x268):pt(0x207),'outlineOffset':pt(0x32b)},'onClick':()=>H(a,{'color':e})}))),B=P===pt(0x248)?C:P===pt(0x2d9)?L:h('div',{'class':pt(0x33d)},C,L);clear(F,h('div',{'class':pt(0x221)},iconBtn('bold',pt(0x1fb),()=>R('**')),iconBtn(pt(0x324),pt(0x2b9),()=>R('_')),iconBtn(pt(0x240),pt(0x302),()=>R('~~')),iconBtn(pt(0x2f7),pt(0x276),()=>R('`')),iconBtn('heading','Заголовок',()=>N('##\x20')),iconBtn(pt(0x314),'Список',()=>N('-\x20')),iconBtn('list-checks',pt(0x1ef),()=>N(pt(0x2b4))),iconBtn(pt(0x2f9),pt(0x23e),()=>N('>\x20')),iconBtn(pt(0x2df),pt(0x220),()=>R('[','](https://)')),iconBtn(pt(0x2fe),pt(0x267),()=>{const pN=pt;C[pN(0x33e)](),document[pN(0x313)](pN(0x2d6),![],pN(0x229));}),h('div',{'class':'sep-v'}),seg([[pt(0x248),pt(0x2af)],['split',pt(0x33a)],[pt(0x2d9),pt(0x2f2)]],P,e=>{const pk=pt;P=e,localStorage['setItem'](pk(0x308),e),G();}),h(pt(0x228),{'class':pt(0x209)}),Y,a[pt(0x281)]?iconBtn(pt(0x285),pt(0x294),()=>I(a)):[k,iconBtn(a[pt(0x28b)]?'pin-off':pt(0x277),a[pt(0x28b)]?pt(0x2b6):'Закрепить',()=>H(a,{'pinned':!a[pt(0x28b)]})),iconBtn('sticky-note',pt(0x1df),()=>window[pt(0x25d)][pt(0x2e5)](pt(0x22d),pt(0x1f5),{'noteId':a['id']}))],iconBtn(pt(0x2b5),pt(0x30c),()=>A(a)),iconBtn(pt(0x2ff),pt(0x2c9),()=>t(a)),iconBtn('trash-2',pt(0x31c),()=>c(a))),h('div',{'class':pt(0x235)},d,a[pt(0x25a)]&&!a['obs']?voiceStrip(a):null,B));if(P!=='edit')w();setTimeout(()=>(V?d:C)[pt(0x33e)](),0x1e);}async function t(V){const pB=pn,a=await window['omni'][pB(0x2e5)]('dialog:save',{'defaultPath':(V[pB(0x2b1)]||pB(0x1f5))['replace'](/[\\/:*?"<>|]/g,'_')+pB(0x327),'filters':[{'name':'Markdown','extensions':['md']}]});if(a)guard(()=>api['post']('/fs/write',{'path':a,'text':'#\x20'+V['title']+'\x0a\x0a'+V[pB(0x2ad)]}),pB(0x257));}function A(V){const pe=pn,a=h('div',{'class':'md','style':{'minHeight':pe(0x23a)}},h(pe(0x21f),{'class':pe(0x274)}));let d='';const C=new AbortController();modal({'title':pe(0x256),'icon':pe(0x2b5),'wide':!![],'body':a,'onClose':()=>C[pe(0x2e8)](),'actions':[{'label':pe(0x311),'onClick':()=>{return copy(d),![];}},{'label':pe(0x236),'primary':!![],'onClick':()=>{const pb=pe;V[pb(0x2ad)]+=pb(0x243)+d,Z(),G();}}]}),api['stream'](pe(0x301),{'messages':[{'role':'user','content':pe(0x266)+V[pe(0x2b1)]+'\x0a\x0a'+V['body']}]},L=>{const pT=pe;L['t']==='d'&&(d+=L['v'],renderMd(a,d));if(L['t']===pT(0x2f1))clear(a,h(pT(0x228),{'class':pT(0x2e4)},icon(pT(0x336)),L['v']+pT(0x278)));},C[pe(0x1f7)])[pe(0x27a)](L=>L[pe(0x2de)]!==pe(0x2bb)&&clear(a,h(pe(0x228),{'class':'banner\x20warn'},icon(pe(0x336)),L[pe(0x2e6)])));}o[pn(0x30e)](pn(0x270),V=>{const pO=pn;V[pO(0x21a)]&&keyOf(V)==='n'&&(V[pO(0x261)](),y());});const v=()=>{const E0=pn;if(!f)return;f[E0(0x2a5)][E0(0x305)]=g(),f[E0(0x260)]();};m[pn(0x30e)](pn(0x255),()=>setTimeout(v,0x0)),v(),this[pn(0x2bc)]=Q,this[pn(0x25a)]=f,this['create']=y,this[pn(0x2f5)]=M,await M(),G();},async 'show'(o){const E1=p3;if(o?.[E1(0x25a)])this[E1(0x25a)]?.[E1(0x2a8)]();else{if(o?.['create'])this['create']?.();else o?.['id']&&(await this[E1(0x2f5)]?.(),this[E1(0x2bc)]?.(o['id']));}}};
+import { api } from '../api.js';
+import { OS } from '../registry.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  input,
+  debounce,
+  relTime,
+  renderMd,
+  confirmDialog,
+  guard,
+  toast,
+  seg,
+  modal,
+  ctxMenu,
+  copy,
+  keyOf,
+  select,
+  pickFolder,
+  pickFiles,
+  bytes,
+} from '../ui.js';
+const COLORS = ['', '#7c5cff', '#3b82f6', '#22c55e', '#f59e0b', '#ef4444', '#ec4899'],
+  wikiLinks = (o) =>
+    String(o || '').replace(
+      /\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]+))?\]\]/g,
+      (l, D, W) => '[' + (W || D).trim() + '](#wiki:' + encodeURIComponent(D.trim()) + ')'
+    ),
+  extractTags = (o) => [
+    ...new Set(
+      (o.match(/(^|\s)#([\p{L}\d_-]{2,30})/gu) || []).map((l) => l.trim().slice(1).toLowerCase())
+    ),
+  ],
+  fmtSec = (o) => Math.floor(o / 60) + ':' + String(Math.floor(o % 60)).padStart(2, '0'),
+  levelPct = (o) =>
+    Math.max(0, Math.min(100, ((20 * Math.log10(Math.max(o, 0.00001)) + 60) / 60) * 100)),
+  LANGS = [
+    ['ru', 'Русский'],
+    ['en', 'English'],
+    ['uk', 'Українська'],
+    ['auto', 'Определять сам'],
+  ];
+function voiceNotes({ onDone: onDone }) {
+  let l = {
+      phase: 'idle',
+    },
+    D = null;
+  const element = iconBtn(
+      'mic',
+      'Голосовая заметка: говорите — текст появится сам (правый клик — микрофон и язык)',
+      () => n()
+    ),
+    ntVoiceElement = h('div', {
+      class: 'nt-voice',
+      hidden: true,
+    }),
+    z = () => {
+      ntVoiceElement.hidden = element.hidden || (l.phase === 'idle' && !D);
+    },
+    P = () => {
+      element.classList.toggle('rec', l.phase === 'recording');
+      if (l.phase === 'recording')
+        clear(
+          ntVoiceElement,
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+              },
+            },
+            h('span', {
+              class: 'nt-voice-dot',
+            }),
+            h('b', fmtSec(l.seconds || 0)),
+            h(
+              'div',
+              {
+                class: 'nt-voice-lvl grow',
+              },
+              h('i', {
+                style: {
+                  width: levelPct(l.level || 0) + '%',
+                },
+              })
+            )
+          ),
+          l.mic
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted ellipsis',
+                },
+                l.mic
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '6px',
+              },
+            },
+            btn('Готово', {
+              icon: 'check',
+              cls: 'sm primary',
+              onClick: () => guard(() => api.post('/voicenotes/stop')),
+            }),
+            btn('Отмена', {
+              cls: 'sm',
+              onClick: () => guard(() => api.post('/voicenotes/cancel')),
+            })
+          )
+        );
+      else {
+        if (l.phase === 'transcribing')
+          clear(
+            ntVoiceElement,
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  gap: '8px',
+                },
+              },
+              h('span', {
+                class: 'spinner',
+              }),
+              h('span', 'Распознаю речь…')
+            )
+          );
+        else {
+          if (D)
+            clear(
+              ntVoiceElement,
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    gap: '8px',
+                    alignItems: 'flex-start',
+                  },
+                },
+                icon('alert-triangle', 15),
+                h(
+                  'div',
+                  {
+                    class: 'grow small',
+                  },
+                  D
+                )
+              ),
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    gap: '6px',
+                  },
+                },
+                btn('Выбрать микрофон', {
+                  icon: 'settings',
+                  cls: 'sm',
+                  onClick: () => {
+                    D = null;
+                    P();
+                    j();
+                  },
+                }),
+                btn('Закрыть', {
+                  cls: 'sm',
+                  onClick: () => {
+                    D = null;
+                    P();
+                  },
+                })
+              )
+            );
+          else clear(ntVoiceElement);
+        }
+      }
+      z();
+    };
+  api.on('voicenote.state', (m) => {
+    if (l.phase !== 'idle' && m.phase === 'idle' && m.error) D = m.error;
+    l = m;
+    P();
+  });
+  api.on('voicenote.done', (m) => {
+    D = null;
+    P();
+    onDone?.(m.id);
+  });
+  api
+    .get('/voicenotes')
+    .then((m) => {
+      l = m;
+      P();
+    })
+    .catch(() => {});
+  element.addEventListener('contextmenu', (event) => {
+    event.preventDefault();
+    j();
+  });
+  async function n() {
+    if (l.phase === 'transcribing') return;
+    if (l.phase === 'idle') {
+      const x = await api.get('/voicenotes').catch(() => null);
+      if (x && !x.hasModel) return S();
+    }
+    D = null;
+    const m = await guard(() => api.post('/voicenotes/toggle'));
+    m && ((l = m), P());
+  }
+  function S() {
+    const m = h('div', {
+        class: 'col',
+        style: {
+          gap: '8px',
+        },
+      }),
+      x = (U) =>
+        clear(
+          m,
+          (U.models || []).map((f) => {
+            const download = f.download,
+              s = download && !download.finished;
+            return h(
+              'div',
+              {
+                class: 'card row',
+                style: {
+                  gap: '10px',
+                  padding: '10px 12px',
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                h('b', f.title),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  f.about
+                ),
+                s
+                  ? h(
+                      'div',
+                      {
+                        class: 'tiny',
+                      },
+                      'Скачиваю… ' +
+                        bytes(download.done) +
+                        ' из ' +
+                        bytes(download.total) +
+                        (download.note ? ' — ' + download.note : '')
+                    )
+                  : download?.error
+                    ? h(
+                        'div',
+                        {
+                          class: 'tiny',
+                          style: {
+                            color: 'var(--danger)',
+                          },
+                        },
+                        download.error
+                      )
+                    : null
+              ),
+              f.installed
+                ? h(
+                    'span',
+                    {
+                      class: 'small',
+                      style: {
+                        color: 'var(--ok)',
+                      },
+                    },
+                    'скачана'
+                  )
+                : btn(s ? '…' : 'Скачать', {
+                    cls: 'sm' + (f.id === 'good' ? ' primary' : ''),
+                    onClick: () => {
+                      if (!s)
+                        guard(() =>
+                          api.post('/livetr/download', {
+                            id: f.id,
+                          })
+                        ).then((M) => M && x(M));
+                    },
+                  })
+            );
+          })
+        ),
+      X = api.on('livetr.state', (U) => {
+        x(U);
+        U.models?.some((f) => f.installed) &&
+          (X(), F.close(), toast('Модель скачана', 'Нажмите на микрофон и говорите', 'success'));
+      }),
+      F = modal({
+        title: 'Нужна модель распознавания речи',
+        icon: 'mic',
+        onClose: () => X(),
+        actions: [
+          {
+            label: 'Закрыть',
+          },
+        ],
+        body: h(
+          'div',
+          {
+            class: 'col',
+            style: {
+              gap: '10px',
+              maxWidth: '500px',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'small',
+            },
+            'Речь распознаётся прямо на этом ПК (Whisper) — запись никуда не отправляется. Модель скачивается один раз, та же используется в «Живом переводе».'
+          ),
+          m
+        ),
+      });
+    api
+      .get('/livetr')
+      .then(x)
+      .catch((error) =>
+        clear(
+          m,
+          h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            error.message
+          )
+        )
+      );
+  }
+  function j() {
+    const m = h(
+      'div',
+      {
+        class: 'col',
+        style: {
+          gap: '12px',
+          minWidth: '440px',
+          maxWidth: '520px',
+        },
+      },
+      h(
+        'div',
+        {
+          class: 'row small muted',
+          style: {
+            gap: '8px',
+          },
+        },
+        h('span', {
+          class: 'spinner',
+        }),
+        'Проверяю микрофоны — скажите что-нибудь…'
+      )
+    );
+    modal({
+      title: 'Голосовые заметки',
+      icon: 'mic',
+      body: m,
+      actions: [
+        {
+          label: 'Расшифровать аудиофайл…',
+          icon: 'file-audio',
+          onClick: () => g(),
+        },
+        {
+          label: 'Готово',
+          primary: true,
+        },
+      ],
+    });
+    Promise.all([api.get('/voicenotes/mics'), api.get('/voicenotes'), api.get('/livetr')])
+      .then(([x, X, F]) => {
+        const U = X.config || {},
+          f = (q) => guard(() => api.post('/voicenotes/config', q));
+        let i = x.current || '';
+        const s = h('div', {
+            class: 'col',
+            style: {
+              gap: '4px',
+            },
+          }),
+          M = x.mics.find((q) => q.id === x.default)?.name || '',
+          I = () =>
+            clear(
+              s,
+              [
+                {
+                  id: '',
+                  name: 'Как в Windows (микрофон по умолчанию)',
+                  def: true,
+                },
+                ...x.mics,
+              ].map((q) => {
+                const y = x.mics.find((Q) => Q.id === x.default),
+                  H = q.def
+                    ? M + (y?.silent ? ' — звук не идёт, выберите микрофон ниже' : '')
+                    : q.failed
+                      ? 'не открывается'
+                      : q.silent
+                        ? 'звук не идёт — этот не подойдёт'
+                        : q.peak > 0.02
+                          ? 'слышит вас'
+                          : 'тихо',
+                  c = q.def ? !!y?.silent : q.silent || q.failed;
+                return h(
+                  'div',
+                  {
+                    class: ['mic-row', i === q.id && 'active'],
+                    onClick: () => {
+                      i = q.id;
+                      f({
+                        mic: q.id || null,
+                      });
+                      I();
+                    },
+                  },
+                  icon(i === q.id ? 'circle-check' : 'mic', 16),
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                      style: {
+                        minWidth: 0,
+                      },
+                    },
+                    h(
+                      'div',
+                      {
+                        class: 'ellipsis',
+                      },
+                      q.name
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'tiny',
+                        style: {
+                          color: c ? 'var(--warn)' : 'var(--text-3)',
+                        },
+                      },
+                      H
+                    )
+                  ),
+                  q.def
+                    ? null
+                    : h(
+                        'div',
+                        {
+                          class: 'mic-lvl',
+                        },
+                        h('div', {
+                          class: 'mic-lvl-fill',
+                          style: {
+                            width: levelPct(q.peak > 0 ? q.peak : 0) + '%',
+                          },
+                        })
+                      )
+                );
+              })
+            );
+        I();
+        const u = (F.models || []).filter((q) => q.installed);
+        clear(
+          m,
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Микрофон'
+          ),
+          s,
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '10px',
+                flexWrap: 'wrap',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  gap: '4px',
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Язык речи'
+              ),
+              select(
+                LANGS,
+                U.lang || 'ru',
+                (q) =>
+                  f({
+                    lang: q,
+                  }),
+                'sm'
+              )
+            ),
+            u.length > 1
+              ? h(
+                  'div',
+                  {
+                    class: 'col',
+                    style: {
+                      gap: '4px',
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'Модель'
+                  ),
+                  select(
+                    [['', 'Как в живом переводе'], ...u.map((q) => [q.id, q.title])],
+                    U.model || '',
+                    (q) =>
+                      f({
+                        model: q || null,
+                      }),
+                    'sm'
+                  )
+                )
+              : null
+          ),
+          u.length
+            ? null
+            : h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Модель распознавания не скачана — OmniDesk предложит скачать её при первой записи.'
+              ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Записывать из любой программы: Настройки → Горячие клавиши → «Голосовая заметка». Нажали — говорите, нажали ещё раз — заметка готова.'
+          )
+        );
+      })
+      .catch((error) =>
+        clear(
+          m,
+          h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('alert-triangle'),
+            error.message
+          )
+        )
+      );
+  }
+  async function g() {
+    const m = await api.get('/voicenotes').catch(() => null);
+    if (m && !m.hasModel) {
+      S();
+      return;
+    }
+    const x = await pickFiles({
+      title: 'Аудио или видео для расшифровки',
+      filters: [
+        {
+          name: 'Аудио и видео',
+          extensions: [
+            'mp3',
+            'm4a',
+            'wav',
+            'ogg',
+            'opus',
+            'aac',
+            'wma',
+            'flac',
+            'mp4',
+            'webm',
+            'mkv',
+            'mov',
+            'amr',
+            '3gp',
+          ],
+        },
+      ],
+    });
+    if (!x?.length) return;
+    const X = await guard(() =>
+      api.post('/voicenotes/file', {
+        path: x[0],
+      })
+    );
+    X && ((l = X), P());
+  }
+  return {
+    button: element,
+    panel: ntVoiceElement,
+    toggle: n,
+    sync: z,
+  };
+}
+function voiceStrip(o) {
+  return h(
+    'div',
+    {
+      class: 'nt-voice-strip',
+    },
+    icon('mic', 15),
+    h('audio', {
+      controls: true,
+      preload: 'metadata',
+      src: api.url('/voicenotes/' + encodeURIComponent(o.id) + '/audio'),
+    }),
+    o.voice.seconds
+      ? h(
+          'span',
+          {
+            class: 'tiny muted',
+          },
+          fmtSec(o.voice.seconds)
+        )
+      : null
+  );
+}
+export default {
+  async mount(root, { params: params }) {
+    let D = [],
+      W = null,
+      J = '',
+      z = null,
+      P = localStorage.getItem('notes-mode') || 'split',
+      n = localStorage.getItem('notes-source') || 'omni',
+      S = localStorage.getItem('notes-vault') || '',
+      j = [];
+    const g = () => n === 'obsidian',
+      ntSrcElement = h('div', {
+        class: 'col nt-src',
+      }),
+      ntListElement = h('div', {
+        class: 'nt-list',
+      }),
+      ntTagsElement = h('div', {
+        class: 'row wrap nt-tags',
+      }),
+      ntEditorElement = h('div', {
+        class: 'nt-editor',
+      }),
+      U = input({
+        placeholder: 'Поиск по заметкам…',
+        onInput: (V) => {
+          J = V.toLowerCase();
+          q();
+        },
+      }),
+      f =
+        OS !== 'win'
+          ? null
+          : voiceNotes({
+              onDone: async (V) => {
+                if (g()) return;
+                await M();
+                Q(V);
+              },
+            });
+    clear(
+      root,
+      h(
+        'div',
+        {
+          class: 'nt',
+        },
+        h(
+          'div',
+          {
+            class: 'nt-side',
+          },
+          ntSrcElement,
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                padding: '12px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'search-box grow',
+              },
+              icon('search'),
+              U
+            ),
+            f?.button,
+            iconBtn('plus', 'Новая заметка (Ctrl+N)', () => y(), 'primary')
+          ),
+          f?.panel,
+          ntTagsElement,
+          ntListElement
+        ),
+        ntEditorElement
+      )
+    );
+    function i() {
+      const V = j.length
+        ? select(
+            j.map((a) => [a.path, a.name + (a.default ? ' — основное' : a.detected ? '' : ' (папка)')]),
+            S,
+            (a) => {
+              S = a;
+              localStorage.setItem('notes-vault', a);
+              W = null;
+              M();
+              G();
+            },
+            'sm'
+          )
+        : null;
+      if (V)
+        Object.assign(V.style, {
+          width: '100%',
+          minWidth: '0',
+        });
+      clear(
+        ntSrcElement,
+        h(
+          'div',
+          {
+            style: {
+              padding: '12px 12px 0',
+            },
+          },
+          seg(
+            [
+              ['omni', 'OmniDesk'],
+              ['obsidian', 'Obsidian'],
+            ],
+            n,
+            (a) => {
+              n = a;
+              localStorage.setItem('notes-source', a);
+              W = null;
+              M();
+              G();
+            }
+          )
+        ),
+        g() && S
+          ? h(
+              'div',
+              {
+                style: {
+                  padding: '8px 12px 0',
+                },
+              },
+              Object.assign(
+                btn('Открыть в Obsidian', {
+                  icon: 'external-link',
+                  cls: 'sm',
+                  title: 'Открыть хранилище (или выбранную заметку) в самом приложении Obsidian',
+                  onClick: () => s(),
+                }),
+                {
+                  style: 'width:100%;justify-content:center',
+                }
+              )
+            )
+          : null,
+        g()
+          ? h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  padding: '8px 12px 0',
+                  gap: '6px',
+                },
+              },
+              V
+                ? h(
+                    'div',
+                    {
+                      class: 'grow',
+                      style: {
+                        minWidth: '0',
+                      },
+                    },
+                    V
+                  )
+                : h(
+                    'div',
+                    {
+                      class: 'grow small muted',
+                    },
+                    'Хранилище Obsidian не найдено'
+                  ),
+              iconBtn('folder-plus', 'Подключить папку-хранилище', () =>
+                guard(async () => {
+                  const a = await pickFolder('Папка хранилища Obsidian');
+                  if (!a) return;
+                  j = await api.post('/obsidian/vaults', {
+                    path: a,
+                  });
+                  S = a;
+                  localStorage.setItem('notes-vault', a);
+                  M();
+                })
+              ),
+              S
+                ? iconBtn('more-vertical', 'Ещё', (a) =>
+                    ctxMenu(a, [
+                      {
+                        label: 'Экспортировать заметки OmniDesk сюда',
+                        icon: 'upload',
+                        onClick: () =>
+                          guard(async () => {
+                            const d = await api.post('/obsidian/export', {
+                              vault: S,
+                            });
+                            toast(
+                              'Экспортировано',
+                              d.count + ' заметок → папка «' + d.folder + '»',
+                              'success'
+                            );
+                            M();
+                          }),
+                      },
+                      {
+                        label: 'Обновить список',
+                        icon: 'refresh-cw',
+                        onClick: () => M(),
+                      },
+                    ])
+                  )
+                : null
+            )
+          : null
+      );
+    }
+    async function s() {
+      const V = await guard(() =>
+        api.post('/obsidian/open', {
+          vault: S,
+          rel: W?.obs ? W.id : null,
+        })
+      );
+      if (!V || V.opened) return;
+      const a = await api.get('/obsidian/app').catch(() => ({})),
+        d = h('div', {
+          class: 'small muted',
+        }),
+        C = (R) =>
+          clear(
+            d,
+            R.state === 'downloading'
+              ? 'Скачиваю Obsidian… ' +
+                  (R.progress || 0) +
+                  '%' +
+                  (R.total
+                    ? ' (' +
+                      Math.round((R.done || 0) / 1048576) +
+                      ' из ' +
+                      Math.round(R.total / 1048576) +
+                      ' МБ)'
+                    : '') +
+                  (R.note ? ' — ' + R.note : '')
+              : R.state === 'installing'
+                ? 'Идёт установка — следуйте окну установщика Obsidian'
+                : R.state === 'error'
+                  ? h(
+                      'span',
+                      {
+                        style: {
+                          color: 'var(--warn)',
+                        },
+                      },
+                      R.error
+                    )
+                  : ''
+          );
+      C(a);
+      const L = api.on('obsidian.app', (R) => {
+          C(R);
+          R.installed &&
+            R.state === 'idle' &&
+            (L(), w.close(), toast('Obsidian установлен', 'Открываю хранилище', 'success'), s());
+        }),
+        w = modal({
+          title: 'Obsidian не установлен',
+          icon: 'notebook-tabs',
+          onClose: () => L(),
+          body: h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '8px',
+                maxWidth: '460px',
+              },
+            },
+            h(
+              'div',
+              'Чтобы смотреть заметки в самом Obsidian, его нужно установить. OmniDesk скачает последнюю версию с официального GitHub разработчиков (~340 МБ), проверит подпись и запустит установку — права администратора не нужны.'
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Заметки уже лежат в папке хранилища: после установки OmniDesk сам добавит её в Obsidian и откроет.'
+            ),
+            d
+          ),
+          actions: [
+            {
+              label: 'Сайт obsidian.md',
+              onClick: () => {
+                window.omni.invoke('shell:external', 'https://obsidian.md/download');
+                return false;
+              },
+            },
+            {
+              label: 'Установить Obsidian',
+              primary: true,
+              onClick: () => {
+                guard(() => api.post('/obsidian/app/install')).then((R) => R && C(R));
+                return false;
+              },
+            },
+          ],
+        });
+    }
+    async function M() {
+      if (g()) {
+        j = await api.get('/obsidian/vaults').catch(() => []);
+        if (!j.some((d) => d.path === S)) S = j[0]?.path || '';
+        i();
+        const V = S
+            ? await api.get('/obsidian/notes?vault=' + encodeURIComponent(S)).catch((error) => {
+                toast('Obsidian', error.message, 'error');
+                return [];
+              })
+            : [],
+          a = new Map(D.filter((d) => d.obs && d.loaded).map((d) => [d.id, d]));
+        D = V.map((d) =>
+          a.get(d.rel) && a.get(d.rel).modified === d.modified
+            ? a.get(d.rel)
+            : {
+                id: d.rel,
+                obs: true,
+                title: d.title,
+                body: d.snippet,
+                tags: d.tags,
+                updatedAt: d.modified,
+                modified: d.modified,
+                folder: d.folder,
+                loaded: false,
+              }
+        );
+      } else (i(), (D = await api.store.list('notes')));
+      q();
+    }
+    async function I(V) {
+      const a = j.find((C) => C.path === S)?.name || '',
+        d = await window.omni.invoke(
+          'shell:launcher',
+          'obsidian://open?vault=' +
+            encodeURIComponent(a) +
+            '&file=' +
+            encodeURIComponent(V.id.replace(/\.md$/i, '')),
+          null
+        );
+      if (!d)
+        toast(
+          'Obsidian не установлен',
+          'Скачайте его с obsidian.md — заметки и так открыты здесь',
+          'info'
+        );
+    }
+    const u = () =>
+      D.filter((V) => !z || (V.tags || []).includes(z))
+        .filter((V) => !J || (V.title + ' ' + V.body).toLowerCase().includes(J))
+        .sort(
+          (left, right) =>
+            (right.pinned ? 1 : 0) - (left.pinned ? 1 : 0) || right.updatedAt - left.updatedAt
+        );
+    function q() {
+      const V = [...new Set(D.flatMap((d) => d.tags || []))].sort();
+      clear(
+        ntTagsElement,
+        V.length
+          ? [
+              h(
+                'span',
+                {
+                  class: ['chip', !z && 'active'],
+                  onClick: () => {
+                    z = null;
+                    q();
+                  },
+                },
+                'Все'
+              ),
+              V.map((d) =>
+                h(
+                  'span',
+                  {
+                    class: ['chip', z === d && 'active'],
+                    onClick: () => {
+                      z = z === d ? null : d;
+                      q();
+                    },
+                  },
+                  '#' + d
+                )
+              ),
+            ]
+          : null
+      );
+      const a = u();
+      clear(
+        ntListElement,
+        a.length
+          ? a.map((d) =>
+              h(
+                'div',
+                {
+                  class: ['nt-item', W?.id === d.id && 'active'],
+                  style: d.color
+                    ? {
+                        borderLeftColor: d.color,
+                      }
+                    : null,
+                  onClick: () => Q(d.id),
+                  onContextmenu: (C) =>
+                    ctxMenu(
+                      C,
+                      d.obs
+                        ? [
+                            {
+                              label: 'Открыть в Obsidian',
+                              icon: 'external-link',
+                              onClick: () => I(d),
+                            },
+                            {
+                              label: 'Скопировать в заметки OmniDesk',
+                              icon: 'copy',
+                              onClick: () =>
+                                guard(async () => {
+                                  await api.post('/obsidian/import', {
+                                    vault: S,
+                                    rels: [d.id],
+                                  });
+                                  toast('Скопировано в OmniDesk', d.title, 'success');
+                                }),
+                            },
+                            '-',
+                            {
+                              label: 'Удалить (в корзину)',
+                              icon: 'trash-2',
+                              danger: true,
+                              onClick: () => c(d),
+                            },
+                          ]
+                        : [
+                            {
+                              label: d.pinned ? 'Открепить' : 'Закрепить',
+                              icon: 'pin',
+                              onClick: () =>
+                                H(d, {
+                                  pinned: !d.pinned,
+                                }),
+                            },
+                            {
+                              label: 'Стикер на рабочий стол',
+                              icon: 'sticky-note',
+                              onClick: () =>
+                                window.omni.invoke('widget:open', 'note', {
+                                  noteId: d.id,
+                                }),
+                            },
+                            {
+                              label: 'Дублировать',
+                              icon: 'copy',
+                              onClick: () =>
+                                guard(async () => {
+                                  await api.store.put('notes', {
+                                    ...d,
+                                    id: undefined,
+                                    title: d.title + ' (копия)',
+                                  });
+                                  M();
+                                }),
+                            },
+                            '-',
+                            {
+                              label: 'Удалить',
+                              icon: 'trash-2',
+                              danger: true,
+                              onClick: () => c(d),
+                            },
+                          ]
+                    ),
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  d.pinned ? icon('pin', 13) : null,
+                  d.voice ? icon('mic', 13) : null,
+                  h(
+                    'b',
+                    {
+                      class: 'ellipsis grow',
+                    },
+                    d.title || 'Без названия'
+                  )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'nt-snippet',
+                  },
+                  (d.body || '').replace(/[#*`>\-\[\]]/g, '').slice(0, 120) || 'Пустая заметка'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  relTime(d.updatedAt),
+                  d.folder ? ' · ' + d.folder : '',
+                  (d.tags || []).length ? ' · ' + d.tags.map((C) => '#' + C).join(' ') : ''
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'empty small',
+              },
+              icon('notebook'),
+              J ? 'Ничего не найдено' : 'Заметок пока нет'
+            )
+      );
+    }
+    async function y(V = '') {
+      if (g()) {
+        if (!S) return toast('Подключите хранилище Obsidian', '', 'warning');
+        const d = await guard(() =>
+          api.post('/obsidian/note', {
+            vault: S,
+            title: 'Без названия',
+            text: V,
+          })
+        );
+        if (!d) return;
+        D.unshift({
+          id: d.rel,
+          obs: true,
+          title: d.rel.split('/').pop().replace(/\.md$/i, ''),
+          body: V,
+          tags: [],
+          updatedAt: d.modified,
+          modified: d.modified,
+          folder: '',
+          loaded: true,
+        });
+        return Q(d.rel, true);
+      }
+      const a = await guard(() =>
+        api.store.put('notes', {
+          title: '',
+          body: V,
+          tags: [],
+          pinned: false,
+          color: '',
+        })
+      );
+      if (!a) return;
+      D.push(a);
+      Q(a.id, true);
+    }
+    async function H(V, a) {
+      const d = await guard(() => api.store.patch('notes', V.id, a));
+      if (d) {
+        Object.assign(V, d);
+        q();
+        if (W?.id === V.id) G();
+      }
+    }
+    async function c(V) {
+      if (
+        !(await confirmDialog(
+          'Удалить заметку «' +
+            (V.title || 'Без названия') +
+            '»?' +
+            (V.obs ? ' Файл уйдёт в корзину.' : ''),
+          {
+            danger: true,
+            ok: 'Удалить',
+          }
+        ))
+      )
+        return;
+      if (V.obs)
+        await guard(() =>
+          api.post('/obsidian/delete', {
+            vault: S,
+            rel: V.id,
+          })
+        );
+      else await guard(() => api.store.del('notes', V.id));
+      D = D.filter((a) => a.id !== V.id);
+      if (W?.id === V.id) W = null;
+      q();
+      G();
+    }
+    async function Q(V, a = false) {
+      W = D.find((d) => d.id === V) || null;
+      if (W?.obs && !W.loaded) {
+        const d = await guard(() =>
+          api.get('/obsidian/note?vault=' + encodeURIComponent(S) + '&rel=' + encodeURIComponent(V))
+        );
+        if (!d) return ((W = null), M());
+        Object.assign(W, {
+          body: d.text,
+          modified: d.modified,
+          loaded: true,
+        });
+      }
+      q();
+      G(a);
+    }
+    function r(V) {
+      const a = V.toLowerCase().replace(/\.md$/, ''),
+        d = D.find(
+          (C) =>
+            (C.title || '').toLowerCase() === a ||
+            (C.obs && C.id.toLowerCase().replace(/\.md$/, '') === a) ||
+            (C.obs && C.id.toLowerCase().endsWith('/' + a + '.md'))
+        );
+      if (d) Q(d.id);
+      else {
+        if (g())
+          guard(async () => {
+            const C = await api.post('/obsidian/note', {
+              vault: S,
+              title: V,
+              text: '',
+            });
+            await M();
+            Q(C.rel, false);
+          });
+        else toast('Заметка не найдена', V, 'info');
+      }
+    }
+    async function K(V, a) {
+      try {
+        const d = await api.put('/obsidian/note', {
+          vault: S,
+          rel: V.id,
+          text: V.body,
+          modified: V.modified,
+          force: a,
+        });
+        V.modified = d.modified;
+        V.updatedAt = d.modified;
+        V.tags = extractTags(V.body);
+        Y.textContent =
+          'Сохранено в Obsidian ' +
+          new Date().toLocaleTimeString('ru-RU', {
+            hour: '2-digit',
+            minute: '2-digit',
+          });
+        q();
+      } catch (error) {
+        if (!/изменили в Obsidian/.test(error.message))
+          return toast('Не сохранено', error.message, 'error');
+        toast(
+          'Заметку изменили в Obsidian',
+          'Нажмите, чтобы перезаписать своей версией. Или выберите заметку заново — подтянется версия из Obsidian.',
+          'warning',
+          () => K(V, true),
+          15000
+        );
+      }
+    }
+    const Z = debounce(async () => {
+        if (!W) return;
+        const V = W;
+        if (V.obs) return K(V, false);
+        V.tags = extractTags(V.body);
+        const a = await api.store
+          .put('notes', {
+            id: V.id,
+            title: V.title,
+            body: V.body,
+            tags: V.tags,
+            pinned: V.pinned,
+            color: V.color,
+            voice: V.voice,
+          })
+          .catch((error) => toast('Не сохранено', error.message, 'error'));
+        a &&
+          ((V.updatedAt = a.updatedAt),
+          (Y.textContent =
+            'Сохранено ' +
+            new Date().toLocaleTimeString('ru-RU', {
+              hour: '2-digit',
+              minute: '2-digit',
+            })),
+          q());
+      }, 600),
+      Y = h('span', {
+        class: 'tiny muted',
+      });
+    function G(V) {
+      if (!W)
+        return clear(
+          ntEditorElement,
+          h(
+            'div',
+            {
+              class: 'empty',
+              style: {
+                height: '100%',
+              },
+            },
+            icon('notebook-pen'),
+            h('b', 'Выберите заметку или создайте новую'),
+            h('div', 'Markdown, чек-листы [ ], теги #работа, закрепление и стикеры на рабочий стол'),
+            btn('Новая заметка', {
+              icon: 'plus',
+              cls: 'primary',
+              onClick: () => y(),
+            })
+          )
+        );
+      const a = W,
+        ntTitleElement = h('input', {
+          class: 'nt-title',
+          placeholder: 'Заголовок',
+          value: a.title || '',
+          onInput: () => {
+            a.title = ntTitleElement.value;
+            if (!a.obs) Z();
+          },
+        });
+      if (a.obs)
+        ntTitleElement.addEventListener('change', () =>
+          guard(async () => {
+            const e = await api.post('/obsidian/rename', {
+              vault: S,
+              rel: a.id,
+              title: ntTitleElement.value,
+            });
+            a.id = e.rel;
+            a.title = e.rel.split('/').pop().replace(/\.md$/i, '');
+            ntTitleElement.value = a.title;
+            q();
+          })
+        );
+      const ntBodyElement = h('textarea', {
+          class: 'nt-body',
+          placeholder: '# Начните писать…\n\n- [ ] задача\n**жирный**, _курсив_, `код`, #тег',
+          value: a.body || '',
+          spellcheck: true,
+        }),
+        ntPreviewElement = h('div', {
+          class: 'nt-preview md',
+        }),
+        w = () => {
+          renderMd(ntPreviewElement, wikiLinks(a.body) || '*Пусто*');
+          ntPreviewElement.querySelectorAll('a[href^="#wiki:"]').forEach((e) =>
+            e.addEventListener('click', (event) => {
+              event.preventDefault();
+              r(decodeURIComponent(e.getAttribute('href').slice(6)));
+            })
+          );
+          ntPreviewElement.querySelectorAll('input[type=checkbox]').forEach((e, b) => {
+            e.disabled = false;
+            e.addEventListener('change', () => {
+              let T = -1;
+              a.body = a.body.replace(/^(\s*[-*] )\[( |x|X)\]/gm, (O, p0, p1) =>
+                ++T === b ? p0 + '[' + (e.checked ? 'x' : ' ') + ']' : O
+              );
+              ntBodyElement.value = a.body;
+              Z();
+            });
+          });
+        };
+      ntBodyElement.addEventListener('input', () => {
+        a.body = ntBodyElement.value;
+        Z();
+        if (P !== 'edit') w();
+      });
+      ntBodyElement.addEventListener('keydown', (event) => {
+        event.key === 'Tab' && (event.preventDefault(), document.execCommand('insertText', false, '  '));
+        if (event.key === 'Enter') {
+          const T = ntBodyElement.value.slice(0, ntBodyElement.selectionStart),
+            O = T.split('\n').pop(),
+            p0 = O.match(/^(\s*)([-*] \[[ xX]\] |[-*] |\d+\. )/);
+          if (p0) {
+            event.preventDefault();
+            if (O.trim() === p0[2].trim()) {
+              document.execCommand('delete');
+              return;
+            }
+            const p1 = p0[2].match(/^\d+/)
+              ? +p0[2].match(/^\d+/)[0] + 1 + '. '
+              : p0[2].replace(/\[[xX]\]/, '[ ]');
+            document.execCommand('insertText', false, '\n' + p0[1] + p1);
+          }
+        }
+      });
+      const R = (b, T = b) => {
+          const selectionStart = ntBodyElement.selectionStart,
+            p0 = ntBodyElement.selectionEnd;
+          ntBodyElement.focus();
+          document.execCommand(
+            'insertText',
+            false,
+            b + ntBodyElement.value.slice(selectionStart, p0) + T
+          );
+        },
+        N = (e) => {
+          ntBodyElement.focus();
+          const selectionStart = ntBodyElement.selectionStart,
+            T = ntBodyElement.value.lastIndexOf('\n', selectionStart - 1) + 1;
+          ntBodyElement.setSelectionRange(T, T);
+          document.execCommand('insertText', false, e);
+        },
+        k = h(
+          'div',
+          {
+            class: 'row',
+          },
+          COLORS.map((e) =>
+            h('span', {
+              class: 'color-dot',
+              title: 'Цвет',
+              style: {
+                background: e || 'var(--border-2)',
+                width: '14px',
+                height: '14px',
+                cursor: 'pointer',
+                outline: (a.color || '') === e ? '2px solid var(--text-2)' : 'none',
+                outlineOffset: '2px',
+              },
+              onClick: () =>
+                H(a, {
+                  color: e,
+                }),
+            })
+          )
+        ),
+        B =
+          P === 'edit'
+            ? ntBodyElement
+            : P === 'preview'
+              ? ntPreviewElement
+              : h(
+                  'div',
+                  {
+                    class: 'nt-split',
+                  },
+                  ntBodyElement,
+                  ntPreviewElement
+                );
+      clear(
+        ntEditorElement,
+        h(
+          'div',
+          {
+            class: 'toolbar',
+          },
+          iconBtn('bold', 'Жирный', () => R('**')),
+          iconBtn('italic', 'Курсив', () => R('_')),
+          iconBtn('strikethrough', 'Зачёркнутый', () => R('~~')),
+          iconBtn('code', 'Код', () => R('`')),
+          iconBtn('heading', 'Заголовок', () => N('## ')),
+          iconBtn('list', 'Список', () => N('- ')),
+          iconBtn('list-checks', 'Чек-лист', () => N('- [ ] ')),
+          iconBtn('quote', 'Цитата', () => N('> ')),
+          iconBtn('link', 'Ссылка', () => R('[', '](https://)')),
+          iconBtn('table', 'Таблица', () => {
+            ntBodyElement.focus();
+            document.execCommand('insertText', false, '\n| Колонка | Колонка |\n|---|---|\n| | |\n');
+          }),
+          h('div', {
+            class: 'sep-v',
+          }),
+          seg(
+            [
+              ['edit', 'Текст'],
+              ['split', 'Оба'],
+              ['preview', 'Просмотр'],
+            ],
+            P,
+            (e) => {
+              P = e;
+              localStorage.setItem('notes-mode', e);
+              G();
+            }
+          ),
+          h('div', {
+            class: 'grow',
+          }),
+          Y,
+          a.obs
+            ? iconBtn('external-link', 'Открыть в Obsidian', () => I(a))
+            : [
+                k,
+                iconBtn(a.pinned ? 'pin-off' : 'pin', a.pinned ? 'Открепить' : 'Закрепить', () =>
+                  H(a, {
+                    pinned: !a.pinned,
+                  })
+                ),
+                iconBtn('sticky-note', 'Стикер на рабочий стол', () =>
+                  window.omni.invoke('widget:open', 'note', {
+                    noteId: a.id,
+                  })
+                ),
+              ],
+          iconBtn('sparkles', 'ИИ: краткое содержание и задачи', () => A(a)),
+          iconBtn('download', 'Экспорт в .md', () => t(a)),
+          iconBtn('trash-2', 'Удалить', () => c(a))
+        ),
+        h(
+          'div',
+          {
+            class: 'nt-doc',
+          },
+          ntTitleElement,
+          a.voice && !a.obs ? voiceStrip(a) : null,
+          B
+        )
+      );
+      if (P !== 'edit') w();
+      setTimeout(() => (V ? ntTitleElement : ntBodyElement).focus(), 30);
+    }
+    async function t(V) {
+      const a = await window.omni.invoke('dialog:save', {
+        defaultPath: (V.title || 'note').replace(/[\\/:*?"<>|]/g, '_') + '.md',
+        filters: [
+          {
+            name: 'Markdown',
+            extensions: ['md'],
+          },
+        ],
+      });
+      if (a)
+        guard(
+          () =>
+            api.post('/fs/write', {
+              path: a,
+              text: '# ' + V.title + '\n\n' + V.body,
+            }),
+          'Экспортировано'
+        );
+    }
+    function A(V) {
+      const a = h(
+        'div',
+        {
+          class: 'md',
+          style: {
+            minHeight: '120px',
+          },
+        },
+        h('span', {
+          class: 'spinner',
+        })
+      );
+      let d = '';
+      const abortController = new AbortController();
+      modal({
+        title: 'ИИ: разбор заметки',
+        icon: 'sparkles',
+        wide: true,
+        body: a,
+        onClose: () => abortController.abort(),
+        actions: [
+          {
+            label: 'Копировать',
+            onClick: () => {
+              copy(d);
+              return false;
+            },
+          },
+          {
+            label: 'Добавить в заметку',
+            primary: true,
+            onClick: () => {
+              V.body += '\n\n---\n' + d;
+              Z();
+              G();
+            },
+          },
+        ],
+      });
+      api
+        .stream(
+          '/ai/chat',
+          {
+            messages: [
+              {
+                role: 'user',
+                content:
+                  'Сделай краткое содержание этой заметки (3-5 пунктов), затем выдели список задач в формате чек-листа Markdown "- [ ]". Отвечай на языке заметки.\n\nЗаголовок: ' +
+                  V.title +
+                  '\n\n' +
+                  V.body,
+              },
+            ],
+          },
+          (L) => {
+            L.t === 'd' && ((d += L.v), renderMd(a, d));
+            if (L.t === 'err')
+              clear(
+                a,
+                h(
+                  'div',
+                  {
+                    class: 'banner warn',
+                  },
+                  icon('alert-triangle'),
+                  L.v + ' — настройте ИИ в модуле «ИИ ассистент».'
+                )
+              );
+          },
+          abortController.signal
+        )
+        .catch(
+          (error) =>
+            error.name !== 'AbortError' &&
+            clear(
+              a,
+              h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                error.message
+              )
+            )
+        );
+    }
+    root.addEventListener('keydown', (event) => {
+      event.ctrlKey && keyOf(event) === 'n' && (event.preventDefault(), y());
+    });
+    const v = () => {
+      if (!f) return;
+      f.button.hidden = g();
+      f.sync();
+    };
+    ntSrcElement.addEventListener('click', () => setTimeout(v, 0));
+    v();
+    this.openNote = Q;
+    this.voice = f;
+    this.create = y;
+    this.load = M;
+    await M();
+    G();
+  },
+  async show(params) {
+    if (params?.voice) this.voice?.toggle();
+    else {
+      if (params?.create) this.create?.();
+      else params?.id && (await this.load?.(), this.openNote?.(params.id));
+    }
+  },
+};

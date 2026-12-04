@@ -1,1 +1,2044 @@
-const k=E;(function(o,l){const N=E,D=o();while(!![]){try{const W=parseInt(N(0x263))/0x1*(-parseInt(N(0x1e6))/0x2)+parseInt(N(0x1d0))/0x3+parseInt(N(0x174))/0x4*(-parseInt(N(0x1cc))/0x5)+parseInt(N(0x224))/0x6*(-parseInt(N(0x170))/0x7)+-parseInt(N(0x144))/0x8+parseInt(N(0x22b))/0x9*(-parseInt(N(0x257))/0xa)+parseInt(N(0x26c))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x992bc));function p(){const pt=['0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60lGGknc+0yiG0ydqVTgd0ylqTDga0laP','0j7qV9ga0lxqTnc10lVqUngc0yWG0l/rGnc+0lJqT9cY0l7qTnc40ylqTDc70lxqUq','BgL2zq','zwXSAxbZAxm','C3f1yxjL','l25LDc9KBNmVChjLC2v0CW','0yhqTDc50yFqSngb','0khqUTc+0ydqVTgb0ylrJcdqUnc90ylqTDga0l3qTDgc0laSinc/0lJqVDcZinc4ingc0ydqSngb0yhqUnga0l7qSTc60laSierouYWG0l/qSnga0l7qU9c4ifDPluzPinc4ingd0yhrGTga0l7qUDgb0ylqSTcWincYinc70l7qUTcW0lVrJnc90l7qUsdrGDc10ylqUa','l25LDc9ZCgvLzc9OAxn0B3j5','0khqVTgf0ydqSnc90zhqVDc90yVrHsdrGDc10ylqTDc5inc90lxrGI4','0j/rGnc40lZqTDc90lJrGTgmingb0ldqVngl0lKG0lhrI9gb0ylrGngl0lK6ia','ywrHChrLCG','0kxqSTcW0ylqSnc10yi','C2XPy2u','ChjPBwfYEq','0j3qTsdrG9c00ldqU9c+0yhrJa','0j3qSnc30llqSnc90lJqTsdrG9gb0ylrGnc+0lNrGDgc0llqSa','BNvTig1VBM8GC21HBgW','u1njrdOG','C20Gz2HVC3q','icdcTYdqSncY0ylqVTc80ldrGTc40yFqTDgb0lRqUcaO0l7rGIdrGnc+0yprGTc10ydqSc9esenqkq','inc80ye','0jtqVTc80lxqVsdqUnc70lGGsva6igDVB2DSzs5JB20Side5mI4XnJGUms4X','Aw5MBW','y29UBMvJDgvK','Cg9YDhm','B25tAg93','C2v0','y2HPCcbHy3rPDMu','CMfUzg9TtwfJ','0khqTDga0llqTDgaiokaLcdqSDc70lJqTTcW0lNrInc40lKG0ypqT9c10lSGq2XVDwrMBgfYzsaOC3bLzwqUy2XVDwrMBgfYzs5JB20PoYdqTDgb0lVqUcdqVTc9inc90lxqTnc+0yhrGTgd0l/qTDc9iokaLcbizxr6BMvYinc40lVqUcbpvKGGkngc0ldqVcdqUnc30lZqTDga0y/qTDgc0yhrJYdrGTc+0lVrJnc60l4G0lFqSncZ0ydrG9c30lRqScKUincv0yhqU9c4incY0lRqU9go0yFrKDc9ifzqtIdqUnc70lGGr2fTzsbcB29ZDgvYlcdqUnc30lZqTDga0y/qTDgc0yhrJYdrGDc60l7rGnc+0yhrGTgmingh0lxrGnc10lCG0l3qTDcZ0l4U','mZiWChG','0khqVDcW0yFqSnc70laG0l/rGnc+0yhqUTcW0l3qUnga0ypqUDgc0luG0yhqTDgc0yWUincJingb0lVrG9gh0ldqUDc90yVrHsaO0yhqUTga0yVrGTgl0yuPie1bqYdqV9ga0l7qUnc30llqVTc00lJrGTc10lVrJYdqVDc1ingd0lFqVDcW0ylrJc4','Bwf4','Cg93zxi','C2HPzwXKlwfSzxj0','Aw50zxjMywnL','DgLTzxi','0j3qUcdqVTc00lJqVsdqUnc3inc/0l7qV9gd0lVrJ9ga0l3rI9gfinc/0l7rGngc0l7qSIdqVDc1inc+0ylqUTga0yVrGIaO0lJqU9c4inc40yuG0lFqSnc60ydrI9cY0ldqTDgcincX0ydqSnc90ltqVncW0yprJDgaks4','AxrLBq','BMv0lwDHDwDL','0khqUTcW0l3qUnga0l7qSTcW0ylrJa','y2HLy2S','C2vSzwn0zwq','0j7rGDgc0ldqVDc+0llqUngc0yW','AML0DgvY','Chv0','0khqTDga0llqTDga','Bw9UBYbZBwfSBa','ywjZ','CMvTB3zL','C3bLzwq','CM93','BMv0lwjLBMnO','0khqTDc50yFqSngb','0jtqVTc/0l7qU9c90lJrGTc10lVrJnc90yVqUq','0jlqUnc00lxqVTc30llqVTc90lRqUa','Bw9UBW','Bgf0zw5JEq','Aw52B2TL','l25LDc90CMfJzq','iokaLca','l3fY','Ahr0Chm6lY8','BM93CMfW','0j/qVIa4inc30ldqV9ga0l7rGDc+0liG0lOG0l/qVTc/0ypqU9gp0ydqVDgl0lWG0yhqSnc50ylqSnc8ingdinc60ldqTTc00l7qS9c+ingb0lxrGncY0lxrGncWoYdqVnc10l3rJngi0luG4Ocuinc70yprH9gi0luUincr0yVrGDgc0ydrI9c5ierouYdrG9gb0lRqVTga0y/qTDgcinc+0ylqUTga0yVrGTc40luG0yhqSnc50ylqVTcYlcdqVDc+inc90luG0yhqUTc+0ydqVTgb0ylrJcdqT9cW0lprGngd0lFqUTc4lG','ndyWotq0oeDcBwzJBa','Bxv0zwq','zw50CMLLCW','CgHHC2u','0j3qSngh0ldrGTgm','y2LWAgvY','BMfTzq','0kdqSnc30lhrG9c00lJrGTgminc/0l4G0yhqTDgc0lGGkfDHA2uTB24Ttefokq','0kprGDgc0ydqVTc50yhrGTcY0laG0liG0yhqTDgc0lG','AxnqCML2yxrL','ChjLCgvUza','C3zN','CMLNAhq','0jRqVTcZ0ltqSa','0j/qVTc60ldqT9cW0ylrJcdrGsdqV9ga0ldqSTcW0lZqUcdqSnc00lZqUnc90lJrGDgc0ydqSngc0l7rGncW','B3bLBG','0j/qUnc90lmG0lGG0ylrGncW0yhrGDc40ydqVTcY0lRqSa','zMLSDgvY','zg93BG','0j7rGTc/0ydqSncY0lVqTDc90l4','0j/qVTc00l/qUngb0ldrGTgmingd0yhrGTga0l7qUDgb0ylqSTc+','v2KTrMKGWQS','CgLUzW','tufd','A2v5uhjVDgvJDgvK','0kdqVTgd0ylqTDga','0j7qSDgl0yFqVDc+','C3nPza','Dg90ywW','y2XHC3nmAxn0','BMv0lwDHDwDLCW','0khqUTcW0l3qUnga0l7qSTcW0ylrJcdrGDc90l7qSTcW','ChjPBwfYEsbSzW','0j7rGTc00ldrH9cWinc90luG0lJqT9c80lxrGnc10l3qSa','C3bHBG','yxzHAwXHyMXL','Dg9Nz2XL','BM93','yMfUBMvYihDHCM4','CxiTy29Kzq','D2LMAq','DgLUEsbTDxrLzcbTB25V','l25LDc9HzgfWDgvYCW','0j/rGnc40lZqTDc90lJrGTgm','ntK0ntKZm2jmAxrlDW','BMv0lwnOyxj0','CMvWBgfJzq','zNjVBuvUDhjPzxm','nZaZnNb2DvPvsa','CxiTyM94','Bxv0zwqGC21HBgW','0l/rGnc+0lJqT9cY0l7qTnc40ylqTDc70yWG0l3qTDc40lFqSTc10yhrGTc10l0','D2LKDgG','icHdBg91zgzSyxjLinc90lxqTnc+0yhrGTgd0l/qTDc9iokaLcdqT9cW0l/qSngb0l3qVTc5kq','y2fYza','C2vYDMvYCW','BgvUz3rO','DgjVzhK','zxjYB3i','D2LMAs1VzMy','0j3qTDc40lFqSTc10yhrGTc90l7qTsdrG9gb0ylrGnc+0lNrGDgc0llqVG','0jZqVTc20lxrGIdqVDc1ingf0llqSngc0ldrGTgm','oI8V','CMvKDwnL','0k/qVDc00lxqUTgb','l25LDc9KBNmVyMvUy2G','C2vSzG','zg5Z','0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60lG','yxbWzw5K','Ahr0Chm','0jtqTTc40ylrGTc10ya','CM91BMq','Bg9J','ms4XlJeUmq','mZaG0ydqSnc3','0kFqUngc0ldrJIdrGDc+0yxrGncW0l3rKDc90l3rI9c1ingb0lxrGTc44OcM','l25LDc9KBNmVzMX1C2G','imk3inc/0l7qTnc60lVrJTgh0ldrGTgm0yhrJYdqSncY0ylqVTc80ldrGTc40yFqTDgb0lRqUa','l25LDc92zw5KB3i/BwfJpq','0khqTDga0llqTDgaienSB3vKzMXHCMuG','incC0lhqUngcl9gb','C2vHCMnO','0j/qVTc40yhqUIdqV9c+ingb0lxrGTgp0lW','D2fYBMLUzW','0j3qSncY0lxqTnc40ylqTsdqUTcW0lZqTDga0ymG0ylqTDc70lxrHnc+0l3qScdIGjqG0l7qVsdqV9ga0lxqTnc70l7qTTc40yiG0l/qVTc00lRqU9go0yFqUngc0yZrGDgpinc6ingb0lxrGTc4lG','0jhqTDgb0lRqVTc90lxrH9c90l4','C20GChjPBwfYEq','0jJqVngp','0jZqSDc40yiV0ye','o1m6','y2f0y2G','BMv0D29YAW','CNr0','CM93ihnTywXSig11DgvK','BwfJ','AM9PBG','0j/qVTc60ldqT9cW0ylrJa','C3rVCMu','0j3qSnc50ltrKDgcingc0lxqU9c10ytqVTc90ySSinc60l7qVnc/0yZrJTgc0lxrGngllcdrGnc+0yprGTc10yaSingc0lxqU9c10llqUnc30l7rGnglinc4ingd0lZqVDgl0luG0yprGDgc0ydqVTc50yhrGTcY0laG0liG0llqSngi0lxqUsdrGDc10ylqUc4','y29SBW','imk3ia','Cg9YDa','0j7qVDc70ldqUDc9lDc40lprGngl','DhrS','l25LDc93B2W','CMvHy2HLza','0j/rGnc+0llqTDga0lJrGTgm','0jFqSTgr0lFqTnc+0yFqUTc4iokaLcdrG9c30lxqUYdqVDc1inc+0ylqSTc10yFqSnc10yiG0l3qScbjq01qicJrJDgc0l4G0l3qVTga0lZqSnc70yZqVDc+inc00lVrJYdqVnc90l7qS9c40yuG0ydqVTgd0ylqTDga0l7qSIdqUcbwue4T0ylrG9c90l3qTDc70lxqUsKU','ywn0AxzPDhK','BwvZC2fNzq','zgvS','zg93BMXVywq','z2v0sxrLBq','C21HCNrWAg9Uzq','0klqUnc/','0khqTDgc0yW','icJqSDc+0lVrJngi0ldrJYdrGDc10ylrJcdIGjqG0l/rGnc+0llqTDga0y/qTDgc0yhrJYdrGTc+0lVrJnc60l4G0llqSngi0laGlZi0kq','CMvHC29U','z29Vz2XLlMnVBq','CM93ig10lxm','0l/qVTc00lRqU9go0yFqTDc90l4','CM91DgvY','0j3qTDgh0lxqS9c+inc+0l/rGnc10ltqTDc70y/rGTgm','zg9VCI1VCgvU','0j/qSnga0l7qU9gm','Ahr0CdOVlW','C3bSAxq','re5tinc40lFqVnc10l3rKDc9','0kprGDgc0ydqVTc50yhrGTcY0l4','yxjYB3CTzg93BI1JAxjJBgu','BM9WyxnZ','0klqVTgh0l3qVG','0j/qUnc90lm','oc44lJGUoa','BwLU','mJG1nw9vsujiwa','0j7rInc40lhqUTcW','zxjHC2vY','0jhrI9gb0ylrGnc+','nZm3mJi2vLPvs05O','C3rYzwfT','C2vHCMnOlwjVEcbNCM93','imk3inc90ldqUDc00lxqVDc+ingd0yhrGTga0l7qUDgb0ylqSJOG','zgL2','imk3incY0ldrIcbjuca','zxLL','mtaG0ydqSnc3','0j3qTDgcincW0lRrGTc40llqVDgl0yuG0ldqTncW0l/rGTc10ydqVTcY','0j/rGnc+0lJqT9cY0l7qTnc40ylqTDc70lG','y2HPBgrfBgvTzw50q291BNq','l25LDc9Syw4','re5t','0j/qVTga0ylrIYa','ywn0Aw9UCW','CgXHEq','0j7qSDc90l7qSTc40ylrJa','0jpqVTgc0l7qSTc+','0j7rGTc00ldrH9cW4OcM','0j/rGnc+0llqTDga0y/rJIdqV9c+0ydrGTgl4OcM','0jFqSncZ0ydrG9c30lRqSa','4OcI4OcI4OcI4OcI4OcI4OcI4OcI4OcI','mK5dEM5nta','0lhqTDc3inc/0ldrGnc+0lVrJW','ywjVCNq','l25LDc9WAw5N','BMv0lwjHza','0j7rH9c40yhrGTc40ylrJcdqUTgn0yGGre5t','0ylqTDc60yprIDc40lK','0j3qSnc20lZqUngc0luGWQVqODc60ldqVDc40ydqVTcY0ldrGTgmWRS','Bw9UAxrVCG','Cgn0','CgvUy2LS','DMvUzg9Y','0khrGnc10lq','0j/rGnc+0llqTDga0y/rJUkaPG','icdqU9c+0lRqSnc70yZqVDgl0lK','0l3qTDgcinc+0ylqSTc10ylqSa','0jRqVTc/0lJrGnc+0llqSngc0yWG0l/qSnga0l7qU9gm','re5tinc+0yiG0ydqVTgd0ylqTDga0laG0lJqU9c4inc/0ydqVTcY0ldqUDc00lxrGncWicJqUTcW0lOG0l/qVIdrG9c80l7qU9gh0ldqVDc40y4P','DgfI','Dgv4Da','Axb2na','C29Tzq','v0vq','z3jPzcbJmW','DhjHy2u','DMfSDwvZ','zg5Zu3rHDgLJ','0j/qSnga0l7qU9gmingb0lRrGngl0yi','yxv0Aa','ChjVz3jLC3m','y2vUDgvY','EMfW','C2LNBMfS','zMLYC3rdAgLSza','z2XVyMu','0j7rGTc60ydrI9gc0yVqTsdqV9c+0ydrGTgl','0j7rGTc60ydrI9gc0yW','Ahr0Ca','CM90yxrLlwnJDW','xcqX','Ag9W','BNvT','0j7rGTc60ydrI9gc0yVqTsdqV9c+0ydrGTgloIa','z2v0','0jFqSngj0lJrGTcW','DhjPBq','0jdqTnga0lxrGq','z3jVDW','y29WEq','CM93ihDYyxa','0jlqUnc00lxqVIa0sW','uviT0lRqVTc0inc00lVrJYdqV9c+0ltqUTc70y7rH9c10l3qUngpingc0lxqU9c10ytqVTc90la','Aw5JBhvKzxm','DgHLywq','zxLLlw9MzG','B21UAq','y2fYzcbYB3C','0j7rGDgc0ldqVDc+0llqU9c10l3qVG','C29YDa','0kpqT9c10lSG0l3qTsdqVTgc0llqTDgc0lJqUYdIGjqG0ylrGncW0yhrGDc40ydqVTcY0lRqScdqVTgb0ylqSnc90l7qSTc70lxqVDcWinc90laG0l/rGnc10ltqTDc70luG0l/rGngl0lBqUTc+0liU','C21HBgWGBxv0zwq','D2LMAs1SB3C','nLDQyK9HuG','zgLZywjSzwq','zxH0zxjUywWTBgLUAW','Dg9mB3DLCKnHC2u','zg9Uzq','zw5K','BgLZDa','ntrnDKP1vhO','C21HBgW','l25LDc9ZCgvLza','Dgv4DenVBNrLBNq','C3r5Bgu','zMfJDg9YEq','DgfIBgu','DhjHC2GTmG','z2f0zxDHExm','BgfZDenOAwXK','C2HPzwXK','A2v5','l25LDc9KBNm','iokaLcdqVTgb0l3qVTcY0l3qVTc5','0j7rGTc60ydrI9gc0yWG0liG0lhrGncW0ypqT9c10ydqTsaOAhr0CcK','inc80yeGifrutca','y2fYzcbJB2W','ChjPBwfYEsbZBq','BwjWCW','Axb2nG','y2fYzcbJB2WGBMv0lwrUCW','0j7rGTc00ldrH9cW','C3bPBM5LCG','DgHLBG','icdcTYdqT9cW0ltqSnc90l4G0llrGngd0yFqVDgd0y4','0jlqUnc00lxqVIbgDwXSieHe','Cg9ZDa','0j/rGnc+0llqTDga0y/rJIdqV9c+0l/rG9c70y/rGnc90yVqTsdqV9c+0ydrGTglinc90laG','ywrK','0j3qSnc20lZqUngc0luGWQVqNDcW0yFqSngc0yZcUYdIGjqG0ylqTDgb0yiG0lFqSnc50lZrKDgcinc+0lRqVTc70l4GmZaG0yhqTDc60ypqVDc0','AgLKzgvU','Aw5KzxG','ncdrGncW0lFqSa','0j7rH9c40yhrGTc40ylrJcdqUngb0ylqVTga0lJrJG','C2vYDMvY','y29S','B3v0Chv0','z2f0zxDHEq','0jRqSnc60l7qUsbetLmG0lhrI9gb0ylrGnc10luG0ymG0llqSngb','DgLUEsbTDxrLza','DMfSDwu','0kpqT9c10lSG0ltqVTgb0ylqUncZ0l3rG9gclG','ChvZAa','0jRrJDgiierouYdqVTgh0lJrIDc10l0','mJa4otqZmfDmBfbwza','z2f1z2u','BwfW','oIdrGDc10ylrJca','v2LUzg93CYdqVDc1inc/0l7qUTcW0lFqSnc70laG0yFqSngb0ylrJcdqV9cW0ydqVTc70lxqUsdqVTcX0yVrH9c90l7qUsdqV9ga0l7qS9ga0ldqVnc80luU','imk3inc90ldqV9ga0y/qVngd0y4Sinc80lJqVnc+ifzqtI/qV9ga0l7qUTgb0lGGkngh0lxrGnc10lCG0l3qTDcZ0l4G0yhqTDga0llqTDgainc30ldqVnc10ydqScdqVDc1inc+0ylqUTga0yVqU9gb0y8P','BMv0lxzHBa','0j/qUnc90lmG','zxjY','0jFqSncZ0ydrG9c30lRqSokaPG','zMLUza','BM90zq','nJiXode3uxbbrurp','Dg9gAxHLza','ywn0AxzL','DxbSB2fK','C2HLBgW6zxH0zxjUywW','C3vJy2vZCW','0jJrGDgc0l7rGnc40y8G0lFqSnc80lxrGnc+0li','l25LDc9WB3j0CW','0j3qSnc/0ydqUnc80lxrGdOG0klqTDc70lxqSTc40lFqVTgaincYinc30ldqU9c1','nte1ntGYmtbJAg1PwuK'];p=function(){return pt;};return p();}import{api}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,tabs,guard,toast,input,select,copy,seg,dateTime,empty,modal,promptDialog,sparkline,num}from'../ui.js';let tab=k(0x2a0);const TABS=[[k(0x2a0),'Скорость',k(0x258)],[k(0x15a),k(0x154),'route'],['dns',k(0x1dc),k(0x24d)],['wifi','Пароли\x20Wi-Fi',k(0x16c)],['lan',k(0x14c),k(0x1a0)]],mbps=o=>o==null?'—':o>=0x64?o['toFixed'](0x0):o>=0xa?o[k(0x264)](0x1):o[k(0x264)](0x2),ms=o=>o==null?'—':o<0xa?o[k(0x264)](0x1):Math[k(0x18c)](o);function E(o,l){const D=p();return E=function(W,J){W=W-0x13a;let z=D[W];if(E['NrsaGZ']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['EOTtus']=P,o=arguments,E['NrsaGZ']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['EOTtus'](z),o[S]=z):z=j,z;},E(o,l);}export default{async 'mount'(o,{params:l}){const B=k,D=h(B(0x1d4)),W={},J=tabs(TABS,tab,X=>{tab=X,z();});clear(o,pageHead(B(0x1a0),'Сеть',B(0x274)),J,D);function z(){const e=B;W[tab]||={'speed':n,'ping':j,'dns':g,'wifi':m,'lan':x}[tab](),clear(D,W[tab]['el']),W[tab][e(0x287)]?.();}async function P(X,F,U,f){const b=B;try{return await api[b(0x1d1)](X,F,i=>{const T=b;if(i['t']===T(0x25f))throw new Error(i['v']);U(i);},f),!![];}catch(i){if(i[b(0x14a)]!=='AbortError')toast(b(0x1cd),i[b(0x1b2)],b(0x17e),null,0x1b58);return![];}}function n(){const O=B;let X=null,F=0xa;const U={'ping':S('Пинг','мс',O(0x1b1)),'down':S('Загрузка','Мбит/с',O(0x1c6)),'up':S(O(0x240),O(0x19d),'arrow-up-circle')},f=h(O(0x1d4),{'class':'small\x20muted'},O(0x248)),i=h(O(0x1d4),{'class':O(0x203)},h('i',{'style':{'width':'0%'}})),s=h(O(0x1d4),{'class':O(0x171)}),M=h('div',{'class':O(0x222)}),I=h(O(0x1d4),{'class':O(0x217)}),u=h('div'),q=btn(O(0x148),{'icon':O(0x1df),'cls':O(0x164),'onClick':()=>X?c():H()}),y=h(O(0x1d4),{'class':O(0x24e)},h(O(0x1d4),{'class':'card\x20col'},h(O(0x1d4),{'class':O(0x162)},U[O(0x15a)]['el'],U['down']['el'],U['up']['el']),s,i,h('div',{'class':O(0x217)},q,seg([[0x6,O(0x1cf)],[0xa,O(0x15e)],[0x14,O(0x1c8)]],F,K=>F=+K),h(O(0x1d4),{'class':'grow'}),f),M,I,h('div',{'class':'tiny\x20muted'},O(0x28b))),h(O(0x1d4),{'class':O(0x23b)},h('div',{'class':'card-head'},h('h3',O(0x269)),h('div',{'class':O(0x1de)},iconBtn(O(0x232),O(0x24c),()=>guard(async()=>{const p0=O;await api[p0(0x1b3)](p0(0x275)),r();})))),u));async function H(){const p1=O;X=new AbortController(),clear(q,icon(p1(0x271)),h(p1(0x166),p1(0x299)));for(const v of Object[p1(0x1ff)](U))v['set'](null);clear(I);const K=[],Z=[];let Y='';const G={},A=await P(p1(0x22d),{'seconds':F},V=>{const p2=p1;if(V['t']===p2(0x284))M[p2(0x22e)]=(V['cloudflare']===![]?'Сервер\x20'+V[p2(0x24d)]+p2(0x179):p2(0x194)+(V[p2(0x1a8)]||'?')+p2(0x1d5)+(V['ip']||'?')+(V[p2(0x18d)]?'\x20('+V['loc']+')':''))+(V['direct']?p2(0x25c):'');else{if(V['t']===p2(0x147)){Y=V['v'],f[p2(0x22e)]={'ping':'Измеряю\x20задержку…','download':p2(0x260),'upload':p2(0x1e2)}[V['v']];for(const [a,d]of Object[p2(0x146)](U))d[p2(0x265)](a==={'ping':p2(0x15a),'download':p2(0x156),'upload':'up'}[V['v']]);K[p2(0x17c)]=0x0,Z[p2(0x17c)]=0x0;}else{if(V['t']==='ping')U[p2(0x15a)][p2(0x288)](V['ms'],'live'),i[p2(0x207)][p2(0x22f)][p2(0x178)]=Math[p2(0x1cb)](0x64,V['n']/0xd*0x64)+'%';else{if(V['t']===p2(0x13c))G['ping']=V[p2(0x15a)],G[p2(0x29a)]=V[p2(0x29a)],U[p2(0x15a)]['set'](V[p2(0x15a)],'джиттер\x20'+ms(V[p2(0x29a)])+'\x20мс');else{if(V['t']==='progress')K[p2(0x255)](V['mbps']),Z[p2(0x255)](Date[p2(0x169)]()),(Y===p2(0x266)?U['up']:U[p2(0x156)])['set'](V[p2(0x23d)],'live'),i[p2(0x207)][p2(0x22f)][p2(0x178)]=V[p2(0x1ef)]+'%',clear(s,sparkline(K,{'height':0x3c,'color':Y===p2(0x266)?'var(--warn,\x20#f59e0b)':'var(--accent)','times':Z,'label':Y==='upload'?'Отдача':p2(0x1e4),'fmt':C=>mbps(C)+p2(0x195)}));else{if(V['t']===p2(0x1b4))G[p2(0x156)]=V[p2(0x23d)],U[p2(0x156)][p2(0x288)](V[p2(0x23d)]);else{if(V['t']===p2(0x266)){G['up']=V[p2(0x23d)],G['upSkipped']=V[p2(0x23d)]==null;if(V[p2(0x23d)]!=null)U['up']['set'](V[p2(0x23d)]);if(V['note'])toast(p2(0x165),V[p2(0x262)],'warning');}else{if(V['t']===p2(0x228))r();}}}}}}}},X[p1(0x206)]);for(const V of Object[p1(0x1ff)](U))V[p1(0x265)](![]);i[p1(0x207)][p1(0x22f)]['width']='0%',f[p1(0x22e)]=A&&(G['up']!=null||G['upSkipped'])?p1(0x1e1):p1(0x21f);if(G[p1(0x156)]!=null)Q(G);X=null,clear(q,icon(p1(0x1df)),h(p1(0x166),'Ещё\x20раз'));}function c(){X?.['abort']();}function Q(K){const p3=O,Z=(Y,G)=>h('span',{'class':['chip',Y?'active':''],'title':Y?p3(0x279):p3(0x181)},icon(Y?p3(0x297):'x',0xd),G);clear(I,Z(K[p3(0x156)]>=0x19,p3(0x218)),Z(K[p3(0x156)]>=0x5,p3(0x244)),Z((K[p3(0x15a)]??0x3e7)<0x3c&&(K['jitter']??0x63)<0x14,p3(0x1ab)),Z((K['ping']??0x3e7)<0x96&&(K['up']??0x0)>=0x3,p3(0x13a)),Z((K['up']??0x0)>=0x6,'Стрим\x201080p'));}async function r(){const p4=O,K=await api[p4(0x211)](p4(0x275))[p4(0x19f)](()=>[]);clear(u,K['length']?h(p4(0x231),{'class':p4(0x231)},h(p4(0x21b),h('tr',h('th',p4(0x151)),h('th',{'class':p4(0x20f)},p4(0x1e4)),h('th',{'class':'num'},p4(0x240)),h('th',{'class':'num'},'Пинг'),h('th',{'class':p4(0x20f)},p4(0x18b)),h('th',p4(0x29c)),h('th',p4(0x1b8)))),h(p4(0x17d),K[p4(0x259)](Z=>h('tr',h('td',dateTime(Z['at'])),h('td',{'class':'num'},h('b',mbps(Z[p4(0x1b4)])),p4(0x195)),h('td',{'class':'num'},mbps(Z[p4(0x266)]),p4(0x195)),h('td',{'class':'num'},ms(Z[p4(0x15a)]),p4(0x282)),h('td',{'class':p4(0x20f)},ms(Z[p4(0x29a)]),p4(0x282)),h('td',{'class':p4(0x222)},[Z[p4(0x1a8)],Z['ip']][p4(0x155)](Boolean)['join']('\x20·\x20')),h('td',{'class':p4(0x222)},Z['adapter']||''))))):h('div',{'class':p4(0x176)},'Здесь\x20появятся\x20результаты\x20замеров.'));}return r(),{'el':y};}function S(X,F,U){const p5=B,f=h(p5(0x1d4),{'class':p5(0x25d)},'—'),i=h(p5(0x1d4),{'class':p5(0x252)},F),s=h(p5(0x1d4),{'class':p5(0x295)},h(p5(0x1d4),{'class':p5(0x1a2)},icon(U,0xf),X),f,i);return{'el':s,'set'(M,I){const p6=p5;f[p6(0x22e)]=M==null?'—':F==='мс'?ms(M):mbps(M),i[p6(0x22e)]=I&&I!=='live'?F+p6(0x1a9)+I:F,s[p6(0x161)][p6(0x168)](p6(0x26f),I===p6(0x26f));},'active'(M){const p7=p5;s[p7(0x161)][p7(0x168)]('on',!!M);}};}function j(){const p8=B;let X=null;const F=input({'value':localStorage[p8(0x1b5)]('net-host')||p8(0x18e),'placeholder':p8(0x283),'cls':p8(0x215),'onEnter':()=>I('ping')}),U=select([[0x4,p8(0x24b)],[0xa,p8(0x1d7)],[0x1e,p8(0x18f)],[0x0,p8(0x19a)]],0xa),f=h('div',{'class':'col'}),i=h(p8(0x1d4),{'class':'row\x20wrap'}),s=btn('Стоп',{'icon':'square','cls':'hidden','onClick':()=>X?.['abort']()}),M=h('div',{'class':p8(0x24e)},h(p8(0x1d4),{'class':p8(0x23b)},h(p8(0x1d4),{'class':p8(0x217)},F,U,btn('Пинг',{'icon':p8(0x1b1),'cls':p8(0x27b),'onClick':()=>I('ping')}),btn('Трассировка',{'icon':'route','onClick':()=>I(p8(0x1fe))}),btn(p8(0x209),{'icon':p8(0x1c0),'onClick':()=>I(p8(0x286))}),s),i),f);api['get']('/net/adapters')[p8(0x242)](H=>{const p9=p8,c=H['find'](Q=>Q[p9(0x27b)])?.[p9(0x233)][p9(0x261)](Q=>!Q[p9(0x21a)](':'));clear(i,[[p9(0x18e),'Cloudflare'],[p9(0x1ca),'Google\x20DNS'],['ya.ru',p9(0x184)],[p9(0x1bb),'Google'],...c?[[c,p9(0x15d)]]:[]][p9(0x259)](([Q,r])=>h(p9(0x166),{'class':'chip','onClick':()=>{const pp=p9;F[pp(0x253)]=Q,I(pp(0x15a));}},r,h(p9(0x166),{'class':'tiny\x20muted'},Q))));})[p8(0x19f)](()=>{});async function I(H){const pE=p8,c=F[pE(0x253)][pE(0x213)]();if(!c)return;localStorage['setItem']('net-host',c),X?.[pE(0x1e8)]();const Q=X=new AbortController();s['classList']['remove']('hidden');try{if(H===pE(0x15a))await u(c,Q['signal']);else{if(H===pE(0x1fe))await q(c,Q[pE(0x206)]);else await y(c);}}finally{X===Q&&(X=null,s[pE(0x161)][pE(0x247)](pE(0x249)));}}async function u(H,c){const po=p8,Q=[],r=[];let K=0x0,Z=0x0;const Y=h('div',{'class':po(0x2a1)},h('b','Пинг\x20'+H),h(po(0x166),{'class':po(0x222)})),G=h(po(0x1d4),{'class':'net-stats'}),A=h(po(0x1d4),{'class':po(0x171)}),v=h('div',{'class':'net-log\x20mono\x20small'});clear(f,h(po(0x1d4),{'class':po(0x23b)},Y,G,A,v));const V=()=>{const pl=po,a=Q[pl(0x155)](L=>L!=null),d=a[pl(0x17c)]?a[pl(0x183)]((L,w)=>L+w,0x0)/a[pl(0x17c)]:null,C=a[pl(0x17c)]>0x1?a['slice'](0x1)[pl(0x183)]((L,w,R)=>L+Math[pl(0x29e)](w-a[R]),0x0)/(a['length']-0x1):null;clear(G,[[pl(0x157),K],['Потеряно',Z+'\x20('+(K?Math[pl(0x18c)](Z/K*0x64):0x0)+'%)'],['Мин',a[pl(0x17c)]?Math[pl(0x1cb)](...a)+'\x20мс':'—'],[pl(0x1f2),d!=null?ms(d)+pl(0x282):'—'],['Макс',a['length']?Math['max'](...a)+pl(0x282):'—'],['Джиттер',C!=null?ms(C)+pl(0x282):'—']][pl(0x259)](([L,w])=>h(pl(0x1d4),h('div',{'class':pl(0x252)},L),h('b',String(w))))),clear(A,sparkline(Q[pl(0x27a)](-0x78)[pl(0x259)](L=>L??0x0),{'height':0x32,'raw':Q[pl(0x27a)](-0x78),'times':r[pl(0x27a)](-0x78),'label':pl(0x25e)+H,'fmt':L=>ms(L)+'\x20мс','nullText':'потерян'}));};await P(po(0x1e9),{'host':H,'count':+U['value']},a=>{const pD=po;if(a['t']==='start')Y[pD(0x234)][pD(0x22e)]=a['ip']!==H?a['ip']:'';else{if(a['t']==='reply'){K++;if(!a['ok'])Z++;Q['push'](a['ok']?a['ms']:null),r[pD(0x255)](Date['now']()),v[pD(0x14e)](h(pD(0x1d4),{'class':a['ok']?'':pD(0x1ea)},'#'+a['seq']+'\x20\x20'+(a['ok']?a['ms']+pD(0x23a)+(a[pD(0x1ac)]??'—'):a['status'])));while(v[pD(0x1da)]>0xc8)v[pD(0x234)][pD(0x29f)]();V();}}},c);}async function q(H,c){const pW=p8,Q=new Map(),r=h(pW(0x17d)),K=h('div',{'class':pW(0x2a1)},h('b','Трассировка\x20до\x20'+H),h('span',{'class':'small\x20muted'}),h(pW(0x1d4),{'class':pW(0x215)}),btn('Копировать',{'icon':pW(0x216),'cls':'sm','onClick':()=>copy([...Q[pW(0x1ff)]()]['map'](Y=>Y[pW(0x1f9)]())[pW(0x1a4)]('\x0a'))})),Z=h(pW(0x1d4),{'class':pW(0x252)},pW(0x1b0));clear(f,h(pW(0x1d4),{'class':pW(0x23b)},K,h('table',{'class':pW(0x231)},h(pW(0x21b),h('tr',h('th','#'),h('th',pW(0x214)),h('th',pW(0x19c)),h('th',{'class':pW(0x20f)},'1'),h('th',{'class':pW(0x20f)},'2'),h('th',{'class':pW(0x20f)},'3'))),r),Z)),await P(pW(0x13e),{'host':H,'maxHops':0x1e},Y=>{const pJ=pW;if(Y['t']==='start')K['children'][0x1]['textContent']=Y['ip']!==H?Y['ip']:'';else{if(Y['t']==='hop'){const G=h('td',{'class':'small\x20muted\x20ellipsis','style':{'maxWidth':pJ(0x28c)}}),A=h('tr',{'class':Y[pJ(0x1ae)]?pJ(0x298):''},h('td',Y['hop']),h('td',{'class':pJ(0x13b)},Y['ip']||'*',Y[pJ(0x14d)]?h('span',{'class':pJ(0x252)},pJ(0x1f4)):null),G,Y[pJ(0x1a1)][pJ(0x259)](V=>h('td',{'class':'num\x20mono'},V==null?'*':ms(V)+pJ(0x282)))),v={'tr':A,'name':G,'text':()=>Y[pJ(0x20e)]+'\x09'+(Y['ip']||'*')+'\x09'+G[pJ(0x22e)]+'\x09'+Y[pJ(0x1a1)][pJ(0x259)](V=>V==null?'*':ms(V)+'\x20мс')[pJ(0x1a4)]('\x09')};Q[pJ(0x288)](Y['hop'],v),r[pJ(0x189)](A);}else{if(Y['t']===pJ(0x14a)){const V=Q['get'](Y['hop']);if(V)V[pJ(0x14a)][pJ(0x22e)]=Y['name'];}else{if(Y['t']===pJ(0x229))Z['textContent']=Y[pJ(0x1ae)]?pJ(0x254):pJ(0x221);}}}},c);}async function y(H){const pz=p8;clear(f,h(pz(0x1d4),{'class':'card\x20row'},h(pz(0x166),{'class':pz(0x241)}),pz(0x246)+H+'…'));const c=await guard(()=>api[pz(0x245)](pz(0x26a),{'host':H}));if(!c)return clear(f);clear(f,h(pz(0x1d4),{'class':pz(0x23b)},h('b',pz(0x210)+H),c[pz(0x17c)]?h(pz(0x1d4),{'class':pz(0x22a)},c['map'](Q=>h(pz(0x1d4),{'class':'item'},icon(pz(0x1c0)),h('b',{'class':'mono'},Q[pz(0x1aa)]),h('span',Q['name']),[0x50,0x1f90,0x1f40,0x22b8,0x1388][pz(0x21a)](Q[pz(0x1aa)])?btn(pz(0x20a),{'cls':pz(0x280),'icon':'external-link','onClick':()=>window[pz(0x21d)][pz(0x13d)](pz(0x267),'http://'+H+':'+Q[pz(0x1aa)])}):[0x1bb,0x20fb]['includes'](Q[pz(0x1aa)])?btn(pz(0x20a),{'cls':'sm\x20ghost','icon':pz(0x226),'onClick':()=>window['omni']['invoke'](pz(0x267),pz(0x141)+H+':'+Q['port'])}):null))):h(pz(0x1d4),{'class':pz(0x176)},pz(0x293))));}return{'el':M};}function g(){const pP=B;let X=[],F=[],U=null;const f=h('div',{'class':pP(0x24e)}),i=h('div');async function s(){const pn=pP;[X,F]=await Promise['all']([api['get'](pn(0x16e)),F[pn(0x17c)]?F:api['get'](pn(0x272))]);const q=X['filter'](y=>y['up']&&y[pn(0x24a)]>=0x0);if(!q[pn(0x1fb)](y=>y[pn(0x24a)]===U))U=(q[pn(0x261)](y=>y['primary'])||q[0x0])?.[pn(0x24a)]??null;M();}function M(){const pS=pP,q=X['filter'](K=>K['up']&&K[pS(0x24a)]>=0x0),y=X['find'](K=>K[pS(0x24a)]===U),H=(y?.['dns']||[])[pS(0x1a4)](',\x20'),c=K=>y&&K['servers']['filter'](Z=>!Z[pS(0x21a)](':'))['every'](Z=>y[pS(0x187)][pS(0x21a)](Z))&&y[pS(0x200)],Q=input({'placeholder':'Основной,\x20например\x201.1.1.1','cls':pS(0x13b)}),r=input({'placeholder':pS(0x2a4),'cls':pS(0x13b)});clear(f,h('div',{'class':'banner'},icon('shield'),h('div','Смена\x20DNS\x20меняет\x20настройки\x20сетевого\x20адаптера\x20Windows\x20—\x20понадобятся\x20права\x20администратора,\x20Windows\x20покажет\x20запрос.\x20Вернуть\x20как\x20было\x20—\x20кнопка\x20«Автоматически».')),h(pS(0x1d4),{'class':pS(0x23b)},h(pS(0x1d4),{'class':pS(0x217)},h('b','Адаптер'),select(q[pS(0x259)](K=>[K['index'],''+K['name']+(K['primary']?pS(0x238):'')+(K['virtual']?'\x20(виртуальный)':'')]),U,K=>{U=+K,M();},pS(0x215)),btn(pS(0x1eb),{'icon':pS(0x1ce),'cls':'sm','onClick':()=>guard(async()=>{const pj=pS,K=await api['post'](pj(0x191));toast(K['ok']?pj(0x256):pj(0x27c),K['ok']?'':K[pj(0x24f)],K['ok']?'success':pj(0x198));})})),y?h('div',{'class':'kv'},h(pS(0x1d4),pS(0x2a3)),h(pS(0x1d4),h('b',{'class':pS(0x13b)},H||'нет'),h(pS(0x166),{'class':pS(0x222)},y['dnsStatic']?pS(0x243):pS(0x281))),h('div',pS(0x214)),h(pS(0x1d4),{'class':pS(0x29d)},[...y['ipv4'],...y[pS(0x23e)][pS(0x27a)](0x0,0x1)]['join'](',\x20')||'—'),h('div','Шлюз'),h('div',{'class':pS(0x29d)},y[pS(0x233)]['join'](',\x20')||'—'),h('div',pS(0x1b7)),h('div',{'class':pS(0x22c)},''+y['type']+(y[pS(0x2a0)]>0x0?'\x20·\x20'+num(y['speed']/0xf4240)+'\x20Мбит/с':'')+pS(0x1a9)+y['description'])):h(pS(0x1d4),{'class':pS(0x176)},pS(0x1d8))),h(pS(0x1d4),{'class':pS(0x1fd)},h(pS(0x1d4),{'class':['card\x20col\x20net-dns',y&&!y[pS(0x200)]&&'on']},h('b',pS(0x188)),h(pS(0x1d4),{'class':'small\x20muted'},pS(0x1f7)),h(pS(0x1d4),{'class':pS(0x215)}),btn(pS(0x16f),{'cls':'sm','icon':pS(0x20c),'onClick':()=>I([])})),F['map'](K=>h('div',{'class':[pS(0x23f),c(K)&&'on']},h('div',{'class':pS(0x2a1)},h('b',K[pS(0x14a)]),c(K)?h(pS(0x166),{'class':pS(0x289)},pS(0x273)):null),h(pS(0x1d4),{'class':pS(0x222)},K[pS(0x262)]),h(pS(0x1d4),{'class':'mono\x20tiny\x20muted'},K[pS(0x17b)]['filter'](Z=>!Z[pS(0x21a)](':'))[pS(0x1a4)](pS(0x1a9))),h(pS(0x1d4),{'class':pS(0x215)}),btn(pS(0x16f),{'cls':'sm','icon':pS(0x297),'onClick':()=>I(K[pS(0x17b)],K['name'])}))),h(pS(0x1d4),{'class':pS(0x23f)},h('b','Свои\x20серверы'),Q,r,btn(pS(0x16f),{'cls':'sm','icon':pS(0x297),'onClick':()=>I([Q['value'],r['value']][pS(0x155)](K=>K[pS(0x213)]()),'свои')}))),h(pS(0x1d4),{'class':'card\x20col'},h(pS(0x1d4),{'class':'card-head'},h('h3',pS(0x251)),h('div',{'class':pS(0x1de)},btn(pS(0x1af),{'icon':pS(0x292),'cls':pS(0x23c),'onClick':u}))),h('div',{'class':'small\x20muted'},pS(0x143)),i));}async function I(q,y){const pg=pP,H=await guard(()=>api[pg(0x245)](pg(0x237),{'index':U,'servers':q}));if(!H)return;X=H,toast(pg(0x1c4),q['length']?y+':\x20'+q[pg(0x155)](c=>!c[pg(0x21a)](':'))['join'](',\x20'):pg(0x26d),pg(0x268)),M();}async function u(){const pm=pP,q=X['find'](G=>G[pm(0x24a)]===U),y=(q?.[pm(0x187)]||[])[pm(0x155)](G=>!G['includes'](':')),H=[...new Set([...y,...F[pm(0x259)](G=>G['servers'][0x0])])];clear(i,h('div',{'class':pm(0x2a1)},h('span',{'class':'spinner'}),pm(0x1f3)));const c=await guard(()=>api[pm(0x245)](pm(0x185),{'servers':H}));if(!c)return clear(i);const Q=G=>F[pm(0x261)](A=>A['servers'][pm(0x21a)](G))?.[pm(0x14a)]||(y[pm(0x21a)](G)?pm(0x1ec):G),K=c[pm(0x220)]((G,A)=>(G['ms']??0x3b9aca00)-(A['ms']??0x3b9aca00)),Z=Math[pm(0x28e)](...K[pm(0x259)](G=>G['ms']||0x0),0x1),Y=K[pm(0x261)](G=>G['ms']!=null&&F[pm(0x1fb)](A=>A[pm(0x17b)][0x0]===G['server']));clear(i,h(pm(0x1d4),{'class':pm(0x24e),'style':{'gap':'6px'}},K[pm(0x259)](G=>h(pm(0x1d4),{'class':pm(0x2a2)},h('span',{'class':pm(0x270)},h('b',Q(G[pm(0x24d)])),h('span',{'class':pm(0x16d)},'\x20\x20'+G['server'])),h(pm(0x1d4),{'class':pm(0x203)},h('i',{'style':{'width':G['ms']?Math[pm(0x28e)](0x3,G['ms']/Z*0x64)+'%':'0%'}})),h(pm(0x166),{'class':pm(0x29d),'style':{'textAlign':'right'}},G['ms']!=null?ms(G['ms'])+'\x20мс':pm(0x1f5)))),Y?h(pm(0x1d4),{'class':pm(0x1bc)},btn(pm(0x277)+Q(Y['server']),{'icon':pm(0x205),'cls':pm(0x23c),'onClick':()=>{const px=pm,G=F[px(0x261)](A=>A[px(0x17b)][0x0]===Y['server']);I(G[px(0x17b)],G[px(0x14a)]);}})):null));}return s()[pP(0x19f)](q=>clear(f,h(pP(0x1d4),{'class':pP(0x17a)},q[pP(0x1b2)]))),{'el':f,'onShow':()=>s()[pP(0x19f)](()=>{})};}function m(){const pX=B;let X=null,F='';const U=new Set(),f=h('div',{'class':'col'}),i=h('div',{'class':'col'},h('div',{'class':'row'},h(pX(0x1d4),{'class':pX(0x1d2)},icon(pX(0x196)),input({'placeholder':pX(0x197),'onInput':u=>{F=u['toLowerCase'](),M();}})),btn(pX(0x1e0),{'icon':'refresh-cw','cls':'sm','onClick':s})),f);async function s(u){const pF=pX;clear(f,h(pF(0x1d4),{'class':pF(0x21e)},h('span',{'class':pF(0x241)}),pF(0x190))),X=await guard(()=>u?api[pF(0x245)]('/net/wifi/elevated'):api['get']('/net/wifi')),M();}function M(){const pU=pX;if(!X)return clear(f);if(!X[pU(0x167)])return clear(f,h(pU(0x1d4),{'class':pU(0x17a)},empty(pU(0x17f),'Wi-Fi\x20недоступен',X[pU(0x1ba)])));const u=X['profiles'][pU(0x155)](q=>!F||q[pU(0x14a)][pU(0x227)]()[pU(0x21a)](F)||q[pU(0x15f)][pU(0x227)]()['includes'](F));clear(f,X['needAdmin']?h(pU(0x1d4),{'class':pU(0x16a)},icon(pU(0x290)),h('div',{'class':pU(0x215)},pU(0x25b)),btn(pU(0x152),{'cls':pU(0x19b),'icon':pU(0x235),'onClick':()=>s(!![])})):null,u['length']?h('div',{'class':pU(0x17a),'style':{'padding':0x0}},h(pU(0x231),{'class':pU(0x231)},h(pU(0x21b),h('tr',h('th',pU(0x1b8)),h('th',pU(0x212)),h('th',pU(0x1c1)),h('th',''))),h(pU(0x17d),u[pU(0x259)](q=>{const pf=pU,y=U['has'](q[pf(0x14a)]);return h('tr',h('td',h(pf(0x1d4),{'class':pf(0x2a1)},icon(q[pf(0x285)]?pf(0x16c):pf(0x223),0xf),h('b',q['name']),q[pf(0x285)]?h(pf(0x166),{'class':pf(0x289)},pf(0x1bd)):null),q[pf(0x15f)]!==q[pf(0x14a)]?h('div',{'class':pf(0x252)},pf(0x27f)+q['ssid']):null,h('div',{'class':pf(0x252)},''+q[pf(0x291)]+(q['auto']?pf(0x192):''))),h('td',{'class':'small'},q['auth'],q[pf(0x149)]&&q[pf(0x149)]!=='none'?h(pf(0x1d4),{'class':'tiny\x20muted'},q[pf(0x149)]):null),h('td',{'class':pf(0x13b)},q['key']==null?h('span',{'class':pf(0x176)},q[pf(0x15c)]?'скрыт\x20Windows':q['auth']==='Открытая'?pf(0x1e7):'—'):y?q['key']:pf(0x1e5)),h('td',{'style':{'whiteSpace':'nowrap','textAlign':pf(0x150)}},q[pf(0x236)]!=null?iconBtn(y?pf(0x21c):pf(0x1d6),y?'Скрыть':pf(0x1a5),()=>{const pi=pf;y?U['delete'](q[pi(0x14a)]):U[pi(0x247)](q[pi(0x14a)]),M();}):null,q['key']!=null?iconBtn(pf(0x216),pf(0x1f6),()=>copy(q[pf(0x236)],'Пароль\x20скопирован')):null,iconBtn(pf(0x16b),pf(0x219),()=>I(q))));})))):h(pU(0x1d4),{'class':pU(0x176)},pU(0x276)));}async function I(u){const ps=pX,q=Q=>String(Q)['replace'](/([\\;,:"])/g,ps(0x20d)),y=u[ps(0x202)]==='Открытая'?'nopass':u['auth']===ps(0x1fc)?ps(0x1fc):'WPA';if(y!==ps(0x1c7)&&u[ps(0x236)]==null)return toast(ps(0x201),'Сначала\x20покажите\x20пароли\x20с\x20правами\x20администратора','warning');const H='WIFI:T:'+y+ps(0x19e)+q(u[ps(0x15f)])+';'+(y!==ps(0x1c7)?'P:'+q(u[ps(0x236)])+';':'')+';',c=await guard(()=>api[ps(0x245)](ps(0x140),{'text':H}));if(!c)return;modal({'title':ps(0x159)+u['ssid']+'»','icon':ps(0x16b),'body':h('div',{'class':'col','style':{'alignItems':ps(0x204)}},h(ps(0x1d4),{'class':ps(0x175),'html':c[ps(0x14f)]}),h(ps(0x1d4),{'class':ps(0x222),'style':{'textAlign':ps(0x204)}},ps(0x199)))});}return s(),{'el':i};}function x(){const pM=B;let X=null,F=new Map(),U=null,f=null,i={};const s=h(pM(0x1d4),{'class':'progress'},h('i',{'style':{'width':'0%'}})),M=h('div',{'class':pM(0x222)},pM(0x1a7)),I=h(pM(0x1d4)),u=h(pM(0x166)),q=btn(pM(0x296),{'icon':'radar','cls':pM(0x27b),'onClick':()=>X?X[pM(0x1e8)]():c()}),y=btn(pM(0x26e),{'icon':pM(0x230),'cls':'sm','onClick':A}),H=h(pM(0x1d4),{'class':pM(0x24e)},h(pM(0x1d4),{'class':pM(0x23b)},h(pM(0x1d4),{'class':'row\x20wrap'},q,u,h(pM(0x1d4),{'class':pM(0x215)}),y),s,M),I);api[pM(0x211)](pM(0x16e))[pM(0x242)](v=>{const pI=pM,V=v[pI(0x155)](d=>d['up']&&d[pI(0x1fa)]['length']);f=(V['find'](d=>d[pI(0x27b)])||V[0x0])?.['id']||null,clear(u,select(V[pI(0x259)](d=>[d['id'],d[pI(0x14a)]+pI(0x13f)+d[pI(0x1fa)][0x0]]),f,a=>f=a));})[pM(0x19f)](()=>{}),api[pM(0x1a6)][pM(0x22a)]('netdevices')['then'](v=>{const pu=pM;i=Object[pu(0x173)](v[pu(0x259)](V=>[V['id'],V[pu(0x14a)]])),Y();})[pM(0x19f)](()=>{});async function c(){const pq=pM;X=new AbortController(),F=new Map(),clear(q,icon('square'),h('span',pq(0x299))),await P(pq(0x1db),{'adapterId':f},V=>{const py=pq;if(V['t']==='start')U=V,M['textContent']=V[py(0x278)]+py(0x25a)+V['network']+',\x20адресов\x20'+V[py(0x160)]+(V['limited']?py(0x1b9):'');else{if(V['t']===py(0x203))s[py(0x207)][py(0x22f)]['width']=V['done']/V['total']*0x64+'%';else{if(V['t']==='device'){const a=F[py(0x211)](V['ip'])||{'ip':V['ip']};for(const [d,C]of Object[py(0x146)](V))if(d!=='t'&&C!==null&&C!==undefined)a[d]=C;F['set'](V['ip'],a),r();}else{if(V['t']===py(0x229))M['textContent']+=py(0x1d3)+V['count'];}}}},X['signal']),X=null,s['firstChild'][pq(0x22f)][pq(0x178)]='0%',clear(q,icon('radar'),h(pq(0x166),pq(0x163))),Y();}let Q=0x0;const r=()=>{clearTimeout(Q),Q=setTimeout(Y,0x78);},K=v=>(v[pM(0x1a3)]||v['ip'])[pM(0x172)](/[^0-9A-Fa-f.]/g,''),Z=v=>v[pM(0x1c3)]('.')[pM(0x183)]((V,d)=>V*0x100+ +d,0x0);function Y(){const pH=pM,v=[...F[pH(0x1ff)]()][pH(0x220)]((V,d)=>Z(V['ip'])-Z(d['ip']));if(!v[pH(0x17c)])return clear(I,X?null:h(pH(0x1d4),{'class':pH(0x17a)},empty(pH(0x1a0),pH(0x1ed),'Проверка\x20занимает\x205–15\x20секунд.')));clear(I,h(pH(0x1d4),{'class':pH(0x17a),'style':{'padding':0x0}},h(pH(0x231),{'class':pH(0x231)},h(pH(0x21b),h('tr',h('th',pH(0x1c5)),h('th','IP'),h('th',pH(0x15b)),h('th',{'class':'num'},pH(0x1c9)),h('th',''))),h(pH(0x17d),v[pH(0x259)](V=>{const pc=pH,a=i[K(V)]||(V['self']?'Этот\x20компьютер\x20('+(V[pc(0x14a)]||'')+')':V[pc(0x250)]?pc(0x15d):V[pc(0x14a)]||''),C=V['self']?pc(0x1ee):V[pc(0x250)]?pc(0x1be):V[pc(0x28a)]?pc(0x1b6):'circle-dot';return h('tr',{'class':V['self']?pc(0x298):''},h('td',h(pc(0x1d4),{'class':pc(0x2a1)},icon(C,0xf),h('b',a||h(pc(0x166),{'class':pc(0x145)},pc(0x180)))),h(pc(0x1d4),{'class':pc(0x252)},[V[pc(0x14a)]&&a!==V[pc(0x14a)]?V[pc(0x14a)]:null,V[pc(0x1f1)],V['randomMac']?'случайный\x20MAC\x20—\x20скорее\x20всего\x20телефон\x20или\x20ноутбук':null,V[pc(0x15a)]===![]?'не\x20отвечает\x20на\x20ping':null]['filter'](Boolean)['join']('\x20·\x20'))),h('td',{'class':'mono'},V['ip']),h('td',{'class':pc(0x29d)},V[pc(0x1a3)]||'—'),h('td',{'class':pc(0x27e)},V['rtt']!=null?V[pc(0x1a1)]+pc(0x282):'—'),h('td',{'style':{'whiteSpace':pc(0x142),'textAlign':pc(0x150)}},iconBtn(pc(0x1f0),pc(0x158),async()=>{const pQ=pc,L=await promptDialog(pQ(0x27d),i[K(V)]||a,pQ(0x26b));if(L===null)return;i[K(V)]=L,await api['store'][pQ(0x29b)]('netdevices',{'id':K(V),'name':L,'ip':V['ip'],'mac':V[pQ(0x1a3)]||null})['catch'](()=>{}),Y();}),iconBtn(pc(0x1c0),pc(0x209),()=>G(V)),iconBtn(pc(0x208),pc(0x239),()=>window['omni'][pc(0x13d)](pc(0x267),pc(0x1c2)+V['ip'])),V[pc(0x1a3)]&&!V[pc(0x186)]?iconBtn(pc(0x28f),pc(0x14b),()=>guard(async()=>{const pr=pc;await api['post'](pr(0x1ad),{'mac':V[pr(0x1a3)]}),toast('Пакет\x20пробуждения\x20отправлен',V['mac'],pr(0x268));})):null,iconBtn(pc(0x216),'Копировать\x20IP',()=>copy(V['ip']))));})))));}async function G(v){const pK=pM,V=h(pK(0x1d4),{'class':pK(0x2a1)},h(pK(0x166),{'class':pK(0x241)}),pK(0x1e3));modal({'title':pK(0x1dd)+v['ip'],'icon':'door-open','body':V});const a=await api['post']('/net/ports',{'host':v['ip']})[pK(0x19f)](C=>({'error':C[pK(0x1b2)]}));if(a[pK(0x17e)])return clear(V,a['error']);clear(V,a['length']?h('div',{'class':pK(0x22a)},a['map'](C=>h(pK(0x1d4),{'class':pK(0x294)},h('b',{'class':pK(0x13b)},C['port']),h(pK(0x166),C[pK(0x14a)]),[0x50,0x1f90,0x1f40,0x1bb,0x20fb][pK(0x21a)](C['port'])?btn(pK(0x20a),{'cls':pK(0x280),'icon':pK(0x226),'onClick':()=>window[pK(0x21d)][pK(0x13d)](pK(0x267),([0x1bb,0x20fb][pK(0x21a)](C[pK(0x1aa)])?pK(0x18a):pK(0x20b))+pK(0x182)+v['ip']+':'+C[pK(0x1aa)])}):null))):h(pK(0x1d4),{'class':pK(0x176)},'Открытых\x20популярных\x20портов\x20нет.'));}async function A(){const pZ=pM,v=[...F[pZ(0x1ff)]()]['filter'](V=>V[pZ(0x1a3)]&&!V[pZ(0x28a)]&&!V[pZ(0x1f1)]&&!V[pZ(0x186)]);if(!v['length'])return toast(pZ(0x1bf),pZ(0x28d),'info');y['disabled']=!![];for(const V of v){try{const a=await api[pZ(0x211)](pZ(0x193)+encodeURIComponent(V[pZ(0x1a3)]));V[pZ(0x1f1)]=a[pZ(0x1f1)]||pZ(0x177),Y();}catch(C){toast(pZ(0x1d9),C['message'],pZ(0x198));break;}await new Promise(L=>setTimeout(L,0x44c));}y[pZ(0x225)]=![];}return Y(),{'el':H};}z(),this['open']=X=>{const pY=B;X?.[pY(0x1f8)]&&TABS[pY(0x1fb)](([F])=>F===X[pY(0x1f8)])&&(tab=X['tab'],J['set'](tab),z());};},'show'(o){const pG=k;this[pG(0x153)]?.(o);}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  tabs,
+  guard,
+  toast,
+  input,
+  select,
+  copy,
+  seg,
+  dateTime,
+  empty,
+  modal,
+  promptDialog,
+  sparkline,
+  num,
+} from '../ui.js';
+let tab = 'speed';
+const TABS = [
+    ['speed', 'Скорость', 'gauge'],
+    ['ping', 'Пинг и трассировка', 'route'],
+    ['dns', 'DNS', 'server'],
+    ['wifi', 'Пароли Wi-Fi', 'wifi'],
+    ['lan', 'Устройства в сети', 'network'],
+  ],
+  mbps = (o) => (o == null ? '—' : o >= 100 ? o.toFixed(0) : o >= 10 ? o.toFixed(1) : o.toFixed(2)),
+  ms = (o) => (o == null ? '—' : o < 10 ? o.toFixed(1) : Math.round(o));
+export default {
+  async mount(root, { params: params }) {
+    const D = h('div'),
+      W = {},
+      J = tabs(TABS, tab, (X) => {
+        tab = X;
+        z();
+      });
+    clear(
+      root,
+      pageHead(
+        'network',
+        'Сеть',
+        'Скорость интернета, пинг и трассировка, DNS, пароли Wi-Fi и устройства в локальной сети'
+      ),
+      J,
+      D
+    );
+    function z() {
+      W[tab] ||= {
+        speed: n,
+        ping: j,
+        dns: g,
+        wifi: m,
+        lan: x,
+      }[tab]();
+      clear(D, W[tab].el);
+      W[tab].onShow?.();
+    }
+    async function P(X, F, U, f) {
+      try {
+        await api.stream(
+          X,
+          F,
+          (i) => {
+            if (i.t === 'err') throw new Error(i.v);
+            U(i);
+          },
+          f
+        );
+        return true;
+      } catch (error) {
+        if (error.name !== 'AbortError') toast('Ошибка', error.message, 'error', null, 7000);
+        return false;
+      }
+    }
+    function n() {
+      let X = null,
+        F = 10;
+      const U = {
+          ping: S('Пинг', 'мс', 'activity'),
+          down: S('Загрузка', 'Мбит/с', 'arrow-down-circle'),
+          up: S('Отдача', 'Мбит/с', 'arrow-up-circle'),
+        },
+        f = h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Нажмите «Начать» — тест займёт около 30 секунд'
+        ),
+        i = h(
+          'div',
+          {
+            class: 'progress',
+          },
+          h('i', {
+            style: {
+              width: '0%',
+            },
+          })
+        ),
+        netChartElement = h('div', {
+          class: 'net-chart',
+        }),
+        M = h('div', {
+          class: 'small muted',
+        }),
+        I = h('div', {
+          class: 'row wrap',
+        }),
+        u = h('div'),
+        q = btn('Начать', {
+          icon: 'play',
+          cls: 'primary lg',
+          onClick: () => (X ? c() : H()),
+        }),
+        y = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'net-gauges',
+              },
+              U.ping.el,
+              U.down.el,
+              U.up.el
+            ),
+            netChartElement,
+            i,
+            h(
+              'div',
+              {
+                class: 'row wrap',
+              },
+              q,
+              seg(
+                [
+                  [6, 'Быстро'],
+                  [10, 'Обычно'],
+                  [20, 'Точно'],
+                ],
+                F,
+                (K) => (F = +K)
+              ),
+              h('div', {
+                class: 'grow',
+              }),
+              f
+            ),
+            M,
+            I,
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Сервер — ближайший узел Cloudflare (speed.cloudflare.com); если он недоступен — Hetzner или OVH (там измеряется только загрузка). Если включён VPN или Game Booster, измеряется скорость через него.'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'card-head',
+              },
+              h('h3', 'История замеров'),
+              h(
+                'div',
+                {
+                  class: 'actions',
+                },
+                iconBtn('trash-2', 'Очистить историю', () =>
+                  guard(async () => {
+                    await api.del('/net/speed/history');
+                    r();
+                  })
+                )
+              )
+            ),
+            u
+          )
+        );
+      async function H() {
+        X = new AbortController();
+        clear(q, icon('square'), h('span', 'Остановить'));
+        for (const v of Object.values(U)) v.set(null);
+        clear(I);
+        const K = [],
+          Z = [];
+        let Y = '';
+        const G = {},
+          A = await P(
+            '/net/speed',
+            {
+              seconds: F,
+            },
+            (V) => {
+              if (V.t === 'info')
+                M.textContent =
+                  (V.cloudflare === false
+                    ? 'Сервер ' + V.server + ' (Cloudflare недоступен — запасной)'
+                    : 'Сервер Cloudflare ' +
+                      (V.colo || '?') +
+                      ' · ваш IP ' +
+                      (V.ip || '?') +
+                      (V.loc ? ' (' + V.loc + ')' : '')) +
+                  (V.direct
+                    ? ' · напрямую, мимо VPN/прокси (через него сервер замера не открылся)'
+                    : '');
+              else {
+                if (V.t === 'phase') {
+                  Y = V.v;
+                  f.textContent = {
+                    ping: 'Измеряю задержку…',
+                    download: 'Загрузка…',
+                    upload: 'Отдача…',
+                  }[V.v];
+                  for (const [a, d] of Object.entries(U))
+                    d.active(
+                      a ===
+                        {
+                          ping: 'ping',
+                          download: 'down',
+                          upload: 'up',
+                        }[V.v]
+                    );
+                  K.length = 0;
+                  Z.length = 0;
+                } else {
+                  if (V.t === 'ping')
+                    (U.ping.set(V.ms, 'live'),
+                      (i.firstChild.style.width = Math.min(100, (V.n / 13) * 100) + '%'));
+                  else {
+                    if (V.t === 'latency')
+                      ((G.ping = V.ping),
+                        (G.jitter = V.jitter),
+                        U.ping.set(V.ping, 'джиттер ' + ms(V.jitter) + ' мс'));
+                    else {
+                      if (V.t === 'progress')
+                        (K.push(V.mbps),
+                          Z.push(Date.now()),
+                          (Y === 'upload' ? U.up : U.down).set(V.mbps, 'live'),
+                          (i.firstChild.style.width = V.pct + '%'),
+                          clear(
+                            netChartElement,
+                            sparkline(K, {
+                              height: 60,
+                              color: Y === 'upload' ? 'var(--warn, #f59e0b)' : 'var(--accent)',
+                              times: Z,
+                              label: Y === 'upload' ? 'Отдача' : 'Загрузка',
+                              fmt: (C) => mbps(C) + ' Мбит/с',
+                            })
+                          ));
+                      else {
+                        if (V.t === 'download') ((G.down = V.mbps), U.down.set(V.mbps));
+                        else {
+                          if (V.t === 'upload') {
+                            G.up = V.mbps;
+                            G.upSkipped = V.mbps == null;
+                            if (V.mbps != null) U.up.set(V.mbps);
+                            if (V.note) toast('Отдача не измерена', V.note, 'warning');
+                          } else {
+                            if (V.t === 'done') r();
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            X.signal
+          );
+        for (const V of Object.values(U)) V.active(false);
+        i.firstChild.style.width = '0%';
+        f.textContent = A && (G.up != null || G.upSkipped) ? 'Готово' : 'Остановлено';
+        if (G.down != null) Q(G);
+        X = null;
+        clear(q, icon('play'), h('span', 'Ещё раз'));
+      }
+      function c() {
+        X?.abort();
+      }
+      function Q(K) {
+        const Z = (Y, G) =>
+          h(
+            'span',
+            {
+              class: ['chip', Y ? 'active' : ''],
+              title: Y ? 'Хватает' : 'Может не хватать',
+            },
+            icon(Y ? 'check' : 'x', 13),
+            G
+          );
+        clear(
+          I,
+          Z(K.down >= 25, 'Видео 4K'),
+          Z(K.down >= 5, 'Видео Full HD'),
+          Z((K.ping ?? 999) < 60 && (K.jitter ?? 99) < 20, 'Онлайн-игры'),
+          Z((K.ping ?? 999) < 150 && (K.up ?? 0) >= 3, 'Видеозвонки'),
+          Z((K.up ?? 0) >= 6, 'Стрим 1080p')
+        );
+      }
+      async function r() {
+        const K = await api.get('/net/speed/history').catch(() => []);
+        clear(
+          u,
+          K.length
+            ? h(
+                'table',
+                {
+                  class: 'table',
+                },
+                h(
+                  'thead',
+                  h(
+                    'tr',
+                    h('th', 'Когда'),
+                    h(
+                      'th',
+                      {
+                        class: 'num',
+                      },
+                      'Загрузка'
+                    ),
+                    h(
+                      'th',
+                      {
+                        class: 'num',
+                      },
+                      'Отдача'
+                    ),
+                    h(
+                      'th',
+                      {
+                        class: 'num',
+                      },
+                      'Пинг'
+                    ),
+                    h(
+                      'th',
+                      {
+                        class: 'num',
+                      },
+                      'Джиттер'
+                    ),
+                    h('th', 'Сервер'),
+                    h('th', 'Сеть')
+                  )
+                ),
+                h(
+                  'tbody',
+                  K.map((Z) =>
+                    h(
+                      'tr',
+                      h('td', dateTime(Z.at)),
+                      h(
+                        'td',
+                        {
+                          class: 'num',
+                        },
+                        h('b', mbps(Z.download)),
+                        ' Мбит/с'
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'num',
+                        },
+                        mbps(Z.upload),
+                        ' Мбит/с'
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'num',
+                        },
+                        ms(Z.ping),
+                        ' мс'
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'num',
+                        },
+                        ms(Z.jitter),
+                        ' мс'
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'small muted',
+                        },
+                        [Z.colo, Z.ip].filter(Boolean).join(' · ')
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'small muted',
+                        },
+                        Z.adapter || ''
+                      )
+                    )
+                  )
+                )
+              )
+            : h(
+                'div',
+                {
+                  class: 'muted small',
+                },
+                'Здесь появятся результаты замеров.'
+              )
+        );
+      }
+      r();
+      return {
+        el: y,
+      };
+    }
+    function S(X, F, U) {
+      const netValElement = h(
+          'div',
+          {
+            class: 'net-val',
+          },
+          '—'
+        ),
+        i = h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          F
+        ),
+        netGaugeElement = h(
+          'div',
+          {
+            class: 'net-gauge',
+          },
+          h(
+            'div',
+            {
+              class: 'row small muted',
+            },
+            icon(U, 15),
+            X
+          ),
+          netValElement,
+          i
+        );
+      return {
+        el: netGaugeElement,
+        set(M, I) {
+          netValElement.textContent = M == null ? '—' : F === 'мс' ? ms(M) : mbps(M);
+          i.textContent = I && I !== 'live' ? F + ' · ' + I : F;
+          netGaugeElement.classList.toggle('live', I === 'live');
+        },
+        active(M) {
+          netGaugeElement.classList.toggle('on', !!M);
+        },
+      };
+    }
+    function j() {
+      let X = null;
+      const F = input({
+          value: localStorage.getItem('net-host') || '1.1.1.1',
+          placeholder: 'Домен или IP: google.com, 192.168.1.1',
+          cls: 'grow',
+          onEnter: () => I('ping'),
+        }),
+        U = select(
+          [
+            [4, '4 раза'],
+            [10, '10 раз'],
+            [30, '30 раз'],
+            [0, 'Бесконечно'],
+          ],
+          10
+        ),
+        f = h('div', {
+          class: 'col',
+        }),
+        i = h('div', {
+          class: 'row wrap',
+        }),
+        element = btn('Стоп', {
+          icon: 'square',
+          cls: 'hidden',
+          onClick: () => X?.abort(),
+        }),
+        M = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'row wrap',
+              },
+              F,
+              U,
+              btn('Пинг', {
+                icon: 'activity',
+                cls: 'primary',
+                onClick: () => I('ping'),
+              }),
+              btn('Трассировка', {
+                icon: 'route',
+                onClick: () => I('trace'),
+              }),
+              btn('Открытые порты', {
+                icon: 'door-open',
+                onClick: () => I('ports'),
+              }),
+              element
+            ),
+            i
+          ),
+          f
+        );
+      api
+        .get('/net/adapters')
+        .then((H) => {
+          const c = H.find((Q) => Q.primary)?.gateways.find((Q) => !Q.includes(':'));
+          clear(
+            i,
+            [
+              ['1.1.1.1', 'Cloudflare'],
+              ['8.8.8.8', 'Google DNS'],
+              ['ya.ru', 'Яндекс'],
+              ['google.com', 'Google'],
+              ...(c ? [[c, 'Роутер']] : []),
+            ].map(([Q, r]) =>
+              h(
+                'span',
+                {
+                  class: 'chip',
+                  onClick: () => {
+                    F.value = Q;
+                    I('ping');
+                  },
+                },
+                r,
+                h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  Q
+                )
+              )
+            )
+          );
+        })
+        .catch(() => {});
+      async function I(H) {
+        const c = F.value.trim();
+        if (!c) return;
+        localStorage.setItem('net-host', c);
+        X?.abort();
+        const Q = (X = new AbortController());
+        element.classList.remove('hidden');
+        try {
+          if (H === 'ping') await u(c, Q.signal);
+          else {
+            if (H === 'trace') await q(c, Q.signal);
+            else await y(c);
+          }
+        } finally {
+          X === Q && ((X = null), element.classList.add('hidden'));
+        }
+      }
+      async function u(H, c) {
+        const Q = [],
+          r = [];
+        let K = 0,
+          Z = 0;
+        const Y = h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('b', 'Пинг ' + H),
+            h('span', {
+              class: 'small muted',
+            })
+          ),
+          netStatsElement = h('div', {
+            class: 'net-stats',
+          }),
+          netChartElement = h('div', {
+            class: 'net-chart',
+          }),
+          netLogElement = h('div', {
+            class: 'net-log mono small',
+          });
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            Y,
+            netStatsElement,
+            netChartElement,
+            netLogElement
+          )
+        );
+        const V = () => {
+          const a = Q.filter((L) => L != null),
+            d = a.length ? a.reduce((L, w) => L + w, 0) / a.length : null,
+            C =
+              a.length > 1
+                ? a.slice(1).reduce((L, w, R) => L + Math.abs(w - a[R]), 0) / (a.length - 1)
+                : null;
+          clear(
+            netStatsElement,
+            [
+              ['Отправлено', K],
+              ['Потеряно', Z + ' (' + (K ? Math.round((Z / K) * 100) : 0) + '%)'],
+              ['Мин', a.length ? Math.min(...a) + ' мс' : '—'],
+              ['Сред', d != null ? ms(d) + ' мс' : '—'],
+              ['Макс', a.length ? Math.max(...a) + ' мс' : '—'],
+              ['Джиттер', C != null ? ms(C) + ' мс' : '—'],
+            ].map(([L, w]) =>
+              h(
+                'div',
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  L
+                ),
+                h('b', String(w))
+              )
+            )
+          );
+          clear(
+            netChartElement,
+            sparkline(
+              Q.slice(-120).map((L) => L ?? 0),
+              {
+                height: 50,
+                raw: Q.slice(-120),
+                times: r.slice(-120),
+                label: 'Пинг ' + H,
+                fmt: (L) => ms(L) + ' мс',
+                nullText: 'потерян',
+              }
+            )
+          );
+        };
+        await P(
+          '/net/ping',
+          {
+            host: H,
+            count: +U.value,
+          },
+          (a) => {
+            if (a.t === 'start') Y.lastChild.textContent = a.ip !== H ? a.ip : '';
+            else {
+              if (a.t === 'reply') {
+                K++;
+                if (!a.ok) Z++;
+                Q.push(a.ok ? a.ms : null);
+                r.push(Date.now());
+                netLogElement.prepend(
+                  h(
+                    'div',
+                    {
+                      class: a.ok ? '' : 'net-bad',
+                    },
+                    '#' + a.seq + '  ' + (a.ok ? a.ms + ' мс  TTL ' + (a.ttl ?? '—') : a.status)
+                  )
+                );
+                while (netLogElement.childElementCount > 200) netLogElement.lastChild.remove();
+                V();
+              }
+            }
+          },
+          c
+        );
+      }
+      async function q(H, c) {
+        const Q = new Map(),
+          r = h('tbody'),
+          K = h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('b', 'Трассировка до ' + H),
+            h('span', {
+              class: 'small muted',
+            }),
+            h('div', {
+              class: 'grow',
+            }),
+            btn('Копировать', {
+              icon: 'copy',
+              cls: 'sm',
+              onClick: () => copy([...Q.values()].map((Y) => Y.text()).join('\n')),
+            })
+          ),
+          Z = h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Звёздочки — узел не отвечает на ICMP (это нормально для многих роутеров и VPN-туннелей).'
+          );
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            K,
+            h(
+              'table',
+              {
+                class: 'table',
+              },
+              h(
+                'thead',
+                h(
+                  'tr',
+                  h('th', '#'),
+                  h('th', 'Адрес'),
+                  h('th', 'Имя'),
+                  h(
+                    'th',
+                    {
+                      class: 'num',
+                    },
+                    '1'
+                  ),
+                  h(
+                    'th',
+                    {
+                      class: 'num',
+                    },
+                    '2'
+                  ),
+                  h(
+                    'th',
+                    {
+                      class: 'num',
+                    },
+                    '3'
+                  )
+                )
+              ),
+              r
+            ),
+            Z
+          )
+        );
+        await P(
+          '/net/trace',
+          {
+            host: H,
+            maxHops: 30,
+          },
+          (Y) => {
+            if (Y.t === 'start') K.children[1].textContent = Y.ip !== H ? Y.ip : '';
+            else {
+              if (Y.t === 'hop') {
+                const G = h('td', {
+                    class: 'small muted ellipsis',
+                    style: {
+                      maxWidth: '320px',
+                    },
+                  }),
+                  A = h(
+                    'tr',
+                    {
+                      class: Y.reached ? 'selected' : '',
+                    },
+                    h('td', Y.hop),
+                    h(
+                      'td',
+                      {
+                        class: 'mono',
+                      },
+                      Y.ip || '*',
+                      Y.isPrivate
+                        ? h(
+                            'span',
+                            {
+                              class: 'tiny muted',
+                            },
+                            '  локальный'
+                          )
+                        : null
+                    ),
+                    G,
+                    Y.rtt.map((V) =>
+                      h(
+                        'td',
+                        {
+                          class: 'num mono',
+                        },
+                        V == null ? '*' : ms(V) + ' мс'
+                      )
+                    )
+                  ),
+                  v = {
+                    tr: A,
+                    name: G,
+                    text: () =>
+                      Y.hop +
+                      '\t' +
+                      (Y.ip || '*') +
+                      '\t' +
+                      G.textContent +
+                      '\t' +
+                      Y.rtt.map((V) => (V == null ? '*' : ms(V) + ' мс')).join('\t'),
+                  };
+                Q.set(Y.hop, v);
+                r.append(A);
+              } else {
+                if (Y.t === 'name') {
+                  const V = Q.get(Y.hop);
+                  if (V) V.name.textContent = Y.name;
+                } else {
+                  if (Y.t === 'end')
+                    Z.textContent = Y.reached
+                      ? 'Узел достигнут.'
+                      : 'Узел не ответил — трассировка остановлена на пределе прыжков.';
+                }
+              }
+            }
+          },
+          c
+        );
+      }
+      async function y(H) {
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'card row',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Проверяю популярные порты на ' + H + '…'
+          )
+        );
+        const c = await guard(() =>
+          api.post('/net/ports', {
+            host: H,
+          })
+        );
+        if (!c) return clear(f);
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('b', 'Открытые порты: ' + H),
+            c.length
+              ? h(
+                  'div',
+                  {
+                    class: 'list',
+                  },
+                  c.map((Q) =>
+                    h(
+                      'div',
+                      {
+                        class: 'item',
+                      },
+                      icon('door-open'),
+                      h(
+                        'b',
+                        {
+                          class: 'mono',
+                        },
+                        Q.port
+                      ),
+                      h('span', Q.name),
+                      [80, 8080, 8000, 8888, 5000].includes(Q.port)
+                        ? btn('Открыть', {
+                            cls: 'sm ghost',
+                            icon: 'external-link',
+                            onClick: () =>
+                              window.omni.invoke('shell:external', 'http://' + H + ':' + Q.port),
+                          })
+                        : [443, 8443].includes(Q.port)
+                          ? btn('Открыть', {
+                              cls: 'sm ghost',
+                              icon: 'external-link',
+                              onClick: () =>
+                                window.omni.invoke('shell:external', 'https://' + H + ':' + Q.port),
+                            })
+                          : null
+                    )
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'Ни один из популярных портов не открыт (или их закрывает брандмауэр).'
+                )
+          )
+        );
+      }
+      return {
+        el: M,
+      };
+    }
+    function g() {
+      let X = [],
+        F = [],
+        U = null;
+      const f = h('div', {
+          class: 'col',
+        }),
+        i = h('div');
+      async function s() {
+        [X, F] = await Promise.all([
+          api.get('/net/adapters'),
+          F.length ? F : api.get('/net/dns/presets'),
+        ]);
+        const q = X.filter((y) => y.up && y.index >= 0);
+        if (!q.some((y) => y.index === U)) U = (q.find((y) => y.primary) || q[0])?.index ?? null;
+        M();
+      }
+      function M() {
+        const q = X.filter((K) => K.up && K.index >= 0),
+          y = X.find((K) => K.index === U),
+          H = (y?.dns || []).join(', '),
+          c = (K) =>
+            y &&
+            K.servers.filter((Z) => !Z.includes(':')).every((Z) => y.dns.includes(Z)) &&
+            y.dnsStatic,
+          Q = input({
+            placeholder: 'Основной, например 1.1.1.1',
+            cls: 'mono',
+          }),
+          r = input({
+            placeholder: 'Дополнительный',
+            cls: 'mono',
+          });
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'banner',
+            },
+            icon('shield'),
+            h(
+              'div',
+              'Смена DNS меняет настройки сетевого адаптера Windows — понадобятся права администратора, Windows покажет запрос. Вернуть как было — кнопка «Автоматически».'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'row wrap',
+              },
+              h('b', 'Адаптер'),
+              select(
+                q.map((K) => [
+                  K.index,
+                  '' + K.name + (K.primary ? ' — основной' : '') + (K.virtual ? ' (виртуальный)' : ''),
+                ]),
+                U,
+                (K) => {
+                  U = +K;
+                  M();
+                },
+                'grow'
+              ),
+              btn('Очистить кэш DNS', {
+                icon: 'eraser',
+                cls: 'sm',
+                onClick: () =>
+                  guard(async () => {
+                    const K = await api.post('/net/dns/flush');
+                    toast(
+                      K.ok ? 'Кэш DNS очищен' : 'Не удалось',
+                      K.ok ? '' : K.output,
+                      K.ok ? 'success' : 'warning'
+                    );
+                  }),
+              })
+            ),
+            y
+              ? h(
+                  'div',
+                  {
+                    class: 'kv',
+                  },
+                  h('div', 'Сейчас'),
+                  h(
+                    'div',
+                    h(
+                      'b',
+                      {
+                        class: 'mono',
+                      },
+                      H || 'нет'
+                    ),
+                    h(
+                      'span',
+                      {
+                        class: 'small muted',
+                      },
+                      y.dnsStatic ? '  · задано вручную' : '  · автоматически (от роутера/DHCP)'
+                    )
+                  ),
+                  h('div', 'Адрес'),
+                  h(
+                    'div',
+                    {
+                      class: 'mono small',
+                    },
+                    [...y.ipv4, ...y.ipv6.slice(0, 1)].join(', ') || '—'
+                  ),
+                  h('div', 'Шлюз'),
+                  h(
+                    'div',
+                    {
+                      class: 'mono small',
+                    },
+                    y.gateways.join(', ') || '—'
+                  ),
+                  h('div', 'Тип'),
+                  h(
+                    'div',
+                    {
+                      class: 'small',
+                    },
+                    '' +
+                      y.type +
+                      (y.speed > 0 ? ' · ' + num(y.speed / 1000000) + ' Мбит/с' : '') +
+                      ' · ' +
+                      y.description
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'Нет активных адаптеров'
+                )
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c3',
+            },
+            h(
+              'div',
+              {
+                class: ['card col net-dns', y && !y.dnsStatic && 'on'],
+              },
+              h('b', 'Автоматически'),
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'DNS от роутера или провайдера (как по умолчанию)'
+              ),
+              h('div', {
+                class: 'grow',
+              }),
+              btn('Применить', {
+                cls: 'sm',
+                icon: 'rotate-ccw',
+                onClick: () => I([]),
+              })
+            ),
+            F.map((K) =>
+              h(
+                'div',
+                {
+                  class: ['card col net-dns', c(K) && 'on'],
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  h('b', K.name),
+                  c(K)
+                    ? h(
+                        'span',
+                        {
+                          class: 'chip active',
+                        },
+                        'сейчас'
+                      )
+                    : null
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  K.note
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'mono tiny muted',
+                  },
+                  K.servers.filter((Z) => !Z.includes(':')).join(' · ')
+                ),
+                h('div', {
+                  class: 'grow',
+                }),
+                btn('Применить', {
+                  cls: 'sm',
+                  icon: 'check',
+                  onClick: () => I(K.servers, K.name),
+                })
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'card col net-dns',
+              },
+              h('b', 'Свои серверы'),
+              Q,
+              r,
+              btn('Применить', {
+                cls: 'sm',
+                icon: 'check',
+                onClick: () =>
+                  I(
+                    [Q.value, r.value].filter((K) => K.trim()),
+                    'свои'
+                  ),
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'card-head',
+              },
+              h('h3', 'Какой DNS быстрее у вас'),
+              h(
+                'div',
+                {
+                  class: 'actions',
+                },
+                btn('Проверить', {
+                  icon: 'timer',
+                  cls: 'primary sm',
+                  onClick: u,
+                })
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'По 8 запросов к популярным сайтам у каждого сервера; меньше — лучше. Быстрый DNS ускоряет открытие сайтов, но не скорость загрузки.'
+            ),
+            i
+          )
+        );
+      }
+      async function I(q, y) {
+        const H = await guard(() =>
+          api.post('/net/dns', {
+            index: U,
+            servers: q,
+          })
+        );
+        if (!H) return;
+        X = H;
+        toast(
+          'DNS изменён',
+          q.length
+            ? y + ': ' + q.filter((c) => !c.includes(':')).join(', ')
+            : 'Автоматически (от роутера)',
+          'success'
+        );
+        M();
+      }
+      async function u() {
+        const q = X.find((G) => G.index === U),
+          y = (q?.dns || []).filter((G) => !G.includes(':')),
+          H = [...new Set([...y, ...F.map((G) => G.servers[0])])];
+        clear(
+          i,
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Проверяю…'
+          )
+        );
+        const c = await guard(() =>
+          api.post('/net/dns/bench', {
+            servers: H,
+          })
+        );
+        if (!c) return clear(i);
+        const Q = (G) => F.find((A) => A.servers.includes(G))?.name || (y.includes(G) ? 'текущий' : G),
+          K = c.sort((left, right) => (left.ms ?? 1000000000) - (right.ms ?? 1000000000)),
+          Z = Math.max(...K.map((G) => G.ms || 0), 1),
+          Y = K.find((G) => G.ms != null && F.some((A) => A.servers[0] === G.server));
+        clear(
+          i,
+          h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '6px',
+              },
+            },
+            K.map((G) =>
+              h(
+                'div',
+                {
+                  class: 'net-bench',
+                },
+                h(
+                  'span',
+                  {
+                    class: 'ellipsis',
+                  },
+                  h('b', Q(G.server)),
+                  h(
+                    'span',
+                    {
+                      class: 'tiny muted mono',
+                    },
+                    '  ' + G.server
+                  )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'progress',
+                  },
+                  h('i', {
+                    style: {
+                      width: G.ms ? Math.max(3, (G.ms / Z) * 100) + '%' : '0%',
+                    },
+                  })
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'mono small',
+                    style: {
+                      textAlign: 'right',
+                    },
+                  },
+                  G.ms != null ? ms(G.ms) + ' мс' : 'нет ответа'
+                )
+              )
+            ),
+            Y
+              ? h(
+                  'div',
+                  {
+                    class: 'row mt-s',
+                  },
+                  btn('Применить самый быстрый: ' + Q(Y.server), {
+                    icon: 'zap',
+                    cls: 'primary sm',
+                    onClick: () => {
+                      const G = F.find((A) => A.servers[0] === Y.server);
+                      I(G.servers, G.name);
+                    },
+                  })
+                )
+              : null
+          )
+        );
+      }
+      s().catch((error) =>
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'card',
+            },
+            error.message
+          )
+        )
+      );
+      return {
+        el: f,
+        onShow: () => s().catch(() => {}),
+      };
+    }
+    function m() {
+      let X = null,
+        F = '';
+      const U = new Set(),
+        f = h('div', {
+          class: 'col',
+        }),
+        i = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'div',
+              {
+                class: 'search-box grow',
+              },
+              icon('search'),
+              input({
+                placeholder: 'Поиск по сетям',
+                onInput: (u) => {
+                  F = u.toLowerCase();
+                  M();
+                },
+              })
+            ),
+            btn('Обновить', {
+              icon: 'refresh-cw',
+              cls: 'sm',
+              onClick: s,
+            })
+          ),
+          f
+        );
+      async function s(u) {
+        clear(
+          f,
+          h(
+            'div',
+            {
+              class: 'card row',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Читаю сохранённые сети…'
+          )
+        );
+        X = await guard(() => (u ? api.post('/net/wifi/elevated') : api.get('/net/wifi')));
+        M();
+      }
+      function M() {
+        if (!X) return clear(f);
+        if (!X.available)
+          return clear(
+            f,
+            h(
+              'div',
+              {
+                class: 'card',
+              },
+              empty('wifi-off', 'Wi-Fi недоступен', X.reason)
+            )
+          );
+        const u = X.profiles.filter(
+          (q) => !F || q.name.toLowerCase().includes(F) || q.ssid.toLowerCase().includes(F)
+        );
+        clear(
+          f,
+          X.needAdmin
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('shield-alert'),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  'Windows не показала часть паролей обычной программе.'
+                ),
+                btn('Показать с правами администратора', {
+                  cls: 'sm primary',
+                  icon: 'shield',
+                  onClick: () => s(true),
+                })
+              )
+            : null,
+          u.length
+            ? h(
+                'div',
+                {
+                  class: 'card',
+                  style: {
+                    padding: 0,
+                  },
+                },
+                h(
+                  'table',
+                  {
+                    class: 'table',
+                  },
+                  h(
+                    'thead',
+                    h('tr', h('th', 'Сеть'), h('th', 'Защита'), h('th', 'Пароль'), h('th', ''))
+                  ),
+                  h(
+                    'tbody',
+                    u.map((q) => {
+                      const y = U.has(q.name);
+                      return h(
+                        'tr',
+                        h(
+                          'td',
+                          h(
+                            'div',
+                            {
+                              class: 'row',
+                            },
+                            icon(q.connected ? 'wifi' : 'wifi-low', 15),
+                            h('b', q.name),
+                            q.connected
+                              ? h(
+                                  'span',
+                                  {
+                                    class: 'chip active',
+                                  },
+                                  'подключено'
+                                )
+                              : null
+                          ),
+                          q.ssid !== q.name
+                            ? h(
+                                'div',
+                                {
+                                  class: 'tiny muted',
+                                },
+                                'SSID: ' + q.ssid
+                              )
+                            : null,
+                          h(
+                            'div',
+                            {
+                              class: 'tiny muted',
+                            },
+                            '' + q.interface + (q.auto ? ' · подключаться автоматически' : '')
+                          )
+                        ),
+                        h(
+                          'td',
+                          {
+                            class: 'small',
+                          },
+                          q.auth,
+                          q.cipher && q.cipher !== 'none'
+                            ? h(
+                                'div',
+                                {
+                                  class: 'tiny muted',
+                                },
+                                q.cipher
+                              )
+                            : null
+                        ),
+                        h(
+                          'td',
+                          {
+                            class: 'mono',
+                          },
+                          q.key == null
+                            ? h(
+                                'span',
+                                {
+                                  class: 'muted small',
+                                },
+                                q.keyProtected
+                                  ? 'скрыт Windows'
+                                  : q.auth === 'Открытая'
+                                    ? 'без пароля'
+                                    : '—'
+                              )
+                            : y
+                              ? q.key
+                              : '••••••••'
+                        ),
+                        h(
+                          'td',
+                          {
+                            style: {
+                              whiteSpace: 'nowrap',
+                              textAlign: 'right',
+                            },
+                          },
+                          q.key != null
+                            ? iconBtn(y ? 'eye-off' : 'eye', y ? 'Скрыть' : 'Показать', () => {
+                                y ? U.delete(q.name) : U.add(q.name);
+                                M();
+                              })
+                            : null,
+                          q.key != null
+                            ? iconBtn('copy', 'Копировать пароль', () =>
+                                copy(q.key, 'Пароль скопирован')
+                              )
+                            : null,
+                          iconBtn('qr-code', 'QR-код для подключения телефона', () => I(q))
+                        )
+                      );
+                    })
+                  )
+                )
+              )
+            : h(
+                'div',
+                {
+                  class: 'muted small',
+                },
+                'Сохранённых сетей нет.'
+              )
+        );
+      }
+      async function I(u) {
+        const q = (Q) => String(Q).replace(/([\\;,:"])/g, '\\$1'),
+          y = u.auth === 'Открытая' ? 'nopass' : u.auth === 'WEP' ? 'WEP' : 'WPA';
+        if (y !== 'nopass' && u.key == null)
+          return toast('Пароль скрыт', 'Сначала покажите пароли с правами администратора', 'warning');
+        const H =
+            'WIFI:T:' +
+            y +
+            ';S:' +
+            q(u.ssid) +
+            ';' +
+            (y !== 'nopass' ? 'P:' + q(u.key) + ';' : '') +
+            ';',
+          c = await guard(() =>
+            api.post('/qr', {
+              text: H,
+            })
+          );
+        if (!c) return;
+        modal({
+          title: 'Wi-Fi «' + u.ssid + '»',
+          icon: 'qr-code',
+          body: h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                alignItems: 'center',
+              },
+            },
+            h('div', {
+              class: 'qr-box',
+              html: c.svg,
+            }),
+            h(
+              'div',
+              {
+                class: 'small muted',
+                style: {
+                  textAlign: 'center',
+                },
+              },
+              'Наведите камеру телефона — он предложит подключиться к сети.'
+            )
+          ),
+        });
+      }
+      s();
+      return {
+        el: i,
+      };
+    }
+    function x() {
+      let X = null,
+        F = new Map(),
+        U = null,
+        f = null,
+        i = {};
+      const s = h(
+          'div',
+          {
+            class: 'progress',
+          },
+          h('i', {
+            style: {
+              width: '0%',
+            },
+          })
+        ),
+        M = h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Найдёт телефоны, компьютеры, роутер, телевизоры и умные устройства в вашей сети.'
+        ),
+        I = h('div'),
+        u = h('span'),
+        q = btn('Сканировать', {
+          icon: 'radar',
+          cls: 'primary',
+          onClick: () => (X ? X.abort() : c()),
+        }),
+        y = btn('Определить производителей', {
+          icon: 'factory',
+          cls: 'sm',
+          onClick: A,
+        }),
+        H = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'row wrap',
+              },
+              q,
+              u,
+              h('div', {
+                class: 'grow',
+              }),
+              y
+            ),
+            s,
+            M
+          ),
+          I
+        );
+      api
+        .get('/net/adapters')
+        .then((v) => {
+          const V = v.filter((d) => d.up && d.ipv4.length);
+          f = (V.find((d) => d.primary) || V[0])?.id || null;
+          clear(
+            u,
+            select(
+              V.map((d) => [d.id, d.name + ' — ' + d.ipv4[0]]),
+              f,
+              (a) => (f = a)
+            )
+          );
+        })
+        .catch(() => {});
+      api.store
+        .list('netdevices')
+        .then((v) => {
+          i = Object.fromEntries(v.map((V) => [V.id, V.name]));
+          Y();
+        })
+        .catch(() => {});
+      async function c() {
+        X = new AbortController();
+        F = new Map();
+        clear(q, icon('square'), h('span', 'Остановить'));
+        await P(
+          '/net/lan',
+          {
+            adapterId: f,
+          },
+          (V) => {
+            if (V.t === 'start')
+              ((U = V),
+                (M.textContent =
+                  V.adapter +
+                  ': сеть ' +
+                  V.network +
+                  ', адресов ' +
+                  V.total +
+                  (V.limited ? ' (большая сеть — проверяется только ваша /24)' : '')));
+            else {
+              if (V.t === 'progress') s.firstChild.style.width = (V.done / V.total) * 100 + '%';
+              else {
+                if (V.t === 'device') {
+                  const a = F.get(V.ip) || {
+                    ip: V.ip,
+                  };
+                  for (const [d, C] of Object.entries(V))
+                    if (d !== 't' && C !== null && C !== undefined) a[d] = C;
+                  F.set(V.ip, a);
+                  r();
+                } else {
+                  if (V.t === 'end') M.textContent += ' · найдено устройств: ' + V.count;
+                }
+              }
+            }
+          },
+          X.signal
+        );
+        X = null;
+        s.firstChild.style.width = '0%';
+        clear(q, icon('radar'), h('span', 'Сканировать снова'));
+        Y();
+      }
+      let Q = 0;
+      const r = () => {
+          clearTimeout(Q);
+          Q = setTimeout(Y, 120);
+        },
+        K = (v) => (v.mac || v.ip).replace(/[^0-9A-Fa-f.]/g, ''),
+        Z = (v) => v.split('.').reduce((V, d) => V * 256 + +d, 0);
+      function Y() {
+        const v = [...F.values()].sort((left, right) => Z(left.ip) - Z(right.ip));
+        if (!v.length)
+          return clear(
+            I,
+            X
+              ? null
+              : h(
+                  'div',
+                  {
+                    class: 'card',
+                  },
+                  empty('network', 'Нажмите «Сканировать»', 'Проверка занимает 5–15 секунд.')
+                )
+          );
+        clear(
+          I,
+          h(
+            'div',
+            {
+              class: 'card',
+              style: {
+                padding: 0,
+              },
+            },
+            h(
+              'table',
+              {
+                class: 'table',
+              },
+              h(
+                'thead',
+                h(
+                  'tr',
+                  h('th', 'Устройство'),
+                  h('th', 'IP'),
+                  h('th', 'MAC'),
+                  h(
+                    'th',
+                    {
+                      class: 'num',
+                    },
+                    'Пинг'
+                  ),
+                  h('th', '')
+                )
+              ),
+              h(
+                'tbody',
+                v.map((V) => {
+                  const a =
+                      i[K(V)] ||
+                      (V.self
+                        ? 'Этот компьютер (' + (V.name || '') + ')'
+                        : V.gateway
+                          ? 'Роутер'
+                          : V.name || ''),
+                    C = V.self
+                      ? 'monitor'
+                      : V.gateway
+                        ? 'router'
+                        : V.randomMac
+                          ? 'smartphone'
+                          : 'circle-dot';
+                  return h(
+                    'tr',
+                    {
+                      class: V.self ? 'selected' : '',
+                    },
+                    h(
+                      'td',
+                      h(
+                        'div',
+                        {
+                          class: 'row',
+                        },
+                        icon(C, 15),
+                        h(
+                          'b',
+                          a ||
+                            h(
+                              'span',
+                              {
+                                class: 'muted',
+                              },
+                              'Неизвестное устройство'
+                            )
+                        )
+                      ),
+                      h(
+                        'div',
+                        {
+                          class: 'tiny muted',
+                        },
+                        [
+                          V.name && a !== V.name ? V.name : null,
+                          V.vendor,
+                          V.randomMac ? 'случайный MAC — скорее всего телефон или ноутбук' : null,
+                          V.ping === false ? 'не отвечает на ping' : null,
+                        ]
+                          .filter(Boolean)
+                          .join(' · ')
+                      )
+                    ),
+                    h(
+                      'td',
+                      {
+                        class: 'mono',
+                      },
+                      V.ip
+                    ),
+                    h(
+                      'td',
+                      {
+                        class: 'mono small',
+                      },
+                      V.mac || '—'
+                    ),
+                    h(
+                      'td',
+                      {
+                        class: 'num mono small',
+                      },
+                      V.rtt != null ? V.rtt + ' мс' : '—'
+                    ),
+                    h(
+                      'td',
+                      {
+                        style: {
+                          whiteSpace: 'nowrap',
+                          textAlign: 'right',
+                        },
+                      },
+                      iconBtn('pencil', 'Подписать устройство', async () => {
+                        const L = await promptDialog(
+                          'Название устройства',
+                          i[K(V)] || a,
+                          'Например: Телевизор в зале'
+                        );
+                        if (L === null) return;
+                        i[K(V)] = L;
+                        await api.store
+                          .put('netdevices', {
+                            id: K(V),
+                            name: L,
+                            ip: V.ip,
+                            mac: V.mac || null,
+                          })
+                          .catch(() => {});
+                        Y();
+                      }),
+                      iconBtn('door-open', 'Открытые порты', () => G(V)),
+                      iconBtn('globe', 'Открыть в браузере (http)', () =>
+                        window.omni.invoke('shell:external', 'http://' + V.ip)
+                      ),
+                      V.mac && !V.self
+                        ? iconBtn('power', 'Разбудить по сети (Wake-on-LAN)', () =>
+                            guard(async () => {
+                              await api.post('/net/wol', {
+                                mac: V.mac,
+                              });
+                              toast('Пакет пробуждения отправлен', V.mac, 'success');
+                            })
+                          )
+                        : null,
+                      iconBtn('copy', 'Копировать IP', () => copy(V.ip))
+                    )
+                  );
+                })
+              )
+            )
+          )
+        );
+      }
+      async function G(v) {
+        const V = h(
+          'div',
+          {
+            class: 'row',
+          },
+          h('span', {
+            class: 'spinner',
+          }),
+          'Проверяю порты…'
+        );
+        modal({
+          title: 'Порты ' + v.ip,
+          icon: 'door-open',
+          body: V,
+        });
+        const a = await api
+          .post('/net/ports', {
+            host: v.ip,
+          })
+          .catch((error) => ({
+            error: error.message,
+          }));
+        if (a.error) return clear(V, a.error);
+        clear(
+          V,
+          a.length
+            ? h(
+                'div',
+                {
+                  class: 'list',
+                },
+                a.map((C) =>
+                  h(
+                    'div',
+                    {
+                      class: 'item',
+                    },
+                    h(
+                      'b',
+                      {
+                        class: 'mono',
+                      },
+                      C.port
+                    ),
+                    h('span', C.name),
+                    [80, 8080, 8000, 443, 8443].includes(C.port)
+                      ? btn('Открыть', {
+                          cls: 'sm ghost',
+                          icon: 'external-link',
+                          onClick: () =>
+                            window.omni.invoke(
+                              'shell:external',
+                              ([443, 8443].includes(C.port) ? 'https' : 'http') +
+                                '://' +
+                                v.ip +
+                                ':' +
+                                C.port
+                            ),
+                        })
+                      : null
+                  )
+                )
+              )
+            : h(
+                'div',
+                {
+                  class: 'muted small',
+                },
+                'Открытых популярных портов нет.'
+              )
+        );
+      }
+      async function A() {
+        const v = [...F.values()].filter((V) => V.mac && !V.randomMac && !V.vendor && !V.self);
+        if (!v.length)
+          return toast(
+            'Нечего определять',
+            'Сначала просканируйте сеть. У случайных (скрытых) MAC производителя не узнать.',
+            'info'
+          );
+        y.disabled = true;
+        for (const V of v) {
+          try {
+            const a = await api.get('/net/vendor?mac=' + encodeURIComponent(V.mac));
+            V.vendor = a.vendor || 'производитель неизвестен';
+            Y();
+          } catch (error) {
+            toast('Производители', error.message, 'warning');
+            break;
+          }
+          await new Promise((L) => setTimeout(L, 1100));
+        }
+        y.disabled = false;
+      }
+      Y();
+      return {
+        el: H,
+      };
+    }
+    z();
+    this.open = (X) => {
+      X?.tab && TABS.some(([F]) => F === X.tab) && ((tab = X.tab), J.set(tab), z());
+    };
+  },
+  show(params) {
+    this.open?.(params);
+  },
+};

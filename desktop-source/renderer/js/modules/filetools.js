@@ -1,1 +1,1586 @@
-const pp=E;(function(l,D){const p9=E,W=l();while(!![]){try{const J=-parseInt(p9(0x242))/0x1+-parseInt(p9(0x1cf))/0x2*(-parseInt(p9(0x257))/0x3)+parseInt(p9(0x2d2))/0x4*(-parseInt(p9(0x1ac))/0x5)+-parseInt(p9(0x1fd))/0x6+-parseInt(p9(0x1a8))/0x7*(-parseInt(p9(0x269))/0x8)+-parseInt(p9(0x1d9))/0x9*(-parseInt(p9(0x271))/0xa)+parseInt(p9(0x203))/0xb;if(J===D)break;else W['push'](W['shift']());}catch(z){W['push'](W['shift']());}}}(p,0xf33cf));function p(){const pb=['0kxrJDgilDgb0ypqVnc80yS','zMLUza','CxvLCNLtzwXLy3rVCKfSBa','D3jLBMnO','zgvJB2rL','0kpqTncW0lVqUngc0yWG0lJqTYdqVTgh0lxrGnc10ltqUa','0j/qTDga0lxrGTcW0yNqUngc0luG0l/qTDga0llrG9goingh0ldrGDgc0yWGkcOUmdaXkq','zwXSAxbZAxmGz3jVDYbZBwfSBa','0j7rInc40lhqUTcW','0jhrI9gb0ylrGnc+0luG0lJqT9cY0lVqTDgh0lxqVDc40luG0lFqSTgd0lRqScaO0lhqTDc3inc/0lxrGnc10lRqVTc00lJrGnc+0llqSnc90lJrJYK','sLnptIdqSIdrGDgc0ydqVTc60ym','CM93ig1I','og5Tt1bXuW','DgL0Bgu','0kdqTDcZ0ypqU9gp0ydqVDc+0luG0llrI9ga0ldqTTc10l3qUnc1','0khqUnc80llqVTc70l7qSJOG','ywfJ','0ktqVTc90l7qSTc+0luG0lJqT9c+0lhrGncW0lBqTDc90lJqTq','B2DN','y2XHC3nmAxn0','mtaXmZbLDg1vy2u','y2HLy2STy2LYy2XLlti','u0Hblte','0jRqSngh0lxrGDgc0llqVIbkuevh','mtKYAW','mta4mha','CMvMCMvZAc1JDW','r0LgiokaLcdqSnc90lJqVnc40ydqVTcY0ldqVDc90l7qTsdqUnc30l7qSDga0ldqTTc10l3qUnc1','nZb2Aa','tvaZiokaLcdqSngd0ltqUnc+icJrG9c90lJqSTc10ydrGDcW0lVrJnc90yVqUsdrHnc+0ydqVncW0yiP','CgfYC2u','BM93','yw55D2HLCMu','B2XKtMfTzq','y2HHBMDL','Aw1Hz2u','AgfZ','y3vZDg9T','Bwq1','CgvYy2vUDa','BxaZ','zgLTihnTywXS','0jiG0l/qSnc/0lRqTq','0j/qTDga0lxrGTcW0yNqUngc0luG0ytqSnc50lVrIYdqTnc70y8G0l/qTDga0lxqUnc80lxqVDc+0llqSnc90lJrJW','0jRqVTc90llqTDga0ylqSngg0lJrJYdqVTgb0ylqSnc90l7qSTc70lxqVDcW','Bw92','yMfKz2uGB2S','0j/qOncE0j/qMncH0j3qQ9cv','mtrWEa','qMfZzty0iokgKG','0ydqSngb0yJqUnga0lxqVDc40luG0yhrGTga0l7rH9c90yVqVnc4','Dg9VBa','y2vUDgvY','y2HLy2S','ChjPBwfYEq','Aw5ZDgfSBgvK','0j/qTDga0lxrGTcW0yNqUngc0luG0ytqSnc50lVrIYdrGDgo0ltqScdIGjqG0l/qVTgb0yFqUngc0ldrJIbnrduSifniqs0XlcbtseeTmJu2lcbtseeTnteYlcbduKmZmIdqUcb4EeHHC2G2na','zMLSzs12AwrLBW','0khqSTc+0y8G0lRqSnga0ylqUnc90lRqScaVinc+0lhqU9c+0lBqUTcW','z3jVDW','Aw5JBhvKzxm','AM9PBG','y3jJmZi','odbWEa','C29Tzq','0kdqSnc30lZqTDgaingh0ldrGDgc0lG','C3vJy2vZCW','0ktqVTga0lZqSngc','l3rVB2XZl3PPCa','ywrKrxzLBNrmAxn0zw5LCG','yMLUyxj5','zM9SzgvYlxbSDxm','Dgv4DgfYzwe','Cgf0Aa','Cg9W','0jZqSngb0yhqVTcY0l7qTsdqV9c10ydqTDc40lZqTDc90l7qSTcW0l3qUnc1','y2fYza','Dgv4Da','tva0iokaLcdqSTc40ltqTDc+icHilJi2ncaViefbqYK','CMvWBgfJzq','0j7rH9c10ydqTDc00yWG0ytqSnc50lVqVTcYinc/0yprGDgc0la','CgfKu3rHCNq','zNjVBq','C3r5Bgu','AwnVBIbZBsbNAg9ZDa','0jpqVTgc0l7qSTc+','0j/rGnc10ltqV9ga0l7rGDc80l7rGTga','v0fwiokaLcdqSngd0ltqUnc+icJqSDc10lCG0yhqTTcW0ylqUngpkq','C29YDa','mtbWEa','BM9Uzq','mti4AW','0jlrI9cX0ydqSngc0yW','lMnHCMqTC3vI','0kJqSncX0lVqVTc9oIb7BMfTzx1FE259iokaLcdqV9gd0yhrGTc+lcdrH9gc0l7qSDglinc90luG0lZqTDc90y/rGTgm','0jtqVTcX0ldqSTc40ylrJcdqV9cW0l/qUTgd','0khrGTcW0l3qTncW0ydrGTc90l7qTsdqUTcW0yFqTDgb0ylqSTc+icHduKyGmJmP','Aw52B2TL','C2HLBgW6C2HVDW','B3v0ugf0Aa','Dg9mB3DLCKnHC2u','mteWChG','yMXVy2S','zhjVCa','mJu2igTIChmGkncE0yFqTDc90yWG0llrI9gb0l7qUTc+0luP','l3rVB2XZl2HHC2G','0kprGDgc0ldqVDc+0llqUTcWiezgBxbLzYdqVDcW0yFqSngc0ldIGky','Dg9tDhjPBMC','0jJrGDgf0l7qTnc90yVqUsdrGTc10lRrGDgc','y29UDMvYDa','0j/qTDga0lxrGTcW0yNqUngc0luGlNPPCcdIGjqG0ydqSngb0l/qSnc60yprJIdqSIdqV9cW0l/qUTgdinga0y/qTnc+0lW','y29WEq','ChjVz3jLC3mGBxqTEhm','0j7rGTc60ydrI9gc0yW','0kBqTDc70lxqSTc+0lKG0ytqVTga0lZqSngc','zxjHC2vY','B21UAq','mJm0nJe5nKPKCuzbza','0kdqTDc20lJqVcdqSTc40ltqTDc+inc40lCG0ldrG9c00lJqVIaOtvaZiokgKIbnudqP','u0Hblti1nG','0jJrGDgf0l7qTnc90l7qTsdrGncW0lFrGnc10yJqTDc90lJqTq','0jlrI9gb0l7rGTcW','mti4igTIChmGkncA0l7qVnc/0ldqUTgc0l3rI9c5inga0ldqT9c80lxrGcK','C2XPy2u','ywrK','0j/qSnga0ldqVnc10ylrGnglinc60l7qVDcY0lxrGngc0ldrHTc40lG','BxqTCW','0kdqSnc30ydqTDc30ldrGTgmic8G0yhqUTc70lxqUngc0yW','0kFqSngb0ylqTDc5oIa','zMXHyW','0l3qUnc20l3qUnc5','C20GC2vJB25Kyxj5','0kdqSnc30ydqTDc30ldrGTgmincX0l7qU9gm0yJqVTc5inge0ldqUDc7','0j/qTDga0lxrGTcW0yNqUngc0luG0lJqT9c+0lhrGncW0lBqTDc90lJrJYdqTnc70y8G0lRqVTc90llqTDga0ylqSngg0lJqUcdqUcdqUnc30lZqTDc90lxqVDc40y8G0ydqSnc30lZqTDga0la','DxbWzxi','Bg9JywXLq29TCgfYzq','0jFqSnc80lxqVDc40ylrJcdqVDcW','DgfYz2v0rM9YBwf0','CMfUzg9T','qMfZzty0iokgKa','0klqTDc60yhrGIdqUcdqUTc+0ltqUnga0l7qSTcW0l3qUnc1','zMLSzq','rKzTCgvNinc/0l7qUTcWinc90luG0l3qSnc50ltqTDc9inc90laG0j/qMG','B3jPz2LUywW','BwfW','z2HVC3q','vvjmigvUy29Kzq','DMfSDwu','0jtqU9gpinc60l7qVDcY0lxrGngc0ldrHTc40lGG0llqUnc00lxqVIdqSIdqSngd0ltqUnc+icJqVDcW0l/rGnc40lZqTDgalcbnudqG0liGtvaZksWG0ldrG9c00lJqVIdqSIdqSTc40ltqTDc+lcdrGDc80lxqVDglinge0l7rGnc80ldrGTc+0liSinc40lFqSTc70lxrH9c10l3qUngpinc30llrG9c60l7qSTgl0yuG0ltqVTga0l7qTTc10lOG0lGG0yhqVTc30ltqSnc90lJrJYbhsuyG0ylrGnc10lhrG9c10ylrGDgpinc+0ytqUngg0lJqSnc70yZqVDgl0lKG0ltqSTc40lBqVTc6iezgBxbLzY4','y2f0y2G','Bxa0','Btr2','C2vJB25Kyxj5','D2vIBq','y2HLy2TIB3G','mtKYigTIChmGkncE0l/rGTc40lZqSnc70yZqVDc+0luG4Ocuinga0lxqUTc+0lZqTDc90ltqVTcY0ldqVDc+kq','0j3rG9c20l3qVIdrG9cX0ydqSngc0yWG0ytqVTc9pYa','DhjHC2GTmG','yMfUBMvYihDHCM4','mZiWigTIChmGkncC0ldqUTgb0lJqVncW0lVrJnc90l7qTsaVincH0ylrG9c00lJqUDc90l7qTsK','Cg5N','BNvTyMvY','rKzTCgvNincZ0l7rGTc+0li','mZzWEa','BwvKAwe6y2fUy2vS','0jdrGngf0lJqSIdrGDc+0lFqTncW0l0','CM93ihnTywXS','nJqWChG','zgLZCgXHEq','EhHOnJq','C2L6zq','C3rHDhvZ','y29UDMvYDgLUzW','mti1mdCXotruuMPpuwG','zMLSzs1HCMnOAxzL','ohb4','tuq1','nxzgyNzdvq','v2vItsdIGjqG0llqUnc00lxqVIaO0ltqU9gpincY0lxqSDcWkq','qufdic8GttrbiokaLcdqSngd0ltqUnc+icJqSTgl0yhqVTc60l7qTsdqUTcW0yFqTDgb0ylqSTc+kq','zgLNzxn0','lcdqVTgi0lJqSDc+0lO6ia','0kdqTDcZ0lJrGDgc0ya','0j/rGnc+0llqTDga0lRqScbgrM1WzwFIGky','C2HHmq','0jpqVTgc0l7qSTc+imk3ia','zxH0','zxjYB3i','D212','l3rVB2XZl2PVAw4','zhjHz2XLyxzL','0khqVTga0ylqUnga0l7qSTcW0ylrJcdrGDgc0ydqVTc60lG','mZiWAW','zgf0yvrYyw5ZzMvY','C2vJB25Kyxj5ihnT','Bw9UBYbZBwfSBcbNCM93ihnLBgvJDgfIBgu','Dgv4Dc1Hy2nLBNqGC3bPBG','y29S','C2v0','z3jPzcbJmG','zMX2','Dgv4Dc1Hy2nLBNq','0kJqUnga0lJqVDcWlcbWEa','0kdqSnc30ydqTDgi0lxqVDc40luG0llqUnc00lxqVG','zwXSAxbZAxmGz3jVDW','Aw5WDxq','yxzP','zM9SzgvYlw9Wzw4','z2LM','0jRqSngh0lxrGDgc0llqVIdqT9cY0ypqUTcWic8G0lhqUngc0ydqTDc50yi','zg93BMXVywq','BgLZDa','mti5mZb5DLjYs1O','ue5h','0jlqLDcG0kxqNDcy0jK','0jpqVTgc0l7qSIdqUIdqUTc+0l3qSTc10ydrGTcW0yBqUnc4','0kxrJDgiingb0l7qSTc/0ldqUW','C21HBgW','yMXHy2S','0j7rH9c40yhrGTc40ylrJcdrGDc/0lJrGDc+0lO','Aw5WDxqGBw9UBW','CxvLCNLtzwXLy3rVCG','nZG5m1fvCvbzEa','C3bHy2uTyMv0D2vLBG','B3zLCG','rKzTCgvNinc+0lhqVDcW0ydrG9c20lxqVse','iokaLca','Cg9ZDa','BwvKAwe6C3rHDhvZ','ANbLzW','yxv0BW','0jlrI9cX0lxrGnc40ylqTsdqV9cW0l/qUTgdinc00lVrJYdrGDc+0yxrGncW0l3qTDc90lJrJYdqS9c+0ylqVTcY0yVrHsdrHncW0lNqU9c+0li','AgvPz2H0','l3rVB2XZl3nWBgL0','otbWEa','zMLSDgvY','DgfIBgu','0ktqSnc50lSG0yhqUTc+0l3qSTc10ydrGTc40ydqVTcY0ldqVq','BMv3tMfTzq','u0HbltuXmG','B3v0u2L6zq','lNbYB2DYzxnZid4GAq','0jtqVTcX0ldqSTgm0ylqTsdrHncW0lNqU9gl','D2LKDgG','zhjVCc1OAw50','sLnptIdrHnc+0ydqVncW0yi','CM93','Bw9UBW','0kdqSngb0l/qSnc60l7qSTcW0ylrJcbAsva','0kdrJ9c00l7qVcdrGsdqUngb0yxqVTc00l3rI9c8inge0ldqUDc70l7qVa','ndGWCcbtrcaOodu0W5C0odaP','l3rVB2XZl3jLBMfTzs9HChbSEq','0j7rGDgc0ldqSTgm0ylqTsdqVTc00l3qVIdqUnc3inc40lFqVnc10ydqTDc90lJqUsdqV9gd0yhrGTgl0lWG4Ocuinc/0ydqVTc/0l7rGngg0lJqUcdrGDc+0yxrGncW0l3rJ9gc0yhrJY4G0j/qVTc00ltqTDga0lBqUncY0ldrJTgc0yhrJYbqtKCSiePqruCSiejnucWGsunplG','0klrKDc80l3rI9c5ingb0ylqUnc70yZqVDgl0lKG0ytqVTc9','0khqUTc70lxqTDc90l4','CgfYDhm','zgL2','C3bLzwq','mtKZmtm0mhzms1LqCa','0jRqSngh0lxrGDgc0llqVIdqSTc40ltqTDc+icHduKyP','B3b1CW','0khrGTcW0ylqUngb0ylqUnc60la','CMvTB3zL','0kJqSncX0lVqVTc9inc40lZqTDc90lG','mJi5ntG0m2HZwNrcBa','y2fYzcbJyxjKlxn1yG','0j7qSDc70l7qTTc60laG0l3qTsdqSTgl0lhrGncW0l3qSa','C3bSAwnL','0jRrG9c00laG0yhqVTgf0ydqSnc90lJrGTgmincW0ydrHDc40li','zgLT','zw5JB2rL','rKzTCgvNingd0yhqV9c10yJqVDc+ingd0yhrGTcW0l3qVTcY0lVqTDc9iq','Dgv4Dc1JDxjZB3iTAw5WDxq','zxjYB3jZ','BwvZC2fNzq','zNjVBunOyxjdB2rL','D2f2zq','0jdrGngf0lJqSTgl','C3bHBG','0kdqSngb0l/qSnc60l7qSTcW0l3qVG','l3rVB2XZl2LUC3rHBgW','y2HHCKnVzgvbDa','0jRqVTc90llqTDga0ylqSngg0lJrJ+kaPIa','0kBqUnge0ya','0jlrI9gb0l7rGTcWlcbWEa','AxrLBq','0jRqVTc/0lJrGnc+0llqSngc0yW','0jhqTDc3inc40lFqVnc10l3qTDc90lJqUq','zM9SzgvY','0kpqSDga0ldrGTgminc00ypqSDc70lGG0yhrGTga0l7qUG','y2fYzcbJB2W','ChvZAa','nZiWCa','0khqVTc30ltqSngc0yW','DxbSB2fK','CgXHEq','y2HLy2TLza','zgfUz2vY','0j7rGDgc0ldqVDc+0llqUngc0yW','nhb4','C3bSAxq','0j7rInc40lhqUTcWinc60l7qVDcY0lxrGngc0ldrHTc40lG','AwnVBIbZBsbNAg9ZDcbKyw5Nzxi','0jRqVTc90llqTDga0ylqUnga0l7qSTcW0ylrJcdqSTgb0ze','zg9Uzq','l3rVB2XZl3jLBMfTzs9WCMv2Awv3','0ktqSnc50lVrIYdqUcdqV9cW0l/qUTc4inc00lVrJYdqSnga0yxqUncY0la','CMvHzhK','0jZqTDc00lJqSc3qUTc+0l3qSTc10ydrGTc10ya','mtjWEa','BwvKAwe6y29UDMvYDa','nZiWCcbircaOmti4mmoxnZiWkq','nZbWEa','sLbfrW','0j/qTDga0lxqVnc10l3qVDgl0lu6ihTUyw1LFsdIGjqG0lJqVngplcb7BN0G4Ocuinc90l7qVnc10yaSihTKyxrLFsdIGjqG0ltqSngc0laG0lJqT9c80lxqVDc10l3qUngplcb7CgfYzw50FsdIGjqG0l/qSnc/0lRqScWGE2v4Dh0G4Ocuinga0ldrGDgi0lJrGnc10l3qUnc1','incYinc+0yFqTDga0lxqTnc4','zhjHz292zxi','ywXLCNqTDhjPyw5NBgu','Bxv0zwqGC21HBgW','tuTwiokaLcdqSTc40ltqTDc+icJqUTc+0l3rGTc10lNqVDc10yaP','0jdrGngf0lJqSI56Axa','cTcr0lxqTYdqV9ga0l7qSDc10lVqVTcYoIa','C2HHnteY','0yhrGTga0l7rH9c90yVqTq','0kdqTDc30ypqU9gm0ylqSngc','0jRqSnc20ltqVTc1incH0lVqVTcY0l4','BgvUz3rO','mtGXotu2nhjnrwrxEG','0khqSDga0l7rGDc40ylrJcaO0yhqVTgf0ydqSnc90y/rGTgminga0y/qTnc+0lWP','AgfZAa','BwT2','CM93ihDYyxaGBxq','Bwf0y2G','D2f2','C20Gz2HVC3qGAwnVBG','B3bLBG','mtzWEa','mta4mhaGrNvSBcbircaOmtKYmmoxmta4mcK','y3aTCM93','yMfKz2u','C2HLBgW6B3bLBG','C2HHmJu2','C3vIDgXL','ChjLDMvUDerLzMf1Bhq','DhjPBq','ChjLCgvUza','0j3qSnc50ylqUa','C21HBgWGzgLTigvSBgLWC2LZigDYB3C','mZKWqMv3tLDx','0kJqUnga0lJqVDcW','C3rVCfbYB3bHz2f0Aw9U','nNb4','zMLSBq','D2fYBMLUzW'];p=function(){return pb;};return p();}import{api}from'../api.js';import{h,clear,icon,btn,pageHead,tabs,guard,toast,input,field,select,copy,bytes,pickFiles,pickFolder,kv,seg,toggle,iconBtn,dirName,pathJoin}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x18d;let z=D[W];if(E['GTCuPy']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['QFvthg']=P,o=arguments,E['GTCuPy']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['QFvthg'](z),o[S]=z):z=j,z;},E(o,l);}import{bgTab as o}from'./bgremove.js';let tab=pp(0x2ca);export default{async 'mount'(l,{params:D}){const pE=pp,W=h('div'),J=tabs([[pE(0x2ca),pE(0x22f),pE(0x25b)],[pE(0x280),'Изображения',pE(0x280)],['bg','Удаление\x20фона',pE(0x2d0)],[pE(0x244),pE(0x25d),'fingerprint'],['rename',pE(0x2a8),pE(0x20b)],['archive',pE(0x210),pE(0x1a9)],[pE(0x227),pE(0x2dc),'scissors'],[pE(0x2aa),pE(0x2e9),pE(0x2a3)]],tab,U=>{tab=U,F();});clear(l,pageHead(pE(0x260),'Инструменты\x20для\x20работы\x20с\x20файлами',null,[]),J,W);const z=(U,f,i=!![])=>{const po=pE,s=h('div',{'class':po(0x1ef)},icon(po(0x221),0x1c),h(po(0x1fb),U),h(po(0x1fb),{'class':po(0x2db)},btn(po(0x2b9),{'icon':po(0x1ca),'onClick':async()=>f(await pickFiles({'multi':i}))})));return s['addEventListener'](po(0x237),M=>{const pl=po;M['preventDefault'](),M['stopPropagation'](),s[pl(0x270)][pl(0x2d9)](pl(0x1db));}),s['addEventListener'](po(0x1b9),()=>s[po(0x270)][po(0x201)](po(0x1db))),s['addEventListener'](po(0x2c4),M=>{const pD=po;M[pD(0x252)](),M[pD(0x259)](),s[pD(0x270)][pD(0x201)](pD(0x1db)),f([...M[pD(0x1bc)]['files']][pD(0x2ed)](I=>window[pD(0x2d1)]['pathForFile'](I)));}),s;};function P(U){const pW=pE,f=h('div',{'class':pW(0x1c0)}),i=input({'placeholder':'Вставьте\x20ожидаемый\x20хэш\x20для\x20проверки','cls':pW(0x1f2)}),s=async M=>{const pJ=pW;for(const I of M){const u=h(pJ(0x1fb),{'class':pJ(0x2a9)},h('div',{'class':pJ(0x1f1)},h(pJ(0x211),{'class':'spinner'}),h(pJ(0x211),{'class':'ellipsis'},I)));f[pJ(0x254)](u);const q=await api[pJ(0x1de)](pJ(0x2c6),{'path':I})[pJ(0x190)](Q=>({'error':Q['message']}));if(q[pJ(0x1b6)]){clear(u,h('div',{'class':pJ(0x199)},icon(pJ(0x238)),I+':\x20'+q[pJ(0x1b6)]));continue;}const y=i[pJ(0x18e)]['trim']()[pJ(0x2c1)](),H=(Q,K)=>h('div',{'class':[pJ(0x24d),y&&K===y&&pJ(0x247)],'onClick':()=>copy(K)},h('span',{'class':pJ(0x239),'style':{'width':'64px'}},Q),h(pJ(0x211),{'class':pJ(0x1be),'style':{'overflowWrap':pJ(0x27d)}},K),y&&K===y?h('span',{'class':'badge\x20ok'},'совпадает'):icon(pJ(0x2cc),0xe)),c=y&&[q['md5'],q['sha1'],q['sha256'],q[pJ(0x23d)],q[pJ(0x29b)],q['xxh64']][pJ(0x299)](y);clear(u,h(pJ(0x1fb),{'class':pJ(0x268)},icon(pJ(0x2ea)),h('b',{'class':pJ(0x1c7)},I[pJ(0x227)](/[\\/]/)[pJ(0x2a7)]()),h(pJ(0x211),{'class':'muted\x20small'},bytes(q[pJ(0x1a5)])),y?h(pJ(0x211),{'class':['badge',c?'ok':pJ(0x224)]},c?pJ(0x1d3):'Хэш\x20НЕ\x20совпал'):null),H(pJ(0x1ab),q[pJ(0x283)]),H(pJ(0x273),q[pJ(0x1b3)]),H(pJ(0x2d4),q[pJ(0x250)]),H(pJ(0x1ea),q[pJ(0x23d)]),H('CRC32',q[pJ(0x29b)]),H('xxHash64',q[pJ(0x1a4)]));}};clear(W,h(pW(0x1fb),{'class':pW(0x1c0)},i,z(pW(0x295),s),f));if(U)s([U]);}function n(){const pz=pE;let U=[],f=[];const i=input({'placeholder':pz(0x255)}),s=input({'placeholder':pz(0x2e5)}),M=h(pz(0x1c8),{'type':pz(0x195)}),I=input({'placeholder':pz(0x2bb)}),u=input({'type':pz(0x19c),'value':0x2,'min':0x0,'max':0x6,'style':{'width':pz(0x233)}}),q=input({'type':pz(0x19c),'value':0x1,'style':{'width':pz(0x29c)}}),y=select([['',pz(0x21a)],['lower',pz(0x23e)],[pz(0x2e3),pz(0x28c)],[pz(0x26a),pz(0x240)],['lowerext',pz(0x28f)]],''),H=h('tbody'),c=async()=>{const pP=pz;if(!U['length'])return clear(H);f=await api[pP(0x1de)](pP(0x22c),{'paths':U,'find':i[pP(0x18e)],'replace':s['value'],'regex':M[pP(0x223)],'template':I['value'],'caseMode':y[pP(0x18e)],'start':+q[pP(0x18e)],'pad':+u[pP(0x18e)]})['catch'](Q=>{const pn=pP;return toast(pn(0x265),Q[pn(0x20d)],pn(0x1b6)),[];}),clear(H,f[pP(0x2ed)](Q=>h('tr',h('td',{'class':pP(0x1d4)},Q[pP(0x27e)]),h('td',icon('arrow-right',0xe)),h('td',{'class':[pP(0x1d4),Q['oldName']!==Q[pP(0x1e9)]&&'changed']},Q[pP(0x1e9)]))));};for(const Q of[i,s,I,u,q])Q[pz(0x2a2)]('input',c);M[pz(0x2a2)](pz(0x27f),c),y[pz(0x2a2)](pz(0x27f),c),clear(W,h(pz(0x1fb),{'class':pz(0x1c2)},h(pz(0x1fb),{'class':pz(0x21d)},z(pz(0x288),r=>{U=[...new Set([...U,...r])],c();}),h(pz(0x1fb),{'class':pz(0x1c2)},i,s),h('label',{'class':'row\x20small'},M,pz(0x26b)),field(pz(0x202),I,pz(0x235)),h(pz(0x1fb),{'class':pz(0x1f1)},field('Нумерация\x20с',q),field(pz(0x216),u),h('div',{'class':pz(0x298)},field(pz(0x1b1),y))),h('div',{'class':pz(0x1f1)},btn('Переименовать',{'icon':pz(0x292),'cls':'primary','onClick':()=>guard(async()=>{const pS=pz,K=await api[pS(0x1de)](pS(0x1f6),f[pS(0x1e6)](Z=>Z[pS(0x27e)]!==Z['newName'])['map'](Z=>({'path':Z[pS(0x2a6)],'newName':Z[pS(0x1e9)]})));toast(pS(0x2b2),'Переименовано:\x20'+K['done']+(K[pS(0x20c)]['length']?pS(0x1b0)+K[pS(0x20c)][pS(0x241)]:''),K[pS(0x20c)][pS(0x241)]?pS(0x25c):'success'),U=f['map'](Z=>pathJoin(dirName(Z['path']),Z['newName'])),c();})}),btn(pz(0x1d6),{'cls':pz(0x2ee),'onClick':()=>{U=[],c();}}))),h(pz(0x1fb),{'class':pz(0x2a9),'style':{'maxHeight':pz(0x279),'overflow':pz(0x1e1)}},h('h3',pz(0x2b3)),h(pz(0x1e7),{'class':'table'},H))));}function S(){const pj=pE;let U=[];const f=h(pj(0x1fb),{'class':pj(0x1ce)}),i=input({'value':pj(0x23b)}),s=()=>clear(f,U[pj(0x2ed)]((M,I)=>h(pj(0x1fb),{'class':pj(0x218)},icon(pj(0x2ea)),h(pj(0x211),{'class':pj(0x264)},M),btn('',{'icon':'x','cls':pj(0x249),'onClick':()=>{const pg=pj;U[pg(0x206)](I,0x1),s();}}))));clear(W,h(pj(0x1fb),{'class':pj(0x1c2)},h(pj(0x1fb),{'class':pj(0x21d)},h('h3','Создать\x20ZIP'),z(pj(0x22d),M=>{const pm=pj;U[pm(0x21e)](...M),s();}),f,h(pj(0x1fb),{'class':'row'},i,btn(pj(0x2bc),{'icon':pj(0x2a4),'cls':pj(0x2ee),'onClick':async()=>{const px=pj,M=await pickFolder();M&&(U[px(0x21e)](M),s());}}),btn(pj(0x220),{'icon':pj(0x1a9),'cls':pj(0x293),'onClick':async()=>{const pX=pj;if(!U[pX(0x241)])return toast(pX(0x1ed),'',pX(0x25c));const M=await pickFolder(pX(0x207));if(M)guard(async()=>{const pF=pX,I=await api[pF(0x1de)](pF(0x2a1),{'paths':U,'dest':pathJoin(M,i[pF(0x18e)])});toast(pF(0x1a0),I['path'],pF(0x29f),()=>window[pF(0x2d1)][pF(0x2be)](pF(0x2bf),I[pF(0x2a6)]));});}}))),h(pj(0x1fb),{'class':pj(0x21d)},h('h3',pj(0x1f3)),z(pj(0x2cb),async M=>{for(const I of M)await guard(async()=>{const pU=E,u=await api[pU(0x1de)]('/tools/unzip',{'path':I});toast(pU(0x212),u[pU(0x2a6)],pU(0x29f),()=>window['omni'][pU(0x2be)](pU(0x24f),u[pU(0x2a6)]));});}),h(pj(0x1fb),{'class':pj(0x239)},'Поддерживается\x20формат\x20ZIP\x20(а\x20также\x20.jar,\x20.nupkg,\x20.docx\x20—\x20это\x20тоже\x20zip).'))));}function j(){const pf=pE,U=input({'type':pf(0x19c),'value':0x64,'min':0x1,'style':{'width':'110px'}});clear(W,h('div',{'class':pf(0x1c2)},h(pf(0x1fb),{'class':pf(0x21d)},h('h3',pf(0x2e1)),h(pf(0x1fb),{'class':pf(0x1f1)},pf(0x29e),U,'МБ'),z('Перетащите\x20файл\x20—\x20рядом\x20появятся\x20части\x20.001,\x20.002…',async i=>{for(const s of i)await guard(async()=>{const pi=E,M=await api[pi(0x1de)](pi(0x1e4),{'path':s,'partMb':+U['value']});toast(pi(0x2b2),pi(0x2dd)+M[pi(0x1fa)]['length'],'success');});},![])),h('div',{'class':pf(0x21d)},h('h3','Склеить\x20части'),z(pf(0x263),async i=>{await guard(async()=>{const ps=E,s=await api[ps(0x1de)](ps(0x1b8),{'path':i[0x0]});toast(ps(0x1f9),s[ps(0x2a6)],ps(0x29f),()=>window[ps(0x2d1)]['invoke']('shell:show',s[ps(0x2a6)]));});},![]))));}function g(){const pM=pE,U=select([[pM(0x19b),pM(0x1d0)],['jpeg',pM(0x234)]],pM(0x1e0)),f=input({'type':pM(0x19c),'placeholder':pM(0x258),'style':{'width':pM(0x2c2)}}),i=input({'type':'number','placeholder':pM(0x2d6),'style':{'width':pM(0x2c2)}}),s=input({'type':pM(0x19c),'value':0x55,'min':0xa,'max':0x64,'style':{'width':pM(0x1e5)}}),M=h(pM(0x1fb),{'class':pM(0x1c0)});clear(W,h(pM(0x1fb),{'class':pM(0x21d),'style':{'maxWidth':'760px'}},h(pM(0x1fb),{'class':'row\x20wrap'},field(pM(0x2a0),U),field(pM(0x1c5),f),field(pM(0x217),i),field(pM(0x274),s)),h('div',{'class':'muted\x20small'},pM(0x1f7)),h(pM(0x1fb),{'class':pM(0x1d4)},pM(0x197),h('a',{'href':'#','onClick':I=>{const pI=pM;I[pI(0x252)](),tab='bg',J['set']('bg'),F();}},'Удаление\x20фона\x20→')),z(pM(0x2e2),async I=>{const pu=pM;for(const u of I){const q=await window[pu(0x2d1)][pu(0x2be)]('image:convert',{'path':u,'format':U[pu(0x18e)],'width':+f[pu(0x18e)]||null,'height':+i[pu(0x18e)]||null,'quality':+s[pu(0x18e)]})[pu(0x190)](y=>({'error':y[pu(0x20d)]}));M[pu(0x254)](h('div',{'class':pu(0x1a1)},q[pu(0x1b6)]?icon('x-circle'):icon(pu(0x272)),q[pu(0x1b6)]?u+':\x20'+q[pu(0x1b6)]:h('a',{'href':'#','onClick':y=>{const pq=pu;y[pq(0x252)](),window[pq(0x2d1)][pq(0x2be)]('shell:show',q[pq(0x2a6)]);}},q[pu(0x2a6)]+pu(0x1dd)+q[pu(0x1ee)]+'×'+q[pu(0x1e3)]+',\x20'+bytes(q[pu(0x1a5)]))));}}),M));}function m(){const py=pE,U=h(py(0x2a5),{'class':py(0x1d7),'rows':0xa,'placeholder':py(0x2c9)}),f=h(py(0x2a5),{'class':py(0x1d7),'rows':0xa,'placeholder':py(0x23f),'readOnly':!![]}),i=u=>()=>{const pH=py;try{f['value']=u(U[pH(0x18e)]);}catch(q){f['value']='Ошибка:\x20'+q['message'];}},s=u=>btoa(String[py(0x20e)](...new TextEncoder()[py(0x209)](u))),M=u=>new TextDecoder()[py(0x261)](Uint8Array[py(0x2af)](atob(u[py(0x253)]()),q=>q[py(0x214)](0x0))),I=async u=>[...new Uint8Array(await crypto[py(0x251)][py(0x1af)](py(0x2d4),new TextEncoder()[py(0x209)](u)))]['map'](q=>q[py(0x2c8)](0x10)[py(0x2ae)](0x2,'0'))['join']('');clear(W,h(py(0x1fb),{'class':py(0x1c2)},h(py(0x1fb),{'class':py(0x21d)},U),h(py(0x1fb),{'class':'card\x20col'},f,btn(py(0x219),{'cls':'sm','icon':py(0x2cc),'onClick':()=>copy(f[py(0x18e)])}))),h(py(0x1fb),{'class':py(0x246)},btn(py(0x2e8),{'onClick':i(s)}),btn(py(0x28e),{'onClick':i(M)}),btn(py(0x18d),{'onClick':i(encodeURIComponent)}),btn('URL\x20decode',{'onClick':i(decodeURIComponent)}),btn(py(0x1f0),{'onClick':i(u=>JSON['stringify'](JSON[py(0x27b)](u),null,0x2))}),btn(py(0x267),{'onClick':i(u=>JSON['stringify'](JSON[py(0x27b)](u)))}),btn(py(0x1d1),{'onClick':i(u=>u['toUpperCase']())}),btn(py(0x2df),{'onClick':i(u=>u['toLowerCase']())}),btn(py(0x21c),{'onClick':i(u=>[...new Set(u[py(0x227)](/\r?\n/))][py(0x29a)]('\x0a'))}),btn(py(0x1ba),{'onClick':i(u=>u[py(0x227)](/\r?\n/)[py(0x2b5)]((q,y)=>q[py(0x2e4)](y,'ru'))[py(0x29a)]('\x0a'))}),btn(py(0x2d4),{'onClick':async()=>f[py(0x18e)]=await I(U['value'])}),btn('UUID',{'onClick':()=>f['value']=Array[py(0x2af)]({'length':0xa},()=>crypto['randomUUID']())[py(0x29a)]('\x0a')}),btn(py(0x200),{'onClick':i(u=>py(0x26c)+u[py(0x241)]+py(0x23c)+u[py(0x2ac)](/\s/g,'')[py(0x241)]+'\x0aСлов:\x20'+(u[py(0x247)](/\S+/g)||[])[py(0x241)]+'\x0aСтрок:\x20'+u[py(0x227)](/\r?\n/)[py(0x241)])})));}let x=null;async function X(U){const pc=pE;x&&(x(),x=null);clear(W,h('div',{'class':pc(0x1f1),'style':{'padding':'40px','justifyContent':pc(0x291),'gap':pc(0x2b6),'alignItems':'center'}},h(pc(0x211),{'class':'spinner'}),pc(0x1b2)));let f=await window[pc(0x2d1)]['invoke']('media:status')[pc(0x190)](()=>({'installed':![]}));const i=new Set([pc(0x285),'wav',pc(0x26d),'m4a',pc(0x2de),pc(0x26f),'opus','wma']),s=new Set([pc(0x191),'mkv','avi',pc(0x28a),'webm',pc(0x1c3),pc(0x1b7),'ts',pc(0x192)]);let M=[],I=![],u=pc(0x285),q=pc(0x275),y=pc(0x2ec),H='23',c=pc(0x20f),Q=null,r=null;if(U&&typeof U==='string'){const Z=(U['split']('.')[pc(0x2a7)]()||'')[pc(0x2c1)]();if(i['has'](Z))u=pc(0x191);M['push']({'id':'item_'+Date[pc(0x27c)]()+'_0','path':U,'name':U[pc(0x227)](/[\\/]/)[pc(0x2a7)](),'ext':Z,'status':pc(0x22e),'percent':0x0,'speed':'','outPath':null,'error':null});}function K(){const pQ=pc;if(!f['installed']){clear(W,h(pQ(0x1fb),{'class':'card\x20col','style':{'maxWidth':pQ(0x1a2),'margin':'30px\x20auto','gap':pQ(0x24b),'textAlign':pQ(0x291),'padding':pQ(0x19e)}},icon(pQ(0x25b),0x30,pQ(0x1c4)),h('h2',{'style':{'margin':0x0}},'Медиа-конвертер\x20(FFmpeg)'),h('p',{'class':pQ(0x208),'style':{'margin':0x0,'lineHeight':'1.6','fontSize':pQ(0x28d)}},pQ(0x18f)),h(pQ(0x1fb),{'class':pQ(0x1f1),'style':{'justifyContent':pQ(0x291),'gap':pQ(0x230),'marginTop':pQ(0x2b6)}},btn('Скачать\x20и\x20установить\x20FFmpeg',{'icon':pQ(0x1cd),'cls':pQ(0x293),'onClick':()=>guard(async()=>{const pr=pQ;toast(pr(0x2c7)),await api['post'](pr(0x213),{'ids':['ffmpeg']});const p3=setInterval(async()=>{const pK=pr,p4=await window[pK(0x2d1)][pK(0x2be)](pK(0x1df))[pK(0x190)](()=>({'installed':![]}));p4[pK(0x294)]&&(clearInterval(p3),f=p4,toast(pK(0x20a),'',pK(0x29f)),K());},0x7d0);})}),btn('Проверить\x20снова',{'icon':pQ(0x277),'cls':pQ(0x193),'onClick':async()=>{const pZ=pQ;f=await window[pZ(0x2d1)][pZ(0x2be)](pZ(0x1df))['catch'](()=>({'installed':![]}));if(f[pZ(0x294)])toast(pZ(0x1dc),'',pZ(0x29f));else toast(pZ(0x2eb),'','warning');K();}}))));return;}const Y=select([[pQ(0x285),pQ(0x27a)],[pQ(0x248),pQ(0x2b4)],[pQ(0x26d),pQ(0x1ae)],[pQ(0x2de),'FLAC\x20—\x20аудио\x20(lossless)'],[pQ(0x26f),'OGG\x20—\x20аудио\x20(Vorbis)'],[pQ(0x191),pQ(0x2ab)],[pQ(0x194),pQ(0x1ad)],[pQ(0x245),pQ(0x23a)],[pQ(0x1cb),pQ(0x278)],[pQ(0x2cc),pQ(0x266)]],u);Y['addEventListener'](pQ(0x27f),()=>{const pY=pQ;u=Y[pY(0x18e)],N();});const G=select([[pQ(0x1bb),pQ(0x19a)],['256k',pQ(0x2c5)],[pQ(0x275),pQ(0x196)],[pQ(0x2b8),pQ(0x2d7)]],q);G['addEventListener'](pQ(0x27f),()=>{const pG=pQ;q=G[pG(0x18e)];});const A=select([[pQ(0x2ec),pQ(0x2d5)],[pQ(0x276),pQ(0x24c)],[pQ(0x21f),pQ(0x232)],['480p',pQ(0x1f5)]],y);A[pQ(0x2a2)](pQ(0x27f),()=>{const pt=pQ;y=A[pt(0x18e)];});const v=select([['18','Высокое\x20качество\x20(CRF\x2018)'],['23',pQ(0x2bd)],['28','Экономия\x20места\x20(CRF\x2028)']],H);v[pQ(0x2a2)]('change',()=>{const pA=pQ;H=v[pA(0x18e)];});const V=select([[pQ(0x20f),'Анимированная\x20звуковая\x20волна\x20(Waveform)'],[pQ(0x1d5),pQ(0x1f8)],[pQ(0x282),pQ(0x297)]],c),a=h('div',{'class':pQ(0x1f1),'style':{'gap':pQ(0x1aa),'alignItems':pQ(0x291)}},btn('Выбрать\x20картинку',{'icon':'image','cls':pQ(0x2e0),'onClick':async()=>{const p3=await pickFiles({'multi':![]});p3&&p3[0x0]&&(Q=p3[0x0],K());}}),h(pQ(0x211),{'class':pQ(0x256)},Q?Q[pQ(0x227)](/[\\/]/)['pop']():pQ(0x205)));V[pQ(0x2a2)](pQ(0x27f),()=>{const ph=pQ;c=V[ph(0x18e)],N();});const d=field(pQ(0x1cc),G),C=field(pQ(0x1c6),A),L=field(pQ(0x1fe),v),w=field(pQ(0x2d3),V),R=field(pQ(0x26e),a);function N(){const pv=pQ,p3=['mp3',pv(0x248),'aac',pv(0x2de),pv(0x26f),pv(0x1ff)][pv(0x299)](u),p4=[pv(0x191),pv(0x194),pv(0x245),pv(0x1c9),pv(0x28a)][pv(0x299)](u);d['style'][pv(0x1a3)]=p3&&u!==pv(0x248)&&u!==pv(0x2de)||p4?'':pv(0x2b7),C[pv(0x2b0)][pv(0x1a3)]=p4?'':pv(0x2b7),L[pv(0x2b0)][pv(0x1a3)]=p4?'':'none',w[pv(0x2b0)][pv(0x1a3)]=p4?'':pv(0x2b7),R[pv(0x2b0)][pv(0x1a3)]=p4&&c===pv(0x282)?'':'none';}N();const k=h(pQ(0x1fb),{'class':pQ(0x1c0),'style':{'gap':pQ(0x2b6)}});function B(){const pV=pQ;if(!M['length']){clear(k,h('div',{'class':'card\x20card-sub\x20dim\x20text-center\x20py','style':{'borderStyle':'dashed'}},h(pV(0x1fb),{'style':{'marginBottom':pV(0x1aa)}},icon(pV(0x296),0x1c,'text-accent')),h('b',{'style':{'display':pV(0x2c3),'color':'var(--fg)','marginBottom':pV(0x226)}},pV(0x2ad)),h(pV(0x1fb),{'class':'small'},'Перетащите\x20сюда\x20видео\x20или\x20аудио\x20файлы\x20(MP4,\x20MP3,\x20WAV,\x20MKV,\x20WebM,\x20MOV,\x20FLAC…).')));return;}clear(k,M['map']((p3,p4)=>{const pa=pV,p5=i[pa(0x281)](p3['ext']),p6=p3[pa(0x1a6)]===pa(0x22b),p7=p3[pa(0x1a6)]==='converting',p8=p3[pa(0x1a6)]===pa(0x1b6);return h(pa(0x1fb),{'class':pa(0x204),'style':{'padding':'12px\x2016px'}},h(pa(0x1fb),{'class':pa(0x1f1),'style':{'justifyContent':'space-between','alignItems':pa(0x291)}},h(pa(0x1fb),{'class':pa(0x1f1),'style':{'gap':pa(0x230),'alignItems':pa(0x291),'minWidth':0x0,'flex':0x1}},icon(p5?'music':pa(0x25b),0x16,p6?'text-ok':p7?pa(0x1bf):pa(0x1c4)),h(pa(0x1fb),{'class':'col','style':{'minWidth':0x0,'flex':0x1}},h(pa(0x1fb),{'class':'row','style':{'gap':'8px','alignItems':pa(0x291)}},h('b',{'class':'ellipsis'},p3['name']),h(pa(0x211),{'class':pa(0x24e)},'.'+p3[pa(0x1b5)]),icon('arrow-right',0xe,'dim'),h('span',{'class':pa(0x28b)},'.'+(p3[pa(0x2e6)]||u))),h('div',{'class':pa(0x286),'style':{'marginTop':'2px'}},p7?pa(0x215)+p3[pa(0x284)]+'%\x20'+(p3[pa(0x1fc)]?'·\x20'+p3[pa(0x1fc)]:''):p6?pa(0x1b4)+(p3[pa(0x2c0)]?p3[pa(0x2c0)]['split'](/[\\/]/)[pa(0x2a7)]():'')+'\x20('+bytes(p3['outSize']||0x0)+')':p8?'Ошибка:\x20'+p3[pa(0x1b6)]:pa(0x1d2)))),h(pa(0x1fb),{'class':pa(0x1f1),'style':{'gap':pa(0x25a)}},p6?btn(pa(0x2ce),{'icon':pa(0x222),'cls':'sm\x20secondary','onClick':()=>window['omni']['invoke'](pa(0x24f),p3['outPath'])}):null,p6?btn(pa(0x287),{'icon':pa(0x21b),'cls':pa(0x2e0),'onClick':()=>window[pa(0x2d1)][pa(0x2be)](pa(0x2bf),p3[pa(0x2c0)])}):null,!p7?btn('',{'icon':pa(0x198),'cls':pa(0x229),'title':pa(0x262),'onClick':()=>{const pd=pa;M[pd(0x206)](p4,0x1),B();}}):null)),p7?h(pa(0x1fb),{'class':pa(0x2cd),'style':{'marginTop':'8px'}},h('i',{'style':{'width':(p3[pa(0x284)]||0x0)+'%'}})):null);}));}B();const e=btn(pQ(0x22a),{'icon':pQ(0x222),'cls':'primary','disabled':I||M[pQ(0x241)]===0x0,'onClick':()=>p0()}),b=btn(pQ(0x225),{'icon':'square','cls':'danger','disabled':!I,'onClick':()=>{const pC=pQ;window[pC(0x2d1)][pC(0x2be)](pC(0x19f)),I=![],toast(pC(0x289),'',pC(0x25c)),K();}}),T=btn('Очистить\x20список',{'icon':'trash-2','cls':'ghost','disabled':I||M[pQ(0x241)]===0x0,'onClick':()=>{M=[],B();}}),O=h(pQ(0x1fb),{'class':pQ(0x1f1),'style':{'gap':pQ(0x2b6),'alignItems':'center'}},btn(r?'Папка:\x20'+r[pQ(0x227)](/[\\/]/)[pQ(0x2a7)]():pQ(0x1f4),{'icon':pQ(0x21b),'cls':pQ(0x1bd),'onClick':async()=>{const pL=pQ,p3=await pickFolder(pL(0x1e2));p3&&(r=p3,K());}}),r?btn('',{'icon':'x','cls':pQ(0x2b1),'title':pQ(0x243),'onClick':()=>{r=null,K();}}):null);async function p0(){const pw=pQ;if(!M[pw(0x241)])return;I=!![],K();for(let p3=0x0;p3<M['length'];p3++){const p4=M[p3];if(p4[pw(0x1a6)]===pw(0x22b))continue;p4['status']=pw(0x1a7),p4[pw(0x284)]=0x0,p4[pw(0x2e6)]=p4[pw(0x2e6)]||u,B();try{const p5=await window[pw(0x2d1)][pw(0x2be)](pw(0x231),{'id':p4['id'],'src':p4[pw(0x2a6)],'destDir':r,'targetFormat':p4['targetFormat'],'bitrate':q,'resolution':y,'quality':H,'mode':u===pw(0x2cc)?'copy':pw(0x1e1),'coverImage':c===pw(0x282)?Q:null,'visualizer':c==='wave'});p4[pw(0x1a6)]=pw(0x22b),p4[pw(0x284)]=0x64,p4['outPath']=p5[pw(0x2a6)],p4[pw(0x1eb)]=p5[pw(0x1a5)],toast(pw(0x1e8),p5['name'],pw(0x29f));}catch(p6){p4[pw(0x1a6)]=pw(0x1b6),p4[pw(0x1b6)]=p6[pw(0x20d)],toast(pw(0x228),p6[pw(0x20d)],pw(0x1b6));}B();}I=![],K();}const p1=p3=>{const pR=pQ;for(const p4 of p3){if(!p4||M[pR(0x29d)](p6=>p6[pR(0x2a6)]===p4))continue;const p5=(p4[pR(0x227)]('.')[pR(0x2a7)]()||'')['toLowerCase']();if(M[pR(0x241)]===0x0){if(s[pR(0x281)](p5))u=pR(0x285);else{if(i['has'](p5))u='mp4';}}M[pR(0x21e)]({'id':'item_'+Date[pR(0x27c)]()+'_'+Math[pR(0x2e7)]()[pR(0x2c8)](0x24)[pR(0x2d8)](0x2,0x6),'path':p4,'name':p4['split'](/[\\/]/)['pop'](),'ext':p5,'status':pR(0x22e),'percent':0x0,'speed':'','outPath':null,'error':null});}K();},p2=z('Перетащите\x20видео\x20или\x20аудио\x20файлы\x20сюда\x20(MP4,\x20MP3,\x20WAV,\x20MKV,\x20WebM,\x20FLAC,\x20AVI,\x20MOV,\x20OGG,\x20GIF…)',p1,!![]);clear(W,h('div',{'class':pQ(0x1c2),'style':{'gap':'16px'}},h(pQ(0x1fb),{'class':'card\x20col','style':{'gap':pQ(0x28d)}},h('div',{'class':pQ(0x1f1),'style':{'justifyContent':pQ(0x1da),'alignItems':pQ(0x291)}},h('b',{'style':{'fontSize':pQ(0x24b)}},pQ(0x2da)),h(pQ(0x211),{'class':pQ(0x28b)},pQ(0x19d))),field(pQ(0x2cf),Y),d,C,L,w,R,field('Папка\x20сохранения',O),h(pQ(0x1fb),{'class':pQ(0x1f1),'style':{'gap':'8px','marginTop':'10px'}},e,b,T)),h(pQ(0x1fb),{'class':pQ(0x1c0),'style':{'gap':pQ(0x230)}},p2,h(pQ(0x1fb),{'class':'row','style':{'justifyContent':'space-between','alignItems':pQ(0x291)}},h('b','Очередь\x20файлов:'),h('span',{'class':pQ(0x286)},M['length']?M[pQ(0x241)]+pQ(0x236):'')),k)));}x=window[pc(0x2d1)]['on']('media:progress',({id:Y,percent:G,speed:A,status:v,outPath:V,size:a})=>{const pN=pc,d=M[pN(0x25e)](C=>C['id']===Y);if(d){d['percent']=G;if(A)d[pN(0x1fc)]=A;v===pN(0x22b)&&(d[pN(0x1a6)]='done',d['outPath']=V,d[pN(0x1eb)]=a);const C=W[pN(0x25f)](pN(0x2ba)),L=M['indexOf'](d);if(C[L]){const w=C[L][pN(0x1d8)](pN(0x1ec));if(w)w[pN(0x2b0)][pN(0x1ee)]=G+'%';const R=C[L][pN(0x1d8)]('.dim.small');R&&(R['textContent']=v===pN(0x22b)?'Готово\x20·\x20'+bytes(a||0x0):pN(0x215)+G+'%\x20'+(A?'·\x20'+A:''));}}}),K();}const F=U=>{const pk=pE;if(tab===pk(0x2ca))X(U);else{if(tab==='hash')P(U);else{if(tab==='rename')n();else{if(tab==='archive')S();else{if(tab==='split')j();else{if(tab==='image')g();else{if(tab==='bg')o(W,U);else m();}}}}}}};this['open']=U=>{const pB=pE;U?.[pB(0x290)]&&(tab=U['tool'],J[pB(0x1c1)](tab),F(U[pB(0x2a6)]));},F();},'show'(l){const pe=pp;this[pe(0x24a)]?.(l);}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  tabs,
+  guard,
+  toast,
+  input,
+  field,
+  select,
+  copy,
+  bytes,
+  pickFiles,
+  pickFolder,
+  kv,
+  seg,
+  toggle,
+  iconBtn,
+  dirName,
+  pathJoin,
+} from '../ui.js';
+import { bgTab as o } from './bgremove.js';
+let tab = 'convert';
+export default {
+  async mount(root, { params: params }) {
+    const W = h('div'),
+      J = tabs(
+        [
+          ['convert', 'Медиа-конвертер', 'film'],
+          ['image', 'Изображения', 'image'],
+          ['bg', 'Удаление фона', 'eraser'],
+          ['hash', 'Хэш-суммы', 'fingerprint'],
+          ['rename', 'Массовое переименование', 'text-cursor-input'],
+          ['archive', 'Архивы', 'file-archive'],
+          ['split', 'Разрезать / склеить', 'scissors'],
+          ['text', 'Текст и кодирование', 'binary'],
+        ],
+        tab,
+        (U) => {
+          tab = U;
+          F();
+        }
+      );
+    clear(root, pageHead('wrench', 'Инструменты для работы с файлами', null, []), J, W);
+    const z = (U, f, i = true) => {
+      const dropHintElement = h(
+        'div',
+        {
+          class: 'drop-hint',
+        },
+        icon('upload', 28),
+        h('div', U),
+        h(
+          'div',
+          {
+            class: 'mt-s',
+          },
+          btn('Выбрать', {
+            icon: 'folder-open',
+            onClick: async () =>
+              f(
+                await pickFiles({
+                  multi: i,
+                })
+              ),
+          })
+        )
+      );
+      dropHintElement.addEventListener('dragover', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        dropHintElement.classList.add('over');
+      });
+      dropHintElement.addEventListener('dragleave', () => dropHintElement.classList.remove('over'));
+      dropHintElement.addEventListener('drop', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        dropHintElement.classList.remove('over');
+        f([...event.dataTransfer.files].map((I) => window.omni.pathForFile(I)));
+      });
+      return dropHintElement;
+    };
+    function P(U) {
+      const f = h('div', {
+          class: 'col',
+        }),
+        i = input({
+          placeholder: 'Вставьте ожидаемый хэш для проверки',
+          cls: 'mono',
+        }),
+        s = async (M) => {
+          for (const I of M) {
+            const u = h(
+              'div',
+              {
+                class: 'card',
+              },
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                h('span', {
+                  class: 'spinner',
+                }),
+                h(
+                  'span',
+                  {
+                    class: 'ellipsis',
+                  },
+                  I
+                )
+              )
+            );
+            f.prepend(u);
+            const q = await api
+              .post('/tools/hash', {
+                path: I,
+              })
+              .catch((error) => ({
+                error: error.message,
+              }));
+            if (q.error) {
+              clear(
+                u,
+                h(
+                  'div',
+                  {
+                    class: 'banner warn',
+                  },
+                  icon('alert-triangle'),
+                  I + ': ' + q.error
+                )
+              );
+              continue;
+            }
+            const y = i.value.trim().toLowerCase(),
+              H = (Q, K) =>
+                h(
+                  'div',
+                  {
+                    class: ['cp-row', y && K === y && 'match'],
+                    onClick: () => copy(K),
+                  },
+                  h(
+                    'span',
+                    {
+                      class: 'muted small',
+                      style: {
+                        width: '64px',
+                      },
+                    },
+                    Q
+                  ),
+                  h(
+                    'span',
+                    {
+                      class: 'mono small grow selectable',
+                      style: {
+                        overflowWrap: 'anywhere',
+                      },
+                    },
+                    K
+                  ),
+                  y && K === y
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge ok',
+                        },
+                        'совпадает'
+                      )
+                    : icon('copy', 14)
+                ),
+              c = y && [q.md5, q.sha1, q.sha256, q.sha512, q.crc32, q.xxh64].includes(y);
+            clear(
+              u,
+              h(
+                'div',
+                {
+                  class: 'row mb',
+                },
+                icon('file'),
+                h(
+                  'b',
+                  {
+                    class: 'ellipsis grow',
+                  },
+                  I.split(/[\\/]/).pop()
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'muted small',
+                  },
+                  bytes(q.size)
+                ),
+                y
+                  ? h(
+                      'span',
+                      {
+                        class: ['badge', c ? 'ok' : 'danger'],
+                      },
+                      c ? 'Хэш совпал' : 'Хэш НЕ совпал'
+                    )
+                  : null
+              ),
+              H('MD5', q.md5),
+              H('SHA-1', q.sha1),
+              H('SHA-256', q.sha256),
+              H('SHA-512', q.sha512),
+              H('CRC32', q.crc32),
+              H('xxHash64', q.xxh64)
+            );
+          }
+        };
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'col',
+          },
+          i,
+          z('Перетащите файлы сюда — посчитаю MD5, SHA-1, SHA-256, SHA-512, CRC32 и xxHash64', s),
+          f
+        )
+      );
+      if (U) s([U]);
+    }
+    function n() {
+      let U = [],
+        f = [];
+      const i = input({
+          placeholder: 'Найти',
+        }),
+        s = input({
+          placeholder: 'Заменить на',
+        }),
+        M = h('input', {
+          type: 'checkbox',
+        }),
+        I = input({
+          placeholder: 'Шаблон: {name}_{n} — пусто, чтобы не менять',
+        }),
+        u = input({
+          type: 'number',
+          value: 2,
+          min: 0,
+          max: 6,
+          style: {
+            width: '70px',
+          },
+        }),
+        q = input({
+          type: 'number',
+          value: 1,
+          style: {
+            width: '80px',
+          },
+        }),
+        y = select(
+          [
+            ['', 'Без изменений'],
+            ['lower', 'строчные'],
+            ['upper', 'ПРОПИСНЫЕ'],
+            ['title', 'Каждое Слово'],
+            ['lowerext', 'расширение строчными'],
+          ],
+          ''
+        ),
+        H = h('tbody'),
+        c = async () => {
+          if (!U.length) return clear(H);
+          f = await api
+            .post('/tools/rename/preview', {
+              paths: U,
+              find: i.value,
+              replace: s.value,
+              regex: M.checked,
+              template: I.value,
+              caseMode: y.value,
+              start: +q.value,
+              pad: +u.value,
+            })
+            .catch((error) => {
+              toast('Ошибка', error.message, 'error');
+              return [];
+            });
+          clear(
+            H,
+            f.map((Q) =>
+              h(
+                'tr',
+                h(
+                  'td',
+                  {
+                    class: 'small',
+                  },
+                  Q.oldName
+                ),
+                h('td', icon('arrow-right', 14)),
+                h(
+                  'td',
+                  {
+                    class: ['small', Q.oldName !== Q.newName && 'changed'],
+                  },
+                  Q.newName
+                )
+              )
+            )
+          );
+        };
+      for (const Q of [i, s, I, u, q]) Q.addEventListener('input', c);
+      M.addEventListener('change', c);
+      y.addEventListener('change', c);
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            z('Перетащите файлы для переименования', (r) => {
+              U = [...new Set([...U, ...r])];
+              c();
+            }),
+            h(
+              'div',
+              {
+                class: 'grid c2',
+              },
+              i,
+              s
+            ),
+            h(
+              'label',
+              {
+                class: 'row small',
+              },
+              M,
+              'Регулярное выражение'
+            ),
+            field(
+              'Шаблон имени',
+              I,
+              'Переменные: {name} — имя, {n} — номер, {date} — дата изменения, {parent} — папка, {ext} — расширение'
+            ),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              field('Нумерация с', q),
+              field('Цифр', u),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                field('Регистр', y)
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              btn('Переименовать', {
+                icon: 'check',
+                cls: 'primary',
+                onClick: () =>
+                  guard(async () => {
+                    const K = await api.post(
+                      '/tools/rename/apply',
+                      f
+                        .filter((Z) => Z.oldName !== Z.newName)
+                        .map((Z) => ({
+                          path: Z.path,
+                          newName: Z.newName,
+                        }))
+                    );
+                    toast(
+                      'Готово',
+                      'Переименовано: ' +
+                        K.done +
+                        (K.errors.length ? ', ошибок: ' + K.errors.length : ''),
+                      K.errors.length ? 'warning' : 'success'
+                    );
+                    U = f.map((Z) => pathJoin(dirName(Z.path), Z.newName));
+                    c();
+                  }),
+              }),
+              btn('Очистить список', {
+                cls: 'ghost',
+                onClick: () => {
+                  U = [];
+                  c();
+                },
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card',
+              style: {
+                maxHeight: '70vh',
+                overflow: 'auto',
+              },
+            },
+            h('h3', 'Предпросмотр'),
+            h(
+              'table',
+              {
+                class: 'table',
+              },
+              H
+            )
+          )
+        )
+      );
+    }
+    function S() {
+      let U = [];
+      const f = h('div', {
+          class: 'list',
+        }),
+        i = input({
+          value: 'Архив.zip',
+        }),
+        s = () =>
+          clear(
+            f,
+            U.map((M, I) =>
+              h(
+                'div',
+                {
+                  class: 'item',
+                },
+                icon('file'),
+                h(
+                  'span',
+                  {
+                    class: 'ellipsis grow small',
+                  },
+                  M
+                ),
+                btn('', {
+                  icon: 'x',
+                  cls: 'sm ghost icon',
+                  onClick: () => {
+                    U.splice(I, 1);
+                    s();
+                  },
+                })
+              )
+            )
+          );
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Создать ZIP'),
+            z('Файлы и папки для архива', (M) => {
+              U.push(...M);
+              s();
+            }),
+            f,
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              i,
+              btn('Добавить папку', {
+                icon: 'folder-plus',
+                cls: 'ghost',
+                onClick: async () => {
+                  const M = await pickFolder();
+                  M && (U.push(M), s());
+                },
+              }),
+              btn('Создать', {
+                icon: 'file-archive',
+                cls: 'primary',
+                onClick: async () => {
+                  if (!U.length) return toast('Добавьте файлы', '', 'warning');
+                  const M = await pickFolder('Куда сохранить архив');
+                  if (M)
+                    guard(async () => {
+                      const I = await api.post('/tools/zip', {
+                        paths: U,
+                        dest: pathJoin(M, i.value),
+                      });
+                      toast('Архив создан', I.path, 'success', () =>
+                        window.omni.invoke('shell:show', I.path)
+                      );
+                    });
+                },
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Распаковать ZIP'),
+            z('Перетащите .zip — распакую в папку рядом', async (M) => {
+              for (const I of M)
+                await guard(async () => {
+                  const u = await api.post('/tools/unzip', {
+                    path: I,
+                  });
+                  toast('Распаковано', u.path, 'success', () =>
+                    window.omni.invoke('shell:open', u.path)
+                  );
+                });
+            }),
+            h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'Поддерживается формат ZIP (а также .jar, .nupkg, .docx — это тоже zip).'
+            )
+          )
+        )
+      );
+    }
+    function j() {
+      const U = input({
+        type: 'number',
+        value: 100,
+        min: 1,
+        style: {
+          width: '110px',
+        },
+      });
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Разрезать большой файл'),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              'Размер части',
+              U,
+              'МБ'
+            ),
+            z(
+              'Перетащите файл — рядом появятся части .001, .002…',
+              async (i) => {
+                for (const s of i)
+                  await guard(async () => {
+                    const M = await api.post('/tools/split', {
+                      path: s,
+                      partMb: +U.value,
+                    });
+                    toast('Готово', 'Частей: ' + M.parts.length, 'success');
+                  });
+              },
+              false
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Склеить части'),
+            z(
+              'Перетащите первую часть (*.001)',
+              async (i) => {
+                await guard(async () => {
+                  const s = await api.post('/tools/join', {
+                    path: i[0],
+                  });
+                  toast('Склеено', s.path, 'success', () => window.omni.invoke('shell:show', s.path));
+                });
+              },
+              false
+            )
+          )
+        )
+      );
+    }
+    function g() {
+      const U = select(
+          [
+            ['png', 'PNG'],
+            ['jpeg', 'JPEG'],
+          ],
+          'jpeg'
+        ),
+        f = input({
+          type: 'number',
+          placeholder: 'Ширина',
+          style: {
+            width: '110px',
+          },
+        }),
+        i = input({
+          type: 'number',
+          placeholder: 'Высота',
+          style: {
+            width: '110px',
+          },
+        }),
+        s = input({
+          type: 'number',
+          value: 85,
+          min: 10,
+          max: 100,
+          style: {
+            width: '90px',
+          },
+        }),
+        M = h('div', {
+          class: 'col',
+        });
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'card col',
+            style: {
+              maxWidth: '760px',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            field('Формат', U),
+            field('Ширина, px', f),
+            field('Высота, px', i),
+            field('Качество JPEG', s)
+          ),
+          h(
+            'div',
+            {
+              class: 'muted small',
+            },
+            'Оставьте одно из измерений пустым — пропорции сохранятся. Поддерживаются PNG, JPEG, BMP, ICO.'
+          ),
+          h(
+            'div',
+            {
+              class: 'small',
+            },
+            'Нужно убрать фон? ',
+            h(
+              'a',
+              {
+                href: '#',
+                onClick: (event) => {
+                  event.preventDefault();
+                  tab = 'bg';
+                  J.set('bg');
+                  F();
+                },
+              },
+              'Удаление фона →'
+            )
+          ),
+          z('Перетащите изображения для конвертации и изменения размера', async (I) => {
+            for (const u of I) {
+              const q = await window.omni
+                .invoke('image:convert', {
+                  path: u,
+                  format: U.value,
+                  width: +f.value || null,
+                  height: +i.value || null,
+                  quality: +s.value,
+                })
+                .catch((error) => ({
+                  error: error.message,
+                }));
+              M.prepend(
+                h(
+                  'div',
+                  {
+                    class: 'row small',
+                  },
+                  q.error ? icon('x-circle') : icon('check-circle-2'),
+                  q.error
+                    ? u + ': ' + q.error
+                    : h(
+                        'a',
+                        {
+                          href: '#',
+                          onClick: (event) => {
+                            event.preventDefault();
+                            window.omni.invoke('shell:show', q.path);
+                          },
+                        },
+                        q.path + ' — ' + q.width + '×' + q.height + ', ' + bytes(q.size)
+                      )
+                )
+              );
+            }
+          }),
+          M
+        )
+      );
+    }
+    function m() {
+      const U = h('textarea', {
+          class: 'input mono',
+          rows: 10,
+          placeholder: 'Исходный текст',
+        }),
+        f = h('textarea', {
+          class: 'input mono',
+          rows: 10,
+          placeholder: 'Результат',
+          readOnly: true,
+        }),
+        i = (u) => () => {
+          try {
+            f.value = u(U.value);
+          } catch (error) {
+            f.value = 'Ошибка: ' + error.message;
+          }
+        },
+        s = (u) => btoa(String.fromCharCode(...new TextEncoder().encode(u))),
+        M = (u) => new TextDecoder().decode(Uint8Array.from(atob(u.trim()), (q) => q.charCodeAt(0))),
+        I = async (u) =>
+          [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(u)))]
+            .map((q) => q.toString(16).padStart(2, '0'))
+            .join('');
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            U
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            f,
+            btn('Копировать', {
+              cls: 'sm',
+              icon: 'copy',
+              onClick: () => copy(f.value),
+            })
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap mt',
+          },
+          btn('Base64 ←', {
+            onClick: i(s),
+          }),
+          btn('Base64 →', {
+            onClick: i(M),
+          }),
+          btn('URL encode', {
+            onClick: i(encodeURIComponent),
+          }),
+          btn('URL decode', {
+            onClick: i(decodeURIComponent),
+          }),
+          btn('JSON формат', {
+            onClick: i((u) => JSON.stringify(JSON.parse(u), null, 2)),
+          }),
+          btn('JSON в строку', {
+            onClick: i((u) => JSON.stringify(JSON.parse(u))),
+          }),
+          btn('ВЕРХНИЙ', {
+            onClick: i((u) => u.toUpperCase()),
+          }),
+          btn('нижний', {
+            onClick: i((u) => u.toLowerCase()),
+          }),
+          btn('Убрать дубли строк', {
+            onClick: i((u) => [...new Set(u.split(/\r?\n/))].join('\n')),
+          }),
+          btn('Сортировать строки', {
+            onClick: i((u) =>
+              u
+                .split(/\r?\n/)
+                .sort((left, right) => left.localeCompare(right, 'ru'))
+                .join('\n')
+            ),
+          }),
+          btn('SHA-256', {
+            onClick: async () => (f.value = await I(U.value)),
+          }),
+          btn('UUID', {
+            onClick: () =>
+              (f.value = Array.from(
+                {
+                  length: 10,
+                },
+                () => crypto.randomUUID()
+              ).join('\n')),
+          }),
+          btn('Статистика', {
+            onClick: i(
+              (u) =>
+                'Символов: ' +
+                u.length +
+                '\nБез пробелов: ' +
+                u.replace(/\s/g, '').length +
+                '\nСлов: ' +
+                (u.match(/\S+/g) || []).length +
+                '\nСтрок: ' +
+                u.split(/\r?\n/).length
+            ),
+          })
+        )
+      );
+    }
+    let x = null;
+    async function X(U) {
+      x && (x(), (x = null));
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'row',
+            style: {
+              padding: '40px',
+              justifyContent: 'center',
+              gap: '10px',
+              alignItems: 'center',
+            },
+          },
+          h('span', {
+            class: 'spinner',
+          }),
+          'Проверка FFmpeg…'
+        )
+      );
+      let f = await window.omni.invoke('media:status').catch(() => ({
+        installed: false,
+      }));
+      const i = new Set(['mp3', 'wav', 'aac', 'm4a', 'flac', 'ogg', 'opus', 'wma']),
+        s = new Set(['mp4', 'mkv', 'avi', 'mov', 'webm', 'flv', 'wmv', 'ts', 'm4v']);
+      let M = [],
+        I = false,
+        u = 'mp3',
+        q = '192k',
+        y = 'original',
+        H = '23',
+        c = 'wave',
+        Q = null,
+        r = null;
+      if (U && typeof U === 'string') {
+        const Z = (U.split('.').pop() || '').toLowerCase();
+        if (i.has(Z)) u = 'mp4';
+        M.push({
+          id: 'item_' + Date.now() + '_0',
+          path: U,
+          name: U.split(/[\\/]/).pop(),
+          ext: Z,
+          status: 'ready',
+          percent: 0,
+          speed: '',
+          outPath: null,
+          error: null,
+        });
+      }
+      function K() {
+        if (!f.installed) {
+          clear(
+            W,
+            h(
+              'div',
+              {
+                class: 'card col',
+                style: {
+                  maxWidth: '640px',
+                  margin: '30px auto',
+                  gap: '16px',
+                  textAlign: 'center',
+                  padding: '36px',
+                },
+              },
+              icon('film', 48, 'text-accent'),
+              h(
+                'h2',
+                {
+                  style: {
+                    margin: 0,
+                  },
+                },
+                'Медиа-конвертер (FFmpeg)'
+              ),
+              h(
+                'p',
+                {
+                  class: 'dim',
+                  style: {
+                    margin: 0,
+                    lineHeight: '1.6',
+                    fontSize: '14px',
+                  },
+                },
+                'Для конвертации видео в аудио (например, MP4 в MP3), аудио в видео, смены форматов, извлечения звуковых дорожек и создания GIF требуется официальный движок FFmpeg.'
+              ),
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    justifyContent: 'center',
+                    gap: '12px',
+                    marginTop: '10px',
+                  },
+                },
+                btn('Скачать и установить FFmpeg', {
+                  icon: 'download',
+                  cls: 'primary',
+                  onClick: () =>
+                    guard(async () => {
+                      toast('Установка FFmpeg начата…');
+                      await api.post('/tools/install', {
+                        ids: ['ffmpeg'],
+                      });
+                      const p3 = setInterval(async () => {
+                        const p4 = await window.omni.invoke('media:status').catch(() => ({
+                          installed: false,
+                        }));
+                        p4.installed &&
+                          (clearInterval(p3),
+                          (f = p4),
+                          toast('FFmpeg успешно установлен!', '', 'success'),
+                          K());
+                      }, 2000);
+                    }),
+                }),
+                btn('Проверить снова', {
+                  icon: 'refresh-cw',
+                  cls: 'secondary',
+                  onClick: async () => {
+                    f = await window.omni.invoke('media:status').catch(() => ({
+                      installed: false,
+                    }));
+                    if (f.installed) toast('FFmpeg обнаружен!', '', 'success');
+                    else toast('FFmpeg пока не найден на ПК', '', 'warning');
+                    K();
+                  },
+                })
+              )
+            )
+          );
+          return;
+        }
+        const Y = select(
+          [
+            ['mp3', 'MP3 — аудио (универсальный формат)'],
+            ['wav', 'WAV — аудио (без сжатия)'],
+            ['aac', 'AAC / M4A — аудио (высокое качество)'],
+            ['flac', 'FLAC — аудио (lossless)'],
+            ['ogg', 'OGG — аудио (Vorbis)'],
+            ['mp4', 'MP4 — видео (H.264 / AAC)'],
+            ['webm', 'WebM — видео (для веба)'],
+            ['mkv', 'MKV — видео (контейнер)'],
+            ['gif', 'GIF — анимированное изображение'],
+            ['copy', 'Быстрое извлечение звука (без перекодирования)'],
+          ],
+          u
+        );
+        Y.addEventListener('change', () => {
+          u = Y.value;
+          N();
+        });
+        const G = select(
+          [
+            ['320k', '320 kbps (Максимальное / Студийное)'],
+            ['256k', '256 kbps (Очень высокое)'],
+            ['192k', '192 kbps (Оптимальное — рекомендовано)'],
+            ['128k', '128 kbps (Компактный размер)'],
+          ],
+          q
+        );
+        G.addEventListener('change', () => {
+          q = G.value;
+        });
+        const A = select(
+          [
+            ['original', 'Исходное разрешение'],
+            ['1080p', '1080p Full HD (1920×1080)'],
+            ['720p', '720p HD (1280×720)'],
+            ['480p', '480p SD (854×480)'],
+          ],
+          y
+        );
+        A.addEventListener('change', () => {
+          y = A.value;
+        });
+        const v = select(
+          [
+            ['18', 'Высокое качество (CRF 18)'],
+            ['23', 'Стандартное качество (CRF 23)'],
+            ['28', 'Экономия места (CRF 28)'],
+          ],
+          H
+        );
+        v.addEventListener('change', () => {
+          H = v.value;
+        });
+        const V = select(
+            [
+              ['wave', 'Анимированная звуковая волна (Waveform)'],
+              ['black', 'Тёмный стильный фон'],
+              ['custom', 'Своя картинка / обложка'],
+            ],
+            c
+          ),
+          a = h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+                alignItems: 'center',
+              },
+            },
+            btn('Выбрать картинку', {
+              icon: 'image',
+              cls: 'sm secondary',
+              onClick: async () => {
+                const p3 = await pickFiles({
+                  multi: false,
+                });
+                p3 && p3[0] && ((Q = p3[0]), K());
+              },
+            }),
+            h(
+              'span',
+              {
+                class: 'small dim ellipsis grow',
+              },
+              Q ? Q.split(/[\\/]/).pop() : 'Обложка не выбрана'
+            )
+          );
+        V.addEventListener('change', () => {
+          c = V.value;
+          N();
+        });
+        const d = field('Качество звука / битрейт', G),
+          C = field('Разрешение видео', A),
+          L = field('Качество видео (CRF)', v),
+          w = field('Режим видео из аудио (MP3 → MP4)', V),
+          R = field('Фоновое изображение', a);
+        function N() {
+          const p3 = ['mp3', 'wav', 'aac', 'flac', 'ogg', 'opus'].includes(u),
+            p4 = ['mp4', 'webm', 'mkv', 'avi', 'mov'].includes(u);
+          d.style.display = (p3 && u !== 'wav' && u !== 'flac') || p4 ? '' : 'none';
+          C.style.display = p4 ? '' : 'none';
+          L.style.display = p4 ? '' : 'none';
+          w.style.display = p4 ? '' : 'none';
+          R.style.display = p4 && c === 'custom' ? '' : 'none';
+        }
+        N();
+        const k = h('div', {
+          class: 'col',
+          style: {
+            gap: '10px',
+          },
+        });
+        function B() {
+          if (!M.length) {
+            clear(
+              k,
+              h(
+                'div',
+                {
+                  class: 'card card-sub dim text-center py',
+                  style: {
+                    borderStyle: 'dashed',
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    style: {
+                      marginBottom: '8px',
+                    },
+                  },
+                  icon('file-video', 28, 'text-accent')
+                ),
+                h(
+                  'b',
+                  {
+                    style: {
+                      display: 'block',
+                      color: 'var(--fg)',
+                      marginBottom: '4px',
+                    },
+                  },
+                  'Очередь файлов пуста'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'small',
+                  },
+                  'Перетащите сюда видео или аудио файлы (MP4, MP3, WAV, MKV, WebM, MOV, FLAC…).'
+                )
+              )
+            );
+            return;
+          }
+          clear(
+            k,
+            M.map((p3, p4) => {
+              const p5 = i.has(p3.ext),
+                p6 = p3.status === 'done',
+                p7 = p3.status === 'converting',
+                p8 = p3.status === 'error';
+              return h(
+                'div',
+                {
+                  class: 'card card-sub',
+                  style: {
+                    padding: '12px 16px',
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                    style: {
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'row',
+                      style: {
+                        gap: '12px',
+                        alignItems: 'center',
+                        minWidth: 0,
+                        flex: 1,
+                      },
+                    },
+                    icon(
+                      p5 ? 'music' : 'film',
+                      22,
+                      p6 ? 'text-ok' : p7 ? 'text-accent spin' : 'text-accent'
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'col',
+                        style: {
+                          minWidth: 0,
+                          flex: 1,
+                        },
+                      },
+                      h(
+                        'div',
+                        {
+                          class: 'row',
+                          style: {
+                            gap: '8px',
+                            alignItems: 'center',
+                          },
+                        },
+                        h(
+                          'b',
+                          {
+                            class: 'ellipsis',
+                          },
+                          p3.name
+                        ),
+                        h(
+                          'span',
+                          {
+                            class: 'badge',
+                          },
+                          '.' + p3.ext
+                        ),
+                        icon('arrow-right', 14, 'dim'),
+                        h(
+                          'span',
+                          {
+                            class: 'badge ok',
+                          },
+                          '.' + (p3.targetFormat || u)
+                        )
+                      ),
+                      h(
+                        'div',
+                        {
+                          class: 'dim small',
+                          style: {
+                            marginTop: '2px',
+                          },
+                        },
+                        p7
+                          ? 'Конвертация… ' + p3.percent + '% ' + (p3.speed ? '· ' + p3.speed : '')
+                          : p6
+                            ? 'Готово · ' +
+                              (p3.outPath ? p3.outPath.split(/[\\/]/).pop() : '') +
+                              ' (' +
+                              bytes(p3.outSize || 0) +
+                              ')'
+                            : p8
+                              ? 'Ошибка: ' + p3.error
+                              : 'Готов к конвертации'
+                      )
+                    )
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'row',
+                      style: {
+                        gap: '6px',
+                      },
+                    },
+                    p6
+                      ? btn('Открыть', {
+                          icon: 'play',
+                          cls: 'sm secondary',
+                          onClick: () => window.omni.invoke('shell:open', p3.outPath),
+                        })
+                      : null,
+                    p6
+                      ? btn('В папке', {
+                          icon: 'folder',
+                          cls: 'sm secondary',
+                          onClick: () => window.omni.invoke('shell:show', p3.outPath),
+                        })
+                      : null,
+                    !p7
+                      ? btn('', {
+                          icon: 'trash-2',
+                          cls: 'icon sm ghost danger',
+                          title: 'Удалить из очереди',
+                          onClick: () => {
+                            M.splice(p4, 1);
+                            B();
+                          },
+                        })
+                      : null
+                  )
+                ),
+                p7
+                  ? h(
+                      'div',
+                      {
+                        class: 'progress mt-xs',
+                        style: {
+                          marginTop: '8px',
+                        },
+                      },
+                      h('i', {
+                        style: {
+                          width: (p3.percent || 0) + '%',
+                        },
+                      })
+                    )
+                  : null
+              );
+            })
+          );
+        }
+        B();
+        const e = btn('Конвертировать всё', {
+            icon: 'play',
+            cls: 'primary',
+            disabled: I || M.length === 0,
+            onClick: () => p0(),
+          }),
+          b = btn('Остановить', {
+            icon: 'square',
+            cls: 'danger',
+            disabled: !I,
+            onClick: () => {
+              window.omni.invoke('media:cancel');
+              I = false;
+              toast('Конвертация остановлена', '', 'warning');
+              K();
+            },
+          }),
+          T = btn('Очистить список', {
+            icon: 'trash-2',
+            cls: 'ghost',
+            disabled: I || M.length === 0,
+            onClick: () => {
+              M = [];
+              B();
+            },
+          }),
+          O = h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '10px',
+                alignItems: 'center',
+              },
+            },
+            btn(r ? 'Папка: ' + r.split(/[\\/]/).pop() : 'Рядом с исходным файлом', {
+              icon: 'folder',
+              cls: 'secondary sm',
+              onClick: async () => {
+                const p3 = await pickFolder('Выберите папку для сохранения готовых файлов');
+                p3 && ((r = p3), K());
+              },
+            }),
+            r
+              ? btn('', {
+                  icon: 'x',
+                  cls: 'icon sm ghost',
+                  title: 'Сбросить (сохранять рядом)',
+                  onClick: () => {
+                    r = null;
+                    K();
+                  },
+                })
+              : null
+          );
+        async function p0() {
+          if (!M.length) return;
+          I = true;
+          K();
+          for (let p3 = 0; p3 < M.length; p3++) {
+            const p4 = M[p3];
+            if (p4.status === 'done') continue;
+            p4.status = 'converting';
+            p4.percent = 0;
+            p4.targetFormat = p4.targetFormat || u;
+            B();
+            try {
+              const p5 = await window.omni.invoke('media:convert', {
+                id: p4.id,
+                src: p4.path,
+                destDir: r,
+                targetFormat: p4.targetFormat,
+                bitrate: q,
+                resolution: y,
+                quality: H,
+                mode: u === 'copy' ? 'copy' : 'auto',
+                coverImage: c === 'custom' ? Q : null,
+                visualizer: c === 'wave',
+              });
+              p4.status = 'done';
+              p4.percent = 100;
+              p4.outPath = p5.path;
+              p4.outSize = p5.size;
+              toast('Файл сконвертирован', p5.name, 'success');
+            } catch (p6) {
+              p4.status = 'error';
+              p4.error = p6.message;
+              toast('Ошибка конвертации', p6.message, 'error');
+            }
+            B();
+          }
+          I = false;
+          K();
+        }
+        const p1 = (p3) => {
+            for (const p4 of p3) {
+              if (!p4 || M.some((p6) => p6.path === p4)) continue;
+              const p5 = (p4.split('.').pop() || '').toLowerCase();
+              if (M.length === 0) {
+                if (s.has(p5)) u = 'mp3';
+                else {
+                  if (i.has(p5)) u = 'mp4';
+                }
+              }
+              M.push({
+                id: 'item_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+                path: p4,
+                name: p4.split(/[\\/]/).pop(),
+                ext: p5,
+                status: 'ready',
+                percent: 0,
+                speed: '',
+                outPath: null,
+                error: null,
+              });
+            }
+            K();
+          },
+          p2 = z(
+            'Перетащите видео или аудио файлы сюда (MP4, MP3, WAV, MKV, WebM, FLAC, AVI, MOV, OGG, GIF…)',
+            p1,
+            true
+          );
+        clear(
+          W,
+          h(
+            'div',
+            {
+              class: 'grid c2',
+              style: {
+                gap: '16px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'card col',
+                style: {
+                  gap: '14px',
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                  },
+                },
+                h(
+                  'b',
+                  {
+                    style: {
+                      fontSize: '16px',
+                    },
+                  },
+                  'Параметры конвертации'
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'badge ok',
+                  },
+                  'FFmpeg готов'
+                )
+              ),
+              field('Целевой формат', Y),
+              d,
+              C,
+              L,
+              w,
+              R,
+              field('Папка сохранения', O),
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    gap: '8px',
+                    marginTop: '10px',
+                  },
+                },
+                e,
+                b,
+                T
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  gap: '12px',
+                },
+              },
+              p2,
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                  },
+                },
+                h('b', 'Очередь файлов:'),
+                h(
+                  'span',
+                  {
+                    class: 'dim small',
+                  },
+                  M.length ? M.length + ' в очереди' : ''
+                )
+              ),
+              k
+            )
+          )
+        );
+      }
+      x = window.omni.on(
+        'media:progress',
+        ({ id: Y, percent: percent, speed: speed, status: status, outPath: outPath, size: size }) => {
+          const d = M.find((C) => C.id === Y);
+          if (d) {
+            d.percent = percent;
+            if (speed) d.speed = speed;
+            status === 'done' && ((d.status = 'done'), (d.outPath = outPath), (d.outSize = size));
+            const cardSubElements = W.querySelectorAll('.card-sub'),
+              L = M.indexOf(d);
+            if (cardSubElements[L]) {
+              const progressElement = cardSubElements[L].querySelector('.progress > i');
+              if (progressElement) progressElement.style.width = percent + '%';
+              const smallElement = cardSubElements[L].querySelector('.dim.small');
+              smallElement &&
+                (smallElement.textContent =
+                  status === 'done'
+                    ? 'Готово · ' + bytes(size || 0)
+                    : 'Конвертация… ' + percent + '% ' + (speed ? '· ' + speed : ''));
+            }
+          }
+        }
+      );
+      K();
+    }
+    const F = (U) => {
+      if (tab === 'convert') X(U);
+      else {
+        if (tab === 'hash') P(U);
+        else {
+          if (tab === 'rename') n();
+          else {
+            if (tab === 'archive') S();
+            else {
+              if (tab === 'split') j();
+              else {
+                if (tab === 'image') g();
+                else {
+                  if (tab === 'bg') o(W, U);
+                  else m();
+                }
+              }
+            }
+          }
+        }
+      }
+    };
+    this.open = (U) => {
+      U?.tool && ((tab = U.tool), J.set(tab), F(U.path));
+    };
+    F();
+  },
+  show(params) {
+    this.open?.(params);
+  },
+};

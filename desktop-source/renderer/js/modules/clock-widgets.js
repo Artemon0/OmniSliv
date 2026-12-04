@@ -1,1 +1,1061 @@
-const w=E;(function(o,l){const L=E,D=o();while(!![]){try{const W=parseInt(L(0x1f1))/0x1*(parseInt(L(0x1bf))/0x2)+parseInt(L(0x202))/0x3*(-parseInt(L(0x20f))/0x4)+parseInt(L(0x19a))/0x5+parseInt(L(0x1a1))/0x6+-parseInt(L(0x235))/0x7+-parseInt(L(0x1a8))/0x8*(parseInt(L(0x1ab))/0x9)+parseInt(L(0x1fc))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xa2241));import{api}from'../api.js';import{h,clear,icon,btn,iconBtn,select,toggle,seg,input,empty,debounce,toast}from'../ui.js';function p(){const pP=['0jlrI9gi0lu','0jiG0ydrJ9c0','C3bHBG','CMLNAhq','mtq2otzsz3blzLi','iZjImtmZmq','DgLJAW','odaXtNvuBKvO','AdeY','0khqTDc60ypqVDc00yS','0klqSnc50lZqTDgaoIa','Bw9UAxrVCG','CMfUz2u','0j3qScdrGncW0lhqVTgh0lxqVcdrGDgc0l7qU9c1inc90ldqTcdrJ9ga0lVrI9c60ldqVnc4oIdqU9go0lhqVTc1inc+0lRqVDc+inc10lpqVIdqT9cW0lRrGngl0llqSnc10yiSincWimkR0khqSTc10ydqVDgd0ylrJcdqSTgb0lxcUYaOv2LUk0qPinc90luG0l/rGngp0yFqTDgclG','DgfYz2v0','Bgf5zxi','yMDpCgfJAxr5','0khrGTc+0lVqSDc40lRqVTc8','BwLUAw1HBa','D2LKz2v0oMLUC3rHBMnLCW','Bwf4Aw1PEMu','0jhqTDc3inc60l7qU9gm0yBqScaO0lRqVTc80l/qSnc60ylqVDc+kq','0j/qVTcY0lxrGngfincY0yhqTDcZ0l4Sinc00ldqTTc1inc/0l7qU9c90l7rJDc60ydqSnc90l3rI9gfinc+0lRqVTc9icJqSIdqUncZ0ydqSngfincYingn0lRrGDc60lVrJTc30lJqSTc90l7qVcdqV9c+0lVqVDc+0y3qUTga0ldqVDc90l7qVcdrGnc10lBqUnc80luGv2LUzg93CYdqVDc1inc/0l7qUTcW0lBqTDgcks4','DgHLBG','0j/qVTc60ldqT9gl0llqSngc0yW','AgfZ','0kdqSnc80lRqScdqUcdrGTc10l3rJa','mtHgAxHiuhy','0ylqTDc60yhrGG','C3LZDgvT','0ldqUTgc0lJqSTc90yVqUq','Dgv4DenVBNrLBNq','D3mTChjLC2v0','0khqVTc30ltqSnc50ylqTsdrGTcW0lNqVnc10yaG0llqVIdqSTc60lVqSnc00lRqTsdcQ9cI0ldqUDc80lxrGnglWRSU','zMLSDgvY','CM91BMq','D3qTC3vI','CM91BMrLza','0ktqVTc9','zgLNAxrHBa','mde6mJmUndu','0jtqTDc90yWG0l3qTDc00lxqU9c4','0keG0lFqSngb0lxrH9c60ldqVnc4','ywnJzw50','0khqVTc30ltqSnc50ylqTsdrGDc10lRrG9c90ltqVTc80lxrGcdqSTc+incY0lRqU9cW0ltqUTc1imkR0khqTDc60ypqVDc00l7qVnc10ydrI8k7lG','y29S','iZaWmdaWma','CM93igDYB3C','y29TCgfJDa','0l/qVTcY0lxrGngfinc+0lRqVTc9','0khqUngb0ylqTDc80l3rI9c5','C3rHDgu','0j3qTDc+0l0','0klqTDga0lZqUnc90ldqUW','Bxv0zwqGC21HBgW','nNb4','0kBqUnge0ydrIYdqVDcWingg0lJrHnc10ydqSDc70ldrGTc1','AhvUzhjLzhrOCW','0klqVTc90lRqUnc5','mde6mJm','yM9Sza','Bg9JA2vK','iZDJnwnMzG','Bgf5zxjZltm','D3qTBgfIzwW','DgHPBG','iZm5zMyXna','zgf0zq','0j7qUTga0ypqS9c70yVqUq','0lZqTDgb0ylqVDc+0luG0llrGnc10lZrJW','0jtqVTcX0ldqSTc40ylrJcdqS9c+0ydqVTc0inc40lCGWQVqNnc+0lJrHsdrH9cW0yhqVTcYWRVIGky','Bw9UBW','C21HBgWGBw9UBW','Aw5WDxq','B3b0CW','yxjYB3CTDxa','0klqSnc50lZqTDga','mJe0mtLezxvSAgO','0kdqSnc80lRqSa','0j/qVTcY0lxrGngfinc+0lRqVTc9','BNvTzxjHBhm','ndrWEa','0ldqUTgg0lxqVDgc','D3mTC3DHDgnO','C2vS','D2LKz2v0oNvWzgf0zq','DgLJA1rPBwvY','zMXHzW','mtmYntaYnZbIC3z1DLG','yM90Dg9TlwXLzNq','0khqTDc60ypqVDc00l7qVnc10ya','0jlqUnc00lBqTDgcinc90laG0ydqSncX0l7rH9c10lWG0yhrGTc+0lVqTq','Dg9WlwXLzNq','ChjP','mZz3CK1Ku1O','ywXS','iZnIodjMnG','DhLWzq','0khqU9c+0lK','0kdqSnc30lZqTDga','BgfIzwW','y2fYzcbJB2W','0khqVTgc0yVqTsdqTnc+0lVqUcdrGDc10lRrG9c90ltrIW','z3jPzcbJmG','Aw52B2TL','0jZqUnc90lJqVncW0lVqUnc30lW','0jFqSnc60ydrI9gc0yWG0llqUnc00lBqTDgc','mte5nZy4sKfqEM12','0jRrGngd0l/qVDgl0lu','BwfW','zM9UDa','0j/qVTcY0lxrGngfincY0yhqTDcZ0l4','0khqTDc60ypqVDc00l7qVnc10ya6ia','D2vLA2rHEq','y2fYzcb3CY1ZDgfNzq','D3mTy2HLy2TZ','zwXSAxbZAxm','DMfSDwu','y29SDw1U','0j/qVTc60laG0l3qUcdqVTc00l3qVTcZ0l4G4Ocuingb0l7qT9c00ldqUDgc0luG0llrI9gi0luU','B3bHy2L0Eq','D3mTy2HLy2S','i2zMm2nHyW','0khrGTga0lxqU9c60lG','C2vYAwy','i2zMn2e1oq','zg9JAW','C3bSAwnL','D2XVB2SGD3q','0j3qSngb0ylrGnc+0lJrGTgmincY0lJqTcdIGjqG0llqUTc70ldqTnc60laGWQVqKTc40ltqTTc10ylrI8k7inc40lVqUcdqV9ga0ldqSTgl0lKG0lRqU9c40lOG0l/qVIdqSTc40ltqTTc10ylrGW','DgLTzxi','z3jPzcbJmW','i2zMztnJmG','0kdqSnc30l3qUngg0laG0yeG0lZqTDgb0ylqVDgl0lW','0jlqUnc00lBqTDgc','0lFqSnc60l7qVDgh0lJrGTgb0y8G0liGmtG6mZa','D3mTBgf5zxjZ','B21UAq','z3jVDW','zgLMzG','Bg9VAW','AM9PBG','EM9Uzxm','zMXHDa','0kBqSTc10ylqSa','nZm0mdqZmu9YuvL5tq','0jRqVDc+0l/qUTc4inc/0ydqUcdqVDcW0llqTDc00lxqVDc40lG','CgX1CW','y29SB3i','Bw92zq','yNv0Dg9U','0ytqVTc9','0j7qUTc90l4','Dg9WlxjPz2H0','yxbWlxDPBMrVDW','i2yYzJrMyq','yM9YzgvY','0kBqUnge0ydqVTcY0yVqTq','C3r5Bgu','0khqSTc+0lhqVTc00l3qVG','Dg9W','0kFqSngb0yS6ia','yMvSB3C','0klrKDc80l3qVTc1ingb0ylqTDc60lVqVG','zMLUza','0j3qSnc0ingp0ydqU9gl0lRqSnc80lG','0jZqVTc90l7rInc40ydqUnc90l3rI9c5','yxbWzw5K','CNvUBMLUzW','0jlrI9cX0lxrGnc40ylqTsdqUnc70lGG0yhqVTc30ltqSnc50ylqTsdqSTc40ltqTTc10yi','zgvZA3rVCa','Bgf5B3v0','D2f0y2G','0j3qVTcY0yVqUsdqSTc40ltqTTc10yi','0klqTDc90yW','0l3qScdrGncW0lhqVTgh0lxqVcdrGDgc0l7qU9c1','D2LKz2v0CZPJAgfUz2vK','C3rVCfbYB3bHz2f0Aw9U','iZeYmtqXyG','D2LKz2v0oM9Wzw4','y2XVy2S','D2LKz2v0oMnSB3nLswq','yw5HBg9N','mdq6ntK','y2f0y2G','y2fYza','C20Gz2HVC3q','D3qTDgLTzq','CM93','AgLKzunVBNrYB2XZ','CM93ihDZlxPVBMu','0jFqTnc10yhrJcdqV9c+0y/qSTgp0ylrGDgpinc90ldrGDgc0ydqVTc50lRqUcdqUcdqV9ga0lxqTnc/0ydqVTgb0lZqVTgc0yaU','0kdqSngb0l/qVTc70l7qTTc10l3qUnc1','i2zMzMzMzG','0khqSTc10ylqU9gl0lK','mtKZmdu4nvjNEgjmtq','yxnZAwDU','BM9Uzq','0j/rGnc+0lFrGncW0yFqVDc+0yhrGTgminc+0lRqVDcW','zgL2','BgvUz3rO','D3mTCM93','mtK4otG2nfHfue9xvW','0kFqSngb0yS','DgLUEsbTDxrLza'];p=function(){return pP;};return p();}import{clockFace,applyLook,CLOCK_DEFAULTS,LOOK_DEFAULTS}from'../clock-face.js';import{LOCAL_TZ,zoneCity}from'../geo.js';import{myClocks}from'./clock-world.js';const TYPES={'clock':[w(0x1a2),w(0x18b)],'timer':[w(0x1f0),w(0x226)],'stopwatch':[w(0x1fe),w(0x183)]};export const PRESETS=[[w(0x247),{'bg':w(0x189),'bgOpacity':0.78,'color':w(0x23f),'accent':w(0x1e2),'border':!![],'shadow':!![],'radius':0x10}],[w(0x199),{'bg':w(0x198),'bgOpacity':0.92,'color':'#1b1e27','accent':w(0x204),'border':!![],'shadow':!![],'radius':0x10}],[w(0x1d8),{'bg':'#07060f','bgOpacity':0.85,'color':'#7df9ff','accent':w(0x21e),'border':!![],'shadow':!![],'radius':0xc,'font':w(0x1eb)}],['Только\x20цифры',{'bg':w(0x1d2),'bgOpacity':0x0,'color':w(0x198),'accent':'#ffffff','border':![],'shadow':![],'radius':0x0}],[w(0x1d9),{'bg':'#0b0f0b','bgOpacity':0.9,'color':w(0x1e6),'accent':'#39ff14','border':!![],'shadow':![],'radius':0x6,'font':w(0x1eb)}],['Закат',{'bg':w(0x1a9),'bgOpacity':0.85,'color':w(0x228),'accent':w(0x221),'border':![],'shadow':!![],'radius':0x16,'font':w(0x1c9)}]];export const FONTS=[[w(0x1c1),w(0x1d6)],[w(0x1e5),w(0x1de)],['mono',w(0x17d)],[w(0x1c9),w(0x1e8)],[w(0x220),w(0x1ce)]];export const LAYERS=[[w(0x246),'Под\x20ярлыками',w(0x1e3)],[w(0x181),w(0x249),w(0x1af)],[w(0x244),w(0x1f3),w(0x23e)],['top-full',w(0x213),w(0x1b8)]];export const LAYER_SHORT={'below':'в\x20обоях','desktop':w(0x186),'top':w(0x1d5),'top-full':'поверх\x20всего'};function E(o,l){const D=p();return E=function(W,J){W=W-0x17d;let z=D[W];if(E['tmcpoI']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['mgaCRu']=P,o=arguments,E['tmcpoI']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['mgaCRu'](z),o[S]=z):z=j,z;},E(o,l);}export const LAYER_HINT={'below':'Встроен\x20в\x20обои:\x20ярлыки\x20поверх\x20виджета,\x20клики\x20до\x20него\x20не\x20доходят.\x20Чтобы\x20подвинуть\x20или\x20нажать\x20кнопки\x20—\x20переключите\x20слой\x20здесь.','desktop':w(0x1b1),'top':'Всегда\x20поверх\x20окон\x20программ.','top-full':w(0x1ba)};export const DOCK_GRID=[[w(0x200),w(0x244),w(0x23d)],['left',w(0x19c),w(0x1a7)],[w(0x1fd),'bottom','bottom-right']];export function windowToggles(o,l){const R=w,D=(W,J,z,P)=>h(R(0x208),{'class':'ws-check','title':P},toggle(J,n=>l(z(n))),W);return h(R(0x19e),{'class':R(0x1a0)},h('span',{'class':'muted\x20small'},R(0x22a)),h('div',{'class':R(0x217)},D('Закреплён\x20на\x20месте',!!o[R(0x1e1)],W=>({'locked':W}),'Не\x20двигается\x20и\x20не\x20меняет\x20размер'),D(R(0x236),o['bar']!==![],W=>({'bar':W}),'Панель\x20с\x20кнопками\x20в\x20углу\x20виджета.\x20Без\x20неё\x20при\x20наведении\x20видна\x20только\x20шестерёнка\x20настроек')));}export function widgetsTab(o){const N=w;let l=[],D=null,W=[],J=[];const z=h(N(0x19e),{'class':N(0x1d1)}),P=h('div');clear(o,h(N(0x19e),{'class':'ws-layout'},h(N(0x19e),{'class':N(0x1d1)},h('div',{'class':N(0x209)},h('h3',N(0x184)),h('div',{'class':N(0x227)},Object['entries'](TYPES)['map'](([x,[X,F]])=>h(N(0x23a),{'class':'ws-new','onClick':()=>S(x)},icon(F,0x16),X))),h('div',{'class':N(0x1a3)},'Виджеты\x20живут\x20на\x20рабочем\x20столе:\x20перетащите\x20к\x20краю\x20экрана\x20—\x20прилипнет.\x20Правый\x20клик\x20по\x20виджету\x20—\x20быстрое\x20меню.')),h(N(0x19e),{'class':'card\x20col'},h('h3','На\x20рабочем\x20столе'),z)),P));async function n(){const k=N;[l,W,J]=await Promise[k(0x203)]([window[k(0x22d)][k(0x20c)](k(0x1b7)),api['get']('/timers')[k(0x18f)](()=>[]),api['get']('/stopwatches')['then'](x=>x['items'])['catch'](()=>[])]),l=l[k(0x1c6)](x=>TYPES[x['type']]);if(!l['some'](x=>x['id']===D))D=l[0x0]?.['id']||null;j(),m();}async function S(x){const B=N,X=x==='clock'?{...CLOCK_DEFAULTS,'zones':[],'look':{...LOOK_DEFAULTS}}:x===B(0x226)?{'id':W[B(0x248)](F=>F[B(0x1d7)]===B(0x17f))?.['id']||W[0x0]?.['id']||null,'look':{...LOOK_DEFAULTS}}:{'id':J[0x0]?.['id']||null,'hundredths':!![],'look':{...LOOK_DEFAULTS}};D=await window[B(0x22d)][B(0x20c)](B(0x18a),x,X),setTimeout(n,0x12c);}function j(){const e=N;clear(z,l['length']?l['map'](x=>h('div',{'class':['ws-item',x['id']===D&&e(0x1f8)],'onClick':()=>{D=x['id'],j(),m();}},icon(TYPES[x['type']][0x1],0x10),h('div',{'class':e(0x22e),'style':{'minWidth':0x0}},h(e(0x19e),{'class':e(0x218)},g(x)),h('div',{'class':e(0x1a3)},[LAYER_SHORT[x['layer']]||e(0x186),x['dock']!=='none'?'у\x20края':'']['filter'](Boolean)['join']('\x20·\x20'))),iconBtn('x',e(0x20e),X=>{const b=e;X[b(0x188)](),window[b(0x22d)]['invoke'](b(0x18c),x['id'])[b(0x1bb)](()=>setTimeout(n,0xc8));},'sm\x20ghost'))):h(e(0x19e),{'class':'muted\x20small'},e(0x21b)));}function g(x){const T=N;if(x[T(0x205)]===T(0x18b)){const X=x['opts']?.[T(0x232)]||[];return T(0x245)+(X[T(0x19f)]?X['map'](F=>F[T(0x208)]||zoneCity(F['tz']))[T(0x231)](',\x20'):T(0x1e9));}if(x[T(0x205)]===T(0x226))return T(0x1ae)+(W[T(0x248)](F=>F['id']===x[T(0x1ee)]?.['id'])?.[T(0x208)]||T(0x1c2));return T(0x214)+(J[T(0x248)](F=>F['id']===x[T(0x1ee)]?.['id'])?.[T(0x208)]||'первый');}function m(){const O=N,x=l[O(0x248)](Y=>Y['id']===D);if(!x)return clear(P,h(O(0x19e),{'class':O(0x190)},empty('app-window',O(0x180),O(0x196))));const X=structuredClone(x[O(0x1ee)]||{});X[O(0x230)]={...LOOK_DEFAULTS,...X['look']||{}};const F=debounce(()=>window[O(0x22d)][O(0x20c)]('widget:update',x['id'],{'opts':X})[O(0x1bb)](Y=>{if(Y)Object['assign'](x,Y);j();}),0x78),U=Y=>window[O(0x22d)]['invoke'](O(0x1f9),x['id'],Y)['then'](G=>{const p0=O;if(G)Object[p0(0x19b)](x,G);j(),clear(r,K());}),f=h('div',{'class':'ws-preview'});let i=null;function s(){const p1=O;clear(f);if(x['type']===p1(0x18b)){const Y=h(p1(0x19e)),G=h(p1(0x19e),{'class':'wlook'},Y);applyLook(G,X[p1(0x230)]),f['append'](G),i=clockFace(Y,X);}else{const A=x[p1(0x205)]===p1(0x226),v=A?W[p1(0x248)](a=>a['id']===X['id'])||W[0x0]:J['find'](a=>a['id']===X['id'])||J[0x0],V=h('div',{'class':[p1(0x224),X[p1(0x1d4)]&&p1(0x1d4)]},h('div',{'class':'wt-ring','style':{'--p':0x23}},icon(A?p1(0x226):p1(0x183))),h(p1(0x19e),{'class':'wt-main'},h(p1(0x19e),{'class':p1(0x1e4)},v?.['label']||(A?p1(0x1f0):p1(0x1fe))),h(p1(0x19e),{'class':p1(0x192)},A?p1(0x18e):X['hundredths']!==![]?p1(0x1cc):p1(0x1df)),h('div',{'class':p1(0x1c8)},A?p1(0x22b):'идёт'),X['hideControls']?null:h('div',{'class':'wt-ctl'},h(p1(0x23a),{'class':p1(0x201)},icon('pause')),h(p1(0x23a),icon(A?p1(0x237):p1(0x1fb))),h(p1(0x23a),icon('rotate-ccw')))));applyLook(V,X[p1(0x230)]),f[p1(0x17e)](V),i=null;}}const M=()=>{s(),F();},I=(Y,G)=>h(O(0x19e),{'class':'ws-row'},h(O(0x1a6),{'class':O(0x1da)},Y),G),u=(Y,G,t=X)=>h('label',{'class':O(0x21d)},toggle(t[G]??CLOCK_DEFAULTS[G],A=>{t[G]=A,M();}),Y),q=(Y,G,t,A,v,V)=>{const p2=O,a=h(p2(0x1a6),{'class':'small\x20mono','style':{'width':p2(0x1f5),'textAlign':p2(0x1a7)}},V(Y[G])),d=h(p2(0x1ed),{'type':p2(0x1b0),'min':t,'max':A,'step':v,'value':Y[G],'class':p2(0x22e),'onInput':C=>{const p3=p2;Y[G]=+C['target']['value'],a[p3(0x1c3)]=V(Y[G]),M();}});return h('div',{'class':p2(0x1d3)},d,a);},y=(Y,G)=>h(O(0x1ed),{'type':O(0x238),'class':'ws-color','value':Y[G],'onInput':t=>{const p4=O;Y[G]=t['target'][p4(0x219)],M();}});let H;if(x[O(0x205)]===O(0x18b)){X['zones']||=[];const Y=h('div',{'class':O(0x1d1),'style':{'gap':O(0x1db)}}),G=[{'tz':LOCAL_TZ,'label':'Местное\x20время'},...myClocks()],t=()=>clear(Y,X[O(0x232)][O(0x19f)]?X[O(0x232)][O(0x211)]((A,v)=>h(O(0x19e),{'class':O(0x195)},icon('map-pin',0xe),input({'value':A['label']||'','placeholder':zoneCity(A['tz']),'cls':O(0x22e),'onInput':V=>{const p5=O;A[p5(0x208)]=V,M();}}),h('span',{'class':O(0x1a3)},A['tz']),iconBtn(O(0x1ef),O(0x1a4),()=>{const p6=O;v&&([X[p6(0x232)][v-0x1],X[p6(0x232)][v]]=[X[p6(0x232)][v],X[p6(0x232)][v-0x1]],t(),M());},O(0x191)),iconBtn('x','Убрать',()=>{const p7=O;X[p7(0x232)][p7(0x223)](v,0x1),t(),M();},O(0x191)))):h('div',{'class':O(0x1a3)},'Пусто\x20—\x20показывается\x20местное\x20время.'),h(O(0x19e),{'class':O(0x193)},select([['',O(0x1ea)],...G[O(0x211)]((A,v)=>[String(v),A[O(0x208)]+'\x20—\x20'+zoneCity(A['tz'])])],'',A=>{if(A==='')return;const V=G[+A];X['zones']['push']({'tz':V['tz'],'label':V['tz']===LOCAL_TZ?'':V['label']}),t(),M();},O(0x22e))),h(O(0x19e),{'class':O(0x1a3)},'Других\x20городов\x20добавьте\x20во\x20вкладке\x20«Мировое\x20время»\x20или\x20«Карта»\x20—\x20они\x20появятся\x20в\x20этом\x20списке.'));t(),H=[I('Стиль',seg([['digital',O(0x241)],[O(0x18d),O(0x21f)],[O(0x1b6),O(0x20d)],[O(0x1e0),O(0x210)]],X[O(0x242)]||O(0x1cb),A=>{const p8=O;X[p8(0x242)]=A,M();})),I('Города',Y),I(O(0x197),seg([['row',O(0x1a5)],[O(0x21a),O(0x1b5)]],X[O(0x182)]||'row',A=>{const p9=O;X[p9(0x182)]=A,M();})),I(O(0x1bc),h(O(0x19e),{'class':'ws-checks'},u(O(0x1ad),'seconds'),u('12-часовой\x20формат',O(0x1ac)),u('Дата',O(0x1e7)),u(O(0x1cd),O(0x215)),u('Название\x20города',O(0x208)),u(O(0x229),O(0x22f)),u(O(0x1dc),O(0x1f4))))];}else{const A=x['type']==='timer',v=A?W:J;H=[I(A?O(0x1f0):O(0x1fe),v[O(0x19f)]?select([...A?[['','Активный\x20(запущенный)']]:[],...v['map'](V=>[V['id'],V[O(0x208)]])],X['id']||'',V=>{X['id']=V||null,M();},O(0x22e)):h(O(0x1a6),{'class':'small\x20muted'},A?O(0x1c5):O(0x1d0))),I(O(0x1bc),h('div',{'class':O(0x217)},u(O(0x1b9),O(0x1d4)),u('Кнопки\x20—\x20только\x20при\x20наведении',O(0x194)),A?null:u(O(0x20a),O(0x1dd))))];}const c=X['look'],Q=[I('Темы',h(O(0x19e),{'class':'row\x20wrap'},PRESETS[O(0x211)](([V,a])=>h(O(0x23a),{'class':O(0x1c4),'onClick':()=>{const pp=O;Object['assign'](c,a),x[pp(0x1ee)]=structuredClone(X),F(),m();}},h(O(0x1a6),{'class':O(0x1f7),'style':{'background':a['bg'],'color':a[O(0x238)],'borderColor':a['accent']}},'12'),V)))),I('Шрифт',select(FONTS,c[O(0x212)],V=>{const pE=O;c[pE(0x212)]=V,M();})),I(O(0x207),q(c,'scale',0.6,0x3,0.05,V=>Math[O(0x1c7)](V*0x64)+'%')),I(O(0x234),h(O(0x19e),{'class':O(0x193)},h(O(0x1a6),{'class':'tiny\x20muted'},O(0x1c0)),y(c,O(0x238)),h(O(0x1a6),{'class':'tiny\x20muted'},O(0x1f6)),y(c,O(0x1cf)),h(O(0x1a6),{'class':O(0x1a3)},O(0x23b)),y(c,'bg'))),I(O(0x1ca),q(c,O(0x1b4),0x0,0x1,0.01,V=>Math['round'](V*0x64)+'%')),I('Скругление',q(c,'radius',0x0,0x28,0x1,V=>V+'px')),I(O(0x1be),h(O(0x19e),{'class':'ws-checks'},u(O(0x1f2),O(0x240),c),u(O(0x185),'shadow',c)))],r=h(O(0x19e),{'class':O(0x1d1)});function K(){const po=O;return[windowToggles(x,U),I(po(0x206),h(po(0x19e),{'class':po(0x1d1),'style':{'gap':po(0x1db)}},h(po(0x19e),{'class':po(0x22c)},LAYERS['map'](([V,a,d])=>h(po(0x23a),{'class':['ws-layer',(x['layer']||po(0x181))===V&&'on'],'onClick':()=>U({'layer':V})},icon(d,0x10),a))),h(po(0x19e),{'class':'tiny\x20muted'},LAYER_HINT[x[po(0x1b3)]||'desktop']))),I('Край\x20экрана',h(po(0x19e),{'class':'ws-dock'},DOCK_GRID[po(0x233)]()[po(0x211)](V=>h(po(0x23a),{'class':['ws-dock-cell',x[po(0x222)]===V&&'on'],'title':V==='none'?po(0x243):V,'onClick':()=>U({'dock':V})},V===po(0x19c)?icon(po(0x239),0xe):h('i'))))),I(po(0x19d),((()=>{const pl=po,V=h(pl(0x1a6),{'class':pl(0x1ec),'style':{'width':'44px','textAlign':pl(0x1a7)}},Math[pl(0x1c7)]((x[pl(0x21c)]??0x1)*0x64)+'%'),a=debounce(d=>window[pl(0x22d)]['invoke'](pl(0x1f9),x['id'],{'opacity':d})['then'](C=>C&&Object[pl(0x19b)](x,C)),0x50);return h(pl(0x19e),{'class':pl(0x1d3)},h('input',{'type':pl(0x1b0),'min':0.3,'max':0x1,'step':0.05,'value':x[pl(0x21c)]??0x1,'class':'grow','onInput':d=>{const pD=pl;V[pD(0x1c3)]=Math[pD(0x1c7)](d[pD(0x1b2)][pD(0x219)]*0x64)+'%',a(+d[pD(0x1b2)][pD(0x219)]);}}),V);})()))];}clear(r,K());function Z(){const pW=O;s(),clear(P,h('div',{'class':pW(0x1d1)},h('div',{'class':pW(0x216)},f),h('div',{'class':pW(0x20b)},h('div',{'class':pW(0x209)},h('h3',x[pW(0x205)]==='clock'?'Часы':TYPES[x[pW(0x205)]][0x0]),H),h(pW(0x19e),{'class':pW(0x1d1)},h(pW(0x19e),{'class':pW(0x209)},h('h3','Оформление'),Q),h(pW(0x19e),{'class':pW(0x209)},h('h3',pW(0x23c)),r)))));}Z(),clearInterval(P[O(0x1fa)]),P['tickTimer']=setInterval(()=>i?.[O(0x1aa)](),0x3e8);}return window[N(0x22d)]['on'](N(0x187),debounce(()=>window['omni'][N(0x20c)]('widget:instances')['then'](x=>{const pJ=N,X=new Set(l[pJ(0x211)](U=>U['id'])),F=x[pJ(0x1c6)](U=>TYPES[U['type']]);if(F[pJ(0x19f)]!==l[pJ(0x19f)]||F['some'](U=>!X[pJ(0x1bd)](U['id'])))n();}),0x12c)),n(),{'select':x=>{D=x,n();},'reload':n};}export function openClockWidget(o){const pz=w;return window[pz(0x22d)]['invoke']('widget:open','clock',{...CLOCK_DEFAULTS,...o,'look':{...LOOK_DEFAULTS,...o?.[pz(0x230)]||{}}})[pz(0x1bb)](()=>toast(pz(0x1ff),pz(0x225),'success'));}
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  select,
+  toggle,
+  seg,
+  input,
+  empty,
+  debounce,
+  toast,
+} from '../ui.js';
+import { clockFace, applyLook, CLOCK_DEFAULTS, LOOK_DEFAULTS } from '../clock-face.js';
+import { LOCAL_TZ, zoneCity } from '../geo.js';
+import { myClocks } from './clock-world.js';
+const TYPES = {
+  clock: ['Часы', 'clock'],
+  timer: ['Таймер', 'timer'],
+  stopwatch: ['Секундомер', 'watch'],
+};
+export const PRESETS = [
+  [
+    'Тёмное стекло',
+    {
+      bg: '#12141b',
+      bgOpacity: 0.78,
+      color: '#f2f4fa',
+      accent: '#7c5cff',
+      border: true,
+      shadow: true,
+      radius: 16,
+    },
+  ],
+  [
+    'Светлый',
+    {
+      bg: '#ffffff',
+      bgOpacity: 0.92,
+      color: '#1b1e27',
+      accent: '#3b82f6',
+      border: true,
+      shadow: true,
+      radius: 16,
+    },
+  ],
+  [
+    'Неон',
+    {
+      bg: '#07060f',
+      bgOpacity: 0.85,
+      color: '#7df9ff',
+      accent: '#ff3cac',
+      border: true,
+      shadow: true,
+      radius: 12,
+      font: 'mono',
+    },
+  ],
+  [
+    'Только цифры',
+    {
+      bg: '#000000',
+      bgOpacity: 0,
+      color: '#ffffff',
+      accent: '#ffffff',
+      border: false,
+      shadow: false,
+      radius: 0,
+    },
+  ],
+  [
+    'Терминал',
+    {
+      bg: '#0b0f0b',
+      bgOpacity: 0.9,
+      color: '#39ff14',
+      accent: '#39ff14',
+      border: true,
+      shadow: false,
+      radius: 6,
+      font: 'mono',
+    },
+  ],
+  [
+    'Закат',
+    {
+      bg: '#2b1331',
+      bgOpacity: 0.85,
+      color: '#ffe3c2',
+      accent: '#ff7a59',
+      border: false,
+      shadow: true,
+      radius: 22,
+      font: 'rounded',
+    },
+  ],
+];
+export const FONTS = [
+  ['system', 'Системный'],
+  ['thin', 'Тонкий'],
+  ['mono', 'Моноширинный'],
+  ['rounded', 'Округлый'],
+  ['serif', 'С засечками'],
+];
+export const LAYERS = [
+  ['below', 'Под ярлыками', 'layers-3'],
+  ['desktop', 'Над ярлыками', 'monitor'],
+  ['top', 'Поверх окон', 'app-window'],
+  ['top-full', 'Поверх всего', 'maximize'],
+];
+export const LAYER_SHORT = {
+  below: 'в обоях',
+  desktop: 'на рабочем столе',
+  top: 'поверх окон',
+  'top-full': 'поверх всего',
+};
+export const LAYER_HINT = {
+  below:
+    'Встроен в обои: ярлыки поверх виджета, клики до него не доходят. Чтобы подвинуть или нажать кнопки — переключите слой здесь.',
+  desktop:
+    'На рабочем столе над ярлыками: любое окно его закрывает, а «Свернуть все» (Win+D) не прячет.',
+  top: 'Всегда поверх окон программ.',
+  'top-full':
+    'Поверх всего, даже полноэкранных окон (в играх в эксклюзивном полноэкранном режиме Windows не покажет).',
+};
+export const DOCK_GRID = [
+  ['top-left', 'top', 'top-right'],
+  ['left', 'none', 'right'],
+  ['bottom-left', 'bottom', 'bottom-right'],
+];
+export function windowToggles(o, l) {
+  const D = (W, J, z, P) =>
+    h(
+      'label',
+      {
+        class: 'ws-check',
+        title: P,
+      },
+      toggle(J, (n) => l(z(n))),
+      W
+    );
+  return h(
+    'div',
+    {
+      class: 'ws-row',
+    },
+    h(
+      'span',
+      {
+        class: 'muted small',
+      },
+      'Виджет'
+    ),
+    h(
+      'div',
+      {
+        class: 'ws-checks',
+      },
+      D(
+        'Закреплён на месте',
+        !!o.locked,
+        (W) => ({
+          locked: W,
+        }),
+        'Не двигается и не меняет размер'
+      ),
+      D(
+        'Кнопки при наведении',
+        o.bar !== false,
+        (W) => ({
+          bar: W,
+        }),
+        'Панель с кнопками в углу виджета. Без неё при наведении видна только шестерёнка настроек'
+      )
+    )
+  );
+}
+export function widgetsTab(o) {
+  let l = [],
+    D = null,
+    W = [],
+    J = [];
+  const z = h('div', {
+      class: 'col',
+    }),
+    P = h('div');
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'ws-layout',
+      },
+      h(
+        'div',
+        {
+          class: 'col',
+        },
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Новый виджет'),
+          h(
+            'div',
+            {
+              class: 'grid c3',
+            },
+            Object.entries(TYPES).map(([x, [X, F]]) =>
+              h(
+                'button',
+                {
+                  class: 'ws-new',
+                  onClick: () => S(x),
+                },
+                icon(F, 22),
+                X
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Виджеты живут на рабочем столе: перетащите к краю экрана — прилипнет. Правый клик по виджету — быстрое меню.'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'На рабочем столе'),
+          z
+        )
+      ),
+      P
+    )
+  );
+  async function n() {
+    [l, W, J] = await Promise.all([
+      window.omni.invoke('widget:instances'),
+      api.get('/timers').catch(() => []),
+      api
+        .get('/stopwatches')
+        .then((x) => x.items)
+        .catch(() => []),
+    ]);
+    l = l.filter((x) => TYPES[x.type]);
+    if (!l.some((x) => x.id === D)) D = l[0]?.id || null;
+    j();
+    m();
+  }
+  async function S(x) {
+    const X =
+      x === 'clock'
+        ? {
+            ...CLOCK_DEFAULTS,
+            zones: [],
+            look: {
+              ...LOOK_DEFAULTS,
+            },
+          }
+        : x === 'timer'
+          ? {
+              id: W.find((F) => F.state === 'running')?.id || W[0]?.id || null,
+              look: {
+                ...LOOK_DEFAULTS,
+              },
+            }
+          : {
+              id: J[0]?.id || null,
+              hundredths: true,
+              look: {
+                ...LOOK_DEFAULTS,
+              },
+            };
+    D = await window.omni.invoke('widget:open', x, X);
+    setTimeout(n, 300);
+  }
+  function j() {
+    clear(
+      z,
+      l.length
+        ? l.map((x) =>
+            h(
+              'div',
+              {
+                class: ['ws-item', x.id === D && 'sel'],
+                onClick: () => {
+                  D = x.id;
+                  j();
+                  m();
+                },
+              },
+              icon(TYPES[x.type][1], 16),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                  style: {
+                    minWidth: 0,
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'ellipsis',
+                  },
+                  g(x)
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  [LAYER_SHORT[x.layer] || 'на рабочем столе', x.dock !== 'none' ? 'у края' : '']
+                    .filter(Boolean)
+                    .join(' · ')
+                )
+              ),
+              iconBtn(
+                'x',
+                'Закрыть виджет',
+                (event) => {
+                  event.stopPropagation();
+                  window.omni.invoke('widget:closeId', x.id).then(() => setTimeout(n, 200));
+                },
+                'sm ghost'
+              )
+            )
+          )
+        : h(
+            'div',
+            {
+              class: 'muted small',
+            },
+            'Пока ни одного — создайте выше.'
+          )
+    );
+  }
+  function g(x) {
+    if (x.type === 'clock') {
+      const X = x.opts?.zones || [];
+      return (
+        'Часы: ' + (X.length ? X.map((F) => F.label || zoneCity(F.tz)).join(', ') : 'местное время')
+      );
+    }
+    if (x.type === 'timer')
+      return 'Таймер: ' + (W.find((F) => F.id === x.opts?.id)?.label || 'активный');
+    return 'Секундомер: ' + (J.find((F) => F.id === x.opts?.id)?.label || 'первый');
+  }
+  function m() {
+    const x = l.find((Y) => Y.id === D);
+    if (!x)
+      return clear(
+        P,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          empty('app-window', 'Выберите или создайте виджет', 'Здесь появятся настройки и предпросмотр.')
+        )
+      );
+    const X = structuredClone(x.opts || {});
+    X.look = {
+      ...LOOK_DEFAULTS,
+      ...(X.look || {}),
+    };
+    const F = debounce(
+        () =>
+          window.omni
+            .invoke('widget:update', x.id, {
+              opts: X,
+            })
+            .then((Y) => {
+              if (Y) Object.assign(x, Y);
+              j();
+            }),
+        120
+      ),
+      U = (Y) =>
+        window.omni.invoke('widget:update', x.id, Y).then((G) => {
+          if (G) Object.assign(x, G);
+          j();
+          clear(r, K());
+        }),
+      wsPreviewElement = h('div', {
+        class: 'ws-preview',
+      });
+    let i = null;
+    function s() {
+      clear(wsPreviewElement);
+      if (x.type === 'clock') {
+        const Y = h('div'),
+          G = h(
+            'div',
+            {
+              class: 'wlook',
+            },
+            Y
+          );
+        applyLook(G, X.look);
+        wsPreviewElement.append(G);
+        i = clockFace(Y, X);
+      } else {
+        const A = x.type === 'timer',
+          v = A ? W.find((a) => a.id === X.id) || W[0] : J.find((a) => a.id === X.id) || J[0],
+          V = h(
+            'div',
+            {
+              class: ['wlook wt', X.compact && 'compact'],
+            },
+            h(
+              'div',
+              {
+                class: 'wt-ring',
+                style: {
+                  '--p': 35,
+                },
+              },
+              icon(A ? 'timer' : 'watch')
+            ),
+            h(
+              'div',
+              {
+                class: 'wt-main',
+              },
+              h(
+                'div',
+                {
+                  class: 'wt-label',
+                },
+                v?.label || (A ? 'Таймер' : 'Секундомер')
+              ),
+              h(
+                'div',
+                {
+                  class: 'wt-time',
+                },
+                A ? '04:59' : X.hundredths !== false ? '01:23.45' : '01:23'
+              ),
+              h(
+                'div',
+                {
+                  class: 'wt-sub',
+                },
+                A ? 'закончится в 18:30' : 'идёт'
+              ),
+              X.hideControls
+                ? null
+                : h(
+                    'div',
+                    {
+                      class: 'wt-ctl',
+                    },
+                    h(
+                      'button',
+                      {
+                        class: 'pri',
+                      },
+                      icon('pause')
+                    ),
+                    h('button', icon(A ? 'plus' : 'flag')),
+                    h('button', icon('rotate-ccw'))
+                  )
+            )
+          );
+        applyLook(V, X.look);
+        wsPreviewElement.append(V);
+        i = null;
+      }
+    }
+    const M = () => {
+        s();
+        F();
+      },
+      I = (Y, G) =>
+        h(
+          'div',
+          {
+            class: 'ws-row',
+          },
+          h(
+            'span',
+            {
+              class: 'muted small',
+            },
+            Y
+          ),
+          G
+        ),
+      u = (Y, G, t = X) =>
+        h(
+          'label',
+          {
+            class: 'ws-check',
+          },
+          toggle(t[G] ?? CLOCK_DEFAULTS[G], (A) => {
+            t[G] = A;
+            M();
+          }),
+          Y
+        ),
+      q = (Y, G, t, A, v, V) => {
+        const a = h(
+            'span',
+            {
+              class: 'small mono',
+              style: {
+                width: '44px',
+                textAlign: 'right',
+              },
+            },
+            V(Y[G])
+          ),
+          d = h('input', {
+            type: 'range',
+            min: t,
+            max: A,
+            step: v,
+            value: Y[G],
+            class: 'grow',
+            onInput: (C) => {
+              Y[G] = +C.target.value;
+              a.textContent = V(Y[G]);
+              M();
+            },
+          });
+        return h(
+          'div',
+          {
+            class: 'row grow',
+          },
+          d,
+          a
+        );
+      },
+      y = (Y, G) =>
+        h('input', {
+          type: 'color',
+          class: 'ws-color',
+          value: Y[G],
+          onInput: (t) => {
+            Y[G] = t.target.value;
+            M();
+          },
+        });
+    let H;
+    if (x.type === 'clock') {
+      X.zones ||= [];
+      const Y = h('div', {
+          class: 'col',
+          style: {
+            gap: '6px',
+          },
+        }),
+        G = [
+          {
+            tz: LOCAL_TZ,
+            label: 'Местное время',
+          },
+          ...myClocks(),
+        ],
+        t = () =>
+          clear(
+            Y,
+            X.zones.length
+              ? X.zones.map((A, v) =>
+                  h(
+                    'div',
+                    {
+                      class: 'row ws-zone',
+                    },
+                    icon('map-pin', 14),
+                    input({
+                      value: A.label || '',
+                      placeholder: zoneCity(A.tz),
+                      cls: 'grow',
+                      onInput: (V) => {
+                        A.label = V;
+                        M();
+                      },
+                    }),
+                    h(
+                      'span',
+                      {
+                        class: 'tiny muted',
+                      },
+                      A.tz
+                    ),
+                    iconBtn(
+                      'arrow-up',
+                      'Выше',
+                      () => {
+                        v && (([X.zones[v - 1], X.zones[v]] = [X.zones[v], X.zones[v - 1]]), t(), M());
+                      },
+                      'sm ghost'
+                    ),
+                    iconBtn(
+                      'x',
+                      'Убрать',
+                      () => {
+                        X.zones.splice(v, 1);
+                        t();
+                        M();
+                      },
+                      'sm ghost'
+                    )
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'Пусто — показывается местное время.'
+                ),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              select(
+                [
+                  ['', 'Добавить город из «Моих часов»…'],
+                  ...G.map((A, v) => [String(v), A.label + ' — ' + zoneCity(A.tz)]),
+                ],
+                '',
+                (A) => {
+                  if (A === '') return;
+                  const V = G[+A];
+                  X.zones.push({
+                    tz: V.tz,
+                    label: V.tz === LOCAL_TZ ? '' : V.label,
+                  });
+                  t();
+                  M();
+                },
+                'grow'
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Других городов добавьте во вкладке «Мировое время» или «Карта» — они появятся в этом списке.'
+            )
+          );
+      t();
+      H = [
+        I(
+          'Стиль',
+          seg(
+            [
+              ['digital', 'Цифровые'],
+              ['analog', 'Стрелки'],
+              ['minimal', 'Минимализм'],
+              ['bold', 'Крупные'],
+            ],
+            X.style || 'digital',
+            (A) => {
+              X.style = A;
+              M();
+            }
+          )
+        ),
+        I('Города', Y),
+        I(
+          'Расположение',
+          seg(
+            [
+              ['row', 'В ряд'],
+              ['column', 'Столбиком'],
+            ],
+            X.layout || 'row',
+            (A) => {
+              X.layout = A;
+              M();
+            }
+          )
+        ),
+        I(
+          'Показывать',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            u('Секунды', 'seconds'),
+            u('12-часовой формат', 'h12'),
+            u('Дата', 'date'),
+            u('День недели', 'weekday'),
+            u('Название города', 'label'),
+            u('Разница с местным', 'diff'),
+            u('Цифры на циферблате', 'numerals')
+          )
+        ),
+      ];
+    } else {
+      const A = x.type === 'timer',
+        v = A ? W : J;
+      H = [
+        I(
+          A ? 'Таймер' : 'Секундомер',
+          v.length
+            ? select(
+                [...(A ? [['', 'Активный (запущенный)']] : []), ...v.map((V) => [V.id, V.label])],
+                X.id || '',
+                (V) => {
+                  X.id = V || null;
+                  M();
+                },
+                'grow'
+              )
+            : h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                A
+                  ? 'Создайте таймер во вкладке «Таймеры».'
+                  : 'Создайте секундомер во вкладке «Секундомеры».'
+              )
+        ),
+        I(
+          'Показывать',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            u('Без кольца (компактно)', 'compact'),
+            u('Кнопки — только при наведении', 'hideControls'),
+            A ? null : u('Сотые доли секунды', 'hundredths')
+          )
+        ),
+      ];
+    }
+    const look = X.look,
+      Q = [
+        I(
+          'Темы',
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            PRESETS.map(([V, a]) =>
+              h(
+                'button',
+                {
+                  class: 'ws-preset',
+                  onClick: () => {
+                    Object.assign(look, a);
+                    x.opts = structuredClone(X);
+                    F();
+                    m();
+                  },
+                },
+                h(
+                  'span',
+                  {
+                    class: 'ws-swatch',
+                    style: {
+                      background: a.bg,
+                      color: a.color,
+                      borderColor: a.accent,
+                    },
+                  },
+                  '12'
+                ),
+                V
+              )
+            )
+          )
+        ),
+        I(
+          'Шрифт',
+          select(FONTS, look.font, (V) => {
+            look.font = V;
+            M();
+          })
+        ),
+        I(
+          'Размер',
+          q(look, 'scale', 0.6, 3, 0.05, (V) => Math.round(V * 100) + '%')
+        ),
+        I(
+          'Цвета',
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'текст'
+            ),
+            y(look, 'color'),
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'акцент'
+            ),
+            y(look, 'accent'),
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'фон'
+            ),
+            y(look, 'bg')
+          )
+        ),
+        I(
+          'Фон',
+          q(look, 'bgOpacity', 0, 1, 0.01, (V) => Math.round(V * 100) + '%')
+        ),
+        I(
+          'Скругление',
+          q(look, 'radius', 0, 40, 1, (V) => V + 'px')
+        ),
+        I(
+          'Рамка и тень',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            u('Рамка', 'border', look),
+            u('Тень', 'shadow', look)
+          )
+        ),
+      ],
+      r = h('div', {
+        class: 'col',
+      });
+    function K() {
+      return [
+        windowToggles(x, U),
+        I(
+          'Слой',
+          h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '6px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'ws-layers',
+              },
+              LAYERS.map(([V, a, d]) =>
+                h(
+                  'button',
+                  {
+                    class: ['ws-layer', (x.layer || 'desktop') === V && 'on'],
+                    onClick: () =>
+                      U({
+                        layer: V,
+                      }),
+                  },
+                  icon(d, 16),
+                  a
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              LAYER_HINT[x.layer || 'desktop']
+            )
+          )
+        ),
+        I(
+          'Край экрана',
+          h(
+            'div',
+            {
+              class: 'ws-dock',
+            },
+            DOCK_GRID.flat().map((V) =>
+              h(
+                'button',
+                {
+                  class: ['ws-dock-cell', x.dock === V && 'on'],
+                  title: V === 'none' ? 'Свободно' : V,
+                  onClick: () =>
+                    U({
+                      dock: V,
+                    }),
+                },
+                V === 'none' ? icon('move', 14) : h('i')
+              )
+            )
+          )
+        ),
+        I(
+          'Прозрачность окна',
+          (() => {
+            const V = h(
+                'span',
+                {
+                  class: 'small mono',
+                  style: {
+                    width: '44px',
+                    textAlign: 'right',
+                  },
+                },
+                Math.round((x.opacity ?? 1) * 100) + '%'
+              ),
+              a = debounce(
+                (d) =>
+                  window.omni
+                    .invoke('widget:update', x.id, {
+                      opacity: d,
+                    })
+                    .then((C) => C && Object.assign(x, C)),
+                80
+              );
+            return h(
+              'div',
+              {
+                class: 'row grow',
+              },
+              h('input', {
+                type: 'range',
+                min: 0.3,
+                max: 1,
+                step: 0.05,
+                value: x.opacity ?? 1,
+                class: 'grow',
+                onInput: (d) => {
+                  V.textContent = Math.round(d.target.value * 100) + '%';
+                  a(+d.target.value);
+                },
+              }),
+              V
+            );
+          })()
+        ),
+      ];
+    }
+    clear(r, K());
+    function Z() {
+      s();
+      clear(
+        P,
+        h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'card ws-stage',
+            },
+            wsPreviewElement
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2',
+            },
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h('h3', x.type === 'clock' ? 'Часы' : TYPES[x.type][0]),
+              H
+            ),
+            h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h('h3', 'Оформление'),
+                Q
+              ),
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h('h3', 'Окно'),
+                r
+              )
+            )
+          )
+        )
+      );
+    }
+    Z();
+    clearInterval(P.tickTimer);
+    P.tickTimer = setInterval(() => i?.tick(), 1000);
+  }
+  window.omni.on(
+    'widgets:changed',
+    debounce(
+      () =>
+        window.omni.invoke('widget:instances').then((x) => {
+          const X = new Set(l.map((U) => U.id)),
+            F = x.filter((U) => TYPES[U.type]);
+          if (F.length !== l.length || F.some((U) => !X.has(U.id))) n();
+        }),
+      300
+    )
+  );
+  n();
+  return {
+    select: (x) => {
+      D = x;
+      n();
+    },
+    reload: n,
+  };
+}
+export function openClockWidget(o) {
+  return window.omni
+    .invoke('widget:open', 'clock', {
+      ...CLOCK_DEFAULTS,
+      ...o,
+      look: {
+        ...LOOK_DEFAULTS,
+        ...(o?.look || {}),
+      },
+    })
+    .then(() =>
+      toast(
+        'Виджет на рабочем столе',
+        'Настроить вид — вкладка «Виджеты» или правый клик по виджету',
+        'success'
+      )
+    );
+}

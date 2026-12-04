@@ -1,1 +1,834 @@
-const b=E;(function(o,l){const e=E,D=o();while(!![]){try{const J=-parseInt(e(0x237))/0x1+parseInt(e(0x270))/0x2*(parseInt(e(0x25e))/0x3)+-parseInt(e(0x231))/0x4*(parseInt(e(0x2af))/0x5)+parseInt(e(0x260))/0x6*(-parseInt(e(0x23d))/0x7)+parseInt(e(0x22c))/0x8+-parseInt(e(0x262))/0x9+-parseInt(e(0x281))/0xa*(-parseInt(e(0x268))/0xb);if(J===l)break;else D['push'](D['shift']());}catch(z){D['push'](D['shift']());}}}(p,0x36ab2));import{h,icon,keyOf,drawArrow}from'./ui.js';const P=await window[b(0x249)][b(0x272)]('overlay:init');if(!P)window[b(0x249)][b(0x272)](b(0x228));const bg=document[b(0x242)]('bg'),fg=document[b(0x242)]('fg'),W=innerWidth,H=innerHeight,dpr=devicePixelRatio||0x1;for(const c of[bg,fg]){c['width']=Math[b(0x269)](W*dpr),c[b(0x295)]=Math['round'](H*dpr);}const bctx=bg[b(0x214)]('2d'),ctx=fg[b(0x214)]('2d');ctx[b(0x22b)](dpr,0x0,0x0,dpr,0x0,0x0);let shot=null,shotCanvas=null;if(P?.[b(0x20f)]){const {width,height,data}=P[b(0x20f)],src=data instanceof Uint8Array?data:new Uint8Array(data),px=new Uint8ClampedArray(width*height*0x4),al=src['byteOffset']%0x4?src[b(0x28e)]():src,s32=new Uint32Array(al['buffer'],al['byteOffset'],width*height),d32=new Uint32Array(px[b(0x28f)]);for(let i=0x0;i<d32[b(0x26c)];i++){const v=s32[i];d32[i]=0xff000000|v&0xff00|(v&0xff)<<0x10|v>>>0x10&0xff;}shot={'w':width,'h':height,'px':px},shotCanvas=h(b(0x25a),{'width':width,'height':height}),shotCanvas['getContext']('2d')[b(0x288)](new ImageData(px,width,height),0x0,0x0);}const sx=shot?shot['w']/W:dpr,sy=shot?shot['h']/H:dpr;function drawBackground(o=!![]){const T=b;bctx[T(0x267)](0x0,0x0,bg['width'],bg['height']);if(o&&shotCanvas)bctx[T(0x245)](shotCanvas,0x0,0x0,bg[T(0x266)],bg[T(0x295)]);}const pixel=(o,l)=>{const O=b;if(!shot)return[0x0,0x0,0x0];const D=Math['max'](0x0,Math['min'](shot['w']-0x1,Math[O(0x269)](o))),J=Math['max'](0x0,Math[O(0x29c)](shot['h']-0x1,Math[O(0x269)](l))),z=(J*shot['w']+D)*0x4;return[shot['px'][z],shot['px'][z+0x1],shot['px'][z+0x2]];},hex=([o,l,D])=>'#'+[o,l,D][b(0x22f)](J=>J[b(0x1f4)](0x10)['padStart'](0x2,'0'))['join']('')[b(0x286)](),close=()=>window[b(0x249)][b(0x272)]('overlay:close'),hint=o=>document[b(0x23e)][b(0x24d)](h('div',{'class':b(0x216)},o));function p(){const pv=['iZbHodrMzG','y3rYBeTLEq','iZm0yZC1oq','B3zLCMXHEtPYzwfKEq','CNvSzxi','ksaG','ywjZ','B3zLCMXHEtPZEw5J','iZDJnwnMzG','y2fUDMfZ','z2v0q29HBgvZy2vKrxzLBNrZ','y3vYC29Y','CMvJDa','mtu5A3jfwMTt','zgLZCgXHEq','ntG4menhDeHVsq','C3rYB2TLuMvJDa','mJG2ndmXm2T5Aw9hBa','0jRqVTc/0lJrGnc+0llqSngc0yWG0yhqVDc40lZqVTc6icHdDhjSk0mP','CMDIka','CMvTB3zL','D2LKDgG','y2XLyxjszwn0','nJCXmtC0owXnAwvxDq','CM91BMq','0k3qU9c70lJqV9gbicHpkq','yM91BMrZ','BgvUz3rO','ihb4','i2zMotuWma','rw50zxi','mtu2ntrgu09HAum','lNr4Dc1PBG','Aw52B2TL','Aw5UzxjuzxH0','0j7rH9c40yhrGTc40ylrJcaOrgvSkq','zMLSBfn0EwXL','y2XPzw50wa','Bw92zvrV','zNjHBwu','yNv0Dg9U','rgvSzxrL','CMDIysGXmJqSotiSmJu1lc4XnsK','icbYz2iO','Cg9PBNrLCMnHBMnLBa','nJaWia','imoxia','C3rYB2TL','mtbwvhDcuKK','BM93','AgLNAgXPz2H0zxi','Dgv4DefSAwDU','zgL2','Dg9vChbLCKnHC2u','AhnSka','Chv0sw1Hz2veyxrH','AhLWB3q','Cg9W','qxjYB3DsAwDODa','B2zMC2v0v2LKDgG','AM9PBG','C2XPy2u','yNvMzMvY','yxjYB3C','B3zLCMXHEtPWywLUDgvK','z2XVyMfSqwXWAge','CgvU','zM9YrwfJAa','AgvPz2H0','y2vPBa','Cg9PBNrLCKLK','Dgv4DenVBNrLBNq','rxnJyxbL','C3bSAxq','DhH0lwLU','BwLU','Dg9W','yxjJ','Cg9PBNrLCMrVD24','CgX1CW','Dgv4Da','0j7rGTc80lxqVDc40ylrJcaOq3rYBcTAkq','jsWG','CMDIysGWldaSmcWUnIK','yMX1CG','0jVqSngb0ylqUnc6icHfkq','zML4zwq','y2XPCgjVyxjKoNDYAxrL','y2XPzw50wq','Dw5KBY0Y','CMDI','yMfJA2DYB3vUza','Bw9Kzq','Bw91C2v1Ca','mZC0nxfbEfzfDa','CxvLCNLtzwXLy3rVCG','C2vW','y2XPCgjVyxjKoMLTywDL','Dgv4DejHC2vSAw5L','C2HPzNrlzxK','Dg9tDhjPBMC','zwXSAxbZzq','D2HLzwW','Bw91C2vKB3DU','ChGGu2vNB2uGvuKSihnHBNmTC2vYAwy','BwfYA2vY','y2XPy2S','BwLKzgXL','ywz0zxi','zMXLEa','0jlrI9c50ylqUcaOrxnJkq','ChrZ','qxjYB3DeB3DU','mtaWDNC','qxjYB3Dmzwz0','yM9YzgvYq29SB3i','zMLSBfrLEhq','B3zLCMXHEtPMB2n1CW','zgvSzxrL','i2zMm2iZma','0jlrI9c00lxqU9c40ylqTsdrGTc10lRrGDgcinc00lVrJYdqV9c10ydqTDcY0l7qTncWimk3ievZyYdIGjqG0l7rGTc80lxqVDcW','i2zMm2i4za','ywn0AxzL','ChjLDMvUDerLzMf1Bhq','Bw92zs11Cc1YAwDODa','Dg9eyxrHvvjm','B3zLCMXHEtPWAwnRzwq','Aw1Hz2u','C3rVCfbYB3bHz2f0Aw9U','0klqVTc90yZrInc1ifS','0khrGTga0lxqU9c60laGkeeP','B3zLCMXHEtPZyxzL','z2v0q29UDgv4Da','CgLJA2vY','AgLUDa','C3f1yxjL','zMLSBfjLy3q','zM9YBwf0','ywrKrxzLBNrmAxn0zw5LCG','iZiYyZu1zq','zgvSDgfz','A2v5zg93BG','yMvNAw5qyxrO','y2vUDgvY','A2v5','C3rYB2TLu3r5Bgu','C3r5Bgu','zNjVEMvU','0j/qTDga0l4GkfaP','CM91BMrszwn0','0klqVTc70yNqTsbD','BwvHC3vYzvrLEhq','B3zLCMXHEtPJBg9Zzq','C2v0ug9PBNrLCKnHChr1CMu','AhnS','C2v0vhjHBNnMB3jT','mZe0mti4ofLIveHMEq','BwSTyMfY','zMLSDgvY','BwfW','i2zMy2mWma','odq0wMTXt2XU','CgvUlwXPBMu','CMDIysGYntuSmJu1ldi1nsWUosK','Bw91C2vTB3zL','i2zMzG','CMvZDg9Yzq','mZy1nJeZzMXWB1Pv','nJaWideYChGGu2vNB2uGvuK','zxjHC2vY','Bwf4','i2zMzMzMzG','Bw91C2vSzwf2zq','mJuXm1n1sKjuqq','yM9KEq','0jlrI9c00lxqU9c40ylqTsdqVTcX0lVqSngb0ylrJcWG0lRqVTgc0l7rGngd0y4G0l/qTDga0lxqSTc+0ltqUngc0yWG0l/qVTgb0ylqVTgp0l3qVDc+icJrGDgd0lhrGTc40ylrGngllcdrH9cW0yiG0lJqS9ga0ySPimk3ievZyYdIGjqG0l7rGTc80lxqVDcW','B2nYBgL2zq','Bw9UAxrVCI1WBgf5','z2v0rwXLBwvUDej5swq','BM9Uzq','ChvZAa','zhjHD0LTywDL','lNr4Da','BgLUzunHCa','C2f2zq','B21UAq','Dhj1zq','0jFqSnc80l7rGnc+0lFqUngc0yWG0y3qUTga0ldqVsaOrIK','Aw1Hz2vtBw9VDgHPBMDfBMfIBgvK','yxbWzw5Kq2HPBgq','Aw1Hz2uVCg5N','BgLUzvDPzhrO','zM9UDa'];p=function(){return pv;};return p();}window[b(0x21a)](b(0x21d),o=>{const p0=b;if(o['key']===p0(0x299)&&!document[p0(0x2b0)]('.txt-in'))close();}),window[b(0x21a)]('contextmenu',o=>{const p1=b;o[p1(0x20b)]();if(P[p1(0x2ad)]!==p1(0x1f9))close();});function E(o,l){const D=p();return E=function(W,J){W=W-0x1f3;let z=D[W];if(E['CTBLkJ']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['TveCSF']=P,o=arguments,E['CTBLkJ']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['TveCSF'](z),o[S]=z):z=j,z;},E(o,l);}let focusAsked=0x0;window[b(0x21a)]('mousemove',()=>{const p2=b;if(document['hasFocus']()||Date[p2(0x282)]()-focusAsked<0x12c)return;focusAsked=Date[p2(0x282)](),window[p2(0x249)]['invoke'](p2(0x205));});if(P[b(0x2ad)]===b(0x215))picker();else{if(P[b(0x2ad)]===b(0x255))ruler();else{if(P[b(0x2ad)]==='ocr'||P[b(0x2ad)]===b(0x240))ocrRegion();else marker();}}window[b(0x249)]['on']('overlay:shown',()=>requestAnimationFrame(()=>requestAnimationFrame(()=>window[b(0x249)][b(0x272)](b(0x291))))),setTimeout(()=>window[b(0x249)][b(0x272)](b(0x254)),0x0);function picker(){const p3=b;drawBackground();const o=document[p3(0x242)]('lens'),l=o[p3(0x2b0)]('canvas'),D=l['getContext']('2d'),J=o[p3(0x2b0)]('.sw'),z=o[p3(0x2b0)](p3(0x246));let n=0xb,S=P[p3(0x25c)]?.['x']??W/0x2,j=P[p3(0x25c)]?.['y']??H/0x2;o['style'][p3(0x25f)]=P['cursor']?'flex':p3(0x243);if(P[p3(0x20a)])hint('Клик\x20—\x20копировать\x20HEX\x20·\x20Shift+клик\x20—\x20RGB\x20·\x20колесо\x20—\x20масштаб\x20·\x20стрелки\x20—\x20точная\x20наводка\x20·\x20Esc\x20—\x20выход');const g=()=>{const p4=p3,x=S*sx,X=j*sy,F=n|0x1,U=l['width']/F;D[p4(0x24c)]=![],D[p4(0x267)](0x0,0x0,l[p4(0x266)],l[p4(0x295)]);for(let q=0x0;q<F;q++)for(let y=0x0;y<F;y++){const Q=pixel(x-(F>>0x1)+q,X-(F>>0x1)+y);D[p4(0x275)]='rgb('+Q[0x0]+','+Q[0x1]+','+Q[0x2]+')',D[p4(0x218)](q*U,y*U,Math['ceil'](U),Math[p4(0x296)](U));}D[p4(0x221)]=p4(0x233),D[p4(0x24f)]=0x2,D['strokeRect']((F>>0x1)*U,(F>>0x1)*U,U,U),D[p4(0x221)]=p4(0x2a4),D[p4(0x24f)]=0x1,D['strokeRect']((F>>0x1)*U-0x1,(F>>0x1)*U-0x1,U+0x2,U+0x2);const f=pixel(x,X);J[p4(0x222)][p4(0x2ac)]=hex(f),z[p4(0x298)]=hex(f)+p4(0x27c)+f[p4(0x28d)](',\x20')+p4(0x256)+Math[p4(0x269)](x)+','+Math[p4(0x269)](X);const s=o[p4(0x28c)]||0xbe,M=o['offsetHeight']||0xd2;let I=S+0x18,u=j+0x18;if(I+s>W)I=S-s-0x18;if(u+M>H)u=j-M-0x18;I=Math[p4(0x23a)](0x4,Math[p4(0x29c)](W-s-0x4,I)),u=Math[p4(0x23a)](0x4,Math[p4(0x29c)](H-M-0x4,u)),o[p4(0x222)]['left']=I+'px',o[p4(0x222)]['top']=u+'px';};window['addEventListener'](p3(0x234),x=>{const p5=p3;S=x[p5(0x276)],j=x[p5(0x2a9)],o['style'][p5(0x25f)]=p5(0x1fd),g();}),document[p3(0x21a)]('mouseleave',()=>{const p6=p3;o[p6(0x222)][p6(0x25f)]=p6(0x243);}),window[p3(0x21a)](p3(0x1f6),x=>{const p7=p3;n=Math['max'](0x5,Math[p7(0x29c)](0x29,n+(x[p7(0x21c)]>0x0?0x2:-0x2))),g();}),window[p3(0x21a)](p3(0x21d),x=>{const p8=p3,X=x[p8(0x1f3)]?0xa:0x1;if(x[p8(0x220)]===p8(0x202))S-=X/sx;else{if(x[p8(0x220)]===p8(0x28b))S+=X/sx;else{if(x[p8(0x220)]==='ArrowUp')j-=X/sy;else{if(x[p8(0x220)]===p8(0x200))j+=X/sy;else{if(x[p8(0x220)]==='Enter')return m(x[p8(0x1f3)]);else return;}}}}g();}),window[p3(0x21a)](p3(0x1fa),x=>m(x[p3(0x1f3)])),g();async function m(x){const p9=p3,X=pixel(S*sx,j*sy),F=x?p9(0x2ab):P['picker']?.[p9(0x219)]||'hex',[U,f,M]=X;let I=hex(X);if(F===p9(0x2ab))I=p9(0x264)+U+',\x20'+f+',\x20'+M+')';if(F===p9(0x22a)){const u=Math[p9(0x23a)](U,f,M)/0xff,q=Math[p9(0x29c)](U,f,M)/0xff,y=(u+q)/0x2;let Q=0x0,K=0x0;if(u!==q){const Z=u-q;K=y>0.5?Z/(0x2-u-q):Z/(u+q);const Y=U/0xff,t=f/0xff,A=M/0xff;Q=(u===Y?(t-A)/Z+(t<A?0x6:0x0):u===t?(A-Y)/Z+0x2:(Y-t)/Z+0x4)*0x3c;}I=p9(0x287)+Math['round'](Q)+',\x20'+Math[p9(0x269)](K*0x64)+p9(0x2a3)+Math[p9(0x269)](y*0x64)+'%)';}await window[p9(0x249)][p9(0x272)](p9(0x2a8),I),window[p9(0x249)][p9(0x272)](p9(0x20e),hex(X)),close();}}function ruler(){const pp=b;drawBackground();let o=0x12,l='auto',D=null,J='',z=P[pp(0x25c)]?.['x']??null,n=P[pp(0x25c)]?.['y']??null;if(P['active'])hint('Наведите\x20—\x20поиск\x20краёв\x20·\x20зажмите\x20и\x20тяните\x20—\x20прямоугольник\x20·\x20колесо\x20—\x20чувствительность\x20·\x20C\x20—\x20копировать\x20размер\x20·\x20Esc\x20—\x20выход');const S=(X,F)=>Math['abs'](X[0x0]-F[0x0])+Math['abs'](X[0x1]-F[0x1])+Math[pp(0x257)](X[0x2]-F[0x2]),j=(X,F,U,f)=>{const s=pixel(X,F);let M=0x0,I=X,u=F;while(!![]){I+=U,u+=f;if(I<0x0||u<0x0||I>=(shot?.['w']||0x0)||u>=(shot?.['h']||0x0))break;if(S(pixel(I,u),s)>o)break;M++;}return M;},g=(X,F,U)=>{const pE=pp;ctx['font']=pE(0x238);const f=ctx[pE(0x227)](X)[pE(0x266)]+0xc;ctx['fillStyle']='rgba(15,17,23,.92)',ctx[pE(0x21e)](),ctx[pE(0x225)](F-f/0x2,U-0xb,f,0x16,0x6),ctx['fill'](),ctx[pE(0x275)]=pE(0x235),ctx[pE(0x284)]=pE(0x21f),ctx[pE(0x2b3)]=pE(0x1fb),ctx[pE(0x204)](X,F,U+0x1);},m=(X,F,U,f)=>{const po=pp;ctx[po(0x221)]=po(0x209),ctx['lineWidth']=0x1,ctx[po(0x21e)](),ctx['moveTo'](X,F),ctx['lineTo'](U,f),ctx[po(0x280)]();};function x(){const pl=pp;ctx[pl(0x267)](0x0,0x0,W,H);if(z==null)return;if(D){const t=Math['min'](D['x'],z),A=Math[pl(0x29c)](D['y'],n),V=Math[pl(0x257)](z-D['x']),a=Math[pl(0x257)](n-D['y']);ctx[pl(0x275)]=pl(0x27b),ctx[pl(0x218)](t,A,V,a),ctx['strokeStyle']='#7c5cff',ctx[pl(0x24f)]=0x1,ctx[pl(0x261)](t+0.5,A+0.5,V,a);const C=Math[pl(0x269)](V*sx),L=Math[pl(0x269)](a*sy);J=C+pl(0x27f)+L,g(C+pl(0x27f)+L+pl(0x26d),t+V/0x2,A+a+0x12>H?A-0x10:A+a+0x10);return;}const X=Math[pl(0x269)](z*sx),F=Math[pl(0x269)](n*sy),U=j(X,F,-0x1,0x0),f=j(X,F,0x1,0x0),s=j(X,F,0x0,-0x1),M=j(X,F,0x0,0x1),I=(R,N)=>R/N,q=z-I(U,sx),Q=z+I(f+0x1,sx),K=n-I(s,sy),Z=n+I(M+0x1,sy);m(q,n+0.5,Q,n+0.5),m(z+0.5,K,z+0.5,Z);for(const [R,N,k,B]of[[q,n-0x4,q,n+0x4],[Q,n-0x4,Q,n+0x4],[z-0x4,K,z+0x4,K],[z-0x4,Z,z+0x4,Z]])m(R,N,k,B);const Y=U+f+0x1,G=s+M+0x1;J=Y+'\x20×\x20'+G,g(Y+pl(0x27f)+G,z+0x32,n-0x12);}window['addEventListener'](pp(0x234),X=>{const pD=pp;z=X[pD(0x276)],n=X[pD(0x2a9)],x();}),window[pp(0x21a)](pp(0x1f7),X=>{const pW=pp;X['button']===0x0&&(D={'x':X[pW(0x276)],'y':X['clientY']},x());}),window[pp(0x21a)](pp(0x2ae),()=>{const pJ=pp;if(D&&Math[pJ(0x257)](z-D['x'])<0x3&&Math['abs'](n-D['y'])<0x3)D=null;x(),D=null;}),window['addEventListener'](pp(0x1f6),X=>{const pz=pp;o=Math[pz(0x23a)](0x0,Math[pz(0x29c)](0xc8,o+(X['deltaY']>0x0?0x6:-0x6))),x();}),document[pp(0x21a)](pp(0x23c),()=>{z=null,D=null,x();}),window[pp(0x21a)]('keydown',X=>{const pP=pp;if(keyOf(X)==='c')window[pP(0x249)][pP(0x272)](pP(0x2a8),J);}),x();}function ocrRegion(){const pn=b;drawBackground();let o=null,l=P[pn(0x25c)]?.['x']??null,D=P[pn(0x25c)]?.['y']??null;if(P[pn(0x20a)])hint(P[pn(0x2ad)]==='ocrlive'?pn(0x23f):pn(0x208));function J(){const pS=pn;ctx[pS(0x267)](0x0,0x0,W,H),ctx[pS(0x275)]='rgba(8,10,16,.45)';if(!o){ctx[pS(0x218)](0x0,0x0,W,H);return;}const z=Math['min'](o['x'],l),n=Math['min'](o['y'],D),S=Math['abs'](l-o['x']),j=Math['abs'](D-o['y']);ctx[pS(0x218)](0x0,0x0,W,n),ctx[pS(0x218)](0x0,n+j,W,H-n-j),ctx[pS(0x218)](0x0,n,z,j),ctx[pS(0x218)](z+S,n,W-z-S,j),ctx[pS(0x221)]=pS(0x259),ctx[pS(0x24f)]=0x2,ctx[pS(0x261)](z,n,S,j);}window['addEventListener'](pn(0x234),z=>{const pj=pn;l=z[pj(0x276)],D=z[pj(0x2a9)];if(o)J();}),window[pn(0x21a)](pn(0x1f7),z=>{const pg=pn;z['button']===0x0&&(o={'x':z[pg(0x276)],'y':z[pg(0x2a9)]},l=z[pg(0x276)],D=z[pg(0x2a9)],J());}),window[pn(0x21a)](pn(0x2ae),z=>{const pm=pn;if(!o||z['button']!==0x0)return;const n=Math[pm(0x29c)](o['x'],l),S=Math['min'](o['y'],D),j=Math[pm(0x257)](l-o['x']),g=Math[pm(0x257)](D-o['y']);o=null;if(j<0x8||g<0x8){J();return;}window[pm(0x249)]['invoke']('overlay:region',{'x':P[pm(0x26b)]['x']+n,'y':P['bounds']['y']+S,'width':j,'height':g,'live':P[pm(0x2ad)]===pm(0x240)});}),J();}function marker(){const pX=b;let o=!!shotCanvas;drawBackground(o);const l=[pX(0x207),pX(0x26e),pX(0x230),pX(0x253),'#00c7be',pX(0x251),'#bf5af2',pX(0x23b)];let D='pen',J=l[0x0],z=0x4,n=[],S=null;const j=h(pX(0x285),{'class':pX(0x278)});document[pX(0x23e)][pX(0x24d)](j);const g=h(pX(0x285),{'class':pX(0x22d)});document[pX(0x23e)]['appendChild'](g);const m=()=>window[pX(0x249)]['invoke'](pX(0x258),{'tool':D,'color':J,'width':z,'frozen':o});window[pX(0x249)]['on'](pX(0x258),V=>{const pF=pX;({tool:D,color:J,width:z}=V,V[pF(0x223)]!==o&&shotCanvas&&(o=V[pF(0x223)],drawBackground(o)),X(![]));});const x=[['pen',pX(0x232),pX(0x224)],['hl',pX(0x283),'Маркер\x20(H)'],[pX(0x290),pX(0x20c),pX(0x212)],[pX(0x25d),pX(0x217),'Прямоугольник\x20(R)'],['ellipse','circle',pX(0x26a)],['text','type','Текст\x20(T)'],[pX(0x239),pX(0x239),pX(0x2a6)]];function X(V=!![]){const pU=pX;if(V)m();g['replaceChildren'](...x['map'](([a,d,C])=>h(pU(0x279),{'class':D===a?pU(0x20a):'','title':C,'onClick':()=>{D=a,X();}},icon(d))),h('div',{'class':pU(0x2b1)}),...l[pU(0x22f)](a=>h('span',{'class':['c',a===J&&'active'],'style':{'background':a},'onClick':()=>{J=a,X();}})),h(pU(0x285),{'class':pU(0x2b1)}),h('button',{'title':pU(0x226),'onClick':()=>{const pf=pU;z=Math[pf(0x29c)](0x1e,z+0x2),m();}},icon(pU(0x2a0))),h(pU(0x279),{'title':pU(0x211),'onClick':()=>{const pi=pU;z=Math[pi(0x23a)](0x1,z-0x2),m();}},icon('minus')),h(pU(0x285),{'class':'sep'}),shotCanvas?h(pU(0x279),{'class':o?'active':'','title':o?'Экран\x20заморожен\x20(F)\x20—\x20нажмите\x20для\x20рисования\x20поверх\x20живого\x20экрана':pU(0x24b),'onClick':F},icon(o?'snowflake':pU(0x241))):null,h('button',{'title':pU(0x2a2),'onClick':()=>{const ps=pU;n[ps(0x28a)](),r();}},icon(pU(0x2aa))),h(pU(0x279),{'title':pU(0x274),'onClick':()=>{n=[],r();}},icon('trash-2')),h(pU(0x279),{'title':pU(0x263),'onClick':()=>A(![])},icon('copy')),h(pU(0x279),{'title':'Сохранить\x20снимок\x20(Ctrl+S)','onClick':()=>A(!![])},icon(pU(0x248))),h(pU(0x279),{'title':pU(0x1fe),'onClick':close},icon('x')));}function F(){o=!o,drawBackground(o),X();}function U(V,a){const pM=pX;V[pM(0x248)](),V['strokeStyle']=a['c'],V['fillStyle']=a['c'],V['lineWidth']=a['w'],V[pM(0x247)]=pM(0x269),V['lineJoin']='round';a['t']==='hl'&&(V[pM(0x292)]=0.35,V[pM(0x24f)]=a['w']*0x4,V[pM(0x247)]='square');if(a['t']===pM(0x293)||a['t']==='hl'){const d=a[pM(0x1ff)];V[pM(0x21e)]();if(d['length']===0x1)V[pM(0x29e)](d[0x0][0x0],d[0x0][0x1],V['lineWidth']/0x2,0x0,Math['PI']*0x2),V['fill']();else{V[pM(0x277)](d[0x0][0x0],d[0x0][0x1]);for(let C=0x1;C<d[pM(0x26c)]-0x1;C++)V['quadraticCurveTo'](d[C][0x0],d[C][0x1],(d[C][0x0]+d[C+0x1][0x0])/0x2,(d[C][0x1]+d[C+0x1][0x1])/0x2);V['lineTo'](d[d[pM(0x26c)]-0x1][0x0],d[d[pM(0x26c)]-0x1][0x1]),V['stroke']();}}else{if(a['t']===pM(0x290))drawArrow(V,a['x1'],a['y1'],a['x2'],a['y2'],a['w']);else{if(a['t']===pM(0x25d))V[pM(0x261)](a['x1'],a['y1'],a['x2']-a['x1'],a['y2']-a['y1']);else{if(a['t']==='ellipse')V[pM(0x21e)](),V[pM(0x1f5)]((a['x1']+a['x2'])/0x2,(a['y1']+a['y2'])/0x2,Math[pM(0x257)](a['x2']-a['x1'])/0x2,Math[pM(0x257)](a['y2']-a['y1'])/0x2,0x0,0x0,Math['PI']*0x2),V[pM(0x280)]();else a['t']===pM(0x2a1)&&(V[pM(0x250)]=pM(0x27e)+(0xc+a['w']*0x3)+pM(0x1f8),V[pM(0x2b3)]=pM(0x29d),V[pM(0x24f)]=0x4,V[pM(0x221)]=pM(0x2a4),a['text'][pM(0x29a)]('\x0a')[pM(0x294)]((L,w)=>{const pI=pM;V['strokeText'](L,a['x'],a['y']+w*(0x10+a['w']*0x3)),V[pI(0x204)](L,a['x'],a['y']+w*(0x10+a['w']*0x3));}));}}}V[pM(0x236)]();}const f=h('canvas',{'width':fg[pX(0x266)],'height':fg[pX(0x295)],'style':{'position':pX(0x2a7),'inset':'0','width':pX(0x201),'height':'100vh','pointerEvents':pX(0x243)}});fg[pX(0x1fc)](f);const s=f[pX(0x214)]('2d');s[pX(0x22b)](dpr,0x0,0x0,dpr,0x0,0x0);let M=![],I=null;const u=(V,a,d)=>{const pu=pX,C=V['bb']||(V['bb']={'x1':a,'y1':d,'x2':a,'y2':d});C['x1']=Math[pu(0x29c)](C['x1'],a),C['y1']=Math[pu(0x29c)](C['y1'],d),C['x2']=Math[pu(0x23a)](C['x2'],a),C['y2']=Math[pu(0x23a)](C['y2'],d);};function q(V){const pq=pX,a=(V['t']==='hl'?V['w']*0x4:V['w'])+(V['t']==='arrow'?0xe+V['w']*0x3:0x0)+0x4,d=V['pts']?V['bb']:{'x1':Math[pq(0x29c)](V['x1'],V['x2']),'y1':Math[pq(0x29c)](V['y1'],V['y2']),'x2':Math[pq(0x23a)](V['x1'],V['x2']),'y2':Math[pq(0x23a)](V['y1'],V['y2'])};return{'x':d['x1']-a,'y':d['y1']-a,'w':d['x2']-d['x1']+a*0x2,'h':d['y2']-d['y1']+a*0x2};}function y(){const py=pX;M=![];if(I)s['clearRect'](I['x'],I['y'],I['w'],I['h']);I=null,S&&S['t']!==py(0x239)&&(U(s,S),I=q(S));}const Q=()=>{!M&&(M=!![],requestAnimationFrame(y));};function r(){const pH=pX;ctx[pH(0x267)](0x0,0x0,W,H);for(const V of n)U(ctx,V);y();}function K(V){const pc=pX;n[pc(0x244)](V),U(ctx,V);}const Z=(V,a,d)=>{const C=V['pts']||[[V['x1'],V['y1']],[V['x2'],V['y2']],[V['x'],V['y']]];return C['some'](L=>L&&L[0x0]!==undefined&&Math['hypot'](L[0x0]-a,L[0x1]-d)<0xe+V['w']);},Y=(V,a)=>{const pQ=pX,d=n['length'];n=n[pQ(0x22e)](C=>!Z(C,V,a));if(n['length']!==d)r();};fg[pX(0x21a)](pX(0x29f),V=>{const pr=pX;if(V[pr(0x279)]!==0x0)return;const a=V[pr(0x276)],d=V['clientY'];if(D==='text')return t(a,d);fg[pr(0x229)](V[pr(0x297)]);if(D==='eraser'){S={'t':'eraser'},Y(a,d);return;}S=D===pr(0x293)||D==='hl'?{'t':D,'c':J,'w':z,'pts':[[a,d]]}:{'t':D,'c':J,'w':z,'x1':a,'y1':d,'x2':a,'y2':d};if(S[pr(0x1ff)])u(S,a,d);Q();}),fg['addEventListener']('pointermove',V=>{const pK=pX;if(!S)return;const a=V[pK(0x25b)]?.()||[];for(const d of a[pK(0x26c)]?a:[V]){const C=d['clientX'],L=d[pK(0x2a9)];if(S['t']===pK(0x239))Y(C,L);else{if(S[pK(0x1ff)]){const w=S[pK(0x1ff)][S[pK(0x1ff)][pK(0x26c)]-0x1];Math[pK(0x289)](C-w[0x0],L-w[0x1])>=0.75&&(S[pK(0x1ff)][pK(0x244)]([C,L]),u(S,C,L));}else S['x2']=C,S['y2']=L;}}Q();});const G=()=>{const pZ=pX;if(S&&S['t']!==pZ(0x239))K(S);S=null,y();};fg['addEventListener']('pointerup',G),fg[pX(0x21a)](pX(0x27d),G);function t(V,a){const pY=pX,d=h('div',{'class':pY(0x29b),'contentEditable':pY(0x24a),'style':{'left':V+'px','top':a+'px','color':J,'fontSize':0xc+z*0x3+'px'}});document[pY(0x23e)][pY(0x24d)](d),setTimeout(()=>d['focus']());const C=()=>{const pG=pY,L=d[pG(0x273)]['trim']();d[pG(0x265)](),L&&(n[pG(0x244)]({'t':pG(0x2a1),'c':J,'w':z,'x':V+0x6,'y':a+0x2,'text':L}),r());};d['addEventListener'](pY(0x2a5),C),d[pY(0x21a)]('keydown',L=>{const pt=pY;L['key']===pt(0x299)&&(d['innerText']='',d[pt(0x2a5)](),L[pt(0x210)]()),L['key']===pt(0x26f)&&!L['shiftKey']&&(L[pt(0x20b)](),d['blur']());});}async function A(V){const pA=pX,a=h(pA(0x25a),{'width':shot?shot['w']:Math[pA(0x269)](W*dpr),'height':shot?shot['h']:Math[pA(0x269)](H*dpr)}),d=a[pA(0x214)]('2d');if(o&&shotCanvas)d[pA(0x245)](shotCanvas,0x0,0x0);d['scale'](a[pA(0x266)]/W,a[pA(0x295)]/H);for(const L of n)U(d,L);const C=a[pA(0x20d)](pA(0x24e));if(V)await window[pA(0x249)][pA(0x272)](pA(0x213),C);else await window[pA(0x249)][pA(0x272)](pA(0x2b2),C);j[pA(0x222)][pA(0x203)]=pA(0x21b),setTimeout(()=>j[pA(0x222)][pA(0x203)]='',0x258);}window[pX(0x21a)]('keydown',V=>{const ph=pX;if(document['querySelector'](ph(0x271)))return;const a=V[ph(0x220)]===ph(0x27a)?ph(0x206):keyOf(V),d={'p':ph(0x293),'h':'hl','a':ph(0x290),'r':ph(0x25d),'o':ph(0x1f5),'t':ph(0x2a1),'e':ph(0x239)};if(V[ph(0x252)]&&a==='z')n[ph(0x28a)](),r();else{if(V['ctrlKey']&&a==='s')V[ph(0x20b)](),A(!![]);else{if(V['ctrlKey']&&a==='c')A(![]);else{if(a===ph(0x206))n=[],r();else{if(a==='f'&&shotCanvas)F();else{if(a==='[')z=Math['max'](0x1,z-0x2),m();else{if(a===']')z=Math['min'](0x1e,z+0x2),m();else{if(/^[1-8]$/['test'](a))J=l[+a-0x1],X();else d[a]&&!V[ph(0x252)]&&(D=d[a],X());}}}}}}}}),X(![]);}
+import { h, icon, keyOf, drawArrow } from './ui.js';
+const P = await window.omni.invoke('overlay:init');
+if (!P) window.omni.invoke('overlay:close');
+const bg = document.getElementById('bg'),
+  fg = document.getElementById('fg'),
+  W = innerWidth,
+  H = innerHeight,
+  dpr = devicePixelRatio || 1;
+for (const c of [bg, fg]) {
+  c.width = Math.round(W * dpr);
+  c.height = Math.round(H * dpr);
+}
+const bctx = bg.getContext('2d'),
+  ctx = fg.getContext('2d');
+ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+let shot = null,
+  shotCanvas = null;
+if (P?.image) {
+  const { width, height, data } = P.image,
+    src = data instanceof Uint8Array ? data : new Uint8Array(data),
+    px = new Uint8ClampedArray(width * height * 4),
+    al = src.byteOffset % 4 ? src.slice() : src,
+    s32 = new Uint32Array(al.buffer, al.byteOffset, width * height),
+    d32 = new Uint32Array(px.buffer);
+  for (let i = 0; i < d32.length; i++) {
+    const v = s32[i];
+    d32[i] = 4278190080 | (v & 65280) | ((v & 255) << 16) | ((v >>> 16) & 255);
+  }
+  shot = {
+    w: width,
+    h: height,
+    px: px,
+  };
+  shotCanvas = h('canvas', {
+    width: width,
+    height: height,
+  });
+  shotCanvas.getContext('2d').putImageData(new ImageData(px, width, height), 0, 0);
+}
+const sx = shot ? shot.w / W : dpr,
+  sy = shot ? shot.h / H : dpr;
+function drawBackground(o = true) {
+  bctx.clearRect(0, 0, bg.width, bg.height);
+  if (o && shotCanvas) bctx.drawImage(shotCanvas, 0, 0, bg.width, bg.height);
+}
+const pixel = (o, l) => {
+    if (!shot) return [0, 0, 0];
+    const D = Math.max(0, Math.min(shot.w - 1, Math.round(o))),
+      J = Math.max(0, Math.min(shot.h - 1, Math.round(l))),
+      z = (J * shot.w + D) * 4;
+    return [shot.px[z], shot.px[z + 1], shot.px[z + 2]];
+  },
+  hex = ([o, l, D]) =>
+    '#' +
+    [o, l, D]
+      .map((J) => J.toString(16).padStart(2, '0'))
+      .join('')
+      .toUpperCase(),
+  close = () => window.omni.invoke('overlay:close'),
+  hint = (o) =>
+    document.body.appendChild(
+      h(
+        'div',
+        {
+          class: 'hint',
+        },
+        o
+      )
+    );
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !document.querySelector('.txt-in')) close();
+});
+window.addEventListener('contextmenu', (event) => {
+  event.preventDefault();
+  if (P.mode !== 'marker') close();
+});
+let focusAsked = 0;
+window.addEventListener('mousemove', () => {
+  if (document.hasFocus() || Date.now() - focusAsked < 300) return;
+  focusAsked = Date.now();
+  window.omni.invoke('overlay:focus');
+});
+if (P.mode === 'picker') picker();
+else {
+  if (P.mode === 'ruler') ruler();
+  else {
+    if (P.mode === 'ocr' || P.mode === 'ocrlive') ocrRegion();
+    else marker();
+  }
+}
+window.omni.on('overlay:shown', () =>
+  requestAnimationFrame(() => requestAnimationFrame(() => window.omni.invoke('overlay:painted')))
+);
+setTimeout(() => window.omni.invoke('overlay:ready'), 0);
+function picker() {
+  drawBackground();
+  const lensElement = document.getElementById('lens'),
+    canvas = lensElement.querySelector('canvas'),
+    D = canvas.getContext('2d'),
+    swElement = lensElement.querySelector('.sw'),
+    txtElement = lensElement.querySelector('.txt');
+  let n = 11,
+    S = P.cursor?.x ?? W / 2,
+    j = P.cursor?.y ?? H / 2;
+  lensElement.style.display = P.cursor ? 'flex' : 'none';
+  if (P.active)
+    hint(
+      'Клик — копировать HEX · Shift+клик — RGB · колесо — масштаб · стрелки — точная наводка · Esc — выход'
+    );
+  const g = () => {
+    const x = S * sx,
+      X = j * sy,
+      F = n | 1,
+      U = canvas.width / F;
+    D.imageSmoothingEnabled = false;
+    D.clearRect(0, 0, canvas.width, canvas.height);
+    for (let q = 0; q < F; q++)
+      for (let y = 0; y < F; y++) {
+        const Q = pixel(x - (F >> 1) + q, X - (F >> 1) + y);
+        D.fillStyle = 'rgb(' + Q[0] + ',' + Q[1] + ',' + Q[2] + ')';
+        D.fillRect(q * U, y * U, Math.ceil(U), Math.ceil(U));
+      }
+    D.strokeStyle = 'rgba(255,255,255,.9)';
+    D.lineWidth = 2;
+    D.strokeRect((F >> 1) * U, (F >> 1) * U, U, U);
+    D.strokeStyle = 'rgba(0,0,0,.6)';
+    D.lineWidth = 1;
+    D.strokeRect((F >> 1) * U - 1, (F >> 1) * U - 1, U + 2, U + 2);
+    const f = pixel(x, X);
+    swElement.style.background = hex(f);
+    txtElement.textContent =
+      hex(f) + '  rgb(' + f.join(', ') + ')  ' + Math.round(x) + ',' + Math.round(X);
+    const s = lensElement.offsetWidth || 190,
+      M = lensElement.offsetHeight || 210;
+    let I = S + 24,
+      u = j + 24;
+    if (I + s > W) I = S - s - 24;
+    if (u + M > H) u = j - M - 24;
+    I = Math.max(4, Math.min(W - s - 4, I));
+    u = Math.max(4, Math.min(H - M - 4, u));
+    lensElement.style.left = I + 'px';
+    lensElement.style.top = u + 'px';
+  };
+  window.addEventListener('mousemove', (event) => {
+    S = event.clientX;
+    j = event.clientY;
+    lensElement.style.display = 'flex';
+    g();
+  });
+  document.addEventListener('mouseleave', () => {
+    lensElement.style.display = 'none';
+  });
+  window.addEventListener('wheel', (event) => {
+    n = Math.max(5, Math.min(41, n + (event.deltaY > 0 ? 2 : -2)));
+    g();
+  });
+  window.addEventListener('keydown', (event) => {
+    const X = event.shiftKey ? 10 : 1;
+    if (event.key === 'ArrowLeft') S -= X / sx;
+    else {
+      if (event.key === 'ArrowRight') S += X / sx;
+      else {
+        if (event.key === 'ArrowUp') j -= X / sy;
+        else {
+          if (event.key === 'ArrowDown') j += X / sy;
+          else {
+            if (event.key === 'Enter') return m(event.shiftKey);
+            else return;
+          }
+        }
+      }
+    }
+    g();
+  });
+  window.addEventListener('click', (event) => m(event.shiftKey));
+  g();
+  async function m(x) {
+    const X = pixel(S * sx, j * sy),
+      F = x ? 'rgb' : P.picker?.format || 'hex',
+      [U, f, M] = X;
+    let I = hex(X);
+    if (F === 'rgb') I = 'rgb(' + U + ', ' + f + ', ' + M + ')';
+    if (F === 'hsl') {
+      const u = Math.max(U, f, M) / 255,
+        q = Math.min(U, f, M) / 255,
+        y = (u + q) / 2;
+      let Q = 0,
+        K = 0;
+      if (u !== q) {
+        const Z = u - q;
+        K = y > 0.5 ? Z / (2 - u - q) : Z / (u + q);
+        const Y = U / 255,
+          t = f / 255,
+          A = M / 255;
+        Q = (u === Y ? (t - A) / Z + (t < A ? 6 : 0) : u === t ? (A - Y) / Z + 2 : (Y - t) / Z + 4) * 60;
+      }
+      I = 'hsl(' + Math.round(Q) + ', ' + Math.round(K * 100) + '%, ' + Math.round(y * 100) + '%)';
+    }
+    await window.omni.invoke('clipboard:write', I);
+    window.omni.invoke('overlay:picked', hex(X));
+    close();
+  }
+}
+function ruler() {
+  drawBackground();
+  let o = 18,
+    l = 'auto',
+    D = null,
+    J = '',
+    z = P.cursor?.x ?? null,
+    n = P.cursor?.y ?? null;
+  if (P.active)
+    hint(
+      'Наведите — поиск краёв · зажмите и тяните — прямоугольник · колесо — чувствительность · C — копировать размер · Esc — выход'
+    );
+  const S = (X, F) => Math.abs(X[0] - F[0]) + Math.abs(X[1] - F[1]) + Math.abs(X[2] - F[2]),
+    j = (X, F, U, f) => {
+      const s = pixel(X, F);
+      let M = 0,
+        I = X,
+        u = F;
+      while (true) {
+        I += U;
+        u += f;
+        if (I < 0 || u < 0 || I >= (shot?.w || 0) || u >= (shot?.h || 0)) break;
+        if (S(pixel(I, u), s) > o) break;
+        M++;
+      }
+      return M;
+    },
+    g = (X, F, U) => {
+      ctx.font = '600 12px Segoe UI';
+      const f = ctx.measureText(X).width + 12;
+      ctx.fillStyle = 'rgba(15,17,23,.92)';
+      ctx.beginPath();
+      ctx.roundRect(F - f / 2, U - 11, f, 22, 6);
+      ctx.fill();
+      ctx.fillStyle = '#fff';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(X, F, U + 1);
+    },
+    m = (X, F, U, f) => {
+      ctx.strokeStyle = '#ff3b8d';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(X, F);
+      ctx.lineTo(U, f);
+      ctx.stroke();
+    };
+  function x() {
+    ctx.clearRect(0, 0, W, H);
+    if (z == null) return;
+    if (D) {
+      const t = Math.min(D.x, z),
+        A = Math.min(D.y, n),
+        V = Math.abs(z - D.x),
+        a = Math.abs(n - D.y);
+      ctx.fillStyle = 'rgba(124,92,255,.15)';
+      ctx.fillRect(t, A, V, a);
+      ctx.strokeStyle = '#7c5cff';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(t + 0.5, A + 0.5, V, a);
+      const C = Math.round(V * sx),
+        L = Math.round(a * sy);
+      J = C + ' × ' + L;
+      g(C + ' × ' + L + ' px', t + V / 2, A + a + 18 > H ? A - 16 : A + a + 16);
+      return;
+    }
+    const X = Math.round(z * sx),
+      F = Math.round(n * sy),
+      U = j(X, F, -1, 0),
+      f = j(X, F, 1, 0),
+      s = j(X, F, 0, -1),
+      M = j(X, F, 0, 1),
+      I = (R, N) => R / N,
+      q = z - I(U, sx),
+      Q = z + I(f + 1, sx),
+      K = n - I(s, sy),
+      Z = n + I(M + 1, sy);
+    m(q, n + 0.5, Q, n + 0.5);
+    m(z + 0.5, K, z + 0.5, Z);
+    for (const [R, N, k, B] of [
+      [q, n - 4, q, n + 4],
+      [Q, n - 4, Q, n + 4],
+      [z - 4, K, z + 4, K],
+      [z - 4, Z, z + 4, Z],
+    ])
+      m(R, N, k, B);
+    const Y = U + f + 1,
+      G = s + M + 1;
+    J = Y + ' × ' + G;
+    g(Y + ' × ' + G, z + 50, n - 18);
+  }
+  window.addEventListener('mousemove', (event) => {
+    z = event.clientX;
+    n = event.clientY;
+    x();
+  });
+  window.addEventListener('mousedown', (event) => {
+    event.button === 0 &&
+      ((D = {
+        x: event.clientX,
+        y: event.clientY,
+      }),
+      x());
+  });
+  window.addEventListener('mouseup', () => {
+    if (D && Math.abs(z - D.x) < 3 && Math.abs(n - D.y) < 3) D = null;
+    x();
+    D = null;
+  });
+  window.addEventListener('wheel', (event) => {
+    o = Math.max(0, Math.min(200, o + (event.deltaY > 0 ? 6 : -6)));
+    x();
+  });
+  document.addEventListener('mouseleave', () => {
+    z = null;
+    D = null;
+    x();
+  });
+  window.addEventListener('keydown', (event) => {
+    if (keyOf(event) === 'c') window.omni.invoke('clipboard:write', J);
+  });
+  x();
+}
+function ocrRegion() {
+  drawBackground();
+  let o = null,
+    l = P.cursor?.x ?? null,
+    D = P.cursor?.y ?? null;
+  if (P.active)
+    hint(
+      P.mode === 'ocrlive'
+        ? 'Выделите область, которую переводить постоянно (субтитры, чат игры) · Esc — отмена'
+        : 'Выделите текст для перевода · Esc — отмена'
+    );
+  function J() {
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(8,10,16,.45)';
+    if (!o) {
+      ctx.fillRect(0, 0, W, H);
+      return;
+    }
+    const z = Math.min(o.x, l),
+      n = Math.min(o.y, D),
+      S = Math.abs(l - o.x),
+      j = Math.abs(D - o.y);
+    ctx.fillRect(0, 0, W, n);
+    ctx.fillRect(0, n + j, W, H - n - j);
+    ctx.fillRect(0, n, z, j);
+    ctx.fillRect(z + S, n, W - z - S, j);
+    ctx.strokeStyle = '#7c5cff';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(z, n, S, j);
+  }
+  window.addEventListener('mousemove', (event) => {
+    l = event.clientX;
+    D = event.clientY;
+    if (o) J();
+  });
+  window.addEventListener('mousedown', (event) => {
+    event.button === 0 &&
+      ((o = {
+        x: event.clientX,
+        y: event.clientY,
+      }),
+      (l = event.clientX),
+      (D = event.clientY),
+      J());
+  });
+  window.addEventListener('mouseup', (event) => {
+    if (!o || event.button !== 0) return;
+    const n = Math.min(o.x, l),
+      S = Math.min(o.y, D),
+      j = Math.abs(l - o.x),
+      g = Math.abs(D - o.y);
+    o = null;
+    if (j < 8 || g < 8) {
+      J();
+      return;
+    }
+    window.omni.invoke('overlay:region', {
+      x: P.bounds.x + n,
+      y: P.bounds.y + S,
+      width: j,
+      height: g,
+      live: P.mode === 'ocrlive',
+    });
+  });
+  J();
+}
+function marker() {
+  let o = !!shotCanvas;
+  drawBackground(o);
+  const l = ['#ff3b30', '#ff9500', '#ffcc00', '#34c759', '#00c7be', '#0a84ff', '#bf5af2', '#ffffff'];
+  let D = 'pen',
+    J = l[0],
+    z = 4,
+    n = [],
+    S = null;
+  const j = h('div', {
+    class: 'frame',
+  });
+  document.body.appendChild(j);
+  const mkBarElement = h('div', {
+    class: 'mk-bar',
+  });
+  document.body.appendChild(mkBarElement);
+  const m = () =>
+    window.omni.invoke('overlay:sync', {
+      tool: D,
+      color: J,
+      width: z,
+      frozen: o,
+    });
+  window.omni.on('overlay:sync', (V) => {
+    ({ tool: D, color: J, width: z } = V);
+    V.frozen !== o && shotCanvas && ((o = V.frozen), drawBackground(o));
+    X(false);
+  });
+  const x = [
+    ['pen', 'pen-line', 'Перо (P)'],
+    ['hl', 'highlighter', 'Маркер (H)'],
+    ['arrow', 'move-up-right', 'Стрелка (A)'],
+    ['rect', 'square', 'Прямоугольник (R)'],
+    ['ellipse', 'circle', 'Эллипс (O)'],
+    ['text', 'type', 'Текст (T)'],
+    ['eraser', 'eraser', 'Ластик (E)'],
+  ];
+  function X(V = true) {
+    if (V) m();
+    mkBarElement.replaceChildren(
+      ...x.map(([a, d, C]) =>
+        h(
+          'button',
+          {
+            class: D === a ? 'active' : '',
+            title: C,
+            onClick: () => {
+              D = a;
+              X();
+            },
+          },
+          icon(d)
+        )
+      ),
+      h('div', {
+        class: 'sep',
+      }),
+      ...l.map((a) =>
+        h('span', {
+          class: ['c', a === J && 'active'],
+          style: {
+            background: a,
+          },
+          onClick: () => {
+            J = a;
+            X();
+          },
+        })
+      ),
+      h('div', {
+        class: 'sep',
+      }),
+      h(
+        'button',
+        {
+          title: 'Толще ]',
+          onClick: () => {
+            z = Math.min(30, z + 2);
+            m();
+          },
+        },
+        icon('plus')
+      ),
+      h(
+        'button',
+        {
+          title: 'Тоньше [',
+          onClick: () => {
+            z = Math.max(1, z - 2);
+            m();
+          },
+        },
+        icon('minus')
+      ),
+      h('div', {
+        class: 'sep',
+      }),
+      shotCanvas
+        ? h(
+            'button',
+            {
+              class: o ? 'active' : '',
+              title: o
+                ? 'Экран заморожен (F) — нажмите для рисования поверх живого экрана'
+                : 'Заморозить экран (F)',
+              onClick: F,
+            },
+            icon(o ? 'snowflake' : 'monitor-play')
+          )
+        : null,
+      h(
+        'button',
+        {
+          title: 'Отменить (Ctrl+Z)',
+          onClick: () => {
+            n.pop();
+            r();
+          },
+        },
+        icon('undo-2')
+      ),
+      h(
+        'button',
+        {
+          title: 'Очистить (Del)',
+          onClick: () => {
+            n = [];
+            r();
+          },
+        },
+        icon('trash-2')
+      ),
+      h(
+        'button',
+        {
+          title: 'Копировать снимок (Ctrl+C)',
+          onClick: () => A(false),
+        },
+        icon('copy')
+      ),
+      h(
+        'button',
+        {
+          title: 'Сохранить снимок (Ctrl+S)',
+          onClick: () => A(true),
+        },
+        icon('save')
+      ),
+      h(
+        'button',
+        {
+          title: 'Выйти (Esc)',
+          onClick: close,
+        },
+        icon('x')
+      )
+    );
+  }
+  function F() {
+    o = !o;
+    drawBackground(o);
+    X();
+  }
+  function U(V, a) {
+    V.save();
+    V.strokeStyle = a.c;
+    V.fillStyle = a.c;
+    V.lineWidth = a.w;
+    V.lineCap = 'round';
+    V.lineJoin = 'round';
+    a.t === 'hl' && ((V.globalAlpha = 0.35), (V.lineWidth = a.w * 4), (V.lineCap = 'square'));
+    if (a.t === 'pen' || a.t === 'hl') {
+      const pts = a.pts;
+      V.beginPath();
+      if (pts.length === 1) (V.arc(pts[0][0], pts[0][1], V.lineWidth / 2, 0, Math.PI * 2), V.fill());
+      else {
+        V.moveTo(pts[0][0], pts[0][1]);
+        for (let C = 1; C < pts.length - 1; C++)
+          V.quadraticCurveTo(
+            pts[C][0],
+            pts[C][1],
+            (pts[C][0] + pts[C + 1][0]) / 2,
+            (pts[C][1] + pts[C + 1][1]) / 2
+          );
+        V.lineTo(pts[pts.length - 1][0], pts[pts.length - 1][1]);
+        V.stroke();
+      }
+    } else {
+      if (a.t === 'arrow') drawArrow(V, a.x1, a.y1, a.x2, a.y2, a.w);
+      else {
+        if (a.t === 'rect') V.strokeRect(a.x1, a.y1, a.x2 - a.x1, a.y2 - a.y1);
+        else {
+          if (a.t === 'ellipse')
+            (V.beginPath(),
+              V.ellipse(
+                (a.x1 + a.x2) / 2,
+                (a.y1 + a.y2) / 2,
+                Math.abs(a.x2 - a.x1) / 2,
+                Math.abs(a.y2 - a.y1) / 2,
+                0,
+                0,
+                Math.PI * 2
+              ),
+              V.stroke());
+          else
+            a.t === 'text' &&
+              ((V.font = '600 ' + (12 + a.w * 3) + 'px Segoe UI, sans-serif'),
+              (V.textBaseline = 'top'),
+              (V.lineWidth = 4),
+              (V.strokeStyle = 'rgba(0,0,0,.6)'),
+              a.text.split('\n').forEach((L, w) => {
+                V.strokeText(L, a.x, a.y + w * (16 + a.w * 3));
+                V.fillText(L, a.x, a.y + w * (16 + a.w * 3));
+              }));
+        }
+      }
+    }
+    V.restore();
+  }
+  const canvas = h('canvas', {
+    width: fg.width,
+    height: fg.height,
+    style: {
+      position: 'fixed',
+      inset: '0',
+      width: '100vw',
+      height: '100vh',
+      pointerEvents: 'none',
+    },
+  });
+  fg.after(canvas);
+  const s = canvas.getContext('2d');
+  s.setTransform(dpr, 0, 0, dpr, 0, 0);
+  let M = false,
+    I = null;
+  const u = (V, a, d) => {
+    const C =
+      V.bb ||
+      (V.bb = {
+        x1: a,
+        y1: d,
+        x2: a,
+        y2: d,
+      });
+    C.x1 = Math.min(C.x1, a);
+    C.y1 = Math.min(C.y1, d);
+    C.x2 = Math.max(C.x2, a);
+    C.y2 = Math.max(C.y2, d);
+  };
+  function q(V) {
+    const a = (V.t === 'hl' ? V.w * 4 : V.w) + (V.t === 'arrow' ? 14 + V.w * 3 : 0) + 4,
+      d = V.pts
+        ? V.bb
+        : {
+            x1: Math.min(V.x1, V.x2),
+            y1: Math.min(V.y1, V.y2),
+            x2: Math.max(V.x1, V.x2),
+            y2: Math.max(V.y1, V.y2),
+          };
+    return {
+      x: d.x1 - a,
+      y: d.y1 - a,
+      w: d.x2 - d.x1 + a * 2,
+      h: d.y2 - d.y1 + a * 2,
+    };
+  }
+  function y() {
+    M = false;
+    if (I) s.clearRect(I.x, I.y, I.w, I.h);
+    I = null;
+    S && S.t !== 'eraser' && (U(s, S), (I = q(S)));
+  }
+  const Q = () => {
+    !M && ((M = true), requestAnimationFrame(y));
+  };
+  function r() {
+    ctx.clearRect(0, 0, W, H);
+    for (const V of n) U(ctx, V);
+    y();
+  }
+  function K(V) {
+    n.push(V);
+    U(ctx, V);
+  }
+  const Z = (V, a, d) => {
+      const C = V.pts || [
+        [V.x1, V.y1],
+        [V.x2, V.y2],
+        [V.x, V.y],
+      ];
+      return C.some((L) => L && L[0] !== undefined && Math.hypot(L[0] - a, L[1] - d) < 14 + V.w);
+    },
+    Y = (V, a) => {
+      const length = n.length;
+      n = n.filter((C) => !Z(C, V, a));
+      if (n.length !== length) r();
+    };
+  fg.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0) return;
+    const clientX = event.clientX,
+      clientY = event.clientY;
+    if (D === 'text') return t(clientX, clientY);
+    fg.setPointerCapture(event.pointerId);
+    if (D === 'eraser') {
+      S = {
+        t: 'eraser',
+      };
+      Y(clientX, clientY);
+      return;
+    }
+    S =
+      D === 'pen' || D === 'hl'
+        ? {
+            t: D,
+            c: J,
+            w: z,
+            pts: [[clientX, clientY]],
+          }
+        : {
+            t: D,
+            c: J,
+            w: z,
+            x1: clientX,
+            y1: clientY,
+            x2: clientX,
+            y2: clientY,
+          };
+    if (S.pts) u(S, clientX, clientY);
+    Q();
+  });
+  fg.addEventListener('pointermove', (event) => {
+    if (!S) return;
+    const a = event.getCoalescedEvents?.() || [];
+    for (const d of a.length ? a : [event]) {
+      const clientX = d.clientX,
+        clientY = d.clientY;
+      if (S.t === 'eraser') Y(clientX, clientY);
+      else {
+        if (S.pts) {
+          const w = S.pts[S.pts.length - 1];
+          Math.hypot(clientX - w[0], clientY - w[1]) >= 0.75 &&
+            (S.pts.push([clientX, clientY]), u(S, clientX, clientY));
+        } else ((S.x2 = clientX), (S.y2 = clientY));
+      }
+    }
+    Q();
+  });
+  const G = () => {
+    if (S && S.t !== 'eraser') K(S);
+    S = null;
+    y();
+  };
+  fg.addEventListener('pointerup', G);
+  fg.addEventListener('pointercancel', G);
+  function t(V, a) {
+    const txtInElement = h('div', {
+      class: 'txt-in',
+      contentEditable: 'true',
+      style: {
+        left: V + 'px',
+        top: a + 'px',
+        color: J,
+        fontSize: 12 + z * 3 + 'px',
+      },
+    });
+    document.body.appendChild(txtInElement);
+    setTimeout(() => txtInElement.focus());
+    const C = () => {
+      const L = txtInElement.innerText.trim();
+      txtInElement.remove();
+      L &&
+        (n.push({
+          t: 'text',
+          c: J,
+          w: z,
+          x: V + 6,
+          y: a + 2,
+          text: L,
+        }),
+        r());
+    };
+    txtInElement.addEventListener('blur', C);
+    txtInElement.addEventListener('keydown', (event) => {
+      event.key === 'Escape' &&
+        ((txtInElement.innerText = ''), txtInElement.blur(), event.stopPropagation());
+      event.key === 'Enter' && !event.shiftKey && (event.preventDefault(), txtInElement.blur());
+    });
+  }
+  async function A(V) {
+    const canvas2 = h('canvas', {
+        width: shot ? shot.w : Math.round(W * dpr),
+        height: shot ? shot.h : Math.round(H * dpr),
+      }),
+      d = canvas2.getContext('2d');
+    if (o && shotCanvas) d.drawImage(shotCanvas, 0, 0);
+    d.scale(canvas2.width / W, canvas2.height / H);
+    for (const L of n) U(d, L);
+    const C = canvas2.toDataURL('image/png');
+    if (V) await window.omni.invoke('overlay:save', C);
+    else await window.omni.invoke('clipboard:image', C);
+    j.style.borderColor = '#22c55e';
+    setTimeout(() => (j.style.borderColor = ''), 600);
+  }
+  window.addEventListener('keydown', (event) => {
+    if (document.querySelector('.txt-in')) return;
+    const a = event.key === 'Delete' ? 'delete' : keyOf(event),
+      d = {
+        p: 'pen',
+        h: 'hl',
+        a: 'arrow',
+        r: 'rect',
+        o: 'ellipse',
+        t: 'text',
+        e: 'eraser',
+      };
+    if (event.ctrlKey && a === 'z') (n.pop(), r());
+    else {
+      if (event.ctrlKey && a === 's') (event.preventDefault(), A(true));
+      else {
+        if (event.ctrlKey && a === 'c') A(false);
+        else {
+          if (a === 'delete') ((n = []), r());
+          else {
+            if (a === 'f' && shotCanvas) F();
+            else {
+              if (a === '[') ((z = Math.max(1, z - 2)), m());
+              else {
+                if (a === ']') ((z = Math.min(30, z + 2)), m());
+                else {
+                  if (/^[1-8]$/.test(a)) ((J = l[+a - 1]), X());
+                  else d[a] && !event.ctrlKey && ((D = d[a]), X());
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  });
+  X(false);
+}

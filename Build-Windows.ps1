@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param()
+param([string]$GameBoosterSource)
 
 $ErrorActionPreference = 'Stop'
 $desktop = Join-Path $PSScriptRoot 'desktop-source'
@@ -7,6 +7,11 @@ $version = (Get-Content -Raw -LiteralPath (Join-Path $desktop 'package.json') | 
 
 & (Join-Path $PSScriptRoot 'Publish-Backend.ps1') -PublishOnly
 if ($LASTEXITCODE -ne 0) { throw "Сборка бэкенда завершилась кодом $LASTEXITCODE." }
+$previousCore = $env:OMNISLIV_BOOSTER_CORE
+if ($GameBoosterSource) {
+    $env:OMNISLIV_BOOSTER_CORE = (Resolve-Path -LiteralPath $GameBoosterSource).Path
+}
+$components = [bool]$env:OMNISLIV_BOOSTER_CORE
 Push-Location -LiteralPath $desktop
 try {
     npm ci --no-audit --no-fund
@@ -16,12 +21,15 @@ try {
 }
 finally {
     Pop-Location
+    $env:OMNISLIV_BOOSTER_CORE = $previousCore
 }
 
-$bundle = Join-Path $PSScriptRoot "artifacts/desktop/$version/OmniSliv-win32-x64"
+$layout = if ($components) { "artifacts/desktop/$version/camera-booster" } else { "artifacts/desktop/$version" }
+$bundle = Join-Path $PSScriptRoot "$layout/OmniSliv-win32-x64"
+$suffix = if ($components) { "-camera-booster" } else { "" }
 $output = Join-Path $PSScriptRoot 'artifacts/releases'
 New-Item -ItemType Directory -Force -Path $output | Out-Null
-$archive = Join-Path $output "OmniSliv-$version-windows-x64.zip"
+$archive = Join-Path $output "OmniSliv-$version-windows-x64$suffix.zip"
 $temporary = "$archive.$([guid]::NewGuid().ToString('N')).tmp"
 try {
     Add-Type -AssemblyName System.IO.Compression.FileSystem

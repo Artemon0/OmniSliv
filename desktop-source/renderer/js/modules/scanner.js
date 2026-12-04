@@ -1,1 +1,720 @@
-const Y=E;(function(o,l){const Z=E,D=o();while(!![]){try{const W=parseInt(Z(0x1f9))/0x1+-parseInt(Z(0x246))/0x2*(parseInt(Z(0x26c))/0x3)+parseInt(Z(0x206))/0x4+-parseInt(Z(0x217))/0x5+-parseInt(Z(0x28c))/0x6*(parseInt(Z(0x262))/0x7)+parseInt(Z(0x20d))/0x8+parseInt(Z(0x26e))/0x9;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x7ea84));import{api,qs}from'../api.js';function p(){const p7=['CMvKDwnL','otm1ntyWrvD0D0LM','z3jVDYbLBgXPChnPCYbZBwfSBcbTB25V','lcdrHncW0lNqU9c+0li6ia','0j/rG9gb0ylrI9c1inc/0ldqV9c60lG','zgL2','0klqVTc70yZqUTc+inga0ldrGDgi0lJrGnc10l3qUngp','C3bSAxq','zgfUz2vY','y29WEq','zgvZy3jPChrPB24','Bxv0zwqGC21HBgW','y2fYzcbYB3CGBxq','0jtqVTcX0ldqSTgm0ylqTsdqV9cW0l/qUTc4inc40lVqUcdqTnc40yhqUTc4inc00lVrJYdqV9c+0lJrGDc60la','otm5ndqWq1jPzMnz','DMfSDwu','0j/qTDga0lxrGDc60ldqVDc40ydqVTcY0ldrGTgm','Bw9KAwzPzwq','0jiG0lRqVTga0lFqUnc90ymGka','ChvZAa','C3rHDgu','nJGWnZi1nNnUrxnWyW','inge0ldqUDc70l7qSJ8','0jpqU9gd0lhqVTc60lJqUsdrGDc60ldqVDc10ya','B2XKzxn0','0j7rGTc80lxrGTc40ylrJcdqSTgb0luG0lRqVTc/0lJqUcWG0lRrGnc+0lZqTsdrGDcW0lZqVTc5ingb0ylqSnga0l7qUq','C2XPy2u','z3jVDW','BgvUz3rO','zhvWlwv4Da','CgfYC2u','mJa5mJK2nuztq3LIBq','AxrLBsbZBwfSBcbTB25V','Aw5WDxq','y2XLyxi','BNvTyMvY','y29S','BMfTzq','C2v0sxrLBq','D2fZDgvK','zhvWlw1PBG','C20Gz2HVC3qGAwnVBG','l2r1Cc9ZDgfYDa','DgH1BwjZ','zM9SzgvYlxnLyxjJAa','B21UAq','CMvMCMvZAc1JDW','0kpqTncW0lVqTDc90l4','Cgf0Aa','l2r1Cc9Yzxn1BhrZp2XPBwL0ptuWma','zNjLzwq','0j3qSngh0ldrGTgmingb0lRqSnc90lJrGnc+0llqSnc90lJqTq','DgLUEsbTDxrLzcbTB25V','BwfW','l2zZl2rLBgv0zq','ywrK','0j7rHTc10l3qUncY0ldrJIdqVngd0yhqVTga4OcM','y2fYzcbTDcbJB2W','C21HBgWGBxv0zwq','BgfIzwW','Bxv0zwq','y2HLy2TLza','l2r1Cc9Jyw5JzwW','CgHHC2u','zg9Uzq','z2v0sxrLBq','Dg90ywW','incZ0ydrG9c/0l8','AgfZAa','zM9SzgvYlxG','DgHLBG','ANvUAW','0jpqVTgc0l7qSTc+','zw1WDhK','CNvUBMLUzW','DhjHC2GTmG','0jlrI9cX0ydqSnc90l46','zMXHDe1HCa','mtbVEeDLv1a','l2r1Cc9ZDgf0Dxm','4OcM0lRrGnc+0lZqTsdrGDcW0lZqVTc5inc90l7qSTc+0lK','Aw5MBW','l2P1BMSVy2XLyw4','D2fYBMLUzW','zhvWlwv4y2W','DgLUEsbTDxrLza','AgfZ','A2LUza','DgfYz2v0','0j7rGDcY0l7qSDc+0lBqTnc10l3qVIa','z3jVDxbZ','C20GzgfUz2vY','yNL0zxm','0j/qVTc60ldqT9cW0l3rIYdqV9c10ydqSTgl0luG','BMv3zxn0','Cg9W','lcdqT9cW0l3rJ9gc0yVrHsdqV9ga0l7qV9gd0yNqTDc90l46ia','C3vJy2vZCW','zM9SzgvY','DhjPBq','z2v0','zMfPBgvK','0j7rGTc80lxrH9c10l3rIYdqSTgb0luG0lRqVTc/0lJqUcdrHncW0lNqU9cWia','CM93ihnTywXS','zxjYB3i','DgvTCa','mZvcsun2q2O','y2LYy2XLlwnOzwnR','C29YDa','0j7rGDgc0ldqVDc+0llqUngc0yW','0j/qVTc60ldqT9cW0ylrJcdqSIdqV9cW0l/qUTc1','inc/0yprGDgc0yVrHsdqV9cW0l/qVTc6incYinc60l7rGnc30lJqVDgdpW','Dgv4DenVBNrLBNq','z3jPzcbJmG','y2HLy2TIB3G','C3rYAw5NAwz5','mZm1mZq2Be9xzwrT','0j7rH9c40yhrGTc40ylrJcdqSTgl0lhrGncW0l3qVDc+0lu','mZu4ntmYmwPvrerNsq','zM9SzgvYlw9Wzw4','0jprGngd0l/qVYdqTngd0lhqU9c40lRqSngc0l7qSJOG','ChjLDMvUDerLzMf1Bhq','0j3qTDc60l7rGTc+0ydrI9c1inge0ldqUDc70ySG0lFqSnc90y/rGTglinc30ldqV9gd0yNqTDc90l3rI9c80lGG0l/rGnc+0lprGncW0lZqVncW0lZqUcdIGjqG0l7qVDc4incX0ypqTngd0yiG0l/rGnc+0l/rG9gj0lxqVDgllIdqMTgn0yGG0l7qSDc90l7qSTc70lxqVDc40lKGv2LUzg93CYdrGTga0lxqSDgd0lxrGIdqT9cW0l/rG9gb0lRqScdqVTgcinc40lZqTDc90lGG0ldqTnc80lJqVDc40yhrGTga0ldrGTc+0ydqSc4','y2fYzcb0AwDODcbYB3CGANvUAY1YB3C','Cgf0Ahm','0jZrG9gb0l7rGcdqUcdqUTgn0yG','y2LYy2XLlwfSzxj0','0j/rG9gb0ylrI9gfinc/0ldqV9c+0lOG0l3qTsdqVDcW0lNqTnc10l3qVG','zMLSzxm','0j/qSnga0ldqVnc10ylrGngl','C3bHCMTSzxm','C2L6zq','l2P1BMSVC2nHBG','mtHWEa','Aw5JBhvKzxm','yNjVD3nLCNm','iokaLcdqVTgb0ylqSncY0yZrGTc1ingf0l7rGTgpincX0ySG0l7qTnc90ymU','C3bHBG','C3bPBM5LCG','C2nHBI1ZzwfYy2G','y2fYzcb0AwDODcbKDxaTz3jVDxa','BM9Kzv9TB2r1BgvZlcaUz2L0lcaKuKvdwunmrs5csu4Sifn5C3rLBsbwB2X1BwuGsw5MB3jTyxrPB24','0kpqTncW0lVqUngc0yWG0llrGDc1incYinc60l7rGnc30lJqVDgd','zhvWCW','z3jVDYbLBgXPChnPCYbZBwfSBa','zMLSDgvY','0kpqTncW0lVqUngc0yWG0llrI9cX0ydqSnc90l3rI9c1inc60ldrGTc10lpqVTga0lJqUcdqVngd0yhqVTga0la/incA0y3rIcdqUcdqSTga0lxqVnc10l3qVDgl0luG0ytqSnc50lVrIYdrG9c00ldqU9gp0y7rGTgb0y8G0lhqTDc3inc60l7rGnc30lJqVDgllIdqL9cW0lRrGnc+0lNrGTc1incX0ydqSngd0lFqTDga0ySG0l/qTDga0lxqTcdqVTgh0lJrGDgc0lRqVTc5inc40yuG0lRrJDgi0laU','y3vYCMvUDa','mteWoda4nMToqwTPtW','DgLUEsbTDxrLzcbUB3DYyxa','0jtqVTcX0ldqSTgm0ylqTsdrHDc+0ylrJYdqSDglinc+0ltqVDgdinc/0ldqV9c60ym','y2fYzcbJB2W','0lZqVTc20l3qVIdqVTgb0llqVTcX0l7qTnc40ylrJca','0j7rGDgc0l7rGnc+0lBqVDc+','0j3qSngf0l7qTnc40yiG0l7qTnc40l3qSnc60l7qSTgl0luG0ytqSnc50lVrIYdqV9c+ingf0y3rIngdingb0l7qTnc10ydqTTc40lZqVTcZ0l4Gknc00ldqTTc1ingbinga0ldqT9c90yVqVnc4inc40lZqTDc90ldqVnc4ksWG0lZrG9gb0l7rGcWG0lRrJDgiinc4inc/0yprGDgc0yVqTsdqV9cW0l/qUTc4','BwfYA2vK','0j/rG9gb0ylrI9gfinc/0ldqV9c+0lO6ia','0khqSDc+0yaG0ytqSnc50lVqVTcY','inge0ldqUDc70l7qSG','0jtrG9cX0lVqUnc60ldrGTglinc/0l4G0yhqVTc00lxrGnc20lJqVnc+0lZrGW','CM93','0j/qTDga0lxqVnc10yhrGTc40ylrJcdqSIdqUTc+0ydqT9c40l3rGYa','C3f1yxjL','zgvSzxrL','DgLUEsbTDxrLzcbLBgXPChnPCW','BgLZDa','zM9SzgvYlxbSDxm','zhvWlwzPBgu','ChjPBwfYEq','CgXHEq','Cg9ZDa','y2f0y2G','y291BNq','zhvWlxjVB3rZ'];p=function(){return p7;};return p();}import{h,clear,icon,btn,pageHead,tabs,guard,toast,confirmDialog,input,field,bytes,num,dateTime,pickFolder,progress,toggle}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x1e6;let z=D[W];if(E['hXASzP']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['ndpFXO']=P,o=arguments,E['hXASzP']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['ndpFXO'](z),o[S]=z):z=j,z;},E(o,l);}let tab=Y(0x287);export default{async 'mount'(o){const G=Y,l=h(G(0x1fd)),D=tabs([[G(0x287),G(0x1e9),G(0x201)],[G(0x23f),G(0x275),'trash-2'],['empty',G(0x1fc),G(0x23d)]],tab,M=>{tab=M,s();});clear(o,pageHead(G(0x283),G(0x20f),G(0x292),[]),D,l);let W=JSON[G(0x216)](localStorage[G(0x239)]('dup-roots')||'[]'),J=null,z=null;const P=new Set(),n=h('div'),S=h('div',{'class':G(0x21c)}),j=h('div');function g(){const t=G,M=h(t(0x1fd),{'class':t(0x21c)}),I=input({'type':t(0x21b),'value':localStorage[t(0x239)](t(0x220))||0x64,'style':{'width':'110px'}}),u=input({'placeholder':'например:\x20png,\x20jpg,\x20dds,\x20dll\x20(пусто\x20—\x20все)','value':localStorage[t(0x239)]('dup-ext')||''}),q=input({'value':localStorage['getItem'](t(0x24c))??t(0x285)});let y=![];const H=()=>clear(M,W['length']?W[t(0x22d)]((Q,K)=>h(t(0x1fd),{'class':t(0x1ea)},icon(t(0x25a),0x10),h(t(0x281),{'class':t(0x288)},Q),btn('',{'icon':'x','cls':'sm\x20ghost\x20icon','onClick':()=>{W['splice'](K,0x1),c(),H();}}))):h(t(0x1fd),{'class':t(0x203)},t(0x205))),c=()=>localStorage[t(0x21e)](t(0x1f7),JSON[t(0x26b)](W));H(),clear(l,h('div',{'class':t(0x269)},h('div',{'class':'card\x20col'},h('h3','Где\x20искать'),M,h(t(0x1fd),{'class':t(0x1ea)},btn('Добавить\x20папку',{'icon':t(0x1f0),'cls':'sm','onClick':async()=>{const A=t,Q=await pickFolder();Q&&!W[A(0x27e)](Q)&&(W[A(0x20b)](Q),c(),H());}}))),h(t(0x1fd),{'class':t(0x28f)},h('h3',t(0x279)),h(t(0x1fd),{'class':t(0x1ea)},field('Мин.\x20размер,\x20КБ',I),h(t(0x233),{'class':'row\x20small','style':{'marginTop':t(0x27d)}},toggle(![],Q=>y=Q),'Скрытые\x20и\x20системные')),field(t(0x1fe),u),field('Пропускать\x20папки',q),h(t(0x1fd),{'class':'row'},btn(t(0x22b),{'icon':t(0x1f3),'cls':t(0x1f2),'onClick':()=>guard(async()=>{const v=t;if(!W[v(0x214)])throw new Error(v(0x28e));localStorage[v(0x21e)](v(0x220),I[v(0x207)]),localStorage[v(0x21e)](v(0x215),u[v(0x207)]),localStorage[v(0x21e)](v(0x24c),q[v(0x207)]),z=null,P[v(0x21a)](),clear(S),J=await api[v(0x1f4)](v(0x222),{'roots':W,'minSize':(+I['value']||0x0)*0x400,'hidden':y,'extensions':u['value']['split'](/[,\s]+/)[v(0x289)](Boolean),'excludeDirs':q[v(0x207)][v(0x1ff)](',')[v(0x22d)](Q=>Q[v(0x25b)]())[v(0x289)](Boolean)}),m(J);})}),btn(t(0x265),{'icon':t(0x1ec),'onClick':()=>api[t(0x1f4)](t(0x236))})))),j,n,S),api[t(0x25c)](t(0x247))[t(0x23e)](Q=>{const V=t;if(Q){J=Q,m(Q);if(Q[V(0x20c)]==='done')x();}});}function m(M){const a=G;if(!M||tab!==a(0x287))return;const I=M[a(0x23a)]?M[a(0x238)]/M[a(0x23a)]*0x64:0x0;clear(j,h('div',{'class':a(0x231)},h(a(0x1fd),{'class':a(0x1ea)},M['state']===a(0x242)?h(a(0x281),{'class':'spinner'}):icon(M[a(0x20c)]==='done'?a(0x263):a(0x276)),h('b',M[a(0x20c)]===a(0x242)?M[a(0x237)]:M[a(0x20c)]===a(0x238)?a(0x240):M[a(0x20c)]==='cancelled'?'Остановлено':'Ошибка:\x20'+M['error']),h(a(0x281),{'class':a(0x203)},'файлов\x20просмотрено:\x20'+num(M['files'])),M[a(0x254)]?h('span',{'class':'muted\x20small'},'·\x20прочитано\x20'+bytes(M[a(0x254)])):null),M[a(0x20c)]===a(0x242)?progress(M['phase']===a(0x1e7)?0x0:I):null,M[a(0x28b)]?h('div',{'class':a(0x1ee)},M[a(0x28b)]):null));}async function x(){const d=G;z=await api[d(0x25c)](d(0x229)),X();}function X(){const C=G;if(!z||tab!=='dups')return;const M=z[C(0x252)][C(0x245)](I=>I['files'][C(0x289)](u=>P['has'](u['path']))['map'](()=>I['size']))['reduce']((I,u)=>I+u,0x0);clear(S,h(C(0x1fd),{'class':C(0x204)},icon(C(0x201)),h('b',C(0x270)+num(z['total'])),h('span',{'class':'dim'},C(0x290)+bytes(z['wasted'])),h(C(0x1fd),{'class':C(0x213)}),btn(C(0x211),{'cls':'sm','onClick':()=>F(C(0x210))}),btn(C(0x248),{'cls':'sm','onClick':()=>F(C(0x256))}),btn('Снять\x20отметки',{'cls':'sm\x20ghost','onClick':()=>{const L=C;P[L(0x21a)](),X();}}),btn(C(0x20a)+P[C(0x27b)]+',\x20'+bytes(M)+')',{'icon':C(0x243),'cls':C(0x253),'disabled':!P[C(0x27b)],'onClick':U})),z[C(0x252)][C(0x22d)](I=>h('div',{'class':C(0x284)},h(C(0x1fd),{'class':C(0x25f)},h('b',bytes(I[C(0x27b)])),h('span',{'class':C(0x234)},'×\x20'+I['files'][C(0x214)]+'\x20копий\x20·\x20лишнее\x20'+bytes(I[C(0x21f)])),h(C(0x1fd),{'class':'grow'}),h('span',{'class':C(0x22c)},I[C(0x23c)][C(0x212)](0x0,0x10))),I[C(0x278)][C(0x22d)](u=>h(C(0x233),{'class':[C(0x1f1),P['has'](u[C(0x228)])&&C(0x293)]},h(C(0x219),{'type':'checkbox','checked':P[C(0x24e)](u[C(0x228)]),'onChange':q=>{const w=C;q[w(0x250)][w(0x235)]?P[w(0x22f)](u[w(0x228)]):P[w(0x1ed)](u[w(0x228)]),X();}}),h('span',{'class':C(0x1fa),'title':u[C(0x228)]},u[C(0x228)]),h(C(0x281),{'class':C(0x28d)},dateTime(u[C(0x209)])),btn('',{'icon':C(0x224),'cls':C(0x221),'title':C(0x266),'onClick':q=>{const R=C;q[R(0x271)](),window[R(0x225)]['invoke']('shell:show',u[R(0x228)]);}}))))),z[C(0x23a)]>z[C(0x252)][C(0x214)]?h(C(0x1fd),{'class':C(0x203)},C(0x255)+z[C(0x252)][C(0x214)]+C(0x23b)):null);}function F(M){const N=G;P['clear']();for(const I of z[N(0x252)]){const u=[...I[N(0x278)]][N(0x264)]((y,H)=>new Date(y[N(0x209)])-new Date(H['modified'])),q=M==='oldest'?u[0x0]:u['at'](-0x1);for(const y of I['files'])if(y!==q)P['add'](y[N(0x228)]);}X();}async function U(){const k=G;for(const M of z[k(0x252)])if(M[k(0x278)]['every'](I=>P[k(0x24e)](I[k(0x228)])))return toast(k(0x291),k(0x25e)+M[k(0x278)][0x0][k(0x228)][k(0x1ff)](/[\\/]/)[k(0x257)]()+k(0x280),k(0x24b));if(!await confirmDialog(k(0x1eb)+P[k(0x27b)]+k(0x20e),{'ok':'В\x20корзину'}))return;await guard(async()=>{const B=k;await api['post']('/dup/delete',{'paths':[...P]}),P[B(0x21a)](),await x();},'Перемещено\x20в\x20корзину');}async function f(){const e=G;clear(l,h('div',{'class':e(0x241)},h(e(0x281),{'class':e(0x282)}),e(0x230)));const M=await api['get'](e(0x27c))[e(0x1f5)](y=>{const b=e;return toast('Ошибка',y['message'],b(0x260)),[];}),I=new Set(M['filter'](y=>[e(0x261),e(0x223),'dumps',e(0x27f)][e(0x27e)](y['id'])&&y['size']>0x0)[e(0x22d)](y=>y['id'])),u=h('b'),q=()=>u[e(0x268)]=bytes(M['filter'](y=>I[e(0x24e)](y['id']))[e(0x1f8)]((y,H)=>y+H[e(0x27b)],0x0));clear(l,h('div',{'class':e(0x21c)},M[e(0x22d)](y=>h(e(0x233),{'class':e(0x273)},h('input',{'type':e(0x26a),'checked':I[e(0x24e)](y['id']),'onChange':H=>{const T=e;H[T(0x250)][T(0x235)]?I[T(0x22f)](y['id']):I[T(0x1ed)](y['id']),q();}}),h(e(0x1fd),{'class':e(0x213)},h('b',y[e(0x21d)]),h('div',{'class':e(0x232)},y[e(0x202)])),h('div',{'style':{'textAlign':'right'}},h('b',bytes(y[e(0x27b)])),h(e(0x1fd),{'class':e(0x24d)},num(y[e(0x1f6)])+e(0x1e8))),y[e(0x274)]?.[0x0]?btn('',{'icon':e(0x26f),'cls':'sm\x20ghost\x20icon','title':'Открыть','onClick':H=>{const O=e;H[O(0x271)](),window[O(0x225)]['invoke']('shell:open',y[O(0x274)][0x0]);}}):null))),h(e(0x1fd),{'class':'row\x20mt'},e(0x244),u,h(e(0x1fd),{'class':e(0x213)}),btn(e(0x208),{'icon':e(0x226),'onClick':f}),btn(e(0x26d),{'icon':e(0x27a),'cls':e(0x1f2),'onClick':async()=>{const p0=e;if(!I[p0(0x27b)])return;if(!await confirmDialog(p0(0x28a),{'ok':'Очистить','danger':!![]}))return;const y=await guard(()=>api[p0(0x1f4)](p0(0x24a),{'ids':[...I]}));y&&(toast('Очищено',p0(0x251)+bytes(y[p0(0x22a)])+p0(0x1fb)+num(y['deleted'])+(y[p0(0x25d)]?p0(0x258)+num(y[p0(0x25d)]):''),p0(0x259)),f());}})),h(e(0x1fd),{'class':'banner\x20mt'},icon(e(0x249)),e(0x272))),q();}function i(){const p1=G,M=h(p1(0x1fd),{'class':p1(0x21c)});clear(l,h(p1(0x1fd),{'class':p1(0x28f)},h(p1(0x1fd),{'class':p1(0x1ea)},btn('Выбрать\x20папку\x20для\x20поиска',{'icon':p1(0x224),'cls':'primary','onClick':async()=>{const p2=p1,I=await pickFolder();if(!I)return;clear(M,h(p2(0x281),{'class':'spinner'}));const u=await guard(()=>api['get']('/junk/empty?'+qs({'path':I})));if(!u)return clear(M);clear(M,u[p2(0x214)]?[h(p2(0x1fd),{'class':p2(0x1ea)},h('b',p2(0x1e6)+u[p2(0x214)]),h('div',{'class':p2(0x213)}),btn(p2(0x286),{'icon':p2(0x243),'cls':p2(0x200),'onClick':async()=>{const p3=p2;if(await confirmDialog('Переместить\x20'+u[p3(0x214)]+p3(0x267)))guard(async()=>{const p4=p3;await api[p4(0x1f4)](p4(0x22e),{'paths':u}),clear(M,h(p4(0x1fd),{'class':p4(0x234)},p4(0x240)));},p3(0x227));}})),h(p2(0x1fd),{'class':p2(0x1ef)},u[p2(0x212)](0x0,0x3e8)[p2(0x22d)](q=>h(p2(0x1fd),{'class':p2(0x218)},icon('folder-x'),q)))]:h(p2(0x1fd),{'class':p2(0x234)},p2(0x277)));}})),M));}function s(){const p5=G;if(tab===p5(0x287))g();else{if(tab===p5(0x23f))f();else i();}}api['on']('scan.progress',M=>{const p6=G;if(M[p6(0x24f)]!=='duplicates')return;J=M,m(M);if(M[p6(0x20c)]===p6(0x238))x();}),s();}};
+import { api, qs } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  tabs,
+  guard,
+  toast,
+  confirmDialog,
+  input,
+  field,
+  bytes,
+  num,
+  dateTime,
+  pickFolder,
+  progress,
+  toggle,
+} from '../ui.js';
+let tab = 'dups';
+export default {
+  async mount(root) {
+    const l = h('div'),
+      D = tabs(
+        [
+          ['dups', 'Дубликаты по содержимому', 'copy'],
+          ['junk', 'Мусор и кэш', 'trash-2'],
+          ['empty', 'Пустые папки', 'folder-x'],
+        ],
+        tab,
+        (M) => {
+          tab = M;
+          s();
+        }
+      );
+    clear(
+      root,
+      pageHead(
+        'scan-search',
+        'Глубокий сканер',
+        'Находит одинаковые файлы по хэшу содержимого (даже с разными именами), мусор, кэш и пустые папки',
+        []
+      ),
+      D,
+      l
+    );
+    let parsed = JSON.parse(localStorage.getItem('dup-roots') || '[]'),
+      J = null,
+      z = null;
+    const P = new Set(),
+      n = h('div'),
+      S = h('div', {
+        class: 'col',
+      }),
+      j = h('div');
+    function g() {
+      const M = h('div', {
+          class: 'col',
+        }),
+        I = input({
+          type: 'number',
+          value: localStorage.getItem('dup-min') || 100,
+          style: {
+            width: '110px',
+          },
+        }),
+        u = input({
+          placeholder: 'например: png, jpg, dds, dll (пусто — все)',
+          value: localStorage.getItem('dup-ext') || '',
+        }),
+        q = input({
+          value:
+            localStorage.getItem('dup-excl') ??
+            'node_modules, .git, $RECYCLE.BIN, System Volume Information',
+        });
+      let y = false;
+      const H = () =>
+          clear(
+            M,
+            parsed.length
+              ? parsed.map((Q, K) =>
+                  h(
+                    'div',
+                    {
+                      class: 'row',
+                    },
+                    icon('folder', 16),
+                    h(
+                      'span',
+                      {
+                        class: 'grow ellipsis small',
+                      },
+                      Q
+                    ),
+                    btn('', {
+                      icon: 'x',
+                      cls: 'sm ghost icon',
+                      onClick: () => {
+                        parsed.splice(K, 1);
+                        c();
+                        H();
+                      },
+                    })
+                  )
+                )
+              : h(
+                  'div',
+                  {
+                    class: 'muted small',
+                  },
+                  'Добавьте папки или диски для поиска'
+                )
+          ),
+        c = () => localStorage.setItem('dup-roots', JSON.stringify(parsed));
+      H();
+      clear(
+        l,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Где искать'),
+            M,
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              btn('Добавить папку', {
+                icon: 'folder-plus',
+                cls: 'sm',
+                onClick: async () => {
+                  const Q = await pickFolder();
+                  Q && !parsed.includes(Q) && (parsed.push(Q), c(), H());
+                },
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Параметры'),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              field('Мин. размер, КБ', I),
+              h(
+                'label',
+                {
+                  class: 'row small',
+                  style: {
+                    marginTop: '18px',
+                  },
+                },
+                toggle(false, (Q) => (y = Q)),
+                'Скрытые и системные'
+              )
+            ),
+            field('Только расширения', u),
+            field('Пропускать папки', q),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              btn('Начать сканирование', {
+                icon: 'play',
+                cls: 'primary',
+                onClick: () =>
+                  guard(async () => {
+                    if (!parsed.length) throw new Error('Добавьте хотя бы одну папку');
+                    localStorage.setItem('dup-min', I.value);
+                    localStorage.setItem('dup-ext', u.value);
+                    localStorage.setItem('dup-excl', q.value);
+                    z = null;
+                    P.clear();
+                    clear(S);
+                    J = await api.post('/dup/start', {
+                      roots: parsed,
+                      minSize: (+I.value || 0) * 1024,
+                      hidden: y,
+                      extensions: u.value.split(/[,\s]+/).filter(Boolean),
+                      excludeDirs: q.value
+                        .split(',')
+                        .map((Q) => Q.trim())
+                        .filter(Boolean),
+                    });
+                    m(J);
+                  }),
+              }),
+              btn('Остановить', {
+                icon: 'square',
+                onClick: () => api.post('/dup/cancel'),
+              })
+            )
+          )
+        ),
+        j,
+        n,
+        S
+      );
+      api.get('/dup/status').then((Q) => {
+        if (Q) {
+          J = Q;
+          m(Q);
+          if (Q.state === 'done') x();
+        }
+      });
+    }
+    function m(M) {
+      if (!M || tab !== 'dups') return;
+      const I = M.total ? (M.done / M.total) * 100 : 0;
+      clear(
+        j,
+        h(
+          'div',
+          {
+            class: 'card mt col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            M.state === 'running'
+              ? h('span', {
+                  class: 'spinner',
+                })
+              : icon(M.state === 'done' ? 'circle-check' : 'circle-alert'),
+            h(
+              'b',
+              M.state === 'running'
+                ? M.phase
+                : M.state === 'done'
+                  ? 'Готово'
+                  : M.state === 'cancelled'
+                    ? 'Остановлено'
+                    : 'Ошибка: ' + M.error
+            ),
+            h(
+              'span',
+              {
+                class: 'muted small',
+              },
+              'файлов просмотрено: ' + num(M.files)
+            ),
+            M.bytes
+              ? h(
+                  'span',
+                  {
+                    class: 'muted small',
+                  },
+                  '· прочитано ' + bytes(M.bytes)
+                )
+              : null
+          ),
+          M.state === 'running' ? progress(M.phase === 'Сбор файлов' ? 0 : I) : null,
+          M.current
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted ellipsis',
+                },
+                M.current
+              )
+            : null
+        )
+      );
+    }
+    async function x() {
+      z = await api.get('/dup/results?limit=500');
+      X();
+    }
+    function X() {
+      if (!z || tab !== 'dups') return;
+      const M = z.groups
+        .flatMap((I) => I.files.filter((u) => P.has(u.path)).map(() => I.size))
+        .reduce((I, u) => I + u, 0);
+      clear(
+        S,
+        h(
+          'div',
+          {
+            class: 'card row mt',
+          },
+          icon('copy'),
+          h('b', 'Групп дубликатов: ' + num(z.total)),
+          h(
+            'span',
+            {
+              class: 'dim',
+            },
+            'можно освободить ' + bytes(z.wasted)
+          ),
+          h('div', {
+            class: 'grow',
+          }),
+          btn('Отметить все копии, кроме самой старой', {
+            cls: 'sm',
+            onClick: () => F('oldest'),
+          }),
+          btn('…кроме самой новой', {
+            cls: 'sm',
+            onClick: () => F('newest'),
+          }),
+          btn('Снять отметки', {
+            cls: 'sm ghost',
+            onClick: () => {
+              P.clear();
+              X();
+            },
+          }),
+          btn('В корзину (' + P.size + ', ' + bytes(M) + ')', {
+            icon: 'trash-2',
+            cls: 'sm danger',
+            disabled: !P.size,
+            onClick: U,
+          })
+        ),
+        z.groups.map((I) =>
+          h(
+            'div',
+            {
+              class: 'card tight dup-group',
+            },
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              h('b', bytes(I.size)),
+              h(
+                'span',
+                {
+                  class: 'muted',
+                },
+                '× ' + I.files.length + ' копий · лишнее ' + bytes(I.wasted)
+              ),
+              h('div', {
+                class: 'grow',
+              }),
+              h(
+                'span',
+                {
+                  class: 'tiny muted mono',
+                },
+                I.hash.slice(0, 16)
+              )
+            ),
+            I.files.map((u) =>
+              h(
+                'label',
+                {
+                  class: ['dup-file', P.has(u.path) && 'marked'],
+                },
+                h('input', {
+                  type: 'checkbox',
+                  checked: P.has(u.path),
+                  onChange: (q) => {
+                    q.target.checked ? P.add(u.path) : P.delete(u.path);
+                    X();
+                  },
+                }),
+                h(
+                  'span',
+                  {
+                    class: 'grow ellipsis small mono',
+                    title: u.path,
+                  },
+                  u.path
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'tiny muted nowrap',
+                  },
+                  dateTime(u.modified)
+                ),
+                btn('', {
+                  icon: 'folder-search',
+                  cls: 'sm ghost icon',
+                  title: 'Показать в папке',
+                  onClick: (event) => {
+                    event.preventDefault();
+                    window.omni.invoke('shell:show', u.path);
+                  },
+                })
+              )
+            )
+          )
+        ),
+        z.total > z.groups.length
+          ? h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'Показаны первые ' + z.groups.length + ' групп'
+            )
+          : null
+      );
+    }
+    function F(M) {
+      P.clear();
+      for (const I of z.groups) {
+        const u = [...I.files].sort((left, right) => new Date(left.modified) - new Date(right.modified)),
+          q = M === 'oldest' ? u[0] : u.at(-1);
+        for (const y of I.files) if (y !== q) P.add(y.path);
+      }
+      X();
+    }
+    async function U() {
+      for (const M of z.groups)
+        if (M.files.every((I) => P.has(I.path)))
+          return toast(
+            'Осторожно',
+            'Отмечены все копии файла ' +
+              M.files[0].path.split(/[\\/]/).pop() +
+              ' — оставьте хотя бы одну.',
+            'warning'
+          );
+      if (
+        !(await confirmDialog('Переместить в корзину ' + P.size + ' файлов?', {
+          ok: 'В корзину',
+        }))
+      )
+        return;
+      await guard(async () => {
+        await api.post('/dup/delete', {
+          paths: [...P],
+        });
+        P.clear();
+        await x();
+      }, 'Перемещено в корзину');
+    }
+    async function f() {
+      clear(
+        l,
+        h(
+          'div',
+          {
+            class: 'empty',
+          },
+          h('span', {
+            class: 'spinner',
+          }),
+          'Оцениваю мусор…'
+        )
+      );
+      const M = await api.get('/junk/scan').catch((error) => {
+          toast('Ошибка', error.message, 'error');
+          return [];
+        }),
+        I = new Set(
+          M.filter((y) => ['temp', 'thumbs', 'dumps', 'browsers'].includes(y.id) && y.size > 0).map(
+            (y) => y.id
+          )
+        ),
+        u = h('b'),
+        q = () => (u.textContent = bytes(M.filter((y) => I.has(y.id)).reduce((y, H) => y + H.size, 0)));
+      clear(
+        l,
+        h(
+          'div',
+          {
+            class: 'col',
+          },
+          M.map((y) =>
+            h(
+              'label',
+              {
+                class: 'card tight row junk-row',
+              },
+              h('input', {
+                type: 'checkbox',
+                checked: I.has(y.id),
+                onChange: (H) => {
+                  H.target.checked ? I.add(y.id) : I.delete(y.id);
+                  q();
+                },
+              }),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                h('b', y.name),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  y.description
+                )
+              ),
+              h(
+                'div',
+                {
+                  style: {
+                    textAlign: 'right',
+                  },
+                },
+                h('b', bytes(y.size)),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  num(y.count) + ' файлов'
+                )
+              ),
+              y.paths?.[0]
+                ? btn('', {
+                    icon: 'folder-open',
+                    cls: 'sm ghost icon',
+                    title: 'Открыть',
+                    onClick: (event) => {
+                      event.preventDefault();
+                      window.omni.invoke('shell:open', y.paths[0]);
+                    },
+                  })
+                : null
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row mt',
+          },
+          'Выбрано:',
+          u,
+          h('div', {
+            class: 'grow',
+          }),
+          btn('Пересканировать', {
+            icon: 'refresh-cw',
+            onClick: f,
+          }),
+          btn('Очистить выбранное', {
+            icon: 'sparkles',
+            cls: 'primary',
+            onClick: async () => {
+              if (!I.size) return;
+              if (
+                !(await confirmDialog(
+                  'Удалить выбранные категории мусора? Кэш и временные файлы удаляются без корзины. Закройте браузеры перед очисткой их кэша.',
+                  {
+                    ok: 'Очистить',
+                    danger: true,
+                  }
+                ))
+              )
+                return;
+              const y = await guard(() =>
+                api.post('/junk/clean', {
+                  ids: [...I],
+                })
+              );
+              y &&
+                (toast(
+                  'Очищено',
+                  'Освобождено ' +
+                    bytes(y.freed) +
+                    ', файлов: ' +
+                    num(y.deleted) +
+                    (y.failed ? ', занятых пропущено: ' + num(y.failed) : ''),
+                  'success'
+                ),
+                f());
+            },
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'banner mt',
+          },
+          icon('info'),
+          'Некоторые файлы заняты запущенными программами — они будут пропущены. Кэш обновлений Windows требует запуска от имени администратора.'
+        )
+      );
+      q();
+    }
+    function i() {
+      const M = h('div', {
+        class: 'col',
+      });
+      clear(
+        l,
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Выбрать папку для поиска', {
+              icon: 'folder-search',
+              cls: 'primary',
+              onClick: async () => {
+                const I = await pickFolder();
+                if (!I) return;
+                clear(
+                  M,
+                  h('span', {
+                    class: 'spinner',
+                  })
+                );
+                const u = await guard(() =>
+                  api.get(
+                    '/junk/empty?' +
+                      qs({
+                        path: I,
+                      })
+                  )
+                );
+                if (!u) return clear(M);
+                clear(
+                  M,
+                  u.length
+                    ? [
+                        h(
+                          'div',
+                          {
+                            class: 'row',
+                          },
+                          h('b', 'Пустых папок: ' + u.length),
+                          h('div', {
+                            class: 'grow',
+                          }),
+                          btn('Удалить все в корзину', {
+                            icon: 'trash-2',
+                            cls: 'danger',
+                            onClick: async () => {
+                              if (
+                                await confirmDialog(
+                                  'Переместить ' + u.length + ' пустых папок в корзину?'
+                                )
+                              )
+                                guard(async () => {
+                                  await api.post('/fs/delete', {
+                                    paths: u,
+                                  });
+                                  clear(
+                                    M,
+                                    h(
+                                      'div',
+                                      {
+                                        class: 'muted',
+                                      },
+                                      'Готово'
+                                    )
+                                  );
+                                }, 'Удалено');
+                            },
+                          })
+                        ),
+                        h(
+                          'div',
+                          {
+                            class: 'list',
+                          },
+                          u.slice(0, 1000).map((q) =>
+                            h(
+                              'div',
+                              {
+                                class: 'item small mono',
+                              },
+                              icon('folder-x'),
+                              q
+                            )
+                          )
+                        ),
+                      ]
+                    : h(
+                        'div',
+                        {
+                          class: 'muted',
+                        },
+                        'Пустых папок не найдено'
+                      )
+                );
+              },
+            })
+          ),
+          M
+        )
+      );
+    }
+    function s() {
+      if (tab === 'dups') g();
+      else {
+        if (tab === 'junk') f();
+        else i();
+      }
+    }
+    api.on('scan.progress', (M) => {
+      if (M.kind !== 'duplicates') return;
+      J = M;
+      m(M);
+      if (M.state === 'done') x();
+    });
+    s();
+  },
+};

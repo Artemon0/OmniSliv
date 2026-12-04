@@ -1,1 +1,726 @@
-const Q=E;(function(o,l){const c=E,D=o();while(!![]){try{const W=-parseInt(c(0xfc))/0x1+-parseInt(c(0x151))/0x2*(-parseInt(c(0x174))/0x3)+parseInt(c(0x128))/0x4+parseInt(c(0x162))/0x5*(-parseInt(c(0x118))/0x6)+parseInt(c(0x10e))/0x7+-parseInt(c(0x16e))/0x8*(parseInt(c(0x182))/0x9)+parseInt(c(0x170))/0xa*(-parseInt(c(0x109))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x224a9));import{api,settings}from'../api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0xf8;let z=D[W];if(E['eGBIDj']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['ryohQP']=P,o=arguments,E['eGBIDj']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['ryohQP'](z),o[S]=z):z=j,z;},E(o,l);}function p(){const N=['C2XPy2u','CNvUBMLUzW','mI1KAwDPDa','nNb4idjWEa','0jRqVTc/0lJrGngd0lNrGTc1inc90laG0ylqTDc70lxrHnc+0l3qTsdIGjqG0llrGDgc0ldqSTc70y/qUDgc0luG0l3qScdqN9cA','C2HVCNq','CgvUzgLUzW','BwfW','zgv2AwnLCW','y29S','BgvUz3rO','inghinc90ldqT9cW0lq','mJuWnda0m01UCefbvq','zw5HyMXLza','BgLZDa','0jhrGncW0l3qTnc80ldrG9gn0ya','0kdqSnc30ydqTDgi0lJrGTgm','CgHVBMvJBgLWlMv2zw50','D2LMAs1VzMy','C2HPzwXKlwfSzxj0','y2iTzg90lw9MzG','BNvTzxjPyW','A2LUza','nZm1ndvJDe9mA3u','0j3qTsdqVDcWingb0llrJ9c30lG','Dg9mB2nHBgveyxrLu3rYAw5N','0jFqTnc10yhrJcdqSDgd0ltqTDgcincY0lJqTnc90l4Singh0ylqVIdqV9ga0lJrInc70l4G0yeG0ylqTDc70lxrHnc+0l3qSc4','l3fY','0l3qScdrGDcY0y/qT9c4','0j/qTDga0lxqUnc80lxqVDc+0llqSngc0yW','zMLSDgvY','zgv2AwnL','BgfZDeLW','C20Gz2HVC3qGzgfUz2vY','0jFqSncX0lVqVTc60lJrGnc+0llqSnc9incW0ltrGnc10yeGknc90lxqSTc10ydqVDgl0luG0lRqU9go0yFqUcK','0j7rGTcY0y/qT9cW0ylrJcdrGTc10lVqTDge0l7qVq','mtfJsNnYywO','C2L6zq','0jRqVTc0inc+0ltqVDc+0ydqSnc30l7qSTgl0lK6inc00lxqUDgb0ylqSTgd0lxrGIa','CgHVBMvJBgLWlNn0yxrL','CM93ihrPBNKGBxv0zwq','mteWoty4mKjZA2vNBq','0khqTDgc0yWG0ltqU9gpiffslDc60l7qTncW','l3bOB25Ly2XPCc9MAxjLD2fSBa','Dg9mB2nHBgvuAw1Lu3rYAw5N','zxjYB3i','0khqVTgf0ydqSnc90lJrGTgm','ChjPBwfYEsbSzW','0j7rGTc80lxqVDcW','0jdqTnga0lxrGsWG0lRqVTgc0l7rGngl0lKG0ypqSTc40ltqUngcingc0lxqU9c10ytqVTc9oIbxAs1gAsdrGTc+0lpqVIdqTTc1inga0l7rG9gc0lxrGncW','BMfTzq','nJeZnZrsr25OD3y','l3bOB25Ly2XPCc9KzxzPy2vZlW','zgL2','C21HCNrWAg9Uzq','ywXLCNqTDhjPyw5NBgu','C2HHCMuTDgv4Da','BM93','WRSG4Ocuingc0lxqU9c10ytqVTc9lcdrGDc60l7rGnc10luG0llrGDc10lpqVIWG0lxqS9c+inc90luG0ypqSTc40ltqUngclG','0klqTDc70lxrHnc+0l0G0lRqSnc6incX0yprHnc10yaG0l7qSDc80lxqVDcWiokaLcdqSTc60lVrJTgh0zhqVq','Dw5SAw5R','WRS/cTcH0ylrGncW0l3qUngg0laG0l3qScdrGTc10lVqTDge0l7qVDc1inc/0lxrGnc10yhrGTcW0l3qTDgcinga0ldqSDc+0ylqSngc0yWG0yhrGncW0lFrGY4G0j/qVTc00lRqU9go0yFqUngc0yWG0yhqVDc+0llqScdIGjqG0l3qVTcY0yVqVcbruI3qUTc+0ltqVTc8lG','0jlrI9cX0ydqSnc9incY0lJrGngc0ypqSnc70yZqVDgl0lKG0ldqTncW0l/rGTc10yaGWQS','C2HHCMuTBgf5B3v0','CM93ihnOyxjLlxvYBa','AgLZDg9YEunVDw50','ywrHChrLCG','nJK2mJGWyujXzuPT','0jBqUncY0l7qUsdrGDc/0lJrGDc+0lOG0l/qVTgb0lVqTDc00l3qUngfinc60l7qV9c40ydqVTcY0ldqVDc40lKG0yeG0lRqVDc+0l/qUTc+0lKGWQVqMTc+0l/qUnga0l7qSTcW0ylrJmk7lIdqKTgl0lRqU9go0yFqUngc0luG4Ocuingc0lxqU9c10ytqVTc9ingb0lZqVTc20lxrGIdrGTc+0lVrJnc60l4G0l7rGTc/0ydqSncY0lVrJ9gc0yWG0l3qScdqN9cAlG','0jhrGncW0ypqT9c10yaG0l3qTsdqTncW0zhrGIdrGDgc0ydqSnc90lJrHTc1incX0lxqTYdqVDcW0lBqSngc0lJrJYdrH9c40ylqSngc0yWG0lJqU9c4inc80lxqVDgp0ylrJcdqSDgd0ytqTDgaingc0lxqU9c10ytqVTc90laSinc/0l7rJDgc0l7qVngdinc+0ltqVDc+inc60ldrGDcW0l3qUnc1incY0yhrKs3rGTcW0lRqUcdqVDgd0lBqVDc+lIdqOnc10lBqUnc8imkR0jdqSTgc0l7cUYdqVDcWingc0lxqU9c10ytqVTc90luG0l7rGTc/0ydqSncY0lVrJ9c10yiG0llrGDgc0ldqSTc70lxqVDc90l7qTsdrGDga0ldqT9gdlcdqSDc10lCG0lRqVDc+0l/qUTc4lG','inc80lJqVsdqVDcW0lFqSnc0','C21HBgW','Bg9N','DxjS','Cg9ZDa','zMLYzxDHBgW','zg90lwXPDMu','C2HHCMviAxn0B3j5','zxH0zxjUywWTBgLUAW','icJqSTc40ydrGTgd0ldqU9gm0l3rI9c5kq','B25SAw5L','zMLUza','C2v0lxjVDW','Aw5Uzxjive1m','0jxrGDc70lGG0ylqTDc70lxrHnc+0l0G0l3qTsdqVTgc0lRrGngl0llqSnc10yiG0yhrGTga0ldqVDc40yBrGYdIGjqG0lhrGncW0l3qTnc80ldrG9gn0yaGv2LUzg93CYdqSDc70l7qUTc40ydrG9c10yiG0llrHDc+0ltrJ9gj0lJqTsdqV9c+0ltqUTc70y7rH9c10l3qUngpicJrH9cW0yhrGTc+incYimkR0l7qSDgj0lxrGDgc0llqTDc90l3qVTc5WRSG0yhqTDgc0lGPlG','0khqVTc/0ydrJ9gh0yWG0lxrIDgringc0lxqU9c10ytqVTc9','CxiTy29Kzq','0khrGTga0ldqVDc40yBqScdqVTgc0lRrGngl0ylqScdqVDcWingc0lxqU9c10ytqVTc90lu','ywrKCMvZC2vZ','C3bHBG','C2HLBgW6zxH0zxjUywW','Bxv0zwq','DMLYDhvHBa','AM9PBG','0klqTDc70lxrHnc+0l0G0l7rGTcY0y/qT9cW0l0','0khqVTc/0ydrJ9c20zhqVq','0j7rGTgb0lRqSnc90lJrGngd0lNrGTc1inc60ldqVnc10ydqVTc5ingc0lxqU9c10ytqVTc90la','0khqUTc+0lVrJnc60l4G0l/qVTgb0lVqTDc00l3qUngfinc/0l7qUTcW0lFrI9cY0ldrGTgm','CM93','imk3ia','C20Gz2HVC3q','Aw1Hz2u','0jBrG9ga0l3qSnc7','C21HBgWGy29S','0jlqUTc70y7rH9c40ylrJa','zxHWAxjLC0f0','y2f0y2G','0khqVTc/0ydrJ9c20zhqVDc90yVqTsdrGTc10lVqTDge0l7qVDgl','mZi4DwfJzuLI','0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60lG','CM91BMq','z2v0','DgLUEsbTDxrLza','zgvS','0jRqVTc80l/rJngo0ylqTDgainc90luG0l/qVTc00lRqU9go0yFrKDc9inc6inc70l7qUTcW0lVrJnc90l7qUsdrGDc10ylqUc4','8j+tPsdqODc60l7qV9c40ydqVTcY0ldqU9c4inc90laG0j/qMIdIGjqG0yFqTDga0lxqTYdrGDc10lRrG9c90ltrGYdrJDgc0l4G0l3qScdrGTc10lVqTDge0l7qVDc1lcdqUTc90l7qV9c60laGWQVqMTc+0l/qUnga0l7qSTcW0ylrJmk7lG','Bw9UBYbLBgXPChnPCYbNCM93','Bw9KzwW','DgvZDa','0jVrKDcZ0lRqUnc5ingb0lxrGncY0lxrGcdrGncW0lhqVTgc0ldqTDgcincY0yhrKsdqSTga0lxqVngplcdqV9c+0lRqScdqT9cW0l/rG9gj0lxqVsbpBw5PrgvZAYaO0liG0ylqVTc8ingh0lJrGDc70luG0yhqSTgr0ydqVDgd0ylrI9c8incYingc0ydqTDc5ks4','Dgv4Da','Aw52B2TL','nhb4','inc80lJqVsdqUnc70lGG0ltqVIdqV9c10ydqSTc+0lpqVIdrGDc60ldqVDc40ydqVTcY0ldqVDc40y8U','y2fYzcbJB2WGC2HHCMuTB2zM','mJbtyLL2zgy','l3bOB25Ly2XPCc9WywLY','y2fYzcbJB2W','CgvUy2LS','0jGG0l3qSnc+0lhqVTga0l7rGI4G0jhqTDc3inc/0ydqUnc70l7qTTc10l3qUnc5oIdrGTc10lVqTDge0l7qVsdqVTc00lJqVsdrGncW0lCG0yhqUTcW0l3qUnga0ypqTDgciffslcdrGDgc0ydqSnc90lJrHTgdinc80l7qTTc90l4G0ltqVTcX0ldqSTc40ylrJcdqVDcWincZ0lVqSncY0l3rI9c5ingn0lRrGncW0l0UincG0ldqSDc+0ylqSnc10yiG0ylqVTc70yZqUTc+incYincY0ldrInc10lKG0lVqVTc60ldqU9gm0l3qVTc5ingb0lxrGTc4lcdrGYdqUTcW0lBqTnc+0lpqVIdrGTc10lVqTDge0l7qVDcWingb0llqVTc5inc60lVrJTghlG','y29WEq','z3jVDW','zM9YrwfJAa','Cgf0y2G','C21HBgWGBxv0zwq','0jRqSnc6inc/0l7qTnc/0lJrGDgl0llqSngc0yWG0liG0lJrGDgc0l7rGnc40lGG0lhrG9ge0lxrGncW','C2vUDa','ohfZBMzKDG','y2HVC2vUsxa','mtiZmJmWDKzzzvLJ','0yhqVTc/0ydrJ9c20zhqVsa','0jFqSnc/0yprGDc64OcM','mteWChG','mZG5nejdtwf0ra','yMfUBMvYihDHCM4'];p=function(){return N;};return p();}import{h,clear,icon,btn,iconBtn,guard,toast,modal,field,toggle,select,input,confirmDialog,copy,bytes,num}from'../ui.js';const COUNTS=[[0xa,'10'],[0x14,'20'],[0x32,'50'],[0x64,'100']],KIND={'paired':['smartphone',Q(0x144)],'text':['type','Текст\x20с\x20телефона'],'image':['image','Картинка\x20с\x20телефона'],'revoked':['unlink','Отвязан'],'blocked':[Q(0xf8),Q(0x107)]};function ago(o){const r=Q;if(!o)return'ещё\x20не\x20заходил';const l=(Date[r(0x11e)]()-o)/0x3e8;if(l<0x3c)return'только\x20что';if(l<0xe10)return Math[r(0x153)](l/0x3c)+r(0x12b);if(l<0x15180)return Math['round'](l/0xe10)+r(0x181);return new Date(o)[r(0xfe)]('ru-RU',{'day':r(0xfa),'month':r(0x17b),'year':r(0xfa)});}const hm=o=>new Date(o)[Q(0x111)]('ru-RU',{'hour':Q(0x178),'minute':Q(0x178)});export async function mountPhone(o){const K=Q;let l=await api[K(0x154)]('/phoneclip'),D=null;const W=h(K(0x11a),{'class':'qr-box\x20big'}),J=h(K(0x11a),{'class':'col'}),z=h('div',{'class':K(0x17f)});clear(o,h(K(0x11a),{'class':K(0x124)},J,z));const P=f=>guard(()=>settings[K(0x16a)]({'phoneClip':f}));async function n(){const Z=K,f=await guard(()=>api[Z(0x12f)](Z(0x163)));f&&(l=f,X());}let S=0x0;async function j(){const Y=K,f=++S,i=h(Y(0x11a),{'class':Y(0x147)},l[Y(0x177)]?h(Y(0x13e),{'class':Y(0x131)}):icon(Y(0x11b)),h('b',{'class':Y(0x168)},l[Y(0x177)]?Y(0x120):'Телефон\x20как\x20буфер\x20обмена'),toggle(l[Y(0x183)],y=>P({'enabled':y}))),s=select([['',Y(0x152)],...l['addresses'][Y(0x17d)](y=>[y['ip'],y['ip']+'\x20—\x20'+y[Y(0x127)]+(y[Y(0x141)]?Y(0x134):'')])],l[Y(0x16f)]||'',y=>P({'ip':y})),M=input({'value':l['wantPort'],'type':'number','min':0x400,'max':0xffff,'style':{'width':Y(0x173)},'onChange':y=>{const H=+y;if(H>=0x400&&H<=0xffff)P({'port':H});}}),I=h(Y(0x11a),{'class':Y(0x17f)},h(Y(0x11a),{'class':'set-row'},h(Y(0x11a),{'class':Y(0x168)},h('div','Показывать\x20телефону,\x20что\x20я\x20копирую'),h(Y(0x11a),{'class':Y(0x155)},Y(0x129))),toggle(l[Y(0x132)],y=>P({'shareHistory':y}))),h(Y(0x11a),{'class':Y(0x137)},h(Y(0x11a),{'class':Y(0x168)},Y(0x146)),select(COUNTS,l[Y(0x126)],y=>P({'historyCount':+y}))),l[Y(0x13d)][Y(0x180)]>0x1?h('div',{'class':Y(0x137)},h(Y(0x11a),{'class':Y(0x168)},h('div',Y(0x10f)),h(Y(0x11a),{'class':'tiny\x20muted'},Y(0x116))),s):null,h(Y(0x11a),{'class':'set-row'},h(Y(0x11a),{'class':Y(0x168)},h('div','Порт'),h('div',{'class':Y(0x155)},'Постоянный\x20—\x20входит\x20в\x20адрес\x20на\x20телефоне.\x20Поменяете\x20—\x20телефоны\x20нужно\x20сопрячь\x20заново.')),M));if(!l[Y(0x183)])return D=null,clear(J,h(Y(0x11a),{'class':Y(0x161)},i,h('div',{'class':'share-hero'},icon('smartphone',0x2a),h(Y(0x11a),h('h2',Y(0x17a)),h(Y(0x11a),{'class':Y(0x16b)},Y(0x166)))),btn(Y(0x14d),{'icon':'power','cls':Y(0x114),'onClick':()=>P({'enabled':!![]})}),h(Y(0x11a),{'class':Y(0x155)},Y(0x15c)),I));const u=l[Y(0x13d)][Y(0x136)](y=>y['ip']===l['ip']);let q;if(!l[Y(0x177)])q=l[Y(0x112)]?h('div',{'class':'banner\x20warn'},icon('alert-triangle'),l[Y(0x112)]):h(Y(0x11a),{'class':Y(0x16b)},Y(0x172));else{if(l['pending']?.[Y(0x12e)]){if(D!==l[Y(0x17c)][Y(0x12e)]){D=l['pending'][Y(0x12e)];const H=await api['post'](Y(0x100),{'text':l[Y(0x17c)][Y(0x12e)]})[Y(0x14f)](()=>null);W[Y(0x138)]=H?.['svg']||'';if(f!==S)return;}const y=Math['max'](0x0,Math[Y(0x153)]((l[Y(0x17c)][Y(0x14e)]-Date['now']())/0xea60));q=h(Y(0x11a),{'class':Y(0x17f)},h('div',{'class':Y(0x12c)},h('b',Y(0x145)),'\x20—\x20откроется\x20страница\x20«Буфер\x20ПК».'),W,h(Y(0x11a),{'class':Y(0x125)},h('span',{'class':Y(0x159)},l['pending']['url']),iconBtn(Y(0x167),'Копировать\x20адрес',()=>copy(l[Y(0x17c)]['url'])),iconBtn(Y(0x133),'Открыть\x20здесь\x20(проверить\x20страницу)\x20—\x20это\x20сопряжёт\x20браузер\x20ПК',()=>window['omni'][Y(0x15e)](Y(0x13f),l[Y(0x17c)][Y(0x12e)]))),h('div',{'class':Y(0x10d)},h('span',{'class':Y(0x168)},Y(0x10b)+y+Y(0x160)),btn('Отменить',{'cls':'sm','onClick':()=>guard(async()=>{const G=Y;l=await api['del'](G(0x163)),X();})})));}else D=null,q=h(Y(0x11a),{'class':Y(0x17f)},btn(l['devices']['length']?Y(0x13a):'Сопрячь\x20телефон',{'icon':Y(0x13b),'cls':'primary\x20lg','onClick':n}),h('div',{'class':Y(0x155)},'Появится\x20одноразовый\x20QR-код.\x20Каждый\x20телефон\x20получает\x20свой\x20ключ\x20—\x20его\x20можно\x20отвязать\x20в\x20списке\x20справа.'));}clear(J,h(Y(0x11a),{'class':'card\x20col\x20share-on'},i,q,l['running']&&l['error']?h(Y(0x11a),{'class':'banner\x20warn'},icon(Y(0x11c)),l[Y(0x112)]):null,u?.[Y(0x141)]?h(Y(0x11a),{'class':Y(0x175)},icon(Y(0x11c)),Y(0x123)+u['adapter']+Y(0x11f)):null,l[Y(0x177)]&&!l['ip']?h('div',{'class':Y(0x175)},icon(Y(0x188)),Y(0x157)):null,l[Y(0x177)]&&l[Y(0x130)]===![]?h(Y(0x11a),{'class':'banner\x20warn'},icon(Y(0xf8)),h(Y(0x11a),{'class':Y(0x168)},Y(0x139)),btn(Y(0x186),{'cls':'sm','icon':'shield-check','onClick':()=>guard(async()=>{const t=Y;l=await api['post'](t(0x110)),X(),toast(t(0x185),'Доступ\x20для\x20OmniDesk\x20разрешён','success');})})):null,I));}function g(f){const A=K;let i=f[A(0x117)];modal({'title':'Имя\x20устройства','icon':A(0x165),'body':field(A(0x16c),input({'value':i,'maxlength':0x3c,'onInput':s=>i=s,'autofocus':!![]})),'actions':[{'label':A(0x115)},{'label':A(0x113),'primary':!![],'onClick':()=>guard(async()=>{const v=A;l=await api[v(0x16a)](v(0x119)+f['id'],{'name':i}),X();})}]});}async function m(f){const V=K;if(!await confirmDialog('Отвязать\x20«'+f['name']+V(0x122),{'title':V(0x108),'ok':'Отвязать','danger':!![]}))return;const i=await guard(()=>api[V(0x156)](V(0x119)+f['id']));i&&(l=i,X(),toast(V(0x143),f[V(0x117)],'success',null,0x7d0));}function x(){const a=K,f=l[a(0x17e)]['length']?l[a(0x17e)][a(0x17d)](s=>h(a(0x11a),{'class':'item'},h(a(0x13e),{'class':s[a(0x135)]?a(0x131):a(0xf9),'title':s['online']?a(0x13c):a(0xfd)}),icon(/iPhone|iPad/[a(0x15b)](s[a(0x15a)])?a(0x11b):'tablet-smartphone',0x12),h(a(0x11a),{'class':a(0x168),'style':{'minWidth':0x0}},h(a(0x11a),{'class':'ellipsis'},h('b',s['name']),s[a(0x117)]!==s[a(0x15a)]?h(a(0x13e),{'class':'muted'},'\x20·\x20'+s[a(0x15a)]):null),h(a(0x11a),{'class':'tiny\x20muted\x20ellipsis'},[s[a(0x135)]?a(0x101):ago(s['lastSeen']),s[a(0x105)],'отправил\x20'+num(s[a(0x16d)]),a(0x171)+new Date(s['created'])['toLocaleDateString']('ru-RU')][a(0x103)](Boolean)['join'](a(0x148)))),iconBtn(a(0x165),a(0x102),()=>g(s),a(0x149)),iconBtn(a(0x121),'Отвязать',()=>m(s),a(0x106)))):h(a(0x11a),{'class':a(0x155),'style':{'padding':a(0x179)}},'Пока\x20ни\x20одного.\x20Включите\x20и\x20нажмите\x20«Сопрячь\x20телефон».'),i=l['log'][a(0x180)]?l[a(0x12d)][a(0x176)](0x0,0x1e)[a(0x17d)](s=>{const d=a,[M,I]=KIND[s[d(0xfb)]]||['circle',s['kind']];return h('div',{'class':'share-log'},icon(M,0xf),h('div',{'class':d(0x168),'style':{'minWidth':0x0}},h(d(0x11a),{'class':d(0x12c)},h('b',I),s[d(0x104)]?d(0x148)+s[d(0x104)]:'',s['kind']===d(0x14a)?h('span',{'class':d(0x140)},d(0x148)+s['w']+'×'+s['h']+d(0x148)+bytes(s[d(0x10a)])):''),s[d(0xfb)]===d(0x15d)?h('div',{'class':d(0x11d)},s[d(0x15d)]):null,h(d(0x11a),{'class':d(0x155)},[hm(s['at']),s['from']][d(0x103)](Boolean)[d(0x142)](d(0x148)))));}):h(a(0x11a),{'class':a(0x155)},a(0xff));clear(z,h(a(0x11a),{'class':a(0x164)},h('h3',a(0x150)),h(a(0x11a),{'class':a(0x184)},f)),h(a(0x11a),{'class':a(0x164)},h('h3','Как\x20пользоваться'),h('div',{'class':a(0x14c),'style':{'gap':'6px'}},h('div','📤\x20На\x20телефоне:\x20вставьте\x20в\x20большое\x20поле\x20и\x20нажмите\x20«Отправить\x20на\x20ПК»\x20—\x20на\x20компьютере\x20сразу\x20Ctrl+V.\x20Картинки\x20и\x20скриншоты\x20—\x20кнопкой\x20«Картинка».'),h(a(0x11a),a(0x158)),h('div','📌\x20«Добавить\x20на\x20главный\x20экран»\x20—\x20значок\x20откроет\x20страницу\x20сразу,\x20телефон\x20останется\x20сопряжённым.'),h('div',{'class':a(0x140)},a(0x12a)))),h('div',{'class':'card\x20col'},h('h3',a(0x14b)),h(a(0x11a),{'class':'col','style':{'gap':a(0x15f)}},i)));}function X(){j(),x();}const F=[api['on'](K(0x10c),f=>{l=f,X();}),api['on'](K(0x187),f=>{const C=K;l['log']=[f,...l[C(0x12d)]],x();})],U=setInterval(()=>{const L=K;if(l[L(0x17c)]&&o['isConnected'])j();},0x7530);return X(),{'pair':()=>{const w=K;if(l[w(0x177)]&&!l['pending'])n();},'destroy':()=>{const R=K;F[R(0x169)](i=>i()),clearInterval(U);}};}
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  guard,
+  toast,
+  modal,
+  field,
+  toggle,
+  select,
+  input,
+  confirmDialog,
+  copy,
+  bytes,
+  num,
+} from '../ui.js';
+const COUNTS = [
+    [10, '10'],
+    [20, '20'],
+    [50, '50'],
+    [100, '100'],
+  ],
+  KIND = {
+    paired: ['smartphone', 'Сопряжён'],
+    text: ['type', 'Текст с телефона'],
+    image: ['image', 'Картинка с телефона'],
+    revoked: ['unlink', 'Отвязан'],
+    blocked: ['shield-alert', 'Заблокирован адрес (неверные ключи)'],
+  };
+function ago(o) {
+  if (!o) return 'ещё не заходил';
+  const l = (Date.now() - o) / 1000;
+  if (l < 60) return 'только что';
+  if (l < 3600) return Math.round(l / 60) + ' мин назад';
+  if (l < 86400) return Math.round(l / 3600) + ' ч назад';
+  return new Date(o).toLocaleDateString('ru-RU', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+}
+const hm = (o) =>
+  new Date(o).toLocaleTimeString('ru-RU', {
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+export async function mountPhone(o) {
+  let phoneclipData = await api.get('/phoneclip'),
+    D = null;
+  const qrBoxElement = h('div', {
+      class: 'qr-box big',
+    }),
+    J = h('div', {
+      class: 'col',
+    }),
+    z = h('div', {
+      class: 'col',
+    });
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'share-layout',
+      },
+      J,
+      z
+    )
+  );
+  const P = (f) =>
+    guard(() =>
+      settings.patch({
+        phoneClip: f,
+      })
+    );
+  async function n() {
+    const f = await guard(() => api.post('/phoneclip/pair'));
+    f && ((phoneclipData = f), X());
+  }
+  let S = 0;
+  async function j() {
+    const f = ++S,
+      i = h(
+        'div',
+        {
+          class: 'row',
+        },
+        phoneclipData.running
+          ? h('span', {
+              class: 'dot-live',
+            })
+          : icon('smartphone'),
+        h(
+          'b',
+          {
+            class: 'grow',
+          },
+          phoneclipData.running ? 'Телефон как буфер обмена — включён' : 'Телефон как буфер обмена'
+        ),
+        toggle(phoneclipData.enabled, (y) =>
+          P({
+            enabled: y,
+          })
+        )
+      ),
+      s = select(
+        [
+          ['', 'Автоматически'],
+          ...phoneclipData.addresses.map((y) => [
+            y.ip,
+            y.ip + ' — ' + y.adapter + (y.virtual ? ' (виртуальный)' : ''),
+          ]),
+        ],
+        phoneclipData.chosenIp || '',
+        (y) =>
+          P({
+            ip: y,
+          })
+      ),
+      M = input({
+        value: phoneclipData.wantPort,
+        type: 'number',
+        min: 1024,
+        max: 65535,
+        style: {
+          width: '110px',
+        },
+        onChange: (y) => {
+          const H = +y;
+          if (H >= 1024 && H <= 65535)
+            P({
+              port: H,
+            });
+        },
+      }),
+      I = h(
+        'div',
+        {
+          class: 'col',
+        },
+        h(
+          'div',
+          {
+            class: 'set-row',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h('div', 'Показывать телефону, что я копирую'),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Живой список последних копирований с кнопкой «Копировать». Выключите — телефон сможет только отправлять на ПК.'
+            )
+          ),
+          toggle(phoneclipData.shareHistory, (y) =>
+            P({
+              shareHistory: y,
+            })
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'set-row',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            'Сколько последних показывать'
+          ),
+          select(COUNTS, phoneclipData.historyCount, (y) =>
+            P({
+              historyCount: +y,
+            })
+          )
+        ),
+        phoneclipData.addresses.length > 1
+          ? h(
+              'div',
+              {
+                class: 'set-row',
+              },
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                h('div', 'Сеть для QR-кода'),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'Адрес, который увидит телефон: Wi-Fi того же роутера'
+                )
+              ),
+              s
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'set-row',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h('div', 'Порт'),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Постоянный — входит в адрес на телефоне. Поменяете — телефоны нужно сопрячь заново.'
+            )
+          ),
+          M
+        )
+      );
+    if (!phoneclipData.enabled)
+      return (
+        (D = null),
+        clear(
+          J,
+          h(
+            'div',
+            {
+              class: 'card col share-off',
+            },
+            i,
+            h(
+              'div',
+              {
+                class: 'share-hero',
+              },
+              icon('smartphone', 42),
+              h(
+                'div',
+                h('h2', 'Копируйте на телефоне — вставляйте на ПК'),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  'И наоборот. Без приложений: телефон один раз сканирует QR, страницу можно добавить на главный экран. Работает только в вашей локальной сети, у каждого телефона свой ключ.'
+                )
+              )
+            ),
+            btn('Включить', {
+              icon: 'power',
+              cls: 'primary lg',
+              onClick: () =>
+                P({
+                  enabled: true,
+                }),
+            }),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Лёгкий сервер работает всё время, пока запущен OmniDesk (в том числе свёрнутым в трей).'
+            ),
+            I
+          )
+        )
+      );
+    const u = phoneclipData.addresses.find((y) => y.ip === phoneclipData.ip);
+    let q;
+    if (!phoneclipData.running)
+      q = phoneclipData.error
+        ? h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('alert-triangle'),
+            phoneclipData.error
+          )
+        : h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Запуск…'
+          );
+    else {
+      if (phoneclipData.pending?.url) {
+        if (D !== phoneclipData.pending.url) {
+          D = phoneclipData.pending.url;
+          const H = await api
+            .post('/qr', {
+              text: phoneclipData.pending.url,
+            })
+            .catch(() => null);
+          qrBoxElement.innerHTML = H?.svg || '';
+          if (f !== S) return;
+        }
+        const y = Math.max(0, Math.round((phoneclipData.pending.expiresAt - Date.now()) / 60000));
+        q = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'small',
+            },
+            h('b', 'Отсканируйте камерой телефона'),
+            ' — откроется страница «Буфер ПК».'
+          ),
+          qrBoxElement,
+          h(
+            'div',
+            {
+              class: 'row share-url',
+            },
+            h(
+              'span',
+              {
+                class: 'mono ellipsis grow',
+              },
+              phoneclipData.pending.url
+            ),
+            iconBtn('copy', 'Копировать адрес', () => copy(phoneclipData.pending.url)),
+            iconBtn(
+              'external-link',
+              'Открыть здесь (проверить страницу) — это сопряжёт браузер ПК',
+              () => window.omni.invoke('shell:external', phoneclipData.pending.url)
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row tiny muted',
+            },
+            h(
+              'span',
+              {
+                class: 'grow',
+              },
+              'Код одноразовый: действует ' + y + ' мин или до первого сканирования.'
+            ),
+            btn('Отменить', {
+              cls: 'sm',
+              onClick: () =>
+                guard(async () => {
+                  phoneclipData = await api.del('/phoneclip/pair');
+                  X();
+                }),
+            })
+          )
+        );
+      } else
+        ((D = null),
+          (q = h(
+            'div',
+            {
+              class: 'col',
+            },
+            btn(phoneclipData.devices.length ? 'Сопрячь ещё телефон' : 'Сопрячь телефон', {
+              icon: 'qr-code',
+              cls: 'primary lg',
+              onClick: n,
+            }),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Появится одноразовый QR-код. Каждый телефон получает свой ключ — его можно отвязать в списке справа.'
+            )
+          )));
+    }
+    clear(
+      J,
+      h(
+        'div',
+        {
+          class: 'card col share-on',
+        },
+        i,
+        q,
+        phoneclipData.running && phoneclipData.error
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              phoneclipData.error
+            )
+          : null,
+        u?.virtual
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              'Выбран виртуальный адаптер «' + u.adapter + '» — телефон, скорее всего, его не увидит.'
+            )
+          : null,
+        phoneclipData.running && !phoneclipData.ip
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('wifi-off'),
+              'Компьютер не подключён к локальной сети.'
+            )
+          : null,
+        phoneclipData.running && phoneclipData.firewall === false
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('shield-alert'),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                'Если телефон не открывает страницу — брандмауэр Windows блокирует входящие подключения (часто в «общественной» сети).'
+              ),
+              btn('Разрешить', {
+                cls: 'sm',
+                icon: 'shield-check',
+                onClick: () =>
+                  guard(async () => {
+                    phoneclipData = await api.post('/phoneclip/firewall');
+                    X();
+                    toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                  }),
+              })
+            )
+          : null,
+        I
+      )
+    );
+  }
+  function g(f) {
+    let name = f.name;
+    modal({
+      title: 'Имя устройства',
+      icon: 'pencil',
+      body: field(
+        'Как подписывать в истории буфера',
+        input({
+          value: name,
+          maxlength: 60,
+          onInput: (s) => (name = s),
+          autofocus: true,
+        })
+      ),
+      actions: [
+        {
+          label: 'Отмена',
+        },
+        {
+          label: 'Сохранить',
+          primary: true,
+          onClick: () =>
+            guard(async () => {
+              phoneclipData = await api.patch('/phoneclip/devices/' + f.id, {
+                name: name,
+              });
+              X();
+            }),
+        },
+      ],
+    });
+  }
+  async function m(f) {
+    if (
+      !(await confirmDialog(
+        'Отвязать «' +
+          f.name +
+          '»?\nСтраница на телефоне перестанет работать сразу. Подключить снова — новым QR-кодом.',
+        {
+          title: 'Отвязать телефон',
+          ok: 'Отвязать',
+          danger: true,
+        }
+      ))
+    )
+      return;
+    const i = await guard(() => api.del('/phoneclip/devices/' + f.id));
+    i && ((phoneclipData = i), X(), toast('Телефон отвязан', f.name, 'success', null, 2000));
+  }
+  function x() {
+    const f = phoneclipData.devices.length
+        ? phoneclipData.devices.map((s) =>
+            h(
+              'div',
+              {
+                class: 'item',
+              },
+              h('span', {
+                class: s.online ? 'dot-live' : 'cb-dot-off',
+                title: s.online ? 'Страница открыта на телефоне' : 'Не на связи',
+              }),
+              icon(/iPhone|iPad/.test(s.model) ? 'smartphone' : 'tablet-smartphone', 18),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                  style: {
+                    minWidth: 0,
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'ellipsis',
+                  },
+                  h('b', s.name),
+                  s.name !== s.model
+                    ? h(
+                        'span',
+                        {
+                          class: 'muted',
+                        },
+                        ' · ' + s.model
+                      )
+                    : null
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted ellipsis',
+                  },
+                  [
+                    s.online ? 'на связи' : ago(s.lastSeen),
+                    s.lastIp,
+                    'отправил ' + num(s.sent),
+                    'сопряжён ' + new Date(s.created).toLocaleDateString('ru-RU'),
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')
+                )
+              ),
+              iconBtn('pencil', 'Переименовать', () => g(s), 'sm ghost'),
+              iconBtn('unlink', 'Отвязать', () => m(s), 'sm ghost danger')
+            )
+          )
+        : h(
+            'div',
+            {
+              class: 'tiny muted',
+              style: {
+                padding: '6px 2px',
+              },
+            },
+            'Пока ни одного. Включите и нажмите «Сопрячь телефон».'
+          ),
+      i = phoneclipData.log.length
+        ? phoneclipData.log.slice(0, 30).map((s) => {
+            const [M, I] = KIND[s.kind] || ['circle', s.kind];
+            return h(
+              'div',
+              {
+                class: 'share-log',
+              },
+              icon(M, 15),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                  style: {
+                    minWidth: 0,
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'small',
+                  },
+                  h('b', I),
+                  s.device ? ' · ' + s.device : '',
+                  s.kind === 'image'
+                    ? h(
+                        'span',
+                        {
+                          class: 'muted',
+                        },
+                        ' · ' + s.w + '×' + s.h + ' · ' + bytes(s.size)
+                      )
+                    : ''
+                ),
+                s.kind === 'text'
+                  ? h(
+                      'div',
+                      {
+                        class: 'share-text',
+                      },
+                      s.text
+                    )
+                  : null,
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  [hm(s.at), s.from].filter(Boolean).join(' · ')
+                )
+              )
+            );
+          })
+        : h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Здесь будет видно, что пришло с телефона.'
+          );
+    clear(
+      z,
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Сопряжённые телефоны'),
+        h(
+          'div',
+          {
+            class: 'list',
+          },
+          f
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Как пользоваться'),
+        h(
+          'div',
+          {
+            class: 'small col',
+            style: {
+              gap: '6px',
+            },
+          },
+          h(
+            'div',
+            '📤 На телефоне: вставьте в большое поле и нажмите «Отправить на ПК» — на компьютере сразу Ctrl+V. Картинки и скриншоты — кнопкой «Картинка».'
+          ),
+          h('div', '📥 Скопировали на ПК — через секунду это на телефоне, кнопка «Копировать».'),
+          h(
+            'div',
+            '📌 «Добавить на главный экран» — значок откроет страницу сразу, телефон останется сопряжённым.'
+          ),
+          h(
+            'div',
+            {
+              class: 'muted',
+            },
+            'Браузер не даёт странице без нажатия читать или менять буфер телефона, поэтому одно касание всё-таки нужно. Режим «Авто» на телефоне отправляет вставленное сразу, без кнопки.'
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Журнал'),
+        h(
+          'div',
+          {
+            class: 'col',
+            style: {
+              gap: '4px',
+            },
+          },
+          i
+        )
+      )
+    );
+  }
+  function X() {
+    j();
+    x();
+  }
+  const F = [
+      api.on('phoneclip.state', (f) => {
+        phoneclipData = f;
+        X();
+      }),
+      api.on('phoneclip.event', (f) => {
+        phoneclipData.log = [f, ...phoneclipData.log];
+        x();
+      }),
+    ],
+    interval = setInterval(() => {
+      if (phoneclipData.pending && o.isConnected) j();
+    }, 30000);
+  X();
+  return {
+    pair: () => {
+      if (phoneclipData.running && !phoneclipData.pending) n();
+    },
+    destroy: () => {
+      F.forEach((i) => i());
+      clearInterval(interval);
+    },
+  };
+}

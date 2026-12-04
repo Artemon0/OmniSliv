@@ -1,1 +1,1451 @@
-const Z=E;(function(o,l){const Q=E,D=o();while(!![]){try{const W=-parseInt(Q(0x1d7))/0x1+-parseInt(Q(0x187))/0x2+-parseInt(Q(0xaa))/0x3+-parseInt(Q(0x137))/0x4+-parseInt(Q(0x162))/0x5+parseInt(Q(0x147))/0x6*(-parseInt(Q(0x186))/0x7)+parseInt(Q(0x18d))/0x8;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xe2bc3));import{api}from'./api.js';import{bindChart}from'./chart-hover.js';export function h(o,l,...D){const r=E,W=o==='svg'||o===r(0x11b)||o==='polyline'||o===r(0xa8)||o==='circle'||o==='line'||o==='g'||o==='text'?document['createElementNS'](r(0x1c6),o):document[r(0xbf)](o);l&&(typeof l!==r(0x10e)||l instanceof Node||Array[r(0x120)](l))&&(D[r(0xf4)](l),l=null);for(const [J,z]of Object[r(0x15d)](l||{})){if(z===undefined||z===null||z===![])continue;if(J==='class')W['setAttribute'](r(0x136),Array[r(0x120)](z)?z[r(0xd2)](Boolean)[r(0x1a9)]('\x20'):z);else{if(J===r(0xc2)&&typeof z===r(0x10e))for(const [P,n]of Object['entries'](z)){if(n===undefined||n===null)continue;if(P[r(0x166)]('--'))W['style']['setProperty'](P,n);else W['style'][P]=n;}else{if(J===r(0x198))W['innerHTML']=z;else{if(J===r(0x12e))Object[r(0xa9)](W['dataset'],z);else{if(J[r(0x166)]('on')&&typeof z===r(0x1b4))W['addEventListener'](J[r(0x1af)](0x2)['toLowerCase'](),z);else{if(J in W&&!(W instanceof SVGElement)&&J!==r(0x1d0))W[J]=z;else W['setAttribute'](J,z===!![]?'':z);}}}}}}return append(W,D),W;}function append(o,l){const K=E;for(const D of l[K(0x144)](Infinity)){if(D===null||D===undefined||D===![])continue;o['appendChild'](D instanceof Node?D:document[K(0x110)](String(D)));}}function E(o,l){const D=p();return E=function(W,J){W=W-0x9e;let z=D[W];if(E['mxzMDb']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['AGgwSv']=P,o=arguments,E['mxzMDb']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['AGgwSv'](z),o[S]=z):z=j,z;},E(o,l);}let justChanged=null;globalThis['document']?.[Z(0x11d)](Z(0x1ce),o=>{const Y=Z;if(o['target']?.[Y(0x195)]!=='SELECT')return;justChanged=o[Y(0x1c9)],setTimeout(()=>{if(justChanged===o['target'])justChanged=null;},0x5dc);},!![]);export function clear(o,...l){const G=Z,D=document[G(0x121)];if(D?.['tagName']===G(0x192)&&D!==justChanged&&o!==D&&o[G(0x19c)](D)){o[G(0x1a2)]=l;if(!o['__waitSelect']){o['__waitSelect']=!![];let W=![];const J=()=>{const t=G;if(W)return;W=!![],clearTimeout(z),clearInterval(P),D['removeEventListener']('blur',J),o[t(0x184)]=![];const n=o[t(0x1a2)];o[t(0x1a2)]=null,n&&(o[t(0x117)](),append(o,n),window['lucide']?.['createIcons']?.());},z=setTimeout(J,0x4e20),P=setInterval(()=>{const A=G;if(document['activeElement']!==D||!D[A(0x116)])J();},0x1f4);D['addEventListener'](G(0x134),J),D[G(0x11d)](G(0x1ce),()=>setTimeout(J,0x0),{'once':!![]});}return o;}return o[G(0x1a2)]=null,o[G(0x117)](),append(o,l),o;}const pascal=o=>o['replace'](/(^|-)(\w)/g,(l,D,W)=>W['toUpperCase']());export function icon(o,l){const v=Z,D=window[v(0x12f)],W=D?.[v(0x111)]?.[pascal(o)]||D?.[v(0x111)]?.[v(0xc3)];let J;if(W&&D[v(0xbf)])J=D['createElement'](W);else J=h(v(0xa1),{'viewBox':v(0x18a)});return J['setAttribute'](v(0x136),'ic'),l&&(J[v(0x142)](v(0x157),l),J['setAttribute'](v(0x129),l)),J;}export function btn(o,l={}){const V=Z,{icon:D,cls:cls='',onClick:W,title:J,disabled:z}=l;return h(V(0xd9),{'class':'btn\x20'+cls,'onClick':W,'title':J,'disabled':z,'type':V(0xd9)},D?icon(D):null,o?h(V(0x1a1),o):null);}const CODE_KEYS={'BracketLeft':'[','BracketRight':']','Minus':'-','Equal':'=','Space':'\x20','Slash':'/','Backslash':'\x5c'};export function keyOf(o){const a=Z,l=o[a(0x1c2)]||'';if(l['startsWith'](a(0x1aa)))return l['slice'](0x3)[a(0xec)]();if(l[a(0x166)]('Digit'))return l[a(0x1af)](0x5);if(l[a(0x166)](a(0x1d8))&&/\d$/[a(0x10a)](l))return l['slice'](-0x1);return CODE_KEYS[l]??(o[a(0x15e)]||'')[a(0xec)]();}export const iconBtn=(o,l,D,W=Z(0xfe))=>h('button',{'class':Z(0x1c1)+W,'title':l,'onClick':D,'type':Z(0xd9)},icon(o));export function input(o={}){const d=Z,{value:value='',placeholder:placeholder='',type:type='text',cls:cls='',onInput:l,onEnter:D,onChange:W,...J}=o,z=h('input',{'class':'input\x20'+cls,'type':type,'value':value,'placeholder':placeholder,...J});if(l)z['addEventListener'](d(0xcf),()=>l(z['value'],z));if(W)z[d(0x11d)](d(0x1ce),()=>W(z[d(0x133)],z));if(D)z[d(0x11d)](d(0x131),P=>{const C=d;P[C(0x15e)]===C(0x103)&&!P[C(0x1be)]&&(P[C(0x17f)](),D(z[C(0x133)],z,P));});return z;}export function searchSelect(o,l,D,{placeholder:placeholder=Z(0x100),cls:cls='',width:W}={}){const L=Z;let J=o,z=l;const P=X=>J['find'](F=>String(F[0x0])===String(X))?.[0x1]??String(X??''),n=h(L(0x1a1),{'class':L(0x1d5)},P(z)),S=h(L(0xd9),{'class':L(0x113)+cls,'type':L(0xd9),'style':W?{'width':W}:null},n,icon(L(0x156),0xe));let j=null;const g=()=>{const w=L;j?.[w(0x112)](),j=null,document[w(0xbc)]('mousedown',m,!![]);},m=X=>{const R=L;if(j&&!j[R(0x19c)](X['target'])&&!S[R(0x19c)](X['target']))g();},x=X=>{const N=L;z=X,n[N(0x140)]=P(X),g(),D?.(X);};return S[L(0x11d)]('click',()=>{const k=L;if(j)return g();const X=h(k(0xcf),{'class':'input','placeholder':placeholder}),F=h(k(0x183),{'class':k(0xc4)});let U=[],f=0x0;const i=()=>{const B=k,u=X[B(0x133)]['trim']()[B(0xec)]();U=J[B(0xd2)](y=>!u||String(y[0x0])[B(0xec)]()['includes'](u)||String(y[0x1])[B(0xec)]()['includes'](u)||String(y[0x2]||'')[B(0xec)]()[B(0x1a4)](u))[B(0x1af)](0x0,0x12c),U[B(0x10c)]((y,H)=>(String(H[0x0])['toLowerCase']()===u)-(String(y[0x0])['toLowerCase']()===u)),f=Math[B(0x1dc)](0x0,U['findIndex'](y=>String(y[0x0])===String(z)));if(u)f=0x0;clear(F,U['length']?U[B(0x1a5)]((y,H)=>h(B(0x183),{'class':[B(0xf6),H===f&&B(0xda),String(y[0x0])===String(z)&&'cur'],'onMousedown':c=>{c['preventDefault'](),x(y[0x0]);}},y[0x1])):h('div',{'class':B(0xba)},B(0xf0))),F[B(0xdf)][f]?.['scrollIntoView']({'block':B(0x177)});};X[k(0x11d)](k(0xcf),i),X[k(0x11d)](k(0x131),u=>{const e=k;if(u[e(0x15e)]==='ArrowDown'||u[e(0x15e)]===e(0xf5))u[e(0x17f)](),f=Math['max'](0x0,Math[e(0x108)](U['length']-0x1,f+(u[e(0x15e)]===e(0x15b)?0x1:-0x1))),[...F[e(0xdf)]]['forEach']((y,H)=>y[e(0x1b3)][e(0xdd)]('active',H===f)),F[e(0xdf)][f]?.[e(0xfb)]({'block':'nearest'});else{if(u['key']===e(0x103)){u[e(0x17f)]();if(U[f])x(U[f][0x0]);}else u[e(0x15e)]===e(0x13e)&&(u[e(0x17f)](),u[e(0xdb)](),g(),S[e(0xf8)]());}}),j=h('div',{'class':'ss-pop'},X,F),document[k(0x199)][k(0x11f)](j);const s=S[k(0x1b9)](),M=Math[k(0x1dc)](s[k(0x157)],0x118);j['style']['width']=M+'px',j[k(0xc2)][k(0x19b)]=Math[k(0x108)](s[k(0x19b)],innerWidth-M-0x8)+'px';const I=innerHeight-s[k(0x1d4)]>0x140;j['style'][k(0x115)]=I?s[k(0x1d4)]+0x4+'px':'',j[k(0xc2)][k(0x1d4)]=I?'':innerHeight-s[k(0x115)]+0x4+'px',i(),setTimeout(()=>X[k(0xf8)](),0x0),document[k(0x11d)]('mousedown',m,!![]);}),S[L(0x106)]=X=>{const b=L;z=X,n[b(0x140)]=P(X);},S[L(0x191)]=X=>{J=X,n['textContent']=P(z);},S[L(0xb1)]=()=>z,S;}export function select(o,l,D,W=''){const T=Z,J=h(T(0x1d1),{'class':T(0x1a0)+W},o[T(0x1a5)](z=>{const O=T,[P,n]=Array[O(0x120)](z)?z:typeof z==='object'?[z[O(0x133)],z[O(0x19a)]]:[z,z];return h(O(0x194),{'value':P,'selected':String(P)===String(l)},n);}));if(D)J['addEventListener']('change',()=>D(J['value'],J));return J;}export function toggle(o,l){const p0=Z,D=h('input',{'type':'checkbox','checked':o});D[p0(0x11d)]('change',()=>l?.(D['checked']));const W=h(p0(0x19a),{'class':p0(0x14c)},D,h(p0(0x1a1)));return W['input']=D,W;}export function kv(...o){const p1=Z,l=[];for(let D=0x0;D<o['length'];D+=0x2){const W=o[D+0x1];if(W===undefined||W===null||typeof W===p1(0x10f)&&!W['trim']())continue;l[p1(0x1ad)](h(p1(0x183),o[D]),W instanceof Node?h(p1(0x183),W):h(p1(0x183),String(W)));}return h(p1(0x183),{'class':'kv'},l);}export const field=(o,l,D)=>h('div',{'class':Z(0x10d)},h('label',o),l,D?h(Z(0x183),{'class':'hint'},D):null);export function pageHead(o,l,D,W=[]){const p2=Z;return h(p2(0x183),{'class':p2(0xf1)},h('h1',icon(o),l),h(p2(0x183),{'class':'actions'},W),D?h('div',{'class':'sub'},D):null);}export function empty(o,l,D,W){const p3=Z;return h(p3(0x183),{'class':p3(0x173)},icon(o),h('b',l),D?h(p3(0x183),D):null,W||null);}export function tabs(o,l,D){const p4=Z,W=h(p4(0x183),{'class':p4(0xc6)}),J=z=>clear(W,o['map'](([P,n,S])=>h(p4(0x183),{'class':[p4(0x17e),P===z&&p4(0xda)],'onClick':()=>{J(P),D(P);}},S?icon(S):null,n)));return J(l),W['set']=J,W;}export function seg(o,l,D){const p5=Z,W=h(p5(0x183),{'class':'seg'}),J=z=>clear(W,o['map'](([P,n])=>h(p5(0xd9),{'class':P===z?p5(0xda):'','onClick':()=>{J(P),D(P);}},n)));return J(l),W[p5(0x106)]=J,W;}const TOAST_ICONS={'success':Z(0x1db),'error':Z(0x150),'warning':Z(0x11e),'info':Z(0x197)};export function toast(o,l='',D='info',W,J=0x1194){const p6=Z,z=document[p6(0x12c)](p6(0x149));if(!z)return;const P=Date['now']();if(toast[p6(0xef)]&&toast['_last']['k']===D+':'+o+':'+l&&P-toast[p6(0xef)]['t']<0x320)return;toast['_last']={'k':D+':'+o+':'+l,'t':P};const n=h(p6(0x183),{'class':p6(0x146)+D},icon(TOAST_ICONS[D]||p6(0x197)),h('div',{'class':p6(0xb2)},h('b',o),l?h('div',{'class':'tb'},l):null));n[p6(0x11d)]('click',()=>{const p7=p6;W?.(),n[p7(0x112)]();}),z[p6(0x11f)](n);while(z['children']['length']>0x3)z['firstChild'][p6(0x112)]();setTimeout(()=>n[p6(0x112)](),J);}export const toastError=o=>toast('Ошибка',o?.['message']||String(o),Z(0xf2),null,0x1b58);export async function guard(o,l){const p8=Z;try{const D=await o();if(l)toast(l,'',p8(0x1b2));return D;}catch(W){return toastError(W),undefined;}}const modalStack=[],TEXT_INPUT=/^(text|search|number|email|url|tel|password)$/;export function modal({title:o,body:l,actions:actions=[],wide:wide=![],onClose:D,icon:W,key:J}){const p9=Z,z=J??o;if(z){for(const I of modalStack[p9(0xd2)](u=>u[p9(0x15e)]===z))I[p9(0x17a)]();}const P=h('div',{'class':p9(0x14f)}),n=performance[p9(0x1ca)]();let S=![];const j=()=>{const pE=p9;if(S)return;S=!![],P[pE(0x112)](),document[pE(0xbc)](pE(0x131),s);const u=modalStack['indexOf'](M);if(u>=0x0)modalStack[pE(0xbb)](u,0x1);D?.();},g=actions[p9(0x1a5)](u=>{const po=p9,q=btn(u[po(0x19a)],{'cls':u['primary']?po(0x1cc):u[po(0xb4)]?'danger\x20solid':'','icon':u[po(0x16f)]});return q[po(0x11d)](po(0x122),async()=>{const pl=po;if(q[pl(0x10b)]||S)return;if(u[pl(0xd0)]){q[pl(0x10b)]=!![];try{const y=await u[pl(0xd0)]();if(y===![])return;}catch(H){toastError(H);return;}finally{q[pl(0x10b)]=![];}}j();}),q;});let x=actions[p9(0x123)](u=>u['default']);if(x<0x0)x=actions[p9(0x16a)](u=>u['primary']);if(x<0x0)x=actions[p9(0x16a)](u=>u[p9(0xb4)]);const X=g[x]||null,F=h(p9(0x183),{'class':'m-body'},l),U=null,f=h(p9(0x183),{'class':p9(0x11a)},U,g),i=h(p9(0x183),{'class':[p9(0x181),wide&&p9(0xf7)]},h(p9(0x183),{'class':p9(0xe2)},W?icon(W):null,o),F,actions[p9(0xab)]?f:null);P[p9(0x11f)](i),P[p9(0x11d)](p9(0xd6),u=>{const pD=p9;if(u[pD(0x1c9)]===P)j();});const s=u=>{const pW=p9;if(modalStack['at'](-0x1)!==M||u[pW(0x1be)])return;if(u[pW(0xe8)]&&u[pW(0xe8)]<=n)return;if(u[pW(0x15e)]==='Escape'){if(u[pW(0x19f)])return;u[pW(0x17f)](),j();return;}if(u['key']!==pW(0x103)||u[pW(0x175)]||u['shiftKey'])return;const q=u['target']instanceof Element?u[pW(0x1c9)]:null,y=!q||q===document['body']||i[pW(0x19c)](q);if(!y)return;if(u[pW(0x141)]){u['preventDefault']();return;}if(!X||X[pW(0x10b)])return;const H=u[pW(0xd8)]||u[pW(0xe3)];if(!H){if(u[pW(0x19f)]||q?.['closest']?.('[data-own-enter]'))return;if(q?.[pW(0x195)]==='BUTTON'||q?.[pW(0x195)]==='A'||q?.[pW(0x195)]===pW(0x192)||q?.['tagName']==='TEXTAREA'||q?.[pW(0x107)])return;if(q?.[pW(0x195)]==='INPUT'&&!TEXT_INPUT['test'](q[pW(0x178)]||'text'))return;}u[pW(0x17f)](),X[pW(0x122)]();},M={'close':j,'el':i,'key':z};return modalStack['push'](M),document['addEventListener'](p9(0x131),s),document['body']['appendChild'](P),setTimeout(()=>{const pJ=p9;if(S||i[pJ(0x19c)](document[pJ(0x121)]))return;const u=i['querySelector'](pJ(0x17d));(u||X)?.[pJ(0xf8)]();},0x1e),M;}export function confirmDialog(o,{title:title=Z(0x180),ok:ok='OK',danger:danger=![]}={}){return new Promise(l=>{const pz=E;let D=![];modal({'title':title,'body':h(pz(0x183),{'class':pz(0x16e),'style':{'whiteSpace':'pre-line'}},o),'actions':[{'label':'Отмена'},{'label':ok,'primary':!danger,'danger':danger,'onClick':()=>{D=!![];}}],'onClose':()=>l(D)});});}export function promptDialog(o,l='',D='',{multiline:multiline=![]}={}){return new Promise(W=>{const pP=E;let J=null;const z=multiline?h(pP(0x13c),{'class':pP(0xcf),'rows':0x6,'placeholder':D,'value':l}):input({'value':l,'placeholder':D,'onEnter':()=>{const pn=pP;J=z[pn(0x133)],P[pn(0x17a)]();}}),P=modal({'title':o,'body':z,'actions':[{'label':'Отмена'},{'label':'OK','primary':!![],'onClick':()=>{const pS=pP;J=z[pS(0x133)];}}],'onClose':()=>W(J)});setTimeout(()=>z['select']?.(),0x28);});}let openMenu=null;export function ctxMenu(o,l){const pj=Z;o['preventDefault'](),o[pj(0xdb)](),openMenu?.[pj(0x112)]();const D=h(pj(0x183),{'class':'ctxmenu'},l[pj(0xd2)](Boolean)[pj(0x1a5)](z=>z==='-'?h(pj(0x183),{'class':'ms'}):h('div',{'class':['mi',z[pj(0xb4)]&&pj(0xb4)],'onClick':()=>{const pg=pj;D['remove'](),z[pg(0xd0)]?.();}},z[pj(0x16f)]?icon(z[pj(0x16f)]):h(pj(0x1a1),{'style':{'width':pj(0xa3)}}),z[pj(0x19a)],z['key']?h('span',{'class':'k'},z[pj(0x15e)]):null)));document[pj(0x199)]['appendChild'](D);const W=D[pj(0x1b9)]();D[pj(0xc2)]['left']=Math[pj(0x108)](o[pj(0x125)],innerWidth-W[pj(0x157)]-0x6)+'px',D['style'][pj(0x115)]=Math[pj(0x108)](o['clientY'],innerHeight-W[pj(0x129)]-0x6)+'px',openMenu=D;const J=z=>{const pm=pj;!D['contains'](z[pm(0x1c9)])&&(D['remove'](),document[pm(0xbc)](pm(0xd6),J,!![]));};setTimeout(()=>document['addEventListener']('mousedown',J,!![]));}export const PSEP=(globalThis[Z(0xac)]?.[Z(0x13f)]||Z(0xf9))===Z(0xf9)?'\x5c':'/';export const baseName=o=>String(o||'')['replace'](/[\\/]+$/,'')[Z(0x1b8)](/[\\/]/)[Z(0x164)]()||String(o||'');export function dirName(o){const px=Z,l=String(o||''),D=Math['max'](l[px(0x9f)]('\x5c'),l[px(0x9f)]('/'));return D>0x0?l[px(0x1af)](0x0,D):D===0x0?'/':'';}export const pathJoin=(o,l)=>(/[\\/]$/['test'](o)?o:o+PSEP)+l;export function bytes(o,l=0x1){const pX=Z;if(o===null||o===undefined||isNaN(o))return'—';const D=['Б','КБ','МБ','ГБ','ТБ','ПБ'];let W=0x0;o=Number(o);while(Math[pX(0x171)](o)>=0x400&&W<D[pX(0xab)]-0x1){o/=0x400,W++;}return(W===0x0?o:o[pX(0x15f)](l))+'\x20'+D[W];}export const speed=o=>bytes(o)+'/с';export const num=(o,l=0x0)=>o===null||o===undefined?'—':Number(o)['toLocaleString'](Z(0xf3),{'maximumFractionDigits':l,'minimumFractionDigits':0x0});export const pct=o=>Math[Z(0x1d2)](o||0x0)+'%';export const date=o=>o?new Date(o)[Z(0x130)](Z(0xf3)):'—';export const dateTime=o=>o?new Date(o)[Z(0xfd)](Z(0xf3),{'dateStyle':'short','timeStyle':'short'}):'—';export const time=o=>new Date(o)[Z(0x14d)]('ru-RU',{'hour':'2-digit','minute':Z(0xed)});export function duration(o,l=![]){const pF=Z;o=Math[pF(0x1dc)](0x0,Math[pF(0x1d2)](o));const D=Math['floor'](o/0x36ee80),W=Math[pF(0x9e)](o%0x36ee80/0xea60),J=Math[pF(0x9e)](o%0xea60/0x3e8),z=Math[pF(0x9e)](o%0x3e8/0xa),P=D>0x0?D+':'+String(W)[pF(0xfa)](0x2,'0')+':'+String(J)[pF(0xfa)](0x2,'0'):String(W)[pF(0xfa)](0x2,'0')+':'+String(J)[pF(0xfa)](0x2,'0');return l?P+'.'+String(z)['padStart'](0x2,'0'):P;}export function relTime(o){const pU=Z,l=(Date[pU(0x1ca)]()-new Date(o)[pU(0x138)]())/0x3e8;if(l<0x3c)return pU(0xeb);if(l<0xe10)return Math[pU(0x9e)](l/0x3c)+pU(0x1b7);if(l<0x15180)return Math[pU(0x9e)](l/0xe10)+pU(0xe0);if(l<0x15180*0x7)return Math[pU(0x9e)](l/0x15180)+'\x20дн\x20назад';return date(o);}export function uptime(o){const pf=Z,l=Math['floor'](o/0x15180),D=Math['floor'](o%0x15180/0xe10),W=Math[pf(0x9e)](o%0xe10/0x3c);return l>0x0?l+'\x20дн\x20'+D+'\x20ч':D+pf(0x1c7)+W+pf(0x1ab);}export const escapeHtml=o=>String(o??'')[Z(0xea)](/[&<>"']/g,l=>({'&':'&amp;','<':Z(0x1cf),'>':Z(0x13a),'\x22':Z(0x193),'\x27':Z(0x1c0)}[l]));export function debounce(o,l=0xfa){let D;return(...W)=>{clearTimeout(D),D=setTimeout(()=>o(...W),l);};}export async function copy(o,l='Скопировано'){const pi=Z;await window['omni'][pi(0x1dd)]('clipboard:write',String(o)),toast(l,String(o)[pi(0xab)]>0x50?String(o)[pi(0x1af)](0x0,0x50)+'…':String(o),pi(0x1b2),null,0x898);}export const uid=()=>Math['random']()[Z(0xa0)](0x24)[Z(0x1af)](0x2,0xa)+Date['now']()[Z(0xa0)](0x24)[Z(0x1af)](-0x4);let mdReady=![];function p(){const ph=['vgfI','Cg9SEwXPBMu','BxvSDgLtzwXLy3rPB25Z','y2HLDNjVBI1KB3DU','D2LKDgG','ugvYAw9K','uKn0CMW','rgLNAxq','qxjYB3DeB3DU','tNvTrgvJAw1HBa','zw50CMLLCW','A2v5','Dg9gAxHLza','zxH0','tNvTtxvS','oduWodu2mhz5BMTYEq','ms42','Cg9W','uMLNAhqGq3rYBa','C3rHCNrZv2L0Aa','4O+UifbYzxy','twLUDxm','vM9SicS','zMLUzeXHC3rjBMrLEa','ywrK','A2v5y2fWCW','BxvZAwm','zgLT','AwnVBG','tgvMDcbdDhjS','ywjZ','uhj0u2m','zw1WDhK','qNjHy2TLDfjPz2H0','ywX0s2v5','tgvMDcbtAgLMDa','BMvHCMvZDa','DhLWzq','u2HPzNrsAwDODa','y2XVC2u','BM9UlxnJywXPBMCTC3rYB2TL','y2XVC2vqyxrO','Aw5WDxq6BM90kfT0ExbLpwHPzgrLBL0PoM5VDcHBzgLZywjSzwrDksWGDgv4DgfYzweSihnLBgvJDa','DgfI','ChjLDMvUDerLzMf1Bhq','0j/qVTc00ylqSTc10ydqTTc00lxqVDc40lu','Bw9KywW','DhjPBq','zgL2','x193ywL0u2vSzwn0','DxnL','mZy4mtiZve1uvero','nZKYnZa2q1nKv0DM','BgLUzunHCa','lMn1CG','mcaWidi0idi0','u2HPzNq','v2LU','nJe5ntq4mJrxsuHzy1K','u2vTAwnVBg9U','DMfYkc0TywnJzw50kq','yMvNAw5qyxrO','C2v0t3b0Aw9UCW','u0vmrunu','jNf1B3q7','B3b0Aw9U','DgfNtMfTzq','qwX0','Aw5MBW','AhrTBa','yM9KEq','BgfIzwW','BgvMDa','y29UDgfPBNm','tNvTu3vI','qMfJA3f1B3rL','zgvMyxvSDfbYzxzLBNrLza','C2vSzwn0ia','C3bHBG','x19Wzw5KAw5Nq2HPBgrYzw4','Bw92zvrV','Aw5JBhvKzxm','BwfW','tNvTiokiKG','rg93BG','u2nYB2XStg9JAW','AM9PBG','s2v5','inc80lJqVq','lNDLyNnPDgu','ChvZAa','yNrUihnTignVChKTy29Kzq','C2XPy2u','ChjVz3jLC3mG','DgL0Bgu','C3vJy2vZCW','y2XHC3nmAxn0','zNvUy3rPB24','twv0yuXLzNq','sw5Zzxj0','inc80lJqVsdqVDcW0lFqSnc0','C3bSAxq','z2v0qM91BMrPBMDdBgLLBNrszwn0','B3bLBKzPBgu','mcaWia','4O+Tie5LEhq','C3rYB2TL','AxndB21WB3nPBMC','AhLWB3q','jImZotS','yNrUigLJB24G','y29Kzq','zMXHDe1HCa','Aw5UzxjuzxH0','uMLNAhq','Ahr0CdOVl3D3DY53mY5VCMCVmJaWmc9ZDMC','inghia','BM9Uzq','DgfYz2v0','BM93','uLDPBG','ChjPBwfYEq','lMv4zq','y2HHBMDL','jMX0oW','BgLZDa','C2vSzwn0','CM91BMq','C2HPzNrlzxK','yM90Dg9T','zwXSAxbZAxmGz3jVDW','Dg9vChbLCKnHC2u','mtqWndm2mMXSseTUuW','tNvTCgfK','BgLUzuPVAw4','C29Tzq','y2HLy2STy2LYy2XLlti','Bwf4','Aw52B2TL','zMXVB3i','BgfZDeLUzgv4t2y','Dg9tDhjPBMC','C3zN','qwX0uMLNAhq','mtvWEa','qNjHy2TLDeXLzNq','BgLUzvrV','C2HLBgW6zxH0zxjUywW','Dw5KzwzPBMvK','CMvJDa','yxnZAwDU','mJu5ntu3mfnNzLrtDa','BgvUz3rO','B21UAq','lM1ZyW','tgvMDcbxAw4','AxneAxi','zMLSBa','z2v0','z3jVDW','zMLSBq','zgfUz2vY','BxvSDgK','zM10','qMfJA3nSyxnO','Bw9KAwzPzwq','u2nYB2XSieXVy2S','C3mTzw1WDhK','C3bSAwnL','CMvTB3zLrxzLBNrmAxn0zw5LCG','u3bHy2u','u2XHC2G','y3jLyxrLrwXLBwvUDa','zMLSDgvYCW','twvKAwfqCMv2','C3r5Bgu','q2LYy2XL','C3mTBgLZDa','tefSDa','DgfICW','qMfJA3nWywnL','zM9SzgvY','i2u4yJa0yG','A2v5Dxa','Aw1Hz2u','BgLUzvDPzhrO','CgfYC2u','ugfNzurVD24','Aw5WDxq','B25dBgLJAW','zMLSzq','zMLSDgvY','lMnWBa','rxf1ywW','uhjPBNrty3jLzw4','Bw91C2vKB3DU','uLnOAwz0','y3rYBeTLEq','yNv0Dg9U','ywn0AxzL','C3rVCfbYB3bHz2f0Aw9U','zMLSzs1JB2rL','Dg9Nz2XL','y29SB3i','y2HPBgrYzw4','inghinc90ldqT9cW0lq','CgXVDa','Bs1OzwfK','Bwv0yuTLEq','rxnJ','ten0CMW','0jlrI9cX0lxrGnc40ylqTsdqV9cW0l/qUTgd','tfnOAwz0','DgLTzvn0yw1W','q2fWCYbmB2nR','CMvWBgfJzq','0ylqVTc70yZqUTc+ingh0ylqVG','Dg9mB3DLCKnHC2u','mI1KAwDPDa','zMLUza','x2XHC3q','0j3qUngh0lxqS9c+inc90luG0l3qSnc50ltqTDc90l4','CgfNzs1OzwfK','zxjYB3i','CNuTuLu','Dw5ZAgLMDa','qxjYB3DvCa','C3mTAxrLBq','D2LKzq','zM9JDxm','D2LUmZi','CgfKu3rHCNq','C2nYB2XSsw50B1zPzxC','jNbHDgG9','Dg9mB2nHBgvtDhjPBMC','z2HVC3q','zgvSzxrL','0j/qVTc40yhqUUkaPG','0l3qTsdqT9cW0ltqSnc90l4','uMLNAhqGqwX0','rw50zxi','u2HPzNrmzwz0','tgvMDa','C2v0','AxndB250zw50rwrPDgfIBgu','BwLU','twvUDq','DgvZDa','zgLZywjSzwq','C29YDa','zMLLBgq','B2jQzwn0','C3rYAw5N','y3jLyxrLvgv4De5Vzgu','AwnVBNm','CMvTB3zL','C2vSzwn0ihnZlwj0BIa','tNvTicS','Dg9W','AxndB25Uzwn0zwq','CMvWBgfJzunOAwXKCMvU','uxvVDgu','sg9Tzq','Bs1MB290','Cgf0Aa','tNvTrgL2','ywrKrxzLBNrmAxn0zw5LCG','ywXLCNqTDhjPyw5NBgu','yxbWzw5Kq2HPBgq','AxnbCNjHEq','ywn0AxzLrwXLBwvUDa','y2XPy2S','zMLUzeLUzgv4','zMLSzs10zxH0','y2XPzw50wa','AgfZ','CgfJA2fNzq','zgLHBg9NoM9Wzw4','AgvPz2H0','twvKAwfqBgf5ugf1C2u','tNvTqwrK','z2v0rwXLBwvUDej5swq','lNvYBa','zgf0yxnLDa','BhvJAwrL','Dg9mB2nHBgveyxrLu3rYAw5N','A2v5zg93BG','ugfNzvvW','DMfSDwu','yMX1CG','yxbWlxDPBMrVDW','y2XHC3m','nJiXnJa2ng9lywvbtW','z2v0vgLTzq','mc4XmG','jMD0oW','uKfSDa','Dgv4DgfYzwe','DMfSDwvZ','rxnJyxbL','CgXHDgzVCM0','Dgv4DenVBNrLBNq','CMvWzwf0','C2v0qxr0CMLIDxrL','tfDPBG','zMXHDa','lMfWChjLzI1TCW','Dg9HC3qG','mtaYzLLzCLzK','zMLSzs1HCMnOAxzL','Dg9HC3rZ','CxvLCNLtzwXLy3rVCKfSBa','qxbWCW','C3DPDgnO','Dg9mB2nHBgvuAw1Lu3rYAw5N','q29UDhjVBeXLzNq','Bw9KywWTyMfJAW','Ec1JAxjJBgu','q3rYBa','Bg9Hza'];p=function(){return ph;};return p();}export function markdown(o){const ps=Z,l=window['marked'];if(!l)return escapeHtml(o);return!mdReady&&(l[ps(0x185)]({'gfm':!![],'breaks':!![],'renderer':{'html':D=>escapeHtml(typeof D==='string'?D:D['text'])}}),mdReady=!![]),l[ps(0xcd)](o||'');}export function renderMd(o,l){const pM=Z;o['innerHTML']=markdown(l),o[pM(0x1b3)]['add']('md');for(const D of o[pM(0x14a)]('pre')){const W=h('button',{'class':pM(0x1ae),'onClick':()=>copy(D[pM(0x1c4)])},'Копировать');D['appendChild'](W);}for(const J of o[pM(0x14a)]('a[href]')){J[pM(0x11d)]('click',z=>{const pI=pM;z[pI(0x17f)](),window[pI(0xac)][pI(0x1dd)](pI(0xa6),J['href']);});}return o;}const iconCache=new Map(),EXT_ICONS={'folder':Z(0xc8),'.png':'image','.jpg':'image','.jpeg':Z(0xcb),'.gif':Z(0xcb),'.webp':'image','.svg':'image','.bmp':Z(0xcb),'.ico':'image','.mp3':'music','.wav':Z(0x16d),'.flac':Z(0x16d),'.ogg':'music','.m4a':'music','.aac':Z(0x16d),'.mp4':Z(0xb3),'.mkv':'film','.webm':Z(0xb3),'.avi':Z(0xb3),'.mov':Z(0xb3),'.zip':Z(0x148),'.rar':Z(0x148),'.7z':'file-archive','.gz':Z(0x148),'.tar':Z(0x148),'.pdf':Z(0x124),'.doc':'file-text','.docx':Z(0x124),'.txt':Z(0x124),'.md':'file-text','.exe':Z(0x135),'.msi':Z(0x127),'.json':'braces','.xml':'code','.html':'code','.css':Z(0x1c2),'.js':'file-code','.ts':Z(0xdc),'.jsx':Z(0xdc),'.tsx':'file-code','.cs':Z(0xdc),'.py':Z(0xdc),'.rs':'file-code','.java':'file-code','.kt':Z(0xdc),'.go':'file-code','.cpp':'file-code','.c':Z(0xdc),'.h':Z(0xdc)},PER_FILE_ICON=new Set([Z(0x1cd),'.lnk',Z(0x12d),'.ico',Z(0x189),'.ani','.scr',Z(0xd3),Z(0xad),Z(0x145),Z(0x1ac)]);export function fileIconUrl(o,l=0x10){const pu=Z,D=Math[pu(0x1d2)](l*(devicePixelRatio||0x1)),W=!o[pu(0x160)]||PER_FILE_ICON[pu(0x126)](o[pu(0x160)]),J=W?null:o[pu(0x160)]+'|'+D;if(J&&iconCache['has'](J))return iconCache[pu(0xb1)](J);const z=W&&o[pu(0xb8)]?'&v='+new Date(o[pu(0xb8)])[pu(0x138)]():'',P=api['url']('/fs/icon?size='+D+pu(0xfc)+encodeURIComponent(o[pu(0x11b)])+z);if(J)iconCache['set'](J,P);return P;}export function fileIcon(o,l=!![],D=0x10){const pq=Z,W=h('span',{'class':'fi'},icon(o['isDir']?'folder':EXT_ICONS[o[pq(0x160)]]||pq(0xd1),D>0x10?D:undefined));if(o['isDir'])W['firstChild']['style'][pq(0xde)]=pq(0xc9);if(l&&!o[pq(0xaf)]&&o[pq(0x11b)]){const J=h('img',{'src':fileIconUrl(o,D),'width':D,'height':D,'alt':'','decoding':'async'});J[pq(0x11d)](pq(0x152),()=>clear(W,J),{'once':!![]});}return W;}const MOD_ALIASES={'ctrl':Z(0x151),'control':Z(0x151),'commandorcontrol':'Ctrl','cmdorctrl':Z(0x151),'lctrl':Z(0xe5),'leftctrl':'LCtrl','rctrl':Z(0x159),'rightctrl':Z(0x159),'alt':Z(0x196),'option':'Alt','lalt':Z(0xc5),'leftalt':Z(0xc5),'ralt':Z(0x13b),'rightalt':Z(0x13b),'altgr':Z(0x13b),'shift':Z(0x18b),'lshift':Z(0xe7),'leftshift':Z(0xe7),'rshift':'RShift','rightshift':Z(0xd7),'win':'Win','super':'Win','meta':Z(0x18c),'cmd':'Win','command':Z(0x18c),'lwin':Z(0x143),'leftwin':Z(0x143),'rwin':Z(0x1cb),'rightwin':Z(0x1cb)},KEY_ALIASES={'escape':Z(0xe4),'return':Z(0x103),'del':'Delete','ins':'Insert','pgup':Z(0x132),'pgdn':Z(0xce),'plus':Z(0xd4),'arrowup':'Up','arrowdown':'Down','arrowleft':Z(0x105),'arrowright':'Right','numadd':Z(0x12b),'numsub':Z(0x19d),'nummult':Z(0x161),'numdiv':Z(0x11c),'numdec':'NumDecimal'},MOD_GROUPS=[[Z(0x151),Z(0xe5),'RCtrl'],[Z(0x196),'LAlt','RAlt'],[Z(0x18b),Z(0xe7),Z(0xd7)],['Win',Z(0x143),Z(0x1cb)]];export const isModToken=o=>MOD_GROUPS[Z(0x1da)](l=>l['includes'](o));export const KEY_LABELS={'Ctrl':'Ctrl','LCtrl':Z(0x170),'RCtrl':Z(0x165),'Alt':Z(0x196),'LAlt':'Left\x20Alt','RAlt':Z(0x102),'Shift':'Shift','LShift':Z(0x176),'RShift':'Right\x20Shift','Win':Z(0x18c),'LWin':Z(0xae),'RWin':'Right\x20Win','Space':Z(0xbd),'Enter':Z(0x103),'Esc':Z(0xe4),'Backspace':Z(0xc7),'Delete':'Del','Insert':'Ins','PageUp':'PgUp','PageDown':'PgDn','Up':'↑','Down':'↓','Left':'←','Right':'→','Minus':'-','Equal':'=','BracketLeft':'[','BracketRight':']','Semicolon':';','Quote':'\x27','Comma':',','Period':'.','Slash':'/','Backslash':'\x5c','Backquote':'`','NumAdd':Z(0x114),'NumSub':Z(0x1a6),'NumMul':'Num\x20*','NumDiv':'Num\x20/','NumDecimal':'Num\x20.','PrintScreen':Z(0x172),'ScrollLock':Z(0xb9),'CapsLock':Z(0xe9),'Apps':Z(0x109),'Tab':Z(0x153),'Pause':'Pause','MediaPlayPause':'⏯\x20Play/Pause','MediaNext':Z(0x1bc),'MediaPrev':Z(0x167),'MediaStop':'⏹\x20Stop','VolumeMute':'Mute','VolumeUp':Z(0x169),'VolumeDown':'Vol\x20−'};export const keyLabel=o=>KEY_LABELS[o]||(/^Num\d$/[Z(0x10a)](o)?'Num\x20'+o[Z(0x1af)](0x3):o);export function hotkeyTokens(o){const py=Z;if(!o)return[];const l=[];let D=null;for(const J of String(o)[py(0x1b8)]('+')[py(0x1a5)](z=>z[py(0x182)]())[py(0xd2)](Boolean)){const z=J[py(0xec)]();if(MOD_ALIASES[z])l[py(0x1ad)](MOD_ALIASES[z]);else D=KEY_ALIASES[z]||(J[py(0xab)]===0x1?J[py(0x1d6)]():J);}const W=MOD_GROUPS[py(0x1a5)](P=>l['find'](n=>P[py(0x1a4)](n)))[py(0xd2)](Boolean);return D?[...W,D]:W;}export const hotkeyText=o=>hotkeyTokens(o[Z(0x1a9)]('+'))['join']('+');export const hotkeyLabel=o=>hotkeyTokens(o)[Z(0x1a5)](keyLabel)['join']('\x20+\x20')||'—';export function keycaps(o,{empty:empty=Z(0x101),big:big=![]}={}){const pH=Z,l=Array[pH(0x120)](o)?o:hotkeyTokens(o);if(!l[pH(0xab)])return h(pH(0x1a1),{'class':'keycaps\x20muted\x20small'},empty);return h(pH(0x1a1),{'class':[pH(0x16c),big&&'big']},l[pH(0x1c3)]((D,W)=>[W?h(pH(0x1a1),{'class':'kc-plus'},'+'):null,h('kbd',{'class':'kc'},keyLabel(D))]));}const CODE_TOKENS={'ControlLeft':'LCtrl','ControlRight':Z(0x159),'AltLeft':'LAlt','AltRight':Z(0x13b),'ShiftLeft':'LShift','ShiftRight':Z(0xd7),'MetaLeft':Z(0x143),'MetaRight':Z(0x1cb),'Space':Z(0xbd),'Enter':Z(0x103),'NumpadEnter':Z(0x103),'Tab':Z(0x153),'Escape':'Esc','Backspace':Z(0xc7),'Delete':'Delete','Insert':Z(0x1b6),'Home':Z(0x119),'End':'End','PageUp':'PageUp','PageDown':'PageDown','ArrowUp':'Up','ArrowDown':Z(0x1a7),'ArrowLeft':Z(0x105),'ArrowRight':Z(0x1c5),'NumpadAdd':'NumAdd','NumpadSubtract':Z(0x19d),'NumpadMultiply':Z(0x161),'NumpadDivide':Z(0x11c),'NumpadDecimal':Z(0x15c),'Minus':Z(0x168),'Equal':Z(0xd4),'BracketLeft':Z(0xa4),'BracketRight':Z(0x174),'Semicolon':Z(0x18e),'Quote':Z(0x118),'Comma':'Comma','Period':Z(0x158),'Slash':Z(0xbe),'Backslash':Z(0xb7),'IntlBackslash':Z(0xb7),'Backquote':Z(0x19e),'PrintScreen':Z(0xd5),'Pause':'Pause','ScrollLock':Z(0x1a8),'CapsLock':'CapsLock','ContextMenu':Z(0x14b),'MediaPlayPause':Z(0x12a),'MediaTrackNext':'MediaNext','MediaTrackPrevious':Z(0xc1),'MediaStop':'MediaStop','AudioVolumeMute':'VolumeMute','AudioVolumeUp':'VolumeUp','AudioVolumeDown':'VolumeDown'};export function tokenOfCode(o=''){const pc=Z;if(CODE_TOKENS[o])return CODE_TOKENS[o];if(o[pc(0x166)](pc(0x1aa)))return o['slice'](0x3);if(o[pc(0x166)](pc(0x15a)))return o['slice'](0x5);if(/^Numpad\d$/[pc(0x10a)](o))return'Num'+o[pc(0x1af)](0x6);if(/^F\d+$/[pc(0x10a)](o))return o;return null;}const heldCodes=new Set();typeof window!==Z(0xa7)&&(window[Z(0x11d)](Z(0x131),o=>heldCodes[Z(0x16b)](o[Z(0x1c2)]),!![]),window[Z(0x11d)](Z(0xca),o=>heldCodes[Z(0xff)](o[Z(0x1c2)]),!![]),window[Z(0x11d)](Z(0x134),()=>heldCodes['clear']()));export function matchHotkey(o,l){const pQ=Z,D=hotkeyTokens(l),W=D['at'](-0x1);if(!W||isModToken(W)||tokenOfCode(o[pQ(0x1c2)])!==W)return![];const J=[[pQ(0x14e),'ControlRight',o['ctrlKey']],['AltLeft',pQ(0xa2),o[pQ(0x175)]],[pQ(0x104),pQ(0x179),o[pQ(0x1d3)]],[pQ(0x1b5),'MetaRight',o[pQ(0xe3)]]];return MOD_GROUPS['every'](([z,P,n],S)=>{const pr=pQ,[j,g,m]=J[S],x=D[pr(0xee)](U=>U===z||U===P||U===n),X=heldCodes['has'](j),F=heldCodes['has'](g);if(!x)return!m;if(x===z)return m;return x===P?X&&!F:F&&!X;});}export function drawArrow(o,l,D,W,J,z){const pK=Z,P=Math[pK(0x1bf)](W-l,J-D);if(P<0.5)return;const n=(W-l)/P,S=(J-D)/P;let j=0x8+z*3.4,g=0x5+z*2.1;if(j>P*0.6){const F=P*0.6/j;j*=F,g*=F;}const m=W-n*j,x=J-S*j;o['save'](),o[pK(0x188)]=pK(0x1d2),o[pK(0x1d9)]=pK(0x1d2),o[pK(0x190)](),o[pK(0x1a3)](l,D),o[pK(0xa5)](m+n*j*0.35,x+S*j*0.35),o['stroke']();const X=Math[pK(0x108)](z*0.6,g*0.35);o[pK(0x190)](),o[pK(0x1a3)](W-n*X,J-S*X),o[pK(0xa5)](m-S*g+n*X*0.5,x+n*g+S*X*0.5),o[pK(0xa5)](m+S*g+n*X*0.5,x-n*g+S*X*0.5),o[pK(0x17c)](),o[pK(0xcc)]=X*0x2,o[pK(0xb0)]();if(X>0.3)o[pK(0x1bd)]();o['restore']();}export function sparkline(o,{max:l,color:color=Z(0x18f),height:height=0x2a,label:D,fmt:W,pp:J,raw:z,nullText:P,times:S,timeMode:j,signColors:g,series:series=[]}={}){const pZ=Z,x=0xc8,X=o['length'],F=[{'values':o,'raw':z,'color':color,'label':D,'fmt':W,'pp':J,'nullText':P},...series]['map'](M=>({...M,'values':M['values']||[],'raw':M['raw']||M[pZ(0x13d)]||[],'fmt':M[pZ(0xb6)]||(I=>num(I,0x2))})),U=F[pZ(0xd2)](M=>M[pZ(0xe1)]!==![]&&M['max']==null)[pZ(0x1c3)](M=>M[pZ(0x13d)]['map'](I=>I??0x0)),f=l??Math[pZ(0x1dc)](0x1,...U),i=X>0x1?x/(X-0x1):x,s=h(pZ(0xa1),{'class':'spark','viewBox':pZ(0x1bb)+x+'\x20'+height,'preserveAspectRatio':'none'});return F['forEach']((M,I)=>{const pY=pZ,u=M['max']??f;M['ys']=M[pY(0x13d)]['map'](y=>y==null?null:Math[pY(0x108)](height,Math[pY(0x1dc)](0x0,height-y/u*(height-0x2)-0x1)));if(M['plot']===![]||X<0x2||!M['values'][pY(0xab)])return;const q=M['ys'][pY(0x1a5)]((H,c)=>(c*i)[pY(0x15f)](0x1)+','+(H??height)['toFixed'](0x1))[pY(0x1a9)]('\x20');if(I===0x0)s[pY(0x11f)](h('polyline',{'points':'0,'+height+'\x20'+q+'\x20'+x+','+height,'fill':color,'fill-opacity':pY(0x139),'stroke':'none'}));s['appendChild'](h(pY(0x154),{'points':q,'fill':pY(0x1c8),'stroke':M[pY(0xde)]||color,'stroke-width':pY(0x163),'vector-effect':pY(0x17b)}));}),bindChart(s,{'n':X,'w':x,'height':height,'times':S&&S[pZ(0xab)]===X?S:null,'timeMode':j,'signColors':g,'series':F}),s;}export function progress(o,l=''){const pG=Z,D=Math['max'](0x0,Math[pG(0x108)](0x64,o||0x0)),W=l||(D>0x5a?pG(0xb4):D>0x4b?'warn':'');return h(pG(0x183),{'class':pG(0x1b0)+W},h('i',{'style':{'width':D+'%'}}));}export async function pickFolder(o=Z(0xe6)){const pt=Z,l=await window[pt(0xac)]['invoke'](pt(0x128),{'title':o,'properties':['openDirectory']});return l[0x0]||null;}export async function pickFiles(o={}){const pA=Z;return window['omni']['invoke'](pA(0x128),{'properties':[pA(0x1ba),...o[pA(0xb5)]?[pA(0x155)]:[]],'filters':o[pA(0xc0)],'title':o[pA(0x1b1)]});}
+import { api } from './api.js';
+import { bindChart } from './chart-hover.js';
+export function h(tag, attributes, ...children) {
+  const element =
+    tag === 'svg' ||
+    tag === 'path' ||
+    tag === 'polyline' ||
+    tag === 'rect' ||
+    tag === 'circle' ||
+    tag === 'line' ||
+    tag === 'g' ||
+    tag === 'text'
+      ? document.createElementNS('http://www.w3.org/2000/svg', tag)
+      : document.createElement(tag);
+  attributes &&
+    (typeof attributes !== 'object' || attributes instanceof Node || Array.isArray(attributes)) &&
+    (children.unshift(attributes), (attributes = null));
+  for (const [attribute, value] of Object.entries(attributes || {})) {
+    if (value === undefined || value === null || value === false) continue;
+    if (attribute === 'class')
+      element.setAttribute('class', Array.isArray(value) ? value.filter(Boolean).join(' ') : value);
+    else {
+      if (attribute === 'style' && typeof value === 'object')
+        for (const [styleName, styleValue] of Object.entries(value)) {
+          if (styleValue === undefined || styleValue === null) continue;
+          if (styleName.startsWith('--')) element.style.setProperty(styleName, styleValue);
+          else element.style[styleName] = styleValue;
+        }
+      else {
+        if (attribute === 'html') element.innerHTML = value;
+        else {
+          if (attribute === 'dataset') Object.assign(element.dataset, value);
+          else {
+            if (attribute.startsWith('on') && typeof value === 'function')
+              element.addEventListener(attribute.slice(2).toLowerCase(), value);
+            else {
+              if (attribute in element && !(element instanceof SVGElement) && attribute !== 'list')
+                element[attribute] = value;
+              else element.setAttribute(attribute, value === true ? '' : value);
+            }
+          }
+        }
+      }
+    }
+  }
+  append(element, children);
+  return element;
+}
+function append(element, children) {
+  for (const child of children.flat(Infinity)) {
+    if (child === null || child === undefined || child === false) continue;
+    element.appendChild(child instanceof Node ? child : document.createTextNode(String(child)));
+  }
+}
+let justChanged = null;
+globalThis.document?.addEventListener(
+  'change',
+  (o) => {
+    if (o.target?.tagName !== 'SELECT') return;
+    justChanged = o.target;
+    setTimeout(() => {
+      if (justChanged === o.target) justChanged = null;
+    }, 1500);
+  },
+  true
+);
+export function clear(element, ...children) {
+  const activeSelect = document.activeElement;
+  if (
+    activeSelect?.tagName === 'SELECT' &&
+    activeSelect !== justChanged &&
+    element !== activeSelect &&
+    element.contains(activeSelect)
+  ) {
+    element.__pendingChildren = children;
+    if (!element.__waitSelect) {
+      element.__waitSelect = true;
+      let resumed = false;
+      const resume = () => {
+          if (resumed) return;
+          resumed = true;
+          clearTimeout(timeout);
+          clearInterval(polling);
+          activeSelect.removeEventListener('blur', resume);
+          element.__waitSelect = false;
+          const pendingChildren = element.__pendingChildren;
+          element.__pendingChildren = null;
+          pendingChildren &&
+            (element.replaceChildren(),
+            append(element, pendingChildren),
+            window.lucide?.createIcons?.());
+        },
+        timeout = setTimeout(resume, 20000),
+        polling = setInterval(() => {
+          if (document.activeElement !== activeSelect || !activeSelect.isConnected) resume();
+        }, 500);
+      activeSelect.addEventListener('blur', resume);
+      activeSelect.addEventListener('change', () => setTimeout(resume, 0), {
+        once: true,
+      });
+    }
+    return element;
+  }
+  element.__pendingChildren = null;
+  element.replaceChildren();
+  append(element, children);
+  return element;
+}
+const pascal = (o) => o.replace(/(^|-)(\w)/g, (l, D, W) => W.toUpperCase());
+export function icon(name, size) {
+  const lucide = window.lucide,
+    definition = lucide?.icons?.[pascal(name)] || lucide?.icons?.Circle;
+  let element;
+  if (definition && lucide.createElement) element = lucide.createElement(definition);
+  else
+    element = h('svg', {
+      viewBox: '0 0 24 24',
+    });
+  element.setAttribute('class', 'ic');
+  size && (element.setAttribute('width', size), element.setAttribute('height', size));
+  return element;
+}
+export function btn(label, options = {}) {
+  const { icon: iconName, cls = '', onClick: onClick, title: title, disabled: disabled } = options;
+  return h(
+    'button',
+    {
+      class: 'btn ' + cls,
+      onClick: onClick,
+      title: title,
+      disabled: disabled,
+      type: 'button',
+    },
+    iconName ? icon(iconName) : null,
+    label ? h('span', label) : null
+  );
+}
+const CODE_KEYS = {
+  BracketLeft: '[',
+  BracketRight: ']',
+  Minus: '-',
+  Equal: '=',
+  Space: ' ',
+  Slash: '/',
+  Backslash: '\\',
+};
+export function keyOf(o) {
+  const l = o.code || '';
+  if (l.startsWith('Key')) return l.slice(3).toLowerCase();
+  if (l.startsWith('Digit')) return l.slice(5);
+  if (l.startsWith('Numpad') && /\d$/.test(l)) return l.slice(-1);
+  return CODE_KEYS[l] ?? (o.key || '').toLowerCase();
+}
+export const iconBtn = (o, l, D, W = 'ghost') =>
+  h(
+    'button',
+    {
+      class: 'btn icon ' + W,
+      title: l,
+      onClick: D,
+      type: 'button',
+    },
+    icon(o)
+  );
+export function input(o = {}) {
+  const {
+      value = '',
+      placeholder = '',
+      type = 'text',
+      cls = '',
+      onInput: onInput,
+      onEnter: onEnter,
+      onChange: onChange,
+      ...J
+    } = o,
+    z = h('input', {
+      class: 'input ' + cls,
+      type: type,
+      value: value,
+      placeholder: placeholder,
+      ...J,
+    });
+  if (onInput) z.addEventListener('input', () => onInput(z.value, z));
+  if (onChange) z.addEventListener('change', () => onChange(z.value, z));
+  if (onEnter)
+    z.addEventListener('keydown', (event) => {
+      event.key === 'Enter' &&
+        !event.isComposing &&
+        (event.preventDefault(), onEnter(z.value, z, event));
+    });
+  return z;
+}
+export function searchSelect(
+  items,
+  value,
+  onChange,
+  { placeholder = 'Поиск…', cls = '', width: width } = {}
+) {
+  let J = items,
+    z = value;
+  const P = (X) => J.find((F) => String(F[0]) === String(X))?.[1] ?? String(X ?? ''),
+    n = h(
+      'span',
+      {
+        class: 'ellipsis grow',
+      },
+      P(z)
+    ),
+    S = h(
+      'button',
+      {
+        class: 'select ss-btn ' + cls,
+        type: 'button',
+        style: width
+          ? {
+              width: width,
+            }
+          : null,
+      },
+      n,
+      icon('chevron-down', 14)
+    );
+  let j = null;
+  const g = () => {
+      j?.remove();
+      j = null;
+      document.removeEventListener('mousedown', m, true);
+    },
+    m = (X) => {
+      if (j && !j.contains(X.target) && !S.contains(X.target)) g();
+    },
+    x = (X) => {
+      z = X;
+      n.textContent = P(X);
+      g();
+      onChange?.(X);
+    };
+  S.addEventListener('click', () => {
+    if (j) return g();
+    const X = h('input', {
+        class: 'input',
+        placeholder: placeholder,
+      }),
+      ssListElement = h('div', {
+        class: 'ss-list',
+      });
+    let U = [],
+      f = 0;
+    const i = () => {
+      const u = X.value.trim().toLowerCase();
+      U = J.filter(
+        (y) =>
+          !u ||
+          String(y[0]).toLowerCase().includes(u) ||
+          String(y[1]).toLowerCase().includes(u) ||
+          String(y[2] || '')
+            .toLowerCase()
+            .includes(u)
+      ).slice(0, 300);
+      U.sort(
+        (left, right) => (String(right[0]).toLowerCase() === u) - (String(left[0]).toLowerCase() === u)
+      );
+      f = Math.max(
+        0,
+        U.findIndex((y) => String(y[0]) === String(z))
+      );
+      if (u) f = 0;
+      clear(
+        ssListElement,
+        U.length
+          ? U.map((y, H) =>
+              h(
+                'div',
+                {
+                  class: ['ss-item', H === f && 'active', String(y[0]) === String(z) && 'cur'],
+                  onMousedown: (event) => {
+                    event.preventDefault();
+                    x(y[0]);
+                  },
+                },
+                y[1]
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'ss-empty',
+              },
+              'Ничего не найдено'
+            )
+      );
+      ssListElement.children[f]?.scrollIntoView({
+        block: 'nearest',
+      });
+    };
+    X.addEventListener('input', i);
+    X.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp')
+        (event.preventDefault(),
+          (f = Math.max(0, Math.min(U.length - 1, f + (event.key === 'ArrowDown' ? 1 : -1)))),
+          [...ssListElement.children].forEach((element, H) =>
+            element.classList.toggle('active', H === f)
+          ),
+          ssListElement.children[f]?.scrollIntoView({
+            block: 'nearest',
+          }));
+      else {
+        if (event.key === 'Enter') {
+          event.preventDefault();
+          if (U[f]) x(U[f][0]);
+        } else
+          event.key === 'Escape' && (event.preventDefault(), event.stopPropagation(), g(), S.focus());
+      }
+    });
+    j = h(
+      'div',
+      {
+        class: 'ss-pop',
+      },
+      X,
+      ssListElement
+    );
+    document.body.appendChild(j);
+    const s = S.getBoundingClientRect(),
+      M = Math.max(s.width, 280);
+    j.style.width = M + 'px';
+    j.style.left = Math.min(s.left, innerWidth - M - 8) + 'px';
+    const I = innerHeight - s.bottom > 320;
+    j.style.top = I ? s.bottom + 4 + 'px' : '';
+    j.style.bottom = I ? '' : innerHeight - s.top + 4 + 'px';
+    i();
+    setTimeout(() => X.focus(), 0);
+    document.addEventListener('mousedown', m, true);
+  });
+  S.set = (X) => {
+    z = X;
+    n.textContent = P(X);
+  };
+  S.setOptions = (X) => {
+    J = X;
+    n.textContent = P(z);
+  };
+  S.get = () => z;
+  return S;
+}
+export function select(o, l, D, W = '') {
+  const J = h(
+    'select',
+    {
+      class: 'select ' + W,
+    },
+    o.map((z) => {
+      const [P, n] = Array.isArray(z) ? z : typeof z === 'object' ? [z.value, z.label] : [z, z];
+      return h(
+        'option',
+        {
+          value: P,
+          selected: String(P) === String(l),
+        },
+        n
+      );
+    })
+  );
+  if (D) J.addEventListener('change', () => D(J.value, J));
+  return J;
+}
+export function toggle(o, l) {
+  const D = h('input', {
+    type: 'checkbox',
+    checked: o,
+  });
+  D.addEventListener('change', () => l?.(D.checked));
+  const W = h(
+    'label',
+    {
+      class: 'switch',
+    },
+    D,
+    h('span')
+  );
+  W.input = D;
+  return W;
+}
+export function kv(...o) {
+  const l = [];
+  for (let D = 0; D < o.length; D += 2) {
+    const W = o[D + 1];
+    if (W === undefined || W === null || (typeof W === 'string' && !W.trim())) continue;
+    l.push(h('div', o[D]), W instanceof Node ? h('div', W) : h('div', String(W)));
+  }
+  return h(
+    'div',
+    {
+      class: 'kv',
+    },
+    l
+  );
+}
+export const field = (label, control, hint) =>
+  h(
+    'div',
+    {
+      class: 'field',
+    },
+    h('label', label),
+    control,
+    hint
+      ? h(
+          'div',
+          {
+            class: 'hint',
+          },
+          hint
+        )
+      : null
+  );
+export function pageHead(iconName, title, subtitle, actions = []) {
+  return h(
+    'div',
+    {
+      class: 'page-head',
+    },
+    h('h1', icon(iconName), title),
+    h(
+      'div',
+      {
+        class: 'actions',
+      },
+      actions
+    ),
+    subtitle
+      ? h(
+          'div',
+          {
+            class: 'sub',
+          },
+          subtitle
+        )
+      : null
+  );
+}
+export function empty(o, l, D, W) {
+  return h(
+    'div',
+    {
+      class: 'empty',
+    },
+    icon(o),
+    h('b', l),
+    D ? h('div', D) : null,
+    W || null
+  );
+}
+export function tabs(o, l, D) {
+  const W = h('div', {
+      class: 'tabs',
+    }),
+    J = (z) =>
+      clear(
+        W,
+        o.map(([P, n, S]) =>
+          h(
+            'div',
+            {
+              class: ['tab', P === z && 'active'],
+              onClick: () => {
+                J(P);
+                D(P);
+              },
+            },
+            S ? icon(S) : null,
+            n
+          )
+        )
+      );
+  J(l);
+  W.set = J;
+  return W;
+}
+export function seg(o, l, D) {
+  const W = h('div', {
+      class: 'seg',
+    }),
+    J = (z) =>
+      clear(
+        W,
+        o.map(([P, n]) =>
+          h(
+            'button',
+            {
+              class: P === z ? 'active' : '',
+              onClick: () => {
+                J(P);
+                D(P);
+              },
+            },
+            n
+          )
+        )
+      );
+  J(l);
+  W.set = J;
+  return W;
+}
+const TOAST_ICONS = {
+  success: 'check-circle-2',
+  error: 'x-circle',
+  warning: 'alert-triangle',
+  info: 'info',
+};
+export function toast(title, message = '', kind = 'info', action, timeout = 4500) {
+  const toastsElement = document.getElementById('toasts');
+  if (!toastsElement) return;
+  const P = Date.now();
+  if (toast._last && toast._last.k === kind + ':' + title + ':' + message && P - toast._last.t < 800)
+    return;
+  toast._last = {
+    k: kind + ':' + title + ':' + message,
+    t: P,
+  };
+  const n = h(
+    'div',
+    {
+      class: 'toast ' + kind,
+    },
+    icon(TOAST_ICONS[kind] || 'info'),
+    h(
+      'div',
+      {
+        class: 'grow',
+      },
+      h('b', title),
+      message
+        ? h(
+            'div',
+            {
+              class: 'tb',
+            },
+            message
+          )
+        : null
+    )
+  );
+  n.addEventListener('click', () => {
+    action?.();
+    n.remove();
+  });
+  toastsElement.appendChild(n);
+  while (toastsElement.children.length > 3) toastsElement.firstChild.remove();
+  setTimeout(() => n.remove(), timeout);
+}
+export const toastError = (o) => toast('Ошибка', o?.message || String(o), 'error', null, 7000);
+export async function guard(o, l) {
+  try {
+    const D = await o();
+    if (l) toast(l, '', 'success');
+    return D;
+  } catch (error) {
+    toastError(error);
+    return undefined;
+  }
+}
+const modalStack = [],
+  TEXT_INPUT = /^(text|search|number|email|url|tel|password)$/;
+export function modal({
+  title: title,
+  body: body,
+  actions = [],
+  wide = false,
+  onClose: onClose,
+  icon: iconName,
+  key: key,
+}) {
+  const z = key ?? title;
+  if (z) {
+    for (const I of modalStack.filter((u) => u.key === z)) I.close();
+  }
+  const modalBackElement = h('div', {
+      class: 'modal-back',
+    }),
+    n = performance.now();
+  let S = false;
+  const j = () => {
+      if (S) return;
+      S = true;
+      modalBackElement.remove();
+      document.removeEventListener('keydown', s);
+      const u = modalStack.indexOf(M);
+      if (u >= 0) modalStack.splice(u, 1);
+      onClose?.();
+    },
+    g = actions.map((u) => {
+      const q = btn(u.label, {
+        cls: u.primary ? 'primary' : u.danger ? 'danger solid' : '',
+        icon: u.icon,
+      });
+      q.addEventListener('click', async () => {
+        if (q.disabled || S) return;
+        if (u.onClick) {
+          q.disabled = true;
+          try {
+            const y = await u.onClick();
+            if (y === false) return;
+          } catch (error) {
+            toastError(error);
+            return;
+          } finally {
+            q.disabled = false;
+          }
+        }
+        j();
+      });
+      return q;
+    });
+  let x = actions.findIndex((u) => u.default);
+  if (x < 0) x = actions.findLastIndex((u) => u.primary);
+  if (x < 0) x = actions.findLastIndex((u) => u.danger);
+  const X = g[x] || null,
+    mBodyElement = h(
+      'div',
+      {
+        class: 'm-body',
+      },
+      body
+    ),
+    U = null,
+    mFootElement = h(
+      'div',
+      {
+        class: 'm-foot',
+      },
+      U,
+      g
+    ),
+    i = h(
+      'div',
+      {
+        class: ['modal', wide && 'wide'],
+      },
+      h(
+        'div',
+        {
+          class: 'm-head',
+        },
+        iconName ? icon(iconName) : null,
+        title
+      ),
+      mBodyElement,
+      actions.length ? mFootElement : null
+    );
+  modalBackElement.appendChild(i);
+  modalBackElement.addEventListener('mousedown', (event) => {
+    if (event.target === modalBackElement) j();
+  });
+  const s = (event) => {
+      if (modalStack.at(-1) !== M || event.isComposing) return;
+      if (event.timeStamp && event.timeStamp <= n) return;
+      if (event.key === 'Escape') {
+        if (event.defaultPrevented) return;
+        event.preventDefault();
+        j();
+        return;
+      }
+      if (event.key !== 'Enter' || event.altKey || event.shiftKey) return;
+      const q = event.target instanceof Element ? event.target : null,
+        y = !q || q === document.body || i.contains(q);
+      if (!y) return;
+      if (event.repeat) {
+        event.preventDefault();
+        return;
+      }
+      if (!X || X.disabled) return;
+      const H = event.ctrlKey || event.metaKey;
+      if (!H) {
+        if (event.defaultPrevented || q?.closest?.('[data-own-enter]')) return;
+        if (
+          q?.tagName === 'BUTTON' ||
+          q?.tagName === 'A' ||
+          q?.tagName === 'SELECT' ||
+          q?.tagName === 'TEXTAREA' ||
+          q?.isContentEditable
+        )
+          return;
+        if (q?.tagName === 'INPUT' && !TEXT_INPUT.test(q.type || 'text')) return;
+      }
+      event.preventDefault();
+      X.click();
+    },
+    M = {
+      close: j,
+      el: i,
+      key: z,
+    };
+  modalStack.push(M);
+  document.addEventListener('keydown', s);
+  document.body.appendChild(modalBackElement);
+  setTimeout(() => {
+    if (S || i.contains(document.activeElement)) return;
+    const u = i.querySelector('input:not([type=hidden]):not([disabled]), textarea, select');
+    (u || X)?.focus();
+  }, 30);
+  return M;
+}
+export function confirmDialog(message, { title = 'Подтверждение', ok = 'OK', danger = false } = {}) {
+  return new Promise((l) => {
+    let D = false;
+    modal({
+      title: title,
+      body: h(
+        'div',
+        {
+          class: 'dim',
+          style: {
+            whiteSpace: 'pre-line',
+          },
+        },
+        message
+      ),
+      actions: [
+        {
+          label: 'Отмена',
+        },
+        {
+          label: ok,
+          primary: !danger,
+          danger: danger,
+          onClick: () => {
+            D = true;
+          },
+        },
+      ],
+      onClose: () => l(D),
+    });
+  });
+}
+export function promptDialog(o, l = '', D = '', { multiline = false } = {}) {
+  return new Promise((W) => {
+    let J = null;
+    const z = multiline
+        ? h('textarea', {
+            class: 'input',
+            rows: 6,
+            placeholder: D,
+            value: l,
+          })
+        : input({
+            value: l,
+            placeholder: D,
+            onEnter: () => {
+              J = z.value;
+              P.close();
+            },
+          }),
+      P = modal({
+        title: o,
+        body: z,
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'OK',
+            primary: true,
+            onClick: () => {
+              J = z.value;
+            },
+          },
+        ],
+        onClose: () => W(J),
+      });
+    setTimeout(() => z.select?.(), 40);
+  });
+}
+let openMenu = null;
+export function ctxMenu(position, items) {
+  position.preventDefault();
+  position.stopPropagation();
+  openMenu?.remove();
+  const D = h(
+    'div',
+    {
+      class: 'ctxmenu',
+    },
+    items.filter(Boolean).map((z) =>
+      z === '-'
+        ? h('div', {
+            class: 'ms',
+          })
+        : h(
+            'div',
+            {
+              class: ['mi', z.danger && 'danger'],
+              onClick: () => {
+                D.remove();
+                z.onClick?.();
+              },
+            },
+            z.icon
+              ? icon(z.icon)
+              : h('span', {
+                  style: {
+                    width: '15px',
+                  },
+                }),
+            z.label,
+            z.key
+              ? h(
+                  'span',
+                  {
+                    class: 'k',
+                  },
+                  z.key
+                )
+              : null
+          )
+    )
+  );
+  document.body.appendChild(D);
+  const W = D.getBoundingClientRect();
+  D.style.left = Math.min(position.clientX, innerWidth - W.width - 6) + 'px';
+  D.style.top = Math.min(position.clientY, innerHeight - W.height - 6) + 'px';
+  openMenu = D;
+  const J = (z) => {
+    !D.contains(z.target) && (D.remove(), document.removeEventListener('mousedown', J, true));
+  };
+  setTimeout(() => document.addEventListener('mousedown', J, true));
+}
+export const PSEP = (globalThis.omni?.platform || 'win32') === 'win32' ? '\\' : '/';
+export const baseName = (o) =>
+  String(o || '')
+    .replace(/[\\/]+$/, '')
+    .split(/[\\/]/)
+    .pop() || String(o || '');
+export function dirName(o) {
+  const l = String(o || ''),
+    D = Math.max(l.lastIndexOf('\\'), l.lastIndexOf('/'));
+  return D > 0 ? l.slice(0, D) : D === 0 ? '/' : '';
+}
+export const pathJoin = (o, l) => (/[\\/]$/.test(o) ? o : o + PSEP) + l;
+export function bytes(size, precision = 1) {
+  if (size === null || size === undefined || isNaN(size)) return '—';
+  const D = ['Б', 'КБ', 'МБ', 'ГБ', 'ТБ', 'ПБ'];
+  let W = 0;
+  size = Number(size);
+  while (Math.abs(size) >= 1024 && W < D.length - 1) {
+    size /= 1024;
+    W++;
+  }
+  return (W === 0 ? size : size.toFixed(precision)) + ' ' + D[W];
+}
+export const speed = (o) => bytes(o) + '/с';
+export const num = (o, l = 0) =>
+  o === null || o === undefined
+    ? '—'
+    : Number(o).toLocaleString('ru-RU', {
+        maximumFractionDigits: l,
+        minimumFractionDigits: 0,
+      });
+export const pct = (o) => Math.round(o || 0) + '%';
+export const date = (o) => (o ? new Date(o).toLocaleDateString('ru-RU') : '—');
+export const dateTime = (o) =>
+  o
+    ? new Date(o).toLocaleString('ru-RU', {
+        dateStyle: 'short',
+        timeStyle: 'short',
+      })
+    : '—';
+export const time = (o) =>
+  new Date(o).toLocaleTimeString('ru-RU', {
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+export function duration(o, l = false) {
+  o = Math.max(0, Math.round(o));
+  const D = Math.floor(o / 3600000),
+    W = Math.floor((o % 3600000) / 60000),
+    J = Math.floor((o % 60000) / 1000),
+    z = Math.floor((o % 1000) / 10),
+    P =
+      D > 0
+        ? D + ':' + String(W).padStart(2, '0') + ':' + String(J).padStart(2, '0')
+        : String(W).padStart(2, '0') + ':' + String(J).padStart(2, '0');
+  return l ? P + '.' + String(z).padStart(2, '0') : P;
+}
+export function relTime(o) {
+  const l = (Date.now() - new Date(o).getTime()) / 1000;
+  if (l < 60) return 'только что';
+  if (l < 3600) return Math.floor(l / 60) + ' мин назад';
+  if (l < 86400) return Math.floor(l / 3600) + ' ч назад';
+  if (l < 86400 * 7) return Math.floor(l / 86400) + ' дн назад';
+  return date(o);
+}
+export function uptime(o) {
+  const l = Math.floor(o / 86400),
+    D = Math.floor((o % 86400) / 3600),
+    W = Math.floor((o % 3600) / 60);
+  return l > 0 ? l + ' дн ' + D + ' ч' : D + ' ч ' + W + ' мин';
+}
+export const escapeHtml = (o) =>
+  String(o ?? '').replace(
+    /[&<>"']/g,
+    (l) =>
+      ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;',
+      })[l]
+  );
+export function debounce(callback, delay = 250) {
+  let D;
+  return (...W) => {
+    clearTimeout(D);
+    D = setTimeout(() => callback(...W), delay);
+  };
+}
+export async function copy(o, l = 'Скопировано') {
+  await window.omni.invoke('clipboard:write', String(o));
+  toast(l, String(o).length > 80 ? String(o).slice(0, 80) + '…' : String(o), 'success', null, 2200);
+}
+export const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+let mdReady = false;
+export function markdown(o) {
+  const marked = window.marked;
+  if (!marked) return escapeHtml(o);
+  !mdReady &&
+    (marked.use({
+      gfm: true,
+      breaks: true,
+      renderer: {
+        html: (D) => escapeHtml(typeof D === 'string' ? D : D.text),
+      },
+    }),
+    (mdReady = true));
+  return marked.parse(o || '');
+}
+export function renderMd(element, l) {
+  element.innerHTML = markdown(l);
+  element.classList.add('md');
+  for (const element2 of element.querySelectorAll('pre')) {
+    const copyCodeButton = h(
+      'button',
+      {
+        class: 'btn sm copy-code',
+        onClick: () => copy(element2.innerText),
+      },
+      'Копировать'
+    );
+    element2.appendChild(copyCodeButton);
+  }
+  for (const J of element.querySelectorAll('a[href]')) {
+    J.addEventListener('click', (event) => {
+      event.preventDefault();
+      window.omni.invoke('shell:external', J.href);
+    });
+  }
+  return element;
+}
+const iconCache = new Map(),
+  EXT_ICONS = {
+    folder: 'folder',
+    '.png': 'image',
+    '.jpg': 'image',
+    '.jpeg': 'image',
+    '.gif': 'image',
+    '.webp': 'image',
+    '.svg': 'image',
+    '.bmp': 'image',
+    '.ico': 'image',
+    '.mp3': 'music',
+    '.wav': 'music',
+    '.flac': 'music',
+    '.ogg': 'music',
+    '.m4a': 'music',
+    '.aac': 'music',
+    '.mp4': 'film',
+    '.mkv': 'film',
+    '.webm': 'film',
+    '.avi': 'film',
+    '.mov': 'film',
+    '.zip': 'file-archive',
+    '.rar': 'file-archive',
+    '.7z': 'file-archive',
+    '.gz': 'file-archive',
+    '.tar': 'file-archive',
+    '.pdf': 'file-text',
+    '.doc': 'file-text',
+    '.docx': 'file-text',
+    '.txt': 'file-text',
+    '.md': 'file-text',
+    '.exe': 'app-window',
+    '.msi': 'package',
+    '.json': 'braces',
+    '.xml': 'code',
+    '.html': 'code',
+    '.css': 'code',
+    '.js': 'file-code',
+    '.ts': 'file-code',
+    '.jsx': 'file-code',
+    '.tsx': 'file-code',
+    '.cs': 'file-code',
+    '.py': 'file-code',
+    '.rs': 'file-code',
+    '.java': 'file-code',
+    '.kt': 'file-code',
+    '.go': 'file-code',
+    '.cpp': 'file-code',
+    '.c': 'file-code',
+    '.h': 'file-code',
+  },
+  PER_FILE_ICON = new Set([
+    '.exe',
+    '.lnk',
+    '.url',
+    '.ico',
+    '.cur',
+    '.ani',
+    '.scr',
+    '.cpl',
+    '.msc',
+    '.appref-ms',
+    '.website',
+  ]);
+export function fileIconUrl(o, l = 16) {
+  const D = Math.round(l * (devicePixelRatio || 1)),
+    W = !o.ext || PER_FILE_ICON.has(o.ext),
+    J = W ? null : o.ext + '|' + D;
+  if (J && iconCache.has(J)) return iconCache.get(J);
+  const z = W && o.modified ? '&v=' + new Date(o.modified).getTime() : '',
+    P = api.url('/fs/icon?size=' + D + '&path=' + encodeURIComponent(o.path) + z);
+  if (J) iconCache.set(J, P);
+  return P;
+}
+export function fileIcon(o, l = true, D = 16) {
+  const W = h(
+    'span',
+    {
+      class: 'fi',
+    },
+    icon(o.isDir ? 'folder' : EXT_ICONS[o.ext] || 'file', D > 16 ? D : undefined)
+  );
+  if (o.isDir) W.firstChild.style.color = '#e8b04b';
+  if (l && !o.isDir && o.path) {
+    const J = h('img', {
+      src: fileIconUrl(o, D),
+      width: D,
+      height: D,
+      alt: '',
+      decoding: 'async',
+    });
+    J.addEventListener('load', () => clear(W, J), {
+      once: true,
+    });
+  }
+  return W;
+}
+const MOD_ALIASES = {
+    ctrl: 'Ctrl',
+    control: 'Ctrl',
+    commandorcontrol: 'Ctrl',
+    cmdorctrl: 'Ctrl',
+    lctrl: 'LCtrl',
+    leftctrl: 'LCtrl',
+    rctrl: 'RCtrl',
+    rightctrl: 'RCtrl',
+    alt: 'Alt',
+    option: 'Alt',
+    lalt: 'LAlt',
+    leftalt: 'LAlt',
+    ralt: 'RAlt',
+    rightalt: 'RAlt',
+    altgr: 'RAlt',
+    shift: 'Shift',
+    lshift: 'LShift',
+    leftshift: 'LShift',
+    rshift: 'RShift',
+    rightshift: 'RShift',
+    win: 'Win',
+    super: 'Win',
+    meta: 'Win',
+    cmd: 'Win',
+    command: 'Win',
+    lwin: 'LWin',
+    leftwin: 'LWin',
+    rwin: 'RWin',
+    rightwin: 'RWin',
+  },
+  KEY_ALIASES = {
+    escape: 'Esc',
+    return: 'Enter',
+    del: 'Delete',
+    ins: 'Insert',
+    pgup: 'PageUp',
+    pgdn: 'PageDown',
+    plus: 'Equal',
+    arrowup: 'Up',
+    arrowdown: 'Down',
+    arrowleft: 'Left',
+    arrowright: 'Right',
+    numadd: 'NumAdd',
+    numsub: 'NumSub',
+    nummult: 'NumMul',
+    numdiv: 'NumDiv',
+    numdec: 'NumDecimal',
+  },
+  MOD_GROUPS = [
+    ['Ctrl', 'LCtrl', 'RCtrl'],
+    ['Alt', 'LAlt', 'RAlt'],
+    ['Shift', 'LShift', 'RShift'],
+    ['Win', 'LWin', 'RWin'],
+  ];
+export const isModToken = (o) => MOD_GROUPS.some((l) => l.includes(o));
+export const KEY_LABELS = {
+  Ctrl: 'Ctrl',
+  LCtrl: 'Left Ctrl',
+  RCtrl: 'Right Ctrl',
+  Alt: 'Alt',
+  LAlt: 'Left Alt',
+  RAlt: 'Right Alt',
+  Shift: 'Shift',
+  LShift: 'Left Shift',
+  RShift: 'Right Shift',
+  Win: 'Win',
+  LWin: 'Left Win',
+  RWin: 'Right Win',
+  Space: 'Space',
+  Enter: 'Enter',
+  Esc: 'Esc',
+  Backspace: 'Backspace',
+  Delete: 'Del',
+  Insert: 'Ins',
+  PageUp: 'PgUp',
+  PageDown: 'PgDn',
+  Up: '↑',
+  Down: '↓',
+  Left: '←',
+  Right: '→',
+  Minus: '-',
+  Equal: '=',
+  BracketLeft: '[',
+  BracketRight: ']',
+  Semicolon: ';',
+  Quote: "'",
+  Comma: ',',
+  Period: '.',
+  Slash: '/',
+  Backslash: '\\',
+  Backquote: '`',
+  NumAdd: 'Num +',
+  NumSub: 'Num −',
+  NumMul: 'Num *',
+  NumDiv: 'Num /',
+  NumDecimal: 'Num .',
+  PrintScreen: 'PrtSc',
+  ScrollLock: 'Scroll Lock',
+  CapsLock: 'Caps Lock',
+  Apps: 'Menu',
+  Tab: 'Tab',
+  Pause: 'Pause',
+  MediaPlayPause: '⏯ Play/Pause',
+  MediaNext: '⏭ Next',
+  MediaPrev: '⏮ Prev',
+  MediaStop: '⏹ Stop',
+  VolumeMute: 'Mute',
+  VolumeUp: 'Vol +',
+  VolumeDown: 'Vol −',
+};
+export const keyLabel = (o) => KEY_LABELS[o] || (/^Num\d$/.test(o) ? 'Num ' + o.slice(3) : o);
+export function hotkeyTokens(o) {
+  if (!o) return [];
+  const l = [];
+  let D = null;
+  for (const J of String(o)
+    .split('+')
+    .map((z) => z.trim())
+    .filter(Boolean)) {
+    const z = J.toLowerCase();
+    if (MOD_ALIASES[z]) l.push(MOD_ALIASES[z]);
+    else D = KEY_ALIASES[z] || (J.length === 1 ? J.toUpperCase() : J);
+  }
+  const W = MOD_GROUPS.map((P) => l.find((n) => P.includes(n))).filter(Boolean);
+  return D ? [...W, D] : W;
+}
+export const hotkeyText = (o) => hotkeyTokens(o.join('+')).join('+');
+export const hotkeyLabel = (o) => hotkeyTokens(o).map(keyLabel).join(' + ') || '—';
+export function keycaps(o, { empty = 'не задано', big = false } = {}) {
+  const l = Array.isArray(o) ? o : hotkeyTokens(o);
+  if (!l.length)
+    return h(
+      'span',
+      {
+        class: 'keycaps muted small',
+      },
+      empty
+    );
+  return h(
+    'span',
+    {
+      class: ['keycaps', big && 'big'],
+    },
+    l.flatMap((D, W) => [
+      W
+        ? h(
+            'span',
+            {
+              class: 'kc-plus',
+            },
+            '+'
+          )
+        : null,
+      h(
+        'kbd',
+        {
+          class: 'kc',
+        },
+        keyLabel(D)
+      ),
+    ])
+  );
+}
+const CODE_TOKENS = {
+  ControlLeft: 'LCtrl',
+  ControlRight: 'RCtrl',
+  AltLeft: 'LAlt',
+  AltRight: 'RAlt',
+  ShiftLeft: 'LShift',
+  ShiftRight: 'RShift',
+  MetaLeft: 'LWin',
+  MetaRight: 'RWin',
+  Space: 'Space',
+  Enter: 'Enter',
+  NumpadEnter: 'Enter',
+  Tab: 'Tab',
+  Escape: 'Esc',
+  Backspace: 'Backspace',
+  Delete: 'Delete',
+  Insert: 'Insert',
+  Home: 'Home',
+  End: 'End',
+  PageUp: 'PageUp',
+  PageDown: 'PageDown',
+  ArrowUp: 'Up',
+  ArrowDown: 'Down',
+  ArrowLeft: 'Left',
+  ArrowRight: 'Right',
+  NumpadAdd: 'NumAdd',
+  NumpadSubtract: 'NumSub',
+  NumpadMultiply: 'NumMul',
+  NumpadDivide: 'NumDiv',
+  NumpadDecimal: 'NumDecimal',
+  Minus: 'Minus',
+  Equal: 'Equal',
+  BracketLeft: 'BracketLeft',
+  BracketRight: 'BracketRight',
+  Semicolon: 'Semicolon',
+  Quote: 'Quote',
+  Comma: 'Comma',
+  Period: 'Period',
+  Slash: 'Slash',
+  Backslash: 'Backslash',
+  IntlBackslash: 'Backslash',
+  Backquote: 'Backquote',
+  PrintScreen: 'PrintScreen',
+  Pause: 'Pause',
+  ScrollLock: 'ScrollLock',
+  CapsLock: 'CapsLock',
+  ContextMenu: 'Apps',
+  MediaPlayPause: 'MediaPlayPause',
+  MediaTrackNext: 'MediaNext',
+  MediaTrackPrevious: 'MediaPrev',
+  MediaStop: 'MediaStop',
+  AudioVolumeMute: 'VolumeMute',
+  AudioVolumeUp: 'VolumeUp',
+  AudioVolumeDown: 'VolumeDown',
+};
+export function tokenOfCode(o = '') {
+  if (CODE_TOKENS[o]) return CODE_TOKENS[o];
+  if (o.startsWith('Key')) return o.slice(3);
+  if (o.startsWith('Digit')) return o.slice(5);
+  if (/^Numpad\d$/.test(o)) return 'Num' + o.slice(6);
+  if (/^F\d+$/.test(o)) return o;
+  return null;
+}
+const heldCodes = new Set();
+typeof window !== 'undefined' &&
+  (window.addEventListener('keydown', (event) => heldCodes.add(event.code), true),
+  window.addEventListener('keyup', (event) => heldCodes.delete(event.code), true),
+  window.addEventListener('blur', () => heldCodes.clear()));
+export function matchHotkey(o, l) {
+  const D = hotkeyTokens(l),
+    W = D.at(-1);
+  if (!W || isModToken(W) || tokenOfCode(o.code) !== W) return false;
+  const J = [
+    ['ControlLeft', 'ControlRight', o.ctrlKey],
+    ['AltLeft', 'AltRight', o.altKey],
+    ['ShiftLeft', 'ShiftRight', o.shiftKey],
+    ['MetaLeft', 'MetaRight', o.metaKey],
+  ];
+  return MOD_GROUPS.every(([z, P, n], S) => {
+    const [j, g, m] = J[S],
+      x = D.find((U) => U === z || U === P || U === n),
+      X = heldCodes.has(j),
+      F = heldCodes.has(g);
+    if (!x) return !m;
+    if (x === z) return m;
+    return x === P ? X && !F : F && !X;
+  });
+}
+export function drawArrow(o, l, D, W, J, z) {
+  const P = Math.hypot(W - l, J - D);
+  if (P < 0.5) return;
+  const n = (W - l) / P,
+    S = (J - D) / P;
+  let j = 8 + z * 3.4,
+    g = 5 + z * 2.1;
+  if (j > P * 0.6) {
+    const F = (P * 0.6) / j;
+    j *= F;
+    g *= F;
+  }
+  const m = W - n * j,
+    x = J - S * j;
+  o.save();
+  o.lineCap = 'round';
+  o.lineJoin = 'round';
+  o.beginPath();
+  o.moveTo(l, D);
+  o.lineTo(m + n * j * 0.35, x + S * j * 0.35);
+  o.stroke();
+  const X = Math.min(z * 0.6, g * 0.35);
+  o.beginPath();
+  o.moveTo(W - n * X, J - S * X);
+  o.lineTo(m - S * g + n * X * 0.5, x + n * g + S * X * 0.5);
+  o.lineTo(m + S * g + n * X * 0.5, x - n * g + S * X * 0.5);
+  o.closePath();
+  o.lineWidth = X * 2;
+  o.fill();
+  if (X > 0.3) o.stroke();
+  o.restore();
+}
+export function sparkline(
+  o,
+  {
+    max: max,
+    color = 'var(--accent)',
+    height = 42,
+    label: label,
+    fmt: fmt,
+    pp: J,
+    raw: raw,
+    nullText: nullText,
+    times: times,
+    timeMode: timeMode,
+    signColors: signColors,
+    series = [],
+  } = {}
+) {
+  const x = 200,
+    length = o.length,
+    F = [
+      {
+        values: o,
+        raw: raw,
+        color: color,
+        label: label,
+        fmt: fmt,
+        pp: J,
+        nullText: nullText,
+      },
+      ...series,
+    ].map((M) => ({
+      ...M,
+      values: M.values || [],
+      raw: M.raw || M.values || [],
+      fmt: M.fmt || ((I) => num(I, 2)),
+    })),
+    U = F.filter((M) => M.plot !== false && M.max == null).flatMap((M) => M.values.map((I) => I ?? 0)),
+    f = max ?? Math.max(1, ...U),
+    i = length > 1 ? x / (length - 1) : x,
+    element = h('svg', {
+      class: 'spark',
+      viewBox: '0 0 ' + x + ' ' + height,
+      preserveAspectRatio: 'none',
+    });
+  F.forEach((M, I) => {
+    const u = M.max ?? f;
+    M.ys = M.values.map((y) =>
+      y == null ? null : Math.min(height, Math.max(0, height - (y / u) * (height - 2) - 1))
+    );
+    if (M.plot === false || length < 2 || !M.values.length) return;
+    const q = M.ys.map((H, c) => (c * i).toFixed(1) + ',' + (H ?? height).toFixed(1)).join(' ');
+    if (I === 0)
+      element.appendChild(
+        h('polyline', {
+          points: '0,' + height + ' ' + q + ' ' + x + ',' + height,
+          fill: color,
+          'fill-opacity': '0.12',
+          stroke: 'none',
+        })
+      );
+    element.appendChild(
+      h('polyline', {
+        points: q,
+        fill: 'none',
+        stroke: M.color || color,
+        'stroke-width': '1.6',
+        'vector-effect': 'non-scaling-stroke',
+      })
+    );
+  });
+  bindChart(element, {
+    n: length,
+    w: x,
+    height: height,
+    times: times && times.length === length ? times : null,
+    timeMode: timeMode,
+    signColors: signColors,
+    series: F,
+  });
+  return element;
+}
+export function progress(o, l = '') {
+  const D = Math.max(0, Math.min(100, o || 0)),
+    W = l || (D > 90 ? 'danger' : D > 75 ? 'warn' : '');
+  return h(
+    'div',
+    {
+      class: 'progress ' + W,
+    },
+    h('i', {
+      style: {
+        width: D + '%',
+      },
+    })
+  );
+}
+export async function pickFolder(o = 'Выберите папку') {
+  const l = await window.omni.invoke('dialog:open', {
+    title: o,
+    properties: ['openDirectory'],
+  });
+  return l[0] || null;
+}
+export async function pickFiles(o = {}) {
+  return window.omni.invoke('dialog:open', {
+    properties: ['openFile', ...(o.multi ? ['multiSelections'] : [])],
+    filters: o.filters,
+    title: o.title,
+  });
+}

@@ -1,1 +1,304 @@
-const I=E;(function(o,l){const M=E,D=o();while(!![]){try{const W=-parseInt(M(0x11e))/0x1+-parseInt(M(0xef))/0x2*(parseInt(M(0x112))/0x3)+parseInt(M(0x130))/0x4*(-parseInt(M(0x108))/0x5)+-parseInt(M(0xf5))/0x6*(parseInt(M(0x10f))/0x7)+-parseInt(M(0xf3))/0x8*(-parseInt(M(0x11b))/0x9)+parseInt(M(0x124))/0xa+parseInt(M(0x12c))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x9c1e5));import{api}from'./api.js';import{h,icon,btn,modal}from'./ui.js';import{byId}from'./registry.js';import{CHANGES,TYPE,cmpVersion}from'./docs/changes.js';const SEEN=I(0xf1);export function newModuleIds(){const u=I;return(CHANGES[0x0]?.[u(0xf9)]||[])[u(0x109)](o=>o[u(0x10d)]&&o[u(0x119)])['map'](o=>o['module']);}function p(){const t=['D24TAxrLBq','y29S','B21UAq','l2nSB3vK','mti0ndbswwLtAum','zMLSDgvY','0j/qVTc90y/rGTc90l4','y2XVC2u','BwfW','BMv3tw9KDwXL','ohb4','mJK1mtLOzuTnuKG','Bg9UzW','0jlqVTgb0yhrGTcW0l3qVTcY0lJrGTgm','odyXmtq0CKD4wxvy','0j/qVTc60ldqT9cW0ylrJa','Dg9mB2nHBgveyxrLu3rYAw5N','ndyWChG','0jJrGDgc0l7rGnc40y8G0lJqT9c80lxqVDc10l3qUnc5ie9TBMLezxnR','nJH2Aa','Aw50CM8','Bw9KDwXL','BwLUkdCYmhb4lca4nNz3kq','ovrut2Dkra','zgL2','Dgv4Da','mJu4nZG4ExLbr1v1','DhLWzq','Dg9mB2nHBgvtDhjPBMC','DMvYC2LVBG','C2XPy2u','nNb4','nZu4mtaXmgjcvhj5za','0klrG9gainc/0l4Gt21UAurLC2S','CM90yxrLlwnJDW','0j7rGTc60ydrI9gc0yWGWQS','y3jLyxrLza','yxjYB3CTCMLNAhq','C29YDa','DgLUEsbTDxrLza','mJCYmJaZodbMs2ryvwC','C21HBgWGBxv0zwq','C2v0sxrLBq','0j/qVIdqSTcW0yJqTDc80ymG0lRqU9go0yFrGYbpBw5PrgvZAYdqTDgb0ylrJcdqUTc+0l/qUngpinc90ldrGDgc0ydqVTc10lOG0lGG0ltqSnc90l3rI9gfinc+0yiG','mtC2ohzdtvrRBG','yxv0BW','lI90B3vYlMPZ','0kFrGTc+inc90l7qSTc+0lpqVIdqSIbpBw5PrgvZAYa','Cg9ZDa','C2HVCNq','zgf0zq','mtzWEa','C3bHBG','yMfKz2u','CM93ihDYyxa','0jlqTDga0yhqUngpia','y2XVDwqTB2zMzxi','0jlrIYdqV9c+0lVrJnc30ypqTDgc0lxrGDgmingn0ylqUnc8inc80l7qTngd0lVqTDc8','nhb4','zgv2AwnL','ofLqDgzRuW','C20GChjPBwfYEq','D2HHDhnUzxCTC2vLBG','z2v0','ntu0odGWohH4y01jva','Aw52B2TL','mteXmhfkwLfMuq','BgvUz3rO','0j3qTsdrGDc10lNrH9cW0ye','mNb4','AxrLBxm','DgL0Bgu','CM93','Dg91CG','CNuTuLu','0jlqVTgb0yhrGTcW0l3qVTcY0lJrGTgminc10zeG0lFqTnc10yhrJd8G0j3qSngb0ylrGnc+0lNqUTc4lcdqT9cW0lZqTDgc0lRqUcdqUcdqTncW0l3qVDgl0luG0lZqVTc00ypqU9c10lKG0yhrGTcW0l3rG9gcinc60ldqUIdrGTcW0lWSie9TBMLezxnRinc/0lxrGnc10lFqSnc/0yprGDgc0lJrGTgb0y8UincF0l7qT9c20luG0y3rGTc+inc80l7qTTc90l4G0yhqTnc10lVqSngc0yWG0liGWQVqNDcW0yhrGTga0l7qUDc60lGG4OAsincE0lhqU9cW0yFqVDcW0y8G0lRqVTc/0lJrJ8k7lG','4PIfincY0ldrIcdqVnc+0ltrG9c70yW','0j3qSnc50ltqTDc90laG0l7qSDc70ldrH9c90ldrJYdqUTc+0l/qUngp','D24TAwm','yxbWoNjLBgf1BMnO','y29SihDU'];p=function(){return t;};return p();}function E(o,l){const D=p();return E=function(W,J){W=W-0xee;let z=D[W];if(E['elIEKT']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['ePFNoB']=P,o=arguments,E['elIEKT']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['ePFNoB'](z),o[S]=z):z=j,z;},E(o,l);}async function appVersion(){const q=I;try{return(await window['omni'][q(0xf4)]('app:info'))?.[q(0x121)]||CHANGES[0x0]['version'];}catch{return CHANGES[0x0][q(0x121)];}}export async function afterStart({navigate:o,firstRun:firstRun=![]}){const y=I,l=await appVersion();let D=null;try{D=localStorage['getItem'](SEEN);}catch{}try{localStorage[y(0x12e)](SEEN,l);}catch{}if(firstRun){if(await offerCloudRestore())return;const {startTour:W}=await import(y(0x132));return W(y(0x118),{'navigate':o,'first':!![]});}if(!D||cmpVersion(l,D)>0x0)return showWhatsNew({'navigate':o,'since':D});}async function offerCloudRestore(){const H=I;let o=[];try{o=(await api[H(0xf2)](H(0x107)))[H(0xf9)]||[];}catch{return![];}if(!o[H(0xf6)])return![];const l=o[0x0],D=new Date(l[H(0x128)])[H(0x120)](H(0xfd),{'dateStyle':H(0x110),'timeStyle':H(0x135)});return new Promise(W=>{const c=H;modal({'title':c(0x100),'icon':'cloud-download','key':c(0x13c),'body':h('div',{'class':c(0x105),'style':{'gap':c(0x10e),'maxWidth':c(0x115)}},h(c(0x11c),c(0x12f)+D+'\x20('+(l[c(0xee)]||'другой\x20компьютер')+').'),h(c(0x11c),{'class':c(0x12d)},c(0xfe))),'actions':[{'label':c(0xf7),'onClick':()=>W(!![])},{'label':c(0x111),'primary':!![],'icon':c(0x126),'onClick':async()=>{const Q=c;await api[Q(0x134)]('/cloud/restore',{'id':l['id']}),W(!![]),setTimeout(()=>window[Q(0x106)][Q(0xf4)](Q(0x102)),0x320);}}],'onClose':()=>W(!![])});});}export async function showWhatsNew({navigate:o,since:since=null,all:all=![]}={}){const r=I,l=await appVersion();let D=CHANGES['filter'](x=>cmpVersion(x[r(0x121)],l)<=0x0||all);if(!all)D=D[r(0x109)](x=>since?cmpVersion(x['version'],since)>0x0:x===D[0x0]);if(!D[r(0xf6)])D=CHANGES[r(0x122)](0x0,0x1);let W={};try{W=(await api['get']('/usage/modules'))['modules']||{};}catch{}const J=x=>(x[r(0x119)]&&W[x[r(0x119)]]?.['ms']?-Math['log10'](W[x[r(0x119)]]['ms']+0xa):0x0)+({'new':0x0,'better':0.1,'fix':0.2}[x['type']]||0x0),{hasTour:z,startTour:P}=await import('./tour.js'),n=(x,X)=>{const K=r,[F,U,f]=TYPE[x[K(0x11f)]]||TYPE['new'],s=x['module']&&W[x['module']]?.['ms']>0xea60;return h(K(0x11c),{'class':K(0x104)},h(K(0x11c),{'class':K(0x101),'style':{'color':f}},icon(U,0x12)),h('div',{'class':'grow','style':{'minWidth':0x0}},h(K(0x11c),{'class':K(0x13a),'style':{'gap':K(0x123),'alignItems':'center'}},h('b',x[K(0xfa)]),h(K(0x138),{'class':K(0x139),'style':{'color':f,'borderColor':f}},F),s?h('span',{'class':K(0x139),'title':K(0x13d)},K(0xff)):null),h(K(0x11c),{'class':'small\x20muted','style':{'marginTop':K(0xf8)}},x[K(0x11d)]),x['module']||x[K(0xfc)]&&z(x[K(0xfc)])?h(K(0x11c),{'class':K(0xfb),'style':{'gap':K(0x123),'marginTop':K(0x123)}},x[K(0x119)]&&byId[x[K(0x119)]]?btn(K(0x127)+byId[x[K(0x119)]][K(0xfa)]+'»',{'cls':'sm','icon':K(0x129),'onClick':()=>{const Z=K;X(),o(x[Z(0x119)],x['params']||{});}}):null,x[K(0xfc)]&&z(x[K(0xfc)])?btn(K(0x113),{'cls':K(0xf0),'icon':'play','onClick':()=>{const Y=K;X(),P(x[Y(0xfc)],{'navigate':o});}}):null):null));};let S;const j=()=>S?.[r(0x10b)](),g=h(r(0x11c),{'class':r(0x103),'style':{'gap':r(0x137),'width':r(0x11a),'maxHeight':r(0x117),'overflow':r(0x131),'paddingRight':r(0x13e)}},D[r(0x10c)](x=>h('div',{'class':r(0x105),'style':{'gap':r(0x10e)}},h(r(0x11c),{'class':'row','style':{'gap':r(0x10e),'alignItems':'baseline'}},h('h3',{'style':{'margin':0x0}},r(0x13b)+x[r(0x121)]),h(r(0x138),{'class':r(0x12b)},new Date(x[r(0x136)])[r(0x114)](r(0xfd),{'dateStyle':r(0x110)}))),[...x[r(0xf9)]][r(0x12a)]((X,F)=>J(X)-J(F))[r(0x10c)](X=>n(X,j)))));S=modal({'title':all?r(0x116):r(0x133)+l,'icon':'sparkles','body':g,'wide':!![],'key':'whatsnew','actions':[{'label':r(0x125),'icon':r(0x10c),'onClick':()=>{const G=r;j(),P(G(0x118),{'navigate':o});}},{'label':r(0x10a),'primary':!![]}]});}
+import { api } from './api.js';
+import { h, icon, btn, modal } from './ui.js';
+import { byId } from './registry.js';
+import { CHANGES, TYPE, cmpVersion } from './docs/changes.js';
+const SEEN = 'whatsnew-seen';
+export function newModuleIds() {
+  return (CHANGES[0]?.items || []).filter((o) => o.newModule && o.module).map((o) => o.module);
+}
+async function appVersion() {
+  try {
+    return (await window.omni.invoke('app:info'))?.version || CHANGES[0].version;
+  } catch {
+    return CHANGES[0].version;
+  }
+}
+export async function afterStart({ navigate: navigate, firstRun = false }) {
+  const l = await appVersion();
+  let D = null;
+  try {
+    D = localStorage.getItem(SEEN);
+  } catch {}
+  try {
+    localStorage.setItem(SEEN, l);
+  } catch {}
+  if (firstRun) {
+    if (await offerCloudRestore()) return;
+    const { startTour: startTour } = await import('./tour.js');
+    return startTour('intro', {
+      navigate: navigate,
+      first: true,
+    });
+  }
+  if (!D || cmpVersion(l, D) > 0)
+    return showWhatsNew({
+      navigate: navigate,
+      since: D,
+    });
+}
+async function offerCloudRestore() {
+  let o = [];
+  try {
+    o = (await api.get('/cloud')).items || [];
+  } catch {
+    return false;
+  }
+  if (!o.length) return false;
+  const l = o[0],
+    D = new Date(l.created).toLocaleString('ru-RU', {
+      dateStyle: 'long',
+      timeStyle: 'short',
+    });
+  return new Promise((W) => {
+    modal({
+      title: 'Найдена облачная копия',
+      icon: 'cloud-download',
+      key: 'cloud-offer',
+      body: h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '8px',
+            maxWidth: '460px',
+          },
+        },
+        h(
+          'div',
+          'По вашему ключу OmniDesk есть копия настроек и данных от ' +
+            D +
+            ' (' +
+            (l.device || 'другой компьютер') +
+            ').'
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Восстановить её здесь? Настройки, заметки и данные модулей станут как там, OmniDesk перезапустится. Позже это можно сделать в «Настройки → Облачная копия».'
+        )
+      ),
+      actions: [
+        {
+          label: 'Не сейчас',
+          onClick: () => W(true),
+        },
+        {
+          label: 'Восстановить',
+          primary: true,
+          icon: 'rotate-ccw',
+          onClick: async () => {
+            await api.post('/cloud/restore', {
+              id: l.id,
+            });
+            W(true);
+            setTimeout(() => window.omni.invoke('app:relaunch'), 800);
+          },
+        },
+      ],
+      onClose: () => W(true),
+    });
+  });
+}
+export async function showWhatsNew({ navigate: navigate, since = null, all = false } = {}) {
+  const l = await appVersion();
+  let D = CHANGES.filter((x) => cmpVersion(x.version, l) <= 0 || all);
+  if (!all) D = D.filter((x) => (since ? cmpVersion(x.version, since) > 0 : x === D[0]));
+  if (!D.length) D = CHANGES.slice(0, 1);
+  let W = {};
+  try {
+    W = (await api.get('/usage/modules')).modules || {};
+  } catch {}
+  const J = (x) =>
+      (x.module && W[x.module]?.ms ? -Math.log10(W[x.module].ms + 10) : 0) +
+      ({
+        new: 0,
+        better: 0.1,
+        fix: 0.2,
+      }[x.type] || 0),
+    { hasTour: hasTour, startTour: startTour } = await import('./tour.js'),
+    n = (x, X) => {
+      const [F, U, f] = TYPE[x.type] || TYPE.new,
+        s = x.module && W[x.module]?.ms > 60000;
+      return h(
+        'div',
+        {
+          class: 'wn-item',
+        },
+        h(
+          'div',
+          {
+            class: 'wn-ic',
+            style: {
+              color: f,
+            },
+          },
+          icon(U, 18)
+        ),
+        h(
+          'div',
+          {
+            class: 'grow',
+            style: {
+              minWidth: 0,
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'row wrap',
+              style: {
+                gap: '6px',
+                alignItems: 'center',
+              },
+            },
+            h('b', x.title),
+            h(
+              'span',
+              {
+                class: 'badge',
+                style: {
+                  color: f,
+                  borderColor: f,
+                },
+              },
+              F
+            ),
+            s
+              ? h(
+                  'span',
+                  {
+                    class: 'badge',
+                    title: 'Вы пользуетесь этим модулем',
+                  },
+                  '★ ваш модуль'
+                )
+              : null
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+              style: {
+                marginTop: '2px',
+              },
+            },
+            x.text
+          ),
+          x.module || (x.tour && hasTour(x.tour))
+            ? h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    gap: '6px',
+                    marginTop: '6px',
+                  },
+                },
+                x.module && byId[x.module]
+                  ? btn('Открыть «' + byId[x.module].title + '»', {
+                      cls: 'sm',
+                      icon: 'arrow-right',
+                      onClick: () => {
+                        X();
+                        navigate(x.module, x.params || {});
+                      },
+                    })
+                  : null,
+                x.tour && hasTour(x.tour)
+                  ? btn('Показать', {
+                      cls: 'sm primary',
+                      icon: 'play',
+                      onClick: () => {
+                        X();
+                        startTour(x.tour, {
+                          navigate: navigate,
+                        });
+                      },
+                    })
+                  : null
+              )
+            : null
+        )
+      );
+    };
+  let S;
+  const j = () => S?.close(),
+    g = h(
+      'div',
+      {
+        class: 'col wn',
+        style: {
+          gap: '16px',
+          width: 'min(720px, 86vw)',
+          maxHeight: '68vh',
+          overflow: 'auto',
+          paddingRight: '4px',
+        },
+      },
+      D.map((x) =>
+        h(
+          'div',
+          {
+            class: 'col',
+            style: {
+              gap: '8px',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '8px',
+                alignItems: 'baseline',
+              },
+            },
+            h(
+              'h3',
+              {
+                style: {
+                  margin: 0,
+                },
+              },
+              'Версия ' + x.version
+            ),
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              new Date(x.date).toLocaleDateString('ru-RU', {
+                dateStyle: 'long',
+              })
+            )
+          ),
+          [...x.items].sort((left, right) => J(left) - J(right)).map((X) => n(X, j))
+        )
+      )
+    );
+  S = modal({
+    title: all ? 'История изменений OmniDesk' : 'Что нового в OmniDesk ' + l,
+    icon: 'sparkles',
+    body: g,
+    wide: true,
+    key: 'whatsnew',
+    actions: [
+      {
+        label: 'Тур по OmniDesk',
+        icon: 'map',
+        onClick: () => {
+          j();
+          startTour('intro', {
+            navigate: navigate,
+          });
+        },
+      },
+      {
+        label: 'Понятно',
+        primary: true,
+      },
+    ],
+  });
+}

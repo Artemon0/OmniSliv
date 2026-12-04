@@ -1,1 +1,508 @@
-const X=E;(function(o,l){const x=E,D=o();while(!![]){try{const W=parseInt(x(0x146))/0x1+-parseInt(x(0x19c))/0x2*(parseInt(x(0x188))/0x3)+-parseInt(x(0x16c))/0x4+parseInt(x(0x182))/0x5*(-parseInt(x(0x141))/0x6)+parseInt(x(0x179))/0x7+-parseInt(x(0x195))/0x8*(-parseInt(x(0x149))/0x9)+-parseInt(x(0x145))/0xa*(-parseInt(x(0x1cc))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x7bf7b));import{initApi,api,settings}from'./api.js';import{initTheme}from'./theme.js';import{h,clear,icon}from'./ui.js';const root=document[X(0x191)]('cp');let items=[],sel=0x0,hwnd=0x0,q='',day=X(0x151),kind=X(0x151),days=[];const pad=o=>String(o)['padStart'](0x2,'0'),key=o=>o[X(0x196)]()+'-'+pad(o[X(0x156)]()+0x1)+'-'+pad(o[X(0x1a7)]()),shift=o=>{const F=X,l=new Date();return l[F(0x199)](l[F(0x1a7)]()-o),key(l);};function dayTitle(o){const U=X;if(o===shift(0x0))return U(0x1aa);if(o===shift(0x1))return'Вчера';const [l,D,W]=o[U(0x148)]('-')[U(0x18d)](Number);return new Date(l,D-0x1,W)[U(0x18e)](U(0x1b8),{'weekday':'short','day':U(0x153),'month':U(0x144),...l!==new Date()['getFullYear']()?{'year':'numeric'}:{}});}const time=o=>o?new Date(o)[X(0x14e)](X(0x1b8),{'hour':X(0x1ad),'minute':X(0x1ad)}):'',search=h(X(0x163),{'class':X(0x1a4),'placeholder':X(0x176),'spellcheck':![],'onInput':o=>{const f=X;q=o['target'][f(0x19a)],sel=0x0,load();}}),datePick=h(X(0x163),{'type':X(0x168),'class':X(0x18a),'title':'Выбрать\x20день','onChange':o=>{const i=X;o[i(0x185)][i(0x19a)]&&(day=o[i(0x185)]['value'],sel=0x0,renderChips(),load());}}),chips=h(X(0x177),{'class':'cp-chips'}),kinds=h(X(0x177),{'class':'cp-kinds'}),list=h(X(0x177),{'class':'cp-list'}),foot=h(X(0x177),{'class':X(0x1bf)}),viewer=h(X(0x177),{'class':X(0x1be),'hidden':!![]});clear(root,h(X(0x177),{'class':'cp-head'},icon(X(0x1a5)),search),h(X(0x177),{'class':X(0x15f)},chips,datePick),kinds,list,foot,viewer);const ocrCache=new Map(),ocrObserver=new IntersectionObserver(o=>{const s=X;for(const l of o){if(!l['isIntersecting'])continue;ocrObserver[s(0x189)](l[s(0x185)]),fillOcr(l[s(0x185)]);}},{'root':list,'rootMargin':X(0x14d)});async function ocrOf(o){const M=X;if(o[M(0x194)]!=null)return o[M(0x194)];const l=o[M(0x168)]+'/'+o['id'];if(!ocrCache['has'](l))ocrCache[M(0x164)](l,api['get']('/clipboard/'+o[M(0x168)]+'/'+o['id']+M(0x183))['then'](D=>D[M(0x187)]||'')[M(0x18b)](()=>''));return o[M(0x194)]=await ocrCache[M(0x1c9)](l),o[M(0x194)];}async function fillOcr(o){const I=X,l=items[+o[I(0x171)]['i']];if(l)await ocrOf(l);}function p(){const w=['Bwf4','y3aTBwv0yq','DgvZDa','y3aTC2vHCMnO','y2XPCgjVyxjKlwXPC3q','y3aTEM9VBq','z2v0rgf0zq','Bg9Hza','y3aTDgH1Bwi','0khqTDcZ0l7qTnc90y8','yMXVyG','C2vHCMnO','mI1KAwDPDa','z3jVDW','Dg9KyxK','A2v5zg93BG','l2nSAxbIB2fYzc8','y3jLyxrLswnVBNm','0klqTDc60yhrGG','B2jZzxj2zq','0jhrG9ge0lxrGcdqVTcX0lZqTDc90laG0l/rG9gb0yi','EM9VBs1PBG','rw50zxi','CNuTuLu','yNv0Dg9U','AM9PBG','y3aTyM9KEq','CMvZDwX0','yxbW','y3aTDMLLDW','y3aTzM9VDa','BhvJAwrL','CgLUBMvKvg9W','CMvZB2X2zq','0jRqSnga0ylqUnc90lRqUa','zMLSzxm','0j/qVTgb0lZqVTgc0ydqTDgc0yWG0lRrGngd0l/qVDc+icJqV9ga0l7qSDc10lSP','Cg9ZDa','y3aTBNvT','y3aTzgf5','z2v0','ChjLDMvUDerLzMf1Bhq','B25SB2fK','ndK1rgH1ugvJ','lMnWlwL0zw0','y3aTAxrLBq','Dgv4DenVBNrLBNq','y3aTy2HPCcbVBG','D2vLAW','C29YDa','CMvWBgfJzunOAwXKCMvU','ChvZAa','nNjYCfv4Dq','l2nSAxbIB2fYzc9Wyxn0zt9OD25Kpq','rxnJyxbL','Bg9UzW','mZm3mJKWserSzvrf','mtu1ndjUsufvDfq','ywrKrxzLBNrmAxn0zw5LCG','C3bSAxq','mtHzExjOv1m','A2v5','4OAr4OAtincY0yVqSDc+0ya','CMvHzefZrgf0yvvsta','mJaWChG','Dg9mB2nHBgvuAw1Lu3rYAw5N','B3rOzxi','0khqSDga0l7rGDc40ylrJcdqTnc10l3rJa','ywXS','imk3ia','BNvTzxjPyW','Aw52B2TL','y3aTDgv4Da','z2v0tw9UDgG','Bgf6Eq','BgvUz3rO','rxnJ','C2nYB2XSvg9W','C2vS','0j3qSnc30ldqTa','zNvSBa','DgLTzq','y3aTzMLSDgvYCW','y3aTCgLU','l2nSAxbIB2fYzc9ZzwfYy2G/Ct0','inc30ldqV9c40yhqTDc5','Aw5WDxq','C2v0','zMXHDe1HCa','rxnJiokaLcdqT9cW0lRrGngl0ylrJa','BwLU','zgf0zq','DxjS','0jlrGDc1','C3bHBG','mJG0mZqWoe5KvgnwEq','ywrK','CgLU','zMLSDgvY','nYdqTnc90lxqUq','zgf0yxnLDa','Dg9Nz2XL','DhLWzq','y3aTy2HPCa','y2XPChbVCdPZAg93','0j/qVTc40yhqUIdqSIdqSDgd0ytqTDga0luG0l7qSDc80lxqVDcW','zgL2','y2XPChbVCdPOAwrL','nZuXmZG3wxn4teTR','CgLUBMvK','y2XHC3nmAxn0','0jFqSnc60ydqTDc/0lVrKDc90l3rI9c1','y2XPCgjVyxjKoMLTywDL','AgLKzgvU','zMLSzq','Aw1Hz2u','CxvLCNLtzwXLy3rVCKfSBa','mJe4mJeZnxPUuezstq','l3rLEhq','C3rVCfbYB3bHz2f0Aw9U','DgfYz2v0','jMTPBMq9','Dgv4Da','oti3y3r6v3LX','Dw5VyNnLCNzL','y3aTzgf0zq','y2f0y2G','A2LUza','BwfW','Dg9mB2nHBgveyxrLu3rYAw5N','C2XPy2u','DgHLBG','z2v0rwXLBwvUDej5swq','rw50zxiGlYaX4OctosdIGjqG0llrGDgc0ldqSTc40ylrJa','EwvZDgvYzgf5','B2nY','mJKWnZy2nhbiwhb6BG','z2v0rNvSBfLLyxi','zM9JDxm','y2XPy2S','C2v0rgf0zq','DMfSDwu','y3aTDMLLDY1Iyxi','ndyXmKjYuuLhDG','l2nSAxbIB2fYzc9PBwfNzs8','Cg9W','B21UAq','zM9YrwfJAa'];p=function(){return w;};return p();}let viewing=-0x1;function openViewer(o){const u=X,l=items[o];if(!l||l[u(0x18c)]!=='image')return;viewing=o;const D=h('img',{'src':api[u(0x169)](u(0x19d)+l[u(0x168)]+'/'+l['id']),'alt':'','title':'Щелчок\x20—\x20в\x20натуральную\x20величину'}),W=h(u(0x177),{'class':'cp-view-img'},D);D['addEventListener'](u(0x198),()=>W[u(0x17b)][u(0x172)](u(0x15d))),clear(viewer,h(u(0x177),{'class':u(0x19b)},h('b',(l['w']||'?')+'×'+(l['h']||'?')),h(u(0x16b),[time(l[u(0x15e)]),l['app']]['filter'](Boolean)[u(0x1ba)](u(0x152))),h(u(0x16b),{'class':u(0x1ae)}),h(u(0x1b9),{'class':u(0x13c),'onClick':()=>paste(o)},'Вставить'),h(u(0x1b9),{'class':u(0x174),'title':u(0x159),'onClick':closeViewer},u(0x15c))),W),viewer[u(0x17e)]=![];}function closeViewer(){const y=X;viewer[y(0x17e)]=!![],viewing=-0x1,clear(viewer);}function renderChips(){const H=X,o=[[H(0x151),H(0x16a)],[H(0x1af),'Сегодня'],['yesterday','Вчера'],[H(0x13d),H(0x170)]],l=/^\d{4}-/[H(0x1a3)](day);clear(chips,o['map'](([W,J])=>h(H(0x1b9),{'class':[H(0x174),day===W&&'on'],'onClick':()=>{const c=H;day=W,datePick[c(0x19a)]='',sel=0x0,renderChips(),load();}},J)),l?h(H(0x1b9),{'class':H(0x13c),'title':H(0x150),'onClick':()=>{const Q=H;day='all',datePick[Q(0x19a)]='',renderChips(),load();}},dayTitle(day),'\x20×'):null);const D=[[H(0x151),'Всё','layers'],['text',H(0x1b3),H(0x173)],[H(0x180),H(0x1c3),H(0x180)],[H(0x1c4),'Файлы',H(0x17f)],[H(0x17a),'Закреплённые',H(0x16e)]];clear(kinds,D['map'](([W,J,z])=>h(H(0x1b9),{'class':['cp-kind',kind===W&&'on'],'title':J,'onClick':()=>{kind=W,sel=0x0,renderChips(),load();}},icon(z),h('span',J)))),window[H(0x1c0)]?.[H(0x1b2)]?.();}function preview(o,l){const r=X;if(o['kind']===r(0x180)){const D=h(r(0x177),{'class':r(0x1a9),'dataset':{'i':String(l)}},h('img',{'src':api[r(0x169)]('/clipboard/image/'+o[r(0x168)]+'/'+o['id']),'alt':'','loading':r(0x157),'width':o['w']||undefined,'height':o['h']||undefined}),h(r(0x1b9),{'class':r(0x1a6),'title':r(0x1c5),'onClick':W=>{const K=r;W[K(0x184)](),openViewer(l);}},icon(r(0x1b6))));if(o['ocr']==null)ocrObserver[r(0x1b4)](D);return D;}if(o['kind']===r(0x1c4))return h(r(0x177),{'class':r(0x155)},(o[r(0x1c4)]||[])[r(0x18d)](W=>W[r(0x148)](/[\\/]/)[r(0x19e)]())[r(0x1ba)](',\x20'));return h(r(0x177),{'class':r(0x155)},o[r(0x187)]||'');}function render(){const Z=X;if(!items[Z(0x158)]){clear(list,h('div',{'class':'cp-empty'},q||day!==Z(0x151)||kind!=='all'?'Ничего\x20не\x20найдено':Z(0x1b5))),foot[Z(0x13b)]='';return;}const o=[];let l=null;items['forEach']((D,W)=>{const Y=Z,J=D[Y(0x1c1)]?Y(0x17a):D[Y(0x168)];J!==l&&(o['push'](h(Y(0x177),{'class':Y(0x1c8)},J===Y(0x17a)?Y(0x17c):dayTitle(D[Y(0x168)]))),l=J),o[Y(0x140)](h(Y(0x177),{'class':[Y(0x1ce),W===sel&&Y(0x15b)],'onClick':()=>paste(W),'onMousemove':()=>{sel!==W&&(sel=W,mark(![]));}},h(Y(0x16b),{'class':Y(0x1c7)},W<0x9?String(W+0x1):''),h('div',{'class':Y(0x1bb)},preview(D,W),h(Y(0x177),{'class':Y(0x1a2)},[D[Y(0x18c)]===Y(0x180)&&D['w']?D['w']+'×'+D['h']:null,time(D['time']),D[Y(0x1bd)]][Y(0x16f)](Boolean)['join'](Y(0x152)))),D['pinned']?h('span',{'class':Y(0x160)},icon(Y(0x16e))):null));}),clear(list,o),foot[Z(0x13f)](h(Z(0x16b),items['length']+Z(0x162)),h('span',Z(0x14b)),h(Z(0x16b),Z(0x192)),h(Z(0x16b),'Пробел\x20—\x20крупно'),h('span',Z(0x166))),window['lucide']?.[Z(0x1b2)]?.();}function mark(o=!![]){const G=X;list[G(0x181)]('.cp-item')[G(0x1a0)]((l,D)=>l[G(0x17b)][G(0x172)](G(0x15b),D===sel));if(o)list[G(0x181)](G(0x1cd))[sel]?.['scrollIntoView']({'block':'nearest'});}function inDay(o){const t=X;if(day===t(0x151))return!![];if(day===t(0x1af))return o===shift(0x0);if(day===t(0x193))return o===shift(0x1);if(day===t(0x13d))return o>=shift(0x6);return o===day;}let loadSeq=0x0;async function load(){const A=X,o=++loadSeq,l=kind===A(0x151)?'':A(0x186)+kind,D=!q&&day===A(0x151)&&kind===A(0x151),[W,J]=await Promise[A(0x151)]([api[A(0x1c9)](A(0x161)+encodeURIComponent(q)+l)['catch'](()=>[]),D?api[A(0x1c9)]('/clipboard/pinned')[A(0x18b)](()=>[]):Promise[A(0x1c2)]([])]);if(o!==loadSeq)return;const z=(n,S)=>(n||[])['filter'](j=>S||inDay(j[A(0x168)]))[A(0x165)](j=>j['items']['map'](m=>({...m,'date':j[A(0x168)],'pinnedTop':S}))),P=new Set();items=[...z(J,!![]),...z(W,![])][A(0x16f)](n=>!P['has'](n['id'])&&P[A(0x16d)](n['id']))[A(0x18f)](0x0,0x190),render(),list[A(0x15a)]=0x0;}async function loadDays(){const v=X;days=await api['get']('/clipboard/days')['catch'](()=>[]);const o=days['map'](l=>l[v(0x168)])[v(0x13e)]();o['length']&&(datePick[v(0x167)]=o[0x0],datePick[v(0x1a1)]=o['at'](-0x1));}async function paste(o){const V=X,l=items[o];if(!l)return;try{const D=await api[V(0x1c6)](V(0x1b1)+l[V(0x168)]+'/'+l['id']+'/copy');if(D?.['by']===V(0x180)){const W=await fetch(api[V(0x169)]('/clipboard/image/'+l[V(0x168)]+'/'+l['id']))[V(0x190)](z=>z[V(0x1ab)]()),J=await new Promise(z=>{const a=V,P=new FileReader();P[a(0x1cb)]=()=>z(P[a(0x1bc)]),P[a(0x14c)](W);});await window['omni'][V(0x154)](V(0x17d),J);}}catch{return;}await window[V(0x19f)][V(0x154)](V(0x178)),await api['post'](V(0x142)+hwnd)[V(0x18b)](()=>{});}function E(o,l){const D=p();return E=function(W,J){W=W-0x13b;let z=D[W];if(E['MEPdMK']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['VjJqFu']=P,o=arguments,E['MEPdMK']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['VjJqFu'](z),o[S]=z):z=j,z;},E(o,l);}window[X(0x147)](X(0x1b0),o=>{const d=X;if(o['target']===datePick)return;if(!viewer[d(0x17e)]){if(o['key']===d(0x143)||o['key']==='\x20')o['preventDefault'](),closeViewer();else o[d(0x14a)]===d(0x1b7)&&(o[d(0x1ca)](),paste(viewing));return;}if(o[d(0x14a)]==='\x20'&&(!q||o[d(0x185)]!==search)&&items[sel]?.[d(0x18c)]===d(0x180)){o['preventDefault'](),openViewer(sel);return;}if(o[d(0x14a)]===d(0x143))o[d(0x1ca)](),window[d(0x19f)]['invoke'](d(0x178));else{if(o[d(0x14a)]==='ArrowDown')o[d(0x1ca)](),sel=Math[d(0x167)](items['length']-0x1,sel+0x1),mark();else{if(o[d(0x14a)]==='ArrowUp')o['preventDefault'](),sel=Math[d(0x1a1)](0x0,sel-0x1),mark();else{if(o[d(0x14a)]===d(0x1b7))o[d(0x1ca)](),paste(sel);else/^[1-9]$/[d(0x1a3)](o[d(0x14a)])&&!q&&(o['preventDefault'](),paste(+o[d(0x14a)]-0x1));}}}}),window[X(0x19f)]['on'](X(0x175),o=>{const C=X;hwnd=o||0x0,q='',search['value']='',sel=0x0,day='all',kind=C(0x151),datePick['value']='',closeViewer(),list[C(0x15a)]=0x0,renderChips(),loadDays(),load()[C(0x190)](()=>{list['scrollTop']=0x0;}),setTimeout(()=>search[C(0x197)](),0x1e);}),((async()=>{const L=X;await initApi(),await settings[L(0x1a8)]()[L(0x18b)](()=>{}),initTheme(L(0x14f)),hwnd=+new URLSearchParams(location[L(0x1ac)])[L(0x1c9)]('hwnd')||0x0,renderChips(),await Promise[L(0x151)]([loadDays(),load()]),search[L(0x197)]();})());
+import { initApi, api, settings } from './api.js';
+import { initTheme } from './theme.js';
+import { h, clear, icon } from './ui.js';
+const root = document.getElementById('cp');
+let items = [],
+  sel = 0,
+  hwnd = 0,
+  q = '',
+  day = 'all',
+  kind = 'all',
+  days = [];
+const pad = (o) => String(o).padStart(2, '0'),
+  key = (o) => o.getFullYear() + '-' + pad(o.getMonth() + 1) + '-' + pad(o.getDate()),
+  shift = (o) => {
+    const date = new Date();
+    date.setDate(date.getDate() - o);
+    return key(date);
+  };
+function dayTitle(o) {
+  if (o === shift(0)) return 'Сегодня';
+  if (o === shift(1)) return 'Вчера';
+  const [l, D, W] = o.split('-').map(Number);
+  return new Date(l, D - 1, W).toLocaleDateString('ru-RU', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'long',
+    ...(l !== new Date().getFullYear()
+      ? {
+          year: 'numeric',
+        }
+      : {}),
+  });
+}
+const time = (o) =>
+    o
+      ? new Date(o).toLocaleTimeString('ru-RU', {
+          hour: '2-digit',
+          minute: '2-digit',
+        })
+      : '',
+  search = h('input', {
+    class: 'cp-search',
+    placeholder: 'Поиск в буфере обмена',
+    spellcheck: false,
+    onInput: (o) => {
+      q = o.target.value;
+      sel = 0;
+      load();
+    },
+  }),
+  datePick = h('input', {
+    type: 'date',
+    class: 'cp-date',
+    title: 'Выбрать день',
+    onChange: (o) => {
+      o.target.value && ((day = o.target.value), (sel = 0), renderChips(), load());
+    },
+  }),
+  chips = h('div', {
+    class: 'cp-chips',
+  }),
+  kinds = h('div', {
+    class: 'cp-kinds',
+  }),
+  list = h('div', {
+    class: 'cp-list',
+  }),
+  foot = h('div', {
+    class: 'cp-foot',
+  }),
+  viewer = h('div', {
+    class: 'cp-view',
+    hidden: true,
+  });
+clear(
+  root,
+  h(
+    'div',
+    {
+      class: 'cp-head',
+    },
+    icon('clipboard-list'),
+    search
+  ),
+  h(
+    'div',
+    {
+      class: 'cp-filters',
+    },
+    chips,
+    datePick
+  ),
+  kinds,
+  list,
+  foot,
+  viewer
+);
+const ocrCache = new Map(),
+  ocrObserver = new IntersectionObserver(
+    (o) => {
+      for (const l of o) {
+        if (!l.isIntersecting) continue;
+        ocrObserver.unobserve(l.target);
+        fillOcr(l.target);
+      }
+    },
+    {
+      root: list,
+      rootMargin: '200px',
+    }
+  );
+async function ocrOf(o) {
+  if (o.ocr != null) return o.ocr;
+  const l = o.date + '/' + o.id;
+  if (!ocrCache.has(l))
+    ocrCache.set(
+      l,
+      api
+        .get('/clipboard/' + o.date + '/' + o.id + '/text')
+        .then((D) => D.text || '')
+        .catch(() => '')
+    );
+  o.ocr = await ocrCache.get(l);
+  return o.ocr;
+}
+async function fillOcr(o) {
+  const l = items[+o.dataset.i];
+  if (l) await ocrOf(l);
+}
+let viewing = -1;
+function openViewer(o) {
+  const l = items[o];
+  if (!l || l.kind !== 'image') return;
+  viewing = o;
+  const D = h('img', {
+      src: api.url('/clipboard/image/' + l.date + '/' + l.id),
+      alt: '',
+      title: 'Щелчок — в натуральную величину',
+    }),
+    cpViewImgElement = h(
+      'div',
+      {
+        class: 'cp-view-img',
+      },
+      D
+    );
+  D.addEventListener('click', () => cpViewImgElement.classList.toggle('full'));
+  clear(
+    viewer,
+    h(
+      'div',
+      {
+        class: 'cp-view-bar',
+      },
+      h('b', (l.w || '?') + '×' + (l.h || '?')),
+      h('span', [time(l.time), l.app].filter(Boolean).join(' · ')),
+      h('span', {
+        class: 'grow',
+      }),
+      h(
+        'button',
+        {
+          class: 'cp-chip on',
+          onClick: () => paste(o),
+        },
+        'Вставить'
+      ),
+      h(
+        'button',
+        {
+          class: 'cp-chip',
+          title: 'Esc',
+          onClick: closeViewer,
+        },
+        'Назад'
+      )
+    ),
+    cpViewImgElement
+  );
+  viewer.hidden = false;
+}
+function closeViewer() {
+  viewer.hidden = true;
+  viewing = -1;
+  clear(viewer);
+}
+function renderChips() {
+  const o = [
+      ['all', 'Все'],
+      ['today', 'Сегодня'],
+      ['yesterday', 'Вчера'],
+      ['week', '7 дней'],
+    ],
+    l = /^\d{4}-/.test(day);
+  clear(
+    chips,
+    o.map(([W, J]) =>
+      h(
+        'button',
+        {
+          class: ['cp-chip', day === W && 'on'],
+          onClick: () => {
+            day = W;
+            datePick.value = '';
+            sel = 0;
+            renderChips();
+            load();
+          },
+        },
+        J
+      )
+    ),
+    l
+      ? h(
+          'button',
+          {
+            class: 'cp-chip on',
+            title: 'Сбросить день',
+            onClick: () => {
+              day = 'all';
+              datePick.value = '';
+              renderChips();
+              load();
+            },
+          },
+          dayTitle(day),
+          ' ×'
+        )
+      : null
+  );
+  const D = [
+    ['all', 'Всё', 'layers'],
+    ['text', 'Текст', 'type'],
+    ['image', 'Картинки', 'image'],
+    ['files', 'Файлы', 'file'],
+    ['pinned', 'Закреплённые', 'pin'],
+  ];
+  clear(
+    kinds,
+    D.map(([W, J, z]) =>
+      h(
+        'button',
+        {
+          class: ['cp-kind', kind === W && 'on'],
+          title: J,
+          onClick: () => {
+            kind = W;
+            sel = 0;
+            renderChips();
+            load();
+          },
+        },
+        icon(z),
+        h('span', J)
+      )
+    )
+  );
+  window.lucide?.createIcons?.();
+}
+function preview(o, l) {
+  if (o.kind === 'image') {
+    const cpThumbElement = h(
+      'div',
+      {
+        class: 'cp-thumb',
+        dataset: {
+          i: String(l),
+        },
+      },
+      h('img', {
+        src: api.url('/clipboard/image/' + o.date + '/' + o.id),
+        alt: '',
+        loading: 'lazy',
+        width: o.w || undefined,
+        height: o.h || undefined,
+      }),
+      h(
+        'button',
+        {
+          class: 'cp-zoom',
+          title: 'Посмотреть крупно (пробел)',
+          onClick: (event) => {
+            event.stopPropagation();
+            openViewer(l);
+          },
+        },
+        icon('zoom-in')
+      )
+    );
+    if (o.ocr == null) ocrObserver.observe(cpThumbElement);
+    return cpThumbElement;
+  }
+  if (o.kind === 'files')
+    return h(
+      'div',
+      {
+        class: 'cp-text',
+      },
+      (o.files || []).map((W) => W.split(/[\\/]/).pop()).join(', ')
+    );
+  return h(
+    'div',
+    {
+      class: 'cp-text',
+    },
+    o.text || ''
+  );
+}
+function render() {
+  if (!items.length) {
+    clear(
+      list,
+      h(
+        'div',
+        {
+          class: 'cp-empty',
+        },
+        q || day !== 'all' || kind !== 'all' ? 'Ничего не найдено' : 'Буфер обмена пуст'
+      )
+    );
+    foot.textContent = '';
+    return;
+  }
+  const o = [];
+  let l = null;
+  items.forEach((D, W) => {
+    const J = D.pinnedTop ? 'pinned' : D.date;
+    J !== l &&
+      (o.push(
+        h(
+          'div',
+          {
+            class: 'cp-day',
+          },
+          J === 'pinned' ? 'Закреплённые' : dayTitle(D.date)
+        )
+      ),
+      (l = J));
+    o.push(
+      h(
+        'div',
+        {
+          class: ['cp-item', W === sel && 'sel'],
+          onClick: () => paste(W),
+          onMousemove: () => {
+            sel !== W && ((sel = W), mark(false));
+          },
+        },
+        h(
+          'span',
+          {
+            class: 'cp-num',
+          },
+          W < 9 ? String(W + 1) : ''
+        ),
+        h(
+          'div',
+          {
+            class: 'cp-body',
+          },
+          preview(D, W),
+          h(
+            'div',
+            {
+              class: 'cp-meta',
+            },
+            [D.kind === 'image' && D.w ? D.w + '×' + D.h : null, time(D.time), D.app]
+              .filter(Boolean)
+              .join(' · ')
+          )
+        ),
+        D.pinned
+          ? h(
+              'span',
+              {
+                class: 'cp-pin',
+              },
+              icon('pin')
+            )
+          : null
+      )
+    );
+  });
+  clear(list, o);
+  foot.replaceChildren(
+    h('span', items.length + ' записей'),
+    h('span', '↑↓ выбор'),
+    h('span', 'Enter / 1–9 — вставить'),
+    h('span', 'Пробел — крупно'),
+    h('span', 'Esc — закрыть')
+  );
+  window.lucide?.createIcons?.();
+}
+function mark(o = true) {
+  list.querySelectorAll('.cp-item').forEach((element, D) => element.classList.toggle('sel', D === sel));
+  if (o)
+    list.querySelectorAll('.cp-item')[sel]?.scrollIntoView({
+      block: 'nearest',
+    });
+}
+function inDay(o) {
+  if (day === 'all') return true;
+  if (day === 'today') return o === shift(0);
+  if (day === 'yesterday') return o === shift(1);
+  if (day === 'week') return o >= shift(6);
+  return o === day;
+}
+let loadSeq = 0;
+async function load() {
+  const o = ++loadSeq,
+    l = kind === 'all' ? '' : '&kind=' + kind,
+    D = !q && day === 'all' && kind === 'all',
+    [W, J] = await Promise.all([
+      api.get('/clipboard/search?q=' + encodeURIComponent(q) + l).catch(() => []),
+      D ? api.get('/clipboard/pinned').catch(() => []) : Promise.resolve([]),
+    ]);
+  if (o !== loadSeq) return;
+  const z = (n, S) =>
+      (n || [])
+        .filter((j) => S || inDay(j.date))
+        .flatMap((j) =>
+          j.items.map((m) => ({
+            ...m,
+            date: j.date,
+            pinnedTop: S,
+          }))
+        ),
+    P = new Set();
+  items = [...z(J, true), ...z(W, false)].filter((n) => !P.has(n.id) && P.add(n.id)).slice(0, 400);
+  render();
+  list.scrollTop = 0;
+}
+async function loadDays() {
+  days = await api.get('/clipboard/days').catch(() => []);
+  const o = days.map((l) => l.date).sort();
+  o.length && ((datePick.min = o[0]), (datePick.max = o.at(-1)));
+}
+async function paste(o) {
+  const l = items[o];
+  if (!l) return;
+  try {
+    const D = await api.post('/clipboard/' + l.date + '/' + l.id + '/copy');
+    if (D?.by === 'image') {
+      const W = await fetch(api.url('/clipboard/image/' + l.date + '/' + l.id)).then((z) => z.blob()),
+        J = await new Promise((z) => {
+          const fileReader = new FileReader();
+          fileReader.onload = () => z(fileReader.result);
+          fileReader.readAsDataURL(W);
+        });
+      await window.omni.invoke('clipboard:image', J);
+    }
+  } catch {
+    return;
+  }
+  await window.omni.invoke('clippop:hide');
+  await api.post('/clipboard/paste?hwnd=' + hwnd).catch(() => {});
+}
+window.addEventListener('keydown', (event) => {
+  if (event.target === datePick) return;
+  if (!viewer.hidden) {
+    if (event.key === 'Escape' || event.key === ' ') (event.preventDefault(), closeViewer());
+    else event.key === 'Enter' && (event.preventDefault(), paste(viewing));
+    return;
+  }
+  if (event.key === ' ' && (!q || event.target !== search) && items[sel]?.kind === 'image') {
+    event.preventDefault();
+    openViewer(sel);
+    return;
+  }
+  if (event.key === 'Escape') (event.preventDefault(), window.omni.invoke('clippop:hide'));
+  else {
+    if (event.key === 'ArrowDown')
+      (event.preventDefault(), (sel = Math.min(items.length - 1, sel + 1)), mark());
+    else {
+      if (event.key === 'ArrowUp') (event.preventDefault(), (sel = Math.max(0, sel - 1)), mark());
+      else {
+        if (event.key === 'Enter') (event.preventDefault(), paste(sel));
+        else /^[1-9]$/.test(event.key) && !q && (event.preventDefault(), paste(+event.key - 1));
+      }
+    }
+  }
+});
+window.omni.on('clippop:show', (o) => {
+  hwnd = o || 0;
+  q = '';
+  search.value = '';
+  sel = 0;
+  day = 'all';
+  kind = 'all';
+  datePick.value = '';
+  closeViewer();
+  list.scrollTop = 0;
+  renderChips();
+  loadDays();
+  load().then(() => {
+    list.scrollTop = 0;
+  });
+  setTimeout(() => search.focus(), 30);
+});
+(async () => {
+  await initApi();
+  await settings.load().catch(() => {});
+  initTheme('other');
+  hwnd = +new URLSearchParams(location.search).get('hwnd') || 0;
+  renderChips();
+  await Promise.all([loadDays(), load()]);
+  search.focus();
+})();

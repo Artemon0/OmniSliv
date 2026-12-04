@@ -1,1 +1,56 @@
-const P=E;(function(o,l){const z=E,D=o();while(!![]){try{const W=-parseInt(z(0x1d9))/0x1+-parseInt(z(0x1fc))/0x2+parseInt(z(0x1d1))/0x3*(-parseInt(z(0x1fd))/0x4)+parseInt(z(0x1e2))/0x5+-parseInt(z(0x1f6))/0x6+-parseInt(z(0x1fa))/0x7*(parseInt(z(0x202))/0x8)+-parseInt(z(0x1d3))/0x9*(-parseInt(z(0x1f2))/0xa);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xde281));function p(){const X=['C2XPzgvYCY12zxj0AwnHBa','mZiXmdCWA0zVvffp','0j7rGTc60ydrI9gc0yWG0jdrG9c00lJqVI3rGDgc0ypqTnc40y4','C3LZDgvT','yxvKAw8UDM9Py2u','oda3mJGYCgP2zun1','BgLNAhq','y2f0y2G','C3r5Bgu','mtr2y2rju3G','0jhrI9gb0ylrGngl0lKG0lZqUnc60yJqTDga','mJK0mJuZme5XsMf3ta','nJe1mLnQs0nmyq','l2f1zgLVl3zVAwnL','C3bHBG','0j7rGDgc0ldqVDc+0llqUngc0yWG0lFqSTgd0lRqUcdrGDcW0ypqVDc00l/qSnc00la','B21UAq','mJu0ntqZmKT6y29PAa','A2v5zg93BG','zg9JDw1LBNrfBgvTzw50','z2v0rwXLBwvUDej5swq','BwL4zxi6AgLKzq','mtq5n09ozLvVBq','ls1Hy2nLBNq','mti3ohPgwM1QCq','CNvUBMLUzW','Aw52B2TL','yxvKAw8','yMfKz2uG','DMLZAwjPBgL0Evn0yxrL','nZi2mZi3AMT5BLzq','ywnJzw50','0jFqSnc60ydrI9gc0yW','l2f1zgLVl3nVDw5KCY9ZDg9W','khbYzwzLCNmTy29SB3iTC2nOzw1LoIbKyxjRkq','ywrKrxzLBNrmAxn0zw5LCG','yM9KEq','AgLKzq','C3f1yxjL','ndmZntKWCuHVr2nz','C2HVDW','y2XHC3noyw1L','z2v0','Bg9Hza','C2v0uhjVCgvYDhK','DMLZAwjSzq','zxH0zxjUywWTBgLUAW','DgHLBwu','A2v5','AgvHza','BwfPBJPZAg93','zgfYAW','rxnJyxbL','Bgf0zw5JEq'];p=function(){return X;};return p();}import{initApi,api,settings}from'./api.js';import{h,clear,icon,iconBtn}from'./ui.js';import{mixerView}from'./audio-mixer.js';await initApi(),await settings[P(0x1e6)]()[P(0x1f8)](()=>{});const applyTheme=()=>{const n=P,o=settings[n(0x1e5)]()[n(0x1ea)];document[n(0x204)]['dataset']['theme']=o===n(0x1f4)?matchMedia(n(0x1dd))['matches']?n(0x1ee):n(0x1f7):o||n(0x1ee);if(settings[n(0x1e5)]()[n(0x1da)])document['documentElement'][n(0x1f9)][n(0x1e7)](n(0x1d2),settings[n(0x1e5)]()[n(0x1da)]);};function E(o,l){const D=p();return E=function(W,J){W=W-0x1d0;let z=D[W];if(E['MNibqm']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['mUOHkp']=P,o=arguments,E['MNibqm']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['mUOHkp'](z),o[S]=z):z=j,z;},E(o,l);}applyTheme(),settings['onChange'](applyTheme);const voice=h(P(0x1ff),{'class':'badge'});async function drawVoice(){const S=P,o=await api[S(0x1e5)](S(0x1fe))[S(0x1f8)](()=>null);voice['textContent']=o?.[S(0x1d4)]?'🎙\x20голос:\x20'+o[S(0x1f0)]+'\x20мс':'голос\x20выкл.',voice[S(0x1e4)]=S(0x1d7)+(o?.[S(0x1d4)]?'ok':'');}api['on'](P(0x1f5),drawVoice),clear(document[P(0x205)](P(0x1ec)),h('h3',icon(P(0x1f1)),P(0x1fb)),voice,iconBtn(P(0x1e1),P(0x200),()=>api['post'](P(0x1dc),{})),iconBtn(P(0x1e9),P(0x1f3),()=>{const j=P;window[j(0x201)]['invoke'](j(0x1ed),j(0x1d6),{'tab':'mixer'}),window['omni'][j(0x1d5)](j(0x1d0));}),iconBtn('x',P(0x1db),()=>window[P(0x201)]['invoke'](P(0x1d0))));const view=mixerView(document['getElementById'](P(0x1df)),{'compact':!![]}),sync=()=>{const g=P;if(document[g(0x1d8)]===g(0x1e8))view[g(0x1e3)](),drawVoice();else view[g(0x1e0)]();};document['addEventListener']('visibilitychange',sync),window[P(0x1de)]('focus',()=>{const m=P;view[m(0x1e3)](),drawVoice();}),window[P(0x1de)](P(0x203),o=>{const x=P;if(o[x(0x1eb)]===x(0x1ef))window[x(0x201)][x(0x1d5)]('mixer:hide');}),sync();
+import { initApi, api, settings } from './api.js';
+import { h, clear, icon, iconBtn } from './ui.js';
+import { mixerView } from './audio-mixer.js';
+await initApi();
+await settings.load().catch(() => {});
+const applyTheme = () => {
+  const theme = settings.get().theme;
+  document.documentElement.dataset.theme =
+    theme === 'system'
+      ? matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark'
+        : 'light'
+      : theme || 'dark';
+  if (settings.get().accent)
+    document.documentElement.style.setProperty('--accent', settings.get().accent);
+};
+applyTheme();
+settings.onChange(applyTheme);
+const voice = h('span', {
+  class: 'badge',
+});
+async function drawVoice() {
+  const o = await api.get('/audio/voice').catch(() => null);
+  voice.textContent = o?.running ? '🎙 голос: ' + o.latency + ' мс' : 'голос выкл.';
+  voice.className = 'badge ' + (o?.running ? 'ok' : '');
+}
+api.on('audio.voice', drawVoice);
+clear(
+  document.getElementById('head'),
+  h('h3', icon('sliders-vertical'), 'Быстрый микшер'),
+  voice,
+  iconBtn('square', 'Остановить звуки саундпада', () => api.post('/audio/sounds/stop', {})),
+  iconBtn('external-link', 'Открыть Аудио-студию', () => {
+    window.omni.invoke('main:show', 'audio', {
+      tab: 'mixer',
+    });
+    window.omni.invoke('mixer:hide');
+  }),
+  iconBtn('x', 'Закрыть', () => window.omni.invoke('mixer:hide'))
+);
+const view = mixerView(document.getElementById('body'), {
+    compact: true,
+  }),
+  sync = () => {
+    if (document.visibilityState === 'visible') (view.show(), drawVoice());
+    else view.hide();
+  };
+document.addEventListener('visibilitychange', sync);
+window.addEventListener('focus', () => {
+  view.show();
+  drawVoice();
+});
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') window.omni.invoke('mixer:hide');
+});
+sync();

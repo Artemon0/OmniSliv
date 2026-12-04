@@ -1,1 +1,660 @@
-const pp=E;(function(o,l){const p6=E,D=o();while(!![]){try{const W=parseInt(p6(0x181))/0x1+-parseInt(p6(0x10e))/0x2*(-parseInt(p6(0x12e))/0x3)+-parseInt(p6(0x130))/0x4*(-parseInt(p6(0x14e))/0x5)+parseInt(p6(0x197))/0x6+parseInt(p6(0x189))/0x7+parseInt(p6(0x11d))/0x8*(-parseInt(p6(0x14f))/0x9)+-parseInt(p6(0x165))/0xa*(parseInt(p6(0x10c))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x34b4a));import{api}from'./api.js';import{h,clear,icon,toast,guard}from'./ui.js';import{onMedia,thumbUrl,appIconUrl,mediaCmd,pickSource,onVolume,setVolume,fmtTime,volIconName}from'./media.js';import{createKaraoke}from'./modules/karaoke.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x104;let z=D[W];if(E['MDeFIN']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['HVjVGE']=P,o=arguments,E['MDeFIN']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['HVjVGE'](z),o[S]=z):z=j,z;},E(o,l);}const native=window['OmniNative']||null,buzz=()=>{const p7=E;try{native?.[p7(0x11c)]?.(0xc);}catch{}},skews=[];let skew=0x0;api['on']('*',(o,l)=>{const p8=E;if(!l?.['ts'])return;skews['push'](l['ts']-Date[p8(0x125)]());if(skews['length']>0x28)skews[p8(0x15c)]();skew=Math[p8(0x14c)](...skews);});export function pos(o){const p9=E;if(!o)return 0x0;const l=o['playing']?o['position']+(Date['now']()+skew-o[p9(0x17c)])/0x3e8*(o['rate']||0x1):o[p9(0x154)];return o[p9(0x145)]>0x0?Math['min'](o[p9(0x145)],Math['max'](0x0,l)):Math[p9(0x14c)](0x0,l);}function p(){const pZ=['Bw0Ty292zxi','ywrK','y2fUuhjLDG','0j3qUngh0lxqS9c+inc90luG0lJqS9ga0ldqTDgc','Dg9Nz2XL','mtq4mJq1m1r5z2ruDa','Aw5HCha','imk3ia','0jprGnc+0lZqUTc+0yhrGTgmincY0l3rG9gc0ydqUcdqV9ga0lJqU9c+0lBqTDc90lJrJW','BxaTAw5MBW','C3rHDhvZ','zgL2','Aw5WDxq','0k3rGTc+inc/0ydqUnc70l7qTTc10l3qUnc1inc90luG0ltqSngr0yiG0l/qTDga0lxqVncW0ylrI9cY0ldrGTgminc40lFqSTc90lu','0j/rGnc10ltrI9c00yprIDc40lK','0j7qSDgj0ldrJYdqS9ga0l7qVnc60l7rGDgc0yWG0lRqVTc80l/rJngo0ylqTDga0la','BwfW','0l/qSngd0lFqSa','0l/qTDga0lxqUTc70y7rH9cW0lxrGTgb0y8','mtm0mdiWoeXjtLDczW','zgLZywjSzwq','BgvUz3rO','zxjYB3i','BxaTBgLZDa','yNv0Dg9U','y2fUugf1C2u','y2fUu2vLAW','y2HHBMDL','C2nYB2XSvg8','CM91BMq','C2vLA0j5','yxj0Axn0','y2fUugXHEq','A2fYlw9U','lM0TyxbW','BxaTDgL0Bgu','mtaXmda3nvvjAhbsAG','C2TPCc1MB3j3yxjK','mta3mJz6rfHbC1K','0jlrGDc1inc40yhrGTc+0yFqVDc40lRqUa','0jhqTDc3inc90ldqT9cY0ldqVDc40y8','Bxv0zwq','CgXHEq','zgf0yq','Aw1N','y2XVC2vZDa','y2fUDMfZ','ls1TCc10Aw50','BwLJlxzVy2fS','0j3qSnc30ldqTcdqVDcWideWingb0lxqUTgd0l3qTa','0kmG0y3rGTc+0lpqVIdqV9ga0lJqU9c+0lBqTDc90lJrJYdqVDc10yiG0yhqSTc+0lxqS9c+inc30llrG9c60la','ywrKrxzLBNrmAxn0zw5LCG','DMLICMf0zq','otaWmdbirwX6u1i','y29UDgfPBNm','C2vLAW','Aw5MBW','y2HLDNjVBI1KB3DU','DgLUEsbTDxrLzcbTCc12B2XOAw50','C2TPCc1IywnR','Aw50zxjUywW','BM93','BxaTCM93','C2nVCgu','Bw0TDa','CM90yxrLlwnJDW','0jlqUTc70y7rH9c40ylqTsdqVngd0lFrI9c60ymG0l3qScdqUTc+0lZqV9gm0y7rGTc10ydqTsdIGjqG0k/qVDc00lxqUTgbincC0ypqT9gl0lRqScWGu3bVDgLMEsWGww91vhvIzsWGvKSG4Ocuinc4ingd0l/rGncW0llqU9gp0lNrGTc1inc10y4G0l7rGTgb0y7qTncWlG','z3jVDW','Bw0TyNrU','ls1W','ow1TtvnLvq','0lJqS9ga0ldqTDgc','nJrrtgLYC3K','yMvMB3jL','AM9PBG','BMfTzq','BxaTA2fY','zMLSDgvY','0khqU9c10ltrG9go0yNqUnc5ingc0ydqTDc6','BxaTyIa','ChvZAa','D2LKDgG','0jJqS9ga0ldrGTgminc40lVqUcdqV9cW0ypqT9cW','zMLSBq','DxjSkci','DM9SDw1L','0jhqTDc3inc30llrG9c60la','BxaTyxj0Axn0','BMv4Da','y2LYy2XLlxbSyxK','CMDIka','DgL0Bgu','BxaTC3rHz2u','zhvYyxrPB24','C21VB3rO','x3rPBwvY','CMvTB3zL','yM9KEq','DhjHy2TdAgfUz2vK','0k3rGTc+inc/0ydqUnc70l7qTTc10l3qUnc1inc90luG0yhqVTc+0lhrIDcW0lxrGIdqV9c+0lFqUngg0lJrJIdrGTga0lxqUTcWiokaLcdqV9c+0ltrGDgc0ydqVTc50ylqTsdrGTc10lRrGDgcinc60l3qVTc/0lRqVTc5lDc/0ydqUngg0lxqU9c+0lWG0liG0l3qSngh0ldqU9c1ingb0ylrGnc+0lRqUa','Bwf4','Bw0TyMfY','otuWotbSu3HSDMG','mtm1DerSwNjo','y3jLyxrLrwXLBwvUDa','y2fUtMv4Da','CgXHEwLUzW','CxvLCNLtzwXLy3rVCG','Cg9ZAxrPB24','Dgv4DenVBNrLBNq','z2XVyMu','BwLU','zwXSAxbZAxm','z2v0sw1Hz2veyxrH','x29MzLzVBa','ywn0AxzL','C2HPzNq','CMfUz2u','C3bHBG','0l7rGTc60ydrI9gc0l4','CM90yxrLlwn3','Cgf1C2u','0lFqSnc60ydrI9gc0l4','0j/qTDga0lxqVnc+0ylqUTcWinc90lxqTnc+0yhrGTgd0l/qVDcW','AxndB25Uzwn0zwq','ntbWrLz2D2K','BxaTCM91BMq','z2v0q29UDgv4Da','C3r5Bgu','0llrI9c60lS','BxaTDM9S','Bw0TyNrUihbYAw1HCNK','lM0Ty29UDgvUDa','yNjVD3nLCG','BNbIoG','y2XHC3nmAxn0','BxaTCgG','BNa6','zhjHD0LTywDL','yxbWlxDPBMrVDW','l21LzgLHl3nLBgvJDa','C2v0uhjVCgvYDhK','C291CMnLCW','DgfYz2v0','BxaTAwm','DMfYkc0TywnJzw50kq','0jprGnc+0lZqUTc+0yhrGTgminc/0ydqUnc70l7qTTc10l3qUngpincYinc80lJqUTgi0lxrGnc1ifDPBMrVD3m','BxaTCM93lwnVDMvY','Cg9ZAxrPB25bDa','iokaLca','AgLKzgvU','0j/qU9c10lxrGa','C21HBgWGBxv0zwqGzwXSAxbZAxm','odGYmZn0yuf1D0G','C3rVCfbYB3bHz2f0Aw9U','DMfSDwu'];p=function(){return pZ;};return p();}const STATUS={'playing':pp(0x12f),'paused':pp(0x195),'stopped':'остановлено','changing':pp(0x196),'opened':pp(0x15f),'closed':pp(0x162)},placeholder=(o,l=0x40)=>h(pp(0x18f),{'class':pp(0x170)},icon(o?.['video']?pp(0x13b):o?.[pp(0x16d)]?pp(0x156):'music',l));function tintFrom(o,l){const pE=pp;try{const D=document[pE(0x150)](pE(0x116));D[pE(0x139)]=D['height']=0xc;const W=D[pE(0x167)]('2d',{'willReadFrequently':!![]});W[pE(0x172)](o,0x0,0x0,0xc,0xc);const J=W[pE(0x159)](0x0,0x0,0xc,0xc)[pE(0x113)];let z=0x0,P=0x0,S=0x0,j=0x0;for(let m=0x0;m<J[pE(0x199)];m+=0x4){const X=Math[pE(0x14c)](J[m],J[m+0x1],J[m+0x2]),F=Math['min'](J[m],J[m+0x1],J[m+0x2]),U=0x1+(X-F)/0x28;z+=J[m]*U,P+=J[m+0x1]*U,S+=J[m+0x2]*U,j+=U;}l(pE(0x142)+Math[pE(0x105)](z/j)+',\x20'+Math[pE(0x105)](P/j)+',\x20'+Math['round'](S/j)+')');}catch{l(null);}}export function miniPlayer(o){const po=pp;let l=null;const D=h('div',{'class':po(0x184)}),W=h('b',{'class':po(0x158)}),J=h(po(0x18f),{'class':po(0x180)}),z=h('i'),P=h(po(0x19c),{'class':po(0x16b),'type':po(0x19c),'aria-label':'Играть\x20или\x20пауза','onClick':x=>{const pl=po;x[pl(0x182)](),buzz();const X=pickSource(l);X&&mediaCmd(pl(0x188),X['id']);}}),n=h(po(0x19c),{'class':po(0x12c),'type':po(0x19c),'aria-label':po(0x136),'onClick':x=>{const pD=po;x[pD(0x182)](),buzz();const X=pickSource(l);X&&mediaCmd(pD(0x140),X['id']);}},icon(po(0x10d),0x14)),S=h(po(0x19c),{'class':'card\x20mm\x20hidden','type':po(0x19c),'onClick':()=>o?.()},D,h(po(0x18f),{'class':po(0x128)},W,J),P,n,h(po(0x18f),{'class':po(0x14d)},z));let j='';const g=()=>{const pW=po,x=pickSource(l);S[pW(0x16f)][pW(0x188)]('hidden',!x||!x['title']);if(!x)return;W[pW(0x155)]=x[pW(0x143)]||'Без\x20названия',J[pW(0x155)]=[x[pW(0x107)],x[pW(0x133)]][pW(0x135)](Boolean)[pW(0x132)](pW(0x18b));const X=thumbUrl(x);X!==j&&(j=X,clear(D,X?h(pW(0x114),{'src':X,'alt':''}):placeholder(x,0x16))),clear(P,icon(x[pW(0x152)]?'pause':pW(0x112),0x14)),n[pW(0x198)]=!x[pW(0x151)],m();},m=()=>{const pJ=po,x=pickSource(l);z[pJ(0x168)]['width']=x?.[pJ(0x145)]>0x0?pos(x)/x[pJ(0x145)]*0x64+'%':'0%';};return onMedia(x=>{l=x,g();}),setInterval(()=>{const pz=po;if(S[pz(0x164)]&&!document['hidden']&&!S[pz(0x16f)][pz(0x11e)]('hidden'))m();},0x3e8),S;}export const playerTab={'title':pp(0x17f),'mount'(o){const pP=pp;let l=null,D=![];const W=h(pP(0x18f),{'class':'mp'}),J=h('i'),z=h(pP(0x18f),{'class':'mp-backdrop'},J);document[pP(0x153)](pP(0x10a))[pP(0x131)](z);const P=h(pP(0x19c),{'class':'mp-src','type':pP(0x19c),'onClick':()=>R()}),n=h(pP(0x18f),{'class':'mp-art'}),S=h(pP(0x18f),{'class':pP(0x134)}),j=h(pP(0x18f),{'class':pP(0x144)},n,S),g=h('div',{'class':pP(0x10b)}),m=h(pP(0x18f),{'class':pP(0x13f)}),x=h(pP(0x19c),{'class':pP(0x166),'type':pP(0x19c),'aria-label':'Караоке','onClick':()=>{const pn=pP;buzz(),c[pn(0x188)]();}},icon(pP(0x118),0x16)),X=h(pP(0x190),{'type':pP(0x15d),'min':0x0,'max':0x3e8,'value':0x0,'class':'mp-range'}),F=h('span'),U=h(pP(0x15e)),f=h('div',{'class':'mp-ctl'}),i=h('input',{'type':'range','min':0x0,'max':0x64,'value':0x0,'class':'mp-range\x20vol'}),s=h(pP(0x19c),{'class':pP(0x178),'type':'button','aria-label':pP(0x13e)}),M=h(pP(0x15e),{'class':'mp-pct'}),I=h(pP(0x18f),{'class':pP(0x122)}),u=h(pP(0x18f),{'class':pP(0x19b)}),q=[],y={'time':()=>pos(pickSource(l)),'paused':()=>!pickSource(l)?.[pP(0x152)],'duration':()=>pickSource(l)?.['duration']||0x0,'seek':k=>{const pS=pP,B=pickSource(l);if(B?.[pS(0x19e)])mediaCmd(pS(0x11f),B['id'],k);else toast(pS(0x163),pS(0x191),pS(0x120));},'on':k=>q[pP(0x138)](k),'ready':()=>new Promise(k=>setTimeout(k,0x5dc)),'note':()=>pickSource(l)?.[pP(0x145)]>0x0?null:pP(0x14b)},H=k=>k?.['title']?''+(k['browser']?pP(0x16e):pP(0x171))+(k[pP(0x107)]||'')+'\x0a'+k[pP(0x143)]:null,c=createKaraoke({'clock':y,'host':S,'track':()=>{const pj=pP,B=pickSource(l),e=H(B);return e?{'path':e,'title':[B[pj(0x107)],B[pj(0x143)]][pj(0x135)](Boolean)[pj(0x132)](pj(0x17d))}:null;},'onToggle':k=>{const pg=pP;W[pg(0x16f)][pg(0x188)](pg(0x109),k),x[pg(0x16f)]['toggle'](pg(0x15b),k);if(k)o[pg(0x115)](pg(0x16c))?.[pg(0x104)]({'top':0x0,'behavior':'smooth'});}});let Q=null;X[pP(0x11b)](pP(0x190),()=>{const pm=pP;D=!![];const k=pickSource(l);if(k?.['duration'])F['textContent']=fmtTime(X[pm(0x183)]/0x3e8*k['duration']);paintRange(X);}),X[pP(0x11b)](pP(0x19f),()=>{const px=pP,k=pickSource(l);D=![],k?.[px(0x145)]&&(buzz(),mediaCmd('seek',k['id'],X[px(0x183)]/0x3e8*k[px(0x145)]));});let r=null,K=0x0,Z=0x0,Y=null;const G=k=>{const pX=pP,B=pickSource(l);if(!B)return;K=Date[pX(0x125)]()+0x384,Y={'id':B['id'],'body':k};if(Z)return;const e=()=>{const pF=pX;if(!Y){Z=0x0;return;}const b=Y;Y=null,setVolume(b['id'],b[pF(0x149)]),Z=setTimeout(e,0x3c);};e();};i['addEventListener'](pP(0x190),()=>{const pU=pP,k=+i[pU(0x183)];M[pU(0x155)]=k+'%',paintRange(i),G({'volume':k});}),s[pP(0x11b)]('click',()=>{const pf=pP;buzz(),r&&r[pf(0x127)]!=='none'&&(r={...r,'muted':!r[pf(0x111)]},v(),G({'toggleMute':!![]}));});let t=null;const A=onVolume(k=>{const pi=pP;t=k,Date['now']()>=K&&(r=k?.[pi(0x176)]?.[pickSource(l)?.['id']]||null,v());});function v(){const ps=pP,k=!r||r['scope']==='none';i['disabled']=k;if(!k)i[ps(0x183)]=r['volume'];paintRange(i),M[ps(0x155)]=k?'—':r['muted']?ps(0x169):r[ps(0x13d)]+'%',clear(s,icon(volIconName(r),0x14)),I[ps(0x155)]=k?ps(0x11a):r['scope']==='master'?ps(0x193):r[ps(0x127)]===ps(0x18a)?ps(0x18c):ps(0x17a);}let V='';function a(){const pM=pP,k=pickSource(l);W['classList']['toggle']('empty-src',!k);const B=appIconUrl(k);clear(P,k?[B?h(pM(0x114),{'src':B,'alt':'','onError':O=>O['target'][pM(0x148)]()}):icon(k[pM(0x124)]?pM(0x141):pM(0x173),0x10),h('b',k[pM(0x133)]),h('span',STATUS[k[pM(0x18e)]]||''),(l?.[pM(0x176)]?.[pM(0x199)]||0x0)>0x1?icon(pM(0x121),0x10):null]:[icon('radio',0x10),h('b','Сейчас\x20играет')]);const e=thumbUrl(k);if(e!==V||!k){V=e;if(e){const O=h('img',{'src':e,'alt':'','onLoad':()=>tintFrom(O,p0=>W['style'][pM(0x175)](pM(0x117),p0||pM(0x179)))});clear(n,O),J[pM(0x168)]['backgroundImage']=pM(0x13c)+e+'\x22)',z[pM(0x16f)][pM(0x185)]('on');}else clear(n,placeholder(k,0x48)),z[pM(0x16f)][pM(0x148)]('on'),W[pM(0x168)]['setProperty'](pM(0x117),pM(0x179));}n[pM(0x16f)][pM(0x188)](pM(0x152),!!k?.[pM(0x152)]);if(!k){g[pM(0x155)]=pM(0x187),m[pM(0x155)]=l?.[pM(0x19a)]||pM(0x12a),clear(f),X[pM(0x198)]=!![],F[pM(0x155)]=U[pM(0x155)]='',C();return;}g[pM(0x155)]=k[pM(0x143)]||pM(0x110),m[pM(0x155)]=[k[pM(0x107)],k['album']][pM(0x135)](Boolean)[pM(0x132)](pM(0x18b))||(k[pM(0x16d)]?'в\x20браузере':''),X[pM(0x198)]=!k[pM(0x19e)]||!(k[pM(0x145)]>0x0);const T=(p0,p1,p2,p3,p4,p5='')=>h(pM(0x19c),{'class':pM(0x137)+p5,'type':pM(0x19c),'aria-label':p1,'disabled':!p4,'onClick':()=>{buzz(),mediaCmd(p2,k['id'],p3);}},icon(p0,p5?0x1e:0x18));clear(f,T(pM(0x129),pM(0x119),pM(0x106),-0xa,k[pM(0x19e)]),T(pM(0x123),pM(0x192),'prev',null,k[pM(0x186)]),T(k[pM(0x152)]?pM(0x161):pM(0x112),pM(0x13a),pM(0x188),null,k[pM(0x108)]||k[pM(0x19d)],'main'),T(pM(0x10d),'Следующий','next',null,k[pM(0x151)]),T(pM(0x160),'Вперёд\x20на\x2010\x20секунд',pM(0x106),0xa,k['canSeek'])),Date['now']()>=K&&(r=t?.['sources']?.[k['id']]||null,v()),d(),C();}function d(){const pI=pP,k=pickSource(l);if(!k)return;const B=pos(k);!D&&(X['value']=k['duration']>0x0?B/k[pI(0x145)]*0x3e8:0x0,F['textContent']=k['duration']>0x0?fmtTime(B):'',paintRange(X)),U['textContent']=k[pI(0x145)]>0x0?'−'+fmtTime(Math[pI(0x14c)](0x0,k[pI(0x145)]-B)):'';}function C(){const pu=pP,k=l?.['sources']||[];clear(u,k['length']>0x1?[h(pu(0x18f),{'class':'m-sec'},pu(0x10f)),k[pu(0x194)](L)]:null);}function L(k){const pq=pP,B=thumbUrl(k),e=k['id']===l[pq(0x177)];return h(pq(0x18f),{'class':[pq(0x126),e&&pq(0x15b)],'onClick':()=>w(k)},h(pq(0x18f),{'class':pq(0x17b)},B?h(pq(0x114),{'src':B,'alt':''}):placeholder(k,0x14)),h(pq(0x18f),{'class':pq(0x12b),'style':{'minWidth':0x0}},h('b',{'class':pq(0x158)},k['title']||k['name']),h(pq(0x18f),{'class':pq(0x180)},[k[pq(0x133)],STATUS[k[pq(0x18e)]]][pq(0x135)](Boolean)[pq(0x132)](pq(0x18b)))),h(pq(0x19c),{'class':'mp-ic','type':'button','aria-label':pq(0x13a),'onClick':b=>{const py=pq;b[py(0x182)](),buzz(),mediaCmd('toggle',k['id']);}},icon(k['playing']?'pause':pq(0x112),0x14)));}const w=k=>{const pH=pP;if(k['id']===l?.['target'])return;buzz(),guard(()=>api['post'](pH(0x174),{'id':k['id']}));};function R(){const pc=pP,k=l?.['sources']||[];if(k[pc(0x199)]<0x2)return;u['scrollIntoView']({'behavior':pc(0x146),'block':'start'});}clear(W,h(pP(0x18f),{'class':'mp-top'},P),j,h(pP(0x18f),{'class':pP(0x18d)},h(pP(0x18f),{'class':pP(0x12b),'style':{'minWidth':0x0}},g,m),x),h(pP(0x18f),{'class':'mp-seek'},X,h('div',{'class':'mp-times'},F,U)),f,h(pP(0x18f),{'class':pP(0x16a)},s,i,M),I,u),clear(o,W);const N=B=>{const pQ=pP;l=B,a();const e=H(pickSource(B));e!==Q&&(Q=e,c[pQ(0x14a)]());for(const b of q)b();};this['_off']=onMedia(N),this[pP(0x15a)]=A,this[pP(0x147)]=setInterval(()=>{const pr=pP;if(o['classList'][pr(0x11e)](pr(0x15b))&&!document[pr(0x17e)])d();},0x1f4);},'show'(){},'back'(){return![];}};export function paintRange(o){const pK=pp,l=(+o[pK(0x183)]-+o[pK(0x157)])/(+o['max']-+o[pK(0x157)]||0x1)*0x64;o['style'][pK(0x175)](pK(0x12d),l+'%');}
+import { api } from './api.js';
+import { h, clear, icon, toast, guard } from './ui.js';
+import {
+  onMedia,
+  thumbUrl,
+  appIconUrl,
+  mediaCmd,
+  pickSource,
+  onVolume,
+  setVolume,
+  fmtTime,
+  volIconName,
+} from './media.js';
+import { createKaraoke } from './modules/karaoke.js';
+const native = window.OmniNative || null,
+  buzz = () => {
+    try {
+      native?.vibrate?.(12);
+    } catch {}
+  },
+  skews = [];
+let skew = 0;
+api.on('*', (o, l) => {
+  if (!l?.ts) return;
+  skews.push(l.ts - Date.now());
+  if (skews.length > 40) skews.shift();
+  skew = Math.max(...skews);
+});
+export function pos(o) {
+  if (!o) return 0;
+  const l = o.playing
+    ? o.position + ((Date.now() + skew - o.positionAt) / 1000) * (o.rate || 1)
+    : o.position;
+  return o.duration > 0 ? Math.min(o.duration, Math.max(0, l)) : Math.max(0, l);
+}
+const STATUS = {
+    playing: 'играет',
+    paused: 'пауза',
+    stopped: 'остановлено',
+    changing: 'переключается',
+    opened: 'открыто',
+    closed: 'закрыто',
+  },
+  placeholder = (o, l = 64) =>
+    h(
+      'div',
+      {
+        class: 'mp-ph',
+      },
+      icon(o?.video ? 'film' : o?.browser ? 'globe' : 'music', l)
+    );
+function tintFrom(o, l) {
+  try {
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 12;
+    const W = canvas.getContext('2d', {
+      willReadFrequently: true,
+    });
+    W.drawImage(o, 0, 0, 12, 12);
+    const data = W.getImageData(0, 0, 12, 12).data;
+    let z = 0,
+      P = 0,
+      S = 0,
+      j = 0;
+    for (let m = 0; m < data.length; m += 4) {
+      const X = Math.max(data[m], data[m + 1], data[m + 2]),
+        F = Math.min(data[m], data[m + 1], data[m + 2]),
+        U = 1 + (X - F) / 40;
+      z += data[m] * U;
+      P += data[m + 1] * U;
+      S += data[m + 2] * U;
+      j += U;
+    }
+    l('rgb(' + Math.round(z / j) + ', ' + Math.round(P / j) + ', ' + Math.round(S / j) + ')');
+  } catch {
+    l(null);
+  }
+}
+export function miniPlayer(o) {
+  let l = null;
+  const mmCoverElement = h('div', {
+      class: 'mm-cover',
+    }),
+    W = h('b', {
+      class: 'ellipsis',
+    }),
+    J = h('div', {
+      class: 'small muted ellipsis',
+    }),
+    z = h('i'),
+    mmBtnButton = h('button', {
+      class: 'mm-btn primary',
+      type: 'button',
+      'aria-label': 'Играть или пауза',
+      onClick: (event) => {
+        event.stopPropagation();
+        buzz();
+        const X = pickSource(l);
+        X && mediaCmd('toggle', X.id);
+      },
+    }),
+    mmBtnButton2 = h(
+      'button',
+      {
+        class: 'mm-btn',
+        type: 'button',
+        'aria-label': 'Следующий трек',
+        onClick: (event) => {
+          event.stopPropagation();
+          buzz();
+          const X = pickSource(l);
+          X && mediaCmd('next', X.id);
+        },
+      },
+      icon('skip-forward', 20)
+    ),
+    element = h(
+      'button',
+      {
+        class: 'card mm hidden',
+        type: 'button',
+        onClick: () => o?.(),
+      },
+      mmCoverElement,
+      h(
+        'div',
+        {
+          class: 'mm-t',
+        },
+        W,
+        J
+      ),
+      mmBtnButton,
+      mmBtnButton2,
+      h(
+        'div',
+        {
+          class: 'mm-bar',
+        },
+        z
+      )
+    );
+  let j = '';
+  const g = () => {
+      const x = pickSource(l);
+      element.classList.toggle('hidden', !x || !x.title);
+      if (!x) return;
+      W.textContent = x.title || 'Без названия';
+      J.textContent = [x.artist, x.name].filter(Boolean).join(' · ');
+      const X = thumbUrl(x);
+      X !== j &&
+        ((j = X),
+        clear(
+          mmCoverElement,
+          X
+            ? h('img', {
+                src: X,
+                alt: '',
+              })
+            : placeholder(x, 22)
+        ));
+      clear(mmBtnButton, icon(x.playing ? 'pause' : 'play', 20));
+      mmBtnButton2.disabled = !x.canNext;
+      m();
+    },
+    m = () => {
+      const x = pickSource(l);
+      z.style.width = x?.duration > 0 ? (pos(x) / x.duration) * 100 + '%' : '0%';
+    };
+  onMedia((x) => {
+    l = x;
+    g();
+  });
+  setInterval(() => {
+    if (element.isConnected && !document.hidden && !element.classList.contains('hidden')) m();
+  }, 1000);
+  return element;
+}
+export const playerTab = {
+  title: 'Плеер',
+  mount(root) {
+    let l = null,
+      D = false;
+    const element = h('div', {
+        class: 'mp',
+      }),
+      J = h('i'),
+      mpBackdropElement = h(
+        'div',
+        {
+          class: 'mp-backdrop',
+        },
+        J
+      );
+    document.querySelector('.m-app').before(mpBackdropElement);
+    const mpSrcButton = h('button', {
+        class: 'mp-src',
+        type: 'button',
+        onClick: () => R(),
+      }),
+      mpArtElement = h('div', {
+        class: 'mp-art',
+      }),
+      mpKarElement = h('div', {
+        class: 'mp-kar',
+      }),
+      mpStageElement = h(
+        'div',
+        {
+          class: 'mp-stage',
+        },
+        mpArtElement,
+        mpKarElement
+      ),
+      mpTitleElement = h('div', {
+        class: 'mp-title',
+      }),
+      mpArtistElement = h('div', {
+        class: 'mp-artist',
+      }),
+      mpRoundButton = h(
+        'button',
+        {
+          class: 'mp-round',
+          type: 'button',
+          'aria-label': 'Караоке',
+          onClick: () => {
+            buzz();
+            c.toggle();
+          },
+        },
+        icon('mic-vocal', 22)
+      ),
+      mpRangeElement = h('input', {
+        type: 'range',
+        min: 0,
+        max: 1000,
+        value: 0,
+        class: 'mp-range',
+      }),
+      F = h('span'),
+      U = h('span'),
+      mpCtlElement = h('div', {
+        class: 'mp-ctl',
+      }),
+      mpRangeElement2 = h('input', {
+        type: 'range',
+        min: 0,
+        max: 100,
+        value: 0,
+        class: 'mp-range vol',
+      }),
+      mpIcButton = h('button', {
+        class: 'mp-ic',
+        type: 'button',
+        'aria-label': 'Без звука',
+      }),
+      mpPctElement = h('span', {
+        class: 'mp-pct',
+      }),
+      mpVolhintElement = h('div', {
+        class: 'tiny muted mp-volhint',
+      }),
+      mpListElement = h('div', {
+        class: 'mp-list',
+      }),
+      q = [],
+      y = {
+        time: () => pos(pickSource(l)),
+        paused: () => !pickSource(l)?.playing,
+        duration: () => pickSource(l)?.duration || 0,
+        seek: (k) => {
+          const B = pickSource(l);
+          if (B?.canSeek) mediaCmd('seek', B.id, k);
+          else toast('Перемотка недоступна', 'Это приложение не даёт перематывать извне', 'info');
+        },
+        on: (k) => q.push(k),
+        ready: () => new Promise((k) => setTimeout(k, 1500)),
+        note: () =>
+          pickSource(l)?.duration > 0
+            ? null
+            : 'Это приложение не сообщает позицию трека — подстройте текст кнопкой-прицелом в начале строки',
+      },
+      H = (k) =>
+        k?.title ? '' + (k.browser ? 'npb:' : 'np:') + (k.artist || '') + '\n' + k.title : null,
+      c = createKaraoke({
+        clock: y,
+        host: mpKarElement,
+        track: () => {
+          const B = pickSource(l),
+            e = H(B);
+          return e
+            ? {
+                path: e,
+                title: [B.artist, B.title].filter(Boolean).join(' — '),
+              }
+            : null;
+        },
+        onToggle: (k) => {
+          element.classList.toggle('kar-on', k);
+          mpRoundButton.classList.toggle('active', k);
+          if (k)
+            root.closest('.m-content')?.scrollTo({
+              top: 0,
+              behavior: 'smooth',
+            });
+        },
+      });
+    let Q = null;
+    mpRangeElement.addEventListener('input', () => {
+      D = true;
+      const k = pickSource(l);
+      if (k?.duration) F.textContent = fmtTime((mpRangeElement.value / 1000) * k.duration);
+      paintRange(mpRangeElement);
+    });
+    mpRangeElement.addEventListener('change', () => {
+      const k = pickSource(l);
+      D = false;
+      k?.duration && (buzz(), mediaCmd('seek', k.id, (mpRangeElement.value / 1000) * k.duration));
+    });
+    let r = null,
+      K = 0,
+      Z = 0,
+      Y = null;
+    const G = (k) => {
+      const B = pickSource(l);
+      if (!B) return;
+      K = Date.now() + 900;
+      Y = {
+        id: B.id,
+        body: k,
+      };
+      if (Z) return;
+      const e = () => {
+        if (!Y) {
+          Z = 0;
+          return;
+        }
+        const b = Y;
+        Y = null;
+        setVolume(b.id, b.body);
+        Z = setTimeout(e, 60);
+      };
+      e();
+    };
+    mpRangeElement2.addEventListener('input', () => {
+      const k = +mpRangeElement2.value;
+      mpPctElement.textContent = k + '%';
+      paintRange(mpRangeElement2);
+      G({
+        volume: k,
+      });
+    });
+    mpIcButton.addEventListener('click', () => {
+      buzz();
+      r &&
+        r.scope !== 'none' &&
+        ((r = {
+          ...r,
+          muted: !r.muted,
+        }),
+        v(),
+        G({
+          toggleMute: true,
+        }));
+    });
+    let t = null;
+    const A = onVolume((k) => {
+      t = k;
+      Date.now() >= K && ((r = k?.sources?.[pickSource(l)?.id] || null), v());
+    });
+    function v() {
+      const k = !r || r.scope === 'none';
+      mpRangeElement2.disabled = k;
+      if (!k) mpRangeElement2.value = r.volume;
+      paintRange(mpRangeElement2);
+      mpPctElement.textContent = k ? '—' : r.muted ? 'выкл' : r.volume + '%';
+      clear(mpIcButton, icon(volIconName(r), 20));
+      mpVolhintElement.textContent = k
+        ? 'У этого приложения нет своего звука'
+        : r.scope === 'master'
+          ? 'Общая громкость компьютера'
+          : r.scope === 'inapp'
+            ? 'Громкость внутри приложения'
+            : 'Громкость приложения в микшере Windows';
+    }
+    let V = '';
+    function a() {
+      const k = pickSource(l);
+      element.classList.toggle('empty-src', !k);
+      const B = appIconUrl(k);
+      clear(
+        mpSrcButton,
+        k
+          ? [
+              B
+                ? h('img', {
+                    src: B,
+                    alt: '',
+                    onError: (O) => O.target.remove(),
+                  })
+                : icon(k.internal ? 'circle-play' : 'app-window', 16),
+              h('b', k.name),
+              h('span', STATUS[k.status] || ''),
+              (l?.sources?.length || 0) > 1 ? icon('chevron-down', 16) : null,
+            ]
+          : [icon('radio', 16), h('b', 'Сейчас играет')]
+      );
+      const e = thumbUrl(k);
+      if (e !== V || !k) {
+        V = e;
+        if (e) {
+          const O = h('img', {
+            src: e,
+            alt: '',
+            onLoad: () =>
+              tintFrom(O, (p0) => element.style.setProperty('--mp-tint', p0 || 'var(--accent)')),
+          });
+          clear(mpArtElement, O);
+          J.style.backgroundImage = 'url("' + e + '")';
+          mpBackdropElement.classList.add('on');
+        } else
+          (clear(mpArtElement, placeholder(k, 72)),
+            mpBackdropElement.classList.remove('on'),
+            element.style.setProperty('--mp-tint', 'var(--accent)'));
+      }
+      mpArtElement.classList.toggle('playing', !!k?.playing);
+      if (!k) {
+        mpTitleElement.textContent = 'Ничего не играет';
+        mpArtistElement.textContent =
+          l?.error ||
+          'Включите музыку на компьютере — Яндекс Музыка, Spotify, YouTube, VK — и управляйте ею отсюда.';
+        clear(mpCtlElement);
+        mpRangeElement.disabled = true;
+        F.textContent = U.textContent = '';
+        C();
+        return;
+      }
+      mpTitleElement.textContent = k.title || 'Без названия';
+      mpArtistElement.textContent =
+        [k.artist, k.album].filter(Boolean).join(' · ') || (k.browser ? 'в браузере' : '');
+      mpRangeElement.disabled = !k.canSeek || !(k.duration > 0);
+      const T = (p0, p1, p2, p3, p4, p5 = '') =>
+        h(
+          'button',
+          {
+            class: 'mp-b ' + p5,
+            type: 'button',
+            'aria-label': p1,
+            disabled: !p4,
+            onClick: () => {
+              buzz();
+              mediaCmd(p2, k.id, p3);
+            },
+          },
+          icon(p0, p5 ? 30 : 24)
+        );
+      clear(
+        mpCtlElement,
+        T('rotate-ccw', 'Назад на 10 секунд', 'seekBy', -10, k.canSeek),
+        T('skip-back', 'Предыдущий', 'prev', null, k.canPrev),
+        T(
+          k.playing ? 'pause' : 'play',
+          'Играть или пауза',
+          'toggle',
+          null,
+          k.canPlay || k.canPause,
+          'main'
+        ),
+        T('skip-forward', 'Следующий', 'next', null, k.canNext),
+        T('rotate-cw', 'Вперёд на 10 секунд', 'seekBy', 10, k.canSeek)
+      );
+      Date.now() >= K && ((r = t?.sources?.[k.id] || null), v());
+      d();
+      C();
+    }
+    function d() {
+      const k = pickSource(l);
+      if (!k) return;
+      const B = pos(k);
+      !D &&
+        ((mpRangeElement.value = k.duration > 0 ? (B / k.duration) * 1000 : 0),
+        (F.textContent = k.duration > 0 ? fmtTime(B) : ''),
+        paintRange(mpRangeElement));
+      U.textContent = k.duration > 0 ? '−' + fmtTime(Math.max(0, k.duration - B)) : '';
+    }
+    function C() {
+      const k = l?.sources || [];
+      clear(
+        mpListElement,
+        k.length > 1
+          ? [
+              h(
+                'div',
+                {
+                  class: 'm-sec',
+                },
+                'Все источники'
+              ),
+              k.map(L),
+            ]
+          : null
+      );
+    }
+    function L(k) {
+      const B = thumbUrl(k),
+        e = k.id === l.target;
+      return h(
+        'div',
+        {
+          class: ['mp-row', e && 'active'],
+          onClick: () => w(k),
+        },
+        h(
+          'div',
+          {
+            class: 'mp-row-cover',
+          },
+          B
+            ? h('img', {
+                src: B,
+                alt: '',
+              })
+            : placeholder(k, 20)
+        ),
+        h(
+          'div',
+          {
+            class: 'grow',
+            style: {
+              minWidth: 0,
+            },
+          },
+          h(
+            'b',
+            {
+              class: 'ellipsis',
+            },
+            k.title || k.name
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted ellipsis',
+            },
+            [k.name, STATUS[k.status]].filter(Boolean).join(' · ')
+          )
+        ),
+        h(
+          'button',
+          {
+            class: 'mp-ic',
+            type: 'button',
+            'aria-label': 'Играть или пауза',
+            onClick: (event) => {
+              event.stopPropagation();
+              buzz();
+              mediaCmd('toggle', k.id);
+            },
+          },
+          icon(k.playing ? 'pause' : 'play', 20)
+        )
+      );
+    }
+    const w = (k) => {
+      if (k.id === l?.target) return;
+      buzz();
+      guard(() =>
+        api.post('/media/select', {
+          id: k.id,
+        })
+      );
+    };
+    function R() {
+      const k = l?.sources || [];
+      if (k.length < 2) return;
+      mpListElement.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+    }
+    clear(
+      element,
+      h(
+        'div',
+        {
+          class: 'mp-top',
+        },
+        mpSrcButton
+      ),
+      mpStageElement,
+      h(
+        'div',
+        {
+          class: 'mp-info',
+        },
+        h(
+          'div',
+          {
+            class: 'grow',
+            style: {
+              minWidth: 0,
+            },
+          },
+          mpTitleElement,
+          mpArtistElement
+        ),
+        mpRoundButton
+      ),
+      h(
+        'div',
+        {
+          class: 'mp-seek',
+        },
+        mpRangeElement,
+        h(
+          'div',
+          {
+            class: 'mp-times',
+          },
+          F,
+          U
+        )
+      ),
+      mpCtlElement,
+      h(
+        'div',
+        {
+          class: 'mp-vol',
+        },
+        mpIcButton,
+        mpRangeElement2,
+        mpPctElement
+      ),
+      mpVolhintElement,
+      mpListElement
+    );
+    clear(root, element);
+    const N = (B) => {
+      l = B;
+      a();
+      const e = H(pickSource(B));
+      e !== Q && ((Q = e), c.trackChanged());
+      for (const b of q) b();
+    };
+    this._off = onMedia(N);
+    this._offVol = A;
+    this._timer = setInterval(() => {
+      if (root.classList.contains('active') && !document.hidden) d();
+    }, 500);
+  },
+  show() {},
+  back() {
+    return false;
+  },
+};
+export function paintRange(o) {
+  const l = ((+o.value - +o.min) / (+o.max - +o.min || 1)) * 100;
+  o.style.setProperty('--p', l + '%');
+}

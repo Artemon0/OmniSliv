@@ -1,1 +1,891 @@
-const p4=E;(function(l,D){const p3=E,W=l();while(!![]){try{const J=parseInt(p3(0x26f))/0x1*(-parseInt(p3(0x2b7))/0x2)+-parseInt(p3(0x264))/0x3+-parseInt(p3(0x22c))/0x4+parseInt(p3(0x1e0))/0x5+parseInt(p3(0x29a))/0x6*(parseInt(p3(0x207))/0x7)+-parseInt(p3(0x2b0))/0x8*(parseInt(p3(0x2ac))/0x9)+parseInt(p3(0x1f4))/0xa;if(J===D)break;else W['push'](W['shift']());}catch(z){W['push'](W['shift']());}}}(p,0x9d23a));import{api}from'../api.js';import{h,clear,icon,btn,iconBtn,seg,toggle,toast,guard,bytes,pickFiles,pickFolder,confirmDialog,dirName,pathJoin}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x1d2;let z=D[W];if(E['yKrRSs']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['bvwyAP']=P,o=arguments,E['yKrRSs']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['bvwyAP'](z),o[S]=z):z=j,z;},E(o,l);}const IMAGE_EXTS=[p4(0x28d),p4(0x203),'jpeg',p4(0x20f),'bmp','gif',p4(0x27b),'jfif'],opt=JSON['parse'](localStorage['getItem'](p4(0x28a))||'{}'),o={'model':'silueta','mode':p4(0x219),'color':p4(0x242),'blur':0x18,'edge':'soft','crop':![],'padding':0x4,'format':p4(0x28d),'dest':'',...opt},saveOpts=()=>localStorage[p4(0x2b4)](p4(0x28a),JSON[p4(0x233)](o));let results=[],models=[],downloadSub=null;export function bgTab(l,D){const p5=p4,W=h(p5(0x271),{'class':p5(0x1fc),'style':{'gap':p5(0x228)}}),J=h(p5(0x271),{'class':p5(0x1fc)}),z=h('div',{'class':p5(0x1d3)}),P=h('div',{'class':p5(0x270)}),n=h(p5(0x271),{'class':p5(0x291)},icon('image-up',0x1e),h(p5(0x271),p5(0x257)),h(p5(0x271),{'class':'tiny'},'Можно\x20сразу\x20много\x20(пакетный\x20режим).\x20PNG,\x20JPEG,\x20WebP,\x20BMP,\x20GIF,\x20AVIF.'),h(p5(0x271),{'class':'row\x20mt-s','style':{'justifyContent':p5(0x1f1)}},btn(p5(0x2a0),{'icon':'folder-open','onClick':async()=>X(await pickFiles({'multi':!![],'title':p5(0x2b1),'filters':[{'name':p5(0x206),'extensions':IMAGE_EXTS}]}))}),btn('Папку\x20целиком',{'icon':'folder-plus','onClick':async()=>{const p6=p5,f=await pickFolder('Папка\x20с\x20фото');if(!f)return;const i=await guard(()=>api['get'](p6(0x1fb)+encodeURIComponent(f))),s=i?.['items']||i||[];X(s[p6(0x274)](M=>!M[p6(0x231)]&&IMAGE_EXTS[p6(0x224)](String(M[p6(0x2ad)]||'')[p6(0x297)]('.','')[p6(0x24d)]()))['map'](M=>M['path']));}})));n['addEventListener']('dragover',f=>{const p7=p5;f[p7(0x21b)](),f['stopPropagation'](),n[p7(0x210)][p7(0x276)](p7(0x218));}),n[p5(0x213)](p5(0x1ed),()=>n['classList'][p5(0x202)]('over')),n['addEventListener'](p5(0x292),f=>{const p8=p5;f[p8(0x21b)](),f[p8(0x273)](),n[p8(0x210)][p8(0x202)]('over'),X([...f['dataTransfer'][p8(0x226)]][p8(0x2c0)](i=>window[p8(0x2b6)][p8(0x1d9)](i)));}),clear(l,h(p5(0x271),{'class':p5(0x299)},h('div',{'class':p5(0x1fc)},h(p5(0x271),{'class':p5(0x1fa)},h('h3',p5(0x1e1)),W,h('div',{'class':'tiny\x20muted'},p5(0x289))),h(p5(0x271),{'class':p5(0x1fa)},h('h3','Результат'),J)),h(p5(0x271),{'class':p5(0x1fc)},n,h('div',{'class':p5(0x1d7)},P,h('div',{'class':p5(0x1f7)}),btn(p5(0x252),{'icon':p5(0x2b8),'cls':p5(0x255),'onClick':()=>{const p9=p5;for(const f of results){if(f[p9(0x258)])URL[p9(0x251)](f['url']);}results=[],U();}})),z)));async function S(){const pp=p5;models=await api[pp(0x281)](pp(0x237))[pp(0x238)](()=>[]);if(!models[pp(0x1fd)](f=>f['id']===o['model']))o[pp(0x2ab)]=models[0x0]?.['id']||pp(0x1f3);j();}function j(){clear(W,models['map'](f=>{const pE=E,i=f['total']?Math[pE(0x232)](f[pE(0x1ee)]/f[pE(0x249)]*0x64):0x0;return h('label',{'class':[pE(0x23b),o[pE(0x2ab)]===f['id']&&'on']},h(pE(0x25e),{'type':'radio','name':'bg-model','checked':o[pE(0x2ab)]===f['id'],'onChange':()=>{const po=pE;o[po(0x2ab)]=f['id'],saveOpts(),j();}}),h('div',{'class':pE(0x1f7),'style':{'minWidth':0x0}},h(pE(0x271),{'class':'row'},h('b',f['name']),h(pE(0x22d),{'class':pE(0x25b)},bytes(f['size'],0x0)+pE(0x23f)+f['input']+'px')),h(pE(0x271),{'class':pE(0x25b)},f[pE(0x1e2)]),f[pE(0x1fe)]?h(pE(0x271),{'class':pE(0x1d7),'style':{'marginTop':pE(0x261)}},h('div',{'class':'progress\x20grow'},h('i',{'style':{'width':i+'%'}})),h('span',{'class':pE(0x29b)},i+'%')):null),f[pE(0x244)]?h(pE(0x22d),{'class':pE(0x1d7)},h(pE(0x22d),{'class':pE(0x2a7),'title':'Скачана'},icon('check',0xc),pE(0x280)),iconBtn(pE(0x2b8),'Удалить\x20модель\x20с\x20диска',async s=>{const pl=pE;s[pl(0x21b)]();if(await confirmDialog(pl(0x246)+f[pl(0x209)]+'»\x20('+bytes(f[pl(0x27c)],0x0)+')?',{'ok':pl(0x230),'danger':!![]}))guard(async()=>{const pD=pl;models=await api[pD(0x24e)]('/bg/models/'+f['id']),j();});},pE(0x255))):f['downloading']?btn(pE(0x1d6),{'cls':'sm','onClick':s=>{const pW=pE;s[pW(0x21b)](),api[pW(0x1ef)](pW(0x1e3)+f['id']+pW(0x1ea))[pW(0x204)](M=>{models=M,j();});}}):btn(f[pE(0x1ee)]>0x0?pE(0x2b5):pE(0x250),{'cls':'sm','icon':pE(0x1f2),'onClick':s=>{const pJ=pE;s[pJ(0x21b)](),g(f['id']);}}));}));}async function g(f){const pz=p5,i=await guard(()=>api[pz(0x1ef)](pz(0x1e3)+f+pz(0x221)));i&&(models=i,j());}downloadSub?.(),downloadSub=api['on'](p5(0x20e),f=>{const pP=p5,i=models[pP(0x247)](s=>s['id']===f['id']);if(!i)return;Object['assign'](i,{'received':f[pP(0x1ee)],'total':f['total'],'downloading':!(f[pP(0x294)]||f[pP(0x1d4)]||f['canceled']),'downloaded':!!f['done']||i['downloaded']});if(f[pP(0x1d4)])toast('Модель\x20не\x20скачалась',f[pP(0x1d4)],pP(0x1d4),null,0x1f40);f[pP(0x294)]&&(toast(pP(0x248),i['name'],pP(0x29d)),F());if(W[pP(0x282)])j();});function m(){const pn=p5,f=(I,u,q)=>h(pn(0x271),{'class':pn(0x1f6)},h(pn(0x271),{'class':pn(0x1f7)},h(pn(0x271),I),q?h('div',{'class':pn(0x25b)},q):null),u),i=h(pn(0x25e),{'type':'color','class':pn(0x20a),'value':o['color'],'onInput':I=>{const pS=pn;o[pS(0x20b)]=I[pS(0x25d)][pS(0x1e4)],saveOpts();}}),s=h('input',{'type':'range','min':0x4,'max':0x50,'step':0x1,'value':o['blur'],'onInput':I=>{const pj=pn;o[pj(0x1df)]=+I[pj(0x25d)][pj(0x1e4)],saveOpts(),M[pj(0x1f8)]=o['blur'];}}),M=h(pn(0x22d),{'class':pn(0x27a)},o[pn(0x1df)]);clear(J,f('Фон',seg([[pn(0x219),'Прозрачный'],[pn(0x20b),pn(0x293)],['blur',pn(0x2a3)]],o[pn(0x21f)],I=>{const pg=pn;o['mode']=I;if(I!==pg(0x219)&&o[pg(0x24b)]===pg(0x28d))o[pg(0x24b)]='png';saveOpts(),m();})),o[pn(0x21f)]==='color'?f(pn(0x200),h('div',{'class':'row'},[pn(0x242),pn(0x23a),pn(0x27f),pn(0x296),pn(0x214),pn(0x1dd)]['map'](I=>h(pn(0x22d),{'class':pn(0x2af),'style':{'background':I},'onClick':()=>{const pm=pn;o[pm(0x20b)]=I,i[pm(0x1e4)]=I,saveOpts();}})),i)):null,o[pn(0x21f)]===pn(0x1df)?f(pn(0x24c),h(pn(0x271),{'class':pn(0x1d7)},s,M),pn(0x220)):null,f(pn(0x223),seg([['soft',pn(0x2bd)],['hard','Чёткие']],o[pn(0x28c)],I=>{o['edge']=I,saveOpts();}),pn(0x295)),f(pn(0x26d),toggle(o[pn(0x26c)],I=>{const px=pn;o[px(0x26c)]=I,saveOpts();}),pn(0x1e9)),o[pn(0x21f)]!=='transparent'?f('Формат',seg([[pn(0x28d),'PNG'],[pn(0x1d5),'JPEG']],o[pn(0x24b)],I=>{const pX=pn;o[pX(0x24b)]=I,saveOpts();})):null,f('Куда\x20сохранять',h(pn(0x271),{'class':pn(0x1d7)},seg([['',pn(0x2b9)],[pn(0x2a6),'В\x20папку…']],o['dest']?pn(0x2a6):'',async I=>{const pF=pn;if(I==='dir'){const u=await pickFolder(pF(0x26e));o['dest']=u||'';}else o[pF(0x269)]='';saveOpts(),m();})),o[pn(0x269)]||pn(0x201)));}let x=![];function X(f){const pU=p5,i=(f||[])['filter'](s=>IMAGE_EXTS[pU(0x224)](s[pU(0x268)]('.')['pop']()[pU(0x24d)]()));if(!i[pU(0x2ae)])return f?.[pU(0x2ae)]?toast(pU(0x21d),pU(0x1de),pU(0x284)):null;for(const s of i)results[pU(0x1d8)]({'src':s,'name':s['split'](/[\\/]/)['pop'](),'state':pU(0x1f0)});U(),F();}async function F(){const pf=p5;if(x)return;const f=models[pf(0x247)](i=>i['id']===o[pf(0x2ab)]);if(results[pf(0x1fd)](i=>i[pf(0x262)]==='queued')&&f&&!f[pf(0x244)]){if(!f[pf(0x1fe)])toast(pf(0x2b2),'Скачиваю\x20«'+f['name']+'»\x20('+bytes(f[pf(0x27c)],0x0)+pf(0x21e),pf(0x265));if(!f[pf(0x1fe)])g(f['id']);U();return;}x=!![];try{for(let i=results[pf(0x211)](s=>s[pf(0x262)]===pf(0x1f0));i;i=results[pf(0x211)](s=>s['state']===pf(0x1f0))){i[pf(0x262)]='busy',U();const s=performance['now']();try{Object['assign'](i,await processImage(i[pf(0x2b3)],models[pf(0x247)](M=>M['id']===o['model']),{...o})),i[pf(0x262)]=pf(0x294),i['ms']=Math['round'](performance[pf(0x1ec)]()-s);}catch(M){i[pf(0x262)]=pf(0x1d4),i[pf(0x1d4)]=M[pf(0x225)];}U();}}finally{x=![];}}function U(){const pi=p5,f=results[pi(0x274)](M=>M['state']===pi(0x1f0)||M['state']===pi(0x28f))[pi(0x2ae)],i=results['filter'](M=>M['state']===pi(0x294))[pi(0x2ae)];P[pi(0x1f8)]=results['length']?'Готово:\x20'+i+pi(0x1eb)+results[pi(0x2ae)]+(f?pi(0x286)+f:''):'';const s=models['find'](M=>M['id']===o['model']);clear(z,results['map'](M=>{const ps=pi;if(M[ps(0x262)]!==ps(0x294))return h('div',{'class':ps(0x278)},h(ps(0x271),{'class':ps(0x2ba)},M[ps(0x262)]===ps(0x1d4)?icon('x-circle',0x1c):M[ps(0x262)]===ps(0x28f)?h('span',{'class':ps(0x267)}):icon(s?.[ps(0x1fe)]?ps(0x1f2):ps(0x2a4),0x1a)),h(ps(0x271),{'class':ps(0x277)},h(ps(0x271),{'class':'ellipsis\x20small'},M[ps(0x209)]),h(ps(0x271),{'class':[ps(0x283),M[ps(0x262)]==='error'?ps(0x2be):'muted']},M[ps(0x262)]===ps(0x1d4)?M['error']:M[ps(0x262)]===ps(0x28f)?ps(0x259):s?.[ps(0x1fe)]?'Жду\x20модель…':ps(0x256))));const I=h(ps(0x271),{'class':'bg-thumb\x20bg-compare','style':{'--pos':'100%'}},h('img',{'class':ps(0x2bf),'src':M[ps(0x258)],'alt':''}),h(ps(0x1f9),{'class':ps(0x26b),'src':M[ps(0x275)],'alt':''}));return I[ps(0x213)](ps(0x1dc),u=>{const pM=ps,q=I[pM(0x254)]();I[pM(0x263)][pM(0x2a2)](pM(0x235),(u[pM(0x1f5)]-q['left'])/q[pM(0x22a)]*0x64+'%');}),I[ps(0x213)](ps(0x2bc),()=>I[ps(0x263)][ps(0x2a2)](ps(0x235),ps(0x236))),h(ps(0x271),{'class':ps(0x278)},I,h(ps(0x271),{'class':ps(0x277)},h(ps(0x271),{'class':ps(0x1da),'title':M['out']},M[ps(0x1db)]['split'](/[\\/]/)[ps(0x215)]()),h('div',{'class':'tiny\x20muted'},M['w']+'×'+M['h']+ps(0x23f)+bytes(M['size'])+ps(0x23f)+(M['ms']/0x3e8)[ps(0x23d)](0x1)+ps(0x205)),h(ps(0x271),{'class':'row','style':{'gap':ps(0x253)}},iconBtn('external-link',ps(0x24a),()=>window['omni'][ps(0x290)](ps(0x2a1),M[ps(0x1db)]),ps(0x255)),iconBtn('folder-search','Показать\x20в\x20папке',()=>window['omni'][ps(0x290)](ps(0x2a8),M[ps(0x1db)]),ps(0x255)),iconBtn(ps(0x287),ps(0x241),async()=>{const pI=ps;await window['omni'][pI(0x290)]('clipboard:image',M['dataUrl']),toast('Скопировано',pI(0x298),pI(0x29d),null,0x5dc);},ps(0x255)),iconBtn('x',ps(0x27e),()=>{const pu=ps;URL[pu(0x251)](M['url']),results=results['filter'](u=>u!==M),U();},ps(0x255)))));}));}S(),m(),U();if(D)X([D]);}function p(){const pr=['zMLSzxm','ANnVBG','nNb4','l2zZl2LUzM8/Cgf0Ad0','D2LKDgG','yxjYyxLcDwzMzxi','nduZmZy3mMXgv2rlzW','C3bHBG','0j3qTsdrG9c00ldqU9c+0yhrJcdqVTgc0lRrGngl0ylrJcdqUTcW0ydrGTc40l3qUTgdicJrHnc+0ydqVncW0yiG0l3qTsdqV9c+0ltqTnc10ydqTTc40llqSnc10ylrGDgppYK','zgvZDgLUyxrPB24TAw4','0kpqTncW0lVqUngc0yW','AxneAxi','CM91BMq','C3rYAw5NAwz5','zMLSBfn0EwXL','ls1WB3m','mtaWjq','l2jNl21VzgvSCW','y2f0y2G','x9ga0ldqT9c80yVrGTc40lu','iZaWmdaWma','yMCTBw9KzwW','CgfKzgLUzW','Dg9gAxHLza','l2jNl21HC2S/Bw9KzwW9','imk3ia','jNC9','0jRqVTc/0lJrGnc+0llqSngc0yWG0lRqSnga0ylqUnc90lRrGW','i2zMzMzMzG','z2XVyMfSq29TCg9ZAxrLt3bLCMf0Aw9U','zg93BMXVywrLza','Dg9cBg9I','0kpqTncW0lVqUngc0yWG0lZqVTc00lxqU9gmimkR','zMLUza','0jZqVTc00lxqU9gmincZ0l7rGTc+0llqSa','Dg90ywW','0j7rGTc60ydrI9gc0yW','zM9YBwf0','0khqUnc70laG0ydqSnc30lZrI9gc0lJrJW','Dg9mB3DLCKnHC2u','zgvS','0j7qSDgk0lxqUTgcinc90luG0l3qSnc50ltqTDc9iokaLcdqVnc+0ltqTDc70yWG0yhrH9c40ylqSnc10yiG0llrGDgoinc60ldrGngc0lJqVDc60ymG0ytqVTc90l7qVa','0khqUTcW0yFqSngc0yW','CMv2B2TLt2jQzwn0vvjm','0j7rH9c40yhrGTc40ylrJa','mNb4','z2v0qM91BMrPBMDdBgLLBNrszwn0','C20Gz2HVC3q','0jiG0l7rH9c10ydqTDc00lG','0j/qTDga0lxrGTcW0yNqUngc0luG0ytqVTgc0l4G4Ocuinc/0l7qU9gd0yFqUngc0luGue5hincX0lxqTYdrHnc+0l3qSa','DxjS','0j7qSDga0ldqSDcW0ylrI9cY0ldrJUkaPG','Aw1Hz2uVANbLzW','DgLUEsbTDxrLza','AgfYza','DgfYz2v0','Aw5WDxq','C291CMnLlw92zxi','yMX1CIG','nhb4','C3rHDgu','C3r5Bgu','mZy4nJCZmhHcBuHtCG','Aw5MBW','y3jVC3npCMLNAw4','C3bPBM5LCG','C3bSAxq','zgvZDa','BMf0DxjHBfDPzhrO','yMCTyMvMB3jL','y3jVCa','0j7qSDga0lxqT9cW0ylrJcdqV9c+inc+0lhrITc10lRrGTgd','0jRrG9c00laG0yhqVTgf0ydqSnc90y/rGTgminga0lxqT9gd0lVrJngc0ldrGTgl','ndaZy250tLrg','C21HBgWGBxv0zwq','zgL2','z2v0q29UDgv4Da','C3rVCfbYB3bHz2f0Aw9U','zMLSDgvY','B3jPz1vYBa','ywrK','yMCTBwv0yq','yMCTy2fYza','zgf0yq','Bw9UBYbZBwfSBa','yxzPzG','C2L6zq','Bwf4','0kpqSDga0ldrGTgminc40lCG0yhqV9c40yhqUTcW','i2yZzJrMnG','0lxrGDgc0yW','z2v0','AxndB25Uzwn0zwq','DgLUEq','D2fYBMLUzW','y3jLyxrLt2jQzwn0vvjm','imk3incYinc+0yFqTDga0lxqTnc4ia','y29WEq','y3jLyxrLrwXLBwvUDa','0jZqVTc00lxqU9gmingb0lRqSngh0lJqSTcW0lxrGTgb0y8G0l7qTnc40l0G0ydqSnc3icJrGsbhAxriDwiG0l/rGnc+0lxqUTgc0laGCMvTyMCPinc4inga0ldqSDc+0ylqSnc10yiG0lhqTDc3inc40l3rGTc10ydqVDc10ylqSc4G0ktqVTgc0l4G0l3qUnc60ypqTncWinc90luG0l7rGTc/0ydqSncY0lVrJ9go0ylrGDgplG','yMCTB3b0CW','CMvZDwX0','zwrNzq','Cg5N','BMf0DxjHBeHLAwDODa','yNvZEq','Aw52B2TL','zhjVCc1OAw50igjNlwrYB3a','zhjVCa','0kBqSTc10yi','zg9Uzq','0jZrJ9cZ0lRqUnc1iokaLcdqTnc70y8G0llqVTc70l7rGsdqUcdqVnc10yxqSdSG0yFrKDgc0lRqUnc1iokaLcdqTnc70y8G0l/rGnc10ltqVnc10ylqVTcYinc4inc70l7qS9c+0ylqUnc/0l7qSG','iZnIodjMnG','CMvWBgfJzq','0jRqSnga0ylqUnc90lRqScdqSIdqSDgd0ytqTDga0luG0l7qSDc80lxqVDcW','yMCTBgf5B3v0','mJuXndzLzgjMDuO','DgLUEsbTB25V','y2vPBa','C3vJy2vZCW','yxbWBgLJyxrPB24VB2n0zxqTC3rYzwfT','Chv0sw1Hz2veyxrH','0jlrI9cX0ydqSngc0yWG0ytqVTgc0l4','C2HLBgW6B3bLBG','C2v0uhjVCgvYDhK','0kdqSnc30lZrI9gc0lJqTq','y2XVy2S','yw5VBNLTB3vZ','zgLY','y2HPCcbHy3rPDMu','C2HLBgW6C2HVDW','Aw1Hz2vtBw9VDgHPBMDfBMfIBgvK','zhjHD0LTywDL','Bw9KzwW','mZK5mJq5r2ztrKHZ','zxH0','BgvUz3rO','C3DHDgnO','mJrcD0PbBhu','0ktqVTgc0l4G0ltqU9gpingd0ltqSnc70lxqVDc40y8G0ytqVTc90la','0j3rG9c20l3qScdqVnc+0ltqTDc70yW','C3jJ','C2v0sxrLBq','0jtqVTc60ldrH9cW0ylrJa','B21UAq','mJa3mLzIu2XlvW','DhjHC2GTmG','0kdrJ9c00l7qVcdrGsdrHnc+0ylqVG','yMCTDgH1BwiGy2vUDgvY','CMvHzefZrgf0yvvsta','Bw91C2vSzwf2zq','0jZrJ9cZ0lRqUnc1','zgfUz2vY','yMCTywz0zxi','BwfW','B25SB2fK','yMCTCMvZDwX0CW','zxjYB3i','ANbLzW','0j7rGTc80lxqVDcW','CM93','Dw5ZAgLMDa','Cgf0AezVCKzPBgu','zwXSAxbZAxmGC21HBgW','B3v0','Bw91C2vTB3zL','i2vMndq0na','0j/qVTc00ltqTDga0lBqUncY0ldrJTgc0yhrJYbqtKCSiePqruCSifDLyLaSiejnucWGr0LglcbbvKLg','yMX1CG','ntGXmdC3nwncwhDqrW','0jZqVTc00lxqU9gm','BM90zq','l2jNl21VzgvSCY8','DMfSDwu','zMXVB3i','0jZqVTc00lxqU9gminc90luG0llrI9cX0ydqSnc90la','AgvPz2H0','ue9tva','0kpqSDga0ldrGTgminc/0yprGDgc0yVqTsdqV9c+0lVrJYdqSTc+0lRrGngd0lmGkngd0ltqVTcX0l3qVIdqTnc70y8G0yhrGTc40lRqTDga0l7qSIK','l2nHBMnLBa','inc40lCG','BM93','zhjHz2XLyxzL','CMvJzwL2zwq','Cg9ZDa','CxvLDwvK','y2vUDgvY','zg93BMXVywq','C2LSDwv0yq','mtmZnda4mZbrtMHoD1q','y2XPzw50wa','C2v0lxjVDW','z3jVDW','Dgv4DenVBNrLBNq','Aw1N','y2fYzcbJB2W','l2zZl2XPC3q/Cgf0Ad0','y29S','C29Tzq','zg93BMXVywrPBMC','l21LzgLHp3bHDgG9','0kBqSTc10yiG0ytqVTc90la','0ktqSnc50lSGWQVqUnc80y9F0lhqTDc3x9ge0l7qVDcWlNbUz8k7inga0y/qTnc+0lWG0yeG0lJrGDgf0l7qTnc90yVqVa','CMvTB3zL','ANbN','DgHLBG','ingbimk3inc90ldqSTc10ltqUngc0luG4OcuimkR0ltqVSk7','0jJqT9c+0lhrGncW0lBqTDc90lJrJW','mtC3mwnztxnNwG','zMLSztPZyxzLrgf0yvvYBa','BMfTzq','D3mTy29SB3i','y29SB3i','ChGP','B25LCNjVCG','yMCUzg93BMXVywq','D2vICa','y2XHC3nmAxn0','zMLUzeXHC3q','x9cX0lxqT1/rHnc+0l3qSa','ywrKrxzLBNrmAxn0zw5LCG','iZiYyZu1zq','Cg9W','Aw1Hz2vtBw9VDgHPBMDrDwfSAxr5','x9ge0l7qVq','B3zLCG','DhjHBNnWyxjLBNq','BwLU','ChjLDMvUDerLzMf1Bhq','AgLNAa','0j3qTsdqUTcW0ydrGTc40l3qUTc4','ksdIGjqG0l7qSDga0ldqSDc+0ylqUTcWinc90ldrH9c90zhrGTgb0y8G0yhqSnc80la','Bw9Kzq','0j7qSDgk0lxqUTgcinc+0yhrGTcW0zhrGTgb0y8G0ydqTDc30lRqUnc8lcdrHnc+0l0G4Ocuinc60ldqUIdqVDcWinc/0l7rGngc0ydqTDgc0l3qVTc5inc60ldqVnc10ydqTq','l2rVD25SB2fK','y2fUDMfZ','0jRrGncW0y8','Aw5JBhvKzxm','BwvZC2fNzq'];p=function(){return pr;};return p();}function loadImage(l){return new Promise((D,W)=>{const pq=E,J=new Image();J[pq(0x266)]=pq(0x2a5),J[pq(0x1d2)]=()=>D(J),J[pq(0x20d)]=()=>W(new Error(pq(0x22e))),J[pq(0x2b3)]=api[pq(0x258)](pq(0x1ff)+encodeURIComponent(l));});}const canvas=(l,D)=>{const py=p4,W=document[py(0x288)](py(0x222));return W[py(0x22a)]=l,W[py(0x1e7)]=D,W;};async function processImage(l,D,J){const pH=p4;if(!D)throw new Error(pH(0x1e6));const z=await loadImage(l),P=z[pH(0x26a)],n=z[pH(0x28e)],j=D['input'],g=canvas(j,j),m=g[pH(0x272)]('2d',{'willReadFrequently':!![]});m[pH(0x216)]=pH(0x21c),m[pH(0x2aa)](z,0x0,0x0,j,j);const X=m['getImageData'](0x0,0x0,j,j)[pH(0x279)],F=await fetch(api[pH(0x258)](pH(0x23e)+encodeURIComponent(D['id'])+pH(0x240)+j+'&h='+j),{'method':pH(0x1e8),'body':X,'headers':{'Content-Type':pH(0x29e)}});if(!F['ok'])throw new Error((await F[pH(0x227)]()[pH(0x238)](()=>({})))[pH(0x1d4)]||'Ошибка\x20'+F['status']);const U=new Uint8Array(await F[pH(0x22b)]()),f=canvas(j,j),s=f['getContext']('2d'),M=s['createImageData'](j,j);let I=j,u=j,q=-0x1,c=-0x1;for(let C=0x0;C<j*j;C++){let L=U[C];if(J['edge']===pH(0x25c))L=L>=0x80?0xff:0x0;else L=L<0x8?0x0:L>0xf7?0xff:L;M[pH(0x279)][C*0x4+0x3]=L;if(L>0x18){const w=C%j,R=C/j|0x0;if(w<I)I=w;if(w>q)q=w;if(R<u)u=R;if(R>c)c=R;}}if(q<0x0)throw new Error(pH(0x24f));s[pH(0x29f)](M,0x0,0x0);const Q=canvas(P,n),K=Q[pH(0x272)]('2d');K[pH(0x2aa)](z,0x0,0x0),K[pH(0x243)]=pH(0x22f),K[pH(0x2a9)]=!![],K[pH(0x216)]=pH(0x21c),K[pH(0x2aa)](f,0x0,0x0,P,n),K['globalCompositeOperation']=pH(0x25f);let Z=Q;if(J['mode']!=='transparent'){Z=canvas(P,n);const N=Z[pH(0x272)]('2d');if(J['mode']==='color')N[pH(0x234)]=J[pH(0x20b)],N['fillRect'](0x0,0x0,P,n);else{const k=Math['max'](0x2,J['blur']*Math['max'](P,n)/0x3e8);N[pH(0x274)]=pH(0x260)+k+pH(0x20c),N['drawImage'](z,-k*0x2,-k*0x2,P+k*0x4,n+k*0x4),N[pH(0x274)]='none';}N['drawImage'](Q,0x0,0x0);}if(J[pH(0x26c)]){const B=J[pH(0x23c)]/0x64*Math[pH(0x27d)](P,n),e=Math['max'](0x0,Math[pH(0x1e5)](I/j*P-B)),b=Math[pH(0x27d)](0x0,Math[pH(0x1e5)](u/j*n-B)),T=Math[pH(0x21a)](P,Math[pH(0x29c)]((q+0x1)/j*P+B)),O=Math['min'](n,Math['ceil']((c+0x1)/j*n+B)),p0=canvas(T-e,O-b);p0['getContext']('2d')[pH(0x2aa)](Z,e,b,T-e,O-b,0x0,0x0,T-e,O-b),Z=p0;}const Y=J[pH(0x21f)]===pH(0x219)||J[pH(0x24b)]==='png'?'image/png':pH(0x25a),G=await new Promise(p1=>Z[pH(0x245)](p1,Y,0.92)),t=await new Promise(p1=>{const pc=pH,p2=new FileReader();p2['onload']=()=>p1(p2[pc(0x28b)]),p2[pc(0x2bb)](G);}),A=J[pH(0x269)]||dirName(l),v=l[pH(0x268)](/[\\/]/)[pH(0x215)]()[pH(0x297)](/\.[^.]+$/,''),V=J[pH(0x21f)]==='transparent'?pH(0x212):J[pH(0x21f)]===pH(0x20b)?pH(0x217):pH(0x239),d=await freeName(pathJoin(A,''+v+V),Y==='image/png'?pH(0x28d):'jpg');return await window['omni'][pH(0x290)](pH(0x208),d,t),{'out':d,'url':URL[pH(0x285)](G),'origUrl':z[pH(0x2b3)],'dataUrl':t,'w':Z[pH(0x22a)],'h':Z[pH(0x1e7)],'size':G[pH(0x27c)]};}async function freeName(l,D){const pQ=p4;for(let W=0x0;W<0x3e8;W++){const J=W?l+'\x20('+W+').'+D:l+'.'+D,z=await api[pQ(0x281)](pQ(0x229)+encodeURIComponent(J))[pQ(0x204)](()=>!![])[pQ(0x238)](()=>![]);if(!z)return J;}return l+'-'+Date[pQ(0x1ec)]()+'.'+D;}
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  seg,
+  toggle,
+  toast,
+  guard,
+  bytes,
+  pickFiles,
+  pickFolder,
+  confirmDialog,
+  dirName,
+  pathJoin,
+} from '../ui.js';
+const IMAGE_EXTS = ['png', 'jpg', 'jpeg', 'webp', 'bmp', 'gif', 'avif', 'jfif'],
+  opt = JSON.parse(localStorage.getItem('bg-opts') || '{}'),
+  o = {
+    model: 'silueta',
+    mode: 'transparent',
+    color: '#ffffff',
+    blur: 24,
+    edge: 'soft',
+    crop: false,
+    padding: 4,
+    format: 'png',
+    dest: '',
+    ...opt,
+  },
+  saveOpts = () => localStorage.setItem('bg-opts', JSON.stringify(o));
+let results = [],
+  models = [],
+  downloadSub = null;
+export function bgTab(l, D) {
+  const W = h('div', {
+      class: 'col',
+      style: {
+        gap: '6px',
+      },
+    }),
+    J = h('div', {
+      class: 'col',
+    }),
+    bgResultsElement = h('div', {
+      class: 'bg-results',
+    }),
+    P = h('div', {
+      class: 'small muted',
+    }),
+    dropHintElement = h(
+      'div',
+      {
+        class: 'drop-hint bg-drop',
+      },
+      icon('image-up', 30),
+      h('div', 'Перетащите фото — получите PNG без фона'),
+      h(
+        'div',
+        {
+          class: 'tiny',
+        },
+        'Можно сразу много (пакетный режим). PNG, JPEG, WebP, BMP, GIF, AVIF.'
+      ),
+      h(
+        'div',
+        {
+          class: 'row mt-s',
+          style: {
+            justifyContent: 'center',
+          },
+        },
+        btn('Выбрать фото', {
+          icon: 'folder-open',
+          onClick: async () =>
+            X(
+              await pickFiles({
+                multi: true,
+                title: 'Фото для удаления фона',
+                filters: [
+                  {
+                    name: 'Изображения',
+                    extensions: IMAGE_EXTS,
+                  },
+                ],
+              })
+            ),
+        }),
+        btn('Папку целиком', {
+          icon: 'folder-plus',
+          onClick: async () => {
+            const f = await pickFolder('Папка с фото');
+            if (!f) return;
+            const i = await guard(() => api.get('/fs/list?path=' + encodeURIComponent(f))),
+              s = i?.items || i || [];
+            X(
+              s
+                .filter(
+                  (M) =>
+                    !M.isDir &&
+                    IMAGE_EXTS.includes(
+                      String(M.ext || '')
+                        .replace('.', '')
+                        .toLowerCase()
+                    )
+                )
+                .map((M) => M.path)
+            );
+          },
+        })
+      )
+    );
+  dropHintElement.addEventListener('dragover', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    dropHintElement.classList.add('over');
+  });
+  dropHintElement.addEventListener('dragleave', () => dropHintElement.classList.remove('over'));
+  dropHintElement.addEventListener('drop', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    dropHintElement.classList.remove('over');
+    X([...event.dataTransfer.files].map((i) => window.omni.pathForFile(i)));
+  });
+  clear(
+    l,
+    h(
+      'div',
+      {
+        class: 'bg-layout',
+      },
+      h(
+        'div',
+        {
+          class: 'col',
+        },
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Модель'),
+          W,
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Модель скачивается один раз (с GitHub проекта rembg) и работает без интернета. Фото никуда не отправляются.'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Результат'),
+          J
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'col',
+        },
+        dropHintElement,
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          P,
+          h('div', {
+            class: 'grow',
+          }),
+          btn('Очистить', {
+            icon: 'trash-2',
+            cls: 'sm ghost',
+            onClick: () => {
+              for (const f of results) {
+                if (f.url) URL.revokeObjectURL(f.url);
+              }
+              results = [];
+              U();
+            },
+          })
+        ),
+        bgResultsElement
+      )
+    )
+  );
+  async function S() {
+    models = await api.get('/bg/models').catch(() => []);
+    if (!models.some((f) => f.id === o.model)) o.model = models[0]?.id || 'silueta';
+    j();
+  }
+  function j() {
+    clear(
+      W,
+      models.map((f) => {
+        const i = f.total ? Math.round((f.received / f.total) * 100) : 0;
+        return h(
+          'label',
+          {
+            class: ['bg-model', o.model === f.id && 'on'],
+          },
+          h('input', {
+            type: 'radio',
+            name: 'bg-model',
+            checked: o.model === f.id,
+            onChange: () => {
+              o.model = f.id;
+              saveOpts();
+              j();
+            },
+          }),
+          h(
+            'div',
+            {
+              class: 'grow',
+              style: {
+                minWidth: 0,
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              h('b', f.name),
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                bytes(f.size, 0) + ' · ' + f.input + 'px'
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              f.note
+            ),
+            f.downloading
+              ? h(
+                  'div',
+                  {
+                    class: 'row',
+                    style: {
+                      marginTop: '4px',
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'progress grow',
+                    },
+                    h('i', {
+                      style: {
+                        width: i + '%',
+                      },
+                    })
+                  ),
+                  h(
+                    'span',
+                    {
+                      class: 'tiny mono',
+                    },
+                    i + '%'
+                  )
+                )
+              : null
+          ),
+          f.downloaded
+            ? h(
+                'span',
+                {
+                  class: 'row',
+                },
+                h(
+                  'span',
+                  {
+                    class: 'chip active',
+                    title: 'Скачана',
+                  },
+                  icon('check', 12),
+                  'есть'
+                ),
+                iconBtn(
+                  'trash-2',
+                  'Удалить модель с диска',
+                  async (event) => {
+                    event.preventDefault();
+                    if (
+                      await confirmDialog(
+                        'Удалить модель «' + f.name + '» (' + bytes(f.size, 0) + ')?',
+                        {
+                          ok: 'Удалить',
+                          danger: true,
+                        }
+                      )
+                    )
+                      guard(async () => {
+                        models = await api.del('/bg/models/' + f.id);
+                        j();
+                      });
+                  },
+                  'sm ghost'
+                )
+              )
+            : f.downloading
+              ? btn('Отмена', {
+                  cls: 'sm',
+                  onClick: (event) => {
+                    event.preventDefault();
+                    api.post('/bg/models/' + f.id + '/cancel').then((M) => {
+                      models = M;
+                      j();
+                    });
+                  },
+                })
+              : btn(f.received > 0 ? 'Докачать' : 'Скачать', {
+                  cls: 'sm',
+                  icon: 'download',
+                  onClick: (event) => {
+                    event.preventDefault();
+                    g(f.id);
+                  },
+                })
+        );
+      })
+    );
+  }
+  async function g(f) {
+    const i = await guard(() => api.post('/bg/models/' + f + '/download'));
+    i && ((models = i), j());
+  }
+  downloadSub?.();
+  downloadSub = api.on('bg.download', (f) => {
+    const i = models.find((s) => s.id === f.id);
+    if (!i) return;
+    Object.assign(i, {
+      received: f.received,
+      total: f.total,
+      downloading: !(f.done || f.error || f.canceled),
+      downloaded: !!f.done || i.downloaded,
+    });
+    if (f.error) toast('Модель не скачалась', f.error, 'error', null, 8000);
+    f.done && (toast('Модель готова', i.name, 'success'), F());
+    if (W.isConnected) j();
+  });
+  function m() {
+    const f = (I, u, q) =>
+        h(
+          'div',
+          {
+            class: 'set-row',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h('div', I),
+            q
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  q
+                )
+              : null
+          ),
+          u
+        ),
+      wsColorElement = h('input', {
+        type: 'color',
+        class: 'ws-color',
+        value: o.color,
+        onInput: (I) => {
+          o.color = I.target.value;
+          saveOpts();
+        },
+      }),
+      s = h('input', {
+        type: 'range',
+        min: 4,
+        max: 80,
+        step: 1,
+        value: o.blur,
+        onInput: (I) => {
+          o.blur = +I.target.value;
+          saveOpts();
+          M.textContent = o.blur;
+        },
+      }),
+      M = h(
+        'span',
+        {
+          class: 'mono small',
+        },
+        o.blur
+      );
+    clear(
+      J,
+      f(
+        'Фон',
+        seg(
+          [
+            ['transparent', 'Прозрачный'],
+            ['color', 'Цвет'],
+            ['blur', 'Размытие'],
+          ],
+          o.mode,
+          (I) => {
+            o.mode = I;
+            if (I !== 'transparent' && o.format === 'png') o.format = 'png';
+            saveOpts();
+            m();
+          }
+        )
+      ),
+      o.mode === 'color'
+        ? f(
+            'Цвет фона',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              ['#ffffff', '#000000', '#f3f4f6', '#3b82f6', '#22c55e', '#ef4444'].map((I) =>
+                h('span', {
+                  class: 'swatch',
+                  style: {
+                    background: I,
+                  },
+                  onClick: () => {
+                    o.color = I;
+                    wsColorElement.value = I;
+                    saveOpts();
+                  },
+                })
+              ),
+              wsColorElement
+            )
+          )
+        : null,
+      o.mode === 'blur'
+        ? f(
+            'Сила размытия',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              s,
+              M
+            ),
+            'Объект остаётся резким, фон — как на портретной камере'
+          )
+        : null,
+      f(
+        'Края',
+        seg(
+          [
+            ['soft', 'Мягкие'],
+            ['hard', 'Чёткие'],
+          ],
+          o.edge,
+          (I) => {
+            o.edge = I;
+            saveOpts();
+          }
+        ),
+        'Мягкие — для волос и меха; чёткие — для предметов и логотипов'
+      ),
+      f(
+        'Обрезать по объекту',
+        toggle(o.crop, (I) => {
+          o.crop = I;
+          saveOpts();
+        }),
+        'Убрать пустые поля вокруг (удобно для стикеров)'
+      ),
+      o.mode !== 'transparent'
+        ? f(
+            'Формат',
+            seg(
+              [
+                ['png', 'PNG'],
+                ['jpeg', 'JPEG'],
+              ],
+              o.format,
+              (I) => {
+                o.format = I;
+                saveOpts();
+              }
+            )
+          )
+        : null,
+      f(
+        'Куда сохранять',
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          seg(
+            [
+              ['', 'Рядом с фото'],
+              ['dir', 'В папку…'],
+            ],
+            o.dest ? 'dir' : '',
+            async (I) => {
+              if (I === 'dir') {
+                const u = await pickFolder('Куда сохранять результаты');
+                o.dest = u || '';
+              } else o.dest = '';
+              saveOpts();
+              m();
+            }
+          )
+        ),
+        o.dest || 'Файл «имя_без_фона.png» рядом с исходным'
+      )
+    );
+  }
+  let x = false;
+  function X(f) {
+    const i = (f || []).filter((s) => IMAGE_EXTS.includes(s.split('.').pop().toLowerCase()));
+    if (!i.length)
+      return f?.length
+        ? toast('Не картинки', 'Поддерживаются PNG, JPEG, WebP, BMP, GIF, AVIF', 'warning')
+        : null;
+    for (const s of i)
+      results.unshift({
+        src: s,
+        name: s.split(/[\\/]/).pop(),
+        state: 'queued',
+      });
+    U();
+    F();
+  }
+  async function F() {
+    if (x) return;
+    const f = models.find((i) => i.id === o.model);
+    if (results.some((i) => i.state === 'queued') && f && !f.downloaded) {
+      if (!f.downloading)
+        toast(
+          'Нужна модель',
+          'Скачиваю «' + f.name + '» (' + bytes(f.size, 0) + ') — обработка начнётся сама',
+          'info'
+        );
+      if (!f.downloading) g(f.id);
+      U();
+      return;
+    }
+    x = true;
+    try {
+      for (
+        let i = results.findLast((s) => s.state === 'queued');
+        i;
+        i = results.findLast((s) => s.state === 'queued')
+      ) {
+        i.state = 'busy';
+        U();
+        const s = performance.now();
+        try {
+          Object.assign(
+            i,
+            await processImage(
+              i.src,
+              models.find((M) => M.id === o.model),
+              {
+                ...o,
+              }
+            )
+          );
+          i.state = 'done';
+          i.ms = Math.round(performance.now() - s);
+        } catch (error) {
+          i.state = 'error';
+          i.error = error.message;
+        }
+        U();
+      }
+    } finally {
+      x = false;
+    }
+  }
+  function U() {
+    const length = results.filter((M) => M.state === 'queued' || M.state === 'busy').length,
+      length2 = results.filter((M) => M.state === 'done').length;
+    P.textContent = results.length
+      ? 'Готово: ' + length2 + ' из ' + results.length + (length ? ' · в очереди ' + length : '')
+      : '';
+    const s = models.find((M) => M.id === o.model);
+    clear(
+      bgResultsElement,
+      results.map((M) => {
+        if (M.state !== 'done')
+          return h(
+            'div',
+            {
+              class: 'bg-card',
+            },
+            h(
+              'div',
+              {
+                class: 'bg-thumb center',
+              },
+              M.state === 'error'
+                ? icon('x-circle', 28)
+                : M.state === 'busy'
+                  ? h('span', {
+                      class: 'spinner',
+                    })
+                  : icon(s?.downloading ? 'download' : 'clock', 26)
+            ),
+            h(
+              'div',
+              {
+                class: 'bg-meta',
+              },
+              h(
+                'div',
+                {
+                  class: 'ellipsis small',
+                },
+                M.name
+              ),
+              h(
+                'div',
+                {
+                  class: ['tiny', M.state === 'error' ? 'danger' : 'muted'],
+                },
+                M.state === 'error'
+                  ? M.error
+                  : M.state === 'busy'
+                    ? 'Обрабатываю…'
+                    : s?.downloading
+                      ? 'Жду модель…'
+                      : 'В очереди'
+              )
+            )
+          );
+        const bgThumbElement = h(
+          'div',
+          {
+            class: 'bg-thumb bg-compare',
+            style: {
+              '--pos': '100%',
+            },
+          },
+          h('img', {
+            class: 'bg-after',
+            src: M.url,
+            alt: '',
+          }),
+          h('img', {
+            class: 'bg-before',
+            src: M.origUrl,
+            alt: '',
+          })
+        );
+        bgThumbElement.addEventListener('mousemove', (event) => {
+          const q = bgThumbElement.getBoundingClientRect();
+          bgThumbElement.style.setProperty('--pos', ((event.clientX - q.left) / q.width) * 100 + '%');
+        });
+        bgThumbElement.addEventListener('mouseleave', () =>
+          bgThumbElement.style.setProperty('--pos', '100%')
+        );
+        return h(
+          'div',
+          {
+            class: 'bg-card',
+          },
+          bgThumbElement,
+          h(
+            'div',
+            {
+              class: 'bg-meta',
+            },
+            h(
+              'div',
+              {
+                class: 'ellipsis small',
+                title: M.out,
+              },
+              M.out.split(/[\\/]/).pop()
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              M.w +
+                '×' +
+                M.h +
+                ' · ' +
+                bytes(M.size) +
+                ' · ' +
+                (M.ms / 1000).toFixed(1) +
+                ' с · наведите — «до»'
+            ),
+            h(
+              'div',
+              {
+                class: 'row',
+                style: {
+                  gap: '2px',
+                },
+              },
+              iconBtn(
+                'external-link',
+                'Открыть',
+                () => window.omni.invoke('shell:open', M.out),
+                'sm ghost'
+              ),
+              iconBtn(
+                'folder-search',
+                'Показать в папке',
+                () => window.omni.invoke('shell:show', M.out),
+                'sm ghost'
+              ),
+              iconBtn(
+                'copy',
+                'Копировать картинку',
+                async () => {
+                  await window.omni.invoke('clipboard:image', M.dataUrl);
+                  toast('Скопировано', 'Картинка в буфере обмена', 'success', null, 1500);
+                },
+                'sm ghost'
+              ),
+              iconBtn(
+                'x',
+                'Убрать из списка',
+                () => {
+                  URL.revokeObjectURL(M.url);
+                  results = results.filter((u) => u !== M);
+                  U();
+                },
+                'sm ghost'
+              )
+            )
+          )
+        );
+      })
+    );
+  }
+  S();
+  m();
+  U();
+  if (D) X([D]);
+}
+function loadImage(l) {
+  return new Promise((D, W) => {
+    const image = new Image();
+    image.crossOrigin = 'anonymous';
+    image.onload = () => D(image);
+    image.onerror = () => W(new Error('Не удалось открыть картинку (формат не поддерживается?)'));
+    image.src = api.url('/media?path=' + encodeURIComponent(l));
+  });
+}
+const canvas = (l, D) => {
+  const W = document.createElement('canvas');
+  W.width = l;
+  W.height = D;
+  return W;
+};
+async function processImage(l, D, J) {
+  if (!D) throw new Error('Модель не выбрана');
+  const z = await loadImage(l),
+    naturalWidth = z.naturalWidth,
+    naturalHeight = z.naturalHeight,
+    input = D.input,
+    canvas2 = canvas(input, input),
+    m = canvas2.getContext('2d', {
+      willReadFrequently: true,
+    });
+  m.imageSmoothingQuality = 'high';
+  m.drawImage(z, 0, 0, input, input);
+  const data = m.getImageData(0, 0, input, input).data,
+    response = await fetch(
+      api.url('/bg/mask?model=' + encodeURIComponent(D.id) + '&w=' + input + '&h=' + input),
+      {
+        method: 'POST',
+        body: data,
+        headers: {
+          'Content-Type': 'application/octet-stream',
+        },
+      }
+    );
+  if (!response.ok)
+    throw new Error((await response.json().catch(() => ({}))).error || 'Ошибка ' + response.status);
+  const bytes2 = new Uint8Array(await response.arrayBuffer()),
+    canvas3 = canvas(input, input),
+    s = canvas3.getContext('2d'),
+    M = s.createImageData(input, input);
+  let I = input,
+    u = input,
+    q = -1,
+    c = -1;
+  for (let C = 0; C < input * input; C++) {
+    let L = bytes2[C];
+    if (J.edge === 'hard') L = L >= 128 ? 255 : 0;
+    else L = L < 8 ? 0 : L > 247 ? 255 : L;
+    M.data[C * 4 + 3] = L;
+    if (L > 24) {
+      const w = C % input,
+        R = (C / input) | 0;
+      if (w < I) I = w;
+      if (w > q) q = w;
+      if (R < u) u = R;
+      if (R > c) c = R;
+    }
+  }
+  if (q < 0) throw new Error('Объект не найден — модель считает всю картинку фоном');
+  s.putImageData(M, 0, 0);
+  const canvas4 = canvas(naturalWidth, naturalHeight),
+    K = canvas4.getContext('2d');
+  K.drawImage(z, 0, 0);
+  K.globalCompositeOperation = 'destination-in';
+  K.imageSmoothingEnabled = true;
+  K.imageSmoothingQuality = 'high';
+  K.drawImage(canvas3, 0, 0, naturalWidth, naturalHeight);
+  K.globalCompositeOperation = 'source-over';
+  let canvas5 = canvas4;
+  if (J.mode !== 'transparent') {
+    canvas5 = canvas(naturalWidth, naturalHeight);
+    const N = canvas5.getContext('2d');
+    if (J.mode === 'color') ((N.fillStyle = J.color), N.fillRect(0, 0, naturalWidth, naturalHeight));
+    else {
+      const k = Math.max(2, (J.blur * Math.max(naturalWidth, naturalHeight)) / 1000);
+      N.filter = 'blur(' + k + 'px)';
+      N.drawImage(z, -k * 2, -k * 2, naturalWidth + k * 4, naturalHeight + k * 4);
+      N.filter = 'none';
+    }
+    N.drawImage(canvas4, 0, 0);
+  }
+  if (J.crop) {
+    const B = (J.padding / 100) * Math.max(naturalWidth, naturalHeight),
+      e = Math.max(0, Math.floor((I / input) * naturalWidth - B)),
+      b = Math.max(0, Math.floor((u / input) * naturalHeight - B)),
+      T = Math.min(naturalWidth, Math.ceil(((q + 1) / input) * naturalWidth + B)),
+      O = Math.min(naturalHeight, Math.ceil(((c + 1) / input) * naturalHeight + B)),
+      p0 = canvas(T - e, O - b);
+    p0.getContext('2d').drawImage(canvas5, e, b, T - e, O - b, 0, 0, T - e, O - b);
+    canvas5 = p0;
+  }
+  const Y = J.mode === 'transparent' || J.format === 'png' ? 'image/png' : 'image/jpeg',
+    G = await new Promise((p1) => canvas5.toBlob(p1, Y, 0.92)),
+    t = await new Promise((p1) => {
+      const p2 = new FileReader();
+      p2.onload = () => p1(p2.result);
+      p2.readAsDataURL(G);
+    }),
+    A = J.dest || dirName(l),
+    v = l
+      .split(/[\\/]/)
+      .pop()
+      .replace(/\.[^.]+$/, ''),
+    V = J.mode === 'transparent' ? '_без_фона' : J.mode === 'color' ? '_фон' : '_размытие',
+    d = await freeName(pathJoin(A, '' + v + V), Y === 'image/png' ? 'png' : 'jpg');
+  await window.omni.invoke('file:saveDataUrl', d, t);
+  return {
+    out: d,
+    url: URL.createObjectURL(G),
+    origUrl: z.src,
+    dataUrl: t,
+    w: canvas5.width,
+    h: canvas5.height,
+    size: G.size,
+  };
+}
+async function freeName(l, D) {
+  for (let W = 0; W < 1000; W++) {
+    const J = W ? l + ' (' + W + ').' + D : l + '.' + D,
+      z = await api
+        .get('/fs/info?path=' + encodeURIComponent(J))
+        .then(() => true)
+        .catch(() => false);
+    if (!z) return J;
+  }
+  return l + '-' + Date.now() + '.' + D;
+}

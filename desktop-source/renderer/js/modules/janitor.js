@@ -1,1 +1,480 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x6e;let z=D[W];if(E['uBxxhH']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['wLyXKS']=P,o=arguments,E['uBxxhH']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['wLyXKS'](z),o[S]=z):z=j,z;},E(o,l);}const c=E;(function(o,l){const H=E,D=o();while(!![]){try{const W=parseInt(H(0xbc))/0x1+-parseInt(H(0x75))/0x2+parseInt(H(0x70))/0x3+-parseInt(H(0x97))/0x4+-parseInt(H(0x99))/0x5*(parseInt(H(0x95))/0x6)+-parseInt(H(0xa3))/0x7*(parseInt(H(0x8e))/0x8)+parseInt(H(0xad))/0x9*(parseInt(H(0xa1))/0xa);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xc085a));import{api}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toast,modal,field,input,select,toggle,bytes,dateTime,relTime,confirmDialog,pickFolder}from'../ui.js';const ACTIONS=[[c(0xe7),c(0xd4)],['move',c(0x74)],[c(0xcd),'Удалять\x20навсегда']],INTERVALS=[[0x1,c(0xa9)],[0x6,c(0x80)],[0x18,c(0x82)],[0xa8,'Раз\x20в\x20неделю'],[0x2d0,'Раз\x20в\x20месяц'],[0x0,c(0xce)]];function p(){const C=['l2PHBML0B3iVBg9N','y2HHBMDL','incC0je','ywrKrxzLBNrmAxn0zw5LCG','yMfUBMvY','0jFqSnc60ydrI9gc0yW','0jRqSnc6ingh0ldrGDgc0l4','CMvJEwnSzq','zw5HyMXLza','DMfSDwu','C2XPy2u','DhjPBq','0j/qVTgb0lVqTDc00l3qUnc5inc30ldqV9gd0yhqUJOG','y2XHC3nmAxn0','CMvJDxjZAxzL','zxH0zw5ZAw9UCW','otaYmZa3sND3shvv','Dg9mB3DLCKnHC2u','ChjPBwfYEq','0j3qUcdqVTc00lJqVsdrHncW0lNqUYdrGDc10lNrH9cW0yeG0l3qTsdqV9c+0ltrHDc+0ltqUngcinc/0l7qTcdrG9gb0lVqVTcY0lJrJY4','0j/qTDga0lxqVnc10yNqSngc0yWG0liG0l/qSnc/0lRrGW','mJGYnJG5mNjXAxnYDa','zxjYB3jZ','0jtqTDc50yhrGTcY0lJqTq','C2HPzwXKlwnOzwnR','ChvZAa','0khrGTcW0ydrInc1lcdqTnc90lxqUq','0lRqSnc20ltrI9c1ia','zxLL','AgLKzgvU','BgvUz3rO','0khqSnc90lJrGTcW0yaG0l/qSnc/0lRqUcdcQ9cx0ldqS9ga0ypqT9c60lJcUW','0jRqSnc20ltrI9c1idyG0yFqSngb0l7qSG','0l3qSnc/0ydqUnc80lxrGdOGkNnJCMvLBNnOB3qQ','0kdqSnc3incYinc00lxqVDgm','zgL2','ywn0Aw9U','CNvSzq','CM93','inge0ldqUDc70l7qSIWG','0jxrIDgrinc90luG0lFqSnc/0yprGDc60ldqU9c+0yhrJa','0khqVTgf0ydqSnc90lJrGTgm','y2f0y2G','AM9PBG','BMfTzvbHDhrLCM4','0jlrI9c/0l7qU9c90lJrGTgm','mZjLALnUCLO','0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60ldrJYdrG9cX0l7rGnc60laG0l/qVIdqV9ga0ldqSTc40lVqSnc8oIdrGDgc0ldrGngl0luG0ytqSnc50lVrIYdIGjqG0liG0lRqVTga0lFqUnc90ymSingd0yhrGTcW0l3qVTcY0yNqUnc60lGG4OcuincYincW0ydrHDc40liSingb0l7rGngc0lJrGnc+0llqUTcWinc/0l4G0ylqUnc/0ldqVa','B2XKzxjuAgfUrgf5CW','0j3qVTcY0l7qTsdqV9ga0ldqSTc40lVqVG','0j/qSnc/0lRqScdqVDcW0lFqVDcW0yFqTDc90lJrJW','CM93ihnTywXSig5VD3jHCa','4OAsincYinc60l7rGnc30lJqVDgd','ndHuCKfnB20','0jlrI9c/0l7qU9c90lJrGTgminc/0ydqSncY0lJqU9c+imkR','nte1mZK4neLivgjWvq','Bxv0zwq','ndeWmtu1Ehj0wu1L','0j/rGncW0llqUnc70l4','mtaWChG','CgXHEq','yxnZAwDU','y291BNq','AwnVBG','BgfZDfj1BG','ndy3ndqWrMvQueDy','z3jVDW','mtG0odGXmKrMD1bdua','y2HLy2TLza','BgfIzwW','Bw92zq','0j/rGnc10ltqV9ga0l7rGDc80l7rGTga','0j7qSDga0ldqSDc+0ylqSnc90l4G0ytqSnc50lVqVTcYoIa','0jRqSnc20ltrI9c5ingh0ldrGq','DgfYz2v0','0j/qSnc/0lRqSa','AMfUAxrVCI5JAgfUz2vK','nJG0yvjqzgnv','Aw5WDxq','l3bYzxzPzxC','Cg9ZDa','zg93BMXVywrZ','0jBrG9ga0l3qSnc7','BNvTihnTywXS','BgfYz2vYvgHHBK1I','Dg9Nz2XL','xncq0ydrHDc40ljCE2v4Dh0','l3j1BG','l2PHBML0B3iV','lcdqVTgi0lJqSDc+0lOG','0jJqT9c80lxqVDc40ylrJa','C21HBgWGBxv0zwq','mtm0otKXmvHxAujJDa','CM93ig10lxm','0llrGDc1inge0ldqUDc70yS','0yeG0l/qVTc00l/qSnc/0lRqSnc80lG','BwfW','Chv0','0j3qTDc30ldqSTc10ydrIngr0l3qVDgl0luG0lFqSncZ0ydrG9c30lRqUcaOlMnYzg93BMXVywqSic5Wyxj0lcaUDg1WksdqUcdrHncW0lNqU9glincYinc/0ldqV9c60luG0l3qSnc30l3qSngh0lxqVDc40y8G0l3qUnc60l7qS9c00laG0l3qTsdrGTga0l7qS9cW0y7rGTgb0y8U','DgjVzhK','C3bHCMTSzxm','CgX1CW','y2fYzcbLBxb0Eq','C20Gz2HVC3q','Aw50zxj2ywXiB3vYCW','BNvTyMvY','CMfUzg9T','icJrGsdqV9c+0ltqV9cW0l/qUTcW0lZqUcK','iokaLca','zgvSzxrL','0klqVTc70yZqUTc+incY0ydrG9gh0l3rG9go','zM9SzgvY','0jpqVTgc0l7qSTc+','C20Gz2HVC3qGAwnVBIbKyw5Nzxi','yMfKz2u','BMfTzq','0kpqTncW0lVrJ9gc0yWG0liG0lRqVTga0lFqUnc90ym','DgfIBgu','C21HBgW','Bw9KAwzPzwq','DhjHC2GTmG','zgvS','0lhqVTc70yZrInc1ia','yNL0zxm','0jZqVTc20l3qVIdqUngb0l/qVTc70yZqT9c+0llqSngc0yWGE2v4Dh0G4Ocuinga0ldrGDgi0lJrGnc10l3qUnc1lcb7ExL5Es1ntx0G4Ocuinc80lxrGDgp0yyG0lJqT9c80lxqVDc10l3qUngpinge0ldqUDc70la','0j/qVTc0inc/0ydqSncY0lJqU9c+imkR','y29S','0jhqVTc70yZrInc1lcdqNncr'];p=function(){return C;};return p();}export default{async 'mount'(o){const Q=c;let l={'rules':[],'downloads':''};const D=h(Q(0x83),{'class':'col'}),W=h(Q(0x83),{'class':Q(0xde)});clear(o,pageHead(Q(0xc4),Q(0x7f),Q(0x8f),[btn(Q(0x91),{'icon':Q(0xc5),'cls':Q(0x72),'onClick':()=>S()})]),h(Q(0x83),{'class':'jn-layout'},D,h(Q(0x83),{'class':'card'},h('h3',Q(0xb2)),W)));const J=j=>{const r=Q,g=[];if(j[r(0x6f)]?.[r(0x7e)])g[r(0x79)](j[r(0x6f)][r(0x8b)](',\x20'));else g[r(0x79)](r(0xbe));if(j['namePattern'])g[r(0x79)]('имя\x20«'+j['namePattern']+'»');if(j[r(0x90)])g[r(0x79)]('старше\x20'+j[r(0x90)]+'\x20дн.');if(j[r(0xb4)])g[r(0x79)](r(0xda)+j[r(0xb4)]+r(0xe2));const m=j['action']===r(0xa6)?'→\x20'+j['target']:j[r(0x84)]===r(0xcd)?'→\x20удалить\x20навсегда':r(0x94);return g[r(0x8b)](',\x20')+'\x20'+m;};async function z(){const K=Q;l=await api['get']('/janitor'),clear(D,l['rules'][K(0x7e)]?l['rules']['map'](g=>h(K(0x83),{'class':['card',!g[K(0xe8)]&&'off']},h(K(0x83),{'class':K(0x86)},toggle(g['enabled'],m=>guard(async()=>{const Z=K;await api[Z(0xc1)](Z(0xb8)+g['id'],{...g,'enabled':m}),z();})),h('b',{'class':K(0xa2)},g['name']),h('span',{'class':K(0xd2)},INTERVALS['find'](([m])=>m===g[K(0xc8)])?.[0x1]||K(0x7b)+g[K(0xc8)]+'\x20ч')),h(K(0x83),{'class':'small\x20dim\x20mt-s'},''+(g[K(0xcf)]||l['downloads'])+(g['recursive']?K(0xcb):'')+':\x20'+J(g)),h(K(0x83),{'class':'tiny\x20muted'},g[K(0xa0)]?K(0xec)+relTime(g[K(0xa0)]):K(0x88)),h(K(0x83),{'class':K(0xbd)},btn(K(0xa7),{'cls':'sm','icon':'eye','onClick':()=>P(g)}),btn('Выполнить\x20сейчас',{'cls':'sm','icon':K(0x9c),'onClick':()=>n(g)}),btn(K(0xba),{'cls':K(0xc7),'icon':'pencil','onClick':()=>S(g)}),btn('',{'cls':K(0xd1),'icon':K(0xd8),'onClick':async()=>{const Y=K;if(await confirmDialog('Удалить\x20правило\x20«'+g[Y(0xd3)]+'»?',{'danger':!![]}))guard(async()=>{const G=Y;await api[G(0xd9)](G(0xb8)+g['id']),z();});}})))):h('div',{'class':K(0xc6)},icon(K(0xc4)),'Правил\x20нет'));const j=await api['get'](K(0xe0))[K(0x8a)](()=>[]);clear(W,j['length']?j[K(0xea)](0x0,0x28)[K(0xc0)](g=>h(K(0x83),{'class':K(0xd6)},h(K(0x83),h('b',g[K(0x85)]),K(0xcc)+g[K(0x9e)]+K(0x87)+bytes(g[K(0xdb)])+(g['errors']?K(0xb9)+g[K(0x76)]:'')),h(K(0x83),{'class':'tiny\x20muted'},dateTime(+g['id'])))):h(K(0x83),{'class':'muted\x20small'},'Пока\x20пусто'));}async function P(j){const t=Q,g=await guard(()=>api['post'](t(0xb8)+j['id']+t(0xaf)));if(!g)return;modal({'title':t(0xdd)+j[t(0xd3)]+'»\x20попадает\x20файлов:\x20'+g[t(0x7e)],'icon':t(0x7c),'wide':!![],'body':g[t(0x7e)]?h(t(0xd5),{'class':'table'},h(t(0xc3),g[t(0xea)](0x0,0x1f4)[t(0xc0)](m=>h('tr',h('td',{'class':t(0xd6)},m['name']),h('td',{'class':t(0xb3)},bytes(m['size'])),h('td',{'class':t(0xbb)},dateTime(m[t(0xd7)])))))):h(t(0x83),{'class':t(0x98)},t(0x73)),'actions':[{'label':t(0xe5)},g[t(0x7e)]?{'label':t(0x8d),'primary':!![],'onClick':()=>n(j,!![])}:null]['filter'](Boolean)});}async function n(j,g=![]){const A=Q;if(!g&&!await confirmDialog(A(0x96)+j['name']+'»\x20сейчас?'))return;const m=await guard(()=>api[A(0xb0)](A(0xb8)+j['id']+A(0xb7)));m&&(toast(A(0xd0),A(0xa8)+m[A(0x7e)],'success'),z());}function S(j){const v=Q,g=!j;j=j?structuredClone(j):{'id':Math[v(0xca)]()['toString'](0x24)[v(0xea)](0x2,0xc),'name':v(0x91),'enabled':!![],'folder':'','recursive':![],'extensions':[],'olderThanDays':0x1e,'action':'recycle','intervalHours':0x18};const m=input({'value':j[v(0xd3)]}),x=input({'value':j['folder'],'placeholder':l[v(0xb1)]+'\x20(по\x20умолчанию)','cls':'grow'}),X=toggle(j[v(0x6e)]),F=input({'value':(j[v(0x6f)]||[])[v(0x8b)](',\x20'),'placeholder':'.exe,\x20.msi,\x20.zip\x20(пусто\x20—\x20все\x20файлы)'}),U=input({'value':j[v(0x8c)]||'','placeholder':v(0x81)}),f=input({'type':v(0xc9),'value':j['olderThanDays']??'','style':{'width':v(0x9b)}}),i=input({'type':v(0xc9),'value':j['largerThanMb']??'','style':{'width':v(0x9b)}}),s=select(ACTIONS,j[v(0x84)]),M=input({'value':j['target']||'','placeholder':l[v(0xb1)]+v(0xb6),'cls':v(0xa2)}),I=select(INTERVALS,j[v(0xc8)]),u=h(v(0x83),{'class':v(0xde)},field(v(0x92),h(v(0x83),{'class':v(0x86)},M,btn('',{'icon':'folder-open','cls':v(0x9f),'onClick':async()=>{const V=v,y=await pickFolder();if(y)M[V(0xe9)]=y;}})),v(0xdc))),q=()=>u[v(0xed)][v(0xb5)](v(0x7d),s[v(0xe9)]!==v(0xa6));s[v(0xe3)](v(0xe1),q),q(),modal({'title':g?'Новое\x20правило':v(0x9a),'icon':v(0xc4),'wide':!![],'body':[field('Название',m),field(v(0xab),h('div',{'class':v(0x86)},x,btn('',{'icon':'folder-open','cls':v(0x9f),'onClick':async()=>{const a=v,y=await pickFolder();if(y)x[a(0xe9)]=y;}}),h(v(0xa5),{'class':v(0x93)},X,v(0xbf)))),h(v(0x83),{'class':'grid\x20c2'},field('Расширения',F),field('Маска\x20имени',U)),h(v(0x83),{'class':v(0x86)},field(v(0x7a),f),field(v(0xdf),i),h(v(0x83),{'class':v(0xa2)},field(v(0x77),s)),field(v(0xe6),I)),u,h(v(0x83),{'class':v(0xe4)},icon(v(0x78)),v(0xc2))],'actions':[{'label':'Отмена'},{'label':v(0x89),'primary':!![],'onClick':async()=>{const d=v;Object[d(0x9d)](j,{'name':m['value']||'Правило','folder':x[d(0xe9)]['trim'](),'recursive':X[d(0xae)][d(0xa4)],'extensions':F[d(0xe9)]['split'](/[,\s]+/)['filter'](Boolean)['map'](y=>(y['startsWith']('.')?y:'.'+y)[d(0x71)]()),'namePattern':U['value'][d(0xeb)]()||null,'olderThanDays':+f[d(0xe9)]||null,'largerThanMb':+i[d(0xe9)]||null,'action':s[d(0xe9)],'target':M[d(0xe9)][d(0xeb)]()||null,'intervalHours':+I[d(0xe9)]});if(j[d(0x84)]===d(0xa6)&&!j[d(0xaa)])throw new Error('Укажите\x20папку\x20назначения');await api['put']('/janitor/'+j['id'],j),z();}}]});}api['on'](Q(0xac),z),z();}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toast,
+  modal,
+  field,
+  input,
+  select,
+  toggle,
+  bytes,
+  dateTime,
+  relTime,
+  confirmDialog,
+  pickFolder,
+} from '../ui.js';
+const ACTIONS = [
+    ['recycle', 'Удалять в корзину'],
+    ['move', 'Перемещать в папку'],
+    ['delete', 'Удалять навсегда'],
+  ],
+  INTERVALS = [
+    [1, 'Каждый час'],
+    [6, 'Каждые 6 часов'],
+    [24, 'Раз в день'],
+    [168, 'Раз в неделю'],
+    [720, 'Раз в месяц'],
+    [0, 'Только вручную'],
+  ];
+export default {
+  async mount(root) {
+    let l = {
+      rules: [],
+      downloads: '',
+    };
+    const D = h('div', {
+        class: 'col',
+      }),
+      W = h('div', {
+        class: 'col',
+      });
+    clear(
+      root,
+      pageHead(
+        'sparkles',
+        'Санитар папки «Загрузки»',
+        'Автоматическая уборка по правилам: старые файлы — в корзину, установщики — в архив, сортировка по типам',
+        [
+          btn('Новое правило', {
+            icon: 'plus',
+            cls: 'primary',
+            onClick: () => S(),
+          }),
+        ]
+      ),
+      h(
+        'div',
+        {
+          class: 'jn-layout',
+        },
+        D,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h('h3', 'Журнал'),
+          W
+        )
+      )
+    );
+    const J = (j) => {
+      const g = [];
+      if (j.extensions?.length) g.push(j.extensions.join(', '));
+      else g.push('все файлы');
+      if (j.namePattern) g.push('имя «' + j.namePattern + '»');
+      if (j.olderThanDays) g.push('старше ' + j.olderThanDays + ' дн.');
+      if (j.largerThanMb) g.push('больше ' + j.largerThanMb + ' МБ');
+      const m =
+        j.action === 'move'
+          ? '→ ' + j.target
+          : j.action === 'delete'
+            ? '→ удалить навсегда'
+            : '→ в корзину';
+      return g.join(', ') + ' ' + m;
+    };
+    async function z() {
+      l = await api.get('/janitor');
+      clear(
+        D,
+        l.rules.length
+          ? l.rules.map((g) =>
+              h(
+                'div',
+                {
+                  class: ['card', !g.enabled && 'off'],
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  toggle(g.enabled, (m) =>
+                    guard(async () => {
+                      await api.put('/janitor/' + g.id, {
+                        ...g,
+                        enabled: m,
+                      });
+                      z();
+                    })
+                  ),
+                  h(
+                    'b',
+                    {
+                      class: 'grow',
+                    },
+                    g.name
+                  ),
+                  h(
+                    'span',
+                    {
+                      class: 'badge',
+                    },
+                    INTERVALS.find(([m]) => m === g.intervalHours)?.[1] ||
+                      'каждые ' + g.intervalHours + ' ч'
+                  )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'small dim mt-s',
+                  },
+                  '' + (g.folder || l.downloads) + (g.recursive ? ' (с подпапками)' : '') + ': ' + J(g)
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  g.lastRun ? 'Последний запуск: ' + relTime(g.lastRun) : 'Ещё не запускалось'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row mt-s',
+                  },
+                  btn('Предпросмотр', {
+                    cls: 'sm',
+                    icon: 'eye',
+                    onClick: () => P(g),
+                  }),
+                  btn('Выполнить сейчас', {
+                    cls: 'sm',
+                    icon: 'play',
+                    onClick: () => n(g),
+                  }),
+                  btn('Изменить', {
+                    cls: 'sm ghost',
+                    icon: 'pencil',
+                    onClick: () => S(g),
+                  }),
+                  btn('', {
+                    cls: 'sm ghost icon danger',
+                    icon: 'trash-2',
+                    onClick: async () => {
+                      if (
+                        await confirmDialog('Удалить правило «' + g.name + '»?', {
+                          danger: true,
+                        })
+                      )
+                        guard(async () => {
+                          await api.del('/janitor/' + g.id);
+                          z();
+                        });
+                    },
+                  })
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'card empty',
+              },
+              icon('sparkles'),
+              'Правил нет'
+            )
+      );
+      const j = await api.get('/janitor/log').catch(() => []);
+      clear(
+        W,
+        j.length
+          ? j.slice(0, 40).map((g) =>
+              h(
+                'div',
+                {
+                  class: 'small',
+                },
+                h(
+                  'div',
+                  h('b', g.rule),
+                  ' — ' +
+                    g.count +
+                    ' файлов, ' +
+                    bytes(g.bytes) +
+                    (g.errors ? ', ошибок ' + g.errors : '')
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  dateTime(+g.id)
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'Пока пусто'
+            )
+      );
+    }
+    async function P(j) {
+      const g = await guard(() => api.post('/janitor/' + j.id + '/preview'));
+      if (!g) return;
+      modal({
+        title: 'Под правило «' + j.name + '» попадает файлов: ' + g.length,
+        icon: 'eye',
+        wide: true,
+        body: g.length
+          ? h(
+              'table',
+              {
+                class: 'table',
+              },
+              h(
+                'tbody',
+                g.slice(0, 500).map((m) =>
+                  h(
+                    'tr',
+                    h(
+                      'td',
+                      {
+                        class: 'small',
+                      },
+                      m.name
+                    ),
+                    h(
+                      'td',
+                      {
+                        class: 'num small',
+                      },
+                      bytes(m.size)
+                    ),
+                    h(
+                      'td',
+                      {
+                        class: 'small muted',
+                      },
+                      dateTime(m.modified)
+                    )
+                  )
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'muted',
+              },
+              'Ни один файл сейчас не подходит под условия.'
+            ),
+        actions: [
+          {
+            label: 'Закрыть',
+          },
+          g.length
+            ? {
+                label: 'Выполнить',
+                primary: true,
+                onClick: () => n(j, true),
+              }
+            : null,
+        ].filter(Boolean),
+      });
+    }
+    async function n(j, g = false) {
+      if (!g && !(await confirmDialog('Выполнить правило «' + j.name + '» сейчас?'))) return;
+      const m = await guard(() => api.post('/janitor/' + j.id + '/run'));
+      m && (toast('Готово', 'Обработано файлов: ' + m.length, 'success'), z());
+    }
+    function S(j) {
+      const g = !j;
+      j = j
+        ? structuredClone(j)
+        : {
+            id: Math.random().toString(36).slice(2, 12),
+            name: 'Новое правило',
+            enabled: true,
+            folder: '',
+            recursive: false,
+            extensions: [],
+            olderThanDays: 30,
+            action: 'recycle',
+            intervalHours: 24,
+          };
+      const m = input({
+          value: j.name,
+        }),
+        x = input({
+          value: j.folder,
+          placeholder: l.downloads + ' (по умолчанию)',
+          cls: 'grow',
+        }),
+        X = toggle(j.recursive),
+        F = input({
+          value: (j.extensions || []).join(', '),
+          placeholder: '.exe, .msi, .zip (пусто — все файлы)',
+        }),
+        U = input({
+          value: j.namePattern || '',
+          placeholder: 'например: *screenshot*',
+        }),
+        f = input({
+          type: 'number',
+          value: j.olderThanDays ?? '',
+          style: {
+            width: '100px',
+          },
+        }),
+        i = input({
+          type: 'number',
+          value: j.largerThanMb ?? '',
+          style: {
+            width: '100px',
+          },
+        }),
+        s = select(ACTIONS, j.action),
+        M = input({
+          value: j.target || '',
+          placeholder: l.downloads + '\\Архив\\{ext}',
+          cls: 'grow',
+        }),
+        I = select(INTERVALS, j.intervalHours),
+        element = h(
+          'div',
+          {
+            class: 'col',
+          },
+          field(
+            'Папка назначения',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              M,
+              btn('', {
+                icon: 'folder-open',
+                cls: 'icon',
+                onClick: async () => {
+                  const y = await pickFolder();
+                  if (y) M.value = y;
+                },
+              })
+            ),
+            'Можно использовать {ext} — расширение, {yyyy-MM} — месяц изменения файла'
+          )
+        ),
+        q = () => element.classList.toggle('hidden', s.value !== 'move');
+      s.addEventListener('change', q);
+      q();
+      modal({
+        title: g ? 'Новое правило' : 'Правило',
+        icon: 'sparkles',
+        wide: true,
+        body: [
+          field('Название', m),
+          field(
+            'Папка',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              x,
+              btn('', {
+                icon: 'folder-open',
+                cls: 'icon',
+                onClick: async () => {
+                  const y = await pickFolder();
+                  if (y) x.value = y;
+                },
+              }),
+              h(
+                'label',
+                {
+                  class: 'row small nowrap',
+                },
+                X,
+                'с подпапками'
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2',
+            },
+            field('Расширения', F),
+            field('Маска имени', U)
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            field('Старше, дней', f),
+            field('Больше, МБ', i),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              field('Действие', s)
+            ),
+            field('Как часто', I)
+          ),
+          element,
+          h(
+            'div',
+            {
+              class: 'banner',
+            },
+            icon('shield-check'),
+            'Незавершённые загрузки (.crdownload, .part, .tmp) и файлы в папке назначения никогда не трогаются.'
+          ),
+        ],
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: async () => {
+              Object.assign(j, {
+                name: m.value || 'Правило',
+                folder: x.value.trim(),
+                recursive: X.input.checked,
+                extensions: F.value
+                  .split(/[,\s]+/)
+                  .filter(Boolean)
+                  .map((y) => (y.startsWith('.') ? y : '.' + y).toLowerCase()),
+                namePattern: U.value.trim() || null,
+                olderThanDays: +f.value || null,
+                largerThanMb: +i.value || null,
+                action: s.value,
+                target: M.value.trim() || null,
+                intervalHours: +I.value,
+              });
+              if (j.action === 'move' && !j.target) throw new Error('Укажите папку назначения');
+              await api.put('/janitor/' + j.id, j);
+              z();
+            },
+          },
+        ],
+      });
+    }
+    api.on('janitor.changed', z);
+    z();
+  },
+};

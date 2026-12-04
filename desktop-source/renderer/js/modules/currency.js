@@ -1,1 +1,715 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x15c;let z=D[W];if(E['LbLxXa']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['zBrDcD']=P,o=arguments,E['LbLxXa']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['zBrDcD'](z),o[S]=z):z=j,z;},E(o,l);}const e=E;(function(o,l){const k=E,D=o();while(!![]){try{const W=parseInt(k(0x198))/0x1*(parseInt(k(0x16f))/0x2)+-parseInt(k(0x185))/0x3+-parseInt(k(0x170))/0x4+parseInt(k(0x16c))/0x5+parseInt(k(0x1c0))/0x6+parseInt(k(0x16e))/0x7+-parseInt(k(0x1cc))/0x8;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x529c9));function p(){const pz=['BwLU','Dg9mB2nHBgvtDhjPBMC','BNvTig1VBM8GBxv0zwq','iokaLca','z2v0','mZy1','DgHLywq','y3vYlwfTB3vUDa','0ltqVTcZ0lGG0ltqVTcZ0lJqUTc+0lJqVq','0jtqUnc90ldqVnc40lRqScdqUTgd0ydrGDcW','otaG0ltqVq','0jRqVTc90llqTDga0ylqTDga','0jRqVTc/0lJrGnc+0llqSngc0yWG0ydqTDc30ypqU9gm0ylqSngc','0jlqSnc70y7rGTc90yVqUsdqVnc10l3qTDc00lBqTDga','zgL2','CMvWBgfJzq','oti1odu0ruTbt0XH','DxPZ','0ltqVTc70lVqSngaincX0ldqUTgb0ySG0lhqSnc60ye','Bw91BNq','Dg9vChbLCKnHC2u','zw50CMLLCW','BgvUz3rO','zMLSDgvY','0jRrG9ga0yhrIYdqVDc10ltqVTgb0ylrG9c/0l3rIW','CNvI','0ylqTDc90lpqTq','l2n1CNjLBMn5l3jHDgvZp2jHC2u9','0jlrGDc1inc60yprGngb0yS','C3bPBM5LCG','0lZqUnc9ia','BwfW','mJyWChG','0j/qVTc80lxqVDgp0ylrJa','A3P0','nwreEerTuG','Dgv4DenVBNrLBNq','Cgf0y2G','y2fYzcb0AwDODcbJDxiTzMf2','y3PR','CM93','0ylqTDc30lxrGcdrGTc10ylqTDgaihrLDgHLCG','CM93igjLDhDLzw4','yxjYB3CTCMLNAhqTBgvMDa','yxPU','y2f0y2G','z3jPzcbHDxrVlxm','l2n1CNjLBMn5l25HBwvZ','BgfUz3vHz2u','y3vYlwzHDI12','0jJqT9cX0ydqSnc90l3qVTc1','z3jPzcbJmG','0jRqVTc0inc40lVqUcdqVDcW0lFqSTcW0l3qUnc14OcM','0llqVTc90la','0jiG0lRqVTc90llqTDga0ylqTDga','C3rHCG','Bg9JywXLq29TCgfYzq','0ytrG9c90yiG0ytrG9c90ylrIW','0ydqUnc/0lS','tg9JywXL','Bxv0zwqGC21HBgW','DxnK','iZiYyZu1zq','C3bHBG','BwrS','yMfZzunOB3nLBG','y3vYlxjLC3vSDa','C21HBgWGBxv0zwq','Dg9mB3DLCKnHC2u','A2DZ','z2v0vgLTzq','0lhqUngc0lRqVTc40l0G0lhqUngc0l7qUIbIAxrJB2LU','C3rVCfbYB3bHz2f0Aw9U','BwvZC2fNzq','incY0ldqU9go0yiG0lGG0lRrGnc40l/rGTc+0llqSnc70y7rGG','mJi2ndiYmgPYDgXxBW','l2n1CNjLBMn5l2HPC3rVCNK/zNjVBt0','id0G','C21VB3rO','icJqVTge0lVqSnc50l0Sinc40lCG0lRrJDgi0laP','C3bSAxq','CgXU','DgLUEsbTDxrLza','0lNqTDc90laG0lJqTDc90laG0lNqTDc90yS','B2zMBgLUzq','y2HM','C2vHCMnO','ndi4odmWngD2qMf0Aq','yw1K','BNvT','C2v0','zgLT','0lxqSTga0l4','0ylqVTc9ingc0l7qVDc60l7qUnc9ihrVBMnVAw4','A2v5CW','0jlqSnc70y7rGTcW','zxvY','Dg9gAxHLza','Bwf4Aw1PEMu','yxvK','Dhj5','CMf0zq','zMf2B3jPDgvZ','jNrVpq','y2fYza','C20Gz2HVC3qGAwnVBG','z2HVC3qGC20Gy3vYlxn0yxiGB24','yxjYB3CTzg93BI11Ca','nYdqTnc9','nNb4ida','DgPZ','C3rHCI1VzMy','zMLUza','DMfYkc0TB2SP','z2HVC3qGC20Gy3vYlxn0yxi','y255','0j3qTDgcinc00ldqVDc90yVrHsdqUngb0ylqVTga0lJqUa','ANb5','C2nYB2XSvg8','z3jVDW','BNvTig1VBM8','jMrHExm9','0jlqSngi0laG0llqSnc70y7rGTcW4OcM','0ytrGncW0l3qUG','zgf0zq','yMfZzq','CMvNAw9U','0jRrG9ga0yhrIYdqVDcWia','y3vYlwnOyxj0','Aw5JBhvKzxm','CM93igjLDhDLzw4GC21HBgW','0yhqVTc70ldqVDcW','DgfIBgu','C29YDa','0lVqUnga0laG0lVqUnga0yS','mJG2nJe5mhvcswjVzW','0jlqSnc70y7rGTcWoIdqUTc+0lqG0lJqU9c4inc90ldqT9cY0ldqVDc40lxIGky','odKZnti5z2D4yvP4','mJe4nJa2wvbmAwDx','mtC2nJK0og5wAMfzBG','y3vYCMvUy3K','0ydrG9cX0lVrJcdrGngd0lhqU9c4','Bxv0zwq','DwfO'];p=function(){return pz;};return p();}import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,input,debounce,copy,toast,sparkline,seg,searchSelect}from'../ui.js';const dayTime=o=>{const B=E,[l,D,W]=String(o)['slice'](0x0,0xa)[B(0x1c5)]('-')[B(0x194)](Number);return new Date(l,(D||0x1)-0x1,W||0x1)[B(0x1bb)]();},fmt=o=>o>=0x1?o[e(0x176)]('ru-RU',{'maximumFractionDigits':0x4}):o[e(0x176)]('ru-RU',{'maximumSignificantDigits':0x6}),REGION_CUR={'RU':e(0x18e),'UA':e(0x174),'KZ':e(0x197),'BY':'byn','UZ':e(0x186),'AM':e(0x1cd),'GE':'gel','AZ':e(0x1a1),'KG':e(0x1ba),'TJ':e(0x1e3),'MD':e(0x1b5),'TR':e(0x1d9),'PL':e(0x1c6),'CZ':e(0x19c),'US':'usd','GB':'gbp','CN':e(0x1e8),'JP':e(0x1ea),'CH':e(0x1ca),'CA':'cad','AU':e(0x1d8),'IN':'inr','IL':'ils','DE':'eur','FR':e(0x1d5),'ES':e(0x1d5),'IT':e(0x1d5),'NL':e(0x1d5),'BE':e(0x1d5),'AT':'eur','FI':e(0x1d5),'IE':e(0x1d5),'PT':e(0x1d5),'GR':e(0x1d5),'EE':e(0x1d5),'LV':e(0x1d5),'LT':e(0x1d5),'SK':e(0x1d5),'SI':'eur','HR':e(0x1d5),'LU':e(0x1d5),'MT':e(0x1d5),'CY':e(0x1d5)},RU_ALIASES={'usd':e(0x187),'eur':e(0x1d1),'rub':e(0x172),'jpy':e(0x1c8),'cny':'юань\x20юани','gbp':e(0x1ae),'uah':'гривна\x20гривны','kzt':e(0x18f),'byn':'белорусский\x20рубль','try':e(0x16b),'pln':'злотый','chf':e(0x160),'inr':'рупия','krw':e(0x1aa),'btc':e(0x1bc),'eth':'эфир\x20эфириум\x20ethereum','usdt':e(0x19e),'ton':e(0x1d2),'sol':e(0x168),'doge':e(0x17d),'ltc':'лайткоин','xrp':e(0x1af)};function regionCurrency(){const b=e;try{return REGION_CUR[new Intl[(b(0x1b0))](navigator[b(0x1a5)])[b(0x1d7)]()[b(0x163)]]||b(0x18e);}catch{return'rub';}}export default{async 'mount'(o){const T=e,l=this,D=settings['get']()[T(0x171)]||{};let W=D[T(0x1b6)]?D[T(0x162)]:D['base']&&D['base']!==T(0x1b2)?D[T(0x162)]:regionCurrency(),J=D[T(0x1db)]||[T(0x1b2),T(0x1d5),'rub'];if(!J[T(0x166)](W))J=[W,...J];if(!D['baseChosen']&&(W!==D[T(0x162)]||J!==D[T(0x1db)]))settings[T(0x19a)]({'currency':{'base':W,'favorites':J,'baseChosen':!![]}})[T(0x1a2)](()=>{});let z={},P={},n={},S=0x1,j=W,g=J[T(0x1e5)](a=>a!==W)||T(0x1d5),m='',x=0x1e;const X=input({'type':'text','value':'1','cls':T(0x17c),'onInput':a=>{const O=T;S=parseFloat(a[O(0x184)](',','.')[O(0x184)](/\s/g,''))||0x0,K();}}),F=h(T(0x183),{'class':T(0x1b7)}),U=h('div',{'class':'small\x20muted'}),f=h('div',{'class':T(0x165)}),i=h(T(0x183),{'class':T(0x1a3)}),s=h('tbody'),M=h('span',{'class':T(0x1b8)}),I=searchSelect([],j,a=>{j=a,Y();},{'placeholder':T(0x16d),'width':'240px'}),u=searchSelect([],g,a=>{g=a,Y();},{'placeholder':T(0x16d),'width':'240px'}),q=searchSelect([],W,async a=>{const p0=T;await settings[p0(0x19a)]({'currency':{'base':a,'baseChosen':!![]}}),clear(o),l[p0(0x188)](o);},{'placeholder':T(0x15f),'width':'220px'}),y=((()=>{const p1=T;try{return new Intl['DisplayNames'](['ru'],{'type':p1(0x171)});}catch{return null;}})()),H=a=>{const p2=T;try{const d=y?.['of'](a['toUpperCase']());return d&&d[p2(0x189)]()!==a['toUpperCase']()?d:'';}catch{return'';}},c=a=>a[T(0x189)]()+'\x20—\x20'+(H(a)||z[a]||'');async function Q(){const p3=T,a=await api[p3(0x179)](p3(0x190)+W);P=a['rates'],n=a,M[p3(0x199)]=p3(0x164)+a['date']+(a[p3(0x1c9)]?p3(0x1c4):'')+'\x20·\x20'+Object['keys'](P)[p3(0x18b)]+p3(0x1bf);}async function r(a,d){if(a===W)return P[d];if(d===W)return 0x1/P[a];return P[d]/P[a];}async function K(){const p4=T,a=await r(j,g);if(!a){F[p4(0x199)]='—';return;}F[p4(0x199)]=fmt(S*a)+'\x20'+g['toUpperCase'](),U[p4(0x199)]='1\x20'+j[p4(0x189)]()+p4(0x1c2)+fmt(a)+'\x20'+g[p4(0x189)]()+'\x20·\x201\x20'+g[p4(0x189)]()+p4(0x1c2)+fmt(0x1/a)+'\x20'+j['toUpperCase']();}async function Z(){const p5=T;clear(f,h(p5(0x1b4),{'class':p5(0x192)}));try{const a=await api['get'](p5(0x1c1)+j+p5(0x1dc)+g+p5(0x15e)+x);if(a[p5(0x18b)]<0x2)return clear(f,h('div',{'class':p5(0x1b1)},p5(0x1e9)));const d=a[p5(0x194)](N=>N[p5(0x1da)]),C=Math[p5(0x175)](...d),L=Math['max'](...d),w=(d['at'](-0x1)-d[0x0])/d[0x0]*0x64,R=d[p5(0x194)](N=>L===C?0x32:(N-C)/(L-C)*0x5a+0x5);clear(f,h('div',{'class':p5(0x167)},h('span',{'class':p5(0x173)},a[0x0]['date']+p5(0x178)+a['at'](-0x1)[p5(0x161)]),h('b',{'style':{'color':w>=0x0?p5(0x1e6):'var(--danger)'}},(w>=0x0?'▲':'▼')+'\x20'+Math['abs'](w)[p5(0x1d6)](0x2)+'%')),sparkline(R,{'max':0x64,'height':0x5a,'color':w>=0x0?p5(0x1b3):'#ef4444','raw':d,'times':a[p5(0x194)](N=>dayTime(N[p5(0x161)])),'timeMode':p5(0x161),'signColors':!![],'label':'1\x20'+j[p5(0x189)](),'fmt':N=>fmt(N)+'\x20'+g[p5(0x189)]()}),h(p5(0x183),{'class':'row\x20between\x20tiny\x20muted'},h('span',p5(0x193)+fmt(C)),h(p5(0x1b4),'макс\x20'+fmt(L))));}catch(N){clear(f,h(p5(0x183),{'class':p5(0x1b1)},N[p5(0x1be)]));}}function Y(){K(),Z();}function G(){const p6=T;clear(i,J['filter'](a=>a!==W)[p6(0x194)](a=>{const p7=p6,d=P[a];return h(p7(0x183),{'class':p7(0x19b),'onClick':()=>{const p8=p7;g=a,u[p8(0x1cf)](a),Y();}},h(p7(0x183),{'class':p7(0x19f)},h('b',a['toUpperCase']()),iconBtn(p7(0x1e4),'Убрать\x20из\x20избранного',C=>{const p9=p7;C[p9(0x1bd)](),t(a);},'ghost\x20sm')),h(p7(0x183),{'class':'tiny\x20muted\x20ellipsis'},H(a)||z[a]||''),h(p7(0x183),{'class':p7(0x1a6)},d?fmt(0x1/d):'—'),h('div',{'class':p7(0x1c7)},W['toUpperCase']()+'\x20за\x201\x20'+a['toUpperCase']()));}));}function t(a){const pp=T;J=J[pp(0x166)](a)?J[pp(0x18c)](d=>d!==a):[...J,a],settings[pp(0x19a)]({'currency':{'favorites':J}}),G(),A();}function A(){const pE=T,a=Object[pE(0x18a)](P)['filter'](([d])=>!m||d['includes'](m)||(z[d]||'')['toLowerCase']()[pE(0x166)](m)||H(d)[pE(0x1b9)]()[pE(0x166)](m))[pE(0x16a)]((d,C)=>(J[pE(0x166)](C[0x0])?0x1:0x0)-(J[pE(0x166)](d[0x0])?0x1:0x0)||d[0x0][pE(0x1ad)](C[0x0]))['slice'](0x0,0x190);clear(s,a[pE(0x194)](([d,C])=>h('tr',h('td',iconBtn(J['includes'](d)?pE(0x1ac):'star',pE(0x1a7),()=>t(d),J[pE(0x166)](d)?pE(0x1df):pE(0x1e7))),h('td',h('b',d[pE(0x189)]())),h('td',{'class':pE(0x1d0)},H(d)||z[d]||''),h('td',{'class':pE(0x15d)},fmt(C)),h('td',{'class':pE(0x177)},fmt(0x1/C)),h('td',btn('',{'icon':pE(0x1a0),'cls':pE(0x1de),'title':pE(0x1ab),'onClick':()=>{const po=pE;g=d,u[po(0x1cf)](d),Y(),o[po(0x1eb)]({'top':0x0,'behavior':po(0x1c3)});}})))));}function v(){const pl=T,a=Object[pl(0x1d3)](P)['concat'](W)[pl(0x18c)]((C,L,w)=>w['indexOf'](C)===L)[pl(0x16a)]((C,L)=>(J[pl(0x166)](L)?0x1:0x0)-(J[pl(0x166)](C)?0x1:0x0)||C[pl(0x1ad)](L)),d=a[pl(0x194)](C=>[C,''+(J[pl(0x166)](C)?'★\x20':'')+c(C),(z[C]||'')+'\x20'+H(C)+'\x20'+(RU_ALIASES[C]||'')]);for(const C of[I,u,q])C['setOptions'](d);I[pl(0x1cf)](j),u[pl(0x1cf)](g),q[pl(0x1cf)](W);}clear(o,pageHead('coins',T(0x182),null,[M,h(T(0x1b4),{'class':'small\x20muted'},'Ваша\x20валюта'),q,btn('Обновить',{'icon':'refresh-cw','onClick':()=>V(!![])})]),h(T(0x183),{'class':T(0x1a8)},h('div',{'class':T(0x1dd)},h('h3',T(0x180)),h(T(0x183),{'class':T(0x19d)},X,I),h('div',{'class':'row','style':{'justifyContent':'center','margin':T(0x1e2)}},iconBtn(T(0x1e0),T(0x196),()=>{const pD=T;[j,g]=[g,j],I[pD(0x1cf)](j),u['set'](g),Y();})),h(T(0x183),{'class':T(0x19d)},h(T(0x183),{'class':T(0x15c)},F),u),U,h('div',{'class':'row\x20mt-s'},btn(T(0x181),{'cls':'sm','icon':'copy','onClick':()=>copy(F[T(0x199)])}))),h('div',{'class':T(0x1dd)},h(T(0x183),{'class':'row\x20between'},h('h3',{'style':{'margin':0x0}},T(0x17e)),seg([['7',T(0x1e1)],['30','30\x20дн'],['90',T(0x17f)],[T(0x17a),'Год']],String(x),a=>{x=+a,Z();})),f)),h('h2',{'class':'mt'},'Избранное'),i,h('div',{'class':'row\x20mt\x20mb'},h('h2',{'style':{'margin':0x0}},T(0x191)),h(T(0x1b4),{'class':T(0x1b1)},'относительно\x201\x20'+W['toUpperCase']()),h('div',{'class':'grow'}),h('div',{'class':'search-box','style':{'width':T(0x195)}},icon(T(0x1cb)),input({'placeholder':T(0x1a9),'onInput':debounce(a=>{const pW=T;m=a[pW(0x1b9)](),A();},0x96)}))),h(T(0x183),{'class':'card\x20tight','style':{'padding':0x0}},h(T(0x169),{'class':T(0x169)},h(T(0x17b),h('tr',h('th',''),h('th','Код'),h('th',T(0x1d4)),h('th',{'class':T(0x1ce)},'За\x201\x20'+W[T(0x189)]()),h('th',{'class':T(0x1ce)},'1\x20ед.\x20в\x20'+W['toUpperCase']()),h('th',''))),s)));async function V(){const pJ=T;try{z=await api['get'](pJ(0x1a4))['catch'](()=>({})),await Q(),v(),G(),A(),Y();}catch(a){toast(pJ(0x18d),a[pJ(0x1be)],'error');}}await V();}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  input,
+  debounce,
+  copy,
+  toast,
+  sparkline,
+  seg,
+  searchSelect,
+} from '../ui.js';
+const dayTime = (o) => {
+    const [l, D, W] = String(o).slice(0, 10).split('-').map(Number);
+    return new Date(l, (D || 1) - 1, W || 1).getTime();
+  },
+  fmt = (o) =>
+    o >= 1
+      ? o.toLocaleString('ru-RU', {
+          maximumFractionDigits: 4,
+        })
+      : o.toLocaleString('ru-RU', {
+          maximumSignificantDigits: 6,
+        }),
+  REGION_CUR = {
+    RU: 'rub',
+    UA: 'uah',
+    KZ: 'kzt',
+    BY: 'byn',
+    UZ: 'uzs',
+    AM: 'amd',
+    GE: 'gel',
+    AZ: 'azn',
+    KG: 'kgs',
+    TJ: 'tjs',
+    MD: 'mdl',
+    TR: 'try',
+    PL: 'pln',
+    CZ: 'czk',
+    US: 'usd',
+    GB: 'gbp',
+    CN: 'cny',
+    JP: 'jpy',
+    CH: 'chf',
+    CA: 'cad',
+    AU: 'aud',
+    IN: 'inr',
+    IL: 'ils',
+    DE: 'eur',
+    FR: 'eur',
+    ES: 'eur',
+    IT: 'eur',
+    NL: 'eur',
+    BE: 'eur',
+    AT: 'eur',
+    FI: 'eur',
+    IE: 'eur',
+    PT: 'eur',
+    GR: 'eur',
+    EE: 'eur',
+    LV: 'eur',
+    LT: 'eur',
+    SK: 'eur',
+    SI: 'eur',
+    HR: 'eur',
+    LU: 'eur',
+    MT: 'eur',
+    CY: 'eur',
+  },
+  RU_ALIASES = {
+    usd: 'доллар баксы бакс',
+    eur: 'евро',
+    rub: 'рубль рубли',
+    jpy: 'йена иена йены',
+    cny: 'юань юани',
+    gbp: 'фунт фунты',
+    uah: 'гривна гривны',
+    kzt: 'тенге',
+    byn: 'белорусский рубль',
+    try: 'лира лиры',
+    pln: 'злотый',
+    chf: 'франк',
+    inr: 'рупия',
+    krw: 'вона',
+    btc: 'биткоин биток bitcoin',
+    eth: 'эфир эфириум ethereum',
+    usdt: 'тезер тетер tether',
+    ton: 'тон тонкоин toncoin',
+    sol: 'солана',
+    doge: 'доги догикоин',
+    ltc: 'лайткоин',
+    xrp: 'рипл',
+  };
+function regionCurrency() {
+  try {
+    return REGION_CUR[new Intl.Locale(navigator.language).maximize().region] || 'rub';
+  } catch {
+    return 'rub';
+  }
+}
+export default {
+  async mount(root) {
+    const l = this,
+      D = settings.get().currency || {};
+    let W = D.baseChosen ? D.base : D.base && D.base !== 'usd' ? D.base : regionCurrency(),
+      J = D.favorites || ['usd', 'eur', 'rub'];
+    if (!J.includes(W)) J = [W, ...J];
+    if (!D.baseChosen && (W !== D.base || J !== D.favorites))
+      settings
+        .patch({
+          currency: {
+            base: W,
+            favorites: J,
+            baseChosen: true,
+          },
+        })
+        .catch(() => {});
+    let z = {},
+      P = {},
+      n = {},
+      S = 1,
+      j = W,
+      g = J.find((a) => a !== W) || 'eur',
+      m = '',
+      x = 30;
+    const X = input({
+        type: 'text',
+        value: '1',
+        cls: 'cur-amount',
+        onInput: (a) => {
+          S = parseFloat(a.replace(',', '.').replace(/\s/g, '')) || 0;
+          K();
+        },
+      }),
+      curResultElement = h('div', {
+        class: 'cur-result',
+      }),
+      U = h('div', {
+        class: 'small muted',
+      }),
+      curChartElement = h('div', {
+        class: 'cur-chart',
+      }),
+      autoSElement = h('div', {
+        class: 'grid auto-s',
+      }),
+      s = h('tbody'),
+      M = h('span', {
+        class: 'small muted',
+      }),
+      I = searchSelect(
+        [],
+        j,
+        (a) => {
+          j = a;
+          Y();
+        },
+        {
+          placeholder: 'Валюта: код или название…',
+          width: '240px',
+        }
+      ),
+      u = searchSelect(
+        [],
+        g,
+        (a) => {
+          g = a;
+          Y();
+        },
+        {
+          placeholder: 'Валюта: код или название…',
+          width: '240px',
+        }
+      ),
+      q = searchSelect(
+        [],
+        W,
+        async (a) => {
+          await settings.patch({
+            currency: {
+              base: a,
+              baseChosen: true,
+            },
+          });
+          clear(root);
+          l.mount(root);
+        },
+        {
+          placeholder: 'Ваша валюта…',
+          width: '220px',
+        }
+      ),
+      y = (() => {
+        try {
+          return new Intl.DisplayNames(['ru'], {
+            type: 'currency',
+          });
+        } catch {
+          return null;
+        }
+      })(),
+      H = (a) => {
+        try {
+          const d = y?.of(a.toUpperCase());
+          return d && d.toUpperCase() !== a.toUpperCase() ? d : '';
+        } catch {
+          return '';
+        }
+      },
+      c = (a) => a.toUpperCase() + ' — ' + (H(a) || z[a] || '');
+    async function Q() {
+      const a = await api.get('/currency/rates?base=' + W);
+      P = a.rates;
+      n = a;
+      M.textContent =
+        'Курсы на ' +
+        a.date +
+        (a.offline ? ' (офлайн, из кэша)' : '') +
+        ' · ' +
+        Object.keys(P).length +
+        ' валют и криптовалют';
+    }
+    async function r(a, d) {
+      if (a === W) return P[d];
+      if (d === W) return 1 / P[a];
+      return P[d] / P[a];
+    }
+    async function K() {
+      const a = await r(j, g);
+      if (!a) {
+        curResultElement.textContent = '—';
+        return;
+      }
+      curResultElement.textContent = fmt(S * a) + ' ' + g.toUpperCase();
+      U.textContent =
+        '1 ' +
+        j.toUpperCase() +
+        ' = ' +
+        fmt(a) +
+        ' ' +
+        g.toUpperCase() +
+        ' · 1 ' +
+        g.toUpperCase() +
+        ' = ' +
+        fmt(1 / a) +
+        ' ' +
+        j.toUpperCase();
+    }
+    async function Z() {
+      clear(
+        curChartElement,
+        h('span', {
+          class: 'spinner',
+        })
+      );
+      try {
+        const a = await api.get('/currency/history?from=' + j + '&to=' + g + '&days=' + x);
+        if (a.length < 2)
+          return clear(
+            curChartElement,
+            h(
+              'div',
+              {
+                class: 'muted small',
+              },
+              'Нет данных истории'
+            )
+          );
+        const d = a.map((N) => N.rate),
+          C = Math.min(...d),
+          L = Math.max(...d),
+          w = ((d.at(-1) - d[0]) / d[0]) * 100,
+          R = d.map((N) => (L === C ? 50 : ((N - C) / (L - C)) * 90 + 5));
+        clear(
+          curChartElement,
+          h(
+            'div',
+            {
+              class: 'row between small',
+            },
+            h(
+              'span',
+              {
+                class: 'muted',
+              },
+              a[0].date + ' — ' + a.at(-1).date
+            ),
+            h(
+              'b',
+              {
+                style: {
+                  color: w >= 0 ? 'var(--ok)' : 'var(--danger)',
+                },
+              },
+              (w >= 0 ? '▲' : '▼') + ' ' + Math.abs(w).toFixed(2) + '%'
+            )
+          ),
+          sparkline(R, {
+            max: 100,
+            height: 90,
+            color: w >= 0 ? '#22c55e' : '#ef4444',
+            raw: d,
+            times: a.map((N) => dayTime(N.date)),
+            timeMode: 'date',
+            signColors: true,
+            label: '1 ' + j.toUpperCase(),
+            fmt: (N) => fmt(N) + ' ' + g.toUpperCase(),
+          }),
+          h(
+            'div',
+            {
+              class: 'row between tiny muted',
+            },
+            h('span', 'мин ' + fmt(C)),
+            h('span', 'макс ' + fmt(L))
+          )
+        );
+      } catch (error) {
+        clear(
+          curChartElement,
+          h(
+            'div',
+            {
+              class: 'muted small',
+            },
+            error.message
+          )
+        );
+      }
+    }
+    function Y() {
+      K();
+      Z();
+    }
+    function G() {
+      clear(
+        autoSElement,
+        J.filter((a) => a !== W).map((a) => {
+          const d = P[a];
+          return h(
+            'div',
+            {
+              class: 'card tight cur-fav',
+              onClick: () => {
+                g = a;
+                u.set(a);
+                Y();
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'row between',
+              },
+              h('b', a.toUpperCase()),
+              iconBtn(
+                'star-off',
+                'Убрать из избранного',
+                (event) => {
+                  event.stopPropagation();
+                  t(a);
+                },
+                'ghost sm'
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted ellipsis',
+              },
+              H(a) || z[a] || ''
+            ),
+            h(
+              'div',
+              {
+                class: 'cur-fav-v',
+              },
+              d ? fmt(1 / d) : '—'
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              W.toUpperCase() + ' за 1 ' + a.toUpperCase()
+            )
+          );
+        })
+      );
+    }
+    function t(a) {
+      J = J.includes(a) ? J.filter((d) => d !== a) : [...J, a];
+      settings.patch({
+        currency: {
+          favorites: J,
+        },
+      });
+      G();
+      A();
+    }
+    function A() {
+      const a = Object.entries(P)
+        .filter(
+          ([d]) =>
+            !m ||
+            d.includes(m) ||
+            (z[d] || '').toLowerCase().includes(m) ||
+            H(d).toLowerCase().includes(m)
+        )
+        .sort(
+          (left, right) =>
+            (J.includes(right[0]) ? 1 : 0) - (J.includes(left[0]) ? 1 : 0) ||
+            left[0].localeCompare(right[0])
+        )
+        .slice(0, 400);
+      clear(
+        s,
+        a.map(([d, C]) =>
+          h(
+            'tr',
+            h(
+              'td',
+              iconBtn(
+                J.includes(d) ? 'star' : 'star',
+                'Избранное',
+                () => t(d),
+                J.includes(d) ? 'ghost sm cur-star on' : 'ghost sm cur-star'
+              )
+            ),
+            h('td', h('b', d.toUpperCase())),
+            h(
+              'td',
+              {
+                class: 'dim',
+              },
+              H(d) || z[d] || ''
+            ),
+            h(
+              'td',
+              {
+                class: 'num mono',
+              },
+              fmt(C)
+            ),
+            h(
+              'td',
+              {
+                class: 'num mono muted',
+              },
+              fmt(1 / C)
+            ),
+            h(
+              'td',
+              btn('', {
+                icon: 'arrow-right-left',
+                cls: 'sm ghost icon',
+                title: 'В конвертер',
+                onClick: () => {
+                  g = d;
+                  u.set(d);
+                  Y();
+                  root.scrollTo({
+                    top: 0,
+                    behavior: 'smooth',
+                  });
+                },
+              })
+            )
+          )
+        )
+      );
+    }
+    function v() {
+      const a = Object.keys(P)
+          .concat(W)
+          .filter((C, L, w) => w.indexOf(C) === L)
+          .sort(
+            (left, right) =>
+              (J.includes(right) ? 1 : 0) - (J.includes(left) ? 1 : 0) || left.localeCompare(right)
+          ),
+        d = a.map((C) => [
+          C,
+          '' + (J.includes(C) ? '★ ' : '') + c(C),
+          (z[C] || '') + ' ' + H(C) + ' ' + (RU_ALIASES[C] || ''),
+        ]);
+      for (const C of [I, u, q]) C.setOptions(d);
+      I.set(j);
+      u.set(g);
+      q.set(W);
+    }
+    clear(
+      root,
+      pageHead('coins', 'Валютный менеджер', null, [
+        M,
+        h(
+          'span',
+          {
+            class: 'small muted',
+          },
+          'Ваша валюта'
+        ),
+        q,
+        btn('Обновить', {
+          icon: 'refresh-cw',
+          onClick: () => V(true),
+        }),
+      ]),
+      h(
+        'div',
+        {
+          class: 'grid c2',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h('h3', 'Конвертер'),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            X,
+            I
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                justifyContent: 'center',
+                margin: '6px 0',
+              },
+            },
+            iconBtn('arrow-down-up', 'Поменять', () => {
+              [j, g] = [g, j];
+              I.set(j);
+              u.set(g);
+              Y();
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              curResultElement
+            ),
+            u
+          ),
+          U,
+          h(
+            'div',
+            {
+              class: 'row mt-s',
+            },
+            btn('Копировать результат', {
+              cls: 'sm',
+              icon: 'copy',
+              onClick: () => copy(curResultElement.textContent),
+            })
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'row between',
+            },
+            h(
+              'h3',
+              {
+                style: {
+                  margin: 0,
+                },
+              },
+              'Динамика курса'
+            ),
+            seg(
+              [
+                ['7', '7 дн'],
+                ['30', '30 дн'],
+                ['90', '90 дн'],
+                ['365', 'Год'],
+              ],
+              String(x),
+              (a) => {
+                x = +a;
+                Z();
+              }
+            )
+          ),
+          curChartElement
+        )
+      ),
+      h(
+        'h2',
+        {
+          class: 'mt',
+        },
+        'Избранное'
+      ),
+      autoSElement,
+      h(
+        'div',
+        {
+          class: 'row mt mb',
+        },
+        h(
+          'h2',
+          {
+            style: {
+              margin: 0,
+            },
+          },
+          'Все курсы'
+        ),
+        h(
+          'span',
+          {
+            class: 'muted small',
+          },
+          'относительно 1 ' + W.toUpperCase()
+        ),
+        h('div', {
+          class: 'grow',
+        }),
+        h(
+          'div',
+          {
+            class: 'search-box',
+            style: {
+              width: '260px',
+            },
+          },
+          icon('search'),
+          input({
+            placeholder: 'Код или название…',
+            onInput: debounce((a) => {
+              m = a.toLowerCase();
+              A();
+            }, 150),
+          })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card tight',
+          style: {
+            padding: 0,
+          },
+        },
+        h(
+          'table',
+          {
+            class: 'table',
+          },
+          h(
+            'thead',
+            h(
+              'tr',
+              h('th', ''),
+              h('th', 'Код'),
+              h('th', 'Валюта'),
+              h(
+                'th',
+                {
+                  class: 'num',
+                },
+                'За 1 ' + W.toUpperCase()
+              ),
+              h(
+                'th',
+                {
+                  class: 'num',
+                },
+                '1 ед. в ' + W.toUpperCase()
+              ),
+              h('th', '')
+            )
+          ),
+          s
+        )
+      )
+    );
+    async function V() {
+      try {
+        z = await api.get('/currency/names').catch(() => ({}));
+        await Q();
+        v();
+        G();
+        A();
+        Y();
+      } catch (error) {
+        toast('Курсы недоступны', error.message, 'error');
+      }
+    }
+    await V();
+  },
+};

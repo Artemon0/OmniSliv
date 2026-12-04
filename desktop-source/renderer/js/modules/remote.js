@@ -1,1 +1,1052 @@
-const G=E;(function(o,l){const Y=E,D=o();while(!![]){try{const W=parseInt(Y(0x1c0))/0x1+-parseInt(Y(0x1f3))/0x2+parseInt(Y(0x210))/0x3*(-parseInt(Y(0x218))/0x4)+-parseInt(Y(0x1d0))/0x5*(-parseInt(Y(0x1b5))/0x6)+parseInt(Y(0x19b))/0x7+-parseInt(Y(0x199))/0x8*(parseInt(Y(0x19f))/0x9)+-parseInt(Y(0x1c2))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x8f581));import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,guard,toast,modal,field,toggle,select,input,confirmDialog,copy,seg}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x179;let z=D[W];if(E['vwqUru']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['JzKQuz']=P,o=arguments,E['vwqUru']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['JzKQuz'](z),o[S]=z):z=j,z;},E(o,l);}const KIND={'paired':[G(0x1e4),G(0x244)],'connected':[G(0x224),'Подключился'],'disconnected':['unplug',G(0x243)],'power':['power',G(0x1b2)],'button':[G(0x1ea),'Своя\x20кнопка'],'revoked':[G(0x1cf),'Отвязан'],'blocked':[G(0x1e0),G(0x187)]},BTN_KINDS=[[G(0x217),G(0x1e8)],['open','Открыть\x20программу\x20/\x20сайт\x20/\x20файл'],['text',G(0x1b0)]],HINT={'keys':G(0x20c),'open':G(0x1ac),'text':'Этот\x20текст\x20напечатается\x20там,\x20где\x20стоит\x20курсор'};function ago(o){const t=G;if(!o)return'ещё\x20не\x20заходил';const l=(Date[t(0x1d6)]()-o)/0x3e8;if(l<0x3c)return'только\x20что';if(l<0xe10)return Math[t(0x1b1)](l/0x3c)+'\x20мин\x20назад';if(l<0x15180)return Math['round'](l/0xe10)+t(0x1e1);return new Date(o)[t(0x1d1)](t(0x1c5),{'day':t(0x1a0),'month':t(0x1ad),'year':'numeric'});}function p(){const p4=['0j/rG9gc0yWG0lOG0l/rGnc+0lprGncW0lZqVnc1inc40lVqUcdrHncW0lNqU9gdlcdqSnc00ydqTDgbingb0ldqUDgc0laSig1ZlxnLDhrPBMDZoIdqUcdrGI4G0l8U','C2HVCNq','CM93ihnOyxjLlxvYBa','D2LMAs1VzMy','0j3qSnc/0lxrH9cW0ylqSngc0yWG0ylqTDc60yhrGG','CM91BMq','0j/qUngc0ldqVDc40lu','zwXSAxbZAxm','0jRqVDc+0l/qUTcWinc/0ypqU9gm0ylqSa','mZbQyxjsANm','0jdqSTgc0l7qVncW0ylqUngh0lxrGDc60lG','CM93','0khrGncW0lFrGW','0jtqVTcX0ldqSTc40ylrJa','8j+wSsdqNngl0yJrJdOG0lRqSngb0ldqVDc40luG4Ocuinc60lVqUnc6lcdqTncY0laG0l/qSnc70yZrHTcWiokaLcdqV9ga0l7qUTga0yprGTc60laSinc60ldrGDcW0l3qUnc1inc00llrG9c80y8G4Ocuinc/0ydqSncY0yVqUsdqUTc70lJqUIWG0ltqSTc+0lNqVDc+0luG0lRqSngb0ldqVDc40luG0yeG0ypqTnc10ydqTTcW0l3qUnc10lWG4Ocuinc/0lxrGnc10ylqSngb0lRqUncY0ldqVDc40luUincA0lVqSncY0lJqSngc0yprGncWingc0lxqU9c10ytqVTc90laG0l/qTDgh0ldrGTcW0lxrGIdqV9ga0y/qVnc+inc90laG0j/qMI4','ywXSB3DxAw5KB3DZ','0jxrGDc70lGG0ylqTDc70lxrHnc+0l0G0l3qTsdqVTgc0lRrGngl0llqSnc10yiG0yhrGTga0ldqVDc40yBrGYdIGjqG0lhrGncW0l3qTnc80ldrG9gn0yaGv2LUzg93CYdqSDc70l7qUTc40ydrG9c10yiG0llrHDc+0ltrJ9gj0lJqTsdqV9c+0ltqUTc70y7rH9c10l3qUngpicJrH9cW0yhrGTc+incYimkR0l7qSDgj0lxrGDgc0llqTDc90l3qVTc5WRSG0yhqTDgc0lGPlG','mIdqVnc40l0','0j3qVTcY0ldrJYdqUTc90l7qV9c60laG0l/rG9c70yZrGTcW','y29WEq','mtaYmZqXovb2uNjSCW','Bw9KzwW','ndu3nteZmfLxrNLqqq','0j7rGTc80lxqVDcW','DMLYDhvHBa','CNuTuLu','0jZrI9gi0yWSinc60lVqSncY0lJqSngc0yprGncWinc4ingb0lVqSnc50ltrIW','Cgf0y2G','l3jLBw90zq','WRSG4Ocuingc0lxqU9c10ytqVTc9lcdrGDc60l7rGnc10luG0llrGDc10lpqVIWG0lxqS9c+inc90luG0ypqSTc40ltqUngclG','CM93ihrPBNKGBxv0zwq','Dg9tDhjPBMC','0l3qScdrGDcY0y/qT9c4imk3ingb0lZqVTgc0ydqUngcingn0lRrGncW0l0','0kFrGTc+ingd0lZqTDc10yiG0l/rG9c70yZrGG','l3jLBw90zs9Jyw5JzwWTC2H1DgrVD24','Dw5SAw5R','mteXotyWnur3DNvNCq','Dg9mB2nHBgveyxrLu3rYAw5N','Bg9N','0jFqSnc/0yprGDc64OcM','CgfNzxm','0jBrG9ga0l3qSnc7','BM93','Bw9UAxrVCI1ZBwfYDhbOB25L','0j/rG9c70yZrGIdqSTc60lVrJTgh0zhqVq','CgvUy2LS','zw5HyMXLza','0j7rGTcY0y/qT9cW0ylrJcdrGTc10lVqTDge0l7qVq','BNvTyMvY','BgfIzwW','8j+wPsdqRDc60ydqSnc9oIdqSTc40ltqVDc+lcdrH9gc0l4G0l3qScdqVnc+0l3qUngc0l7rGnc1lcdqUcdqVnc+0lBqVDc+inc90ldqTTc40lZqSngc0yWG0l/rGngp0lZqVIdqV9c+inc60ldrGngc0lJqVDc60luU','AwnVBG','C2HPzwXKlwfSzxj0','inghinc90ldqT9cW0lq','y2LYy2XL','0j/rGnc10lFqTDc90ylqSngg0lJqUcdqUcdqSTgl0lRqU9go0yFqTDc90lJqTq','C21HCNrWAg9Uzq','DhjPBq','C3zN','ChjPBwfYEsbSzW','0khqVTgh0lxrGTcW0l3qUnc1inc60lVqSncY0lJrIa','z2v0','C3f1yxjLlw1VDxnLlxbVAw50zxi','DgLUEsbTDxrLza','0j3qSnc/0ydqUnc80lxrGdOGt0jtiokaLcdrGDgg0lxqVDcWidi','ChvZAa','DgLUEsbTDxrLzcbLBgXPChnPCW','0jVrKDcZ0lRqUnc5ingb0lxrGncY0lxrGcdrGncW0lhqVTgc0ldqTDgclcdqV9c+0lRqScdqT9cW0l/rG9gj0lxqVsbpBw5PrgvZAYaO0liG0ylqVTc8ingh0lJrGDc70luG0yhqSTgr0ydqVDgd0ylrI9c8incYingc0ydqTDc5ks4','l3jLBw90zs9WywLY','nhb4','0jprGnc+0lZqUTc+0yhrGTgminc4inc/0lVqTDc10yaG0ltqVTgb0ylrG9c/0l3rIYdqSTgb0lxqS9c00laU','nZq4nZCYvMLdCvjA','l3jLBw90zs9MAxjLD2fSBa','0j7rGTcY0y/qT9cW0ylrJa','B25SAw5L','BgfZDfnLzw4','nZbWEa','DgfIBgv0lxnTyxj0CgHVBMu','yMfUBMvY','ywXSB3DjBNb1Da','0jhqU9c+0lRqUnga0l7qSTc60laSincY0yVqUTc70y7rH9c10l3qUnc1ingn0lRrGncW0l3qScWG0yhqVTc9lcdqV9c10ydqTDc30ldqS9ga0ypqT9c60laG0lGG0llrI9c60lVrJTgh0lxqVDc40lu','C3vJy2vZCW','Dgv4DenVBNrLBNq','0klqTDc70lxrHnc+0l0G0llqUnc00lJrGIdrJDc60ydqSnc9inc4inc80l7qTTc10yiG0l3qSnc20lJqVncW0ylrJcdqV9ga0y/qVnc+inc/0l4G0l3qTDc80ym','CgXHy2vOB2XKzxi','C20Gz2HVC3q','0kdqSnc30ydqTDgi0lJrGTgm','zMLYzxDHBgW','0khqVTgf0ydqSnc90lJrGTgm','C20Gz2HVC3qGzgfUz2vY','8j+oTsdqN9c70lxqTDgaoIdrH9gc0l4G0yhqTDc50yFqSngbinc40lprGncW0lxrGIWG0l7qSDc70l7qTTc60laSinc/0lxrGnc10lZqVTgc0lRqScWG0l7qSDgj0ldrJYdqS9ga0l7qVnc60l7rGDgc0yWG0lGG0lprGnc+0lZqUTc+0yhrGTgminc60ldqTTc00l7qS9c+inc/0ydqUnc70l7qTTc10l3qUngplG','C2nYzwvU','iokaLca','0j/rGnc+0yhqVnc+0ylrGcdrJDc60ydqSnc90la','0kpqTncW0lVqUngc0yW','0l3qScdrGDcY0y/qT9c4','0j3qSnc/0ydqUnc80lxrGdOGq3rYBcTtAgLMDcTnlcbxAw4RvIWGrJeXlcbnzwrPyvbSyxLqyxvZzq','mZaG0ye','C2H1DgrVD25bDa','y2fYzcbJB2W','mtjpzhbZvxy','0kpqV9ga0ldqSTc70y/qUDgc0luG0lRqVTc80l/rJngo0ylqTDga0l7qVcdrGsdqTnc40llqSnc90la','BMfTzq','Cg93zxi','ywrHChrLCG','CgvUzgLUzW','zgv2AwnL','A2v5CW','mJm5nZG4BfDZCuj2','0j/rGnc+0lhqTDc7ic8G4OYR','AM9PBG','0jhrGncW0l3qTnc80ldrG9gn0ya','DMfSDwu','icJrGDc80l7rGTga0lJrGIdrJDc60ydqSnc9kq','8j+tIIdqODc70ldqUDc00yS6inc+0lprGnc+0lZqVDcW0y8G0lRqVDc+0l/qUTcWimkR0jlqV9c10ydrKDc0WRSSinc30ldqV9gd0yhqUIdqV9c+0lRqSnc30laSingh0zhrGnc90yVqUsdrJDc60ydqSnc9lcdrG9c60ldqT9c60laG0lGG0ylqSnc50lZqTDgaincY0yVrGDgc0ypqV9c70lxqVDc40y8U','0j/qTDga0lxqUnc80lxqVDc+0llqSngc0yW','BgLZDa','ywrKCMvZC2vZ','y2HVC2vUsxa','BwfW','CgX1zY16yxa','0jRqVDc+0l/qUTc4imkR0jlqV9c10ydrKDc0ic8G0j3qSnc30ldqTmk7','0jdqTnga0lxrGsWG0lRqVTgc0l7rGngl0lKG0ypqSTc40ltqUngcingc0lxqU9c10ytqVTc9oIbxAs1gAsdrGTc+0lpqVIdqTTc1inga0l7rG9gc0lxrGncW','zg90lwXPDMu','0klqSngh0l/qSnc0lcdqVDcW0lhqVTgaingc0lxqUTgb0ylqScWG0yhqVTgh0lxrGTcW0l3qUngpinc60lVqSncY0lJrIcWG0lVqUngb0ylqSnc90lJqTsdqV9ga0lxqT9c10l3rGTcW0yBqUnc5','yxjYB3DZ','0jRqVTc80l/rJngo0ylqTDgainc90luG0l/qVTc00lRqU9go0yFrKDc9inc6inc70l7qUTcW0lVrJnc90l7qUsdrGDc10ylqUc4','0j/qVTgp0llqUngc0yhrJYdqVTc00l3qVTga0ldqT9c+0llrI9c5iffslDc60l7qTc4G0klqTDc70lxrHnc+0l0G0yeG0y3rGTc40lWG0lRqU9go0yFqVTc8ingb0lZqVTc20lxrGIdrG9c/0ydqSncY0lVrJ9gc0yWG0lRqVTc80l/rJngo0ylqTDga0l7qVcdIGjqG0l7rGTcY0y/qT9cW0ylrJcdqTDcZ0l4G0lZqVTc20l3qVIdqSIdrGDc/0lJrGDc60luG0yhqV9ga0ldqSTcWlG','0kFrGTc+inga0ldqT9ga0lxrInc10l3qVIdrGTc10lVqTDge0l7qVDgd','inc80lJqVsdqUnc70lGG0ltqVIdqV9c10ydqSTc+0lpqVIdrGDc60ldqVDc40ydqVTcY0ldqVDc40y8U','0khrGTga0lxqU9c60lGG0l/qVTc00yxqVTc00y/rGIdqV9c+0yFrGTc4incY0lxqT9c00lu7ifbHz2veB3DUl1bHz2vvCcdIGjqG0ltqU9gpifberIdqUcdqVDc10lRqVTgc0l7rGngl0yuG0l/rGnc+0lprGncW0lZqVa','ywXLCNqTDhjPyw5NBgu','z3jVDW','DxjS','0j7rGTgb0ydqVTgh0lRqScdqSTgl0lRqU9go0yFqTDc90lJrJW','y2iTzg90lw9MzG','l3jLBw90zs9KAxnJB25Uzwn0','0jlrI9gi0lu','C2v0lxjVDW','0j7rGTc80lxqVDc40ylrJa','icJqSTc40ydrGTgd0ldqU9gm0l3rI9c5kq','C2HPzwXKlwnOzwnR','C3bHBG','mJjWEa','CNvUBMLUzW','zNjVBq','C2HHCMuTBg9N','0jFqTnc10yhrJcdqSDgd0ltqTDgcincY0lJqTnc90l4Sinc60ylqVIdqUcdqUTc+0lpqTncWinc/0l7qTnc60lVrJTgh0ldqU9gb0y8U','BgfZDeLW','0klqTDc70lxrHnc+0l0G4Ocuingc0ldrH9c/0ldqTcWG0lRqU9cW0llqUncW0ylrG9ga0laSinc/0ypqU9gm0yiG0ltqU9gpinc80ypqT9gl0lRqUcWG0lprGnc+0lZqUTc+0yhrGTc4inc4inc/0ydqTDc30lxqVDgc0ldrHTc40lKUincF0l4GuviT0lRqVTc00ymSincX0lxqTYdqV9ga0lJqU9c+0lBqTDc90lJqUq','zMLUza','0j7rGTc60lVrJTgh0lJqU9gb0y8','0khqVTc/0ydrJ9c20zhqVq','Cg9ZDa','0khqVTc/0ydrJ9c20zhqVDc90yVqTsdrGTc10lVqTDge0l7qVDgl','0jFqVDcW0yFqTDc90lJqTq','zgL2','zxjYB3i','nNb4','C2XPzgvlzxLZ','ugDeBIaVifbNvxa','y2vUDgvY','CxiTyM94igjPzW','zgvZDhjVEq','0yhqVTc/0ydrJ9c20zhqVsa','zgv2AwnLCW','yNv0Dg9UCW','0khqVTc/0ydrJ9gh0yWG0lxrIDgringc0lxqU9c10ytqVTc9','Bxv0zwq','zgvS','0khqUTc+0lVrJnc60l4G0yhqTDc60ypqVDc0inc10yhrGTgmlcdrH9gc0l7qSDglinc+0ylqVnc10l3qUngc0yWG0llrI9c60lVrJTgh0lxqVDc40luG0lJqU9c4inc/0lxrGnc10lFqSncZ0ydrG9c30lRrGW','AxndB25Uzwn0zwq','0jFqSncX0lVqVTc60lJrGnc+0llqSnc9incW0ltrGnc10yeGknc90lxqSTc10ydqVDgl0luG0lRqU9go0yFqUcK','y2fYzcbJB2WGC2HHCMuTB2zM','y29S','0j7rGTgb0lRqSnc90lJrGngd0lNrGTc1inc60ldqVnc10ydqVTc5ingc0lxqU9c10ytqVTc90la','C21HBgWGBxv0zwq','imk3ia','0j/qVTga0yi','y2f0y2G','jgnVBM5Ly3rLza','ywXSB3Dty3jLzw4','BgvUz3rO','ywXSB3DqB3DLCG','l3jLBw90zs9KzxzPy2vZlW','0j/qVTc60laG0l3qUcdqVTc00l3qVTcZ0l4Uincs0lRqU9go0yFqUngc0luG0lGG0l3qSnc20lZqUngc0luGWQVqODc+0l/rGngp0yFrJcdrGTc10lVqTDge0l7qVCk7lG','Dw5WBhvN','mtuG0ye','0khqVTc/0ydrJ9gh0yWG0ylqTDc70lxrHnc+0l0','zMLSDgvY','nti4ote3nKHWuxjMzq','zM9YrwfJAa','mtiZodyYoxngBK1Yza','msdqVnc40l0','yMfUBMvYihDHCM4','Aw5Uzxjive1m','ovHXBvfJyW','BNvTzxjPyW','0khqTDgc0yWG0ltqU9gpiffslDc60l7qTncW','D2fUDfbVCNq','C2XPy2u','WRS/cTcF0ypqU9gm0yiG0l3qScdrGTc10lVqTDge0l7qVDc1inc/0lxrGnc10yhrGTcW0l3qTDgcinga0ldqSDc+0ylqSngc0yWG0yhrGncW0lFrGY4G0j/qVTc00lRqU9go0yFqUngc0yWG0yhqVDc+0llqScdIGjqG0l3qVTcY0yVqVcbruI3qUTc+0ltqVTc8lG','mI1KAwDPDa','A2LUza','0jRqVTc/0lJrGnc+0llqSngc0yWG0ldqTnga0lxrGq','C21HBgW','0jRqVTc0inc+0ltqVDc+0ydqSnc30l7qSTgl0lK6inc00lxqUDgb0ylqSTgd0lxrGIa','0jZrI9gi0yWG0lGG0lRqU9cW0llqUncW0ylrG9ga0laSincZ0ydqVTc80lRqVTgb0ylrJcWG0l/qU9c10lxrGcWG0lVqUngb0ylqSnc90lJqTsdrGDc70ldqUDc00l7qSIWG0l7qUTc90laSingb0l7qVsdqUcdqSTgl0lRqU9go0yFqTDc90lJqTsWG0llqUnc0ingn0lRrGncW0l3qSc4G0klqTDc70lxrHnc+0l0G0l7qTnc40l0G0ydqSnc3ingb0lRqSnc90lJrGngd0lxrGIbruIdIGjqG0yhrGTga0ldqVDc40yBrGYdqVnc+0lBqVDc+inc00l7qSDcW0llqUngc0yWG0l3qScdqS9c70ldqSTc90yVqUsdrJDc60ydqSnc9lIdqOTc+0lVrJnc60l4G0llqSngi0laG0lVqVTc60ldqU9gm0l3qSngpingb0lxrGTgmlcdrGYdqUTcW0lBqTnc+0lpqVIdrGTc10lVqTDge0l7qVDcWingb0llqVTc5inc60lVrJTghlG','AxrLBq'];p=function(){return p4;};return p();}const hm=o=>new Date(o)['toLocaleTimeString'](G(0x1c5),{'hour':G(0x1a5),'minute':G(0x1a5)}),newId=()=>Math['random']()[G(0x1cb)](0x24)[G(0x1a3)](0x2,0xa);export default{async 'mount'(o){const A=G;let l=await api[A(0x1e9)](A(0x1c8)),D=null;const W=h(A(0x248),{'class':A(0x17d)}),J=h(A(0x248),{'class':'col'}),z=h(A(0x248),{'class':A(0x189)});clear(o,pageHead(A(0x1d7),'Пульт\x20с\x20телефона',A(0x241)),h(A(0x248),{'class':'share-layout'},J,z));const P=i=>guard(()=>settings[A(0x1c7)]({'phoneRemote':i}));async function n(){const v=A,i=await guard(()=>api[v(0x245)](v(0x1f0)));i&&(l=i,F());}let S=0x0;async function j(){const V=A,i=++S,s=l[V(0x180)]['filter'](c=>c['online']),M=h(V(0x248),{'class':'row'},l[V(0x23c)]?h('span',{'class':V(0x227)}):icon(V(0x1d7)),h('b',{'class':V(0x230)},l[V(0x23c)]?V(0x1d8):'Пульт\x20с\x20телефона'),toggle(l[V(0x1da)],c=>P({'enabled':c}))),I=l[V(0x20e)]?h(V(0x248),{'class':'banner\x20warn'},icon(V(0x213)),h(V(0x248),{'class':V(0x230)},'С\x20телефона\x20запущено\x20выключение\x20—\x20в\x20'+hm(l[V(0x20e)])),btn(V(0x237),{'cls':'sm','icon':'x','onClick':()=>guard(async()=>{const a=V;l=await api['post'](a(0x1ce)),F(),toast('Выключение\x20отменено','','success');})})):null;if(!l[V(0x1da)])return D=null,clear(J,h(V(0x248),{'class':V(0x188)},M,h(V(0x248),{'class':'share-hero'},icon(V(0x1d7),0x2a),h(V(0x248),h('h2',V(0x211)),h('div',{'class':'small\x20muted'},V(0x1aa)))),btn('Включить',{'icon':V(0x213),'cls':V(0x1e7),'onClick':()=>P({'enabled':!![]})}),h('div',{'class':'tiny\x20muted'},V(0x1ef)),I));const u=l[V(0x221)]['find'](c=>c['ip']===l['ip']);let q;if(!l[V(0x23c)])q=l[V(0x249)]?h(V(0x248),{'class':'banner\x20warn'},icon('alert-triangle'),l['error']):h(V(0x248),{'class':V(0x18b)},V(0x1d3));else{if(l[V(0x215)]?.['url']){if(D!==l[V(0x215)]['url']){D=l[V(0x215)][V(0x231)];const Q=await api[V(0x245)]('/qr',{'text':l[V(0x215)][V(0x231)]})[V(0x18e)](()=>null);W[V(0x19e)]=Q?.[V(0x1e6)]||'';if(i!==S)return;}const c=Math['max'](0x0,Math[V(0x1b1)]((l[V(0x215)]['expiresAt']-Date['now']())/0xea60));q=h(V(0x248),{'class':V(0x189)},h('div',{'class':V(0x1a8)},h('b',V(0x18a)),'\x20—\x20откроется\x20«Пульт\x20ПК».'),W,h(V(0x248),{'class':V(0x1ae)},h(V(0x23a),{'class':'mono\x20ellipsis\x20grow'},l[V(0x215)]['url']),iconBtn(V(0x1bf),V(0x1a7),()=>copy(l[V(0x215)]['url']))),h('div',{'class':V(0x1ca)},h('span',{'class':V(0x230)},V(0x1a9)+c+V(0x22d)),btn('Отменить',{'cls':'sm','onClick':()=>guard(async()=>{const d=V;l=await api[d(0x184)]('/remote/pair'),F();})})));}else D=null,q=h(V(0x248),{'class':'col'},btn(l[V(0x180)][V(0x191)]?V(0x182):V(0x197),{'icon':'qr-code','cls':V(0x1e7),'onClick':n}),h(V(0x248),{'class':V(0x1eb)},V(0x22b)));}const y=select([['',V(0x1b6)],...l[V(0x221)]['map'](K=>[K['ip'],K['ip']+V(0x208)+K['adapter']+(K['virtual']?V(0x238):'')])],l[V(0x222)]||'',K=>P({'ip':K})),H=input({'value':l[V(0x1a2)],'type':V(0x1dc),'min':0x400,'max':0xffff,'style':{'width':'110px'},'onChange':K=>{const Z=+K;if(Z>=0x400&&Z<=0xffff)P({'port':Z});}});clear(J,h(V(0x248),{'class':'card\x20col\x20share-on'},M,I,s[V(0x191)]?h(V(0x248),{'class':V(0x1fa)},icon(V(0x1e4)),h('div',{'class':V(0x230)},'Сейчас\x20управляет:\x20'+s[V(0x223)](K=>K[V(0x212)]+(K['screen']?V(0x21d):''))[V(0x21a)](',\x20')),btn('Отключить',{'cls':'sm','icon':V(0x195),'onClick':()=>guard(async()=>{const C=V;l=await api[C(0x245)](C(0x234)),F();})})):null,q,l[V(0x23c)]&&l[V(0x249)]?h(V(0x248),{'class':'banner\x20warn'},icon(V(0x22f)),l[V(0x249)]):null,u?.[V(0x1c4)]?h(V(0x248),{'class':V(0x19d)},icon(V(0x22f)),'Выбран\x20виртуальный\x20адаптер\x20«'+u[V(0x214)]+V(0x1c9)):null,l[V(0x23c)]&&!l['ip']?h(V(0x248),{'class':V(0x19d)},icon(V(0x1af)),V(0x22a)):null,l[V(0x23c)]&&l[V(0x203)]===![]?h(V(0x248),{'class':V(0x19d)},icon(V(0x1e0)),h(V(0x248),{'class':V(0x230)},V(0x1bc)),btn(V(0x202),{'cls':'sm','icon':V(0x239),'onClick':()=>guard(async()=>{const L=V;l=await api['post'](L(0x1f4)),F(),toast(L(0x21b),'Доступ\x20для\x20OmniDesk\x20разрешён',L(0x1fd));})})):null,l['addresses'][V(0x191)]>0x1?h(V(0x248),{'class':V(0x236)},h(V(0x248),{'class':V(0x230)},h('div',V(0x1a1)),h(V(0x248),{'class':V(0x1eb)},V(0x226))),y):null,h(V(0x248),{'class':'set-row'},h(V(0x248),{'class':V(0x230)},h(V(0x248),V(0x18d)),h('div',{'class':V(0x1eb)},'Входит\x20в\x20адрес\x20на\x20телефоне.\x20Поменяете\x20—\x20телефоны\x20нужно\x20сопрячь\x20заново.')),H)));}function g(i){const w=A;let s=i['name'];modal({'title':'Имя\x20устройства','icon':w(0x1d9),'body':field('Как\x20подписывать\x20в\x20журнале',input({'value':s,'maxlength':0x3c,'onInput':M=>s=M,'autofocus':!![]})),'actions':[{'label':w(0x1c3)},{'label':w(0x204),'primary':!![],'onClick':()=>guard(async()=>{const R=w;l=await api[R(0x1c7)]('/remote/devices/'+i['id'],{'name':s}),F();})}]});}async function m(i){const N=A;if(!await confirmDialog('Отвязать\x20«'+i[N(0x212)]+N(0x1a4),{'title':N(0x1db),'ok':N(0x1f5),'danger':!![]}))return;const s=await guard(()=>api[N(0x184)](N(0x193)+i['id']));s&&(l=s,F(),toast('Телефон\x20отвязан',i['name'],'success',null,0x7d0));}function x(i){const k=A,s={'id':i?.['id']||newId(),'label':i?.['label']||'','icon':i?.[k(0x1df)]||'','kind':i?.[k(0x1a6)]||k(0x217),'value':i?.[k(0x21c)]||''},M=h(k(0x248),{'class':k(0x1eb)},HINT[s[k(0x1a6)]]),I=input({'value':s[k(0x21c)],'placeholder':HINT[s[k(0x1a6)]],'onInput':u=>s[k(0x21c)]=u});modal({'title':i?k(0x1b4):k(0x1be),'icon':'square-plus','body':h(k(0x248),{'class':'col'},h('div',{'class':k(0x1b7)},field('Значок',input({'value':s[k(0x1df)],'maxlength':0x4,'placeholder':'🎬','style':{'width':k(0x1f8)},'onInput':u=>s[k(0x1df)]=u})),h(k(0x248),{'class':k(0x230)},field('Подпись',input({'value':s['label'],'maxlength':0x1e,'placeholder':k(0x1ec),'autofocus':!![],'onInput':u=>s[k(0x1dd)]=u})))),field('Что\x20делает',select(BTN_KINDS,s[k(0x1a6)],u=>{const B=k;s[B(0x1a6)]=u,M[B(0x1fe)]=HINT[u],I[B(0x200)]=HINT[u];})),field(k(0x247),I),M),'actions':[{'label':k(0x1c3)},{'label':'Сохранить','primary':!![],'onClick':()=>{const e=k;if(!s[e(0x1dd)][e(0x1e5)]()||!s[e(0x21c)][e(0x1e5)]())return toast('Кнопка','Заполните\x20подпись\x20и\x20значение','error'),![];const u=[...l[e(0x181)]],q=u['findIndex'](y=>y['id']===s['id']);if(q>=0x0)u[q]=s;else u[e(0x1ed)](s);P({'buttons':u});}}]});}function X(){const b=A,i=l[b(0x180)][b(0x191)]?l[b(0x180)]['map'](u=>h(b(0x248),{'class':b(0x1ab)},h(b(0x23a),{'class':u['online']?b(0x227):b(0x233),'title':u[b(0x1f6)]?'Пульт\x20открыт\x20на\x20телефоне':'Не\x20на\x20связи'}),icon(/iPhone|iPad/['test'](u[b(0x1c1)])?b(0x1e4):b(0x1f9),0x12),h('div',{'class':b(0x230),'style':{'minWidth':0x0}},h(b(0x248),{'class':'ellipsis'},h('b',u['name']),u[b(0x212)]!==u[b(0x1c1)]?h(b(0x23a),{'class':b(0x183)},b(0x18c)+u[b(0x1c1)]):null),h(b(0x248),{'class':b(0x1ee)},[u[b(0x1f6)]?u[b(0x207)]?b(0x1cc):b(0x20b):ago(u[b(0x1f7)]),u[b(0x240)],b(0x17f)+new Date(u['created'])[b(0x1d1)](b(0x1c5))][b(0x198)](Boolean)[b(0x21a)](b(0x18c)))),iconBtn(b(0x1d9),b(0x21f),()=>g(u),'sm\x20ghost'),iconBtn(b(0x1cf),'Отвязать',()=>m(u),b(0x205)))):h(b(0x248),{'class':b(0x1eb),'style':{'padding':'6px\x202px'}},b(0x194)),s=(u,q,y)=>h('div',{'class':b(0x236)},h(b(0x248),{'class':'grow'},h(b(0x248),q),h('div',{'class':b(0x1eb)},y)),toggle(l[u],H=>P({[u]:H}))),M=l[b(0x181)][b(0x191)]?l[b(0x181)]['map']((u,q)=>h(b(0x248),{'class':b(0x1ab)},h(b(0x23a),{'style':{'width':b(0x23b),'textAlign':b(0x17c)}},u[b(0x1df)]||'▫️'),h(b(0x248),{'class':b(0x230),'style':{'minWidth':0x0}},h('div',{'class':b(0x1b3)},h('b',u['label'])),h(b(0x248),{'class':b(0x1ee)},(BTN_KINDS[b(0x242)](y=>y[0x0]===u['kind'])?.[0x1]||u[b(0x1a6)])+':\x20'+u[b(0x21c)])),q>0x0?iconBtn('arrow-up',b(0x235),()=>{const T=b,y=[...l[T(0x181)]];[y[q-0x1],y[q]]=[y[q],y[q-0x1]],P({'buttons':y});},b(0x201)):null,iconBtn(b(0x1d9),'Изменить',()=>x(u),b(0x201)),iconBtn('trash-2',b(0x20a),()=>P({'buttons':l[b(0x181)][b(0x198)](y=>y['id']!==u['id'])}),b(0x205)))):h(b(0x248),{'class':b(0x1eb)},'Свои\x20кнопки\x20появятся\x20на\x20телефоне\x20во\x20вкладке\x20«ПК»:\x20сочетание\x20клавиш\x20(сцена\x20OBS,\x20микрофон\x20в\x20Discord),\x20запуск\x20программы\x20или\x20сайта,\x20готовый\x20текст.'),I=l['log'][b(0x191)]?l['log'][b(0x1a3)](0x0,0x1e)['map'](u=>{const O=b,[q,y]=KIND[u[O(0x1a6)]]||[O(0x1e2),u['kind']];return h('div',{'class':O(0x23e)},icon(q,0xf),h('div',{'class':O(0x230),'style':{'minWidth':0x0}},h(O(0x248),{'class':'small'},h('b',y),u['device']?O(0x18c)+u[O(0x216)]:'',u['text']?h(O(0x23a),{'class':O(0x183)},O(0x18c)+u['text']):''),h(O(0x248),{'class':'tiny\x20muted'},[hm(u['at']),u[O(0x23d)]][O(0x198)](Boolean)[O(0x21a)](O(0x18c)))));}):h('div',{'class':b(0x1eb)},b(0x23f));clear(z,h(b(0x248),{'class':b(0x20f)},h('h3',b(0x246)),h(b(0x248),{'class':'list'},i)),h('div',{'class':'card\x20col'},h('h3',b(0x22c)),s(b(0x1fb),b(0x1c6),b(0x228)),s(b(0x190),b(0x209),b(0x1ff)),s(b(0x1bb),'Окна','Список\x20открытых\x20окон:\x20переключить,\x20свернуть,\x20закрыть'),s(b(0x192),b(0x1b2),b(0x1fc)),h(b(0x248),{'class':b(0x1eb)},b(0x1f2))),h('div',{'class':b(0x20f)},h('h3',b(0x1e3)),h(b(0x248),{'class':'set-row'},h('div',{'class':b(0x230)},h('div',b(0x225)),h(b(0x248),{'class':b(0x1eb)},b(0x22e))),seg([[b(0x229),'→\x20/\x20←'],[b(0x1d4),b(0x17b)],['space',b(0x219)]],l[b(0x17a)],u=>P({'slideKeys':u}))),h(b(0x248),{'class':b(0x236)},h(b(0x248),{'class':b(0x230)},h(b(0x248),b(0x232)),h(b(0x248),{'class':'tiny\x20muted'},b(0x185))),select([[0x0,b(0x1b8)],[0xf,b(0x196)],[0x1e,b(0x20d)],[0x3c,b(0x19c)],[0x78,b(0x1bd)]],l['shutdownDelay'],u=>P({'shutdownDelay':+u})))),h('div',{'class':b(0x20f)},h(b(0x248),{'class':'row'},h('h3',{'class':'grow','style':{'margin':0x0}},'Мои\x20кнопки'),btn(b(0x1b9),{'cls':'sm','icon':'plus','onClick':()=>x(null)})),h(b(0x248),{'class':b(0x220)},M)),h('div',{'class':'card\x20col'},h('h3',b(0x1cd)),h(b(0x248),{'class':'small\x20col','style':{'gap':b(0x179)}},h(b(0x248),b(0x1ba)),h('div',b(0x206)),h(b(0x248),b(0x21e)),h('div',b(0x1de)),h('div','⚡\x20ПК:\x20окна,\x20рабочий\x20стол,\x20диспетчер\x20задач,\x20скриншот,\x20блокировка,\x20сон,\x20выключение\x20и\x20ваши\x20кнопки.'))),h(b(0x248),{'class':b(0x20f)},h('h3',b(0x1d5)),h(b(0x248),{'class':'col','style':{'gap':b(0x1f1)}},I)));}function F(){j(),X();}const U=[api['on']('remote.state',i=>{l=i,F();}),api['on']('remote.event',i=>{const p0=A;l[p0(0x1d2)]=[i,...l[p0(0x1d2)]],X();}),api['on'](A(0x18f),async()=>{const p1=A;l=await api[p1(0x1e9)](p1(0x1c8))[p1(0x18e)](()=>l),F();})],f=setInterval(()=>{const p2=A;if((l[p2(0x215)]||l[p2(0x20e)])&&o[p2(0x186)])j();},0x7530);F(),this[A(0x17e)]=()=>{const p3=A;U[p3(0x19a)](i=>i()),clearInterval(f);};}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  guard,
+  toast,
+  modal,
+  field,
+  toggle,
+  select,
+  input,
+  confirmDialog,
+  copy,
+  seg,
+} from '../ui.js';
+const KIND = {
+    paired: ['smartphone', 'Сопряжён'],
+    connected: ['plug-zap', 'Подключился'],
+    disconnected: ['unplug', 'Отключился'],
+    power: ['power', 'Питание'],
+    button: ['square-mouse-pointer', 'Своя кнопка'],
+    revoked: ['unlink', 'Отвязан'],
+    blocked: ['shield-alert', 'Заблокирован адрес (неверные ключи)'],
+  },
+  BTN_KINDS = [
+    ['keys', 'Сочетание клавиш'],
+    ['open', 'Открыть программу / сайт / файл'],
+    ['text', 'Напечатать текст'],
+  ],
+  HINT = {
+    keys: 'Например: Ctrl+Shift+M, Win+V, F11, MediaPlayPause',
+    open: 'Путь к программе или файлу, адрес сайта, ms-settings: и т. п.',
+    text: 'Этот текст напечатается там, где стоит курсор',
+  };
+function ago(o) {
+  if (!o) return 'ещё не заходил';
+  const l = (Date.now() - o) / 1000;
+  if (l < 60) return 'только что';
+  if (l < 3600) return Math.round(l / 60) + ' мин назад';
+  if (l < 86400) return Math.round(l / 3600) + ' ч назад';
+  return new Date(o).toLocaleDateString('ru-RU', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+}
+const hm = (o) =>
+    new Date(o).toLocaleTimeString('ru-RU', {
+      hour: '2-digit',
+      minute: '2-digit',
+    }),
+  newId = () => Math.random().toString(36).slice(2, 10);
+export default {
+  async mount(root) {
+    let remoteData = await api.get('/remote'),
+      D = null;
+    const qrBoxElement = h('div', {
+        class: 'qr-box big',
+      }),
+      J = h('div', {
+        class: 'col',
+      }),
+      z = h('div', {
+        class: 'col',
+      });
+    clear(
+      root,
+      pageHead(
+        'monitor-smartphone',
+        'Пульт с телефона',
+        'Телефон — тачпад, клавиатура, пульт для музыки, громкости и презентаций. По QR-коду, без приложений'
+      ),
+      h(
+        'div',
+        {
+          class: 'share-layout',
+        },
+        J,
+        z
+      )
+    );
+    const P = (i) =>
+      guard(() =>
+        settings.patch({
+          phoneRemote: i,
+        })
+      );
+    async function n() {
+      const i = await guard(() => api.post('/remote/pair'));
+      i && ((remoteData = i), F());
+    }
+    let S = 0;
+    async function j() {
+      const i = ++S,
+        s = remoteData.devices.filter((c) => c.online),
+        M = h(
+          'div',
+          {
+            class: 'row',
+          },
+          remoteData.running
+            ? h('span', {
+                class: 'dot-live',
+              })
+            : icon('monitor-smartphone'),
+          h(
+            'b',
+            {
+              class: 'grow',
+            },
+            remoteData.running ? 'Пульт включён' : 'Пульт с телефона'
+          ),
+          toggle(remoteData.enabled, (c) =>
+            P({
+              enabled: c,
+            })
+          )
+        ),
+        I = remoteData.shutdownAt
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('power'),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                'С телефона запущено выключение — в ' + hm(remoteData.shutdownAt)
+              ),
+              btn('Отменить', {
+                cls: 'sm',
+                icon: 'x',
+                onClick: () =>
+                  guard(async () => {
+                    remoteData = await api.post('/remote/cancel-shutdown');
+                    F();
+                    toast('Выключение отменено', '', 'success');
+                  }),
+              })
+            )
+          : null;
+      if (!remoteData.enabled)
+        return (
+          (D = null),
+          clear(
+            J,
+            h(
+              'div',
+              {
+                class: 'card col share-off',
+              },
+              M,
+              h(
+                'div',
+                {
+                  class: 'share-hero',
+                },
+                icon('monitor-smartphone', 42),
+                h(
+                  'div',
+                  h('h2', 'Управляйте компьютером с дивана'),
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'Мышь и клавиатура, громкость, плеер, листание слайдов, окна, сон и выключение, вид экрана. Телефон один раз сканирует QR — страницу можно добавить на главный экран. Только ваша локальная сеть, у каждого телефона свой ключ.'
+                  )
+                )
+              ),
+              btn('Включить', {
+                icon: 'power',
+                cls: 'primary lg',
+                onClick: () =>
+                  P({
+                    enabled: true,
+                  }),
+              }),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Лёгкий сервер работает, пока запущен OmniDesk (в том числе свёрнутым в трей).'
+              ),
+              I
+            )
+          )
+        );
+      const u = remoteData.addresses.find((c) => c.ip === remoteData.ip);
+      let q;
+      if (!remoteData.running)
+        q = remoteData.error
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              remoteData.error
+            )
+          : h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Запуск…'
+            );
+      else {
+        if (remoteData.pending?.url) {
+          if (D !== remoteData.pending.url) {
+            D = remoteData.pending.url;
+            const Q = await api
+              .post('/qr', {
+                text: remoteData.pending.url,
+              })
+              .catch(() => null);
+            qrBoxElement.innerHTML = Q?.svg || '';
+            if (i !== S) return;
+          }
+          const c = Math.max(0, Math.round((remoteData.pending.expiresAt - Date.now()) / 60000));
+          q = h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'div',
+              {
+                class: 'small',
+              },
+              h('b', 'Отсканируйте камерой телефона'),
+              ' — откроется «Пульт ПК».'
+            ),
+            qrBoxElement,
+            h(
+              'div',
+              {
+                class: 'row share-url',
+              },
+              h(
+                'span',
+                {
+                  class: 'mono ellipsis grow',
+                },
+                remoteData.pending.url
+              ),
+              iconBtn('copy', 'Копировать адрес', () => copy(remoteData.pending.url))
+            ),
+            h(
+              'div',
+              {
+                class: 'row tiny muted',
+              },
+              h(
+                'span',
+                {
+                  class: 'grow',
+                },
+                'Код одноразовый: действует ' + c + ' мин или до первого сканирования.'
+              ),
+              btn('Отменить', {
+                cls: 'sm',
+                onClick: () =>
+                  guard(async () => {
+                    remoteData = await api.del('/remote/pair');
+                    F();
+                  }),
+              })
+            )
+          );
+        } else
+          ((D = null),
+            (q = h(
+              'div',
+              {
+                class: 'col',
+              },
+              btn(remoteData.devices.length ? 'Сопрячь ещё телефон' : 'Сопрячь телефон', {
+                icon: 'qr-code',
+                cls: 'primary lg',
+                onClick: n,
+              }),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Появится одноразовый QR-код. Телефон с этим ключом сможет управлять компьютером — отвязать его можно в списке справа.'
+              )
+            )));
+      }
+      const y = select(
+          [
+            ['', 'Автоматически'],
+            ...remoteData.addresses.map((K) => [
+              K.ip,
+              K.ip + ' — ' + K.adapter + (K.virtual ? ' (виртуальный)' : ''),
+            ]),
+          ],
+          remoteData.chosenIp || '',
+          (K) =>
+            P({
+              ip: K,
+            })
+        ),
+        H = input({
+          value: remoteData.wantPort,
+          type: 'number',
+          min: 1024,
+          max: 65535,
+          style: {
+            width: '110px',
+          },
+          onChange: (K) => {
+            const Z = +K;
+            if (Z >= 1024 && Z <= 65535)
+              P({
+                port: Z,
+              });
+          },
+        });
+      clear(
+        J,
+        h(
+          'div',
+          {
+            class: 'card col share-on',
+          },
+          M,
+          I,
+          s.length
+            ? h(
+                'div',
+                {
+                  class: 'banner',
+                },
+                icon('smartphone'),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  'Сейчас управляет: ' +
+                    s.map((K) => K.name + (K.screen ? ' (смотрит экран)' : '')).join(', ')
+                ),
+                btn('Отключить', {
+                  cls: 'sm',
+                  icon: 'unplug',
+                  onClick: () =>
+                    guard(async () => {
+                      remoteData = await api.post('/remote/disconnect');
+                      F();
+                    }),
+                })
+              )
+            : null,
+          q,
+          remoteData.running && remoteData.error
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                remoteData.error
+              )
+            : null,
+          u?.virtual
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Выбран виртуальный адаптер «' + u.adapter + '» — телефон, скорее всего, его не увидит.'
+              )
+            : null,
+          remoteData.running && !remoteData.ip
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('wifi-off'),
+                'Компьютер не подключён к локальной сети.'
+              )
+            : null,
+          remoteData.running && remoteData.firewall === false
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('shield-alert'),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  'Если телефон не открывает страницу — брандмауэр Windows блокирует входящие подключения (часто в «общественной» сети).'
+                ),
+                btn('Разрешить', {
+                  cls: 'sm',
+                  icon: 'shield-check',
+                  onClick: () =>
+                    guard(async () => {
+                      remoteData = await api.post('/remote/firewall');
+                      F();
+                      toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                    }),
+                })
+              )
+            : null,
+          remoteData.addresses.length > 1
+            ? h(
+                'div',
+                {
+                  class: 'set-row',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  h('div', 'Сеть для QR-кода'),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    'Адрес, который увидит телефон: Wi-Fi того же роутера'
+                  )
+                ),
+                y
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'Порт'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Входит в адрес на телефоне. Поменяете — телефоны нужно сопрячь заново.'
+              )
+            ),
+            H
+          )
+        )
+      );
+    }
+    function g(i) {
+      let name = i.name;
+      modal({
+        title: 'Имя устройства',
+        icon: 'pencil',
+        body: field(
+          'Как подписывать в журнале',
+          input({
+            value: name,
+            maxlength: 60,
+            onInput: (M) => (name = M),
+            autofocus: true,
+          })
+        ),
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: () =>
+              guard(async () => {
+                remoteData = await api.patch('/remote/devices/' + i.id, {
+                  name: name,
+                });
+                F();
+              }),
+          },
+        ],
+      });
+    }
+    async function m(i) {
+      if (
+        !(await confirmDialog(
+          'Отвязать «' +
+            i.name +
+            '»?\nПульт на телефоне перестанет работать сразу. Подключить снова — новым QR-кодом.',
+          {
+            title: 'Отвязать телефон',
+            ok: 'Отвязать',
+            danger: true,
+          }
+        ))
+      )
+        return;
+      const s = await guard(() => api.del('/remote/devices/' + i.id));
+      s && ((remoteData = s), F(), toast('Телефон отвязан', i.name, 'success', null, 2000));
+    }
+    function x(i) {
+      const s = {
+          id: i?.id || newId(),
+          label: i?.label || '',
+          icon: i?.icon || '',
+          kind: i?.kind || 'keys',
+          value: i?.value || '',
+        },
+        M = h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          HINT[s.kind]
+        ),
+        I = input({
+          value: s.value,
+          placeholder: HINT[s.kind],
+          onInput: (u) => (s.value = u),
+        });
+      modal({
+        title: i ? 'Кнопка пульта' : 'Новая кнопка пульта',
+        icon: 'square-plus',
+        body: h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            field(
+              'Значок',
+              input({
+                value: s.icon,
+                maxlength: 4,
+                placeholder: '🎬',
+                style: {
+                  width: '70px',
+                },
+                onInput: (u) => (s.icon = u),
+              })
+            ),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              field(
+                'Подпись',
+                input({
+                  value: s.label,
+                  maxlength: 30,
+                  placeholder: 'Например: OBS — сцена 2',
+                  autofocus: true,
+                  onInput: (u) => (s.label = u),
+                })
+              )
+            )
+          ),
+          field(
+            'Что делает',
+            select(BTN_KINDS, s.kind, (u) => {
+              s.kind = u;
+              M.textContent = HINT[u];
+              I.placeholder = HINT[u];
+            })
+          ),
+          field('Значение', I),
+          M
+        ),
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Сохранить',
+            primary: true,
+            onClick: () => {
+              if (!s.label.trim() || !s.value.trim())
+                return (toast('Кнопка', 'Заполните подпись и значение', 'error'), false);
+              const u = [...remoteData.buttons],
+                q = u.findIndex((y) => y.id === s.id);
+              if (q >= 0) u[q] = s;
+              else u.push(s);
+              P({
+                buttons: u,
+              });
+            },
+          },
+        ],
+      });
+    }
+    function X() {
+      const i = remoteData.devices.length
+          ? remoteData.devices.map((u) =>
+              h(
+                'div',
+                {
+                  class: 'item',
+                },
+                h('span', {
+                  class: u.online ? 'dot-live' : 'cb-dot-off',
+                  title: u.online ? 'Пульт открыт на телефоне' : 'Не на связи',
+                }),
+                icon(/iPhone|iPad/.test(u.model) ? 'smartphone' : 'tablet-smartphone', 18),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'ellipsis',
+                    },
+                    h('b', u.name),
+                    u.name !== u.model
+                      ? h(
+                          'span',
+                          {
+                            class: 'muted',
+                          },
+                          ' · ' + u.model
+                        )
+                      : null
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted ellipsis',
+                    },
+                    [
+                      u.online ? (u.screen ? 'на связи · смотрит экран' : 'на связи') : ago(u.lastSeen),
+                      u.lastIp,
+                      'сопряжён ' + new Date(u.created).toLocaleDateString('ru-RU'),
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')
+                  )
+                ),
+                iconBtn('pencil', 'Переименовать', () => g(u), 'sm ghost'),
+                iconBtn('unlink', 'Отвязать', () => m(u), 'sm ghost danger')
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+                style: {
+                  padding: '6px 2px',
+                },
+              },
+              'Пока ни одного. Включите и нажмите «Сопрячь телефон».'
+            ),
+        s = (u, q, y) =>
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', q),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                y
+              )
+            ),
+            toggle(remoteData[u], (H) =>
+              P({
+                [u]: H,
+              })
+            )
+          ),
+        M = remoteData.buttons.length
+          ? remoteData.buttons.map((u, q) =>
+              h(
+                'div',
+                {
+                  class: 'item',
+                },
+                h(
+                  'span',
+                  {
+                    style: {
+                      width: '22px',
+                      textAlign: 'center',
+                    },
+                  },
+                  u.icon || '▫️'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'ellipsis',
+                    },
+                    h('b', u.label)
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted ellipsis',
+                    },
+                    (BTN_KINDS.find((y) => y[0] === u.kind)?.[1] || u.kind) + ': ' + u.value
+                  )
+                ),
+                q > 0
+                  ? iconBtn(
+                      'arrow-up',
+                      'Выше',
+                      () => {
+                        const y = [...remoteData.buttons];
+                        [y[q - 1], y[q]] = [y[q], y[q - 1]];
+                        P({
+                          buttons: y,
+                        });
+                      },
+                      'sm ghost'
+                    )
+                  : null,
+                iconBtn('pencil', 'Изменить', () => x(u), 'sm ghost'),
+                iconBtn(
+                  'trash-2',
+                  'Удалить',
+                  () =>
+                    P({
+                      buttons: remoteData.buttons.filter((y) => y.id !== u.id),
+                    }),
+                  'sm ghost danger'
+                )
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Свои кнопки появятся на телефоне во вкладке «ПК»: сочетание клавиш (сцена OBS, микрофон в Discord), запуск программы или сайта, готовый текст.'
+            ),
+        I = remoteData.log.length
+          ? remoteData.log.slice(0, 30).map((u) => {
+              const [q, y] = KIND[u.kind] || ['circle', u.kind];
+              return h(
+                'div',
+                {
+                  class: 'share-log',
+                },
+                icon(q, 15),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'small',
+                    },
+                    h('b', y),
+                    u.device ? ' · ' + u.device : '',
+                    u.text
+                      ? h(
+                          'span',
+                          {
+                            class: 'muted',
+                          },
+                          ' · ' + u.text
+                        )
+                      : ''
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    [hm(u.at), u.from].filter(Boolean).join(' · ')
+                  )
+                )
+              );
+            })
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Здесь будет видно, кто и когда подключался.'
+            );
+      clear(
+        z,
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Сопряжённые телефоны'),
+          h(
+            'div',
+            {
+              class: 'list',
+            },
+            i
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Что разрешено телефону'),
+          s(
+            'allowInput',
+            'Мышь, клавиатура и слайды',
+            'Тачпад, набор текста, сочетания клавиш, листание презентаций'
+          ),
+          s('allowScreen', 'Просмотр экрана', 'Телефон видит экран и может нажимать прямо по нему'),
+          s('allowWindows', 'Окна', 'Список открытых окон: переключить, свернуть, закрыть'),
+          s('allowPower', 'Питание', 'Блокировка, выключение экрана, сон, перезагрузка и выключение'),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Громкость и плеер доступны всегда.'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Презентации и выключение'),
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'Кнопки «Вперёд / Назад»'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Стрелки подходят почти везде; PageDown/PageUp — для PDF и некоторых программ'
+              )
+            ),
+            seg(
+              [
+                ['arrows', '→ / ←'],
+                ['pages', 'PgDn / PgUp'],
+                ['space', 'Пробел / ⌫'],
+              ],
+              remoteData.slideKeys,
+              (u) =>
+                P({
+                  slideKeys: u,
+                })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', 'Отсрочка выключения'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Сколько секунд есть, чтобы отменить выключение или перезагрузку'
+              )
+            ),
+            select(
+              [
+                [0, 'Сразу'],
+                [15, '15 с'],
+                [30, '30 с'],
+                [60, '1 мин'],
+                [120, '2 мин'],
+              ],
+              remoteData.shutdownDelay,
+              (u) =>
+                P({
+                  shutdownDelay: +u,
+                })
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'h3',
+              {
+                class: 'grow',
+                style: {
+                  margin: 0,
+                },
+              },
+              'Мои кнопки'
+            ),
+            btn('Добавить', {
+              cls: 'sm',
+              icon: 'plus',
+              onClick: () => x(null),
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'list',
+            },
+            M
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Что умеет пульт'),
+          h(
+            'div',
+            {
+              class: 'small col',
+              style: {
+                gap: '6px',
+              },
+            },
+            h(
+              'div',
+              '🖱 Мышь: касание — клик, два пальца — прокрутка, касание двумя — правый клик, двойное касание с удержанием — перетаскивание. Клавиатура телефона печатает прямо на ПК.'
+            ),
+            h(
+              'div',
+              '🎵 Плеер: что сейчас играет, обложка, перемотка, общая громкость и громкость каждого приложения.'
+            ),
+            h(
+              'div',
+              '📊 Слайды: огромная кнопка «Вперёд», запуск показа, чёрный экран, указка и таймер выступления.'
+            ),
+            h('div', '🖥 Экран: видно, что на мониторе, и можно нажимать прямо по картинке.'),
+            h(
+              'div',
+              '⚡ ПК: окна, рабочий стол, диспетчер задач, скриншот, блокировка, сон, выключение и ваши кнопки.'
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Журнал'),
+          h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '4px',
+              },
+            },
+            I
+          )
+        )
+      );
+    }
+    function F() {
+      j();
+      X();
+    }
+    const U = [
+        api.on('remote.state', (i) => {
+          remoteData = i;
+          F();
+        }),
+        api.on('remote.event', (i) => {
+          remoteData.log = [i, ...remoteData.log];
+          X();
+        }),
+        api.on('$connected', async () => {
+          remoteData = await api.get('/remote').catch(() => remoteData);
+          F();
+        }),
+      ],
+      interval = setInterval(() => {
+        if ((remoteData.pending || remoteData.shutdownAt) && root.isConnected) j();
+      }, 30000);
+    F();
+    this.destroy = () => {
+      U.forEach((i) => i());
+      clearInterval(interval);
+    };
+  },
+};

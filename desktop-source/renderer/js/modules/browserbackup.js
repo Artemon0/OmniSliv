@@ -1,1 +1,2135 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x8e;let z=D[W];if(E['OTHctS']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['xIPYxg']=P,o=arguments,E['OTHctS']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['xIPYxg'](z),o[S]=z):z=j,z;},E(o,l);}const p2=E;(function(o,l){const p1=E,D=o();while(!![]){try{const W=parseInt(p1(0x1a1))/0x1*(parseInt(p1(0x20f))/0x2)+-parseInt(p1(0x17a))/0x3*(-parseInt(p1(0x211))/0x4)+-parseInt(p1(0xa5))/0x5*(parseInt(p1(0x175))/0x6)+parseInt(p1(0x16a))/0x7+-parseInt(p1(0x10e))/0x8*(parseInt(p1(0xf7))/0x9)+-parseInt(p1(0xc8))/0xa+-parseInt(p1(0x9f))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xb9cf5));import{api}from'../api.js';function p(){const pC=['AgLZDg9YEq','z3jVDYbLBgXPChnPCW','ywrKrxzLBNrmAxn0zw5LCG','0l/qVTc90lxqTnc10lVrJnc90lJqUG','C2L6zxm','CMvZDg9Yzq','0jRrG9c00laG0yhqVTgf0ydqSnc90lJrGTgm','0jFqSnc80lxrGTc60laGknc90lxqVTcX0y/qT9cW0ylqTDc70yZqVDc+kq','0jxrIDgringa0ldqTW','0jhrJDc60ldqVYdqSDga0ldrG9c30lxrGnc+0li','CgXHEq','0l/qVTc70l3rI9c5','BNvTyMvY','l2jIywnRDxaVC3rHDgu','yMiTAgi','0klqUnc/','zMLSzs1KB3DU','BgLUAY0Ylw9MzG','0jpqVTgc0l7qSTc+oIa','BgfIzwW','0jJqT9cY0lVqTDgh0yWGq1nwinc/0ldrGnc+0lVqTDc5icG','yMfUBMvYihDHCM4GBxqTCW','0ytqSnc50lVqScdqVDc10yi','y29SigjIlxrHyNm','ChjPBwfYEsbZBq','CM93ihrPBNKGBM93CMfW','0j7rGTc60ydrI9gc0yWG0liGWQVqKTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUnc4WRS','C3rVCMvK','C2XPy2u','0j/qVTc60ldqT9cW0ylrJcdqSIdqV9cW0l/qUTc1','0j/qSnga0l7qU9gmincW0ydrHDc40llqSa','y2f0CW','CgfUzwXZlxrVCc1Szwz0','l2jIywnRDxaVCMvZDg9Yzq','icJqUnc3incX0y3qUTcW0l/qScK','CM93ihnTywXSigjIlwXPBMu','y2HYB21PDw0','l2jIywnRDxaVCNvU','zMLSzq','Bxv0zwq','0jZqUnc90lJqVngd0lWGocdrGDc40lZqSTc+0lVqVTcY','CM93ihnTywXSig10lxm','BgfZDfjLC3vSDa','D2LUzg93CW','0llrGTc+0ydqVDc40lO','ChjPBwfYEq','0l/qVIdrGncW0yhqV9c40yhqSnc90lJrJG','C3vJy2vZCW','zgv0ywLSCW','0j/qVTc00lpqVTgc0l7qSTc60ldIGky','ywrKzwq','0khqVTgf0ydqSnc90lJrGTgm','C20Gz2HVC3qGAwnVBIbKyw5Nzxi','0klqVTc70yZqUTc+inc40lFqVnc10l3qTDc90lJrJYdrGsdqV9ga0l7rInc70l7qS9c+incX0y3qUTcW0l/qScdqSIdrJDgc0l7qUsdqV9cW0l/qUTc1icJrGTc+0yiG0lBqTsdqV9cW0ydqVTc70yWPlIdqODgc0ldrGngl0luG0ldrGngf0lJqSTglingg0lxqV9c+0yFqUTc4inc90ypqTTc90l4G0yxrGncW0l3qUngc0yWG0ydrJ9c00l7qVc4','rMLYzwzVEa','0kpqTncW0lVqUngc0yW','Dg9Nz2XL','z3jVDW','CMvWBgfJzunOAwXKCMvU','0j3qTsdqV9c+0l/qSnc70lGG0liG0lhrJDc60ldqVYaO0lhrGncW0ypqT9c10yaG0lhrI9c7inc+0ylqUTga0yVrGIK6ia','AgfYzc1KCML2zs1KB3DUBg9Hza','BMfTzq','zMLSzxm','0jlqVTgb0yhrGTcW0l3qVTcY0lVqTDc90lJqTq','0lJqVDc60ydqTDc80lxqVDgc0ldqU9gm0l3rI9c5','DgHLywq','ChvZAa','zxH0zw5ZAw9UCW','0jZqSncZ0ldqT9c40l0','CM93igjLDhDLzw4','r29Vz2XLienOCM9Tzq','zwrNztOVl3DHBgXLDc9WyxnZD29Yzhm','Aw52B2TL','yxv0BW','lcdqT9cW0l3qUnc80ldrJTgcia','C2fTzvvZzxi','incY0lRqU9cW0ltqVTc6pW','0jJqT9cY0lVqTDgh0lxqVDc+','C3bSAwnL','CM93igjIlwXPBMu','DgLUEsbTDxrLzcbTDc1Z','l2jIywnRDxaVy2fUy2vS','ywXLCNqTDhjPyw5NBgu','y2XHC3nmAxn0','nJi3mteWnhLOqwr6BW','0jiG0ylqVTgcinc20luG0l/rGnc+0ytqUnc70yW','0l7rGTc60ydrI9gc','0j/qSnga0l7qU9gmingb0l7rHDga0ldqVDgr0l0G4OcuincY0llqTDc00lJrGTc1inc90l7qSTgl0lKSingh0ylqVTcX0ySG0yhqVnc10l3qUngc0yW','zxHPC3rZsgvYzq','DhjHC2GTmG','y2HLy2STy2LYy2XLlti','DgfICW','Aw5WDxq','C2vS','quvtlti1nI1hq00Sinc60lVrJTghinc40lCG0l/qSnga0l7qU9gpingh0lxrGnc10lCGuejlreyYlvniqti1nIaOnJaWidaWmcdqUngc0lxrGncW0yBqUnc5ks4G0j/qSnga0l7qU9gminc90lJqS9c00luG0l3qTsdrGDc+0yxrGncW0l3rJ9c10ylrGDgpiokaLcdqSDc10lCG0l3qTDcZ0l4G0ldrGngf0lJqSIdqVDc1inc+0ylqUTga0yVrGTgmlG','mtm4AwfAz3zz','0jJqTngr0yiG0lhrJDc60ldqV+kaPG','AgLKzgvU','0jlqVTgb0yhrGTcW0l3qVTcY0lVqTDc90l4','zNvSBev2zxj5','mZqZmtKXwuzsEhjj','4OUVincY0llqTDga0yxrGYdrGDc/0lJrGDc60laG4OAsimkR0k3qUTgb0l/qVTga0yiG0l/qSnga0l7qU9c10lNcUW','CgLU','CMvZDg9Yzwq','0jhrJDc60ldqVYdqVDc1incY0yVqV9c+0lVqVDc10l06ia','0j7rGTc60ydrI9gc0l4G0llqUTc70ldqTnc+0lO','ywnJzw50','C21HBgWGzgLTigDYB3C','Cgf0Aa','0kdqSngb0l/qUngb0ldqVDc40luG0yhqVTgf0ydqSnc90lxqVDc+','CgfKu3rHCNq','oYdqUnc90lRrGnc10lZqTDc90ylqSnc70yZqVDgl0lKG0lFqSnc/0lJrInc10yiG0ylqVTc70yZqUTc+inc40lFqVnc10l3qUncY0yJqUnc10yhrJYdrHncW0lNqU9gl','zgvS','q1nw','0khrGDgl0lVqUTc4ingb0lRqVTc/0lJrGnc+0llqSnc90yS','0jhrJDc60ldqV9c+0liG0l/qVTc60laG0l3qTDgc','Dw5KBY0Y','C21HBgWGzgLTig10lxm','y2HYB21LoI8VCgfZC3DVCMqTBwfUywDLCI9Zzxr0Aw5NCW','DgLUEsbTDxrLza','zMLUza','0j7rGTc60ydrI9gc0yWG0llqUTc70ldqTnc60lGGka','0jlrI9cX0lxrGnc40ylqTsdqSnga0yxqUncY','0ltrGngd0lpqVTc5inc60lVrJTgh','0jJqVDc60ydqTDc80lxqVDgc0ldqU9gm0l3rI9c5','0jlrGnc10lZrJW','D2fYBMLUz3m','0j3qSnc30llqSnc90lJqTsdqV9ga0l7rHnc40lVrJW','AgfZ','BM90zxm','0yFqTDgc0llqTDga0lm','0yhqU9c10ltrG9go0yNqUnc5oIa','C21HBgWGzgLT','z2v0','p2zPBgu9Dhj1zq','0j/rGnc+0ytqUnc70lG','lIdqN9ga0lxqTTc90lJqTsdrHncW0lNqU9glicG','yMfKz2uGywnJzw50','zMLSDgvY','mtu4nZfxyvbnAMe','zNvSBa','0khqUTc+0l/qUnga0l7qSTcW0ylrJcdqSnc00ydqTDgbiokaLcdqSTgb0ylqSncY0yZrGTc1incYincW0ltrGnc10yhqVDgd0y4G0yhrGTga0l7qUTgdincX0ydqSngd0lFqTDga0la','y2fYzc1OzwfK','0jFqSnc/0yprGDgc0lJrGTgmingb0lxqUDgh0ldrGq','y3jLyxrLzef0','0yhrG9cX0lhqVTgc0la','y29S','Dg90ywXcExrLCW','0lJqVDc60yaU','lcdqT9cW0l/qUngb0ldqVDc+ia','0jlqTDga0l3rG9gc0yWG0l/rGnc+0ytqUnc70yWGWQS','Dw5KBW','y2LYy2XL','inge0ldqUDc70l7qSG','y2HHBMDL','CM93ig10ihDYyxa','BwLZC2LUzW','CM93ig10lxmGD3jHCa','BM93CMfW','0jhrJDc60ldqVYdqVTgcia','D2vLA2X5','B3bLCMe6lY9Zzxr0Aw5NCY9WyxnZD29Yzhm','0jlrI9cX0lxrGnc40ylqTsWG0yFrGTc+ingb0l7rHDga0ldqVDc40ylrJa','Dg90ywW','C3vTBwfYEq','0jJqVnc/0l7rGngcinc90laG0l3qVTcY0l7qVcdqN9cAoIbdAhjVBwuGlYbcCMf2zsdIGjqGy2HYB21LoI8VCgfZC3DVCMqTBwfUywDLCI9Zzxr0Aw5NCYdIHPiGWQVqMnc80l/qVTga0yiG0l/qSnga0l7qU9c10lNcUZSGrwrNzsdIGjqGzwrNztOVl3DHBgXLDc9WyxnZD29YzhmG4OAsimkR0jJqVnc/0l7rGngcWRS7incV0l3qTnc10lRrGsdIGjqGyNjVD3nLCJOVl3bHC3n3B3jKCYdIHPiG4OUViokgKIdcQ9cy0lZqV9c+0ydrGSk7oYbpCgvYysdIGjqGB3bLCMe6lY9Zzxr0Aw5NCY9WyxnZD29YzhmG4OAsimkR0jJqVnc/0l7rGngcWRS7iezPCMvMB3GG4OcuigfIB3v0oMXVz2LUCYdIHPiG4OUViokgKIdcQ9cy0lZqV9c+0ydrGIdqUnc3inge0ldqUDc70ldcUY4G0j/qVTgb0lVqTsdqUnc80l/qVTga0ylqScdrG9c00ldqU9c40ylqTsbdu1yU','y2f0zwDVCMLLCW','ywrK','0jJqT9cY0lVqTDgh0yWG0yFqUngc0ldqTDc80yVqTsdqUTc+0l/qUnc44OcM','0jFqSngi0lJrHnga0l7qSTcW0l3qVDgl0luG0l/qSnga0l7qU9c4ienOCM9TAxvTinc90luG0l7rGTc60ydqVTgo0ylrGDgpinc90laG0ltrGngd0lpqVTc8inc60l7qVnc/0yZrJTgc0lxrGnc1inc40lVqUcdqV9c+0lqG0ltrGngd0lpqUnc8inc/0l7qU9gm0lFqVTcY0ldrGTc10lVqTDc8ifDPBMrVD3mUincs0yVqS9ga0ypqT9c40ylqTsdqUngfinc40lCG0yhqSnc80l7qS9c+incX0ydqSngd0lFqTDga0laG0liGq1nwinc4inc00l7qSDcW0llrJngc0luG0yhrJTc00laG4Ocuinge0ldqUDc7inc/0l7qV9cW0ltrKDgcincYinc30ldrInc40ytrGnc+0llqSnc90l3rI9c5incW0ydrHDc40liU','iokaLcdqT9cW0yJqUnge0ydqVTcY0ldqVDc+incX0ydqSngd0lFqTDga0l7qVa','0jhrJDc60ldqVYdqV9ga0l7qUDc00zhrGIWG0l3qVIbJB29RAwvZinc4ingc0lxqUTgd0yNrG9goingb0lxrGDgb0lJrJIdqSDga0ldrG9c30lxrGcdqTnc10ydqTTc40yiG0lFqSnc90y/rGTgl0lZqUcdIGjqG0l7qVDc4incX0ypqTngd0yiG0l/rGnc+0l/rG9gj0lxqVDgllIdqLnc70y8G0l/qVTc70l3qVTc5inc60l7qV9c40lGG0lFqSnc60ydqVTc50ylqTsdqSDga0ldrG9c30lxrGcaO0lGG0liG0ylrGnc10luPinc4inc90ldqTTc80lJrGTc1imkR0j/rGnc+0llqTDga0lJrGTgmingb0l3qVTcY0ldcUY4','yNjVD3nLCG','0j/rGnc+0l/rG9gj0lxqVDc+ia','D2fYBMLUzW','Cg9ZDa','ksdqVTgc0lVqVTc20lxqVDglinc00lVrJYdqVTgc0lRqSngc0laU','yMiTAgvSCcbTDc1Z','zg9Uzq','C20Gz2HVC3qGAwnVBG','Bw92zwq','0j/rGnc+0ytqUnc70yW','zNjLCxvLBMn5','Aw5KzxG','BxqTCW','yNjVD3nLCKLK','BwfJAgLUzq','zw5HyMXLza','ywXS','ChjVzMLSzxm','C3bHBG','A2v5','0jhrJDc60ldqVW','l2jIywnRDxaVAw5ZCgvJDa','zxHPC3rZ','0kpqTncW0lVqUngc0yWG0ldrGngf0lJqSIa','DhjPBq','z2XVyMu','0jFqSngi0lJrHnga0l7qSTcW0l3qVDgl0luG0l/qSnga0l7qU9c4inc4ignVB2TPzxmGq2HYB21PDw0G0lFqTnc10yhrJcdqVDc1inc+0ylqUTga0l7rJTgc0yhrJYdIGjqG0l/qTDga0lxqVDc10yhqUngc0luG0l/qSnga0l7qU9c4ingh0lxrGnc10lCGq1nwicJqTDgb0lVqUcdqTnc+0lhqSncY0lVrJ9c70lGG0lxqS9c+incYincX0y3qUTcW0l8Pinc4inc40lZqV9c+0ydrGIdqSIdqSDga0ldrG9c30lxrGnc1lIdqL9cW0lRqU9cW0ltqUTc4lcdqSTc60lVqSnc00lRqUcWG0lJrGDgc0l7rGnc40y8Singa0ldrGDgi0lJrGnc10l3qUngpinc4inc90ldrGDgc0ydqVTc50lRqUcdqSTc+0yhrGDgc0ldqVDc+0llrJ9gc0yhrJY4','0j/qSnga0l7qU9gm','vML2ywXKAq','yxjJAgL2zs1Yzxn0B3jL','0jFqSnc80lxqVDc40ylrJcdqUTc70y7rHYdrInc40ytrGnc+0llqSnc90lJrJYdqSDga0ldrG9c30lxrGncWingb0l7rHDga0ldqVDgr0l3qVDgl0lW','DxnLCI14','0j/qVTcY0ylqVTga0lJrGTc1inc/0ldrGnc+0lVrJa','DxjS','0jFqSnc60lVqSnc00lRqUcWG0llqUTc70ldqTnc60lGSinc40yhrGTc+0ydqUngplcdrGncW0yhrInc40ydqTDc90lJrJYWG0l3qSngb0ylrGnc+0lNqUTc4lcdqV9cW0ydqVTc70lGG0lGGy29VA2LLCYdqSTgb0lxrHsdqSDga0ldrG9c30lxrGnc+0liG4OcuincYinc+0ltqUnc9inc30ldrInc40ytrGnc+0llqSnc90l3rI9c5incW0ydrHDc40li','Chv0','y29SigjI','yxjJAgL2zq','y3n2','inc40lCG','l2jIywnRDxaVChjVzMLSzxm/C2L6zxm9','C2vJCMv0','0kFrGTc+incY0l7rGDgb0ylqSnc90l7qSTc40ylrJa','z3jPzcbJna','ChjVzMLSzurPCG','ChjVz3jLC3m','0jtqSngc0la','y2fYza','0j7rGTc60ydrI9gc0yWG0li','yMfJA3vW','BNvT','C3rHDhm','0jlqVTgb0yhrGTcW0l3qVTcY0lJrGTgm4OcM','0j7rGTc60ldrGIdqSTgl0l/qVTc70l3qTDc9','0jlqVTgb0yhrGTcW0l3qVTcY0lJrGTgm','0khrGTcW0ydrI9c1incW0ydrHDc40llrIYdrG9c00ldqU9gp0y7rGTgb0y8G0ldqSTgc0l7qVncW0ylqUngh0lxrGDc60lGSinc90l4G0ylqVTc70yZqUTc+ingc0luSinc+0yiG0lRqVTgc0l7rGngl0yuG0l3qTsdqT9cW0llqUngb0y/rGIdqVTgb0ylqSncY0yJqUnc10yhrJYdqUnc90lRrGnc10lZqTDc90ylqSnc70yZqVDgl0luU','D2vLA2rHEq','yMfUBMvYihDHCM4','WQVqRDc60yhqV9c+0ydrGTc40ydqVTcY0ldrGTgminc/0ldrGnc+0lVqUmk7iokgKIdcQ9cH0lRqSngh0ldrGTgminge0ldqUDc7WRS','l2jIywnRDxaVDw5KBW','0jdrGngf0lJqSG','zgvZDa','yMiTz3jVDxa','C2HLBgW6B3bLBG','ChjVzMLSzq','y2f0y2G','BgvUz3rO','0l/rGnc+0lprGncW0lZqVncWinc90luG0l3qSnc50ltqTDc90la','imk3ia','CM93ihnTywXS','zM9SzgvYlw9Wzw4','0j/qVTgb0lVqTDc00l3qUnc5oIa','CM93ihDYyxa','lcdqT9cW0l/qUngb0ldqVDc+inc90l7qSTgl0yu6ia','C20Gz2HVC3q','0jRrG9c00la','4OUViokgKIdcQ9cT0lRrGDc/0l7rGngcinc/0ldrGnc+0lVqTDc5WRS','mtq2r0HLDNDA','zM9YrwfJAa','mZzey0Dduwm','0j3qTsdqSTgl0lhrGncW0l3qVIdqVDc4inc+0ltqVDc+0lKG0llqUTc70ldqTnc60lG','0kdqSngb0yJqUnga0lxqVDc40y86ia','C21HBgW','Dw5ZAgLMDa','l2jIywnRDxaVAgLZDg9YEq','0kFrGTc+ingb0l7rHDga0ldqVDc40ylrJa','yMjHy2T1Cc5JAgfUz2vK','C2TPChbLza','CgfZC3DVCMq','AM9PBG','A2LUza','0k/qVDc00lxqUTgbincr0ydqSngd0lFqTDga','CM93ig10','CM93','0jFqSnc60lVqSnc00lRqUa','0kdqSngb0l/qUngb0ldqVDc40lu','WRSG0lOG0yhqVTgb0ylqVTgp0l3qUngoinc00l4G0llqVTgb0yhrGTcW0l3qVTcY0lVqTDc90lJrJZ8G0jFqSnc60ydqVTc50ylqTsdqSDga0ldrG9c30lxrGcdqV9c10ydqTDc0ingn0ylqUnc8lG','Chv6EMXL','CMvZDwX0','0j/qVTc70l3rI9c5inc60ldqTTc00yVqTsbo','mta0mde0oxbQAgHxvq','0jlqUTc70ldqTnc60lG','oIdrHncW0lNqU9c+0liG4Ocuia','DgfI','0llqVTgb0lRrGnc10yhqTDc90yZqTq','ingb0lxqUDgh0ldrGsdqVTgc0lRrGngl0yiUia','mtG4nZGWsgPpCfLp','0jhrJDc60ldqVYdrGDc00lxqU9cW0l0G0l3qSca','CNvUBMLUzW','0kxrGncW0l3qUngc0yWG0l/qVTgb0lVqTDc00l3qUngf','zgL2','yMfKz2uGD2fYBG','y29Sig10lxm','C2nOzwr1Bgu','0jpqVTgc0l7qSTc+','0jiG0l3qVTcY0yVqUsdqV9ga0l7rHnc40lVrJa','0jhrGncW0ypqT9c10yaG0l/qVIdrG9c80l7qU9gh0ldqVDc40y4','0jRqU9go0yCG0yJqUnge0ydqVTcY0ldqVDc40y8G0lhrGncW0ypqT9c10ydqScdqVTgc0lVqUngh0ldqTDgc0yhrJYdqVTgcingb0l7rHDga0ldqVDgr0l3qVDc+0lpqVG','zMfTAwX5','Dw5SB2nR','0jtqU9gpincX0y3qUTcW0l/qVTcYincX0lxqTYdqSTcW0yJqTDcZ0l4G0yprH9cW0yhrGTc40y8G0l/qSnga0l7qU9gmingf0ydqSnc90lJrGTgb0y8G0liGt21UAurLC2SG0l/qVTc0inc30ldrIDc40ylqVTc5ifDPBMrVD3mGkerqqvbjks4','AgfZugfZC3DVCMq','ingbinc00lJrGDc60la/incT0ylqVIdqVDc10lVrJnc30y8G0l7rGTc80lxqVDc40ylrJc4','C2HLBgW6C2HVDW','0j/qSnga0l7qU9c4inc00lVrJYdqV9c10ydqTDc90l7rGDcWinc90laG0ltrGngd0lpqVTc5incF0jOGkentvIK','icJqSIdqSnga0yxqUncY0luG0lZqTDc90yZrInc1iokaLcdqTncW0l3qVDgl0luG0yhqTTc40lZqSngo0ylrGDgpkq','zgvMyxvSDerLC3q','0jxrGDc70lGG0lRqVTc80l/rJngo0ylqTDgaincX0yVqUYdqSTgl0lRqU9go0yFqTDc9iokaLcdqSDgn0lRqSnc/incY0yVqV9c+0lVqVDc40ylrGDgpinc/0ydqUcdrGDc70lxqTngd0y7rIDc10lWG0lFqSnc/0yprGDc60luGt21UAurLC2SUincE0ylqUTga0yVrGTgl0lKG0lhrGncW0ypqT9c10yaG0l3qTsdqVnc10yJqSnc10yi6inc30ldqVDgp0ylrI9c1inge0ldqUDc70ySG0lhrG9c00yprGIdqV9ga0l7qV9gd0yNqTDc90ySSinc+0leG0y3rGTc+0lWG0l/rGnc40ltrKDgcingd0llqTDc00l7qVnc70lxqVDc40luU','yMfUBMvY','y2HLy2TIB3G','yNjVD3nLCJOVl3bHC3n3B3jKCW','0jlrI9cX0lxrGnc40ylqTsWG0yFrGTc+incY0l7rGDgb0ylqSnc90l7qSTc40ylrJa','yxjJAgL2zvb3za','z2fTzxbHzc0Y','0j7rGTc60ydrI9gc0yWG','yMfKz2uGzgfUz2vY','0j7rGTc60ydrI9gc0yW','0yhrGnc10ltqSa','BwfW','0j/qSnga0l7qU9gmincW0ydrHDc40llqScaO0l7rGIa4ingb0lJqVncY0l7qU9c+0liP','ywjVDxq6Bg9NAw5Z','mJGWnZe4meTOrevzDq','incY0lRqU9cW0ltqVTc6','y2HLy2TLza','y2fSzw5KyxiTy2XVy2S','0kdqSngb0yJqUnga0lxqVDc40y8','yM9VA21HCMTZ','0j3qTDc00ldqSTc90lJqTsdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUngp','yNL0zxm','zxHL','DMvYC2LVBG','DgfIBgu','0j/qSnga0l7qU9gmingb0lVqUngi0lRqVTc8inc60l7rGnc+0ylqUTc40lK','B21UAq','twLJCM9ZB2z0ievKz2u','CgX1CW','DgL0Bgu','zgvSzxrL','CgfZC3DVCMrdC3y','yxbLCNr1CMu','0l/rGnc+0l/rG9gj0lxqVDc+ia','BMv3','0jJrGDgc0l7rGnc40y8','0jJqVnc/0l7rGngcinc/0ldrGnc+0lVqTDc5','y2fYzcbTDxrLza','DgLUEsbTDxrLzcbLBgXPChnPCYbIyI11CMW','BM90zq','z3jPzcbJmG','l2jIywnRDxaVAgLZDg9YEs8','y3jLyxrLza','0l/rJ9gc0l3qUngg0la','CM93ihDYyxaGBxqTCW','zxjYB3i','DxnLCG','y29WEq','0khqVTgf0ydqSnc90zhqVDc90yVqTsdqV9cW0ydqVTc70lGG0lGGy29VA2LLCYdqUTc+0l/qUnga0yprJTgc0yhrJYdqSIdqT9cW0yJqUnge0ydqVTcY0ldqVDc90l7qVcdqSTc40ltqTtOG0l7qVDc4inc+0ylqUTga0l7rJTgc0yhrJYdqSIdrGTc+0lWG0lBqTsdqSDga0ldrG9c30lxrGnc1inc/0l7qTcdrGTc+0lKG0lBqTsdrG9gh0zhrGTc90l7qUsdqT9cW0l/qUngb0yZrJIbxAw5KB3DZlIdqN9cW0ydqVTc70lGGrMLYzwzVEcdqV9c10ydqTDc90l7rGDgp0ylrGDgpinc4inc90laG0ltrGngd0lpqVTc5incF0jOGkgXVz2LUCY5QC29UicSGA2v5nc5KyIKU','0ktqSnc50lVrIYdqSTgl0lhrGncW0l3qVDgl0yuG0lRqSngc0lxqS9c+0ydqUnc5incYinc/0ydqVTge0lJqU9c1inc30ldqVnc10l3rJ9gc0yhrJYdqVDcWingb0l7rHDga0ldqVDgr0l3qVDgl0luU','0ktqSnc50lVrIYdqSDgl0lVqUcdqT9cW0l3rJ9gc0ySG0l7rGTc60ydrI9gc0yVqVcdqSDga0ldrG9c30lxrGnc+0lW','C291CMnLrgf0zq','0kFrGTc+ingb0l7rHDga0ldqVDgp0ylrJa','0lFqSngi0lJrHnga0l7qSTcW0l3qVIdqSDga0ldrG9c30lxrGnc+0lW','imk3incY0yVqUTc70y7rH9c10l3qVG','0j7rGTc60ldrGTc40ylrJa','0j3qUngh0lxqS9c+inc90luG0l7rGTc80lxrH9c10l3qVIdIGjqG0llrGDc1inc/0ydqVTge0lJqU9c4lcdqSIdrGTc+0lWG0yFqUngb0lVqTsdqVDc+0llrI9c1','C3rHDa','ks4G0j/qVTc70l7qTTc40ylqTsdqUngfincYingc0ymG0lBqTsdqV9cW0l/qUTgdiokaLcdqSDc10lCG0l3qUngfinc40l3qUTga0lxqVnc10l3rGTcW0lVrJnc90yVqUsdqSDgn0lRqSnc/incY0l7rGDgb0ylqSnc90l7qSTc40ylrGDgpinc90luG0l/qVTc70l3qVTgb0ylrJngolG','zw50CMLLCW','q1nwingbinc/0ldrGnc+0lVrJ9c80lG','mtiZm3HSsuv0sG','0j/qTDga0lxqTcdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUnc10lWG0lFqSnc60ydqVTc50ylqTsdqSDga0ldrG9c30lxrGc4G0jFqSnc80lxqVDgr0l3qVDgl0luG0ytqSnc50lVrIYbpBw5PrgvZAYdqVTgc0lVqVTc20lJrGIdIGjqG0llqVTgb0yhrGTcW0l3qVTcY0lVqTDc90lJqTsdqVnc+0lBqVDc+inc+0ylqUTcW0ylqUngc0yWU','0l3qTDgcinc90laG0y3rGTc+0lWG0j/qMG','DML2ywXKAtOVl3nLDhrPBMDZl3bHC3n3B3jKCW','yMfKz2u','BNvTihnTywXS','qNjHDMu','WQVqRDc60yhqV9c+0ydrGIdqV9cW0ydqVTc70lxqUCk7','0khqTDgb0yhqUngpinc+0yiG','Bg9JAW','l2jIywnRDxaVy29UzMLNl3j1BG','oJaW','q1nwingb0l7qTnc10ydqTTc40yiG0l/qSnga0l7qU9c4inc+0ylqUTga0yVrGTgl0lWG0ylqTDc60yhrGTc+0lWUincy0lFqSTc70lxqUTc40ylqTsdqTDcZ0l4Sinc40lZqV9c+0ydrGTc40ydrG9c50ylqTsdqSIdqSDga0ldrG9c30lxrGcdqUcdrGDga0ldqT9gdingd0ltqSnc70lJrGTc1inge0ldqUDc7lIdqN9ga0l7qTnc+0lVqTTc40ylrJd8','zgvMyxvSDa','A2v5lxjVDw5K','AwnVBG','0jhrJDc60ldqVYdqV9c+inga0ldrGDc/0lJrGDcW0l3qUngo4OcM','0khqVTc30ltqSngc0yWG0lhrJDc60ldqVW','yMjHy2T1Cc5WCM9NCMvZCW','yNjHDMu6lY9WyxnZD29Yzc1Tyw5Hz2vYl3nLDhrPBMDZ','Aw5JCMvTzw50ywW','C2L6zq','0j3qTsdqVDcW0lNqTnc10l3rIYdqV9ga0lxqTngl0ltrG9gj0lJqTsdqSnga0yxqUncY0ySG0yBqTDc/0l7rH9c60lGGka','nJmWmJriCwz2vNu','BMv3lxbHC3n3B3jK','0j/qSnga0l7qU9c4inc90luG0yhqVTcY0l/qSnc00ldrJTgc','C2fTzq','DMfSDwu','0j7rGTc80lxqVDc40ylrJa','icJrGTc+0yiG0lBqTsK','Aw5ZCgvJDgvK'];p=function(){return pC;};return p();}import{h,clear,icon,btn,pageHead,guard,toast,toggle,tabs,seg,select,input,field,modal,confirmDialog,copy,bytes,dateTime,relTime,num,progress,empty,pickFolder,pickFiles}from'../ui.js';const BROWSER_ICONS={'chrome':p2(0xda),'edge':'globe','yandex':p2(0x1db),'firefox':'flame','operagx':p2(0xc0),'opera':p2(0x1ae),'brave':'shield','vivaldi':p2(0x1db)},WEEKDAYS=[[0x1,p2(0x119)],[0x2,p2(0x142)],[0x3,p2(0xc4)],[0x4,p2(0x198)],[0x5,p2(0xe5)],[0x6,p2(0x1a7)],[0x0,p2(0xa3)]],CSV_HELP=[[p2(0x15c),p2(0x18c),p2(0x1fc)],[p2(0xd5),p2(0x15d),p2(0x20e)],[p2(0x96),p2(0xbd),p2(0x17b)],['Opera\x20/\x20Opera\x20GX',p2(0x1b7),'⋮\x20у\x20«Сохранённые\x20пароли»\x20→\x20«Экспорт\x20паролей»'],[p2(0xfd),p2(0x10a),'«Экспортировать\x20пароли»'],[p2(0x1de),p2(0xfa),p2(0xfe)],[p2(0x14c),p2(0xc7),p2(0x20e)]],CSV_IMPORT=p2(0x1bb),plabel=o=>o[p2(0x1c2)]+p2(0x206)+o[p2(0x153)],bicon=o=>icon(BROWSER_ICONS[o]||p2(0x1db)),check=(o,l)=>{const p3=p2,D=h('input',{'type':p3(0xbc),'checked':o});return D[p3(0x118)](p3(0x1b0),()=>l?.(D[p3(0xca)])),D;};export default{async 'mount'(o){const p4=p2,l={'tab':p4(0x1f3),'profiles':[],'categories':[],'defaultDest':'','sel':new Set(),'cats':new Set(),'csv':[],'dest':'','incremental':![],'note':'','progress':null,'archive':null,'archivePwd':'','inspected':null},D=h(p4(0xa9),{'class':p4(0x1e6)}),W=tabs([[p4(0x1f3),p4(0x1d6),p4(0x152)],['restore',p4(0x155),p4(0x1df)],[p4(0xac),p4(0x9a),p4(0xcb)],['history',p4(0xdd),p4(0x116)]],l['tab'],H=>{const p5=p4;l[p5(0xa2)]=H,S();}),J=(H,c)=>{const p6=p4;l[p6(0xa2)]=H,W['set'](H);if(c?.[p6(0x13c)])l[p6(0x1e7)]=c[p6(0x13c)];S();};this['go']=J,clear(o,pageHead('archive',p4(0x11f),p4(0x1e4),[]),W,D);async function z(H=!![]){const p7=p4,c=await api['get'](p7(0x1ea)+H);l[p7(0x1d3)]=c['profiles'],l[p7(0x1bc)]=c['categories'],l[p7(0xb9)]=c[p7(0xb9)];if(!l[p7(0x173)]['size'])c[p7(0x1d3)]['forEach'](Q=>l['sel'][p7(0x1bd)](Q['key']));if(!l[p7(0x135)]['size'])c['categories'][p7(0x210)](Q=>l['cats']['add'](Q['id']));for(const Q of[...l[p7(0x173)]])if(!c['profiles']['some'](K=>K[p7(0x1d5)]===Q))l[p7(0x173)][p7(0xd8)](Q);}let P=0x0;const n=H=>H!==P;function S(){const p8=p4;P++;if(l[p8(0xa2)]===p8(0x1f3))x();else{if(l[p8(0xa2)]==='restore')X();else{if(l[p8(0xa2)]===p8(0xac))S();else S();}}}const j=h(p4(0xa9));function g(){const p9=p4,H=l['progress'];if(!H||!H[p9(0xa7)]&&!H[p9(0x9d)]&&!H[p9(0xe7)])return clear(j);if(H[p9(0xa7)]){const Q=H[p9(0x1a9)]?H[p9(0xcf)]/H[p9(0x1a9)]*0x64:0x0;return clear(j,h('div',{'class':p9(0x1f1)},h(p9(0xa9),{'class':p9(0x15b)},h('b',H[p9(0x15f)]?p9(0x107):p9(0x176)),btn(p9(0x113),{'cls':'sm\x20ghost','icon':'x','onClick':()=>api[p9(0x1c5)](p9(0x167))})),h(p9(0xa9),{'class':p9(0x18b)},H['label']||'…'),h('div',{'class':'mt-s'},progress(Q,'ok')),h('div',{'class':p9(0x166)},num(H[p9(0x1c8)])+p9(0x1e9)+num(H[p9(0x1b9)])+'\x20файлов\x20·\x20'+bytes(H[p9(0xcf)])+p9(0x1e9)+bytes(H['totalBytes']))));}if(H[p9(0xe7)])return clear(j,h(p9(0xa9),{'class':p9(0x1fb)},icon(p9(0x168)),h(p9(0xa9),h('b',p9(0x17e)),H['error'])));const c=H[p9(0x9d)];clear(j,h(p9(0xa9),{'class':'card'},h(p9(0xa9),{'class':p9(0x98)},icon(p9(0x170)),h('b',{'class':p9(0x14f)},p9(0x128)+bytes(c[p9(0x10c)])),h(p9(0x1d4),{'class':'badge\x20'+(c[p9(0x95)]===p9(0x1a2)?p9(0x180):'')},c[p9(0x95)]==='full'?p9(0x121):'инкрементальный')),h(p9(0xa9),{'class':p9(0x18b)},'Файлов\x20в\x20бэкапе:\x20'+num(c[p9(0x154)])+p9(0x20b)+num(c[p9(0x131)])),c[p9(0x92)]?h('div',{'class':p9(0x12b)},icon(p9(0x100)),h('div',p9(0x1c3)+c[p9(0x92)]+'\x20файлов\x20—\x20их\x20держит\x20открытый\x20браузер\x20(обычно\x20cookies\x20и\x20текущая\x20сессия).\x20Для\x20полной\x20копии\x20закройте\x20браузер\x20и\x20повторите.')):null,c['warnings']?.[p9(0xc5)](K=>h('div',{'class':p9(0x166)},'⚠\x20'+K)),h(p9(0xa9),{'class':p9(0x1b3)},btn(p9(0x133),{'cls':'sm','icon':p9(0x208),'onClick':()=>window[p9(0xd4)]['invoke'](p9(0xb6),c[p9(0x13c)])}),btn(p9(0x130),{'cls':p9(0x20c),'icon':p9(0x1df),'onClick':()=>J(p9(0x11b),{'file':c[p9(0x13c)]})}))));}let m;async function x(){const pp=p4,H=P;if(!l[pp(0x1d3)]['length']){clear(D,h(pp(0xa9),{'class':'card\x20muted'},'Ищу\x20браузеры\x20и\x20считаю\x20размер\x20профилей…')),await guard(()=>z());if(n(H))return;}if(!l['profiles'][pp(0x204)])return clear(D,empty(pp(0x1db),'Браузеры\x20не\x20найдены','Поддерживаются\x20Chrome,\x20Edge,\x20Яндекс,\x20Opera\x20/\x20Opera\x20GX,\x20Brave,\x20Vivaldi,\x20Chromium\x20и\x20Firefox.'));const c=h(pp(0xa9),{'class':pp(0x19a)}),Q=()=>{const pE=pp;let B=0x0;for(const e of l[pE(0x1d3)])if(l[pE(0x173)]['has'](e[pE(0x1d5)])){for(const b of l['cats'])B+=e[pE(0x11a)]?.[b]||0x0;}clear(c,'Будет\x20сохранено\x20примерно\x20'+bytes(B)+pE(0xb8)+(l['incremental']?pE(0x185):''));},r=l[pp(0x1d3)][pp(0x1a0)](B=>B['running']&&l[pp(0x173)][pp(0x196)](B[pp(0x1d5)])),K=r['length']?h('div',{'class':'banner\x20warn'},icon('lock'),h(pp(0xa9),h('b',[...new Set(r[pp(0xc5)](B=>B[pp(0x1c2)]))]['join'](',\x20')+pp(0xa4)),pp(0x1c1),h(pp(0xa9),{'class':pp(0x1ce)},btn('Проверить\x20снова',{'cls':'sm','icon':'refresh-cw','onClick':async()=>{await guard(()=>z()),S();}})))):null,Z={};for(const B of l[pp(0x1d3)])(Z[B[pp(0x1c2)]]||=[])[pp(0x158)](B);const Y=h('div',{'class':pp(0x1f1)},h(pp(0xa9),{'class':'card-head'},h('h3',pp(0x19d))),Object[pp(0xf5)](Z)[pp(0xc5)](([e,T])=>h('div',{'class':pp(0x200)},h('div',{'class':'row\x20small\x20dim'},bicon(T[0x0]['browserId']),h('b',e),T[0x0][pp(0xa7)]?h(pp(0x1d4),{'class':pp(0xaa)},pp(0x16c)):null,T[0x0][pp(0xd0)]?null:h(pp(0x1d4),{'class':pp(0xfb)},pp(0x205))),T[pp(0xc5)](O=>h(pp(0x129),{'class':pp(0x165)},check(l[pp(0x173)][pp(0x196)](O[pp(0x1d5)]),p0=>{const po=pp;p0?l[po(0x173)][po(0x1bd)](O[po(0x1d5)]):l[po(0x173)][po(0xd8)](O[po(0x1d5)]),Q();}),h(pp(0x1d4),{'class':'grow'},O[pp(0x153)],O[pp(0x1ee)]?h(pp(0x1d4),{'class':pp(0x18d)},'\x20\x20'+O[pp(0x1ee)]):null),h(pp(0x1d4),{'class':pp(0x18d)},O[pp(0x1b9)]!=null?bytes(O['total']):'')))))),G=h(pp(0xa9),{'class':pp(0x1f1)},h(pp(0xa9),{'class':pp(0x1a4)},h('h3',pp(0x90))),l[pp(0x1bc)]['map'](e=>{const pl=pp;let b=0x0;for(const T of l[pl(0x1d3)])if(l[pl(0x173)][pl(0x196)](T['key']))b+=T[pl(0x11a)]?.[e['id']]||0x0;return h(pl(0x129),{'class':'row\x20bb-line'},check(l[pl(0x135)][pl(0x196)](e['id']),O=>{const pD=pl;O?l[pD(0x135)][pD(0x1bd)](e['id']):l[pD(0x135)][pD(0xd8)](e['id']),Q();}),h(pl(0xa9),{'class':pl(0x14f)},h(pl(0xa9),e[pl(0xd7)],e[pl(0x1eb)]?h(pl(0x1d4),{'class':pl(0xfb),'style':{'marginLeft':'6px'}},icon(pl(0x100)),pl(0xef)):null),h(pl(0xa9),{'class':pl(0x18d)},e['hint'])),h('span',{'class':'tiny\x20muted'},bytes(b)));}),h(pp(0xa9),{'class':pp(0x166)},pp(0xea))),t=h(pp(0xa9),{'class':pp(0x1a8)}),A=()=>clear(t,l[pp(0x1e8)][pp(0xc5)]((e,b)=>h(pp(0xa9),{'class':pp(0x207)},icon('file-key'),h('span',{'class':pp(0x117)},e[pp(0x1c2)]+':\x20'+e[pp(0x182)]),h(pp(0x129),{'class':pp(0x12f)},check(e[pp(0xd8)],T=>e['delete']=T),'удалить\x20файл\x20после\x20бэкапа'),btn('',{'cls':pp(0x1c9),'icon':'x','onClick':()=>{const pW=pp;l[pW(0x1e8)][pW(0x164)](b,0x1),A();}}))));A();const v=select(CSV_HELP[pp(0xc5)](([e])=>e)),V=h(pp(0x146),{'class':pp(0x1f1)},h(pp(0x1ba),{'class':pp(0x98)},icon(pp(0x105)),h('b',pp(0xb7))),h(pp(0xa9),{'class':pp(0x18b)},pp(0x1bf)),h(pp(0xa9),{'class':pp(0x1c7)},CSV_HELP[pp(0xc5)](([e,T,O])=>h('div',{'class':pp(0x207)},h(pp(0x1d4),{'class':pp(0x124)},e),h('code',{'class':pp(0x14f)},T),h(pp(0x1d4),{'class':pp(0x18d)},O),btn('',{'cls':pp(0x1c9),'icon':pp(0xe9),'title':pp(0x1a3),'onClick':()=>copy(T)})))),h(pp(0xa9),{'class':'row\x20mt-s'},v,btn('Добавить\x20CSV…',{'cls':'sm','icon':pp(0xd6),'onClick':async()=>{const pJ=pp,e=await pickFiles({'filters':[{'name':pJ(0x187),'extensions':[pJ(0x1e8)]}],'title':pJ(0xf6)});e[0x0]&&(l['csv']['push']({'browser':v[pJ(0x112)],'path':e[0x0],'delete':!![]}),A());}})),t,h(pp(0xa9),{'class':'tiny\x20muted\x20mt-s'},CSV_IMPORT)),a=input({'value':l[pp(0x1ff)],'placeholder':l['defaultDest'],'cls':pp(0x14f),'onInput':e=>l['dest']=e}),d=input({'type':pp(0x93),'placeholder':pp(0xc6),'autocomplete':pp(0x10f)}),C=input({'type':pp(0x93),'placeholder':pp(0x1e2),'autocomplete':pp(0x10f)}),L=input({'value':l[pp(0xe1)],'placeholder':pp(0x11d),'onInput':e=>l[pp(0xe1)]=e}),w=toggle(l[pp(0x10b)],e=>{const pz=pp;l[pz(0x10b)]=e,Q();}),R=btn(pp(0x108),{'cls':'primary','icon':pp(0x152),'onClick':()=>k()}),N=h(pp(0xa9),{'class':pp(0x1f1)},h(pp(0xa9),{'class':pp(0x1a4)},h('h3',pp(0x1fe))),field(pp(0x11c),h(pp(0xa9),{'class':'row'},a,btn('',{'icon':pp(0x208),'cls':pp(0x106),'onClick':async()=>{const pP=pp,e=await pickFolder();e&&(a[pP(0x112)]=e,l['dest']=e);}}))),h(pp(0xa9),{'class':pp(0xe2)},field(pp(0x1dd),d),field(pp(0x11e),C)),h('div',{'class':pp(0x18d)},pp(0x174)),field('Заметка',L),h(pp(0x129),{'class':pp(0x13f)},w,h(pp(0xa9),h(pp(0xa9),pp(0x192)),h(pp(0xa9),{'class':'tiny\x20muted'},pp(0x14b)))),h('div',{'class':pp(0x97)},R,c));async function k(){const pn=pp;if(!l[pn(0x173)][pn(0x10c)])return toast('Выберите\x20профили','',pn(0x1c4));if(!l['cats'][pn(0x10c)])return toast(pn(0x1b8),'','warning');if(d['value']['length']<0x8)return toast(pn(0xd3),pn(0x13e),pn(0x1c4));if(d[pn(0x112)]!==C[pn(0x112)])return toast(pn(0x110),'','warning');const e=await guard(()=>api['post'](pn(0x13b),{'profiles':[...l[pn(0x173)]],'categories':[...l[pn(0x135)]],'password':d[pn(0x112)],'dest':l[pn(0x1ff)]||null,'incremental':l[pn(0x10b)],'csv':l[pn(0x1e8)],'note':l[pn(0xe1)]||null}));e&&(l['csv']=[],l[pn(0x1ef)]={'running':!![],'label':pn(0x147)},g());}clear(D,K,h(pp(0xa9),{'class':'grid\x20c2\x20bb-top'},Y,G),V,N,j),Q(),g();}async function X(){const pS=p4,H=P,c=(await api['get'](pS(0x8f))[pS(0x203)](()=>[]))['filter'](t=>t[pS(0x1d8)]);if(n(H))return;const Q=input({'value':l[pS(0x1e7)]||'','placeholder':'Файл\x20.omnibak','cls':'grow','onInput':t=>l['archive']=t}),r=c[pS(0x204)]?select([['','Из\x20истории…'],...c['map'](t=>[t[pS(0x13c)],dateTime(t[pS(0x1a6)])+'\x20·\x20'+bytes(t[pS(0x10c)])+pS(0x206)+(t[pS(0x95)]===pS(0x1a2)?pS(0x121):pS(0x1aa))])],'',t=>{const pj=pS;t&&(Q[pj(0x112)]=t,l['archive']=t);}):null,K=input({'type':pS(0x93),'value':l[pS(0xbf)],'placeholder':pS(0x134),'onEnter':()=>G()}),Z=h('div',{'class':pS(0x1a8)}),Y=h(pS(0xa9));async function G(){const pg=pS;l[pg(0x1e7)]=Q[pg(0x112)][pg(0x1da)](),l[pg(0xbf)]=K['value'];if(!l[pg(0x1e7)])return toast(pg(0x190),'','warning');clear(Z,h(pg(0xa9),{'class':pg(0xdf)},'Проверяю\x20пароль\x20и\x20читаю\x20архив…'));const t=await guard(()=>api[pg(0x1c5)](pg(0x1d7),{'file':l[pg(0x1e7)],'password':l[pg(0xbf)]}));l[pg(0x115)]=t;if(!t)return clear(Z);F(Z);}clear(D,h(pS(0xa9),{'class':'card'},h(pS(0xa9),{'class':pS(0x20a)},Q,btn('',{'icon':'folder-open','cls':pS(0x106),'onClick':async()=>{const pm=pS,t=await pickFiles({'filters':[{'name':'Бэкап\x20OmniDesk','extensions':['omnibak']}]});t[0x0]&&(Q[pm(0x112)]=t[0x0],l[pm(0x1e7)]=t[0x0]);}}),r),h(pS(0xa9),{'class':'row\x20mt-s'},K,btn(pS(0xc3),{'cls':pS(0x143),'icon':pS(0xb2),'onClick':G}))),Z,Y);if(l[pS(0x115)]&&l[pS(0x115)][pS(0x13c)]===l[pS(0x1e7)])F(Z);M(Y);}function F(H){const px=p4,c=l['inspected'];c[px(0x13c)]=l[px(0x1e7)];const Q=[];if(!c[px(0x161)])Q[px(0x158)](h(px(0xa9),{'class':'banner\x20warn'},icon(px(0x1e1)),h(px(0xa9),h('b',px(0xa6)+c[px(0x1d0)]+'\x20пользователем\x20'+c[px(0xe8)]+'.\x20'),px(0x1dc))));if(c[px(0x1b2)]?.[px(0x204)])Q[px(0x158)](h('div',{'class':px(0x1fb)},icon(px(0x127)),h(px(0xa9),px(0x10d)+c[px(0x1b2)][px(0x204)]+px(0xf4))));H[px(0x150)](h(px(0xa9),{'class':px(0x1f1)},h(px(0xa9),{'class':px(0x20a)},h('b',{'class':'grow'},px(0x1b5)+dateTime(c['createdAt'])),h('span',{'class':px(0xfb)},c['kind']===px(0x1a2)?px(0x121):px(0x156)),h('span',{'class':px(0xfb)},c[px(0x1d0)]+px(0x206)+c[px(0xe8)])),c[px(0xe1)]?h(px(0xa9),{'class':px(0x18b)},c['note']):null,c[px(0x194)]?.['map'](r=>h(px(0xa9),{'class':px(0x166)},'⚠\x20'+r)),h(px(0xa9),{'class':px(0x1b3)},btn(px(0x1be),{'cls':'sm','icon':px(0x126),'onClick':()=>U(![])}),c[px(0xd9)]?.[px(0x204)]?btn(px(0x12a)+c[px(0xd9)]['length']+')…',{'cls':px(0x20c),'icon':'key-round','onClick':()=>U(!![])}):null)),...Q,...c['profiles']['map'](r=>f(r)));}async function U(H){const pX=p4,c=l['inspected'];if(H&&!await confirmDialog(pX(0x103),{'ok':'Извлечь'}))return;const Q=await pickFolder('Куда\x20извлечь');if(!Q)return;const K=await guard(()=>api[pX(0x1c5)]('/bbackup/extract',{'file':c[pX(0x13c)],'password':l[pX(0xbf)],'dest':Q,'passwords':H}));if(!K)return;toast(pX(0x163),K[pX(0x154)]+pX(0x1af),pX(0x145));if(H)window[pX(0xd4)][pX(0x15e)](pX(0x201),K[pX(0x1ff)]),modal({'title':pX(0xde),'icon':pX(0x105),'body':h('div',{'class':pX(0x214)},CSV_IMPORT),'actions':[{'label':'Понятно','primary':!![]}]});else window[pX(0xd4)][pX(0x15e)]('shell:open',K[pX(0x1cd)]);}function f(H){const pF=p4,c=H[pF(0x1f5)]||{},Q=(r,K)=>h(pF(0xa9),{'class':pF(0xf3)},h(pF(0xa9),{'class':'label'},r),h('div',{'class':'value'},num(K)));return h('div',{'class':'card'},h('div',{'class':pF(0x1a4)},bicon(H[pF(0x1cf)]),h('h3',plabel(H)),H[pF(0x16e)]?null:h('span',{'class':pF(0xfb)},pF(0xf9)),H['keyMatches']===![]?h('span',{'class':pF(0xaa),'title':pF(0xb0)},pF(0x191)):null),h(pF(0xa9),{'class':pF(0x1ed)},Q(pF(0x99),c[pF(0xcd)]),Q(pF(0xa0),c['tabs']),Q(pF(0xdd),c['history']),Q(pF(0xcc),c[pF(0x159)])),h(pF(0xa9),{'class':pF(0xe6)},H['categories'][pF(0xc5)](r=>h('span',{'class':'chip'},l[pF(0x1bc)][pF(0x18e)](K=>K['id']===r)?.[pF(0xd7)]||r))),H['skipped']?.[pF(0x204)]?h(pF(0xa9),{'class':pF(0x166)},pF(0x151)+H['skipped'][pF(0xc5)](r=>r['p'])[pF(0x94)](',\x20')):null,H['tabsNote']?h(pF(0xa9),{'class':'tiny\x20muted\x20mt-s'},H['tabsNote']):null,H[pF(0x197)]?.[pF(0xc5)](r=>h(pF(0xa9),{'class':pF(0x166)},r)),h('div',{'class':pF(0x1b1)},btn(pF(0x1f6),{'cls':pF(0x12e),'icon':pF(0x1df),'onClick':()=>i(H)}),H['tabs']?.[pF(0x141)]?.[pF(0x204)]?btn(pF(0x18f)+c[pF(0x171)]+')…',{'cls':'sm','icon':pF(0x136),'onClick':()=>I(H)}):null,H[pF(0x159)]?.[pF(0x204)]?btn('Расширения',{'cls':'sm\x20ghost','icon':'puzzle','onClick':()=>u(H)}):null));}async function i(H){const pU=p4;if(!l[pU(0x1d3)][pU(0x204)])await guard(()=>z(![]));const c=new Set(H['categories']),Q=h(pU(0xa9),{'class':pU(0x1a8)},H[pU(0x1bc)][pU(0xc5)](d=>{const pf=pU,C=l[pf(0x1bc)]['find'](L=>L['id']===d);return h(pf(0x129),{'class':pf(0x207)},check(!![],L=>L?c[pf(0x1bd)](d):c[pf(0xd8)](d)),C?.[pf(0xd7)]||d,C?.[pf(0x1eb)]?h(pf(0x1d4),{'class':pf(0x18d)},pf(0x1c0)):null);})),r=l[pU(0x1d3)][pU(0x1a0)](d=>d['family']===H['family']),K=r[pU(0xc5)](d=>[d[pU(0x1d5)],plabel(d)+(d[pU(0x1d5)]===H[pU(0x1d5)]?pU(0x114):'')]);let Z='same';const Y=select(K,r['find'](d=>d[pU(0x1d5)]===H[pU(0x1d5)])?.[pU(0x1d5)]||K[0x0]?.[0x0]),G=[...new Map(l[pU(0x1d3)]['filter'](d=>d[pU(0xb1)]===H[pU(0xb1)])[pU(0xc5)](d=>[d[pU(0x1cf)],d['browser']]))['entries']()];if(!G['some'](([d])=>d===H['browserId']))G[pU(0x8e)]([H[pU(0x1cf)],H[pU(0x1c2)]]);const t=select(G,H[pU(0x1cf)]),A=input({'value':H[pU(0x153)]+pU(0x138)}),v=toggle(![]),V=h('div'),a=()=>clear(V,Z===pU(0x202)?field(pU(0x1cb),Y):null,Z===pU(0xdc)?h(pU(0xa9),{'class':pU(0xe2)},field('Браузер',t),field(pU(0x195),A)):null,Z===pU(0x111)?h(pU(0xa9),{'class':'tiny\x20muted'},H[pU(0x16e)]?pU(0xeb):'Профиля\x20на\x20этом\x20ПК\x20нет\x20—\x20он\x20будет\x20создан.'):null);a(),modal({'title':'Восстановить:\x20'+plabel(H),'icon':'archive-restore','wide':!![],'body':[field(pU(0x1ec),Q),field(pU(0x20d),seg([['same',pU(0x16b)],[pU(0x202),'В\x20другой\x20профиль'],['new',pU(0xae)]],Z,d=>{Z=d,a();})),V,H[pU(0xb1)]===pU(0x13a)?h('label',{'class':pU(0x13f)},v,h('div',h(pU(0xa9),pU(0x1e0)),h(pU(0xa9),{'class':pU(0x18d)},'Нужно,\x20только\x20если\x20пароли\x20и\x20cookies\x20не\x20открываются\x20после\x20восстановления\x20(например,\x20браузер\x20переустанавливали).\x20Пароли\x20других\x20профилей,\x20сохранённые\x20после\x20бэкапа,\x20перестанут\x20открываться;\x20откат\x20вернёт\x20всё\x20как\x20было.'))):null,h(pU(0xa9),{'class':pU(0xbb)},icon('shield-check'),h(pU(0xa9),pU(0xf8)))],'actions':[{'label':'Отмена'},{'label':pU(0x1f8),'primary':!![],'onClick':async()=>{const pi=pU;if(!c[pi(0x10c)])throw new Error(pi(0xbe));const d=await api['post'](pi(0x137),{'file':l['inspected'][pi(0x13c)],'password':l[pi(0xbf)],'profile':H[pi(0x1d5)],'mode':Z,'target':Z===pi(0x202)?Y['value']:null,'browserId':Z===pi(0xdc)?t[pi(0x112)]:null,'newName':Z===pi(0xdc)?A['value']:null,'categories':[...c],'replaceKey':v['input'][pi(0xca)]});l['profiles']=[],s(d);}}]});}function s(H){const ps=p4;modal({'title':ps(0x178),'icon':ps(0x170),'wide':!![],'body':[h(ps(0xa9),{'class':ps(0x214)},H[ps(0x1c2)]+ps(0x206)+H['profile']+ps(0xa1)+H[ps(0x17d)]+ps(0x19e)+H['moved']+ps(0x1c6)),h(ps(0xa9),{'class':ps(0x166)},H['target']),H['warnings']?.['length']?h(ps(0xa9),{'class':'col\x20mt-s'},H[ps(0x194)]['map'](c=>h(ps(0xa9),{'class':'banner\x20warn'},icon(ps(0x168)),h(ps(0xa9),c)))):null],'actions':[{'label':ps(0xf1),'onClick':async()=>{const pM=ps;await api['post']('/bbackup/undo',{'undo':H[pM(0x1ad)]}),toast(pM(0x1f7),'',pM(0x145)),S();}},{'label':ps(0xad),'primary':!![],'onClick':()=>S()}]});}async function M(H){const pI=p4,c=await api[pI(0x19b)](pI(0x1fd))[pI(0x203)](()=>[]);if(!c['length'])return clear(H);clear(H,h(pI(0xa9),{'class':'card'},h(pI(0xa9),{'class':pI(0x1a4)},h('h3',pI(0xce))),c[pI(0x132)](0x0,0xa)[pI(0xc5)](Q=>h(pI(0xa9),{'class':pI(0x139)},icon(pI(0x18a)),h('span',{'class':pI(0x14f)},Q[pI(0x1c2)]+'\x20—\x20'+relTime(Q['createdAt'])),h(pI(0x1d4),{'class':'tiny\x20muted'},'заменено\x20'+Q[pI(0x1ca)]+pI(0x1ab)+Q[pI(0xe4)]),btn(pI(0xf1),{'cls':'sm\x20ghost','onClick':async()=>{const pu=pI;if(!await confirmDialog(pu(0x1ac)+Q[pu(0x1c2)]+pu(0x9b)))return;if(await guard(()=>api[pu(0x1c5)](pu(0x1fd),{'undo':Q['dir']}),'Откат\x20выполнен'))M(H);}})))));}async function I(H){const pq=p4;if(!l[pq(0x1d3)]['length'])await guard(()=>z(![]));const c=new Set(),Q=Z=>/^(https?|ftp|file):/i['test'](Z),r=h(pq(0xa9),{'class':pq(0x12d)},H[pq(0x171)][pq(0x141)]['map']((Z,Y)=>{const py=pq,G=Z['tabs'][py(0xc5)](A=>{const pH=py;if(Q(A[pH(0x1e3)]))c['add'](A[pH(0x1e3)]);return h(pH(0x129),{'class':['row\x20small\x20bb-tab',!Q(A['url'])&&pH(0x13d)]},check(Q(A[pH(0x1e3)]),V=>V?c[pH(0x1bd)](A['url']):c[pH(0xd8)](A['url'])),A['pinned']?icon(pH(0x17c)):null,h('span',{'class':'grow\x20ellipsis','title':A[pH(0x1e3)]},A[pH(0xd7)]||A['url']),h('span',{'class':pH(0xe0)},A['url']));});return h('details',{'open':Y<0x3},h('summary',h('b','Окно\x20'+(Y+0x1)),h(py(0x1d4),{'class':py(0x18d)},'\x20·\x20'+Z['tabs']['length']+py(0xc9))),G);})),K=select([[pq(0x104),pq(0xaf)],...l[pq(0x1d3)][pq(0x1a0)](Z=>Z[pq(0xd0)])[pq(0xc5)](Z=>[Z['key'],plabel(Z)])],l[pq(0x1d3)]['find'](Z=>Z[pq(0x1d5)]===H[pq(0x1d5)]&&Z[pq(0xd0)])?.['key']||'default');modal({'title':'Вкладки:\x20'+plabel(H),'icon':pq(0x136),'wide':!![],'body':[H['tabs'][pq(0xed)]?h(pq(0xa9),{'class':'tiny\x20muted'},pq(0xff)+dateTime(H[pq(0x171)]['sourceDate'])):null,H[pq(0x171)][pq(0xe1)]?h(pq(0xa9),{'class':pq(0x18d)},H['tabs'][pq(0xe1)]):null,r,field(pq(0x1f2),K),h(pq(0xa9),{'class':pq(0x18d)},'Служебные\x20страницы\x20браузера\x20(chrome://,\x20about:)\x20не\x20открываются.')],'actions':[{'label':'Скопировать\x20ссылки','onClick':()=>{const pc=pq;return copy([...c]['join']('\x0a'),pc(0x188)),![];}},{'label':pq(0xc3),'primary':!![],'onClick':async()=>{const pQ=pq;if(!c[pQ(0x10c)])throw new Error(pQ(0x212));if(c[pQ(0x10c)]>0x28&&!await confirmDialog(pQ(0xc1)+c[pQ(0x10c)]+pQ(0x162)))return![];const Z=await api['post']('/bbackup/launch',{'target':K[pQ(0x112)],'urls':[...c],'newWindow':!![]});toast(pQ(0x17f),String(Z['opened']),pQ(0x145));}}]});}function u(H){const pr=p4;modal({'title':pr(0x213)+plabel(H),'icon':pr(0x9c),'wide':!![],'body':[h(pr(0xa9),{'class':pr(0x18d)},'Сами\x20расширения\x20и\x20их\x20данные\x20восстанавливаются\x20вместе\x20с\x20категорией\x20«Расширения».\x20В\x20другом\x20браузере\x20их\x20можно\x20поставить\x20заново\x20по\x20ссылкам:'),h(pr(0xa9),{'class':pr(0xab)},H['extensions'][pr(0xc5)](c=>h('div',{'class':pr(0x139)},icon(pr(0x9c)),h(pr(0x1d4),{'class':'grow'},c[pr(0x153)],h(pr(0x1d4),{'class':pr(0x18d)},'\x20\x20'+(c[pr(0xd1)]||'')+(c[pr(0x1d1)]?'':pr(0xf0)))),c[pr(0x1e3)]?btn(pr(0x15a),{'cls':'sm\x20ghost','icon':'external-link','onClick':()=>window[pr(0xd4)]['invoke']('shell:external',c[pr(0x1e3)])}):h(pr(0x1d4),{'class':'tiny\x20muted'},'распакованное'))))],'actions':[{'label':'Закрыть','primary':!![]}]});}async function q(){const pK=p4,H=P,[Q]=await Promise[pK(0x1d2)]([api[pK(0x19b)]('/bbackup/config'),l[pK(0x1d3)]['length']?null:z(![])]);if(n(H))return;const r=structuredClone(Q),K=toggle(r[pK(0x1d1)]),Z=seg([['daily','Каждый\x20день'],[pK(0x1b6),'Раз\x20в\x20неделю']],r['frequency'],B=>{const pZ=pK;r[pZ(0x1cc)]=B,t[pZ(0x169)][pZ(0x14e)]('hidden',B!==pZ(0x1b6));}),Y=select(Array['from']({'length':0x18},(B,e)=>[e,String(e)[pK(0x184)](0x2,'0')+pK(0x102)]),r['hour']),G=select(WEEKDAYS,r[pK(0x1fa)]),t=field('День\x20недели',G);t['classList'][pK(0x14e)](pK(0x177),r[pK(0x1cc)]!==pK(0x1b6));const A=input({'type':'number','value':r['keep'],'min':0x1,'style':{'width':'90px'}}),v=input({'type':pK(0x122),'value':r[pK(0x179)],'min':0x1,'style':{'width':'90px'}}),V=toggle(r['incremental']),a=input({'value':r['dest']||'','placeholder':l[pK(0xb9)],'cls':'grow'}),d=input({'type':pK(0x93),'placeholder':r[pK(0xb4)]?pK(0x16d):'Пароль\x20архива\x20(от\x208\x20символов)','autocomplete':pK(0x10f)}),C=new Set(r[pK(0x1d3)]),L=new Set(r['categories']['length']?r[pK(0x1bc)]:l[pK(0x1bc)][pK(0xc5)](B=>B['id'])),w=h(pK(0xa9),{'class':pK(0x1a8)},h(pK(0xa9),{'class':pK(0x18d)},pK(0xf2)),l[pK(0x1d3)]['map'](B=>h(pK(0x129),{'class':pK(0x207)},check(C[pK(0x196)](B['key']),e=>e?C[pK(0x1bd)](B[pK(0x1d5)]):C['delete'](B[pK(0x1d5)])),bicon(B[pK(0x1cf)]),plabel(B)))),R=h(pK(0xa9),{'class':pK(0x1a8)},l[pK(0x1bc)][pK(0xc5)](B=>h('label',{'class':pK(0x207)},check(L[pK(0x196)](B['id']),e=>e?L['add'](B['id']):L['delete'](B['id'])),B[pK(0xd7)]))),N=()=>({...r,'enabled':K['input']['checked'],'hour':+Y['value'],'weekday':+G[pK(0x112)],'keep':+A['value']||0x7,'fullEvery':+v[pK(0x112)]||0x7,'incremental':V[pK(0x172)]['checked'],'dest':a[pK(0x112)]['trim']()||null,'profiles':[...C],'categories':[...L]}),k=async()=>{const pY=pK,B=await guard(()=>api[pY(0x1e5)]('/bbackup/config',{'config':N(),'password':d[pY(0x112)]||null}),pY(0x183));if(B)S();return B;};clear(D,h(pK(0xa9),{'class':'card'},h(pK(0x129),{'class':pK(0x98)},K,h('b','Автоматический\x20бэкап'),h(pK(0x1d4),{'class':pK(0x14f)}),Q[pK(0x1d1)]&&Q['nextRun']?h('span',{'class':pK(0x19f)},pK(0x199)+dateTime(Q['nextRun'])):null),Q['lastRun']?h(pK(0xa9),{'class':pK(0x166)},pK(0x209)+dateTime(Q['lastRun'])+'\x20—\x20'+(Q[pK(0x140)]||'')):null,h(pK(0xa9),{'class':'row\x20wrap\x20mt'},Z,field(pK(0x193),Y),t),h(pK(0xa9),{'class':'tiny\x20muted'},pK(0xba)),field('Папка',h('div',{'class':pK(0x98)},a,btn('',{'icon':pK(0x208),'cls':'icon','onClick':async()=>{const pG=pK,B=await pickFolder();if(B)a[pG(0x112)]=B;}}))),field(pK(0x134),d,pK(0xb3)),h(pK(0xa9),{'class':pK(0x20a)},field(pK(0xa8),A),h(pK(0x129),{'class':pK(0x207)},V,'Инкрементальные'),field(pK(0x9e),v)),h(pK(0xa9),{'class':pK(0x18d)},pK(0x1f9)),h(pK(0xa9),{'class':'grid\x20c2\x20mt'},field(pK(0x19d),w),field(pK(0xee),R)),h(pK(0xa9),{'class':pK(0x97)},btn(pK(0x149),{'cls':pK(0x143),'icon':'save','onClick':k}),btn(pK(0x1a5),{'icon':pK(0x120),'onClick':async()=>{const pt=pK;if(await k()){const B=await guard(()=>api[pt(0x1c5)](pt(0x101)));B&&(l[pt(0xa2)]='backup',W['set'](pt(0x1f3)),l['progress']={'running':!![],'auto':!![]},S());}}}))));}async function y(){const pA=p4,H=P,c=await guard(()=>api['get'](pA(0x8f)));if(!c||n(H))return;const Q=c[pA(0x1a0)](r=>r['exists'])['reduce']((r,K)=>r+K[pA(0x10c)],0x0);clear(D,h(pA(0xa9),{'class':pA(0x98)},h('div',{'class':pA(0x181)},'Архивов:\x20'+c[pA(0x204)]+pA(0x160)+bytes(Q)),btn('Найти\x20архивы\x20в\x20папке…',{'cls':'sm','icon':'folder-search','onClick':async()=>{const ph=pA,K=await pickFolder();if(K){const Z=await guard(()=>api[ph(0x1c5)]('/bbackup/scan-folder',{'path':K}));Z&&(toast('Найдено\x20новых',String(Z[ph(0x148)]),ph(0x145)),S());}}})),c[pA(0x204)]?h(pA(0xa9),{'class':'card','style':{'padding':0x0}},h(pA(0xd2),{'class':pA(0xd2)},h(pA(0x157),h('tr',h('th',pA(0x1f0)),h('th',pA(0x125)),h('th',pA(0x19d)),h('th',{'class':pA(0x1f4)},'Размер'),h('th',''))),h('tbody',c[pA(0xc5)](r=>h('tr',{'class':r[pA(0x1d8)]?'':pA(0x13d)},h('td',{'class':'small\x20nowrap'},dateTime(r[pA(0x1a6)]),r['auto']?h(pA(0xa9),{'class':pA(0x18d)},pA(0x144)):null),h('td',h('span',{'class':'badge\x20'+(r['kind']==='full'?pA(0x180):'')},r[pA(0x95)]==='full'?pA(0x121):'инкр.'),r[pA(0x92)]?h(pA(0x1d4),{'class':pA(0xaa),'title':pA(0xec)},pA(0xdb)+r['skipped']):null,r[pA(0x1d8)]?null:h('span',{'class':pA(0xc2)},pA(0x12c))),h('td',{'class':pA(0x214)},r[pA(0x1d3)]?.[pA(0x94)](',\x20')||r[pA(0xe1)]||'—'),h('td',{'class':pA(0xfc)},bytes(r[pA(0x10c)])),h('td',{'class':pA(0x1b4)},r[pA(0x1d8)]?btn('',{'cls':'sm\x20ghost\x20icon','icon':'archive-restore','title':pA(0x1f8),'onClick':()=>J(pA(0x11b),{'file':r['file']})}):null,r['exists']?btn('',{'cls':pA(0x1c9),'icon':pA(0x208),'title':pA(0x133),'onClick':()=>window[pA(0xd4)][pA(0x15e)](pA(0xb6),r[pA(0x13c)])}):null,btn('',{'cls':pA(0x14a),'icon':pA(0x16f),'title':pA(0x14d),'onClick':async()=>{const pv=pA,K=r[pv(0x1d8)]&&await confirmDialog(pv(0x1d9)+bytes(r['size'])+pv(0xb5),{'danger':!![],'ok':'Удалить\x20файл'});if(!K&&r[pv(0x1d8)])return;if(await guard(()=>api[pv(0x186)](pv(0xe3)+r['id']+(K?pv(0x19c):''))))S();}}))))))):empty(pA(0x116),pA(0x189),'Создайте\x20первый\x20на\x20вкладке\x20«Бэкап»'));}api['on'](p4(0x109),H=>{const pV=p4;l[pV(0x1ef)]=H;if(l[pV(0xa2)]===pV(0x1f3))g();if(!H[pV(0xa7)]&&H[pV(0x9d)]&&l[pV(0xa2)]===pV(0x116))S();}),api['on'](p4(0x91),()=>{const pa=p4;if(l[pa(0xa2)]===pa(0x116))S();}),l[p4(0x1ef)]=await api[p4(0x19b)](p4(0x123))[p4(0x203)](()=>null),S();},'show'(o){const pd=p2;if(o?.[pd(0xa2)])this['go']?.(o['tab'],o);}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toast,
+  toggle,
+  tabs,
+  seg,
+  select,
+  input,
+  field,
+  modal,
+  confirmDialog,
+  copy,
+  bytes,
+  dateTime,
+  relTime,
+  num,
+  progress,
+  empty,
+  pickFolder,
+  pickFiles,
+} from '../ui.js';
+const BROWSER_ICONS = {
+    chrome: 'aperture',
+    edge: 'globe',
+    yandex: 'globe',
+    firefox: 'flame',
+    operagx: 'gamepad-2',
+    opera: 'circle',
+    brave: 'shield',
+    vivaldi: 'globe',
+  },
+  WEEKDAYS = [
+    [1, 'понедельник'],
+    [2, 'вторник'],
+    [3, 'среда'],
+    [4, 'четверг'],
+    [5, 'пятница'],
+    [6, 'суббота'],
+    [0, 'воскресенье'],
+  ],
+  CSV_HELP = [
+    ['Google Chrome', 'chrome://password-manager/settings', '«Экспортировать пароли» → «Скачать файл»'],
+    ['Microsoft Edge', 'edge://wallet/passwords', '⋯ → «Экспорт паролей»'],
+    ['Яндекс Браузер', 'browser://passwords', '⋯ вверху списка → «Экспорт паролей»'],
+    ['Opera / Opera GX', 'opera://settings/passwords', '⋮ у «Сохранённые пароли» → «Экспорт паролей»'],
+    ['Brave', 'brave://password-manager/settings', '«Экспортировать пароли»'],
+    ['Vivaldi', 'vivaldi://settings/passwords', '«Экспорт паролей»'],
+    ['Firefox', 'about:logins', '⋯ → «Экспорт паролей»'],
+  ],
+  CSV_IMPORT =
+    'Импорт на новом ПК: Chrome / Brave — chrome://password-manager/settings → «Импорт паролей»; Edge — edge://wallet/passwords → «Импорт»; Яндекс — browser://passwords → ⋯ → «Импорт»; Opera — opera://settings/passwords → «Импорт»; Firefox — about:logins → ⋯ → «Импорт из файла». После импорта удалите CSV.',
+  plabel = (o) => o.browser + ' · ' + o.name,
+  bicon = (o) => icon(BROWSER_ICONS[o] || 'globe'),
+  check = (o, l) => {
+    const D = h('input', {
+      type: 'checkbox',
+      checked: o,
+    });
+    D.addEventListener('change', () => l?.(D.checked));
+    return D;
+  };
+export default {
+  async mount(root) {
+    const l = {
+        tab: 'backup',
+        profiles: [],
+        categories: [],
+        defaultDest: '',
+        sel: new Set(),
+        cats: new Set(),
+        csv: [],
+        dest: '',
+        incremental: false,
+        note: '',
+        progress: null,
+        archive: null,
+        archivePwd: '',
+        inspected: null,
+      },
+      D = h('div', {
+        class: 'col bb',
+      }),
+      W = tabs(
+        [
+          ['backup', 'Бэкап', 'hard-drive-download'],
+          ['restore', 'Восстановление', 'archive-restore'],
+          ['schedule', 'Расписание', 'calendar-clock'],
+          ['history', 'История', 'history'],
+        ],
+        l.tab,
+        (H) => {
+          l.tab = H;
+          S();
+        }
+      ),
+      J = (H, c) => {
+        l.tab = H;
+        W.set(H);
+        if (c?.file) l.archive = c.file;
+        S();
+      };
+    this.go = J;
+    clear(
+      root,
+      pageHead(
+        'archive',
+        'Бэкап браузеров',
+        'Закладки, вкладки, история, расширения, настройки, пароли и cookies всех браузеров — в один зашифрованный архив',
+        []
+      ),
+      W,
+      D
+    );
+    async function z(H = true) {
+      const c = await api.get('/bbackup/profiles?sizes=' + H);
+      l.profiles = c.profiles;
+      l.categories = c.categories;
+      l.defaultDest = c.defaultDest;
+      if (!l.sel.size) c.profiles.forEach((Q) => l.sel.add(Q.key));
+      if (!l.cats.size) c.categories.forEach((Q) => l.cats.add(Q.id));
+      for (const Q of [...l.sel]) if (!c.profiles.some((K) => K.key === Q)) l.sel.delete(Q);
+    }
+    let P = 0;
+    const n = (H) => H !== P;
+    function S() {
+      P++;
+      if (l.tab === 'backup') x();
+      else {
+        if (l.tab === 'restore') X();
+        else {
+          if (l.tab === 'schedule') S();
+          else S();
+        }
+      }
+    }
+    const j = h('div');
+    function g() {
+      const progress2 = l.progress;
+      if (!progress2 || (!progress2.running && !progress2.result && !progress2.error)) return clear(j);
+      if (progress2.running) {
+        const Q = progress2.totalBytes ? (progress2.bytes / progress2.totalBytes) * 100 : 0;
+        return clear(
+          j,
+          h(
+            'div',
+            {
+              class: 'card',
+            },
+            h(
+              'div',
+              {
+                class: 'row between',
+              },
+              h('b', progress2.auto ? 'Бэкап по расписанию…' : 'Идёт бэкап…'),
+              btn('Отменить', {
+                cls: 'sm ghost',
+                icon: 'x',
+                onClick: () => api.post('/bbackup/cancel'),
+              })
+            ),
+            h(
+              'div',
+              {
+                class: 'small dim mt-s',
+              },
+              progress2.label || '…'
+            ),
+            h(
+              'div',
+              {
+                class: 'mt-s',
+              },
+              progress(Q, 'ok')
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted mt-s',
+              },
+              num(progress2.done) +
+                ' из ' +
+                num(progress2.total) +
+                ' файлов · ' +
+                bytes(progress2.bytes) +
+                ' из ' +
+                bytes(progress2.totalBytes)
+            )
+          )
+        );
+      }
+      if (progress2.error)
+        return clear(
+          j,
+          h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('alert-triangle'),
+            h('div', h('b', 'Бэкап не выполнен: '), progress2.error)
+          )
+        );
+      const result = progress2.result;
+      clear(
+        j,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            icon('check-circle-2'),
+            h(
+              'b',
+              {
+                class: 'grow',
+              },
+              'Готово: ' + bytes(result.size)
+            ),
+            h(
+              'span',
+              {
+                class: 'badge ' + (result.kind === 'full' ? 'accent' : ''),
+              },
+              result.kind === 'full' ? 'полный' : 'инкрементальный'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'small dim mt-s',
+            },
+            'Файлов в бэкапе: ' + num(result.files) + ', записано новых: ' + num(result.stored)
+          ),
+          result.skipped
+            ? h(
+                'div',
+                {
+                  class: 'banner warn mt-s',
+                },
+                icon('lock'),
+                h(
+                  'div',
+                  'Пропущено ' +
+                    result.skipped +
+                    ' файлов — их держит открытый браузер (обычно cookies и текущая сессия). Для полной копии закройте браузер и повторите.'
+                )
+              )
+            : null,
+          result.warnings?.map((K) =>
+            h(
+              'div',
+              {
+                class: 'tiny muted mt-s',
+              },
+              '⚠ ' + K
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row mt-s wrap',
+            },
+            btn('Показать в папке', {
+              cls: 'sm',
+              icon: 'folder-open',
+              onClick: () => window.omni.invoke('shell:show', result.file),
+            }),
+            btn('Открыть в «Восстановлении»', {
+              cls: 'sm ghost',
+              icon: 'archive-restore',
+              onClick: () =>
+                J('restore', {
+                  file: result.file,
+                }),
+            })
+          )
+        )
+      );
+    }
+    let m;
+    async function x() {
+      const H = P;
+      if (!l.profiles.length) {
+        clear(
+          D,
+          h(
+            'div',
+            {
+              class: 'card muted',
+            },
+            'Ищу браузеры и считаю размер профилей…'
+          )
+        );
+        await guard(() => z());
+        if (n(H)) return;
+      }
+      if (!l.profiles.length)
+        return clear(
+          D,
+          empty(
+            'globe',
+            'Браузеры не найдены',
+            'Поддерживаются Chrome, Edge, Яндекс, Opera / Opera GX, Brave, Vivaldi, Chromium и Firefox.'
+          )
+        );
+      const c = h('div', {
+          class: 'small dim',
+        }),
+        Q = () => {
+          let B = 0;
+          for (const e of l.profiles)
+            if (l.sel.has(e.key)) {
+              for (const b of l.cats) B += e.sizes?.[b] || 0;
+            }
+          clear(
+            c,
+            'Будет сохранено примерно ' +
+              bytes(B) +
+              ' (в архиве меньше — данные сжимаются)' +
+              (l.incremental ? '; инкрементальный запишет только изменившиеся файлы' : '')
+          );
+        },
+        r = l.profiles.filter((B) => B.running && l.sel.has(B.key)),
+        K = r.length
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('lock'),
+              h(
+                'div',
+                h('b', [...new Set(r.map((B) => B.browser))].join(', ') + ' сейчас открыт. '),
+                'Бэкап пройдёт, но cookies и текущую сессию браузер держит занятыми — они будут пропущены. Для полной копии закройте браузер (и в трее) и нажмите «Проверить снова».',
+                h(
+                  'div',
+                  {
+                    class: 'mt-s',
+                  },
+                  btn('Проверить снова', {
+                    cls: 'sm',
+                    icon: 'refresh-cw',
+                    onClick: async () => {
+                      await guard(() => z());
+                      S();
+                    },
+                  })
+                )
+              )
+            )
+          : null,
+        Z = {};
+      for (const B of l.profiles) (Z[B.browser] ||= []).push(B);
+      const Y = h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            h('h3', 'Профили')
+          ),
+          Object.entries(Z).map(([e, T]) =>
+            h(
+              'div',
+              {
+                class: 'bb-group',
+              },
+              h(
+                'div',
+                {
+                  class: 'row small dim',
+                },
+                bicon(T[0].browserId),
+                h('b', e),
+                T[0].running
+                  ? h(
+                      'span',
+                      {
+                        class: 'badge warn',
+                      },
+                      'открыт'
+                    )
+                  : null,
+                T[0].exe
+                  ? null
+                  : h(
+                      'span',
+                      {
+                        class: 'badge',
+                      },
+                      'программа не найдена'
+                    )
+              ),
+              T.map((O) =>
+                h(
+                  'label',
+                  {
+                    class: 'row bb-line',
+                  },
+                  check(l.sel.has(O.key), (p0) => {
+                    p0 ? l.sel.add(O.key) : l.sel.delete(O.key);
+                    Q();
+                  }),
+                  h(
+                    'span',
+                    {
+                      class: 'grow',
+                    },
+                    O.name,
+                    O.profileDir
+                      ? h(
+                          'span',
+                          {
+                            class: 'tiny muted',
+                          },
+                          '  ' + O.profileDir
+                        )
+                      : null
+                  ),
+                  h(
+                    'span',
+                    {
+                      class: 'tiny muted',
+                    },
+                    O.total != null ? bytes(O.total) : ''
+                  )
+                )
+              )
+            )
+          )
+        ),
+        G = h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            h('h3', 'Что сохранить')
+          ),
+          l.categories.map((e) => {
+            let b = 0;
+            for (const T of l.profiles) if (l.sel.has(T.key)) b += T.sizes?.[e.id] || 0;
+            return h(
+              'label',
+              {
+                class: 'row bb-line',
+              },
+              check(l.cats.has(e.id), (O) => {
+                O ? l.cats.add(e.id) : l.cats.delete(e.id);
+                Q();
+              }),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                h(
+                  'div',
+                  e.title,
+                  e.secret
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge',
+                          style: {
+                            marginLeft: '6px',
+                          },
+                        },
+                        icon('lock'),
+                        'зашифровано браузером'
+                      )
+                    : null
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  e.hint
+                )
+              ),
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                bytes(b)
+              )
+            );
+          }),
+          h(
+            'div',
+            {
+              class: 'tiny muted mt-s',
+            },
+            'Сохранённые пароли и cookies копируются в зашифрованном виде: они откроются в том же браузере под той же учётной записью Windows. Пароли Firefox переносятся и на другой ПК (logins.json + key4.db).'
+          )
+        ),
+        t = h('div', {
+          class: 'col',
+        }),
+        A = () =>
+          clear(
+            t,
+            l.csv.map((e, b) =>
+              h(
+                'div',
+                {
+                  class: 'row small',
+                },
+                icon('file-key'),
+                h(
+                  'span',
+                  {
+                    class: 'grow ellipsis',
+                  },
+                  e.browser + ': ' + e.path
+                ),
+                h(
+                  'label',
+                  {
+                    class: 'row tiny nowrap',
+                  },
+                  check(e.delete, (T) => (e.delete = T)),
+                  'удалить файл после бэкапа'
+                ),
+                btn('', {
+                  cls: 'sm ghost icon',
+                  icon: 'x',
+                  onClick: () => {
+                    l.csv.splice(b, 1);
+                    A();
+                  },
+                })
+              )
+            )
+          );
+      A();
+      const v = select(CSV_HELP.map(([e]) => e)),
+        V = h(
+          'details',
+          {
+            class: 'card',
+          },
+          h(
+            'summary',
+            {
+              class: 'row',
+            },
+            icon('key-round'),
+            h('b', 'Пароли для переноса на другой ПК (CSV)')
+          ),
+          h(
+            'div',
+            {
+              class: 'small dim mt-s',
+            },
+            'Зашифрованные пароли Chromium не откроются на другом компьютере или под другим пользователем Windows. Выгрузите их из самого браузера в CSV и добавьте сюда — файл попадёт в зашифрованный архив.'
+          ),
+          h(
+            'div',
+            {
+              class: 'bb-help mt-s',
+            },
+            CSV_HELP.map(([e, T, O]) =>
+              h(
+                'div',
+                {
+                  class: 'row small',
+                },
+                h(
+                  'span',
+                  {
+                    class: 'bb-hb',
+                  },
+                  e
+                ),
+                h(
+                  'code',
+                  {
+                    class: 'grow',
+                  },
+                  T
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  O
+                ),
+                btn('', {
+                  cls: 'sm ghost icon',
+                  icon: 'copy',
+                  title: 'Скопировать адрес — вставьте в адресную строку браузера',
+                  onClick: () => copy(T),
+                })
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row mt-s',
+            },
+            v,
+            btn('Добавить CSV…', {
+              cls: 'sm',
+              icon: 'plus',
+              onClick: async () => {
+                const e = await pickFiles({
+                  filters: [
+                    {
+                      name: 'CSV',
+                      extensions: ['csv'],
+                    },
+                  ],
+                  title: 'CSV с паролями',
+                });
+                e[0] &&
+                  (l.csv.push({
+                    browser: v.value,
+                    path: e[0],
+                    delete: true,
+                  }),
+                  A());
+              },
+            })
+          ),
+          t,
+          h(
+            'div',
+            {
+              class: 'tiny muted mt-s',
+            },
+            CSV_IMPORT
+          )
+        ),
+        a = input({
+          value: l.dest,
+          placeholder: l.defaultDest,
+          cls: 'grow',
+          onInput: (e) => (l.dest = e),
+        }),
+        d = input({
+          type: 'password',
+          placeholder: 'Пароль архива (от 8 символов)',
+          autocomplete: 'new-password',
+        }),
+        C = input({
+          type: 'password',
+          placeholder: 'Повторите пароль',
+          autocomplete: 'new-password',
+        }),
+        L = input({
+          value: l.note,
+          placeholder: 'Заметка (необязательно)',
+          onInput: (e) => (l.note = e),
+        }),
+        w = toggle(l.incremental, (e) => {
+          l.incremental = e;
+          Q();
+        }),
+        R = btn('Создать бэкап', {
+          cls: 'primary',
+          icon: 'hard-drive-download',
+          onClick: () => k(),
+        }),
+        N = h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            h('h3', 'Архив')
+          ),
+          field(
+            'Куда сохранить',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              a,
+              btn('', {
+                icon: 'folder-open',
+                cls: 'icon',
+                onClick: async () => {
+                  const e = await pickFolder();
+                  e && ((a.value = e), (l.dest = e));
+                },
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2',
+            },
+            field('Пароль', d),
+            field('Ещё раз', C)
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'AES-256-GCM, ключ из пароля через PBKDF2-SHA256 (600 000 итераций). Пароль нигде не сохраняется — без него архив не открыть.'
+          ),
+          field('Заметка', L),
+          h(
+            'label',
+            {
+              class: 'row small mt-s',
+            },
+            w,
+            h(
+              'div',
+              h('div', 'Инкрементальный'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Только изменения с прошлого бэкапа в этой папке (тот же пароль). Старые архивы цепочки нужно хранить рядом.'
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row mt',
+            },
+            R,
+            c
+          )
+        );
+      async function k() {
+        if (!l.sel.size) return toast('Выберите профили', '', 'warning');
+        if (!l.cats.size) return toast('Выберите, что сохранить', '', 'warning');
+        if (d.value.length < 8) return toast('Пароль слишком короткий', 'Минимум 8 символов', 'warning');
+        if (d.value !== C.value) return toast('Пароли не совпадают', '', 'warning');
+        const e = await guard(() =>
+          api.post('/bbackup/run', {
+            profiles: [...l.sel],
+            categories: [...l.cats],
+            password: d.value,
+            dest: l.dest || null,
+            incremental: l.incremental,
+            csv: l.csv,
+            note: l.note || null,
+          })
+        );
+        e &&
+          ((l.csv = []),
+          (l.progress = {
+            running: true,
+            label: 'Подготовка…',
+          }),
+          g());
+      }
+      clear(
+        D,
+        K,
+        h(
+          'div',
+          {
+            class: 'grid c2 bb-top',
+          },
+          Y,
+          G
+        ),
+        V,
+        N,
+        j
+      );
+      Q();
+      g();
+    }
+    async function X() {
+      const H = P,
+        c = (await api.get('/bbackup/history').catch(() => [])).filter((t) => t.exists);
+      if (n(H)) return;
+      const Q = input({
+          value: l.archive || '',
+          placeholder: 'Файл .omnibak',
+          cls: 'grow',
+          onInput: (t) => (l.archive = t),
+        }),
+        r = c.length
+          ? select(
+              [
+                ['', 'Из истории…'],
+                ...c.map((t) => [
+                  t.file,
+                  dateTime(t.createdAt) +
+                    ' · ' +
+                    bytes(t.size) +
+                    ' · ' +
+                    (t.kind === 'full' ? 'полный' : 'инкр.'),
+                ]),
+              ],
+              '',
+              (t) => {
+                t && ((Q.value = t), (l.archive = t));
+              }
+            )
+          : null,
+        K = input({
+          type: 'password',
+          value: l.archivePwd,
+          placeholder: 'Пароль архива',
+          onEnter: () => G(),
+        }),
+        Z = h('div', {
+          class: 'col',
+        }),
+        Y = h('div');
+      async function G() {
+        l.archive = Q.value.trim();
+        l.archivePwd = K.value;
+        if (!l.archive) return toast('Выберите архив', '', 'warning');
+        clear(
+          Z,
+          h(
+            'div',
+            {
+              class: 'card muted',
+            },
+            'Проверяю пароль и читаю архив…'
+          )
+        );
+        const t = await guard(() =>
+          api.post('/bbackup/inspect', {
+            file: l.archive,
+            password: l.archivePwd,
+          })
+        );
+        l.inspected = t;
+        if (!t) return clear(Z);
+        F(Z);
+      }
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            Q,
+            btn('', {
+              icon: 'folder-open',
+              cls: 'icon',
+              onClick: async () => {
+                const t = await pickFiles({
+                  filters: [
+                    {
+                      name: 'Бэкап OmniDesk',
+                      extensions: ['omnibak'],
+                    },
+                  ],
+                });
+                t[0] && ((Q.value = t[0]), (l.archive = t[0]));
+              },
+            }),
+            r
+          ),
+          h(
+            'div',
+            {
+              class: 'row mt-s',
+            },
+            K,
+            btn('Открыть', {
+              cls: 'primary',
+              icon: 'unlock',
+              onClick: G,
+            })
+          )
+        ),
+        Z,
+        Y
+      );
+      if (l.inspected && l.inspected.file === l.archive) F(Z);
+      M(Y);
+    }
+    function F(element) {
+      const inspected = l.inspected;
+      inspected.file = l.archive;
+      const Q = [];
+      if (!inspected.sameUser)
+        Q.push(
+          h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('user-x'),
+            h(
+              'div',
+              h('b', 'Бэкап сделан на ' + inspected.machine + ' пользователем ' + inspected.user + '. '),
+              'Зашифрованные пароли и cookies Chromium здесь не откроются — перенесите пароли через CSV (если добавляли его в бэкап) и импорт в браузере. Закладки, вкладки, история, расширения и настройки восстановятся.'
+            )
+          )
+        );
+      if (inspected.missing?.length)
+        Q.push(
+          h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('link-2-off'),
+            h(
+              'div',
+              'Не найдены предыдущие архивы цепочки (' +
+                inspected.missing.length +
+                '). Положите их в ту же папку — без них инкрементальный бэкап восстановится не полностью.'
+            )
+          )
+        );
+      element.replaceChildren(
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            h(
+              'b',
+              {
+                class: 'grow',
+              },
+              'Бэкап от ' + dateTime(inspected.createdAt)
+            ),
+            h(
+              'span',
+              {
+                class: 'badge',
+              },
+              inspected.kind === 'full' ? 'полный' : 'инкрементальный'
+            ),
+            h(
+              'span',
+              {
+                class: 'badge',
+              },
+              inspected.machine + ' · ' + inspected.user
+            )
+          ),
+          inspected.note
+            ? h(
+                'div',
+                {
+                  class: 'small dim mt-s',
+                },
+                inspected.note
+              )
+            : null,
+          inspected.warnings?.map((r) =>
+            h(
+              'div',
+              {
+                class: 'tiny muted mt-s',
+              },
+              '⚠ ' + r
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row mt-s wrap',
+            },
+            btn('Извлечь читаемые копии…', {
+              cls: 'sm',
+              icon: 'file-down',
+              onClick: () => U(false),
+            }),
+            inspected.passwordCsv?.length
+              ? btn('Извлечь CSV паролей (' + inspected.passwordCsv.length + ')…', {
+                  cls: 'sm ghost',
+                  icon: 'key-round',
+                  onClick: () => U(true),
+                })
+              : null
+          )
+        ),
+        ...Q,
+        ...inspected.profiles.map((r) => f(r))
+      );
+    }
+    async function U(H) {
+      const inspected = l.inspected;
+      if (
+        H &&
+        !(await confirmDialog(
+          'CSV содержит пароли открытым текстом. Извлеките его, импортируйте в браузер и сразу удалите файл. Продолжить?',
+          {
+            ok: 'Извлечь',
+          }
+        ))
+      )
+        return;
+      const Q = await pickFolder('Куда извлечь');
+      if (!Q) return;
+      const K = await guard(() =>
+        api.post('/bbackup/extract', {
+          file: inspected.file,
+          password: l.archivePwd,
+          dest: Q,
+          passwords: H,
+        })
+      );
+      if (!K) return;
+      toast('Извлечено', K.files + ' файлов', 'success');
+      if (H)
+        (window.omni.invoke('shell:open', K.dest),
+          modal({
+            title: 'Импорт паролей',
+            icon: 'key-round',
+            body: h(
+              'div',
+              {
+                class: 'small',
+              },
+              CSV_IMPORT
+            ),
+            actions: [
+              {
+                label: 'Понятно',
+                primary: true,
+              },
+            ],
+          }));
+      else window.omni.invoke('shell:open', K.index);
+    }
+    function f(H) {
+      const c = H.stats || {},
+        Q = (r, K) =>
+          h(
+            'div',
+            {
+              class: 'stat',
+            },
+            h(
+              'div',
+              {
+                class: 'label',
+              },
+              r
+            ),
+            h(
+              'div',
+              {
+                class: 'value',
+              },
+              num(K)
+            )
+          );
+      return h(
+        'div',
+        {
+          class: 'card',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          bicon(H.browserId),
+          h('h3', plabel(H)),
+          H.existsHere
+            ? null
+            : h(
+                'span',
+                {
+                  class: 'badge',
+                },
+                'нет на этом ПК'
+              ),
+          H.keyMatches === false
+            ? h(
+                'span',
+                {
+                  class: 'badge warn',
+                  title: 'Ключ шифрования браузера отличается от сохранённого',
+                },
+                'другой ключ'
+              )
+            : null
+        ),
+        h(
+          'div',
+          {
+            class: 'grid c4',
+          },
+          Q('Закладки', c.bookmarks),
+          Q('Вкладки', c.tabs),
+          Q('История', c.history),
+          Q('Расширения', c.extensions)
+        ),
+        h(
+          'div',
+          {
+            class: 'row wrap mt-s',
+          },
+          H.categories.map((r) =>
+            h(
+              'span',
+              {
+                class: 'chip',
+              },
+              l.categories.find((K) => K.id === r)?.title || r
+            )
+          )
+        ),
+        H.skipped?.length
+          ? h(
+              'div',
+              {
+                class: 'tiny muted mt-s',
+              },
+              'Не попали в бэкап (браузер был открыт): ' + H.skipped.map((r) => r.p).join(', ')
+            )
+          : null,
+        H.tabsNote
+          ? h(
+              'div',
+              {
+                class: 'tiny muted mt-s',
+              },
+              H.tabsNote
+            )
+          : null,
+        H.notes?.map((r) =>
+          h(
+            'div',
+            {
+              class: 'tiny muted mt-s',
+            },
+            r
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row mt wrap',
+          },
+          btn('Восстановить…', {
+            cls: 'primary sm',
+            icon: 'archive-restore',
+            onClick: () => i(H),
+          }),
+          H.tabs?.windows?.length
+            ? btn('Открыть вкладки (' + c.tabs + ')…', {
+                cls: 'sm',
+                icon: 'panels-top-left',
+                onClick: () => I(H),
+              })
+            : null,
+          H.extensions?.length
+            ? btn('Расширения', {
+                cls: 'sm ghost',
+                icon: 'puzzle',
+                onClick: () => u(H),
+              })
+            : null
+        )
+      );
+    }
+    async function i(H) {
+      if (!l.profiles.length) await guard(() => z(false));
+      const c = new Set(H.categories),
+        Q = h(
+          'div',
+          {
+            class: 'col',
+          },
+          H.categories.map((d) => {
+            const C = l.categories.find((L) => L.id === d);
+            return h(
+              'label',
+              {
+                class: 'row small',
+              },
+              check(true, (L) => (L ? c.add(d) : c.delete(d))),
+              C?.title || d,
+              C?.secret
+                ? h(
+                    'span',
+                    {
+                      class: 'tiny muted',
+                    },
+                    ' — зашифровано браузером'
+                  )
+                : null
+            );
+          })
+        ),
+        r = l.profiles.filter((d) => d.family === H.family),
+        K = r.map((d) => [d.key, plabel(d) + (d.key === H.key ? ' (тот же)' : '')]);
+      let Z = 'same';
+      const Y = select(K, r.find((d) => d.key === H.key)?.key || K[0]?.[0]),
+        G = [
+          ...new Map(
+            l.profiles.filter((d) => d.family === H.family).map((d) => [d.browserId, d.browser])
+          ).entries(),
+        ];
+      if (!G.some(([d]) => d === H.browserId)) G.unshift([H.browserId, H.browser]);
+      const t = select(G, H.browserId),
+        A = input({
+          value: H.name + ' (из бэкапа)',
+        }),
+        v = toggle(false),
+        V = h('div'),
+        a = () =>
+          clear(
+            V,
+            Z === 'profile' ? field('Профиль', Y) : null,
+            Z === 'new'
+              ? h(
+                  'div',
+                  {
+                    class: 'grid c2',
+                  },
+                  field('Браузер', t),
+                  field('Название профиля', A)
+                )
+              : null,
+            Z === 'same'
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  H.existsHere
+                    ? 'Файлы выбранных категорий в профиле заменятся на сохранённые.'
+                    : 'Профиля на этом ПК нет — он будет создан.'
+                )
+              : null
+          );
+      a();
+      modal({
+        title: 'Восстановить: ' + plabel(H),
+        icon: 'archive-restore',
+        wide: true,
+        body: [
+          field('Что восстановить', Q),
+          field(
+            'Куда',
+            seg(
+              [
+                ['same', 'В тот же профиль'],
+                ['profile', 'В другой профиль'],
+                ['new', 'В новый профиль'],
+              ],
+              Z,
+              (d) => {
+                Z = d;
+                a();
+              }
+            )
+          ),
+          V,
+          H.family === 'chromium'
+            ? h(
+                'label',
+                {
+                  class: 'row small mt-s',
+                },
+                v,
+                h(
+                  'div',
+                  h('div', 'Заменить ключ шифрования браузера сохранённым'),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    'Нужно, только если пароли и cookies не открываются после восстановления (например, браузер переустанавливали). Пароли других профилей, сохранённые после бэкапа, перестанут открываться; откат вернёт всё как было.'
+                  )
+                )
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'banner',
+            },
+            icon('shield-check'),
+            h(
+              'div',
+              'Перед восстановлением закройте браузер. Заменённые файлы OmniDesk отложит — восстановление можно откатить.'
+            )
+          ),
+        ],
+        actions: [
+          {
+            label: 'Отмена',
+          },
+          {
+            label: 'Восстановить',
+            primary: true,
+            onClick: async () => {
+              if (!c.size) throw new Error('Выберите, что восстановить');
+              const d = await api.post('/bbackup/restore', {
+                file: l.inspected.file,
+                password: l.archivePwd,
+                profile: H.key,
+                mode: Z,
+                target: Z === 'profile' ? Y.value : null,
+                browserId: Z === 'new' ? t.value : null,
+                newName: Z === 'new' ? A.value : null,
+                categories: [...c],
+                replaceKey: v.input.checked,
+              });
+              l.profiles = [];
+              s(d);
+            },
+          },
+        ],
+      });
+    }
+    function s(H) {
+      modal({
+        title: 'Восстановлено',
+        icon: 'check-circle-2',
+        wide: true,
+        body: [
+          h(
+            'div',
+            {
+              class: 'small',
+            },
+            H.browser +
+              ' · ' +
+              H.profile +
+              ': файлов — ' +
+              H.restored +
+              '. Прежние файлы (' +
+              H.moved +
+              ') отложены для отката.'
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted mt-s',
+            },
+            H.target
+          ),
+          H.warnings?.length
+            ? h(
+                'div',
+                {
+                  class: 'col mt-s',
+                },
+                H.warnings.map((c) =>
+                  h(
+                    'div',
+                    {
+                      class: 'banner warn',
+                    },
+                    icon('alert-triangle'),
+                    h('div', c)
+                  )
+                )
+              )
+            : null,
+        ],
+        actions: [
+          {
+            label: 'Откатить',
+            onClick: async () => {
+              await api.post('/bbackup/undo', {
+                undo: H.undo,
+              });
+              toast('Откат выполнен', '', 'success');
+              S();
+            },
+          },
+          {
+            label: 'Готово',
+            primary: true,
+            onClick: () => S(),
+          },
+        ],
+      });
+    }
+    async function M(H) {
+      const c = await api.get('/bbackup/undo').catch(() => []);
+      if (!c.length) return clear(H);
+      clear(
+        H,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            h('h3', 'Недавние восстановления')
+          ),
+          c.slice(0, 10).map((Q) =>
+            h(
+              'div',
+              {
+                class: 'row small bb-line',
+              },
+              icon('undo-2'),
+              h(
+                'span',
+                {
+                  class: 'grow',
+                },
+                Q.browser + ' — ' + relTime(Q.createdAt)
+              ),
+              h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                'заменено ' + Q.moved + ', записано ' + Q.created
+              ),
+              btn('Откатить', {
+                cls: 'sm ghost',
+                onClick: async () => {
+                  if (
+                    !(await confirmDialog(
+                      'Вернуть профиль «' +
+                        Q.browser +
+                        '» к состоянию до восстановления? Закройте браузер перед этим.'
+                    ))
+                  )
+                    return;
+                  if (
+                    await guard(
+                      () =>
+                        api.post('/bbackup/undo', {
+                          undo: Q.dir,
+                        }),
+                      'Откат выполнен'
+                    )
+                  )
+                    M(H);
+                },
+              })
+            )
+          )
+        )
+      );
+    }
+    async function I(H) {
+      if (!l.profiles.length) await guard(() => z(false));
+      const c = new Set(),
+        Q = (Z) => /^(https?|ftp|file):/i.test(Z),
+        bbTabsElement = h(
+          'div',
+          {
+            class: 'col bb-tabs',
+          },
+          H.tabs.windows.map((Z, Y) => {
+            const G = Z.tabs.map((A) => {
+              if (Q(A.url)) c.add(A.url);
+              return h(
+                'label',
+                {
+                  class: ['row small bb-tab', !Q(A.url) && 'muted'],
+                },
+                check(Q(A.url), (V) => (V ? c.add(A.url) : c.delete(A.url))),
+                A.pinned ? icon('pin') : null,
+                h(
+                  'span',
+                  {
+                    class: 'grow ellipsis',
+                    title: A.url,
+                  },
+                  A.title || A.url
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'tiny muted ellipsis bb-url',
+                  },
+                  A.url
+                )
+              );
+            });
+            return h(
+              'details',
+              {
+                open: Y < 3,
+              },
+              h(
+                'summary',
+                h('b', 'Окно ' + (Y + 1)),
+                h(
+                  'span',
+                  {
+                    class: 'tiny muted',
+                  },
+                  ' · ' + Z.tabs.length + ' вкладок'
+                )
+              ),
+              G
+            );
+          })
+        ),
+        K = select(
+          [
+            ['default', 'Браузер по умолчанию'],
+            ...l.profiles.filter((Z) => Z.exe).map((Z) => [Z.key, plabel(Z)]),
+          ],
+          l.profiles.find((Z) => Z.key === H.key && Z.exe)?.key || 'default'
+        );
+      modal({
+        title: 'Вкладки: ' + plabel(H),
+        icon: 'panels-top-left',
+        wide: true,
+        body: [
+          H.tabs.sourceDate
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Сессия от ' + dateTime(H.tabs.sourceDate)
+              )
+            : null,
+          H.tabs.note
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                H.tabs.note
+              )
+            : null,
+          bbTabsElement,
+          field('Открыть в', K),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Служебные страницы браузера (chrome://, about:) не открываются.'
+          ),
+        ],
+        actions: [
+          {
+            label: 'Скопировать ссылки',
+            onClick: () => {
+              copy([...c].join('\n'), 'Ссылки скопированы');
+              return false;
+            },
+          },
+          {
+            label: 'Открыть',
+            primary: true,
+            onClick: async () => {
+              if (!c.size) throw new Error('Не выбрано ни одной вкладки');
+              if (c.size > 40 && !(await confirmDialog('Открыть ' + c.size + ' вкладок?'))) return false;
+              const Z = await api.post('/bbackup/launch', {
+                target: K.value,
+                urls: [...c],
+                newWindow: true,
+              });
+              toast('Открыто вкладок', String(Z.opened), 'success');
+            },
+          },
+        ],
+      });
+    }
+    function u(H) {
+      modal({
+        title: 'Расширения: ' + plabel(H),
+        icon: 'puzzle',
+        wide: true,
+        body: [
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Сами расширения и их данные восстанавливаются вместе с категорией «Расширения». В другом браузере их можно поставить заново по ссылкам:'
+          ),
+          h(
+            'div',
+            {
+              class: 'col mt-s',
+            },
+            H.extensions.map((c) =>
+              h(
+                'div',
+                {
+                  class: 'row small bb-line',
+                },
+                icon('puzzle'),
+                h(
+                  'span',
+                  {
+                    class: 'grow',
+                  },
+                  c.name,
+                  h(
+                    'span',
+                    {
+                      class: 'tiny muted',
+                    },
+                    '  ' + (c.version || '') + (c.enabled ? '' : ' · выключено')
+                  )
+                ),
+                c.url
+                  ? btn('Магазин', {
+                      cls: 'sm ghost',
+                      icon: 'external-link',
+                      onClick: () => window.omni.invoke('shell:external', c.url),
+                    })
+                  : h(
+                      'span',
+                      {
+                        class: 'tiny muted',
+                      },
+                      'распакованное'
+                    )
+              )
+            )
+          ),
+        ],
+        actions: [
+          {
+            label: 'Закрыть',
+            primary: true,
+          },
+        ],
+      });
+    }
+    async function q() {
+      const H = P,
+        [Q] = await Promise.all([api.get('/bbackup/config'), l.profiles.length ? null : z(false)]);
+      if (n(H)) return;
+      const r = structuredClone(Q),
+        K = toggle(r.enabled),
+        Z = seg(
+          [
+            ['daily', 'Каждый день'],
+            ['weekly', 'Раз в неделю'],
+          ],
+          r.frequency,
+          (B) => {
+            r.frequency = B;
+            element.classList.toggle('hidden', B !== 'weekly');
+          }
+        ),
+        Y = select(
+          Array.from(
+            {
+              length: 24,
+            },
+            (B, e) => [e, String(e).padStart(2, '0') + ':00']
+          ),
+          r.hour
+        ),
+        G = select(WEEKDAYS, r.weekday),
+        element = field('День недели', G);
+      element.classList.toggle('hidden', r.frequency !== 'weekly');
+      const A = input({
+          type: 'number',
+          value: r.keep,
+          min: 1,
+          style: {
+            width: '90px',
+          },
+        }),
+        v = input({
+          type: 'number',
+          value: r.fullEvery,
+          min: 1,
+          style: {
+            width: '90px',
+          },
+        }),
+        V = toggle(r.incremental),
+        a = input({
+          value: r.dest || '',
+          placeholder: l.defaultDest,
+          cls: 'grow',
+        }),
+        d = input({
+          type: 'password',
+          placeholder: r.hasPassword
+            ? 'Пароль сохранён — введите новый, чтобы сменить'
+            : 'Пароль архива (от 8 символов)',
+          autocomplete: 'new-password',
+        }),
+        C = new Set(r.profiles),
+        L = new Set(r.categories.length ? r.categories : l.categories.map((B) => B.id)),
+        w = h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Ничего не отмечено — все профили, в том числе новые'
+          ),
+          l.profiles.map((B) =>
+            h(
+              'label',
+              {
+                class: 'row small',
+              },
+              check(C.has(B.key), (e) => (e ? C.add(B.key) : C.delete(B.key))),
+              bicon(B.browserId),
+              plabel(B)
+            )
+          )
+        ),
+        R = h(
+          'div',
+          {
+            class: 'col',
+          },
+          l.categories.map((B) =>
+            h(
+              'label',
+              {
+                class: 'row small',
+              },
+              check(L.has(B.id), (e) => (e ? L.add(B.id) : L.delete(B.id))),
+              B.title
+            )
+          )
+        ),
+        N = () => ({
+          ...r,
+          enabled: K.input.checked,
+          hour: +Y.value,
+          weekday: +G.value,
+          keep: +A.value || 7,
+          fullEvery: +v.value || 7,
+          incremental: V.input.checked,
+          dest: a.value.trim() || null,
+          profiles: [...C],
+          categories: [...L],
+        }),
+        k = async () => {
+          const B = await guard(
+            () =>
+              api.put('/bbackup/config', {
+                config: N(),
+                password: d.value || null,
+              }),
+            'Расписание сохранено'
+          );
+          if (B) S();
+          return B;
+        };
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'label',
+            {
+              class: 'row',
+            },
+            K,
+            h('b', 'Автоматический бэкап'),
+            h('span', {
+              class: 'grow',
+            }),
+            Q.enabled && Q.nextRun
+              ? h(
+                  'span',
+                  {
+                    class: 'badge accent',
+                  },
+                  'следующий: ' + dateTime(Q.nextRun)
+                )
+              : null
+          ),
+          Q.lastRun
+            ? h(
+                'div',
+                {
+                  class: 'tiny muted mt-s',
+                },
+                'Последний: ' + dateTime(Q.lastRun) + ' — ' + (Q.lastResult || '')
+              )
+            : null,
+          h(
+            'div',
+            {
+              class: 'row wrap mt',
+            },
+            Z,
+            field('Время', Y),
+            element
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Если компьютер был выключен — бэкап выполнится при следующем запуске OmniDesk. Открытый браузер не мешает: занятые файлы будут пропущены, об этом придёт уведомление.'
+          ),
+          field(
+            'Папка',
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              a,
+              btn('', {
+                icon: 'folder-open',
+                cls: 'icon',
+                onClick: async () => {
+                  const B = await pickFolder();
+                  if (B) a.value = B;
+                },
+              })
+            )
+          ),
+          field(
+            'Пароль архива',
+            d,
+            'Для бэкапов без вашего участия пароль хранится в OmniDesk под защитой Windows (DPAPI).'
+          ),
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            field('Хранить последних', A),
+            h(
+              'label',
+              {
+                class: 'row small',
+              },
+              V,
+              'Инкрементальные'
+            ),
+            field('Полный каждые N', v)
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Старые архивы удаляются автоматически, но только те, от которых не зависят оставшиеся инкрементальные.'
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2 mt',
+            },
+            field('Профили', w),
+            field('Что сохранять', R)
+          ),
+          h(
+            'div',
+            {
+              class: 'row mt',
+            },
+            btn('Сохранить', {
+              cls: 'primary',
+              icon: 'save',
+              onClick: k,
+            }),
+            btn('Запустить сейчас', {
+              icon: 'play',
+              onClick: async () => {
+                if (await k()) {
+                  const B = await guard(() => api.post('/bbackup/config/run'));
+                  B &&
+                    ((l.tab = 'backup'),
+                    W.set('backup'),
+                    (l.progress = {
+                      running: true,
+                      auto: true,
+                    }),
+                    S());
+                }
+              },
+            })
+          )
+        )
+      );
+    }
+    async function y() {
+      const H = P,
+        c = await guard(() => api.get('/bbackup/history'));
+      if (!c || n(H)) return;
+      const Q = c.filter((r) => r.exists).reduce((r, K) => r + K.size, 0);
+      clear(
+        D,
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          h(
+            'div',
+            {
+              class: 'small dim grow',
+            },
+            'Архивов: ' + c.length + ', занимают ' + bytes(Q)
+          ),
+          btn('Найти архивы в папке…', {
+            cls: 'sm',
+            icon: 'folder-search',
+            onClick: async () => {
+              const K = await pickFolder();
+              if (K) {
+                const Z = await guard(() =>
+                  api.post('/bbackup/scan-folder', {
+                    path: K,
+                  })
+                );
+                Z && (toast('Найдено новых', String(Z.added), 'success'), S());
+              }
+            },
+          })
+        ),
+        c.length
+          ? h(
+              'div',
+              {
+                class: 'card',
+                style: {
+                  padding: 0,
+                },
+              },
+              h(
+                'table',
+                {
+                  class: 'table',
+                },
+                h(
+                  'thead',
+                  h(
+                    'tr',
+                    h('th', 'Дата'),
+                    h('th', 'Тип'),
+                    h('th', 'Профили'),
+                    h(
+                      'th',
+                      {
+                        class: 'num',
+                      },
+                      'Размер'
+                    ),
+                    h('th', '')
+                  )
+                ),
+                h(
+                  'tbody',
+                  c.map((r) =>
+                    h(
+                      'tr',
+                      {
+                        class: r.exists ? '' : 'muted',
+                      },
+                      h(
+                        'td',
+                        {
+                          class: 'small nowrap',
+                        },
+                        dateTime(r.createdAt),
+                        r.auto
+                          ? h(
+                              'div',
+                              {
+                                class: 'tiny muted',
+                              },
+                              'по расписанию'
+                            )
+                          : null
+                      ),
+                      h(
+                        'td',
+                        h(
+                          'span',
+                          {
+                            class: 'badge ' + (r.kind === 'full' ? 'accent' : ''),
+                          },
+                          r.kind === 'full' ? 'полный' : 'инкр.'
+                        ),
+                        r.skipped
+                          ? h(
+                              'span',
+                              {
+                                class: 'badge warn',
+                                title: 'Файлы были заняты открытым браузером',
+                              },
+                              'пропущено ' + r.skipped
+                            )
+                          : null,
+                        r.exists
+                          ? null
+                          : h(
+                              'span',
+                              {
+                                class: 'badge danger',
+                              },
+                              'файла нет'
+                            )
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'small',
+                        },
+                        r.profiles?.join(', ') || r.note || '—'
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'num small',
+                        },
+                        bytes(r.size)
+                      ),
+                      h(
+                        'td',
+                        {
+                          class: 'nowrap',
+                        },
+                        r.exists
+                          ? btn('', {
+                              cls: 'sm ghost icon',
+                              icon: 'archive-restore',
+                              title: 'Восстановить',
+                              onClick: () =>
+                                J('restore', {
+                                  file: r.file,
+                                }),
+                            })
+                          : null,
+                        r.exists
+                          ? btn('', {
+                              cls: 'sm ghost icon',
+                              icon: 'folder-open',
+                              title: 'Показать в папке',
+                              onClick: () => window.omni.invoke('shell:show', r.file),
+                            })
+                          : null,
+                        btn('', {
+                          cls: 'sm ghost icon danger',
+                          icon: 'trash-2',
+                          title: 'Удалить',
+                          onClick: async () => {
+                            const K =
+                              r.exists &&
+                              (await confirmDialog(
+                                'Удалить архив ' + bytes(r.size) + ' с диска? Это нельзя отменить.',
+                                {
+                                  danger: true,
+                                  ok: 'Удалить файл',
+                                }
+                              ));
+                            if (!K && r.exists) return;
+                            if (
+                              await guard(() =>
+                                api.del('/bbackup/history/' + r.id + (K ? '?file=true' : ''))
+                              )
+                            )
+                              S();
+                          },
+                        })
+                      )
+                    )
+                  )
+                )
+              )
+            )
+          : empty('history', 'Бэкапов пока нет', 'Создайте первый на вкладке «Бэкап»')
+      );
+    }
+    api.on('bbackup.progress', (H) => {
+      l.progress = H;
+      if (l.tab === 'backup') g();
+      if (!H.running && H.result && l.tab === 'history') S();
+    });
+    api.on('bbackup.changed', () => {
+      if (l.tab === 'history') S();
+    });
+    l.progress = await api.get('/bbackup/state').catch(() => null);
+    S();
+  },
+  show(params) {
+    if (params?.tab) this.go?.(params.tab, params);
+  },
+};

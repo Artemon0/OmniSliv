@@ -1,1 +1,916 @@
-function p(){const b=['0jlqUnc00lxqVTc60ldrGngc0la','DMfYkc0TD2fYBMLUzYK','C21HBgWGBw9UBYbLBgXPChnPCW','Bxv0zwq','ywn0AxzL','D3jLBMnO','BgLZDa','zxjYB3i6','C2v0','C2XPy2u','Bwf4','C20Gz2HVC3q','0jFqSnc60ydrI9gc0yWG0l/rGnc+0lprGncW0lZqVngdlcdqT9cW0lhqU9c+0lRqUnga0l7qSTcW0ylrJcWG0yprGDgl0l/qUngc0yWG0lJqU9c4incY0yVqUTc70y7rH9c40ylrJcdqUTc+0lZqV9gm0y7rGTc10yaG4Ocuingc0l7qU9gm0lRqVIdqV9c+0yhqU9c1incY0ldrInc10lpqVIdcQ9cG0ldqT9ga0lxrInc40ylrJmk7incYingh0ldrGTc1lIdqMTc+0lZqSnc90ltrIYdqUnc3inge0ldqUDc70l7qSIdqUcdrGDgc0ydqSnc90lJrHIdqVnc+0ltqTDc70yWG0llrI9c/0l7qU9c90y/rGTgminc90luG0ltqVTc70lBqVDcWiokaLcdrGTc+0lVrJnc60l4G0llqSngi0lGG0l/rGnc+0yhrJncX0ySU','ingb0lVqUngi0lRqVTc8ingc0y/qTTgr0lVqSngpinc00lVrJYdrJDgc0l7qS9c+inc60l7qVnc/0yZrJTgc0lxrGncWicG','0lJqVnc/0l7rGngc0lJrGngd0y7IGky','imk3ingb0llqVTcX0l7qTnc90l4G','C3rHDgu','zxjYB3i','Aw5ZDgfSBgvK','CM93','B2XSyw1H','0khqUTcW0yFqSnc90l3rI9c1inc80l7qTnc10lVqUcaO','t2XSyw1Hinc90luG0lFqSnc/0yprGDc60ldqTDgc0yhrJW','zg93BMXVywq','C3vJy2vZCW','yMfKz2u','Dg90ywW','0jZqVTc00lxqU9c4ingbinc/0l7qVnc10ylqUTc+0lKGWQVrG9c80lxqTDgcingd0l/rGncW0llqU9gp0ylrJmk7incYincy0jGT0ldrGDgb0lJrGDgc0lxqVDgc0luG0lZqVTcZ0yprGIdqV9c+incY0ldrInc10lKG0l/rGnc+0yhrJncX0lu6inc+0ylqUTga0yVrGTgminc/0ydqVTcZ0ydqSnc80lZrGYdqUnc70lGG0yhqSnc50yiSinc/0l7qVnc10l3rJ9gc0yWG0lprGnc+0lZqUTc+0yhrGTgmlcdqV9c10ydqTDc60lVrJTgh0lJrGTgmingc0ydqTDc6lcdqVTgc0lRrGngl0ylrJcdrGncW0lFqTnc10lSGt21UAurLC2SSingb0l7qT9c00ldrGTgminc4inc90ldqUDgc0lGG0lFqSnc80lxrGTc60ymSinc/0l7rGDgc0ldqSTc40ylrJcdqVDcW0l/qVTc80lJqVDcW0l3qUnc1lcdrGDc60l7qV9c40ydqVTcY0ldrGTgmingc0lxqUTgb0yiU','0l3qTsdqVDcW0lNqTnc10l3qSa','CNvUBMLUzW','0khqUTcW0yFqSngc0yW','WQVqO9c80lxqTDgcingd0l/rGncW0llqU9gp0ylrJmk7iokaLcdqVnc+0ltqTDc70yWG0lZqVTc20lxrGIdqV9c+0lVrJnc30l7qSTcW0ylrJngb0y8G0lJqVDgb0ylrGngd0lZqTDc90ylqSnc80lGG0ldrGDgb0lJrGDgc0lxqVDgc0laGknc+0ylqUTga0yVrGTgminc/0ydqVTcZ0ydqSnc80lZrGYWG0lprGnc+0lZqUTc+0yhrGTgmlcdqT9cW0lZqTDgc0lRqUcdqUcdrGI7qTc4PlIdqNTgb0ylqSnc70yZqVDgl0luG4Ocuingc0l7qU9gm0lRqVIdrGncW0lFqS9c+0llqVTgalG','zMLSDgvY','0jZqTDc00lVqTDc90l3qVIWG0llqVTc30lZqVTc20l3rIYdqU9cW0lpqUa','imk3ia','EMfW','DNjHBuDI','0jiG0y3rGTc+0lKG0l/qSnc/0lRqTsdqVDc10yiG0lZqVTc00lxqU9c10lKGt2XSyw1Hinc4inge0ldqUDc70l7qSIaUz2D1zI4','zgfUz2vY','zw5HyMXLza','C20Gz2HVC3qGzgfUz2vY','l2XVy2fSywK','zMfZDa','C2XVDW','y2iTzg90lw9MzG','C29Tzq','ChjPBwfYEq','mJK4mdq2n0zvA25SvW','C21HBgW','y2f0ywXVzW','lIdqN9c+0lRqScdqVnc+0ltqTDc70yWG0l7rGTcY0lxrH9cW0lxrGIWG0lJqS9ga0ySG0lGG0ltrGngd0lpqUnc1inc/0ydqVTcZ0ydqSnc80lZrIYdqVnc+0lprG9gcinc/0l7qTngc0l7rGnc80ldqTTc40llqSngc0yWUincH0lRqSngh0ldrGTgmia','z2D1zG','nZeWmJr3yMHnsxi','AxrLBq','0j3rG9c20l3qScbpBgXHBwe','nhb4','zMLUAxnOzwq','ywjVDxq','C3rHDhvZ','Bg9JywXHAs5WDwXS','y2XZ','zgvZDhjVEq','z2v0','zgL2','t2XSyw1HiokaLcdqSDc10yhqV9c70ldrGTc90ldrJYdqV9ga0l7qS9ga0ldqVnc80laSinc60l7rGTc+0ydqSngpinc30ldqV9gd0yhqUTcW0lxrGIdqVDc10lNrGnc+0yhqTDgc0lGG0l3qScdqUTc+0lZqV9gm0y7rGTc10ydqTs4Gt21UAurLC2SG0yhqUTcW0yFqSnc10yiG0lxrKsdrGsbVBgXHBweUy29TlcdqV9ga0l7qSTc10ydqUngcinc/0l7qTnc/0lJrGDgminc4ingd0yhrGTcW0l3qVTcY0lJrGIaO0l/rGncW0llqScdqSnc00lZqUnc90lJrGDgc0ydqSngc0l7rGncWinc90luG0l3rG9c20l3rIYKU','BgfIzwW','zgvMyxvSDerPCG','0khrGTcW0l3qTncW0ydrGTc90ldrJW','zg9UztO','DMfSDwu','oxvzthrbzq','DMfSDwvZ','ChjVz3jLC3m','y2fYzcbJB2W','ksdrGsdqTnc40yhqUTcWpW','Cg9ZDa','mZG3otbWsw1gwvi','C3bPBM5LCIbZBq','0jlrI9cX0ydqSngc0yWG0l/qSnc/0lRrGW','BhvJAwrL','mtnNCezfAwq','y29S','ks4G0j7rGTcY0lxrGTglincX0ypqTngd0yiG0lJqTngc0lGG0l7rH9c10l3rJcdqTnc+0lVqS9c+lcdqScdqUTc+0lZqV9gm0y7rGTc10yaG0lZqVTc20lxrGIdqT9cW0llqUngb0ldrGTgmlcdqV9c+0lRqScdqVnc+0ltqTDc70yWG0ydqSncX0l7rGTcW0lxrGI4G0jlrGDgringa0ldqSTc90l4G0yhqUTcW0yFqSngc0yWG','0j3qTsdqV9c+0ylrJ9c90lxrGG','DhjHC2GTmG','Cgf0y2G','Dg9mB2nHBgvtDhjPBMC','0j/qSnc/0lRqScdrGsdqVnc+0ltqTDc70y/qVnc4','y3vYCMvUDa','Bgv2zwW','inc40lCG','DhvYDgXL','0l7rInc40lhqUTcWoIa','C21HBgWGBxv0zwq','A2LUza','CM91BMq','C3bHBG','y2LYy2XLlwnOzwnR','DMfYkc0TzgfUz2vYkq','0jhrI9gb0ylrGnc10luG0llrGDc10lpqVIdqVnc+0ltqTDc70lGG0ydqSncX0l7rGTcW0y7rGIdrHTc10lVqUnc60l7qVcdqSIdqSTc40ltqTDc+0l/qSnc80y/rGTc4lIdqLDgb0lVqUcdqVnc+0ltqTDc70yWG0l3qTsdqV9c+0lZqTDgj0ldqTDgc0yhrJYdIGjqG0yFqSngb0ylrJcdrG9gf0l7qTnc40yiG0l3qScdqV9ga0l7rHTc10yhrGDc+0ya6inc+0ylqSTc10ylrIYdqVnc10ltqU9c10l3qVDc10luSinc40lprGnglinc4inc/0ydqVTcZ0ydqSnc80lZrIYdqVnc+0lprG9gcinc/0l7qTnc70ldqS9c40llqSngc0yWU','l2XVy2fSywKVzgvSzxrL','AgfYzhDHCMu','yM94','C2L6zq','z3jVDW','z3b1','mtCZodG2uhf2qvzZ','mxb4ihnVBgLKihzHCIGTlwjVCMrLCIK','inct0je','0kpqV9ga0ldqSTc70lxqVDc40luG0lRqVTc80l/rJngo0ylqTDga0l7qVa','ndiWmfDjz01rCW','l2XVy2fSywKVBw9KzwXZlwrPCG','zg9Uzq','0j/qVTc50ltrKDgcincX0yVrGDgc0ydqVG','mteZmJKYmgTrB016rW','Cgf0Aa','CMf0Aw5N','Aw5ZDgfSBgLUzW','Dg9mB3DLCKnHC2u','0j7rGDgc0ldqVDc+0llqUngc0yW','zM9SzgvY','l2XVy2fSywKVChvSBa','0jlrI9cX0ydqSngc0yW','0kpqTncW0lVqUngc0yWG0yeG0ltqUngb0lRqSa','Aw5MBW','zwXSAxbZAxmGC21HBgW','Bg9JywXHAs5PBNn0ywXS','0j/qVTc60laG0l3qUcdqVTc00l3qVTc5lIdqKTgl0lhqTDga0lJrGTc1inc80l7qTnc10lVrJcdqVDc40lBqTsdIGjqG0lFqTDc70zhqVDgl0luG0l/qVTc50ltrG9gcinc90laG0llqSngi0lxqVcdqUTc+0lZqV9gm0y7rGTc10ydqTsdqSDgl0yhrGTga0l4U','y3b1','D2fYBG','zw1WDhK','z3jPzcbJmG','BMfTzq','l2XVy2fSywKVChvSBc9Jyw5JzwW','0jZqVTc00lxqU9c4inga0ldqSDc+0ylqSngo0yiG0l3qScdqSTcW0yJqTDc8inc60l7qVnc/0yZrJTgc0lxrGnc1oIdqSDc10lCG0lJqVDgc0lxrGnc90lxrGTcWinc4incX0lxqTYdqUTc70y7rH9c10lKUie9TBMLezxnRinc/0l7qTngb0lRqSnc20lxrGIWG0yFrGTc+inc/0l7rGTgp0l3qTDgcincY0ldrIcdqN9cAlG','DgL0Bgu','0jJqVnc/0l7rGngc0lJrGnc+0llqSngc0yW','CNuTuLu','BgvUz3rO','0jZqVTc00lxqU9gminc90luG0ltqU9gpingn0ylqVTcZ0l4G0j/qMG','0jVqVTc60ldqU9gm0l3rI9c1inc90lxqUDga0l7rGDc10ylqUa','DgLUEsbTDxrLza','ohb4idzWEa','zMLSzs1IB3G','Aw5ZDgfSBgvKtw9KzwXZ','0j/rGnc+0yBqTDgb0yhqVTga','AM9PBG','C2L6zuDI','0ylqVTc70yZqUTc+inga0ldqT9cZ0l7qSTc+0ya','BwfW','zgLY','0kpqTncW0lVqUngc0yW','0kprGDgc0ldqVDc+0llqUngc0yWGt2XSyw1H','AgvHDNK','0jJqMc3qSngb0yhqUngb0ylqTDc90yiG0ylqTDc/0lxrGngminc+0ylqSTc10yFqSnc10yiG0lZqVTc00lxqU9gm0y4G','mti3mJe0mJbqyu1Wteu','zg90lwXPDMu','ntq0zvjNANzQ','imk3incY0yVqSDga0ldqVDcWincYincW0yhrGDc40yhrGTc10l3rGTc1','Dg9VBhm','0jlqVTc30lZqVTc20l3rIYdqU9cW0lpqUa','DgLUEq','0jlqSngiinc60l7qVnc/0yZrJTgc0lxrGa','C3rHCNrZv2L0Aa'];p=function(){return b;};return p();}const Z=E;function E(o,l){const D=p();return E=function(W,J){W=W-0x118;let z=D[W];if(E['DviFOq']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['gxGXmY']=P,o=arguments,E['DviFOq']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['gxGXmY'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const K=E,D=o();while(!![]){try{const W=-parseInt(K(0x11c))/0x1*(parseInt(K(0x118))/0x2)+-parseInt(K(0x136))/0x3+-parseInt(K(0x169))/0x4*(parseInt(K(0x13a))/0x5)+-parseInt(K(0x13e))/0x6+-parseInt(K(0x19f))/0x7+parseInt(K(0x1a4))/0x8*(parseInt(K(0x1b6))/0x9)+parseInt(K(0x167))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x3b1a2));import{api,settings}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toast,confirmDialog,bytes,input,toggle,pickFolder}from'../ui.js';const LEVEL={'fast':{'cls':'ok','label':Z(0x13d),'ic':Z(0x193)},'slow':{'cls':Z(0x14d),'label':Z(0x191),'ic':Z(0x127)},'heavy':{'cls':Z(0x196),'label':Z(0x11f),'ic':'alert-octagon'}},gb=o=>o[Z(0x122)](Z(0x155),{'maximumFractionDigits':0x1})+Z(0x138);export default{async 'mount'(o){const Y=Z;let l=null;const D=new Map(),W=h(Y(0x1af),{'class':'col'});clear(o,pageHead(Y(0x14c),Y(0x158),Y(0x152)),W);async function J(){const G=Y;l=await guard(()=>api['get'](G(0x199)));for(const m of l?.['pulls']||[])D[G(0x178)](m[G(0x150)],m);j();}const z=m=>{const t=Y,x=LEVEL[m]||LEVEL[t(0x19b)];return h(t(0x12c),{'class':['badge',x[t(0x1ac)]]},icon(x['ic'],0xc),x[t(0x1b1)]);};async function P(m){const A=Y;await settings[A(0x121)]({'ai':{'provider':A(0x184),'providers':{'ollama':{'model':m}}}}),l[A(0x124)]=m,toast('Модель\x20выбрана',A(0x166)+m,A(0x188)),j();}async function n(x){const v=Y;if(x[v(0x125)]!=='fast'){const F=await confirmDialog(x[v(0x125)]===v(0x165)?x[v(0x150)]+v(0x17d)+x[v(0x140)][v(0x142)]()+v(0x11e)+gb(x['sizeGb'])+'?':x[v(0x150)]+':\x20'+x[v(0x140)]['toLowerCase']()+v(0x1a2)+gb(x['sizeGb'])+'?',{'title':x['level']==='heavy'?v(0x157):v(0x16c),'ok':v(0x18e),'danger':x[v(0x125)]===v(0x165)});if(!F)return;}const X=await guard(()=>api[v(0x1bb)](v(0x145),{'name':x['id']}));X&&(D[v(0x178)](X['name'],X),j());}function S(m){const V=Y,x=D[V(0x1ae)](m);if(!x||x['finished']&&!x['error'])return null;if(x['error'])return h('div',{'class':V(0x16d),'style':{'color':'var(--danger)'}},x[V(0x181)]);const X=x[V(0x18a)]?Math[V(0x12b)](x[V(0x13c)]/x[V(0x18a)]*0x64):0x0;return h(V(0x1af),{'class':V(0x11d),'style':{'gap':V(0x1a7)}},h(V(0x1af),{'class':V(0x1b8)},h('i',{'style':{'width':Math[V(0x17a)](0x2,X)+'%'}})),h('div',{'class':'row\x20tiny\x20muted'},h(V(0x12c),{'class':V(0x134)},''+x[V(0x1aa)]+(x[V(0x18a)]?'\x20'+bytes(x['done'])+V(0x126)+bytes(x[V(0x18a)]):'')),btn(V(0x143),{'cls':V(0x17b),'onClick':()=>api['post'](V(0x151),{'name':m})})));}function j(){const a=Y;if(!l)return clear(W,h(a(0x1af),{'class':'row\x20muted'},h('span',{'class':a(0x119)}),'Проверяю\x20компьютер\x20и\x20Ollama…'));const m=l[a(0x131)],x=l[a(0x184)],X=h(a(0x1af),{'class':'card\x20col'},h('h3',{'style':{'margin':0x0}},a(0x16e)),h(a(0x1af),{'class':'row\x20wrap','style':{'gap':'18px'}},h(a(0x1af),h(a(0x1af),{'class':'tiny\x20muted'},a(0x170)),h('b',m[a(0x135)]||a(0x18c)),m['vramGb']?h(a(0x12c),{'class':a(0x173)},'\x20·\x20'+gb(m[a(0x194)])):null),h('div',h(a(0x1af),{'class':a(0x159)},'Оперативная\x20память'),h('b',gb(m['ramGb'])),h(a(0x12c),{'class':a(0x173)},a(0x17f)+gb(m['freeRamGb']))),h(a(0x1af),h(a(0x1af),{'class':a(0x159)},a(0x15d)),h('b',m['cores']+'\x20потоков'))),h(a(0x1af),{'class':a(0x159)},a(0x12f)));let F;if(!x[a(0x182)]){const c=l['installing'];F=h('div',{'class':a(0x1b9)},h(a(0x1af),{'class':a(0x183)},icon(a(0x187),0x12),h('h3',{'class':a(0x134),'style':{'margin':0x0}},a(0x1a6))),h(a(0x1af),{'class':a(0x129)},a(0x1b0)),c&&!c[a(0x1a8)]?h(a(0x1af),{'class':a(0x11d),'style':{'gap':a(0x1a7)}},h(a(0x1af),{'class':a(0x1b8)},h('i',{'style':{'width':(c[a(0x18a)]?Math[a(0x17a)](0x2,Math[a(0x12b)](c['done']/c[a(0x18a)]*0x64)):0x2)+'%'}})),h(a(0x1af),{'class':a(0x159)},c['status'],c['total']?'\x20'+bytes(c[a(0x13c)])+a(0x126)+bytes(c[a(0x18a)]):'')):btn(a(0x164),{'icon':a(0x187),'cls':a(0x19e),'onClick':()=>guard(async()=>{const d=a;l[d(0x141)]=await api['post']('/localai/install-ollama'),j();})}),c?.[a(0x181)]?h('div',{'class':a(0x16d),'style':{'color':a(0x12e)}},c[a(0x181)]):null);}else F=h('div',{'class':a(0x1b9)},h('div',{'class':a(0x183)},h(a(0x12c),{'class':x[a(0x18d)]?a(0x168):a(0x19c)}),h('b',{'class':a(0x134)},x['running']?'Ollama\x20работает':a(0x186)),h(a(0x12c),{'class':'tiny\x20muted\x20mono'},x['baseUrl'])),!x['running']?h(a(0x1af),{'class':a(0x129)},'OmniDesk\x20пытался\x20запустить\x20её\x20сам.\x20Запустите\x20Ollama\x20из\x20меню\x20«Пуск»\x20или\x20проверьте\x20адрес\x20в\x20настройках\x20ИИ.'):null);const U=l[a(0x15c)]||[],i=h(a(0x1af),{'class':a(0x1b9)},h('h3',{'style':{'margin':0x0}},a(0x185)+U['length']+')'),U[a(0x156)]?h(a(0x1af),{'class':a(0x176)},U['map'](Q=>h('div',{'class':a(0x1a5)},icon(Q[a(0x150)]===l[a(0x124)]?a(0x12d):a(0x132),0x12),h(a(0x1af),{'class':a(0x134),'style':{'minWidth':0x0}},h(a(0x1af),{'class':'ellipsis'},h('b',Q[a(0x153)]||Q[a(0x150)]),Q['name']===l[a(0x124)]?h(a(0x12c),{'class':'muted'},a(0x16a)):null),h('div',{'class':'tiny\x20muted\x20ellipsis'},[Q['title']?Q['name']:null,bytes(Q[a(0x133)]),Q[a(0x16b)]?'умеет\x20управлять\x20ПК\x20и\x20OmniDesk':a(0x160)][a(0x190)](Boolean)[a(0x15e)](a(0x192)))),z(Q[a(0x125)]),Q[a(0x150)]!==l[a(0x124)]?btn(a(0x146),{'cls':'sm','onClick':()=>P(Q[a(0x150)])}):null,btn('',{'cls':a(0x198),'icon':a(0x120),'title':a(0x147),'onClick':async()=>{const C=a;if(!await confirmDialog('Удалить\x20'+Q[C(0x150)]+'\x20('+bytes(Q[C(0x133)])+C(0x1ba),{'ok':C(0x163),'danger':!![]}))return;await guard(()=>api[C(0x1bb)](C(0x130),{'name':Q[C(0x150)]})),J();}})))):h('div',{'class':a(0x129)},a(0x14b))),s=input({'placeholder':'Любая\x20модель\x20из\x20ollama.com/library,\x20например\x20qwen2.5:14b'}),M=h(a(0x1af),{'class':a(0x1b9)},h('h3',{'style':{'margin':0x0}},'Скачать\x20модель'),h(a(0x1af),{'class':'tiny\x20muted'},a(0x18f)),h('div',{'class':a(0x176)},l[a(0x1a1)]['map'](Q=>h('div',{'class':'col','style':{'gap':a(0x1a7),'padding':a(0x15a),'borderBottom':a(0x137)}},h('div',{'class':a(0x183)},h(a(0x1af),{'class':'grow','style':{'minWidth':0x0}},h(a(0x1af),h('b',Q[a(0x150)]),h(a(0x12c),{'class':'muted'},a(0x192)+gb(Q[a(0x15f)])),Q['tools']?h(a(0x12c),{'class':a(0x189),'style':{'marginLeft':'6px'}},icon(a(0x175),0xc),'умеет\x20управлять'):null),h(a(0x1af),{'class':a(0x159)},Q[a(0x1a9)]),h(a(0x1af),{'class':a(0x16d),'style':{'color':Q[a(0x125)]===a(0x19a)?'var(--success)':Q[a(0x125)]==='slow'?a(0x171):'var(--danger)'}},Q['rating'])),z(Q['level']),Q[a(0x182)]?Q['id']===l[a(0x124)]?h(a(0x12c),{'class':a(0x159)},'выбрана'):btn(a(0x146),{'cls':'sm','onClick':()=>P(Q['id'])}):D['get'](Q['id'])&&!D[a(0x1ae)](Q['id'])[a(0x1a8)]?null:btn(a(0x18e),{'cls':['sm',Q['level']===a(0x19a)?a(0x19e):''][a(0x15e)]('\x20'),'icon':'download','disabled':!x[a(0x18d)],'onClick':()=>n(Q)})),S(Q['id'])))),h(a(0x1af),{'class':a(0x183)},s,btn(a(0x18e),{'cls':'sm','icon':'download','disabled':!x[a(0x18d)],'onClick':()=>{const L=a,Q=s[L(0x1b5)]['trim']();if(Q)n({'id':Q,'name':Q,'sizeGb':0x0,'level':'fast'});}})),[...D[a(0x1b7)]()][a(0x190)](Q=>!l[a(0x1a1)][a(0x19d)](r=>r['id']===Q[a(0x150)]))[a(0x161)](Q=>h('div',{'class':'col'},h('b',{'class':a(0x1a0)},Q[a(0x150)]),S(Q[a(0x150)])))),I=settings[a(0x1ae)]()?.['ai']?.[a(0x16b)]?.[a(0x197)]!==![],u=h(a(0x1af),{'class':a(0x1b9)},h(a(0x1af),{'class':a(0x183)},icon(a(0x175),0x12),h('h3',{'class':a(0x134),'style':{'margin':0x0}},a(0x139)),toggle(I,async Q=>{const w=a;await settings[w(0x121)]({'ai':{'tools':{'enabled':Q}}}),j();})),h(a(0x1af),{'class':a(0x129)},a(0x18b)),h('div',{'class':a(0x129)},a(0x17c))),q=l[a(0x144)]||{},y=Q=>!Q?null:Q==='importing'?a(0x17e):Q[a(0x16f)]('done:')?'готово:\x20'+Q[a(0x179)](0x5):Q['startsWith'](a(0x177))?a(0x128)+Q[a(0x179)](0x6):Q,H=h(a(0x1af),{'class':a(0x1b9)},h(a(0x1af),{'class':a(0x183)},icon('folder-open',0x12),h('h3',{'class':a(0x134),'style':{'margin':0x0}},a(0x123))),h('div',{'class':a(0x172),'title':q[a(0x174)]},q[a(0x162)]||q[a(0x1b2)]||''),h(a(0x1af),{'class':a(0x159)},q[a(0x12a)]===a(0x184)?'Своя\x20папка\x20Ollama\x20—\x20модели\x20из\x20неё\x20видны\x20выше.':q[a(0x12a)]===a(0x1a3)?'В\x20папке\x20файлы\x20.gguf\x20(LM\x20Studio,\x20Hugging\x20Face).\x20Чтобы\x20ими\x20пользоваться,\x20импортируйте\x20их\x20в\x20Ollama\x20(файл\x20копируется\x20к\x20моделям\x20Ollama).':q[a(0x12a)]===a(0x14e)?a(0x195):'Стандартная\x20папка\x20Ollama.\x20Если\x20модели\x20лежат\x20в\x20другом\x20месте\x20—\x20выберите\x20папку.'),h(a(0x1af),{'class':a(0x183)},btn(a(0x11a),{'cls':'sm','icon':'folder-search','onClick':async()=>{const R=a,Q=await pickFolder('Папка\x20с\x20моделями\x20(Ollama\x20или\x20.gguf)');if(!Q)return;toast(R(0x123),'Перезапускаю\x20Ollama\x20с\x20новой\x20папкой…',R(0x148)),l=await guard(()=>api['post']('/localai/models-dir',{'path':Q}))||l,j();}}),q[a(0x162)]?btn(a(0x1b3),{'cls':a(0x17b),'onClick':async()=>{const N=a;l=await guard(()=>api['post'](N(0x13b),{'path':''}))||l,j();}}):null),(q['gguf']||[])[a(0x156)]?h(a(0x1af),{'class':a(0x176)},q[a(0x1a3)][a(0x161)](Q=>h(a(0x1af),{'class':'item'},icon(a(0x15b),0x10),h('div',{'class':a(0x134),'style':{'minWidth':0x0}},h(a(0x1af),{'class':a(0x149),'title':Q[a(0x13f)]},Q['name']),h(a(0x1af),{'class':'tiny\x20muted'},[bytes(Q[a(0x133)]),y(Q[a(0x180)])][a(0x190)](Boolean)['join'](a(0x192)))),Q[a(0x180)]==='importing'?h(a(0x12c),{'class':'spinner\x20sm'}):(Q[a(0x180)]||'')[a(0x16f)](a(0x1b4))?null:btn(a(0x154),{'cls':'sm','icon':a(0x187),'onClick':()=>guard(async()=>{const k=a;await api[k(0x1bb)]('/localai/import',{'path':Q['path']}),J();})})))):null);clear(W,h('div',{'class':a(0x14f),'style':{'alignItems':'start'}},h(a(0x1af),{'class':a(0x11d)},F,X,u,i,H),h(a(0x1af),{'class':a(0x11d)},M))),window[a(0x11b)]?.['createIcons']?.();}const g=[api['on'](Y(0x1ab),m=>{const B=Y;D['set'](m[B(0x150)],m);if(m[B(0x1a8)])J();else j();}),api['on']('localai.changed',()=>J()),api['on'](Y(0x14a),m=>{const e=Y;if(l){l[e(0x141)]=m;if(m[e(0x1a8)])J();else j();}})];j(),J(),this[Y(0x1ad)]=()=>g['forEach'](m=>m());}};
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  guard,
+  toast,
+  confirmDialog,
+  bytes,
+  input,
+  toggle,
+  pickFolder,
+} from '../ui.js';
+const LEVEL = {
+    fast: {
+      cls: 'ok',
+      label: 'Пойдёт быстро',
+      ic: 'zap',
+    },
+    slow: {
+      cls: 'warn',
+      label: 'Медленно, возможны лаги',
+      ic: 'turtle',
+    },
+    heavy: {
+      cls: 'danger',
+      label: 'Не потянет',
+      ic: 'alert-octagon',
+    },
+  },
+  gb = (o) =>
+    o.toLocaleString('ru-RU', {
+      maximumFractionDigits: 1,
+    }) + ' ГБ';
+export default {
+  async mount(root) {
+    let l = null;
+    const D = new Map(),
+      W = h('div', {
+        class: 'col',
+      });
+    clear(
+      root,
+      pageHead(
+        'cpu',
+        'Локальные нейросети',
+        'Модели работают на вашем компьютере: без интернета и без ключей. OmniDesk подскажет, что потянет ваш ПК.'
+      ),
+      W
+    );
+    async function J() {
+      l = await guard(() => api.get('/localai'));
+      for (const m of l?.pulls || []) D.set(m.name, m);
+      j();
+    }
+    const z = (m) => {
+      const x = LEVEL[m] || LEVEL.slow;
+      return h(
+        'span',
+        {
+          class: ['badge', x.cls],
+        },
+        icon(x.ic, 12),
+        x.label
+      );
+    };
+    async function P(m) {
+      await settings.patch({
+        ai: {
+          provider: 'ollama',
+          providers: {
+            ollama: {
+              model: m,
+            },
+          },
+        },
+      });
+      l.current = m;
+      toast('Модель выбрана', 'ИИ-ассистент теперь отвечает моделью ' + m, 'success');
+      j();
+    }
+    async function n(x) {
+      if (x.level !== 'fast') {
+        const F = await confirmDialog(
+          x.level === 'heavy'
+            ? x.name +
+                ' слишком тяжёлая для этого компьютера (' +
+                x.rating.toLowerCase() +
+                '). Ответы будут идти очень долго, а компьютер может зависать, пока модель работает. Всё равно скачать ' +
+                gb(x.sizeGb) +
+                '?'
+            : x.name +
+                ': ' +
+                x.rating.toLowerCase() +
+                '. Пока модель отвечает, игры и другие программы могут подтормаживать. Скачать ' +
+                gb(x.sizeGb) +
+                '?',
+          {
+            title: x.level === 'heavy' ? 'Модель не для этого ПК' : 'Возможны лаги',
+            ok: 'Скачать',
+            danger: x.level === 'heavy',
+          }
+        );
+        if (!F) return;
+      }
+      const X = await guard(() =>
+        api.post('/localai/pull', {
+          name: x.id,
+        })
+      );
+      X && (D.set(X.name, X), j());
+    }
+    function S(m) {
+      const x = D.get(m);
+      if (!x || (x.finished && !x.error)) return null;
+      if (x.error)
+        return h(
+          'div',
+          {
+            class: 'tiny',
+            style: {
+              color: 'var(--danger)',
+            },
+          },
+          x.error
+        );
+      const X = x.total ? Math.round((x.done / x.total) * 100) : 0;
+      return h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '4px',
+          },
+        },
+        h(
+          'div',
+          {
+            class: 'progress',
+          },
+          h('i', {
+            style: {
+              width: Math.max(2, X) + '%',
+            },
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'row tiny muted',
+          },
+          h(
+            'span',
+            {
+              class: 'grow',
+            },
+            '' + x.status + (x.total ? ' ' + bytes(x.done) + ' из ' + bytes(x.total) : '')
+          ),
+          btn('Остановить', {
+            cls: 'sm ghost',
+            onClick: () =>
+              api.post('/localai/pull/cancel', {
+                name: m,
+              }),
+          })
+        )
+      );
+    }
+    function j() {
+      if (!l)
+        return clear(
+          W,
+          h(
+            'div',
+            {
+              class: 'row muted',
+            },
+            h('span', {
+              class: 'spinner sm',
+            }),
+            'Проверяю компьютер и Ollama…'
+          )
+        );
+      const hardware = l.hardware,
+        ollama = l.ollama,
+        X = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Ваш компьютер'
+          ),
+          h(
+            'div',
+            {
+              class: 'row wrap',
+              style: {
+                gap: '18px',
+              },
+            },
+            h(
+              'div',
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Видеокарта'
+              ),
+              h('b', hardware.gpu || 'не найдена'),
+              hardware.vramGb
+                ? h(
+                    'span',
+                    {
+                      class: 'muted',
+                    },
+                    ' · ' + gb(hardware.vramGb)
+                  )
+                : null
+            ),
+            h(
+              'div',
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Оперативная память'
+              ),
+              h('b', gb(hardware.ramGb)),
+              h(
+                'span',
+                {
+                  class: 'muted',
+                },
+                ' · свободно ' + gb(hardware.freeRamGb)
+              )
+            ),
+            h(
+              'div',
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Процессор'
+              ),
+              h('b', hardware.cores + ' потоков')
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Быстрее всего модели работают целиком в видеопамяти. Если модель не помещается — часть уходит на процессор: ответы медленнее, игры и программы могут подлагивать.'
+          )
+        );
+      let F;
+      if (!ollama.installed) {
+        const installing = l.installing;
+        F = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            icon('download', 18),
+            h(
+              'h3',
+              {
+                class: 'grow',
+                style: {
+                  margin: 0,
+                },
+              },
+              'Нужна Ollama'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Ollama — бесплатная программа, которая запускает нейросети на компьютере. OmniDesk скачает её с ollama.com, проверит подпись и установит (права администратора не нужны).'
+          ),
+          installing && !installing.finished
+            ? h(
+                'div',
+                {
+                  class: 'col',
+                  style: {
+                    gap: '4px',
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'progress',
+                  },
+                  h('i', {
+                    style: {
+                      width:
+                        (installing.total
+                          ? Math.max(2, Math.round((installing.done / installing.total) * 100))
+                          : 2) + '%',
+                    },
+                  })
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  installing.status,
+                  installing.total ? ' ' + bytes(installing.done) + ' из ' + bytes(installing.total) : ''
+                )
+              )
+            : btn('Установить Ollama', {
+                icon: 'download',
+                cls: 'primary',
+                onClick: () =>
+                  guard(async () => {
+                    l.installing = await api.post('/localai/install-ollama');
+                    j();
+                  }),
+              }),
+          installing?.error
+            ? h(
+                'div',
+                {
+                  class: 'tiny',
+                  style: {
+                    color: 'var(--danger)',
+                  },
+                },
+                installing.error
+              )
+            : null
+        );
+      } else
+        F = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('span', {
+              class: ollama.running ? 'dot-live' : 'cb-dot-off',
+            }),
+            h(
+              'b',
+              {
+                class: 'grow',
+              },
+              ollama.running ? 'Ollama работает' : 'Ollama не запускается'
+            ),
+            h(
+              'span',
+              {
+                class: 'tiny muted mono',
+              },
+              ollama.baseUrl
+            )
+          ),
+          !ollama.running
+            ? h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'OmniDesk пытался запустить её сам. Запустите Ollama из меню «Пуск» или проверьте адрес в настройках ИИ.'
+              )
+            : null
+        );
+      const U = l.installedModels || [],
+        i = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Скачанные модели (' + U.length + ')'
+          ),
+          U.length
+            ? h(
+                'div',
+                {
+                  class: 'list',
+                },
+                U.map((Q) =>
+                  h(
+                    'div',
+                    {
+                      class: 'item',
+                    },
+                    icon(Q.name === l.current ? 'circle-check' : 'box', 18),
+                    h(
+                      'div',
+                      {
+                        class: 'grow',
+                        style: {
+                          minWidth: 0,
+                        },
+                      },
+                      h(
+                        'div',
+                        {
+                          class: 'ellipsis',
+                        },
+                        h('b', Q.title || Q.name),
+                        Q.name === l.current
+                          ? h(
+                              'span',
+                              {
+                                class: 'muted',
+                              },
+                              ' · выбрана в ассистенте'
+                            )
+                          : null
+                      ),
+                      h(
+                        'div',
+                        {
+                          class: 'tiny muted ellipsis',
+                        },
+                        [
+                          Q.title ? Q.name : null,
+                          bytes(Q.size),
+                          Q.tools ? 'умеет управлять ПК и OmniDesk' : 'только разговор',
+                        ]
+                          .filter(Boolean)
+                          .join(' · ')
+                      )
+                    ),
+                    z(Q.level),
+                    Q.name !== l.current
+                      ? btn('Выбрать', {
+                          cls: 'sm',
+                          onClick: () => P(Q.name),
+                        })
+                      : null,
+                    btn('', {
+                      cls: 'sm ghost danger',
+                      icon: 'trash-2',
+                      title: 'Удалить с диска',
+                      onClick: async () => {
+                        if (
+                          !(await confirmDialog(
+                            'Удалить ' + Q.name + ' (' + bytes(Q.size) + ') с диска?',
+                            {
+                              ok: 'Удалить',
+                              danger: true,
+                            }
+                          ))
+                        )
+                          return;
+                        await guard(() =>
+                          api.post('/localai/delete', {
+                            name: Q.name,
+                          })
+                        );
+                        J();
+                      },
+                    })
+                  )
+                )
+              )
+            : h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Пока ни одной. Выберите модель ниже — зелёные пойдут на вашем компьютере быстро.'
+              )
+        ),
+        s = input({
+          placeholder: 'Любая модель из ollama.com/library, например qwen2.5:14b',
+        }),
+        M = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Скачать модель'
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            '«Умеет управлять» — модель может пользоваться инструментами ассистента (открыть программу, громкость, заметки и т.д.). Остальные — только разговор.'
+          ),
+          h(
+            'div',
+            {
+              class: 'list',
+            },
+            l.catalog.map((Q) =>
+              h(
+                'div',
+                {
+                  class: 'col',
+                  style: {
+                    gap: '4px',
+                    padding: '8px 6px',
+                    borderBottom: '1px solid var(--border)',
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                      style: {
+                        minWidth: 0,
+                      },
+                    },
+                    h(
+                      'div',
+                      h('b', Q.name),
+                      h(
+                        'span',
+                        {
+                          class: 'muted',
+                        },
+                        ' · ' + gb(Q.sizeGb)
+                      ),
+                      Q.tools
+                        ? h(
+                            'span',
+                            {
+                              class: 'badge',
+                              style: {
+                                marginLeft: '6px',
+                              },
+                            },
+                            icon('wrench', 12),
+                            'умеет управлять'
+                          )
+                        : null
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'tiny muted',
+                      },
+                      Q.about
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'tiny',
+                        style: {
+                          color:
+                            Q.level === 'fast'
+                              ? 'var(--success)'
+                              : Q.level === 'slow'
+                                ? 'var(--warning)'
+                                : 'var(--danger)',
+                        },
+                      },
+                      Q.rating
+                    )
+                  ),
+                  z(Q.level),
+                  Q.installed
+                    ? Q.id === l.current
+                      ? h(
+                          'span',
+                          {
+                            class: 'tiny muted',
+                          },
+                          'выбрана'
+                        )
+                      : btn('Выбрать', {
+                          cls: 'sm',
+                          onClick: () => P(Q.id),
+                        })
+                    : D.get(Q.id) && !D.get(Q.id).finished
+                      ? null
+                      : btn('Скачать', {
+                          cls: ['sm', Q.level === 'fast' ? 'primary' : ''].join(' '),
+                          icon: 'download',
+                          disabled: !ollama.running,
+                          onClick: () => n(Q),
+                        })
+                ),
+                S(Q.id)
+              )
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            s,
+            btn('Скачать', {
+              cls: 'sm',
+              icon: 'download',
+              disabled: !ollama.running,
+              onClick: () => {
+                const Q = s.value.trim();
+                if (Q)
+                  n({
+                    id: Q,
+                    name: Q,
+                    sizeGb: 0,
+                    level: 'fast',
+                  });
+              },
+            })
+          ),
+          [...D.values()]
+            .filter((Q) => !l.catalog.some((r) => r.id === Q.name))
+            .map((Q) =>
+              h(
+                'div',
+                {
+                  class: 'col',
+                },
+                h(
+                  'b',
+                  {
+                    class: 'small',
+                  },
+                  Q.name
+                ),
+                S(Q.name)
+              )
+            )
+        ),
+        I = settings.get()?.ai?.tools?.enabled !== false,
+        u = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            icon('wrench', 18),
+            h(
+              'h3',
+              {
+                class: 'grow',
+                style: {
+                  margin: 0,
+                },
+              },
+              'Управление компьютером'
+            ),
+            toggle(I, async (Q) => {
+              await settings.patch({
+                ai: {
+                  tools: {
+                    enabled: Q,
+                  },
+                },
+              });
+              j();
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Модели с пометкой «умеет управлять» в ИИ-ассистенте могут по вашей просьбе: открыть программу или сайт, поменять громкость, переключить трек, открыть раздел OmniDesk, создать и найти заметку, поставить напоминание, скопировать текст.'
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Закрыть программу, заблокировать, усыпить или выключить компьютер — только после вашего «Разрешить» в чате. Команды из файлов и страниц модель выполнять не должна — только ваши просьбы.'
+          )
+        ),
+        q = l.folder || {},
+        y = (Q) =>
+          !Q
+            ? null
+            : Q === 'importing'
+              ? 'импортирую…'
+              : Q.startsWith('done:')
+                ? 'готово: ' + Q.slice(5)
+                : Q.startsWith('error:')
+                  ? 'ошибка: ' + Q.slice(6)
+                  : Q,
+        H = h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            icon('folder-open', 18),
+            h(
+              'h3',
+              {
+                class: 'grow',
+                style: {
+                  margin: 0,
+                },
+              },
+              'Папка с моделями'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'small mono ellipsis',
+              title: q.active,
+            },
+            q.dir || q.defaultDir || ''
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            q.kind === 'ollama'
+              ? 'Своя папка Ollama — модели из неё видны выше.'
+              : q.kind === 'gguf'
+                ? 'В папке файлы .gguf (LM Studio, Hugging Face). Чтобы ими пользоваться, импортируйте их в Ollama (файл копируется к моделям Ollama).'
+                : q.kind === 'empty'
+                  ? 'В этой папке нет моделей Ollama и файлов .gguf.'
+                  : 'Стандартная папка Ollama. Если модели лежат в другом месте — выберите папку.'
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Выбрать папку', {
+              cls: 'sm',
+              icon: 'folder-search',
+              onClick: async () => {
+                const Q = await pickFolder('Папка с моделями (Ollama или .gguf)');
+                if (!Q) return;
+                toast('Папка с моделями', 'Перезапускаю Ollama с новой папкой…', 'info');
+                l =
+                  (await guard(() =>
+                    api.post('/localai/models-dir', {
+                      path: Q,
+                    })
+                  )) || l;
+                j();
+              },
+            }),
+            q.dir
+              ? btn('Стандартная', {
+                  cls: 'sm ghost',
+                  onClick: async () => {
+                    l =
+                      (await guard(() =>
+                        api.post('/localai/models-dir', {
+                          path: '',
+                        })
+                      )) || l;
+                    j();
+                  },
+                })
+              : null
+          ),
+          (q.gguf || []).length
+            ? h(
+                'div',
+                {
+                  class: 'list',
+                },
+                q.gguf.map((Q) =>
+                  h(
+                    'div',
+                    {
+                      class: 'item',
+                    },
+                    icon('file-box', 16),
+                    h(
+                      'div',
+                      {
+                        class: 'grow',
+                        style: {
+                          minWidth: 0,
+                        },
+                      },
+                      h(
+                        'div',
+                        {
+                          class: 'ellipsis small',
+                          title: Q.path,
+                        },
+                        Q.name
+                      ),
+                      h(
+                        'div',
+                        {
+                          class: 'tiny muted',
+                        },
+                        [bytes(Q.size), y(Q.state)].filter(Boolean).join(' · ')
+                      )
+                    ),
+                    Q.state === 'importing'
+                      ? h('span', {
+                          class: 'spinner sm',
+                        })
+                      : (Q.state || '').startsWith('done:')
+                        ? null
+                        : btn('Импортировать', {
+                            cls: 'sm',
+                            icon: 'download',
+                            onClick: () =>
+                              guard(async () => {
+                                await api.post('/localai/import', {
+                                  path: Q.path,
+                                });
+                                J();
+                              }),
+                          })
+                  )
+                )
+              )
+            : null
+        );
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+            style: {
+              alignItems: 'start',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            F,
+            X,
+            u,
+            i,
+            H
+          ),
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            M
+          )
+        )
+      );
+      window.lucide?.createIcons?.();
+    }
+    const g = [
+      api.on('localai.pull', (m) => {
+        D.set(m.name, m);
+        if (m.finished) J();
+        else j();
+      }),
+      api.on('localai.changed', () => J()),
+      api.on('localai.install', (m) => {
+        if (l) {
+          l.installing = m;
+          if (m.finished) J();
+          else j();
+        }
+      }),
+    ];
+    j();
+    J();
+    this.destroy = () => g.forEach((m) => m());
+  },
+};

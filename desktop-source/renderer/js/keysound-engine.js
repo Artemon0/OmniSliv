@@ -1,1 +1,346 @@
-const c=E;(function(o,l){const H=E,D=o();while(!![]){try{const W=parseInt(H(0x15d))/0x1*(-parseInt(H(0x142))/0x2)+-parseInt(H(0x15c))/0x3*(parseInt(H(0x15f))/0x4)+-parseInt(H(0x15e))/0x5*(-parseInt(H(0x168))/0x6)+parseInt(H(0x130))/0x7+parseInt(H(0x128))/0x8+-parseInt(H(0x174))/0x9*(parseInt(H(0x156))/0xa)+-parseInt(H(0x17a))/0xb*(parseInt(H(0x166))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x9713b));function E(o,l){const D=p();return E=function(W,J){W=W-0x11f;let z=D[W];if(E['pHmksv']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['IILasO']=P,o=arguments,E['pHmksv']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['IILasO'](z),o[S]=z):z=j,z;},E(o,l);}import{api}from'./api.js';export const K={'SPACE':0x20,'ENTER':0xd,'NUMENTER':0x10d,'BACKSPACE':0x8};const classOf=o=>o===K['SPACE']?'space':o===K[c(0x139)]||o===K['NUMENTER']?c(0x179):o===K[c(0x13f)]?c(0x159):c(0x16d),SYNTH={'blue':{'name':c(0x127),'desc':c(0x14a),'noise':[0xe10,2.2,0.018],'thump':[0xaa,0.03,0.5],'ping':[0x1068,0.012,0.35],'click2':0.004,'rel':0.6},'brown':{'name':c(0x121),'desc':'Мягкая\x20ступенька,\x20глухой\x20стук','noise':[0x834,1.4,0.022],'thump':[0x96,0.04,0.8],'rel':0.35},'red':{'name':c(0x170),'desc':c(0x140),'noise':[0x578,1.1,0.02],'thump':[0x82,0.045,0.7],'rel':0.25,'gain':0.8},'thock':{'name':c(0x152),'desc':c(0x13e),'noise':[0x320,0.9,0.03],'thump':[0x5f,0.07,1.1],'rel':0.3,'lp':0x898},'cream':{'name':'Кремовые\x20(POM)','desc':c(0x148),'noise':[0xb54,0x3,0.014],'thump':[0xd2,0.028,0.55],'rel':0.5},'typewriter':{'name':'Пишущая\x20машинка','desc':c(0x17b),'noise':[0x1450,1.6,0.03],'thump':[0xf0,0.05,0.9],'ping':[0xa28,0.03,0.2],'rel':0.4,'bell':!![]},'bubble':{'name':c(0x14f),'desc':c(0x126),'bubble':!![],'rel':0.4},'membrane':{'name':c(0x17c),'desc':c(0x141),'noise':[0x384,0.7,0.03],'thump':[0x6e,0.05,0.4],'rel':0.15,'gain':0.55,'lp':0x640}};function p(){const B=['0jZrJ9cZ0lRqUnc1imkR0lhrG9c70yZqUSk7','0jRqU9c40lRqVTcY0yVqTsaO0yhqUnc90lJqTsK','nde2ntmYmgntwwzkEq','C3LUDgG6','C3rHCNq','CMfUzg9T','y3jLyxrLt3nJAwXSyxrVCG','C3bSAxq','Bwf4','C2LUzq','ntu3mJq5n0LxCxb6va','yxjYyxLcDwzMzxi','zgvJB2rLqxvKAw9eyxrH','C3vZCgvUzgvK','lxvW','BgvUz3rO','0j3qTDgcinge0ldqUDc70laG','DMfSDwvZ','A2v5x2rLzMLUzv90ExbL','ru5urvi','C291BMq','yNvIyMXL','BM9PC2u','zMLSDgvY','0jpqU9gd0lhqVTc60lJqUsdqVDc40lFqUTc40lKGWQVrGTc+0lRcUW','qKfds1nqqunf','0klqUngf0lJqTsdqUcdqV9c70ldqSTc90yVqTq','0klqUngf0ldrJYdqVTge0lJrGDc90ldrJW','ndGYnZu2z09fCuHX','ChvZAa','C2v0vMfSDwvbDfrPBwu','zgvZyW','l2TLExmVCgfJA3mV','yNvMCW','0khrG9gf0l7qUsdqSTgl0yhqVTc60lJqUsdcQ9c60lVqSnc6WRS','y3jLyxrLqMLXDwfKrMLSDgvY','0jFqSTc+0l3qUTc40lKG0ltqSTc+0lNqVDc+0lKG0yNqTDc70yFqVTc6','C2v0CW','C2fTCgXLuMf0zq','y2XPy2SY','zxHWB25LBNrPywXsyw1Wvg9wywX1zuf0vgLTzq','0j/rG9c30yVrGngm0lRqUa','zMLUza','DMfSDwu','vgHVy2SGkngb0lZqSnc30ldqVDc90yVqTsK','y3jLyxrLqNvMzMvYu291CMnL','C2XPy2u','yMfUzhbHC3m','mtbjBwPsBNO','CgLUzW','DxjS','yMfJA3nWywnL','DhjPyw5NBgu','CMvZDw1L','mtGWotnfr2jkyKK','mvjSEwTjvq','mtC5ntGWCuzXy1zn','nezJzK54Ea','C2LUz2XL','z2v0q2HHBM5LBerHDge','CgL0y2G','y3jLyxrLr2fPBG','l2zPBguV','BwLU','odrzsvPhuxi','C3rHCNrZv2L0Aa','mtK4t1j4rKXq','BgLUzwfYuMfTCfrVvMfSDwvbDfrPBwu','zgvZDgLUyxrPB24','DhLWzq','y2XVC2u','A2v5','C3LUDgG','zxjYB3i','0jVqUnc90lxqUDc90yVqTsaO0lRrGncW0yhqVDgl0luP','y2f0y2G','C3bHy2u','CgXHEwjHy2TsyxrL','mtaXnZeXndndww5LA2e','BwfW','y29UBMvJDa','y2vPBa','zgvMAw5LCW','zw50zxi','nZK0ntqXALLUvvnL','0jZqTDgc0ldqU9c7inc4inc30llqVTc90l7qUIdqVDcWievUDgvY','0jZqTDc80lhrGncW0l3qSa','Aw50zxjHy3rPDMu','A2LUza','yMvSBa','DM9SDw1L','y29WEvrVq2HHBM5LBa','zg93BG','C3rVCa','CgfJAW','zNjLCxvLBMn5','y3jLyxrLqNvMzMvY','0klqSnc60ylqUnc70yZqVDgl0luGknc60l7rGnc40yFqVDc10llrI9c1kq','AM9PBG','zw50CMLLCW','z2fPBG','yNvMzMvY'];p=function(){return B;};return p();}export const SYNTH_PACKS=Object[c(0x123)](SYNTH)[c(0x175)](([o,l])=>({'id':c(0x129)+o,'name':l['name'],'desc':l[c(0x145)],'synth':!![]}));const SR=0xbb80;let seed=0x1;const rnd=()=>(seed=seed*0x41a7%0x7fffffff)/0x7fffffff,jitter=(o,l)=>o*(0x1+(rnd()*0x2-0x1)*l);async function render(o,l){const D=new OfflineAudioContext(0x1,Math['ceil'](SR*o),SR);return l(D),D['startRendering']();}function noiseBuf(o,l){const Q=c,D=o[Q(0x120)](0x1,Math[Q(0x177)](SR*l),SR),W=D[Q(0x161)](0x0);for(let J=0x0;J<W[Q(0x135)];J++)W[J]=rnd()*0x2-0x1;return D;}function env(o,l,D,W,J=0.0006){const r=c,z=o[r(0x163)]();return z['gain']['setValueAtTime'](0x0,l),z[r(0x124)][r(0x169)](D,l+J),z['gain'][r(0x14e)](0.0001,l+J+W),z;}function burst(o,l,D,[W,J,z],P){const Z=c,n=o[Z(0x153)]();n['buffer']=noiseBuf(o,z*0x4+0.01);const S=o[Z(0x149)]();S['type']=Z(0x155),S[Z(0x11f)]['value']=W,S['Q'][Z(0x151)]=J;const j=env(o,D,P,z);n['connect'](S)['connect'](j)[Z(0x176)](l),n[Z(0x12a)](D);}function tone(l,D,W,J,z,P,n='sine',S=0.6){const Y=c,j=l[Y(0x12c)]();j['type']=n,j['frequency'][Y(0x144)](J,W),j[Y(0x11f)][Y(0x14e)](Math['max'](0x1e,J*S),W+z*0x2);const m=env(l,W,P,z,0.001);j[Y(0x176)](m)[Y(0x176)](D),j[Y(0x12a)](W),j[Y(0x183)](W+z*0x4+0.02);}function synthSound(o,l,D,W){const G=c,J=l==='space'?0x1:l===G(0x179)||l===G(0x159)?0.6:0x0,z=0.12+J*0.08+(o['bell']&&l==='enter'&&!D?0.7:0x0);return render(z,P=>{const t=G;let n=P['destination'];if(o['lp']){const U=P[t(0x149)]();U[t(0x16b)]='lowpass',U['frequency'][t(0x151)]=o['lp'],U[t(0x176)](P[t(0x16a)]),n=U;}const S=(o[t(0x124)]||0x1)*(D?o['rel']:0x1),j=0.001;if(o[t(0x13b)]){const i=jitter(D?0x2bc:0x1e0,0.15)*(0x1-J*0.35),s=P['createOscillator']();s['frequency']['setValueAtTime'](i,j),s[t(0x11f)][t(0x14e)](i*(D?0.8:1.9),j+0.05);const M=env(P,j,0.5*S,0.05+J*0.03,0.003);s[t(0x176)](M)['connect'](n),s['start'](j),s['stop'](j+0.2);return;}const m=0x1-J*0.38,[x,X,F]=o[t(0x13c)];burst(P,n,j,[jitter(x*m*(D?1.15:0x1),0.08),X,F*(0x1+J*0.6)],0.9*S);if(!D){const [I,u,q]=o['thump'];tone(P,n,j+0.002,jitter(I*m,0.06),u*(0x1+J*0.5),q*S*(0x1+J*0.4));if(o[t(0x14d)])burst(P,n,j+o[t(0x14d)],[jitter(x*1.2,0.08),X*1.5,F*0.6],0.6*S);if(o['ping'])tone(P,n,j,jitter(o['ping'][0x0],0.05),o[t(0x157)][0x1],o[t(0x157)][0x2]*S,t(0x15a),0.98);if(J)burst(P,n,j+0.012,[jitter(x*0.6,0.1),1.2,0.02],0.35*S);o[t(0x17f)]&&l===t(0x179)&&(tone(P,n,j+0.03,0x82d,0.35,0.35*S,t(0x12f),0.999),tone(P,n,j+0.03,0xc40,0.25,0.15*S,t(0x12f),0.999));}else{if(o['click2'])burst(P,n,j+0.003,[jitter(x*1.3,0.08),X,F*0.5],0.4*S);}});}function mouseSound(o){return render(0.06,l=>{const A=E;burst(l,l[A(0x16a)],0.001,[jitter(o?0x1450:0x1068,0.05),2.4,0.008],o?0.45:0.8);if(!o)tone(l,l[A(0x16a)],0.001,jitter(0x76c,0.05),0.006,0.25,A(0x15a),0.9);});}export function createEngine(){const h=c,o=new AudioContext({'latencyHint':h(0x17d)}),l=o['createGain']();l['connect'](o[h(0x16a)]);let D={'volume':0.6,'pitch':0.06},W=null,J=null,z='',P=null;const n=F=>{const v=h,U=o['createBuffer'](0x1,F[v(0x135)],F[v(0x14c)]);return U[v(0x181)](F[v(0x161)](0x0),0x0),U;};async function S(F){const V=h,U=SYNTH[F]||SYNTH['blue'];seed=0x7+F[V(0x135)]*0x1f;const f={};for(const s of['key',V(0x172),V(0x179),V(0x159)]){const M=s==='key'?0x5:0x2;f[s]={'down':[],'up':[]};for(let I=0x0;I<M;I++){f[s]['down']['push'](n(await synthSound(U,s,![]))),f[s]['up'][V(0x143)](n(await synthSound(U,s,!![])));}}return{'kind':V(0x16e),'sets':f};}async function j(F){const a=h,U=await(await fetch(api['url'](a(0x146)+encodeURIComponent(F)+'/file/config.json')))['json'](),f=async I=>{const d=a,u=await fetch(api[d(0x158)](d(0x146)+encodeURIComponent(F)+d(0x164)+I[d(0x12d)]('/')[d(0x175)](encodeURIComponent)[d(0x122)]('/')));if(!u['ok'])throw new Error(d(0x136)+I);return o[d(0x132)](await u[d(0x131)]());},i=U[a(0x178)]||{};if((U[a(0x138)]||'single')===a(0x160))return{'kind':'mv','single':await f(U[a(0x13a)]),'defines':i};const s={},M=[...new Set(Object[a(0x137)](i)[a(0x13d)](I=>typeof I==='string'&&I))];return await Promise['all'](M['map'](async I=>{try{s[I]=await f(I);}catch{}})),{'kind':'mv','bufs':s,'defines':i};}async function g(F){if(F===z&&W)return;z=F;const U=((async()=>{const C=E,f=F[C(0x167)](C(0x129))?await S(F[C(0x154)](0x6)):await j(F);if(z===F)W=f;})());P=U,await U;}function m(F,U,f=0x0,i){const L=h;if(!F)return;if(o['state']===L(0x133))o[L(0x15b)]();const s=o[L(0x153)]();s[L(0x125)]=F;const M=D[L(0x162)]||0x0;if(M)s[L(0x173)]['value']=0x1+(Math[L(0x12b)]()*0x2-0x1)*M;let I=s;if(U!==0x1){const u=o[L(0x163)]();u[L(0x124)]['value']=U,s['connect'](u),I=u;}I['connect'](l);if(i)s['start'](0x0,f,i);else s[L(0x12a)](0x0,f);}function x(F,U){const w=h,f=W[w(0x178)],i=U?[0xe000|F,0xe00|F,F]:[F];for(const s of i)if(f[s]!=null)return f[s];return null;}const X=F=>F[Math['random']()*F['length']|0x0];return{'ctx':o,get 'packId'(){return z;},'setConfig'(F){const R=h;D={...D,...F},l[R(0x124)]['value']=Math[R(0x12e)](0x0,Math[R(0x165)](1.5,D[R(0x180)]??0.6));if(F[R(0x184)]&&F[R(0x184)]!==z)g(F[R(0x184)])[R(0x171)](U=>console[R(0x16f)]('keysound\x20pack',U));},'setPack':g,'ready':()=>P,'key'(F,U=0x0,f=![],i=![]){const N=h;if(!W)return;const s=classOf(F);if(W[N(0x17e)]==='synth'){const I=W[N(0x14b)][s];m(X(i?I['up']:I[N(0x182)]),s==='space'?1.1:0x1);return;}if(!U)U={'space':0x39,'enter':0x1c,'backspace':0xe}[s]||0x1e;let M=x(U,f);if(i){const u=W[N(0x178)][U+N(0x134)];if(u==null)return;M=u;}if(M==null)M=W['defines'][0x1e]??Object[N(0x137)](W['defines'])[N(0x150)](q=>q!=null);if(M==null)return;if(W[N(0x160)]){const [q,y]=M;m(W[N(0x160)],0x1,q/0x3e8,y/0x3e8);}else m(W[N(0x147)][M],0x1);},async 'mouse'(F=![]){const k=h;if(!J)J={'down':[n(await mouseSound(![])),n(await mouseSound(![]))],'up':[n(await mouseSound(!![]))]};m(X(F?J['up']:J[k(0x182)]),0.9);},'close':()=>o[h(0x16c)]()};}
+import { api } from './api.js';
+export const K = {
+  SPACE: 32,
+  ENTER: 13,
+  NUMENTER: 269,
+  BACKSPACE: 8,
+};
+const classOf = (o) =>
+    o === K.SPACE
+      ? 'space'
+      : o === K.ENTER || o === K.NUMENTER
+        ? 'enter'
+        : o === K.BACKSPACE
+          ? 'backspace'
+          : 'key',
+  SYNTH = {
+    blue: {
+      name: 'Кликовые (синие)',
+      desc: 'Звонкий двойной щелчок',
+      noise: [3600, 2.2, 0.018],
+      thump: [170, 0.03, 0.5],
+      ping: [4200, 0.012, 0.35],
+      click2: 0.004,
+      rel: 0.6,
+    },
+    brown: {
+      name: 'Тактильные (коричневые)',
+      desc: 'Мягкая ступенька, глухой стук',
+      noise: [2100, 1.4, 0.022],
+      thump: [150, 0.04, 0.8],
+      rel: 0.35,
+    },
+    red: {
+      name: 'Линейные (красные)',
+      desc: 'Тихие и плавные',
+      noise: [1400, 1.1, 0.02],
+      thump: [130, 0.045, 0.7],
+      rel: 0.25,
+      gain: 0.8,
+    },
+    thock: {
+      name: 'Thock (смазанные)',
+      desc: 'Глубокий низкий «ток»',
+      noise: [800, 0.9, 0.03],
+      thump: [95, 0.07, 1.1],
+      rel: 0.3,
+      lp: 2200,
+    },
+    cream: {
+      name: 'Кремовые (POM)',
+      desc: 'Сухой высокий «клак»',
+      noise: [2900, 3, 0.014],
+      thump: [210, 0.028, 0.55],
+      rel: 0.5,
+    },
+    typewriter: {
+      name: 'Пишущая машинка',
+      desc: 'Металл и звонок на Enter',
+      noise: [5200, 1.6, 0.03],
+      thump: [240, 0.05, 0.9],
+      ping: [2600, 0.03, 0.2],
+      rel: 0.4,
+      bell: true,
+    },
+    bubble: {
+      name: 'Пузырьки',
+      desc: 'Мягкие «бульк»',
+      bubble: true,
+      rel: 0.4,
+    },
+    membrane: {
+      name: 'Мембрана',
+      desc: 'Тихая офисная',
+      noise: [900, 0.7, 0.03],
+      thump: [110, 0.05, 0.4],
+      rel: 0.15,
+      gain: 0.55,
+      lp: 1600,
+    },
+  };
+export const SYNTH_PACKS = Object.entries(SYNTH).map(([o, l]) => ({
+  id: 'synth:' + o,
+  name: l.name,
+  desc: l.desc,
+  synth: true,
+}));
+const SR = 48000;
+let seed = 1;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647,
+  jitter = (o, l) => o * (1 + (rnd() * 2 - 1) * l);
+async function render(o, l) {
+  const D = new OfflineAudioContext(1, Math.ceil(SR * o), SR);
+  l(D);
+  return D.startRendering();
+}
+function noiseBuf(o, l) {
+  const D = o.createBuffer(1, Math.ceil(SR * l), SR),
+    W = D.getChannelData(0);
+  for (let J = 0; J < W.length; J++) W[J] = rnd() * 2 - 1;
+  return D;
+}
+function env(o, l, D, W, J = 0.0006) {
+  const z = o.createGain();
+  z.gain.setValueAtTime(0, l);
+  z.gain.linearRampToValueAtTime(D, l + J);
+  z.gain.exponentialRampToValueAtTime(0.0001, l + J + W);
+  return z;
+}
+function burst(o, l, D, [W, J, z], P) {
+  const n = o.createBufferSource();
+  n.buffer = noiseBuf(o, z * 4 + 0.01);
+  const S = o.createBiquadFilter();
+  S.type = 'bandpass';
+  S.frequency.value = W;
+  S.Q.value = J;
+  const j = env(o, D, P, z);
+  n.connect(S).connect(j).connect(l);
+  n.start(D);
+}
+function tone(l, D, W, J, z, P, n = 'sine', S = 0.6) {
+  const j = l.createOscillator();
+  j.type = n;
+  j.frequency.setValueAtTime(J, W);
+  j.frequency.exponentialRampToValueAtTime(Math.max(30, J * S), W + z * 2);
+  const m = env(l, W, P, z, 0.001);
+  j.connect(m).connect(D);
+  j.start(W);
+  j.stop(W + z * 4 + 0.02);
+}
+function synthSound(o, l, D, W) {
+  const J = l === 'space' ? 1 : l === 'enter' || l === 'backspace' ? 0.6 : 0,
+    z = 0.12 + J * 0.08 + (o.bell && l === 'enter' && !D ? 0.7 : 0);
+  return render(z, (P) => {
+    let destination = P.destination;
+    if (o.lp) {
+      const U = P.createBiquadFilter();
+      U.type = 'lowpass';
+      U.frequency.value = o.lp;
+      U.connect(P.destination);
+      destination = U;
+    }
+    const S = (o.gain || 1) * (D ? o.rel : 1),
+      j = 0.001;
+    if (o.bubble) {
+      const i = jitter(D ? 700 : 480, 0.15) * (1 - J * 0.35),
+        s = P.createOscillator();
+      s.frequency.setValueAtTime(i, j);
+      s.frequency.exponentialRampToValueAtTime(i * (D ? 0.8 : 1.9), j + 0.05);
+      const M = env(P, j, 0.5 * S, 0.05 + J * 0.03, 0.003);
+      s.connect(M).connect(destination);
+      s.start(j);
+      s.stop(j + 0.2);
+      return;
+    }
+    const m = 1 - J * 0.38,
+      [x, X, F] = o.noise;
+    burst(P, destination, j, [jitter(x * m * (D ? 1.15 : 1), 0.08), X, F * (1 + J * 0.6)], 0.9 * S);
+    if (!D) {
+      const [I, u, q] = o.thump;
+      tone(P, destination, j + 0.002, jitter(I * m, 0.06), u * (1 + J * 0.5), q * S * (1 + J * 0.4));
+      if (o.click2)
+        burst(P, destination, j + o.click2, [jitter(x * 1.2, 0.08), X * 1.5, F * 0.6], 0.6 * S);
+      if (o.ping)
+        tone(P, destination, j, jitter(o.ping[0], 0.05), o.ping[1], o.ping[2] * S, 'triangle', 0.98);
+      if (J) burst(P, destination, j + 0.012, [jitter(x * 0.6, 0.1), 1.2, 0.02], 0.35 * S);
+      o.bell &&
+        l === 'enter' &&
+        (tone(P, destination, j + 0.03, 2093, 0.35, 0.35 * S, 'sine', 0.999),
+        tone(P, destination, j + 0.03, 3136, 0.25, 0.15 * S, 'sine', 0.999));
+    } else {
+      if (o.click2) burst(P, destination, j + 0.003, [jitter(x * 1.3, 0.08), X, F * 0.5], 0.4 * S);
+    }
+  });
+}
+function mouseSound(o) {
+  return render(0.06, (l) => {
+    burst(l, l.destination, 0.001, [jitter(o ? 5200 : 4200, 0.05), 2.4, 0.008], o ? 0.45 : 0.8);
+    if (!o) tone(l, l.destination, 0.001, jitter(1900, 0.05), 0.006, 0.25, 'triangle', 0.9);
+  });
+}
+export function createEngine() {
+  const o = new AudioContext({
+      latencyHint: 'interactive',
+    }),
+    l = o.createGain();
+  l.connect(o.destination);
+  let D = {
+      volume: 0.6,
+      pitch: 0.06,
+    },
+    W = null,
+    J = null,
+    z = '',
+    P = null;
+  const n = (F) => {
+    const U = o.createBuffer(1, F.length, F.sampleRate);
+    U.copyToChannel(F.getChannelData(0), 0);
+    return U;
+  };
+  async function S(F) {
+    const U = SYNTH[F] || SYNTH.blue;
+    seed = 7 + F.length * 31;
+    const f = {};
+    for (const s of ['key', 'space', 'enter', 'backspace']) {
+      const M = s === 'key' ? 5 : 2;
+      f[s] = {
+        down: [],
+        up: [],
+      };
+      for (let I = 0; I < M; I++) {
+        f[s].down.push(n(await synthSound(U, s, false)));
+        f[s].up.push(n(await synthSound(U, s, true)));
+      }
+    }
+    return {
+      kind: 'synth',
+      sets: f,
+    };
+  }
+  async function j(F) {
+    const payload = await (
+        await fetch(api.url('/keys/packs/' + encodeURIComponent(F) + '/file/config.json'))
+      ).json(),
+      f = async (I) => {
+        const response = await fetch(
+          api.url(
+            '/keys/packs/' +
+              encodeURIComponent(F) +
+              '/file/' +
+              I.split('/').map(encodeURIComponent).join('/')
+          )
+        );
+        if (!response.ok) throw new Error('Нет файла ' + I);
+        return o.decodeAudioData(await response.arrayBuffer());
+      },
+      i = payload.defines || {};
+    if ((payload.key_define_type || 'single') === 'single')
+      return {
+        kind: 'mv',
+        single: await f(payload.sound),
+        defines: i,
+      };
+    const s = {},
+      M = [...new Set(Object.values(i).filter((I) => typeof I === 'string' && I))];
+    await Promise.all(
+      M.map(async (I) => {
+        try {
+          s[I] = await f(I);
+        } catch {}
+      })
+    );
+    return {
+      kind: 'mv',
+      bufs: s,
+      defines: i,
+    };
+  }
+  async function g(F) {
+    if (F === z && W) return;
+    z = F;
+    const U = (async () => {
+      const f = F.startsWith('synth:') ? await S(F.slice(6)) : await j(F);
+      if (z === F) W = f;
+    })();
+    P = U;
+    await U;
+  }
+  function m(F, U, f = 0, i) {
+    if (!F) return;
+    if (o.state === 'suspended') o.resume();
+    const s = o.createBufferSource();
+    s.buffer = F;
+    const M = D.pitch || 0;
+    if (M) s.playbackRate.value = 1 + (Math.random() * 2 - 1) * M;
+    let I = s;
+    if (U !== 1) {
+      const u = o.createGain();
+      u.gain.value = U;
+      s.connect(u);
+      I = u;
+    }
+    I.connect(l);
+    if (i) s.start(0, f, i);
+    else s.start(0, f);
+  }
+  function x(F, U) {
+    const defines = W.defines,
+      i = U ? [57344 | F, 3584 | F, F] : [F];
+    for (const s of i) if (defines[s] != null) return defines[s];
+    return null;
+  }
+  const X = (F) => F[(Math.random() * F.length) | 0];
+  return {
+    ctx: o,
+    get packId() {
+      return z;
+    },
+    setConfig(F) {
+      D = {
+        ...D,
+        ...F,
+      };
+      l.gain.value = Math.max(0, Math.min(1.5, D.volume ?? 0.6));
+      if (F.pack && F.pack !== z) g(F.pack).catch((error) => console.error('keysound pack', error));
+    },
+    setPack: g,
+    ready: () => P,
+    key(F, U = 0, f = false, i = false) {
+      if (!W) return;
+      const s = classOf(F);
+      if (W.kind === 'synth') {
+        const I = W.sets[s];
+        m(X(i ? I.up : I.down), s === 'space' ? 1.1 : 1);
+        return;
+      }
+      if (!U)
+        U =
+          {
+            space: 57,
+            enter: 28,
+            backspace: 14,
+          }[s] || 30;
+      let M = x(U, f);
+      if (i) {
+        const u = W.defines[U + '-up'];
+        if (u == null) return;
+        M = u;
+      }
+      if (M == null) M = W.defines[30] ?? Object.values(W.defines).find((q) => q != null);
+      if (M == null) return;
+      if (W.single) {
+        const [q, y] = M;
+        m(W.single, 1, q / 1000, y / 1000);
+      } else m(W.bufs[M], 1);
+    },
+    async mouse(F = false) {
+      if (!J)
+        J = {
+          down: [n(await mouseSound(false)), n(await mouseSound(false))],
+          up: [n(await mouseSound(true))],
+        };
+      m(X(F ? J.up : J.down), 0.9);
+    },
+    close: () => o.close(),
+  };
+}

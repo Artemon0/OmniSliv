@@ -1,1 +1,1949 @@
-const L=E;(function(o,l){const C=E,D=o();while(!![]){try{const W=parseInt(C(0x17d))/0x1+parseInt(C(0x192))/0x2*(-parseInt(C(0x14a))/0x3)+parseInt(C(0x1fc))/0x4+-parseInt(C(0x28e))/0x5*(-parseInt(C(0x16c))/0x6)+parseInt(C(0x183))/0x7*(-parseInt(C(0x1b8))/0x8)+-parseInt(C(0x1e3))/0x9*(-parseInt(C(0x22c))/0xa)+-parseInt(C(0x25f))/0xb;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xa24ad));import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,select,toggle,seg,empty,guard,toast,debounce,keycaps,hotkeyLabel,hotkeyText,hotkeyTokens,confirmDialog}from'../ui.js';import{recordHotkey}from'../hotkey-recorder.js';function p(){const pQ=['zgvZA3rVCa','0kJqSncZincZ0ydqVTc80lRqVTgb0ylqUa','y2fYzcb3CY1ZDgfNzq','zMLUza','0j/qVIdqV9ga0lJqVTga0lJrGTc10ylrGW','0jlrGDgc0ydqVTc10l3qVDgl0lKG0l/qU9c10lxrGcbpBw5PrgvZAYdIGjqG0ylqVTc20luG0lJrGDgc0l7rH9c90lJqUG','Bxv0zwqGC21HBgW','AxndB25Uzwn0zwq','BM9Uzq','0j/qVTc60ldqT9cW0ylrJcWG0yFrGTc+inc40lprGncW0lxrGG','mta4nZqWqurdrezd','AM9PBG','ic8G','BwfW','C2nYB2XSvg9W','ingblIdqMTc+0ydqVTgc0lRqUnc1incY0yhqV9c70lxrGDc60lGG0l3qTsdqV9c10ydqTDgf0llqSngc0yVqSTcW0y7rGIdrG9c/0ydqSncY0lVqTDc90lJqTs4','C3rVCa','0j7qUTc90l4','yMfJA2DYB3vUzeLTywDL','BNaTyxbWAwnVBG','CMfUz2u','BNaTCMfKAw8','Aw5JBhvKzxm','zM9UDa','0khqU9c+0lK','0kJrGnc40ytrGG','yMfUBMvY','0kBqSTc10ylqSa','C3rYAw5NAwz5','CM93igDYB3C','Aw5JBhvKzu9TBMK','0kdqSnc80lRqScdqUcdrGTc10l3rJa','v2LUzg93CYdqVTgc0ltqSngr0yiG0lZqTDc00lJqSnc60lVqSncY0lJrInc4ingc0l7qVngdlcdrH9gc0l4G0lFqSnc40lprGncW0lVqVIdqV9c+0yhqU9c10ltqVDc40lW6ingb0lxqUTgd0l3qTncWincY0lJqTnc10l4G0l3qScbzB3vuDwjLiokaLcdqUcdIJ60G0l/qTDga0lxqUTc70y7rH9cW0lxrGIdrG9c20luG0l3qTsbtCg90Awz5lIdqL9c00lxrGDgminc80l7qTTc90l4G0llrI9cX0ydqSngc0yWSinc60lxqVcdrG9c/0ydqSncY0lVrJ9gc0yWU','C2vLA1n0zxa','C29Tzq','mtaG0ye','BM90Awz5vhjHy2S','0ytqVTc9','0j7rGTc60ydqTDc/0lVqTDc90l4G4Ocuingd0lZqVDgl0lKG0llrI9cX0l7rGa','CM93','C3r5Bgu','C2vSzwn0lcbPBNb1DcWGyNv0Dg9UlcbSywjLBa','0j3qUngh0lxqS9c+inc90luG0lJqS9ga0ldqTDgc','DM9SDw1Llti','0khqVTc00lxrGnc20lJqVnc+0lu','C2TPCc1MB3j3yxjK','0lFqSnc60ydrI9gc0l4','zwXSAxbZAxm','CM91BMq','0jlqUnc0','0jRqSnc6incYifDPBMrVD3m','mtuG0ye','y2fUugf1C2u','0kdqSnc30lZqTDga','Cgf1C2u','WRCG0l7rGTc60ydrI9gc0l4','D3mTAxrLBq','DhjPBq','Cg9ZDa','0k3rGTc+0yiG0yhqTDcW0l3rGsbxAw5KB3DZingb0yFqUngc0ldqTDgcingc0lxqUTgd0yNqUnc8','Bw9UBYbZBwfSBcbTDxrLza','mJa2mdC0otL2zKTxCgK','y29UDhjVBhm','C291CMnLCW','DMfSDwu','0kpqV9ga0ldqSTc70y/rGTgm','BNbOlw1HAw4','v2LUzg93CW','yxbWvM9SDw1L','0j/qTDga0lxqUTc70y7rH9c40ylrJcdqV9ga0lJqU9c+0lBqTDc90lJqTsaO0l/qVIdqUTga0ypqS9gdkq','ChjLDG','Bxv0zwq','CgLUBMvK','0khrGTc+0l8','WRCG0l/qTDga0lxqUTc70y7rH9cW0lxrGTgb0y8','BNaTBw9Kzxm','0j3qSnc30llqSnc90lJrJYdqV9ga0lJqU9c+0lBqTDc90lJqUq','zgvSzxrL','BNbOlwfYDgLZDa','CgXHEwLUzW','DM9SDw1LtwfZDgvY','ywn0Aw9UCW','D3mTC3DHDgnO','0jRqTDc8ingd0l/rGncW0llqU9gp0ylrJa','DhjHy2TdAgfUz2vK','C2vLAW','D3mTBgf5zxjZ','0kdqSnc30lZrI9gc0ldrJYdqVTcX0lVqVTc20lRqScdrHnc+0l3qVTc8','WRCG0l/qSngd0lFqSa','0j/rGnc10ltrI9c00yprIDc40lK','DM9S','t21UAurLC2S','BNbOlxbO','zMfSBgjHy2S','zMfPBgvKsg90A2v5CW','CMvTB3zL','zgLZywjSzwq','zxLL','yxbW','0jprGnc+0lZqUTc+0yhrGTgmincY0l3rG9gc0ydqUcdqV9ga0lJqU9c+0lBqTDc90lJrJW','y2LYy2XLlxbSyxK','BNbOlxzVBa','ChjVz3jLC3m','mtrWEa','C3vJy2vZCW','0j3qVTcY0yVqUsdqSTc40ltqTTc10yi','CMfKAxvZ','DhLWzq','nwv0wvbIta','BNa6','0jRrGncW0lKG0y3qUTga0ldqVDcW','D3mTy2HLy2S','D2fYBMLUzW','y3vY','BNbOlwnVDMvY','DxbKyxrL','C3rHDhvZ','BgLUAW','yMDpCgfJAxr5','0j3qScdrGncW0lhqVTgh0lxqVcdrGDgc0l7qU9c1','B2zMC2v0ugfYzw50','0j/rGnc40lVqVTc20lxqVDc40lu','D2LKz2v0oMnSB3nLswq','0khqU9c10ltrG9go0yNqUnc5ingc0ydqTDc6','t21UAurLC2S6ia','AgSTz2fW','BNaTC3jJ','0jRqVDc+0l/qUTc4ingc0l7qU9gm0lRqVIdqV9ga0lGG0l3qSncY0lxqTnc10l3qUnc4','nhb4','0jprGnc+0lZqUTc+0yhrGTgm','C291CMnL','C21HCNq','0klqVTc70yZqUTc+inc/0ydqUcdqVDcW0llqTDc00lxqVDc40lG','BNaTCgfNzq','imk3ia','0j/qTDga0lxqVnc+0ylqSngc0yWG0l3qSnc30ldqTa','yxjYB3CTDxa','CMfKAw8','DgfYz2v0','0khqTDc50yFqSngbingn0ylqVIdqS9ga0l7qVnc60l7rGDgc0yWG0k/qVDc00lxqUTgbincC0ypqT9gl0lRqUcdqSIdqVnc40lRrInc10ydqTsbxAw5KB3DZlIdqNnc+0lBqVDc+inc80lxqVDgp0ylrJcdqS9ga0l7qVnc60l7rGDgc0yWG0llqVDgd0ylrGnc4ingb0ldqVnc+0lKG0k/qVDc00lxqUTgbincC0ypqT9gl0lRqUcdIGjqG0lxrKsdrGDc+0lhrGDgc0llqTDc90l3rI9c5inc/0l7qU9c30ypqVDc+0lOU','0jlrGDc1inc40yhrGTc+0yFqVDc40lRqUa','yMX1CG','zM9YrwfJAa','C2v0lxjVDW','zhvYyxrPB24','BwfYCxvLzq','DM9SDw1LlxG','y29UBMvJDa','B25dAgfUz2u','zgvZDhjVEq','zMXHDa','D2LKz2v0oNvWzgf0zq','CM93ihDYyxa','CM90yxrLlwn3','0jlrI9gi0lu','mJfvvefkCg0','zgL2','0j/qTDga0lxqT9cW0l/rG9gb0lRqSngoincV0l3qTnc10lRrGsdqNngd0lFrI9c60ymG0yeG0ypqV9ga0ldqSTc70lxqVDc40lxqVcdqS9ga0l7qVnc60l7rGDgc0yZrJUkaPG','BwvKAwe','0l7rGDgc0ldqVDc+0llqU9c10l3qVG','D3mTBgf5zxi','CM90yxrLlwnJDW','BMfTzxm','C2v0t3b0CW','0j7qSDgj0ldrJYdqS9ga0l7qVnc60l7rGDgc0yWSinc10yhqU9c4ingdinc/0ydqUnc70l7qTTc10l3qUngpinc90lxrGIdrGDcY0l7qTDc5','y2fUu2vLAW','0khqU9c10ltrG9go0yNqUnc5','CM93ihnTywXS','mtjWEa','0j/qVTgb0lVqTsdqS9c+0ydrJ9gh0lxqUsdqUTc70ldqSTc40yJqUcdIGjqG0l7qSDc70l7qTTc60laG0lGG0l3qSnc30llqSnc90lJqTsdqSTc90lJqT9gdingn0lRrGncW0l3qSc4G0jiG0l/qVTc70l3qVTgn0lRrGncW0l3qVDgl0yuG0lJqS9ga0ldrHsdqVDc1inc/0l7qUTcW0lFrI9cY0ldqTDgc0yhrJY4','kYdqLnc+0lhqSncY0lJrGTgminc/0ydqUnc70l7qTTc10l3qUnc14OcM','0jtqU9gpincV0l3qTnc10lRrGsdqNngd0lFrI9c60lGG4Ocuinc10zeG0yhqVTcX0yhrGTcY0lxqVDc90yVqUsdqV9c+0lVqT9gd0l3qVTc6icJrH9c10ydqTDc3inc+0ylqU9cW0ltqVTgh0l3rI9c5inc/0l7rGngcksWG0laG0l3qTsdqVnc40lRrInc10yaGv2LUzg93CY4G0j7rGDgc0ldqU9gm0l3rI9c1inc/0ydqUnc70l7qTTc10l3qUngpiokaLcdrH9c10ydqTDc3inc80lJqUTgi0lxrGc4','y2fYzcbUCgG','AwDUB3jLza','ywrKrxzLBNrmAxn0zw5LCG','0j3qTsdqV9c+0lVrG9gh0lJqU9c+0yhrJa','Bw9Kzq','0kpqTncW0lVqUngc0yW','0jRqSnc6incYifjHAw5TzxrLCJOG0l7qSDc70l7qTTc60laSingc0ydqTDc6inc4inc60l3qVTc/0lRqUcdqVDcWinga0ldqSDc+0yFqTDc8ingb0ylqVTc70luUincF0ydqSncY0yVqUsdqUTc70lJqUIdqV9c+incY0lJqTnc20lxrGTgdiokaLcdqSDgl0yhrGTga0l7qTsdqVnc10l3rJI4','C20Gz2HVC3q','DMLKzw8','0j/qVTcY0lxqTnc10l3qUnc1','yM9YzgvY','0j/rGngp0ylqSngc0yWSinc60l7qS9c00laG0l3qUngh0lxqS9c+inc90luG0lJqS9ga0ldqTDgc','yxj0Axn0','0lJqS9c90l7rGnc40ydrG9c10ylrGDgp','4O+ViokpRsdIJ64G4O+5inc90laG0lRqU9cW0llqUncW0ylrG9ga0luG0lGG0l3qSngd0yJqVDc40lRqSngfingd0l/rGncW0llqU9gp0y7rGIdqSTgl0lhrGncW0l3qVDgl0lWG0llrI9gi0luG0l/rGnc40lVqVTc20lxqVDc40lxqVcWG0laG0l3qTsdrGTc10lWSingh0ylqVIbxAw5KB3DZingb0yFqUngc0ldqTDgcingc0lxqUTgd0yNqUnc8lG','0klqTDc60yprIDc40lKG0lZqTDc00lJqSngb0lxqSnc90yeG0yhqUngb0ylqTDc80ySG4Ocuingc0l4G0lBqTsWG0yFrGTc+incYinc80lxqTnc40laT0l7qUTc90luGv2LUzg93CY4','B3bHy2L0Eq','mJiYmZm2nKDjzLLmrq','t21UAurLC2SGkncY0yhrGTga0l7qTDc90l3rI9c5inc/0lVqTDc10yaP','Aw1N','0jJqS9c90l7rGnc40ydqVTcY0ldrGTgmicJqVDc40lRqVTcZ0ltqScdqVDc1ingd0l/rGncW0llqU9gp0ylrJcdrJDgc0lJqVcdqV9ga0lJqU9c+0lBqTDc90lJqTDc8kq','0j/qVTc00lRqU9go0yFqSngc0yWG0k/qVDc00lxqUTgbincC0ypqT9gl0lRrGYdqSncY0ylqVTc80ldrGTc40yFqTDgb0lRqUa','0jpqVTga0y/rH9c40luG0lRqU9cW0llqUngi0lGG0ypqV9ga0ldqSTc70y/rJTgcinc30ldqUTga0lxqV9c70zhqVDc90yVqVcdqV9ga0lJqU9c+0lBqTDc90lJqTDc8lG','C3f1yxjL','C2v0','DxjSkci','D3mTBMv3','0j7rHnc+0ydqVnc70lxqVDc40lu','DM9SsgLUDa','D2LKz2v0CZPJAgfUz2vK','CgLU','0ldqUTgg0lxqVDgc','0jRqSnc6incYinc/0ydqUncY0y/qT9c60luGkncZ0l7rGngp0yFqUnc1inc60lVqSncY0lJrInc4kq','0k3rHnge0lxqUTgc0yS','oti1ntu0uenqqvDN','0jFqSnc60ydqTDc/0lJrGTgmoIdqS9c+0ydrJ9gh0lJqTsdqUTc70ldqSTc40yJqUcdqSTgb0lxqS9c00laG0ypqV9ga0ldqSTc70y/rJTgcingn0ylqUnc8inc/0ydqUnc70l7qTTc10l3qUnc10lW','DgLUEsbTDxrLza','ChjPB3jPDhK','z3jPzcbJmG','0khqVTc30ltqSnc50ylqTsdqSTc40ltqTTc10yiGWQVqODc10lNrH9cW0yeG0lJqS9ga0ldqTDgcWRS','mtKXmZq0m1rfzLvoEa','nNb4','BwLUAq','C20GChjPBwfYEq','0jlqUTc70y7rH9c40ylqTsdqVngd0lFrI9c60ymG0liGu3bVDgLMEsWG0k/qVDc00lxqUTgbincC0ypqT9gl0lRqTsWG0lhrGncW0ypqT9c10ydqTsdIGjqG0l7qVDcWinc/0l7rJ9cY0lJrGTgb0y8G0lFqTnc10yhrJc4','yNjVD3nLCG','yNv0Dg9U','DgLTzq','0j/qTDga0lxrHDcY0ldrGTgl0llqSngc0yWG0lZqTDc00lJqSnc60lVqSncY0lJrInc4inc60lVqSncY0lJqSngc0yprGngl','0j/qVTc60laG0l3qUngh0lxqS9c+inc90luG0lJqS9ga0ldqTDgclG','CM93ig5WAc1JDgW','DgHLBG','iokaLca','y2HPCa','DM9SDw1Lu3rLCa','otK4oevly25hvq','0jZqTDc90y4GWQVqODc10lNrH9cW0yeG0lJqS9ga0ldqTDgcWRSG0liG0ylrGnc10lu','D2LKz2v0oM9Wzw4','D3mTy29SB3i','ywnJzw50','0kpqVnc90yVqUsdqSTgl0lhqVTga','Bxv0zq','0klqUngi0luGkncY0yVqSDga0ldqVDc90l7qTsdqV9ga0lJqU9c+0lBqTDc90lJqTsK','y29SB3i','D3mTzg9JAY1JzwXS','0k3rGTc40lZqUcdqV9ga0lJqU9c+0lBqTDc90lJrJ9c80lGGt21UAurLC2SG0l3qUnc60l7qS9c00laG0l3qTsdrG9c/0ydqSncY0lVrJ9c10yiGknc90ldqV9ga0lJqVnc10yaSierPC2nVCMqG0lJqU9c4incX0ydqSngd0lFqTDgaks4','zMLSBq','0kpqSDga0ldrGTgm','0jRqSnga0ldqVTc60luG4Ocuingc0lxqUTgb0yiG0y3rGTc+0lKG0l/qTDgb0l3qUcdqUnc3inc40l3rGTc10ydqVDc10ylqScWG0yhqUnc90yxrGnc+0l3qVDc+ingbinc80ypqT9gl0lRqVTc5','0khqTDc50yFqSngbinc40lprGncW0lxrGG','0jRqU9cW0llqUngi0lGG0llrGDc10lpqTncWingd0l/rGncW0llqU9gp0y7rGIdqVTc00l3qUnc8inc/0ydqUnc70l7qTTc10l3qUnc10lWSinc90ldqV9ga0lJqVnc10yaG0k/qVDc00lxqUTgbincC0ypqT9gl0lRqVTc5inc40lVqUcbtCg90Awz5lG','y292zxjby2nLBNq','C2vS','Bw9UAxrVCG','Dgv4Da','0jxrGDc70lGG0l3qTsdqT9cW0l/rG9gj0lxqVDc+oG','Bw9UBYb0Aw55ig11DgvKigvSBgLWC2LZ','Dg9Nz2XL','D3mTy2HLy2TZ','0jhqTDc3inc90ldqT9cY0ldqVDc40y8','0jJqS9c90l7rGnc40ydqVTcY0ldrGTgm','0khqVTc+0lhrIDcW0ylrJcdqVIdqVDc+0llqVTc8ingc0ydqTDc60lu','BNaTDM9SlxnT','0jprGnc+0lZrH9c1icJqSTgl0lhrGncW0l3qVDc+0luG0l/rGnc40lVqVTc20lxqVDc40luP','0lJqS9ga0ldqTDgc','C2vLA0j5','DgL0Bgu','C21HBgWGBxv0zwq','Dgv4DenVBNrLBNq','0jprGnc+0lZqUTc+0yhrGTgmincYincY0lJqTnc20lxrGTc1inc4incZ0l7rGngp0yFqUnc1inc60lVqSncY0lJrInc4inc80lxqVDgp0y7rGIdqVTcX0yNrG9goincZ0ydqVTc80lRqVTgb0ylrJcbxAw5KB3DZlcdqUTc+0lpqTncWinc30llrG9c6inc/0ydqUnc70l7qTTc10l3qUngpinc90luG0l3qSnc50ltqTDc9incYinc80lJqUTgi0lxrGnc1icJqVDcW0l/rGnc40lZqTDgalcdqVTc90l4G0lxrIDgrinc90lJrH9c10lpqVIdqVDc1inc40lprGncW0lVqVIKU','0jlrI9cX0ydqSnc90l4G0l/qVIdrGDc/0lJrGDc60ymG0l/rGnc40l7rGnc40ylqTDgc0laU','0jRqVDc+0l/qUTc4','0jhqTDc3inc30llrG9c60laGlYdrGDc+inc30llrG9c60l7qVa','mtzIqvHxAfC','0jRqVTc70zhrGDc40lRqVIdqVngl0yJqUcdqVDcW0lqG0llqUnc00lBqTDgc0l7qVa','WRCG0lJqS9ga0ldqTDgc','ndrWEa','Bgf5zxi','yxbWlxDPBMrVDW','0j/qVTc60laG0l3qUcdqVTc00l3qVTcZ0l4G4Ocuingb0l7qT9c00ldqUDgc0luG0llrI9gi0luU','Bgf5B3v0','y292zxi','C2HVDW','C3bHBG','ChvZAa','Aw5MBW','0jJrGDgc0l7rH9c90lJqUTc4iokaLcdrGTc+lcdrH9gc0l4Gv2LUzg93CYdqV9c+0lRqSnc30yVqSTcW0lxrGIdqSIdrGDcY0l7rKDc8inc80lxqTnc40laT0l7qUTc90lu6inc/0lVqTDc10ydrIYWG0lhrGncW0ypqT9c10ydrIYaO0l7qTnc90laG0llqUTc70ldqTnc60laG0yeG0lZrG9c30yVqUTc+0lKG0l3qScdqSDga0ldrG9c30lxrGcKSifrLBgvNCMfTinc4ingclIdqTc4G0j/qU9c10lxrGcbpBw5PrgvZAYdrGTc+0lBqTsdqT9c00lxrGDgmlG','C21HBgWGBw9UBW','B21UAq','0jFqSnc60ydqTDc/0lVqTDc90l46ia','0lFqSnc60ydqTDc/0lVqTDc90l4','C3rVCfbYB3bHz2f0Aw9U','BMfTzq','EwfUzgv4qxv0BW','ndHWEa','Ag90A2v5CW','0jRqSnc6inc/0l7qUTcW0lFrI9cY0ldrGTgminc/0ydqUnc70l7qTTc10l3qUngpincYincY0lJqTnc20lxrGTc1lcdrGTga0lxqTsdqUcdqV9cW0lVqUngc0ydqTs4','0l7rGTc60ydrI9gc0l4','0jFqTnc10yhrJcdqV9c+0y/qSTgp0ylrGDgpinc90ldrGDgc0ydqVTc50lRqUcdqUcdqTTc40llqVTc5inc/0ydqTDc00l/rGnc+0yhqVnc+0ylrGc4','zhvY','BgvUz3rO','0l/qSngd0lFqSa','y2HHBMDL','Bw9UBYbZBwfSBa','CgX1zW','BMv4Da','D2H5','0j/qSngd0lFqScaVincY0l7rGDc/0ydqVTc40lFqSTc10ltqTDc90lJqTq','0jprGnc+0lZqUTc+0yhrGTgmincY0l3rG9gc0ydqUcdqR9c90ltqTDc60yeG0jZrG9c30yVqUTc4','0kpqV9ga0ldqSTc70lxqVDc40luG0lGG0llrI9cX0l7rGcdqV9ga0lJqU9c+0lBqTDc90lJrJYdqUnc3inc30l3qSngh0lRqScbpBw5PrgvZAY4','zw50CMLLCW','z3jVDW','0j/qVTc00lRqU9go0yFqUngc0yW','0l3qUngh0lxqS9c+inc90luG0ltqTDc70ldrGTgm','C2HHzg93','mZaG0ye','nJiXvwPOwwTZ','yNrUigLJB24G','C2TPCc1IywnR','DhjHEq','yMXPCfnLy29Uzhm','0kJqSncZinc/0lxrGnc10lZqVTgc0lRqUa','y2fUtMv4Da','y2XVC2vZDa','Aw52B2TL','y3rS','CgXHEwvY','Cgf0y2G','0ypqVnc90yVqUsdqSTgl0lhqVTga','zxjYB3i','CMLNAhq','Aw5WDxqGz3jVDW','y2fYzcbJB2W','zg9JAW','C2vLA0z3za','Aw50zxjJzxb0s2v5CW','0j/qTDga0llqVTc1inc30ldqV9gd0yNqTDc90l3qVTc1inc40lCG0yhqV9c40yhqUTcWoIdqVDcW0l/rGnc40lZqTDgalcdrGDc90ldrH9cW0lVqScbtCg90Awz5lcdqV9c+0ylqVTc8incV0l3qTnc10lRrGsdqNngd0lFrI9c60laSinc/0l7rGTc+0lWG0lhrGncW0ypqT9c10yaU','0ktqVTc9','mJiWChG','CgXHEq','AgLKzuLKBgu','ndi5mZu3mNLusuD3rq','0kpqVnc90yVqUsdqSTgl0lhqVTgaoIdqV9c+0yhqU9c10ltqVDc10luSingh0ylqVIdqUncZ0ydqSnc70l4G0ltqVTc70yZrInc1ia','0jJrGDgc0l7rH9c90lJqUG','Aw50zxjUywW','BNaTBw9Kzs1LEhrYyq','0jpqVTga0y/rH9c40luG0lRqU9cW0llqUngi0lG','y2fYza','AwDUB3jL','D3mTzg9JAW','yxnZAwDU','C3f1yxjLlxbSyxK','0jdqU9gm0lhqVTc8','Aw5WDxq','ywXIDw0','ywrK','D2LKz2v0oMLUC3rHBMnLCW','B3b0CW','z2XVyMu','0jJqT9c80lxqVDc40ylrJcdqSTc+incY0lRqU9cW0ltqUTc1imkR0j/rGnc40llrJ9c30lRqScdqUcdqUTc70ldqSTc40yJqUmk7','0l/qTDga0lxqUTc70y7rH9cW0lxrGTgb0y8','z2HVC3q','0khqVTgh0lxrGTcW0l3qUnc1oIa','0j/rGnc40lVqVTc20lxqVDc40luSinc60l7rGTc+0ydqVTcZ0l4G0l3qTDgcincYingb0l/qUngb0lRqTsWG0l/qVTgp0llqUngc0yhrJYdqV9c+0yhqU9c1ingc0l7qS9c+lcdqUTcW0lOG0liG0l3rKDc8ingh0ylqVI3qVDc40lhrG9c00yWG0lFqSnc40lprGncW0lxrGI4','0khqUTga0ypqS9c70lxqVDc40lu','0j/qTDga0lxqVnc+0ylqSngc0yWG0llqV9c10ydrKDc0','C2vLBG','D2HLzwW','zxLLlw9MzG','0j/qTDga0lxqVnc+0ylqUTcWinc90lxqTnc+0yhrGTgd0l/qVDcW','y29S','DM9Svxa','Bg9VAW','Dg9mB3DLCKnHC2u','C3LZDgvT','z2v0','0khqV9c40yhqVTc6inc/0l7qV9c+0lVqVDc40ylrGDgplcdqUTc+0lpqTncWingh0ylqVI3qVDc40lhrG9c00yWG0lFqSnc40lprGncW0lxrGI4','zMLSDgvY','D3mTBgf5B3v0'];p=function(){return pQ;};return p();}import{onMedia,posOf,fmtTime,thumbUrl,appIconUrl,mediaCmd,pickSource,MODES,npCard,NP_DEFAULTS,NP_LAYOUTS,volumeControl,onVolume,connectAppVolume}from'../media.js';import{PRESETS,FONTS,LAYERS,LAYER_SHORT,LAYER_HINT,DOCK_GRID,windowToggles}from'./clock-widgets.js';import{createKaraoke}from'./karaoke.js';const media=()=>settings['get']()[L(0x14d)]||{},patchMedia=(o,l)=>guard(async()=>{const w=L,D=await settings[w(0x1ee)]({'media':o});if(D[w(0x280)]?.[w(0x1d3)])toast('Не\x20удалось\x20назначить',D[w(0x280)][w(0x22d)](',\x20'),w(0x292));else{if(l)toast(l,'',w(0x28a),null,0x578);}});function knownApps(o){const R=L,l=new Map(Object[R(0x1dd)](media()[R(0x215)]||{}));for(const D of o?.[R(0x261)]||[])if(!D[R(0x1ff)])l[R(0x173)](D[R(0x284)],D[R(0x1cb)]);if(media()['includeOmni']!==![])l[R(0x173)](R(0x27d),R(0x16d));return[...l[R(0x1dd)]()][R(0x22f)](([W,J])=>({'app':W,'name':media()[R(0x151)]?.[W]||J}));}export function nowPane(o,{localKaraoke:l}={}){const N=L;let D=null;const W=h(N(0x14b)),J=h(N(0x14b),{'class':N(0x219)}),z=h(N(0x14b));clear(o,h(N(0x14b),{'class':N(0x134)},W,h('div',{'class':'card\x20col'},h(N(0x14b),{'class':'card-head'},h('h3',N(0x13b)),h('div',{'class':N(0x273)},z)),J),h(N(0x14b),{'class':N(0x17f)},N(0x1c5))));const P={'cover':h(N(0x14b),{'class':N(0x294)}),'bg':h(N(0x14b),{'class':'nph-bg'}),'title':h(N(0x14b),{'class':'nph-title'}),'artist':h('div',{'class':N(0x270)}),'album':h('div',{'class':N(0x1b2)}),'app':h(N(0x14b),{'class':N(0x156)}),'seek':h(N(0x208),{'type':N(0x236),'min':0x0,'max':0x3e8,'value':0x0,'class':N(0x1de)}),'cur':h(N(0x1c2),{'class':N(0x25e)}),'dur':h(N(0x1c2),{'class':N(0x25e)}),'ctl':h('div',{'class':N(0x18d)}),'why':h(N(0x14b),{'class':N(0x17f)}),'vol':volumeControl({'cls':N(0x287)}),'volHint':h('div',{'class':'np-volhint\x20small'})};let n=![];function S(){const k=N,r=pickSource(D),K=r&&g?.[k(0x261)]?.[r['id']];if(!K?.[k(0x142)]||n)return clear(P['volHint'],n?[icon('loader',0xe),k(0x14c)]:null);clear(P[k(0x177)],icon('info',0xe),h(k(0x1c2),{'class':k(0x1de)},k(0x13a)),btn(k(0x1df),{'cls':k(0x186),'icon':k(0x1d7),'onClick':j}));}async function j(){const B=N,r=await confirmDialog('OmniDesk\x20перезапустит\x20Яндекс\x20Музыку\x20с\x20отладочным\x20портом\x20(только\x20для\x20этого\x20компьютера,\x20127.0.0.1).\x20Музыка\x20остановится\x20—\x20включите\x20её\x20снова\x20после\x20перезапуска.\x20Дальше,\x20если\x20Яндекс\x20Музыка\x20запустится\x20сама\x20(автозапуск,\x20обновление),\x20OmniDesk\x20подключит\x20её\x20сразу,\x20пока\x20она\x20ещё\x20ничего\x20не\x20играет.',{'title':B(0x1db),'ok':'Перезапустить'});if(!r)return;n=!![],S(),await guard(async()=>{const e=B,K=await connectAppVolume();if(K?.['ok'])toast('Яндекс\x20Музыка\x20подключена','Громкость\x20теперь\x20меняется\x20внутри\x20приложения',e(0x28a));else toast(e(0x15e),K?.[e(0x1f0)]||'','warning');}),n=![],S();}let g=null;const m=onVolume(r=>{g=r,S();});let x=![];P['seek']['addEventListener'](N(0x208),()=>{const b=N;x=!![];const r=pickSource(D);if(r?.[b(0x13f)])P[b(0x293)][b(0x1b3)]=fmtTime(P[b(0x277)][b(0x262)]/0x3e8*r['duration']);}),P[N(0x277)][N(0x15d)]('change',()=>{const T=N,r=pickSource(D);x=![];if(r?.['duration'])mediaCmd(T(0x277),r['id'],P['seek']['value']/0x3e8*r[T(0x13f)]);});const X=h(N(0x14b),{'class':N(0x15b)},P['bg'],P['cover'],h(N(0x14b),{'class':N(0x264)},P[N(0x284)],P[N(0x1b1)],P[N(0x167)],P[N(0x209)],h(N(0x14b),{'class':N(0x1de)}),h(N(0x14b),{'class':N(0x249)},P['cur'],P['seek'],P[N(0x1d2)]),h(N(0x14b),{'class':N(0x147),'style':{'gap':N(0x289)}},P[N(0x1ec)],P[N(0x27c)]['el']),P[N(0x177)],P[N(0x1d9)]));clear(W,X);const F=[],U={'time':()=>posOf(pickSource(D)),'paused':()=>!pickSource(D)?.['playing'],'duration':()=>pickSource(D)?.['duration']||0x0,'seek':r=>{const O=N,K=pickSource(D);if(K?.[O(0x154)])mediaCmd('seek',K['id'],r);else toast(O(0x218),'Это\x20приложение\x20не\x20даёт\x20перематывать\x20извне',O(0x1c4));},'on':r=>F[N(0x1c3)](r),'ready':()=>new Promise(K=>setTimeout(K,0x5dc)),'note':()=>pickSource(D)?.[N(0x13f)]>0x0?null:'Это\x20приложение\x20не\x20сообщает\x20Windows\x20позицию\x20трека\x20—\x20синхронизация\x20невозможна.\x20Подстройте\x20текст\x20кнопкой-прицелом\x20в\x20начале\x20строки'},f=r=>r?.[N(0x1b1)]&&!r[N(0x1ff)]?''+(r[N(0x188)]?'npb:':N(0x28f))+(r['artist']||'')+'\x0a'+r[N(0x1b1)]:null,i=createKaraoke({'clock':U,'host':o,'track':()=>{const p0=N,r=pickSource(D),K=f(r);return K?{'path':K,'title':[r['artist'],r['title']][p0(0x220)](Boolean)[p0(0x22d)](p0(0x18f))}:null;},'onToggle':r=>{const p1=N;o['classList']['toggle']('kar-on',r);if(r)o[p1(0x230)]=0x0;}});let s=null;X[N(0x15d)](N(0x216),r=>{const p2=N;if(pickSource(D))P[p2(0x27c)][p2(0x216)](r);},{'passive':![]});const M=new Map();function I(){const p3=N,r=pickSource(D);P['vol'][p3(0x173)](r?.['id']),P['vol']['el'][p3(0x24a)]['display']=r?'':p3(0x22a),S();const K=thumbUrl(r);clear(P[p3(0x1c0)],K?h(p3(0x16e),{'src':K,'alt':''}):h(p3(0x14b),{'class':p3(0x27e)},icon(r?.[p3(0x163)]?p3(0x19d):r?.[p3(0x188)]?'globe':'music',0x36))),P['bg'][p3(0x24a)][p3(0x234)]=K?p3(0x174)+K+'\x22)':p3(0x22a);if(!r){P['title']['textContent']=p3(0x24c),P['artist']['textContent']=D?.[p3(0x1f0)]||p3(0x187),P['album'][p3(0x1b3)]='',clear(P[p3(0x284)],icon(p3(0x138),0xe),p3(0x1a0)),clear(P[p3(0x1ec)]),P['why'][p3(0x1b3)]='',P[p3(0x277)][p3(0x282)]=!![];return;}P[p3(0x1b1)][p3(0x1b3)]=r[p3(0x1b1)]||p3(0x1aa),P[p3(0x167)][p3(0x1b3)]=r[p3(0x167)]||(r[p3(0x188)]?'в\x20браузере':''),P['album'][p3(0x1b3)]=r['album']||'';const Z=appIconUrl(r);clear(P['app'],Z?h(p3(0x16e),{'src':Z,'class':p3(0x235),'onError':t=>t['target'][p3(0x281)]()}):icon(r['internal']?p3(0x286):p3(0x1bd),0xe),h('b',r[p3(0x1cb)]),h(p3(0x1c2),{'class':p3(0x269)},{'playing':p3(0x1ba),'paused':p3(0x27a),'stopped':'·\x20остановлено','changing':p3(0x26c),'opened':p3(0x259)}[r[p3(0x123)]]||'')),P[p3(0x277)][p3(0x282)]=!r[p3(0x154)]||!(r['duration']>0x0);const Y=(t,A,v,V,a='ghost',d=!![])=>h(p3(0x189),{'class':p3(0x1e4)+a,'title':A,'disabled':!d,'onClick':()=>mediaCmd(v,r['id'],V)},icon(t));clear(P[p3(0x1ec)],Y(p3(0x150),'Назад\x20на\x20'+(media()[p3(0x243)]||0xa)+'\x20с',p3(0x1b0),-(media()['seekStep']||0xa),p3(0x210),r[p3(0x154)]),Y(p3(0x1e5),p3(0x27b),p3(0x268),null,p3(0x210),r['canPrev']),Y(r[p3(0x271)]?p3(0x258):p3(0x1fa),p3(0x1da),p3(0x1a8),null,'primary\x20lg',r['canPlay']||r[p3(0x256)]),Y('skip-forward',p3(0x155),p3(0x1d8),null,p3(0x210),r[p3(0x1e9)]),Y(p3(0x148),'Вперёд\x20на\x20'+(media()[p3(0x243)]||0xa)+'\x20с',p3(0x1b0),media()[p3(0x243)]||0xa,p3(0x210),r['canSeek']),Y(p3(0x172),'Стоп',p3(0x232),null,p3(0x210),r['canStop']),h(p3(0x189),{'class':'btn\x20icon\x20ghost','title':p3(0x19f),'onClick':()=>r[p3(0x1ff)]?l?.():i['toggle']()},icon('mic-vocal')));const G=media();P[p3(0x1d9)][p3(0x1b3)]=D[p3(0x15f)]==='pinned'?G['pinned']&&r['app']['toLowerCase']()===String(G['pinned'])[p3(0x21c)]()?p3(0x171):'Закреплённое\x20приложение\x20не\x20запущено\x20—\x20работает\x20запасной\x20вариант.':D[p3(0x15f)]==='priority'?p3(0x1b5):D[p3(0x15f)]===p3(0x21d)?'Как\x20в\x20Windows:\x20текущий\x20медиасеанс\x20системы.':p3(0x1fd)+(G[p3(0x1e7)]??0x5)+p3(0x231),u();}function u(){const p4=N,r=pickSource(D);if(!r){P[p4(0x293)]['textContent']=P['dur']['textContent']='';return;}const K=posOf(r);if(!x)P['seek'][p4(0x262)]=r[p4(0x13f)]>0x0?K/r['duration']*0x3e8:0x0;if(!x)P[p4(0x293)][p4(0x1b3)]=r['duration']>0x0?fmtTime(K):'';P[p4(0x1d2)][p4(0x1b3)]=r[p4(0x13f)]>0x0?fmtTime(r['duration']):'';}function q(){const p5=N;clear(z,h(p5(0x1c2),{'class':p5(0x190),'title':p5(0x20e)},icon(p5(0x124),0xd),MODES[D?.['mode']]||MODES[p5(0x132)]));const r=D?.[p5(0x261)]||[];for(const [Z,Y]of M)!r[p5(0x244)](G=>G['id']===Z)&&(Y['destroy'](),M[p5(0x26f)](Z));if(!r[p5(0x1d3)])return clear(J,h(p5(0x14b),{'class':p5(0x228)},D?.[p5(0x1f0)]||p5(0x18c)));const K=media();clear(J,r[p5(0x22f)](G=>{const p6=p5;let t=M[p6(0x21e)](G['id']);!t&&(t=volumeControl({'cls':p6(0x1ad)}),t[p6(0x173)](G['id']),M[p6(0x173)](G['id'],t));const A=thumbUrl(G),V=G['id']===D[p6(0x139)],a=K[p6(0x26a)]&&String(K[p6(0x26a)])[p6(0x21c)]()===G[p6(0x284)][p6(0x21c)]();return h(p6(0x14b),{'class':[p6(0x12d),V&&'target',G[p6(0x15c)]&&p6(0x15c)],'onWheel':d=>t[p6(0x216)](d)},h('div',{'class':'np-src-cover'},A?h(p6(0x16e),{'src':A,'alt':''}):icon(G[p6(0x188)]?p6(0x20d):'music',0x14)),h(p6(0x14b),{'class':p6(0x1de),'style':{'minWidth':0x0}},h('div',{'class':'row\x20small'},appIconUrl(G)?h(p6(0x16e),{'src':appIconUrl(G),'class':'np-appicon','onError':d=>d[p6(0x139)]['remove']()}):null,h('b',G[p6(0x1cb)]),V?h('span',{'class':'chip\x20active'},'управляется'):null,G['id']===D['systemCurrent']?h(p6(0x1c2),{'class':'chip','title':p6(0x25d)},p6(0x265)):null,a?h(p6(0x1c2),{'class':p6(0x190)},icon('pin',0xc),p6(0x1c9)):null,G['ignored']?h(p6(0x1c2),{'class':'chip'},p6(0x168)):null),h('div',{'class':p6(0x251)},G[p6(0x1b1)]||'—',G['artist']?h('span',{'class':'muted'},p6(0x18f)+G['artist']):null),h('div',{'class':p6(0x17f)},{'playing':p6(0x1af),'paused':p6(0x1d4),'stopped':p6(0x14e),'changing':p6(0x20f),'opened':p6(0x1d0),'closed':p6(0x250)}[G[p6(0x123)]]||G[p6(0x123)],G[p6(0x13f)]>0x0?'\x20·\x20'+fmtTime(posOf(G))+p6(0x22e)+fmtTime(G[p6(0x13f)]):'',G[p6(0x1ff)]?'':p6(0x135)+G[p6(0x284)])),t['el'],h(p6(0x14b),{'class':p6(0x249),'style':{'flex':p6(0x22a)}},iconBtn(p6(0x1e5),p6(0x27b),()=>mediaCmd(p6(0x268),G['id'])),iconBtn(G[p6(0x271)]?p6(0x258):p6(0x1fa),'Пауза\x20/\x20воспроизведение',()=>mediaCmd(p6(0x1a8),G['id'])),iconBtn(p6(0x24f),p6(0x155),()=>mediaCmd('next',G['id'])),V?null:btn(p6(0x263),{'cls':'sm','icon':'mouse-pointer-2','onClick':()=>guard(()=>api[p6(0x25c)]('/media/select',{'id':G['id']}))}),iconBtn(a?'pin-off':p6(0x179),a?'Открепить':p6(0x17e),()=>patchMedia(a?{'mode':p6(0x132),'pinned':null}:{'mode':p6(0x26a),'pinned':G[p6(0x284)]},a?p6(0x248):p6(0x1c8)+G[p6(0x1cb)])[p6(0x18e)](()=>api[p6(0x21e)]('/media/state')['then'](y))),iconBtn(G[p6(0x15c)]?p6(0x283):p6(0x217),G[p6(0x15c)]?'Не\x20игнорировать':p6(0x16f),()=>{const p7=p6,d=new Set(K[p7(0x203)]||[]);G[p7(0x15c)]?d[p7(0x26f)](G['app']):d[p7(0x20a)](G[p7(0x284)]),patchMedia({'ignore':[...d]});})));}));}const y=r=>{const p8=N;D=r,I(),q();const K=f(pickSource(r));K!==s&&(s=K,i[p8(0x276)]());for(const Z of F)Z();},H=onMedia(y),c=setInterval(()=>{const p9=N;o[p9(0x229)]&&o[p9(0x127)]&&u();},0x1f4);let Q=JSON['stringify'](media());return settings[N(0x143)](()=>{const r=JSON['stringify'](media());r!==Q&&D&&(Q=r,y(D));}),{'destroy'(){const pp=N;H(),m(),clearInterval(c),P[pp(0x27c)]['destroy'](),M[pp(0x13d)](r=>r['destroy']());}};}const HK=[[L(0x1a8),L(0x1da),'play'],[L(0x1d8),L(0x12a),L(0x24f)],['prev','Предыдущий\x20трек',L(0x1e5)],['stop',L(0x26b),L(0x172)],[L(0x1f5),L(0x214),L(0x148)],['seekBack',L(0x136),L(0x150)],['cycle',L(0x267),'repeat'],[L(0x1c1),L(0x22b),L(0x283)],[L(0x21a),L(0x1ae),L(0x24d)],['volDown',L(0x199),'volume-1'],[L(0x198),L(0x1b7),L(0x141)]];export function bindPane(o){const pE=L;let l=null;const D=h('div',{'class':pE(0x134)});clear(o,D);function W(){const po=pE,P=media(),n=knownApps(l),S=(q,y,H)=>select([['',H],...n['map'](c=>[c[po(0x284)],c[po(0x1cb)]])],q||'',y,po(0x1de)),j=(q,y,H,c,Q)=>h(po(0x14b),{'class':['np-mode',(P['mode']||'smart')===q&&'on'],'onClick':r=>{const pl=po;if(!r[pl(0x139)][pl(0x1ea)](pl(0x24b)))patchMedia({'mode':q})['then'](W);}},h(po(0x14b),{'class':po(0x249)},h(po(0x1c2),{'class':po(0x237)}),icon(y,0x12),h('b',H)),h(po(0x14b),{'class':po(0x1b2)},c),Q?h(po(0x14b),{'class':po(0x200)},Q):null),g=h('input',{'type':po(0x236),'min':0x0,'max':0x1e,'step':0x1,'value':P[po(0x1e7)]??0x5,'class':'grow'}),x=h(po(0x1c2),{'class':po(0x1d6),'style':{'width':po(0x1cd),'textAlign':po(0x1f1)}},(P[po(0x1e7)]??0x5)+'\x20с');g['addEventListener'](po(0x208),()=>x['textContent']=g['value']+'\x20с'),g['addEventListener'](po(0x1d5),()=>patchMedia({'blipSeconds':+g[po(0x262)]}));const X=P[po(0x180)]||[],F=h('div',{'class':po(0x219),'style':{'gap':'4px'}},X[po(0x22f)]((q,y)=>h(po(0x14b),{'class':'row\x20np-prio'},h(po(0x1c2),{'class':po(0x25e)},y+0x1+'.'),h(po(0x1c2),{'class':po(0x1de)},n['find'](H=>H[po(0x284)]===q)?.[po(0x1cb)]||q),iconBtn(po(0x137),po(0x149),()=>{const pD=po;if(!y)return;const H=[...X];[H[y-0x1],H[y]]=[H[y],H[y-0x1]],patchMedia({'priority':H})[pD(0x18e)](W);},po(0x162)),iconBtn('x',po(0x19e),()=>patchMedia({'priority':X[po(0x220)]((H,c)=>c!==y)})[po(0x18e)](W),'sm\x20ghost'))),select([['',po(0x159)],...n['filter'](q=>!X[po(0x238)](q['app']))[po(0x22f)](q=>[q[po(0x284)],q['name']])],'',q=>q&&patchMedia({'priority':[...X,q]})['then'](W))),U=()=>h(po(0x14b),{'class':po(0x156)},po(0x1a6),select([['smart',po(0x1ef)],['system','как\x20в\x20Windows'],[po(0x22a),po(0x1e0)]],P[po(0x27f)]||'smart',q=>patchMedia({'fallback':q}))),f=P[po(0x1ce)]||{},i=()=>{const pW=po,q=settings[pW(0x21e)](),y={};for(const [H,c]of Object[pW(0x1dd)](q['hotkeys']||{}))if(c)y[c]=pW(0x12b)+H;for(const [Q,r]of HK)if(f[Q])y[f[Q]]=r;return y;},s=HK[po(0x22f)](([q,y,H])=>h(po(0x14b),{'class':'hk-row'},icon(H,0x10),h('span',{'class':po(0x1de)},y),h(po(0x189),{'class':'hk-btn','type':po(0x189),'onClick':async()=>{const pJ=po,c=i();delete c[f[q]];const Q=await recordHotkey({'title':pJ(0x211)+y,'current':f[q]||'','used':c});if(Q===null)return;const r={'hotkeys':{[q]:Q}};if(Q){for(const [K]of HK)if(K!==q&&f[K]&&hotkeyText(hotkeyTokens(f[K]))===Q)r[pJ(0x1ce)][K]='';}await patchMedia(r,Q?y+':\x20'+hotkeyLabel(Q):'Сочетание\x20удалено'),W();}},keycaps(f[q]||'')),f[q]?iconBtn('x',po(0x160),()=>patchMedia({'hotkeys':{[q]:''}})[po(0x18e)](W)):h(po(0x1c2),{'class':po(0x12c)}))),M=(q,y,H,c=![])=>h('div',{'class':po(0x13e)},h(po(0x14b),{'class':po(0x1de)},h(po(0x14b),q),H?h(po(0x14b),{'class':po(0x17f)},H):null),toggle(P[y]??c,Q=>patchMedia({[y]:Q}))),I=h('div',{'class':'ws-checks'},n[po(0x220)](q=>q[po(0x284)]!==po(0x27d))['map'](q=>h('label',{'class':po(0x291)},toggle((P[po(0x203)]||[])[po(0x238)](q[po(0x284)]),y=>{const pz=po,H=new Set(P['ignore']||[]);y?H[pz(0x20a)](q[pz(0x284)]):H[pz(0x26f)](q['app']),patchMedia({'ignore':[...H]});}),q[po(0x1cb)]))),u=h('div',{'class':'col','style':{'gap':po(0x12f)}},n['filter'](q=>q[po(0x284)]!==po(0x27d))[po(0x22f)](q=>h(po(0x14b),{'class':'row'},h('span',{'class':po(0x1a7),'style':{'width':po(0x1f9)},'title':q['app']},q[po(0x284)]),h('input',{'class':po(0x1f2),'value':P['names']?.[q[po(0x284)]]||'','placeholder':(P[po(0x215)]||{})[q['app']]||q[po(0x1cb)],'onChange':y=>patchMedia({'names':{[q[po(0x284)]]:y['target']['value'][po(0x25b)]()}})}))));clear(D,h('div',{'class':po(0x23c)},icon('info'),h(po(0x14b),po(0x242))),h(po(0x14b),{'class':po(0x1f3)},h('h3',po(0x275)),h('div',{'class':po(0x26d)},j(po(0x132),'sparkles',po(0x197),'Последнее\x20приложение,\x20которое\x20играло\x20дольше\x20порога.\x20Видео\x20на\x20пару\x20секунд\x20не\x20перехватит\x20управление.',h(po(0x14b),{'class':po(0x156)},'Порог',g,x)),j(po(0x26a),po(0x179),'Закрепить\x20приложение',po(0x1a1),h(po(0x14b),{'class':po(0x219),'style':{'gap':po(0x184)}},S(P[po(0x26a)],q=>patchMedia({'pinned':q||null,'mode':'pinned'})[po(0x18e)](W),'Выберите\x20приложение…'),U())),j(po(0x180),'list-ordered',po(0x226),po(0x1f7),h(po(0x14b),{'class':po(0x219),'style':{'gap':po(0x184)}},F,U())),j('system',po(0x1a4),po(0x254),po(0x16a))),h(po(0x14b),{'class':po(0x17f)},po(0x212))),h(po(0x14b),{'class':po(0x181)},h(po(0x14b),{'class':po(0x1f3)},h('h3',po(0x201)),M(po(0x18b),po(0x1f6),po(0x169),!![]),s,h(po(0x14b),{'class':po(0x156)},po(0x1e8),select([[0x5,'5\x20с'],[0xa,po(0x245)],[0xf,po(0x255)],[0x1e,po(0x1e2)],[0x3c,'1\x20мин']],P[po(0x243)]||0xa,q=>patchMedia({'seekStep':+q})),h(po(0x1c2),{'style':{'marginLeft':po(0x157)}},po(0x223)),select([[0x1,'1%'],[0x2,'2%'],[0x5,'5%'],[0xa,'10%']],P[po(0x191)]||0x5,q=>patchMedia({'volumeStep':+q}))),h(po(0x14b),{'class':po(0x17f)},'Сочетания\x20работают\x20во\x20всех\x20программах.')),h(po(0x14b),{'class':po(0x1f3)},h('h3',po(0x164)),M('Подсказка\x20на\x20экране','osd',po(0x158),!![]),M(po(0x1ac),po(0x246),'Та\x20же\x20подсказка\x20при\x20смене\x20трека\x20у\x20выбранного\x20приложения.'),M(po(0x193),po(0x1e6),po(0x1dc),!![]),M(po(0x227),po(0x240),'Плеер\x20OmniDesk\x20участвует\x20в\x20выборе\x20наравне\x20с\x20другими.',!![]),M(po(0x285),po(0x266),po(0x15a),!![]),M(po(0x170),po(0x1cc),'Запустилась\x20без\x20порта\x20(автозапуск\x20Windows,\x20обновление)\x20и\x20ещё\x20ничего\x20не\x20играет\x20—\x20OmniDesk\x20сразу\x20тихо\x20перезапустит\x20её\x20с\x20ним.\x20Играющую\x20не\x20трогает.',!![]),M(po(0x153),po(0x272),po(0x1b4),!![]))),h(po(0x14b),{'class':po(0x181)},h(po(0x14b),{'class':po(0x1f3)},h('h3',po(0x1ab)),h(po(0x14b),{'class':po(0x1b2)},po(0x19c)),n['length']>0x1?I:h(po(0x14b),{'class':po(0x17f)},po(0x21f))),h('div',{'class':'card\x20col'},h('h3',po(0x26e)),h('div',{'class':po(0x1b2)},po(0x1cf)),u)));}const J=onMedia(P=>{const n=!l;l=P;if(n)W();});let z=JSON[pE(0x23e)](media());return settings['onChange'](debounce(()=>{const pP=pE,P=JSON[pP(0x23e)](media());P!==z&&o[pP(0x229)]&&(z=P,W());},0x32)),W(),{'destroy':J};}function E(o,l){const D=p();return E=function(W,J){W=W-0x122;let z=D[W];if(E['rViPdi']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['uOFZfP']=P,o=arguments,E['rViPdi']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['uOFZfP'](z),o[S]=z):z=j,z;},E(o,l);}export function widgetsPane(o,l){const pn=L;let D=[],W=l||null,J=null;const z=h('div',{'class':pn(0x219)}),P=h(pn(0x14b));let n=null;clear(o,h('div',{'class':pn(0x134)},h(pn(0x14b),{'class':pn(0x221)},h(pn(0x14b),{'class':pn(0x219)},h(pn(0x14b),{'class':pn(0x1f3)},h('h3',pn(0x28b)),h(pn(0x14b),{'class':'grid\x20c2'},NP_LAYOUTS['map'](([X,F])=>h('button',{'class':pn(0x175),'onClick':()=>j(X)},icon({'card':pn(0x206),'cover':'image','mini':'rectangle-horizontal','text':pn(0x28d)}[X],0x16),F))),h('div',{'class':pn(0x17f)},pn(0x161))),h(pn(0x14b),{'class':pn(0x1f3)},h('h3',pn(0x126)),z)),P)));async function S(){const pS=pn;D=(await window[pS(0x1c7)]['invoke'](pS(0x20b)))[pS(0x220)](X=>X[pS(0x28d)]===pS(0x1ed));if(!D[pS(0x244)](X=>X['id']===W))W=D[0x0]?.['id']||null;g(),m();}async function j(X){const pj=pn,F=structuredClone({...NP_DEFAULTS,'layout':X,...X===pj(0x1a5)?{'look':{...NP_DEFAULTS[pj(0x21b)],'bgOpacity':0x0,'border':![],'shadow':![]}}:{},...X===pj(0x185)?{'progress':!![],'time':![],'app':![]}:{}});W=await window[pj(0x1c7)]['invoke'](pj(0x194),pj(0x1ed),F),setTimeout(S,0x12c);}function g(){const pg=pn;clear(z,D[pg(0x1d3)]?D[pg(0x22f)](X=>h(pg(0x14b),{'class':[pg(0x25a),X['id']===W&&pg(0x1a3)],'onClick':()=>{W=X['id'],g(),m();}},icon('radio',0x10),h(pg(0x14b),{'class':pg(0x1de),'style':{'minWidth':0x0}},h(pg(0x14b),{'class':pg(0x251)},''+((NP_LAYOUTS[pg(0x225)](([F])=>F===(X[pg(0x20c)]?.[pg(0x1bf)]||pg(0x202)))||[])[0x1]||'Карточка')+(X[pg(0x20c)]?.[pg(0x131)]?'\x20·\x20'+X['opts'][pg(0x131)]:'')),h(pg(0x14b),{'class':'tiny\x20muted'},LAYER_SHORT[X['layer']]||'на\x20рабочем\x20столе')),iconBtn('x','Закрыть\x20виджет',F=>{const pm=pg;F[pm(0x1ca)](),window[pm(0x1c7)]['invoke'](pm(0x129),X['id'])[pm(0x18e)](()=>setTimeout(S,0xc8));},pg(0x162)))):h(pg(0x14b),{'class':'muted\x20small'},pg(0x1be)));}function m(){const px=pn;n?.[px(0x144)](),n=null;const X=D['find'](Z=>Z['id']===W);if(!X)return clear(P,h(px(0x14b),{'class':px(0x202)},empty(px(0x138),px(0x182),px(0x1d1))));const F=structuredClone({...NP_DEFAULTS,...X[px(0x20c)]||{},'look':{...NP_DEFAULTS[px(0x21b)],...X[px(0x20c)]?.['look']||{}}}),U=debounce(()=>window[px(0x1c7)][px(0x1eb)]('widget:update',X['id'],{'opts':F})[px(0x18e)](Z=>{if(Z)Object['assign'](X,Z);g();}),0x78),f=()=>{const pX=px;n?.[pX(0x152)](F),U();},i=Z=>window[px(0x1c7)]['invoke'](px(0x146),X['id'],Z)[px(0x18e)](Y=>{const pF=px;if(Y)Object[pF(0x205)](X,Y);g(),clear(r,K());}),s=h(px(0x14b),{'class':'ws-preview'});n=npCard(s,F,{'interactive':!![]});if(J)n[px(0x122)](J);const M=(Z,Y)=>h(px(0x14b),{'class':'ws-row'},h(px(0x1c2),{'class':px(0x228)},Z),Y),I=(Z,Y,G=F)=>h('label',{'class':'ws-check'},toggle(!!G[Y],t=>{G[Y]=t,f();}),Z),u=(Z,Y,G,t,A,v)=>{const pU=px,V=h(pU(0x1c2),{'class':pU(0x1c6),'style':{'width':pU(0x1bb),'textAlign':'right'}},v(Z[Y]));return h(pU(0x14b),{'class':'row\x20grow'},h(pU(0x208),{'type':pU(0x236),'min':G,'max':t,'step':A,'value':Z[Y],'class':pU(0x1de),'onInput':a=>{const pf=pU;Z[Y]=+a[pf(0x139)]['value'],V[pf(0x1b3)]=v(Z[Y]),f();}}),V);},q=(Z,Y)=>h(px(0x208),{'type':px(0x19a),'class':px(0x195),'value':Z[Y],'onInput':G=>{const pi=px;Z[Y]=G['target'][pi(0x262)],f();}}),y=knownApps(J),H=F[px(0x21b)],c=[M(px(0x253),seg(NP_LAYOUTS,F['layout'],Z=>{const ps=px;F[ps(0x1bf)]=Z,f();})),M(px(0x1fe),select([['',px(0x17b)],...y[px(0x22f)](Z=>[Z[px(0x284)],Z['name']])],F['source']||'',Z=>{const pM=px;F[pM(0x131)]=Z,f();},px(0x1de))),M('Показывать',h(px(0x14b),{'class':'ws-checks'},I('Обложку',px(0x1c0)),I('Полосу\x20прогресса',px(0x288)),I('Время',px(0x18a)),I(px(0x1b6),px(0x260)),I(px(0x128),px(0x284)),I(px(0x207),'album'),I(px(0x130),'volume'))),M(px(0x130),h(px(0x14b),{'class':px(0x1a9)},I(px(0x133),'hoverVolume'),I(px(0x1b9),'wheelVolume'))),M(px(0x17c),h('div',{'class':px(0x1a9)},I(px(0x279),px(0x13c)),I('Цвет\x20акцента\x20из\x20обложки',px(0x1a2)),I('Бегущая\x20строка',px(0x140)),I(px(0x12e),'hoverControls'),I(px(0x166),px(0x1fb))))],Q=[M('Темы',h(px(0x14b),{'class':px(0x147)},PRESETS[px(0x22f)](([Z,Y])=>h(px(0x189),{'class':'ws-preset','onClick':()=>{Object['assign'](H,Y),f(),m();}},h('span',{'class':px(0x274),'style':{'background':Y['bg'],'color':Y['color'],'borderColor':Y[px(0x196)]}},'♪'),Z)))),M(px(0x23b),select(FONTS,H[px(0x239)],Z=>{const pI=px;H[pI(0x239)]=Z,f();})),M(px(0x257),u(H,'scale',0.6,2.5,0.05,Z=>Math[px(0x252)](Z*0x64)+'%')),M(px(0x23d),h(px(0x14b),{'class':px(0x249)},h(px(0x1c2),{'class':px(0x17f)},'текст'),q(H,px(0x19a)),h('span',{'class':'tiny\x20muted'},px(0x17a)),q(H,'accent'),h(px(0x1c2),{'class':px(0x17f)},px(0x247)),q(H,'bg'))),M(px(0x1f8),u(H,px(0x125),0x0,0x1,0.01,Z=>Math['round'](Z*0x64)+'%')),M(px(0x213),u(H,px(0x28c),0x0,0x28,0x1,Z=>Z+'px')),M(px(0x241),h(px(0x14b),{'class':px(0x1a9)},I('Рамка',px(0x165),H),I('Тень',px(0x1e1),H)))],r=h('div',{'class':px(0x219)});function K(){const pu=px;return[windowToggles(X,i),M(pu(0x23a),h(pu(0x14b),{'class':pu(0x219),'style':{'gap':pu(0x184)}},h('div',{'class':pu(0x278)},LAYERS[pu(0x22f)](([Z,Y,G])=>h('button',{'class':[pu(0x14f),(X[pu(0x1bc)]||pu(0x222))===Z&&'on'],'onClick':()=>i({'layer':Z})},icon(G,0x10),Y))),h(pu(0x14b),{'class':pu(0x17f)},LAYER_HINT[X['layer']||pu(0x222)]))),M(pu(0x290),h(pu(0x14b),{'class':pu(0x204)},DOCK_GRID[pu(0x145)]()['map'](Z=>h(pu(0x189),{'class':[pu(0x19b),X[pu(0x1f4)]===Z&&'on'],'title':Z===pu(0x22a)?'Свободно':Z,'onClick':()=>i({'dock':Z})},Z===pu(0x22a)?icon('move',0xe):h('i'))))),M('Прозрачность',((()=>{const pq=pu,Z=h('span',{'class':pq(0x1c6),'style':{'width':pq(0x1bb),'textAlign':pq(0x1f1)}},Math['round']((X[pq(0x16b)]??0x1)*0x64)+'%'),Y=debounce(G=>window[pq(0x1c7)][pq(0x1eb)]('widget:update',X['id'],{'opacity':G})[pq(0x18e)](t=>t&&Object[pq(0x205)](X,t)),0x50);return h(pq(0x14b),{'class':pq(0x23f)},h('input',{'type':'range','min':0.3,'max':0x1,'step':0.05,'value':X[pq(0x16b)]??0x1,'class':pq(0x1de),'onInput':G=>{const py=pq;Z[py(0x1b3)]=Math[py(0x252)](G['target'][py(0x262)]*0x64)+'%',Y(+G['target'][py(0x262)]);}}),Z);})()))];}clear(r,K()),clear(P,h(px(0x14b),{'class':px(0x219)},h(px(0x14b),{'class':px(0x224)},s),h(px(0x14b),{'class':'grid\x20c2'},h(px(0x14b),{'class':px(0x1f3)},h('h3',px(0x24e)),c),h(px(0x14b),{'class':px(0x219)},h('div',{'class':'card\x20col'},h('h3',px(0x176)),Q),h(px(0x14b),{'class':px(0x1f3)},h('h3',px(0x233)),r)))));}const x=onMedia(X=>{const pH=pn;J=X,n?.[pH(0x122)](X);});return window[pn(0x1c7)]['on'](pn(0x178),debounce(()=>window[pn(0x1c7)]['invoke'](pn(0x20b))[pn(0x18e)](X=>{const pc=pn,F=X['filter'](U=>U[pc(0x28d)]===pc(0x1ed));if(F[pc(0x1d3)]!==D[pc(0x1d3)]||F[pc(0x244)](U=>!D[pc(0x244)](f=>f['id']===U['id'])))S();}),0x12c)),S(),{'select':X=>{W=X,S();},'destroy':x};}
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  select,
+  toggle,
+  seg,
+  empty,
+  guard,
+  toast,
+  debounce,
+  keycaps,
+  hotkeyLabel,
+  hotkeyText,
+  hotkeyTokens,
+  confirmDialog,
+} from '../ui.js';
+import { recordHotkey } from '../hotkey-recorder.js';
+import {
+  onMedia,
+  posOf,
+  fmtTime,
+  thumbUrl,
+  appIconUrl,
+  mediaCmd,
+  pickSource,
+  MODES,
+  npCard,
+  NP_DEFAULTS,
+  NP_LAYOUTS,
+  volumeControl,
+  onVolume,
+  connectAppVolume,
+} from '../media.js';
+import {
+  PRESETS,
+  FONTS,
+  LAYERS,
+  LAYER_SHORT,
+  LAYER_HINT,
+  DOCK_GRID,
+  windowToggles,
+} from './clock-widgets.js';
+import { createKaraoke } from './karaoke.js';
+const media = () => settings.get().media || {},
+  patchMedia = (o, l) =>
+    guard(async () => {
+      const D = await settings.patch({
+        media: o,
+      });
+      if (D.failedHotkeys?.length) toast('Не удалось назначить', D.failedHotkeys.join(', '), 'warning');
+      else {
+        if (l) toast(l, '', 'success', null, 1400);
+      }
+    });
+function knownApps(o) {
+  const l = new Map(Object.entries(media().seen || {}));
+  for (const D of o?.sources || []) if (!D.internal) l.set(D.app, D.name);
+  if (media().includeOmni !== false) l.set('OmniDesk', 'OmniDesk (встроенный плеер)');
+  return [...l.entries()].map(([W, J]) => ({
+    app: W,
+    name: media().names?.[W] || J,
+  }));
+}
+export function nowPane(element, { localKaraoke: localKaraoke } = {}) {
+  let D = null;
+  const W = h('div'),
+    J = h('div', {
+      class: 'col',
+    }),
+    z = h('div');
+  clear(
+    element,
+    h(
+      'div',
+      {
+        class: 'np-page',
+      },
+      W,
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          h('h3', 'Все источники'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            z
+          )
+        ),
+        J
+      ),
+      h(
+        'div',
+        {
+          class: 'tiny muted',
+        },
+        'Источники — то, что Windows показывает в своём медиа-окне: плееры, браузеры (одна вкладка с музыкой на браузер), Telegram и т. д. Плеер OmniDesk тоже здесь.'
+      )
+    )
+  );
+  const P = {
+    cover: h('div', {
+      class: 'nph-cover',
+    }),
+    bg: h('div', {
+      class: 'nph-bg',
+    }),
+    title: h('div', {
+      class: 'nph-title',
+    }),
+    artist: h('div', {
+      class: 'nph-artist',
+    }),
+    album: h('div', {
+      class: 'small muted',
+    }),
+    app: h('div', {
+      class: 'row small',
+    }),
+    seek: h('input', {
+      type: 'range',
+      min: 0,
+      max: 1000,
+      value: 0,
+      class: 'grow',
+    }),
+    cur: h('span', {
+      class: 'mono small muted',
+    }),
+    dur: h('span', {
+      class: 'mono small muted',
+    }),
+    ctl: h('div', {
+      class: 'row nph-ctl',
+    }),
+    why: h('div', {
+      class: 'tiny muted',
+    }),
+    vol: volumeControl({
+      cls: 'nph-vol',
+    }),
+    volHint: h('div', {
+      class: 'np-volhint small',
+    }),
+  };
+  let n = false;
+  function S() {
+    const r = pickSource(D),
+      K = r && g?.sources?.[r.id];
+    if (!K?.connect || n)
+      return clear(
+        P.volHint,
+        n ? [icon('loader', 14), 'Перезапускаю Яндекс Музыку с управлением громкостью…'] : null
+      );
+    clear(
+      P.volHint,
+      icon('info', 14),
+      h(
+        'span',
+        {
+          class: 'grow',
+        },
+        'Сейчас это громкость Яндекс Музыки в микшере Windows. Можно менять громкость внутри самой Яндекс Музыки — её собственный ползунок.'
+      ),
+      btn('Подключить', {
+        cls: 'sm primary',
+        icon: 'plug',
+        onClick: j,
+      })
+    );
+  }
+  async function j() {
+    const r = await confirmDialog(
+      'OmniDesk перезапустит Яндекс Музыку с отладочным портом (только для этого компьютера, 127.0.0.1). Музыка остановится — включите её снова после перезапуска. Дальше, если Яндекс Музыка запустится сама (автозапуск, обновление), OmniDesk подключит её сразу, пока она ещё ничего не играет.',
+      {
+        title: 'Громкость внутри Яндекс Музыки',
+        ok: 'Перезапустить',
+      }
+    );
+    if (!r) return;
+    n = true;
+    S();
+    await guard(async () => {
+      const K = await connectAppVolume();
+      if (K?.ok)
+        toast('Яндекс Музыка подключена', 'Громкость теперь меняется внутри приложения', 'success');
+      else toast('Не получилось', K?.error || '', 'warning');
+    });
+    n = false;
+    S();
+  }
+  let g = null;
+  const m = onVolume((r) => {
+    g = r;
+    S();
+  });
+  let x = false;
+  P.seek.addEventListener('input', () => {
+    x = true;
+    const r = pickSource(D);
+    if (r?.duration) P.cur.textContent = fmtTime((P.seek.value / 1000) * r.duration);
+  });
+  P.seek.addEventListener('change', () => {
+    const r = pickSource(D);
+    x = false;
+    if (r?.duration) mediaCmd('seek', r.id, (P.seek.value / 1000) * r.duration);
+  });
+  const X = h(
+    'div',
+    {
+      class: 'card nph',
+    },
+    P.bg,
+    P.cover,
+    h(
+      'div',
+      {
+        class: 'nph-main',
+      },
+      P.app,
+      P.title,
+      P.artist,
+      P.album,
+      h('div', {
+        class: 'grow',
+      }),
+      h(
+        'div',
+        {
+          class: 'row',
+        },
+        P.cur,
+        P.seek,
+        P.dur
+      ),
+      h(
+        'div',
+        {
+          class: 'row wrap',
+          style: {
+            gap: '14px',
+          },
+        },
+        P.ctl,
+        P.vol.el
+      ),
+      P.volHint,
+      P.why
+    )
+  );
+  clear(W, X);
+  const F = [],
+    U = {
+      time: () => posOf(pickSource(D)),
+      paused: () => !pickSource(D)?.playing,
+      duration: () => pickSource(D)?.duration || 0,
+      seek: (r) => {
+        const K = pickSource(D);
+        if (K?.canSeek) mediaCmd('seek', K.id, r);
+        else toast('Перемотка недоступна', 'Это приложение не даёт перематывать извне', 'info');
+      },
+      on: (r) => F.push(r),
+      ready: () => new Promise((K) => setTimeout(K, 1500)),
+      note: () =>
+        pickSource(D)?.duration > 0
+          ? null
+          : 'Это приложение не сообщает Windows позицию трека — синхронизация невозможна. Подстройте текст кнопкой-прицелом в начале строки',
+    },
+    f = (r) =>
+      r?.title && !r.internal
+        ? '' + (r.browser ? 'npb:' : 'np:') + (r.artist || '') + '\n' + r.title
+        : null,
+    i = createKaraoke({
+      clock: U,
+      host: element,
+      track: () => {
+        const r = pickSource(D),
+          K = f(r);
+        return K
+          ? {
+              path: K,
+              title: [r.artist, r.title].filter(Boolean).join(' — '),
+            }
+          : null;
+      },
+      onToggle: (r) => {
+        element.classList.toggle('kar-on', r);
+        if (r) element.scrollTop = 0;
+      },
+    });
+  let s = null;
+  X.addEventListener(
+    'wheel',
+    (event) => {
+      if (pickSource(D)) P.vol.wheel(event);
+    },
+    {
+      passive: false,
+    }
+  );
+  const M = new Map();
+  function I() {
+    const r = pickSource(D);
+    P.vol.set(r?.id);
+    P.vol.el.style.display = r ? '' : 'none';
+    S();
+    const K = thumbUrl(r);
+    clear(
+      P.cover,
+      K
+        ? h('img', {
+            src: K,
+            alt: '',
+          })
+        : h(
+            'div',
+            {
+              class: 'nph-ph',
+            },
+            icon(r?.video ? 'film' : r?.browser ? 'globe' : 'music', 54)
+          )
+    );
+    P.bg.style.backgroundImage = K ? 'url("' + K + '")' : 'none';
+    if (!r) {
+      P.title.textContent = 'Ничего не играет';
+      P.artist.textContent =
+        D?.error || 'Включите музыку в Spotify, Яндекс Музыке, браузере — она появится здесь.';
+      P.album.textContent = '';
+      clear(P.app, icon('radio', 14), 'Сейчас играет');
+      clear(P.ctl);
+      P.why.textContent = '';
+      P.seek.disabled = true;
+      return;
+    }
+    P.title.textContent = r.title || 'Без названия';
+    P.artist.textContent = r.artist || (r.browser ? 'в браузере' : '');
+    P.album.textContent = r.album || '';
+    const Z = appIconUrl(r);
+    clear(
+      P.app,
+      Z
+        ? h('img', {
+            src: Z,
+            class: 'np-appicon',
+            onError: (t) => t.target.remove(),
+          })
+        : icon(r.internal ? 'circle-play' : 'app-window', 14),
+      h('b', r.name),
+      h(
+        'span',
+        {
+          class: 'muted',
+        },
+        {
+          playing: '· играет',
+          paused: '· пауза',
+          stopped: '· остановлено',
+          changing: '· переключается',
+          opened: '· открыто',
+        }[r.status] || ''
+      )
+    );
+    P.seek.disabled = !r.canSeek || !(r.duration > 0);
+    const Y = (t, A, v, V, a = 'ghost', d = true) =>
+      h(
+        'button',
+        {
+          class: 'btn icon ' + a,
+          title: A,
+          disabled: !d,
+          onClick: () => mediaCmd(v, r.id, V),
+        },
+        icon(t)
+      );
+    clear(
+      P.ctl,
+      Y(
+        'rotate-ccw',
+        'Назад на ' + (media().seekStep || 10) + ' с',
+        'seekBy',
+        -(media().seekStep || 10),
+        'ghost',
+        r.canSeek
+      ),
+      Y('skip-back', 'Предыдущий', 'prev', null, 'ghost', r.canPrev),
+      Y(
+        r.playing ? 'pause' : 'play',
+        'Пауза / воспроизведение',
+        'toggle',
+        null,
+        'primary lg',
+        r.canPlay || r.canPause
+      ),
+      Y('skip-forward', 'Следующий', 'next', null, 'ghost', r.canNext),
+      Y(
+        'rotate-cw',
+        'Вперёд на ' + (media().seekStep || 10) + ' с',
+        'seekBy',
+        media().seekStep || 10,
+        'ghost',
+        r.canSeek
+      ),
+      Y('square', 'Стоп', 'stop', null, 'ghost', r.canStop),
+      h(
+        'button',
+        {
+          class: 'btn icon ghost',
+          title: 'Караоке — текст этой песни из интернета, синхронно с музыкой',
+          onClick: () => (r.internal ? localKaraoke?.() : i.toggle()),
+        },
+        icon('mic-vocal')
+      )
+    );
+    const G = media();
+    P.why.textContent =
+      D.mode === 'pinned'
+        ? G.pinned && r.app.toLowerCase() === String(G.pinned).toLowerCase()
+          ? 'Горячие клавиши управляют закреплённым приложением.'
+          : 'Закреплённое приложение не запущено — работает запасной вариант.'
+        : D.mode === 'priority'
+          ? 'Выбрано по списку приоритета.'
+          : D.mode === 'system'
+            ? 'Как в Windows: текущий медиасеанс системы.'
+            : 'Умный выбор: последнее, что играло дольше ' +
+              (G.blipSeconds ?? 5) +
+              ' с. Короткие всплески не перехватывают управление.';
+    u();
+  }
+  function u() {
+    const r = pickSource(D);
+    if (!r) {
+      P.cur.textContent = P.dur.textContent = '';
+      return;
+    }
+    const K = posOf(r);
+    if (!x) P.seek.value = r.duration > 0 ? (K / r.duration) * 1000 : 0;
+    if (!x) P.cur.textContent = r.duration > 0 ? fmtTime(K) : '';
+    P.dur.textContent = r.duration > 0 ? fmtTime(r.duration) : '';
+  }
+  function q() {
+    clear(
+      z,
+      h(
+        'span',
+        {
+          class: 'chip',
+          title: 'Изменить во вкладке «Привязка и клавиши»',
+        },
+        icon('link', 13),
+        MODES[D?.mode] || MODES.smart
+      )
+    );
+    const r = D?.sources || [];
+    for (const [Z, Y] of M) !r.some((G) => G.id === Z) && (Y.destroy(), M.delete(Z));
+    if (!r.length)
+      return clear(
+        J,
+        h(
+          'div',
+          {
+            class: 'muted small',
+          },
+          D?.error || 'Пока ничего не играет.'
+        )
+      );
+    const K = media();
+    clear(
+      J,
+      r.map((G) => {
+        let t = M.get(G.id);
+        !t &&
+          ((t = volumeControl({
+            cls: 'np-vol-sm',
+          })),
+          t.set(G.id),
+          M.set(G.id, t));
+        const A = thumbUrl(G),
+          V = G.id === D.target,
+          a = K.pinned && String(K.pinned).toLowerCase() === G.app.toLowerCase();
+        return h(
+          'div',
+          {
+            class: ['np-src', V && 'target', G.ignored && 'ignored'],
+            onWheel: (d) => t.wheel(d),
+          },
+          h(
+            'div',
+            {
+              class: 'np-src-cover',
+            },
+            A
+              ? h('img', {
+                  src: A,
+                  alt: '',
+                })
+              : icon(G.browser ? 'globe' : 'music', 20)
+          ),
+          h(
+            'div',
+            {
+              class: 'grow',
+              style: {
+                minWidth: 0,
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              appIconUrl(G)
+                ? h('img', {
+                    src: appIconUrl(G),
+                    class: 'np-appicon',
+                    onError: (d) => d.target.remove(),
+                  })
+                : null,
+              h('b', G.name),
+              V
+                ? h(
+                    'span',
+                    {
+                      class: 'chip active',
+                    },
+                    'управляется'
+                  )
+                : null,
+              G.id === D.systemCurrent
+                ? h(
+                    'span',
+                    {
+                      class: 'chip',
+                      title: 'Этот сеанс Windows считает текущим',
+                    },
+                    'Windows'
+                  )
+                : null,
+              a
+                ? h(
+                    'span',
+                    {
+                      class: 'chip',
+                    },
+                    icon('pin', 12),
+                    'закреплено'
+                  )
+                : null,
+              G.ignored
+                ? h(
+                    'span',
+                    {
+                      class: 'chip',
+                    },
+                    'игнорируется'
+                  )
+                : null
+            ),
+            h(
+              'div',
+              {
+                class: 'ellipsis',
+              },
+              G.title || '—',
+              G.artist
+                ? h(
+                    'span',
+                    {
+                      class: 'muted',
+                    },
+                    ' — ' + G.artist
+                  )
+                : null
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              {
+                playing: 'играет',
+                paused: 'пауза',
+                stopped: 'остановлено',
+                changing: 'переключается',
+                opened: 'открыто',
+                closed: 'закрыто',
+              }[G.status] || G.status,
+              G.duration > 0 ? ' · ' + fmtTime(posOf(G)) + ' / ' + fmtTime(G.duration) : '',
+              G.internal ? '' : ' · ' + G.app
+            )
+          ),
+          t.el,
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                flex: 'none',
+              },
+            },
+            iconBtn('skip-back', 'Предыдущий', () => mediaCmd('prev', G.id)),
+            iconBtn(G.playing ? 'pause' : 'play', 'Пауза / воспроизведение', () =>
+              mediaCmd('toggle', G.id)
+            ),
+            iconBtn('skip-forward', 'Следующий', () => mediaCmd('next', G.id)),
+            V
+              ? null
+              : btn('Управлять', {
+                  cls: 'sm',
+                  icon: 'mouse-pointer-2',
+                  onClick: () =>
+                    guard(() =>
+                      api.post('/media/select', {
+                        id: G.id,
+                      })
+                    ),
+                }),
+            iconBtn(
+              a ? 'pin-off' : 'pin',
+              a ? 'Открепить' : 'Закрепить: горячие клавиши всегда управляют этим приложением',
+              () =>
+                patchMedia(
+                  a
+                    ? {
+                        mode: 'smart',
+                        pinned: null,
+                      }
+                    : {
+                        mode: 'pinned',
+                        pinned: G.app,
+                      },
+                  a ? 'Откреплено — умный выбор' : 'Закреплено: ' + G.name
+                ).then(() => api.get('/media/state').then(y))
+            ),
+            iconBtn(
+              G.ignored ? 'eye' : 'eye-off',
+              G.ignored ? 'Не игнорировать' : 'Игнорировать (никогда не управлять этим приложением)',
+              () => {
+                const d = new Set(K.ignore || []);
+                G.ignored ? d.delete(G.app) : d.add(G.app);
+                patchMedia({
+                  ignore: [...d],
+                });
+              }
+            )
+          )
+        );
+      })
+    );
+  }
+  const y = (r) => {
+      D = r;
+      I();
+      q();
+      const K = f(pickSource(r));
+      K !== s && ((s = K), i.trackChanged());
+      for (const Z of F) Z();
+    },
+    H = onMedia(y),
+    interval = setInterval(() => {
+      element.isConnected && element.offsetParent && u();
+    }, 500);
+  let json = JSON.stringify(media());
+  settings.onChange(() => {
+    const json2 = JSON.stringify(media());
+    json2 !== json && D && ((json = json2), y(D));
+  });
+  return {
+    destroy() {
+      H();
+      m();
+      clearInterval(interval);
+      P.vol.destroy();
+      M.forEach((r) => r.destroy());
+    },
+  };
+}
+const HK = [
+  ['toggle', 'Пауза / воспроизведение', 'play'],
+  ['next', 'Следующий трек', 'skip-forward'],
+  ['prev', 'Предыдущий трек', 'skip-back'],
+  ['stop', 'Стоп', 'square'],
+  ['seekFwd', 'Перемотать вперёд', 'rotate-cw'],
+  ['seekBack', 'Перемотать назад', 'rotate-ccw'],
+  ['cycle', 'Переключить приложение (по кругу)', 'repeat'],
+  ['show', 'Показать, что играет', 'eye'],
+  ['volUp', 'Громче (выбранное приложение)', 'volume-2'],
+  ['volDown', 'Тише (выбранное приложение)', 'volume-1'],
+  ['mute', 'Без звука / со звуком', 'volume-x'],
+];
+export function bindPane(o) {
+  let l = null;
+  const npPageElement = h('div', {
+    class: 'np-page',
+  });
+  clear(o, npPageElement);
+  function W() {
+    const P = media(),
+      n = knownApps(l),
+      S = (q, y, H) => select([['', H], ...n.map((c) => [c.app, c.name])], q || '', y, 'grow'),
+      j = (q, y, H, c, Q) =>
+        h(
+          'div',
+          {
+            class: ['np-mode', (P.mode || 'smart') === q && 'on'],
+            onClick: (r) => {
+              if (!r.target.closest('select, input, button, label'))
+                patchMedia({
+                  mode: q,
+                }).then(W);
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('span', {
+              class: 'np-radio',
+            }),
+            icon(y, 18),
+            h('b', H)
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            c
+          ),
+          Q
+            ? h(
+                'div',
+                {
+                  class: 'np-mode-extra',
+                },
+                Q
+              )
+            : null
+        ),
+      g = h('input', {
+        type: 'range',
+        min: 0,
+        max: 30,
+        step: 1,
+        value: P.blipSeconds ?? 5,
+        class: 'grow',
+      }),
+      x = h(
+        'span',
+        {
+          class: 'mono small',
+          style: {
+            width: '48px',
+            textAlign: 'right',
+          },
+        },
+        (P.blipSeconds ?? 5) + ' с'
+      );
+    g.addEventListener('input', () => (x.textContent = g.value + ' с'));
+    g.addEventListener('change', () =>
+      patchMedia({
+        blipSeconds: +g.value,
+      })
+    );
+    const X = P.priority || [],
+      F = h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '4px',
+          },
+        },
+        X.map((q, y) =>
+          h(
+            'div',
+            {
+              class: 'row np-prio',
+            },
+            h(
+              'span',
+              {
+                class: 'mono small muted',
+              },
+              y + 1 + '.'
+            ),
+            h(
+              'span',
+              {
+                class: 'grow',
+              },
+              n.find((H) => H.app === q)?.name || q
+            ),
+            iconBtn(
+              'arrow-up',
+              'Выше',
+              () => {
+                if (!y) return;
+                const H = [...X];
+                [H[y - 1], H[y]] = [H[y], H[y - 1]];
+                patchMedia({
+                  priority: H,
+                }).then(W);
+              },
+              'sm ghost'
+            ),
+            iconBtn(
+              'x',
+              'Убрать',
+              () =>
+                patchMedia({
+                  priority: X.filter((H, c) => c !== y),
+                }).then(W),
+              'sm ghost'
+            )
+          )
+        ),
+        select(
+          [
+            ['', '+ Добавить приложение…'],
+            ...n.filter((q) => !X.includes(q.app)).map((q) => [q.app, q.name]),
+          ],
+          '',
+          (q) =>
+            q &&
+            patchMedia({
+              priority: [...X, q],
+            }).then(W)
+        )
+      ),
+      U = () =>
+        h(
+          'div',
+          {
+            class: 'row small',
+          },
+          'Если не запущено:',
+          select(
+            [
+              ['smart', 'умный выбор'],
+              ['system', 'как в Windows'],
+              ['none', 'ничего не делать'],
+            ],
+            P.fallback || 'smart',
+            (q) =>
+              patchMedia({
+                fallback: q,
+              })
+          )
+        ),
+      f = P.hotkeys || {},
+      i = () => {
+        const q = settings.get(),
+          y = {};
+        for (const [H, c] of Object.entries(q.hotkeys || {})) if (c) y[c] = 'OmniDesk: ' + H;
+        for (const [Q, r] of HK) if (f[Q]) y[f[Q]] = r;
+        return y;
+      },
+      s = HK.map(([q, y, H]) =>
+        h(
+          'div',
+          {
+            class: 'hk-row',
+          },
+          icon(H, 16),
+          h(
+            'span',
+            {
+              class: 'grow',
+            },
+            y
+          ),
+          h(
+            'button',
+            {
+              class: 'hk-btn',
+              type: 'button',
+              onClick: async () => {
+                const c = i();
+                delete c[f[q]];
+                const Q = await recordHotkey({
+                  title: 'Сочетание: ' + y,
+                  current: f[q] || '',
+                  used: c,
+                });
+                if (Q === null) return;
+                const r = {
+                  hotkeys: {
+                    [q]: Q,
+                  },
+                };
+                if (Q) {
+                  for (const [K] of HK)
+                    if (K !== q && f[K] && hotkeyText(hotkeyTokens(f[K])) === Q) r.hotkeys[K] = '';
+                }
+                await patchMedia(r, Q ? y + ': ' + hotkeyLabel(Q) : 'Сочетание удалено');
+                W();
+              },
+            },
+            keycaps(f[q] || '')
+          ),
+          f[q]
+            ? iconBtn('x', 'Удалить', () =>
+                patchMedia({
+                  hotkeys: {
+                    [q]: '',
+                  },
+                }).then(W)
+              )
+            : h('span', {
+                class: 'hk-gap',
+              })
+        )
+      ),
+      M = (q, y, H, c = false) =>
+        h(
+          'div',
+          {
+            class: 'set-row',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h('div', q),
+            H
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  H
+                )
+              : null
+          ),
+          toggle(P[y] ?? c, (Q) =>
+            patchMedia({
+              [y]: Q,
+            })
+          )
+        ),
+      wsChecksElement = h(
+        'div',
+        {
+          class: 'ws-checks',
+        },
+        n
+          .filter((q) => q.app !== 'OmniDesk')
+          .map((q) =>
+            h(
+              'label',
+              {
+                class: 'ws-check',
+              },
+              toggle((P.ignore || []).includes(q.app), (y) => {
+                const H = new Set(P.ignore || []);
+                y ? H.add(q.app) : H.delete(q.app);
+                patchMedia({
+                  ignore: [...H],
+                });
+              }),
+              q.name
+            )
+          )
+      ),
+      u = h(
+        'div',
+        {
+          class: 'col',
+          style: {
+            gap: '4px',
+          },
+        },
+        n
+          .filter((q) => q.app !== 'OmniDesk')
+          .map((q) =>
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              h(
+                'span',
+                {
+                  class: 'mono tiny muted ellipsis',
+                  style: {
+                    width: '220px',
+                  },
+                  title: q.app,
+                },
+                q.app
+              ),
+              h('input', {
+                class: 'input grow',
+                value: P.names?.[q.app] || '',
+                placeholder: (P.seen || {})[q.app] || q.name,
+                onChange: (y) =>
+                  patchMedia({
+                    names: {
+                      [q.app]: y.target.value.trim(),
+                    },
+                  }),
+              })
+            )
+          )
+      );
+    clear(
+      npPageElement,
+      h(
+        'div',
+        {
+          class: 'banner',
+        },
+        icon('info'),
+        h(
+          'div',
+          'Windows отдаёт медиаклавиши тому, что заиграло последним: секунда видео на YouTube — и ⏭ переключает уже не Spotify. Здесь можно выбрать, кем управлять.'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Кем управлять'),
+        h(
+          'div',
+          {
+            class: 'np-modes',
+          },
+          j(
+            'smart',
+            'sparkles',
+            'Умный выбор',
+            'Последнее приложение, которое играло дольше порога. Видео на пару секунд не перехватит управление.',
+            h(
+              'div',
+              {
+                class: 'row small',
+              },
+              'Порог',
+              g,
+              x
+            )
+          ),
+          j(
+            'pinned',
+            'pin',
+            'Закрепить приложение',
+            'Клавиши всегда управляют одним приложением, например Яндекс Музыкой или Spotify.',
+            h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  gap: '6px',
+                },
+              },
+              S(
+                P.pinned,
+                (q) =>
+                  patchMedia({
+                    pinned: q || null,
+                    mode: 'pinned',
+                  }).then(W),
+                'Выберите приложение…'
+              ),
+              U()
+            )
+          ),
+          j(
+            'priority',
+            'list-ordered',
+            'По приоритету',
+            'Первое запущенное из списка: например, сначала Spotify, потом Яндекс Музыка, потом браузер.',
+            h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  gap: '6px',
+                },
+              },
+              F,
+              U()
+            )
+          ),
+          j(
+            'system',
+            'monitor',
+            'Как в Windows',
+            'Текущий медиасеанс системы — то же, что в медиа-окне Windows.'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          'Приложение, которого нет в списке, появится после того, как в нём что-нибудь заиграет.'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'grid c2',
+        },
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Горячие клавиши'),
+          M(
+            'Перехватывать медиаклавиши клавиатуры',
+            'interceptKeys',
+            '⏯ ⏭ ⏮ ⏹ на клавиатуре и наушниках управляют выбранным выше приложением, а не тем, что Windows считает текущим.',
+            true
+          ),
+          s,
+          h(
+            'div',
+            {
+              class: 'row small',
+            },
+            'Шаг перемотки',
+            select(
+              [
+                [5, '5 с'],
+                [10, '10 с'],
+                [15, '15 с'],
+                [30, '30 с'],
+                [60, '1 мин'],
+              ],
+              P.seekStep || 10,
+              (q) =>
+                patchMedia({
+                  seekStep: +q,
+                })
+            ),
+            h(
+              'span',
+              {
+                style: {
+                  marginLeft: '12px',
+                },
+              },
+              'Шаг громкости'
+            ),
+            select(
+              [
+                [1, '1%'],
+                [2, '2%'],
+                [5, '5%'],
+                [10, '10%'],
+              ],
+              P.volumeStep || 5,
+              (q) =>
+                patchMedia({
+                  volumeStep: +q,
+                })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'tiny muted',
+            },
+            'Сочетания работают во всех программах.'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Поведение'),
+          M(
+            'Подсказка на экране',
+            'osd',
+            'После горячей клавиши — обложка и название внизу экрана. В полноэкранных играх не показывается.',
+            true
+          ),
+          M(
+            'Сообщать о новом треке',
+            'notifyTrack',
+            'Та же подсказка при смене трека у выбранного приложения.'
+          ),
+          M(
+            'Меню «Сейчас играет» в трее',
+            'tray',
+            'Управление и выбор приложения из значка OmniDesk.',
+            true
+          ),
+          M(
+            'Встроенный плеер OmniDesk — тоже источник',
+            'includeOmni',
+            'Плеер OmniDesk участвует в выборе наравне с другими.',
+            true
+          ),
+          M(
+            'Громкость внутри приложения',
+            'appVolume',
+            'Для Яндекс Музыки — её собственный ползунок (через отладочный порт), а не микшер Windows. Остальные приложения — через микшер.',
+            true
+          ),
+          M(
+            'Подключать Яндекс Музыку автоматически',
+            'yandexAuto',
+            'Запустилась без порта (автозапуск Windows, обновление) и ещё ничего не играет — OmniDesk сразу тихо перезапустит её с ним. Играющую не трогает.',
+            true
+          ),
+          M(
+            'Общая громкость, если у приложения нет своей',
+            'volumeMaster',
+            'Громкость в виджете и горячие клавиши меняют общую громкость Windows, когда звук приложения не найден в микшере (например, оно ещё ничего не играло).',
+            true
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'grid c2',
+        },
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Игнорировать'),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Этими приложениями OmniDesk никогда не управляет (например, Discord или браузер).'
+          ),
+          n.length > 1
+            ? wsChecksElement
+            : h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Список пополнится, когда что-нибудь заиграет.'
+              )
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          h('h3', 'Названия приложений'),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Как показывать приложения в виджете, трее и палитре.'
+          ),
+          u
+        )
+      )
+    );
+  }
+  const J = onMedia((P) => {
+    const n = !l;
+    l = P;
+    if (n) W();
+  });
+  let json = JSON.stringify(media());
+  settings.onChange(
+    debounce(() => {
+      const json2 = JSON.stringify(media());
+      json2 !== json && o.isConnected && ((json = json2), W());
+    }, 50)
+  );
+  W();
+  return {
+    destroy: J,
+  };
+}
+export function widgetsPane(o, l) {
+  let D = [],
+    W = l || null,
+    J = null;
+  const z = h('div', {
+      class: 'col',
+    }),
+    P = h('div');
+  let n = null;
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'np-page',
+      },
+      h(
+        'div',
+        {
+          class: 'ws-layout',
+        },
+        h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Новый виджет'),
+            h(
+              'div',
+              {
+                class: 'grid c2',
+              },
+              NP_LAYOUTS.map(([X, F]) =>
+                h(
+                  'button',
+                  {
+                    class: 'ws-new',
+                    onClick: () => j(X),
+                  },
+                  icon(
+                    {
+                      card: 'square-play',
+                      cover: 'image',
+                      mini: 'rectangle-horizontal',
+                      text: 'type',
+                    }[X],
+                    22
+                  ),
+                  F
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'Как в Rainmeter: обложка, трек и кнопки на рабочем столе. Правый клик по виджету — быстрое меню.'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'На рабочем столе'),
+            z
+          )
+        ),
+        P
+      )
+    )
+  );
+  async function S() {
+    D = (await window.omni.invoke('widget:instances')).filter((X) => X.type === 'player');
+    if (!D.some((X) => X.id === W)) W = D[0]?.id || null;
+    g();
+    m();
+  }
+  async function j(X) {
+    const F = structuredClone({
+      ...NP_DEFAULTS,
+      layout: X,
+      ...(X === 'text'
+        ? {
+            look: {
+              ...NP_DEFAULTS.look,
+              bgOpacity: 0,
+              border: false,
+              shadow: false,
+            },
+          }
+        : {}),
+      ...(X === 'mini'
+        ? {
+            progress: true,
+            time: false,
+            app: false,
+          }
+        : {}),
+    });
+    W = await window.omni.invoke('widget:open', 'player', F);
+    setTimeout(S, 300);
+  }
+  function g() {
+    clear(
+      z,
+      D.length
+        ? D.map((X) =>
+            h(
+              'div',
+              {
+                class: ['ws-item', X.id === W && 'sel'],
+                onClick: () => {
+                  W = X.id;
+                  g();
+                  m();
+                },
+              },
+              icon('radio', 16),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                  style: {
+                    minWidth: 0,
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'ellipsis',
+                  },
+                  '' +
+                    ((NP_LAYOUTS.find(([F]) => F === (X.opts?.layout || 'card')) || [])[1] ||
+                      'Карточка') +
+                    (X.opts?.source ? ' · ' + X.opts.source : '')
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  LAYER_SHORT[X.layer] || 'на рабочем столе'
+                )
+              ),
+              iconBtn(
+                'x',
+                'Закрыть виджет',
+                (event) => {
+                  event.stopPropagation();
+                  window.omni.invoke('widget:closeId', X.id).then(() => setTimeout(S, 200));
+                },
+                'sm ghost'
+              )
+            )
+          )
+        : h(
+            'div',
+            {
+              class: 'muted small',
+            },
+            'Пока ни одного — создайте выше.'
+          )
+    );
+  }
+  function m() {
+    n?.destroy();
+    n = null;
+    const X = D.find((Z) => Z.id === W);
+    if (!X)
+      return clear(
+        P,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          empty(
+            'radio',
+            'Создайте виджет «Сейчас играет»',
+            'Здесь появятся настройки и живой предпросмотр.'
+          )
+        )
+      );
+    const F = structuredClone({
+        ...NP_DEFAULTS,
+        ...(X.opts || {}),
+        look: {
+          ...NP_DEFAULTS.look,
+          ...(X.opts?.look || {}),
+        },
+      }),
+      U = debounce(
+        () =>
+          window.omni
+            .invoke('widget:update', X.id, {
+              opts: F,
+            })
+            .then((Z) => {
+              if (Z) Object.assign(X, Z);
+              g();
+            }),
+        120
+      ),
+      f = () => {
+        n?.setOpts(F);
+        U();
+      },
+      i = (Z) =>
+        window.omni.invoke('widget:update', X.id, Z).then((Y) => {
+          if (Y) Object.assign(X, Y);
+          g();
+          clear(r, K());
+        }),
+      wsPreviewElement = h('div', {
+        class: 'ws-preview',
+      });
+    n = npCard(wsPreviewElement, F, {
+      interactive: true,
+    });
+    if (J) n.update(J);
+    const M = (Z, Y) =>
+        h(
+          'div',
+          {
+            class: 'ws-row',
+          },
+          h(
+            'span',
+            {
+              class: 'muted small',
+            },
+            Z
+          ),
+          Y
+        ),
+      I = (Z, Y, G = F) =>
+        h(
+          'label',
+          {
+            class: 'ws-check',
+          },
+          toggle(!!G[Y], (t) => {
+            G[Y] = t;
+            f();
+          }),
+          Z
+        ),
+      u = (Z, Y, G, t, A, v) => {
+        const V = h(
+          'span',
+          {
+            class: 'small mono',
+            style: {
+              width: '44px',
+              textAlign: 'right',
+            },
+          },
+          v(Z[Y])
+        );
+        return h(
+          'div',
+          {
+            class: 'row grow',
+          },
+          h('input', {
+            type: 'range',
+            min: G,
+            max: t,
+            step: A,
+            value: Z[Y],
+            class: 'grow',
+            onInput: (a) => {
+              Z[Y] = +a.target.value;
+              V.textContent = v(Z[Y]);
+              f();
+            },
+          }),
+          V
+        );
+      },
+      q = (Z, Y) =>
+        h('input', {
+          type: 'color',
+          class: 'ws-color',
+          value: Z[Y],
+          onInput: (G) => {
+            Z[Y] = G.target.value;
+            f();
+          },
+        }),
+      y = knownApps(J),
+      look = F.look,
+      c = [
+        M(
+          'Вид',
+          seg(NP_LAYOUTS, F.layout, (Z) => {
+            F.layout = Z;
+            f();
+          })
+        ),
+        M(
+          'Источник',
+          select(
+            [['', 'Как в привязке (горячие клавиши)'], ...y.map((Z) => [Z.app, Z.name])],
+            F.source || '',
+            (Z) => {
+              F.source = Z;
+              f();
+            },
+            'grow'
+          )
+        ),
+        M(
+          'Показывать',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            I('Обложку', 'cover'),
+            I('Полосу прогресса', 'progress'),
+            I('Время', 'time'),
+            I('Кнопки', 'controls'),
+            I('Приложение', 'app'),
+            I('Альбом', 'album'),
+            I('Громкость', 'volume')
+          )
+        ),
+        M(
+          'Громкость',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            I('Только при наведении', 'hoverVolume'),
+            I('Колёсико мыши над виджетом', 'wheelVolume')
+          )
+        ),
+        M(
+          'Эффекты',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            I('Размытая обложка фоном', 'blur'),
+            I('Цвет акцента из обложки', 'coverAccent'),
+            I('Бегущая строка', 'marquee'),
+            I('Кнопки только при наведении', 'hoverControls'),
+            I('Прятать, когда ничего не играет', 'hideIdle')
+          )
+        ),
+      ],
+      Q = [
+        M(
+          'Темы',
+          h(
+            'div',
+            {
+              class: 'row wrap',
+            },
+            PRESETS.map(([Z, Y]) =>
+              h(
+                'button',
+                {
+                  class: 'ws-preset',
+                  onClick: () => {
+                    Object.assign(look, Y);
+                    f();
+                    m();
+                  },
+                },
+                h(
+                  'span',
+                  {
+                    class: 'ws-swatch',
+                    style: {
+                      background: Y.bg,
+                      color: Y.color,
+                      borderColor: Y.accent,
+                    },
+                  },
+                  '♪'
+                ),
+                Z
+              )
+            )
+          )
+        ),
+        M(
+          'Шрифт',
+          select(FONTS, look.font, (Z) => {
+            look.font = Z;
+            f();
+          })
+        ),
+        M(
+          'Размер',
+          u(look, 'scale', 0.6, 2.5, 0.05, (Z) => Math.round(Z * 100) + '%')
+        ),
+        M(
+          'Цвета',
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'текст'
+            ),
+            q(look, 'color'),
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'акцент'
+            ),
+            q(look, 'accent'),
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'фон'
+            ),
+            q(look, 'bg')
+          )
+        ),
+        M(
+          'Фон',
+          u(look, 'bgOpacity', 0, 1, 0.01, (Z) => Math.round(Z * 100) + '%')
+        ),
+        M(
+          'Скругление',
+          u(look, 'radius', 0, 40, 1, (Z) => Z + 'px')
+        ),
+        M(
+          'Рамка и тень',
+          h(
+            'div',
+            {
+              class: 'ws-checks',
+            },
+            I('Рамка', 'border', look),
+            I('Тень', 'shadow', look)
+          )
+        ),
+      ],
+      r = h('div', {
+        class: 'col',
+      });
+    function K() {
+      return [
+        windowToggles(X, i),
+        M(
+          'Слой',
+          h(
+            'div',
+            {
+              class: 'col',
+              style: {
+                gap: '6px',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'ws-layers',
+              },
+              LAYERS.map(([Z, Y, G]) =>
+                h(
+                  'button',
+                  {
+                    class: ['ws-layer', (X.layer || 'desktop') === Z && 'on'],
+                    onClick: () =>
+                      i({
+                        layer: Z,
+                      }),
+                  },
+                  icon(G, 16),
+                  Y
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              LAYER_HINT[X.layer || 'desktop']
+            )
+          )
+        ),
+        M(
+          'Край экрана',
+          h(
+            'div',
+            {
+              class: 'ws-dock',
+            },
+            DOCK_GRID.flat().map((Z) =>
+              h(
+                'button',
+                {
+                  class: ['ws-dock-cell', X.dock === Z && 'on'],
+                  title: Z === 'none' ? 'Свободно' : Z,
+                  onClick: () =>
+                    i({
+                      dock: Z,
+                    }),
+                },
+                Z === 'none' ? icon('move', 14) : h('i')
+              )
+            )
+          )
+        ),
+        M(
+          'Прозрачность',
+          (() => {
+            const Z = h(
+                'span',
+                {
+                  class: 'small mono',
+                  style: {
+                    width: '44px',
+                    textAlign: 'right',
+                  },
+                },
+                Math.round((X.opacity ?? 1) * 100) + '%'
+              ),
+              Y = debounce(
+                (G) =>
+                  window.omni
+                    .invoke('widget:update', X.id, {
+                      opacity: G,
+                    })
+                    .then((t) => t && Object.assign(X, t)),
+                80
+              );
+            return h(
+              'div',
+              {
+                class: 'row grow',
+              },
+              h('input', {
+                type: 'range',
+                min: 0.3,
+                max: 1,
+                step: 0.05,
+                value: X.opacity ?? 1,
+                class: 'grow',
+                onInput: (G) => {
+                  Z.textContent = Math.round(G.target.value * 100) + '%';
+                  Y(+G.target.value);
+                },
+              }),
+              Z
+            );
+          })()
+        ),
+      ];
+    }
+    clear(r, K());
+    clear(
+      P,
+      h(
+        'div',
+        {
+          class: 'col',
+        },
+        h(
+          'div',
+          {
+            class: 'card ws-stage',
+          },
+          wsPreviewElement
+        ),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Содержимое'),
+            c
+          ),
+          h(
+            'div',
+            {
+              class: 'col',
+            },
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h('h3', 'Оформление'),
+              Q
+            ),
+            h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h('h3', 'Окно'),
+              r
+            )
+          )
+        )
+      )
+    );
+  }
+  const x = onMedia((X) => {
+    J = X;
+    n?.update(X);
+  });
+  window.omni.on(
+    'widgets:changed',
+    debounce(
+      () =>
+        window.omni.invoke('widget:instances').then((X) => {
+          const F = X.filter((U) => U.type === 'player');
+          if (F.length !== D.length || F.some((U) => !D.some((f) => f.id === U.id))) S();
+        }),
+      300
+    )
+  );
+  S();
+  return {
+    select: (X) => {
+      W = X;
+      S();
+    },
+    destroy: x,
+  };
+}

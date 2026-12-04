@@ -1,9 +1,823 @@
-const I=E;(function(o,l){const s=E,D=o();while(!![]){try{const W=-parseInt(s(0x153))/0x1+-parseInt(s(0x146))/0x2*(parseInt(s(0xd5))/0x3)+parseInt(s(0x198))/0x4*(parseInt(s(0x18f))/0x5)+-parseInt(s(0xd3))/0x6+-parseInt(s(0xe3))/0x7*(parseInt(s(0xe6))/0x8)+parseInt(s(0x18d))/0x9+-parseInt(s(0x10d))/0xa*(-parseInt(s(0x192))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xbaeff));import{initApi,api,settings}from'./api.js';function E(o,l){const D=p();return E=function(W,J){W=W-0xd2;let z=D[W];if(E['QAdvFQ']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['OdouWM']=P,o=arguments,E['QAdvFQ']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['OdouWM'](z),o[S]=z):z=j,z;},E(o,l);}import{initStreamer}from'./streamer.js';import{h,clear,icon,toast,modal,copy,matchHotkey,hotkeyLabel,ctxMenu}from'./ui.js';import{MODULES,byId,supported}from'./registry.js';import{suggest}from'./commands.js';import{initTheme,sidebarLayout,setSessionScale,currentScale,defaultScale,SCALE_STEPS}from'./theme.js';const mounted=new Map();let current=null,usageSince=Date['now']();function flushUsage(o){const M=E;if(!current)return;const l=document[M(0x126)]?0x0:Date[M(0x140)]()-usageSince;usageSince=Date[M(0x140)]();if(l<0x3e8&&!o)return;api[M(0x19d)](M(0x183),{'id':current,'ms':l,'opened':!!o})[M(0x16b)](()=>{});}document[I(0x148)](I(0x16c),()=>{const u=I;if(document[u(0x126)])flushUsage(![]);else usageSince=Date[u(0x140)]();}),setInterval(()=>flushUsage(![]),0xea60);let sidebarKey='';function buildSidebar(){const q=I,o=settings[q(0x16a)]()['look']?.[q(0x12c)]||{},l=JSON[q(0xd6)]([o,settings['get']()['localHotkeys']?.[q(0x12c)],settings[q(0x16a)]()[q(0xf0)]?.[q(0x18c)]]);if(l===sidebarKey)return;sidebarKey=l;const D=document['getElementById']('sidebar'),W=[],J=sidebarLayout(MODULES,o);for(const z of J['filter'](P=>P[q(0x13f)]!==q(0x159))){if(z[q(0x13f)])W[q(0x11e)](h('div',{'class':q(0x13f)},z[q(0x13f)]));for(const P of z[q(0x155)])W[q(0x11e)](navItem(P));}W[q(0x11e)](h(q(0xd4),{'class':q(0x136)}));for(const n of J['find'](S=>S[q(0x13f)]==='$bottom')?.[q(0x155)]||[])W[q(0x11e)](navItem(n));W['push'](h(q(0xd4),{'class':q(0x10a),'title':'Свернуть\x20меню\x20('+hotkeyLabel(settings[q(0x16a)]()['localHotkeys']?.[q(0x12c)]??'Ctrl+B')+')','onClick':toggleSidebar},icon(q(0x1a2)),h(q(0xf6),'Свернуть'))),clear(D,W);if(current){for(const S of D[q(0x19b)]('.nav'))S[q(0x11a)][q(0x17e)]('active',S[q(0xe4)]['id']===current);}}function navItem(o) {
-  if (o.unavailable) {
-    return h('div', { class: 'nav nav-unavailable', dataset: { id: o.id },
-      role: 'button', 'aria-disabled': 'true', title: o.title + ' — ' + o.unavailable },
-      icon(o.icon), h('span', { class: 'nav-unavailable-label' }, o.title,
-        h('small', { class: 'nav-unavailable-status' }, o.unavailable)));
+import { initApi, api, settings } from './api.js';
+import { initStreamer } from './streamer.js';
+import { h, clear, icon, toast, modal, copy, matchHotkey, hotkeyLabel, ctxMenu } from './ui.js';
+import { MODULES, byId, supported } from './registry.js';
+import { suggest } from './commands.js';
+import {
+  initTheme,
+  sidebarLayout,
+  setSessionScale,
+  currentScale,
+  defaultScale,
+  SCALE_STEPS,
+} from './theme.js';
+const mountedModules = new Map();
+let currentModuleId = null,
+  usageSince = Date.now();
+function flushUsage(opened) {
+  if (!currentModuleId) return;
+  const elapsedMs = document.hidden ? 0 : Date.now() - usageSince;
+  usageSince = Date.now();
+  if (elapsedMs < 1000 && !opened) return;
+  api
+    .post('/usage/module', {
+      id: currentModuleId,
+      ms: elapsedMs,
+      opened: !!opened,
+    })
+    .catch(() => {});
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) flushUsage(false);
+  else usageSince = Date.now();
+});
+setInterval(() => flushUsage(false), 60000);
+let sidebarKey = '';
+function buildSidebar() {
+  const layoutSettings = settings.get().look?.sidebar || {},
+    layoutKey = JSON.stringify([
+      layoutSettings,
+      settings.get().localHotkeys?.sidebar,
+      settings.get().phone?.modules,
+    ]);
+  if (layoutKey === sidebarKey) return;
+  sidebarKey = layoutKey;
+  const sidebar = document.getElementById('sidebar'),
+    navigationItems = [],
+    sections = sidebarLayout(MODULES, layoutSettings);
+  for (const section of sections.filter((P) => P.group !== '$bottom')) {
+    if (section.group)
+      navigationItems.push(
+        h(
+          'div',
+          {
+            class: 'group',
+          },
+          section.group
+        )
+      );
+    for (const module of section.items) navigationItems.push(navItem(module));
   }
-  const y=I;return h(y(0xd4),{'class':y(0x10a),'dataset':{'id':o['id']},'title':o['title'],'style':o[y(0x187)]?{'--nav-color':o[y(0x187)]}:null,'onClick':()=>navigate(o['id'])},icon(o['icon']),h(y(0xf6),o[y(0x10b)]),newModules[y(0x139)](o['id'])?h('span',{'class':y(0xe7),'title':y(0x102)},'NEW'):null);}let newModules=new Set();function markSeen(o){const H=I;if(!newModules[H(0x139)](o))return;newModules[H(0x14e)](o);try{localStorage['setItem']('seen-new-'+o,'1');}catch{}document[H(0x144)](H(0x193)+o+H(0x1a7))?.[H(0x110)]();}async function helpMenu(o){const c=I,l=byId[current],{hasTour:D,startTour:W}=await import(c(0xe1));ctxMenu(o,[l?{'icon':'book-open','label':c(0x19a)+l[c(0x10b)]+'»','onClick':()=>navigate(c(0x12d),{'topic':current})}:null,l&&D(current)?{'icon':'route','label':c(0x116)+l['title']+'»','onClick':()=>W(current,{'navigate':navigate})}:null,{'icon':c(0x128),'label':c(0x181),'onClick':()=>W(c(0x19f),{'navigate':navigate})},{'icon':'sparkles','label':c(0x19e),'onClick':async()=>(await import(c(0xe8)))['showWhatsNew']({'navigate':navigate,'all':!![]})},'-',{'icon':'stethoscope','label':c(0x13b),'onClick':()=>navigate(c(0x111),{'tab':c(0xea)})},{'icon':c(0x113),'label':'Сообщить\x20о\x20проблеме','onClick':async()=>(await import(c(0x17d)))[c(0x1a4)]({'module':l?.[c(0x10b)]})},{'icon':c(0xeb),'label':'Мои\x20обращения','onClick':()=>navigate(c(0x111),{'tab':c(0xfa)})}]);}function toggleSidebar(){const Q=I,o=document[Q(0x16f)](Q(0x167));o[Q(0x11a)][Q(0x17e)](Q(0x124));try{localStorage[Q(0x195)](Q(0x114),o[Q(0x11a)][Q(0xe2)](Q(0x124))?'1':'');}catch{}}export async function navigate(o,l={}){const r=I,D=byId[o];if(!D)return![];
-if (D.unavailable) { toast(D.title, D.unavailable, 'info'); return true; }if(D['window'])return window['omni'][r(0x104)]('clicker:open',l?.[r(0xe9)]),!![];if(settings['get']()[r(0x122)]?.[o]===r(0x13a)&&!l?.[r(0x135)])return window['omni'][r(0x104)](r(0x118),o),!![];for(const z of document[r(0x19b)]('.sidebar\x20.nav'))z[r(0x11a)][r(0x17e)](r(0x157),z[r(0xe4)]['id']===o);current!==o&&(flushUsage(![]),markSeen(o));if(current&&current!==o){const P=mounted['get'](current);P?.[r(0x143)][r(0x11a)]['remove']('active');try{P?.[r(0x1a5)]?.[r(0x13c)]?.();}catch(n){console['error'](n);}}const W=current!==o;current=o;W&&(usageSince=Date[r(0x140)](),api['post'](r(0x183),{'id':o,'ms':0x0,'opened':!![]})[r(0x16b)](()=>{}));try{localStorage[r(0x195)](r(0x16d),o);}catch{}let J=mounted[r(0x16a)](o);J?.[r(0x101)]&&(J['root'][r(0x110)](),mounted[r(0x14e)](o),J=null);if(!J){const S=h(r(0x106),{'class':[r(0x14d),D['full']&&r(0x175)],'dataset':{'module':o}});document['getElementById']('content')[r(0x161)](S),J={'root':S,'mod':null},mounted[r(0xfc)](o,J),S[r(0x11a)][r(0x149)](r(0x157));if(!supported(D))return S['appendChild'](h(r(0xd4),{'class':r(0xdb)},icon(D['icon']||r(0x137)),h('b','«'+D['title']+r(0x150)),D[r(0x130)]?h(r(0xd4),{'class':'muted','style':{'maxWidth':r(0xf9),'textAlign':'center'}},D[r(0x130)]):null)),J[r(0x1a5)]=null,!![];S[r(0x161)](h(r(0xd4),{'class':'empty'},h('span',{'class':'spinner'})));try{const j=(await import(r(0xdf)+o+'.js'))[r(0x147)];J['mod']=j,S[r(0x10e)](),await j['mount'](S,{'navigate':navigate,'params':l,'meta':D});}catch(g){return console[r(0x18a)](g),clear(S,h(r(0xd4),{'class':'empty'},icon(r(0x119)),h('b',r(0x13e)),h('div',{'class':r(0x11f)},String(g?.[r(0x16e)]||g)))),J[r(0x101)]=!![],J['mod']=null,![];}}else J[r(0x143)][r(0x11a)]['add']('active');try{J[r(0x1a5)]?.[r(0x12f)]?.(l);}catch(m){console['error'](m);}return!![];}function p(){const O=['y2XVC2u','y2XPy2S','zMLSBa','zw1WDhK','i2vMndq0na','DgL0BguTC3rHDhvZ','y29S','lI9TB2r1BgvZlW','C3rYAw5N','lI90B3vYlMPZ','y29UDgfPBNm','n3Dpwvjtva','zgf0yxnLDa','0jZqTDgb0yhqTDc90ltqTTc10ya','mJG3mZq1nMXVDujwEG','BMf2lw5LDW','lI93Agf0C25LDY5QCW','DgfI','y2HLy2S','Aw5IB3G','z2v0sxrLBq','zgfZAgjVyxjK','0j/qVTc40yhqUIdqVnc+0ltrG9c70lxqUsdqUcdqUTc+0lZqSnc90lq','Aw5MBW','CgHVBMu','C3bSAxq','0jhrI9gb0ylrGngl0luG0lRqVTc80ldqVDc00yS','0j7rInc40lhqUTcW','Dg9HC3qGAw0TDg9HC3q','zMLSDgvY','C3bHBG','iZe0yJHHnG','A2v5','ntiWChG','BwLUzq','0j3qTsdrG9c00ldqU9c+0yhrJcdqVTgc0lRrGngl0ylrJa','C2v0','AwnVBG','C2vSzwn0','AxrLBq','C2HPzNrlzxK','zMfPBgvK','0j3qVTcY0l7qTsdqSIdrJDgc0l7qUsdqSTc10ydrGDc40lG','C2vHCMnO','Aw52B2TL','iZiYyZu1zq','C2vJDgLVBG','zxH0CMe','0j3qTsdrGDc/0ldrGTgm','0kdqTDc20lJqVcdcQ9cD0luG0yhqV9cW0ylrJmk7incY0lRqU9go0yFrKDc9','BMf2','DgL0Bgu','CMv2zxjZzq','mta0mdCWndbys3j6ufq','CMvWBgfJzunOAwXKCMvU','y2HHDa','CMvTB3zL','C3vWCg9YDa','Bwv0yuTLEq','BgLMzs1IDw95','C2LKzwjHCI1JB2XSyxbZzwq','0j3qTsdrG9c00ldqU9c+0yhrJcdqV9c+0ltqUTc70y7rH9c40ylrJngb0y8G0lOG0lhrJDc60lxqVDc00ym','0klrG9gainc/0l4GWQS','z3jVDW','C3rHBMrHBg9UztPVCgvU','yNvN','y2XHC3nmAxn0','0j/qVIdrG9c80l7qU9gh0ldqVDc40y4G4Ocuia','zML4zwq','i2vJndG5oq','ChvZAa','Bw9UBYbZBwfSBa','y3rYBeTLEq','BMv3tw9KDwXLswrZ','D2LUzg93CW','DMLLD2vY','y29SBgfWC2vK','DMfYkc0TyMCP','AgLKzgvU','i2y5nZmXnG','BwfW','y29WEq','iZDJnwnMzG','A2LUza','C2LKzwjHCG','zg9JCW','B25dAgfUz2u','C2HVDW','B3noB3rL','BwfPBG','A2v5zg93BG','zMLUza','Aw5WDxqGBgC','CMvZDg9Yzq','C3bHy2vY','Bw9UAxrVCG','Aw5WDxq','AgfZ','D2LUzg93','0j/rGnc+0llqTDga0lRqScdqN9cA','AgLKzq','rgLNAxqW','0jZqVTc00ypqU9gminc90luG0lFqSncZ0ydrG9c30lJqU9gb0y8','z3jVDxa','BM93','B21UAq','zMLSzxm','CM9VDa','CxvLCNLtzwXLy3rVCG','DgiGAw0TDg9HC3qTDgv4Da','mZHryKfbBei','zgvMyxvSDa','ywrKrxzLBNrmAxn0zw5LCG','ywrK','Aw0TDg9HC3qTyxzH','y29TBwfUza','BgvUz3rO','Bw9KDwXL','zgvSzxrL','BgLZDa','WRSG0l/qVTc60laG0ydqSncX0l7rGTcW0lxrGIdrGTc+0lVrJnc60l4G0liGv2LUzg93CW','ChjLDMvUDerLzMf1Bhq','D29YA3nWywnLCW','mte1nJu0zfDQEhv1','BMfTzq','AxrLBxm','BM90Awz5','ywn0AxzL','Bgf5B3v0lwDYAwq','jgjVDhrVBq','BwvZC2vUz2vY','x19VBw5Psw1dAgf0','y29Kzq','BwvZC2fNzq','zw5HyMXLza','A2vLCa','CxvPy2STC2vHCMnO','yxbWzw5Kq2HPBgq','yNv0Dg9U','C21HBgWGBxv0zwqGzwXSAxbZAxm','CxvPy2S','AgLUDa','l2f3ywTL','yM9KEq','DMfSDwu','zwXSAxbZAxm','z2v0','y2f0y2G','DMLZAwjPBgL0EwnOyw5Nzq','BgfZDc1TB2r1Bgu','C3rHy2S','z2v0rwXLBwvUDej5swq','0jZqSngb0yJrGTcW0leG','yxbWzw5K','AgvSCa','ywz0zxjtDgfYDa','rxf1ywW','zNvSBa','yNrUihnTigfJDgL2zq','zM9JDxm','0jZqVTc00ypqU9gminc90luG0lFqSncZ0ydrG9c30lJqU9gb0y8G4Ocuingb0lZqVTgc0ydqUngc0luG0l/qVTc00ydqVTcX0l3qVTgb0ylqUcdqVDcWinc10lpqVIdrGDgc0ydqSnc90lJrHTc1','CM91BMq','CMvKDwnL','Dg9vChbLCKnHC2u','C2XPy2u','lI9ZDxbWB3j0lMPZ','Dg9Nz2XL','yxzHDgfY','yxbWoNbLBMrPBMDgAwXL','0klrG9gainc/0l4Gt21UAurLC2S','qxjYB3DeB3DU','l3vZywDLl21VzhvSzq','AM9PBG','D29YA3nWywnLlMnOyw5Nzwq','Bg9Hza','y29SB3i','yNrUihnT','Cgf0AezVCKzPBgu','zxjYB3i','C3vI','Bw9KDwXLCW','nZGZmdeZnvffq1fKEG','yxDHA2u','ndvJDNL2Bgi','iZnIodjMnG','Bg9JywXiB3rRzxLZ','mJjsCeHrrLm','lNnPzgvIyxiGlM5HDLTKyxrHlwLKpsi','iZa2yJzKna','C2v0sxrLBq','DgHLBG','l3DVCMTZCgfJzxm','mZK5nZy0Cuz5D2Tp','AgfZrM9JDxm','0khqV9ga0ldqSTc60la6imkR','CxvLCNLtzwXLy3rVCKfSBa','tNvTCgfKu3vIDhjHy3q','Cg9ZDa','0kFrGTc+inc90l7qSTc+0lpqVG','Aw50CM8','C3rHDgu','DgfYz2v0','CgfUzwWTBgvMDa','ywX0s2v5','B3bLBLjLCg9YDa','Bw9K','Bwv0yq','iL0GlM5HDI1UzxC','0jdqUTgc0lJqSTc90l7qTsdrGncW0lhqVTgh0lxqTsdqV9ga0l7rGDgc0ydqSnc90yhrGTcY0l4','i2e4ntvMnW','nZi0mdK4nLD6ue95sq','zgL2','mJiXnJeWv2rXr1v3','C3rYAw5NAwz5','D2HHDhnUzxCTC2vLBG'];p=function(){return O;};return p();}let quickOpen=null;function openQuick(){const K=I;if(quickOpen?.['isConnected']){const x=quickOpen[K(0x144)](K(0x138));x?.[K(0x177)](),x?.[K(0xfe)]();return;}const o=h(K(0x138),{'class':K(0x134),'placeholder':'Команда,\x20модуль\x20или\x20выражение…\x20(timer\x2010m,\x20calc\x202^10,\x20ai\x20вопрос)'}),l=h(K(0xd4),{'class':K(0x14f),'style':{'maxHeight':'50vh','overflow':'auto'}});let D=[],W=0x0,J=0x0;const z={'nav':async(X,F)=>{const Z=K,U=await navigate(X,F);g['close']();if(U===![])toast(Z(0xfb),Z(0x178),Z(0x18a));},'ai':X=>{const Y=K;g[Y(0xd8)](),navigate('ai',{'ask':X});},'close':()=>g[K(0xd8)]()},P=()=>clear(l,D['map']((X,F)=>h(K(0xd4),{'class':[K(0xff),F===W&&'active'],'onClick':()=>S(X),'onMouseenter':()=>{W=F,P();}},icon(X[K(0xfd)]||'chevron-right'),h(K(0xd4),{'class':K(0x117)},h(K(0xd4),{'class':K(0x169)},X['title']),X[K(0x18b)]?h('div',{'class':K(0x163)},X[K(0x18b)]):null),X['hint']?h('span',{'class':K(0x1a6)},X[K(0x165)]):null))),n=async()=>{const G=K,X=++J,F=await suggest(o[G(0x168)],z)['catch'](U=>[{'icon':'alert-triangle','title':G(0xf3),'sub':U[G(0x15d)]}]);if(X!==J)return;D=F,W=0x0,P();},S=async X=>{const t=K;if(X[t(0xda)]){o[t(0x168)]=X[t(0xda)],o[t(0x177)](),n();return;}if(X[t(0x129)]){await copy(X[t(0x129)]),g['close']();return;}if(!X['run'])return;try{const F=await X['run']();if(typeof F===t(0xe0))toast(F,'','success');if(!X[t(0x15f)])g['close']();}catch(U){toast(t(0xf3),U[t(0x15d)],t(0x18a));}};let j;o['addEventListener'](K(0x138),()=>{clearTimeout(j),j=setTimeout(n,0x8c);}),o[K(0x148)]('keydown',X=>{const A=K;X[A(0xf8)]===A(0x182)&&(W=Math['min'](D['length']-0x1,W+0x1),P(),X[A(0x151)]());X['key']==='ArrowUp'&&(W=Math['max'](0x0,W-0x1),P(),X[A(0x151)]());if(X[A(0xf8)]==='Enter'&&D[W])S(D[W]);});const g=modal({'title':K(0xf2),'icon':K(0x14b),'body':h('div',{'class':K(0xde)},o,l),'wide':!![],'onClose':()=>{quickOpen=null;}});quickOpen=g['el'],n();}function titleStatus(){const v=I,o=document[v(0x16f)](v(0xdd));let l=![],D=null;const W=h('button',{'class':'btn\x20sm\x20icon\x20ghost','title':'Справка,\x20тур,\x20что\x20нового,\x20сообщить\x20о\x20проблеме','dataset':{'tour':v(0x172)},'onClick':helpMenu},icon('circle-help')),J=()=>clear(o,W,l?h('button',{'class':v(0x176),'title':v(0x109),'onClick':()=>navigate(v(0x18e))},icon('coffee'),v(0x108)):null,D?h(v(0x162),{'class':v(0x188),'title':v(0x1a8),'onClick':()=>navigate(v(0x152))},icon(v(0x158)),D):null);api['get'](v(0x166))[v(0x196)](P=>{const V=v;l=P[V(0x15e)],J();})[v(0x16b)](()=>{}),api['on']('awake.changed',P=>{const a=v;l=P[a(0x15e)],J();});const z=async()=>{const d=v;try{const P=await api[d(0x16a)](d(0x197));D=P[d(0x155)][d(0x133)](n=>n['id']===P[d(0x1a0)][d(0x157)])?.[d(0x154)]||null,J();}catch{}};z(),api['on'](v(0x185),z);}async function main(){const C=I;await initApi();const o=await settings[C(0x186)]();initTheme(C(0x131)),settings[C(0x12e)](()=>buildSidebar());try{if(localStorage[C(0xec)](C(0x114)))document[C(0x16f)](C(0x167))[C(0x11a)][C(0x149)]('collapsed');}catch{}buildSidebar();const l=document['getElementById'](C(0x160));clear(l,icon(C(0x103),0xf),h('span',C(0xee)),h(C(0xf6),{'class':'kbd'},hotkeyLabel(settings['get']()['localHotkeys']?.[C(0x164)]??'Ctrl+K'))),l[C(0x148)](C(0xd9),openQuick),titleStatus(),initStreamer(),window[C(0x141)]['on']('navigate',(n,S)=>navigate(n,S)),document['addEventListener']('keydown',n=>{const L=C;if(!(n[L(0x120)]||n[L(0x112)])||n[L(0x1a3)])return;const S=n[L(0x15c)]===L(0x174)||n['code']==='NumpadAdd'||n['key']==='+'?0x1:n[L(0x15c)]==='Minus'||n[L(0x15c)]===L(0x19c)?-0x1:(n[L(0x15c)]===L(0x13d)||n['code']==='Numpad0')&&!n[L(0x100)]?0x0:null;if(S===null)return;n[L(0x151)](),D(S);}),window[C(0x141)]['on']('zoom:step',n=>D(n));function D(n){const w=C,S=currentScale(),j=n===0x0?defaultScale():n>0x0?SCALE_STEPS[w(0x133)](g=>g>S+0.001)??1.5:[...SCALE_STEPS][w(0x10c)]()[w(0x133)](g=>g<S-0.001)??0.7;setSessionScale(j),toast(w(0x170)+Math['round'](j*0x64)+'%',n===0x0?'Вернули\x20масштаб\x20по\x20умолчанию':w(0x11b)+Math[w(0x179)](defaultScale()*0x64)+'%\x20(Настройки\x20→\x20Масштаб)',w(0xef),null,0x640);}api['on'](C(0x156),n=>{const R=C;if(!document[R(0x199)]())return;if(n['extra']?.['im'])return W(n);toast(n['title'],n[R(0x167)],n[R(0x12b)]||'info',n[R(0x14d)]?()=>navigate(n['module']):null);});function W(n){const N=C,S=n[N(0x107)]||{};if(S['inApp']===![]||window[N(0x15b)]===S[N(0x10f)])return;const j=document['getElementById']('toasts');if(!j)return;const g=[N(0x12a),N(0x190),N(0x105),'#f59e0b',N(0xdc),N(0x194),N(0x11d),N(0xd2),N(0xf7),N(0x127)],m=S['seed']||S[N(0x154)]||'',X=(S[N(0x154)]||'')['trim']()[N(0xf1)](/\s+/)[N(0x17c)](0x0,0x2)['map'](f=>f[0x0])[N(0x184)]('')[N(0x17b)](),F=S[N(0x17f)]?h('img',{'class':N(0x14a),'src':S[N(0x17f)],'alt':''}):h(N(0xd4),{'class':'im-toast-ava','style':{'background':g[[...m][N(0x17a)]((f,i)=>f*0x1f+i['charCodeAt'](0x0)>>>0x0,0x7)%g[N(0x14c)]]}},X||icon('message-circle-more',0x12)),U=h(N(0xd4),{'class':N(0xf4)},F,h(N(0xd4),{'class':N(0x117),'style':{'minWidth':0x0}},h('b',S['name']||n['title']||N(0xe5),S['group']?h(N(0xf6),{'class':'im-toast-group'},'\x20·\x20'+S[N(0x13f)]):null),n[N(0x167)]?h(N(0xd4),{'class':N(0x145)},n['body']):null));U[N(0x148)](N(0xd9),()=>{const k=N;U[k(0x110)](),navigate(k(0x15a),S['chat']?{'chat':S[k(0x10f)]}:{});}),j[N(0x161)](U);while(j['children'][N(0x14c)]>0x3)j['firstChild']['remove']();setTimeout(()=>U[N(0x110)](),0x1770);}document['addEventListener'](C(0x132),n=>{const B=C,S=settings[B(0x16a)]()[B(0x191)]||{};matchHotkey(n,S[B(0x164)]??'Ctrl+K')&&(n[B(0x151)](),openQuick()),matchHotkey(n,S[B(0x12c)]??'Ctrl+B')&&!n[B(0x1a1)]['closest']('.monaco-editor,\x20textarea,\x20input')&&(n[B(0x151)](),toggleSidebar());}),document[C(0x148)]('dragover',n=>n['preventDefault']()),document[C(0x148)]('drop',n=>{const e=C;n['preventDefault']();const S=n['dataTransfer']?.[e(0x142)]?.[0x0];if(S)navigate('viewer',{'path':window[e(0x141)][e(0x189)](S)});});let J=![];try{J=!localStorage['getItem'](C(0x16d))&&!localStorage[C(0xec)](C(0xd7));}catch{}try{const n=await import(C(0xe8));newModules=n[C(0x121)]()[C(0xf5)](S=>{const b=C;try{return!localStorage[b(0xec)]('seen-new-'+S);}catch{return!![];}})[C(0x17a)]((S,j)=>S[C(0x149)](j),new Set()),sidebarKey='',buildSidebar(),setTimeout(()=>n[C(0x173)]({'navigate':navigate,'firstRun':J})[C(0x16b)](S=>console['error'](S)),0x4b0);}catch(S){console['error'](S);}const z=await window[C(0x141)][C(0x104)](C(0x180));let P=C(0xed);try{P=localStorage['getItem'](C(0x16d))||'dashboard';}catch{}if(z)navigate(C(0x123),{'path':z});else navigate(byId[P]&&!byId[P].unavailable&&settings['get']()['windows']?.[P]!==C(0x13a)?P:C(0xed),{'restore':!![]});}main()[I(0x16b)](o=>{const T=I;console[T(0x18a)](o),document[T(0x167)][T(0x171)](h(T(0xd4),{'class':'empty','style':{'position':T(0x11c),'inset':0x0,'background':T(0x125)}},h('b',T(0x115)),String(o)));});
+  navigationItems.push(
+    h('div', {
+      class: 'spacer',
+    })
+  );
+  for (const bottomModule of sections.find((S) => S.group === '$bottom')?.items || [])
+    navigationItems.push(navItem(bottomModule));
+  navigationItems.push(
+    h(
+      'div',
+      {
+        class: 'nav',
+        title: 'Свернуть меню (' + hotkeyLabel(settings.get().localHotkeys?.sidebar ?? 'Ctrl+B') + ')',
+        onClick: toggleSidebar,
+      },
+      icon('panel-left'),
+      h('span', 'Свернуть')
+    )
+  );
+  clear(sidebar, navigationItems);
+  if (currentModuleId) {
+    for (const navElement of sidebar.querySelectorAll('.nav'))
+      navElement.classList.toggle('active', navElement.dataset.id === currentModuleId);
+  }
+}
+function navItem(module) {
+  if (module.unavailable) {
+    return h(
+      'div',
+      {
+        class: 'nav nav-unavailable',
+        dataset: {
+          id: module.id,
+        },
+        role: 'button',
+        'aria-disabled': 'true',
+        title: module.title + ' — ' + module.unavailable,
+      },
+      icon(module.icon),
+      h(
+        'span',
+        {
+          class: 'nav-unavailable-label',
+        },
+        module.title,
+        h(
+          'small',
+          {
+            class: 'nav-unavailable-status',
+          },
+          module.unavailable
+        )
+      )
+    );
+  }
+  return h(
+    'div',
+    {
+      class: 'nav',
+      dataset: {
+        id: module.id,
+      },
+      title: module.title,
+      style: module.color
+        ? {
+            '--nav-color': module.color,
+          }
+        : null,
+      onClick: () => navigate(module.id),
+    },
+    icon(module.icon),
+    h('span', module.title),
+    newModules.has(module.id)
+      ? h(
+          'span',
+          {
+            class: 'nav-new',
+            title: 'Новое в этой версии',
+          },
+          'NEW'
+        )
+      : null
+  );
+}
+let newModules = new Set();
+function markSeen(moduleId) {
+  if (!newModules.has(moduleId)) return;
+  newModules.delete(moduleId);
+  try {
+    localStorage.setItem('seen-new-' + moduleId, '1');
+  } catch {}
+  document.querySelector('.sidebar .nav[data-id="' + moduleId + '"] .nav-new')?.remove();
+}
+async function helpMenu(event) {
+  const activeModule = byId[currentModuleId],
+    { hasTour: hasTour, startTour: startTour } = await import('./tour.js');
+  ctxMenu(event, [
+    activeModule
+      ? {
+          icon: 'book-open',
+          label: 'Справка: «' + activeModule.title + '»',
+          onClick: () =>
+            navigate('docs', {
+              topic: currentModuleId,
+            }),
+        }
+      : null,
+    activeModule && hasTour(currentModuleId)
+      ? {
+          icon: 'route',
+          label: 'Тур по «' + activeModule.title + '»',
+          onClick: () =>
+            startTour(currentModuleId, {
+              navigate: navigate,
+            }),
+        }
+      : null,
+    {
+      icon: 'map',
+      label: 'Тур по OmniDesk',
+      onClick: () =>
+        startTour('intro', {
+          navigate: navigate,
+        }),
+    },
+    {
+      icon: 'sparkles',
+      label: 'Что нового',
+      onClick: async () =>
+        (await import('./whatsnew.js')).showWhatsNew({
+          navigate: navigate,
+          all: true,
+        }),
+    },
+    '-',
+    {
+      icon: 'stethoscope',
+      label: 'Проверка ПК',
+      onClick: () =>
+        navigate('support', {
+          tab: 'check',
+        }),
+    },
+    {
+      icon: 'life-buoy',
+      label: 'Сообщить о проблеме',
+      onClick: async () =>
+        (await import('./support.js')).openReport({
+          module: activeModule?.title,
+        }),
+    },
+    {
+      icon: 'inbox',
+      label: 'Мои обращения',
+      onClick: () =>
+        navigate('support', {
+          tab: 'mine',
+        }),
+    },
+  ]);
+}
+function toggleSidebar() {
+  const body = document.getElementById('body');
+  body.classList.toggle('collapsed');
+  try {
+    localStorage.setItem('sidebar-collapsed', body.classList.contains('collapsed') ? '1' : '');
+  } catch {}
+}
+export async function navigate(moduleId, params = {}) {
+  const moduleInfo = byId[moduleId];
+  if (!moduleInfo) return false;
+  if (moduleInfo.unavailable) {
+    toast(moduleInfo.title, moduleInfo.unavailable, 'info');
+    return true;
+  }
+  if (moduleInfo.window) return (window.omni.invoke('clicker:open', params?.tab), true);
+  if (settings.get().windows?.[moduleId] === 'window' && !params?.restore)
+    return (window.omni.invoke('standalone:open', moduleId), true);
+  for (const navElement of document.querySelectorAll('.sidebar .nav'))
+    navElement.classList.toggle('active', navElement.dataset.id === moduleId);
+  currentModuleId !== moduleId && (flushUsage(false), markSeen(moduleId));
+  if (currentModuleId && currentModuleId !== moduleId) {
+    const previousModule = mountedModules.get(currentModuleId);
+    previousModule?.root.classList.remove('active');
+    try {
+      previousModule?.mod?.hide?.();
+    } catch (error) {
+      console.error(error);
+    }
+  }
+  const changedModule = currentModuleId !== moduleId;
+  currentModuleId = moduleId;
+  changedModule &&
+    ((usageSince = Date.now()),
+    api
+      .post('/usage/module', {
+        id: moduleId,
+        ms: 0,
+        opened: true,
+      })
+      .catch(() => {}));
+  try {
+    localStorage.setItem('last-module', moduleId);
+  } catch {}
+  let mountedModule = mountedModules.get(moduleId);
+  mountedModule?.failed &&
+    (mountedModule.root.remove(), mountedModules.delete(moduleId), (mountedModule = null));
+  if (!mountedModule) {
+    const moduleRoot = h('section', {
+      class: ['module', moduleInfo.full && 'full'],
+      dataset: {
+        module: moduleId,
+      },
+    });
+    document.getElementById('content').appendChild(moduleRoot);
+    mountedModule = {
+      root: moduleRoot,
+      mod: null,
+    };
+    mountedModules.set(moduleId, mountedModule);
+    moduleRoot.classList.add('active');
+    if (!supported(moduleInfo))
+      return (
+        moduleRoot.appendChild(
+          h(
+            'div',
+            {
+              class: 'empty',
+            },
+            icon(moduleInfo.icon || 'monitor'),
+            h('b', '«' + moduleInfo.title + '» пока работает только в Windows'),
+            moduleInfo.osNote
+              ? h(
+                  'div',
+                  {
+                    class: 'muted',
+                    style: {
+                      maxWidth: '520px',
+                      textAlign: 'center',
+                    },
+                  },
+                  moduleInfo.osNote
+                )
+              : null
+          )
+        ),
+        (mountedModule.mod = null),
+        true
+      );
+    moduleRoot.appendChild(
+      h(
+        'div',
+        {
+          class: 'empty',
+        },
+        h('span', {
+          class: 'spinner',
+        })
+      )
+    );
+    try {
+      const module = (await import('./modules/' + moduleId + '.js')).default;
+      mountedModule.mod = module;
+      moduleRoot.replaceChildren();
+      await module.mount(moduleRoot, {
+        navigate: navigate,
+        params: params,
+        meta: moduleInfo,
+      });
+    } catch (error) {
+      console.error(error);
+      clear(
+        moduleRoot,
+        h(
+          'div',
+          {
+            class: 'empty',
+          },
+          icon('bug'),
+          h('b', 'Модуль не загрузился'),
+          h(
+            'div',
+            {
+              class: 'mono small',
+            },
+            String(error?.stack || error)
+          )
+        )
+      );
+      mountedModule.failed = true;
+      mountedModule.mod = null;
+      return false;
+    }
+  } else mountedModule.root.classList.add('active');
+  try {
+    mountedModule.mod?.show?.(params);
+  } catch (error) {
+    console.error(error);
+  }
+  return true;
+}
+let quickOpen = null;
+function openQuick() {
+  if (quickOpen?.isConnected) {
+    const x = quickOpen.querySelector('input');
+    x?.focus();
+    x?.select();
+    return;
+  }
+  const o = h('input', {
+      class: 'input lg',
+      placeholder: 'Команда, модуль или выражение… (timer 10m, calc 2^10, ai вопрос)',
+    }),
+    l = h('div', {
+      class: 'list',
+      style: {
+        maxHeight: '50vh',
+        overflow: 'auto',
+      },
+    });
+  let D = [],
+    W = 0,
+    J = 0;
+  const z = {
+      nav: async (X, F) => {
+        const U = await navigate(X, F);
+        g.close();
+        if (U === false)
+          toast(
+            'Не удалось открыть',
+            'Модуль не загрузился — смотрите подробности на его странице',
+            'error'
+          );
+      },
+      ai: (X) => {
+        g.close();
+        navigate('ai', {
+          ask: X,
+        });
+      },
+      close: () => g.close(),
+    },
+    P = () =>
+      clear(
+        l,
+        D.map((X, F) =>
+          h(
+            'div',
+            {
+              class: ['item', F === W && 'active'],
+              onClick: () => S(X),
+              onMouseenter: () => {
+                W = F;
+                P();
+              },
+            },
+            icon(X.icon || 'chevron-right'),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h(
+                'div',
+                {
+                  class: 'ellipsis',
+                },
+                X.title
+              ),
+              X.sub
+                ? h(
+                    'div',
+                    {
+                      class: 'small muted ellipsis',
+                    },
+                    X.sub
+                  )
+                : null
+            ),
+            X.hint
+              ? h(
+                  'span',
+                  {
+                    class: 'meta',
+                  },
+                  X.hint
+                )
+              : null
+          )
+        )
+      ),
+    n = async () => {
+      const X = ++J,
+        F = await suggest(o.value, z).catch((error) => [
+          {
+            icon: 'alert-triangle',
+            title: 'Ошибка',
+            sub: error.message,
+          },
+        ]);
+      if (X !== J) return;
+      D = F;
+      W = 0;
+      P();
+    },
+    S = async (X) => {
+      if (X.fill) {
+        o.value = X.fill;
+        o.focus();
+        n();
+        return;
+      }
+      if (X.copy) {
+        await copy(X.copy);
+        g.close();
+        return;
+      }
+      if (!X.run) return;
+      try {
+        const F = await X.run();
+        if (typeof F === 'string') toast(F, '', 'success');
+        if (!X.keep) g.close();
+      } catch (error) {
+        toast('Ошибка', error.message, 'error');
+      }
+    };
+  let j;
+  o.addEventListener('input', () => {
+    clearTimeout(j);
+    j = setTimeout(n, 140);
+  });
+  o.addEventListener('keydown', (event) => {
+    event.key === 'ArrowDown' && ((W = Math.min(D.length - 1, W + 1)), P(), event.preventDefault());
+    event.key === 'ArrowUp' && ((W = Math.max(0, W - 1)), P(), event.preventDefault());
+    if (event.key === 'Enter' && D[W]) S(D[W]);
+  });
+  const g = modal({
+    title: 'Быстрые команды',
+    icon: 'command',
+    body: h(
+      'div',
+      {
+        class: 'col',
+      },
+      o,
+      l
+    ),
+    wide: true,
+    onClose: () => {
+      quickOpen = null;
+    },
+  });
+  quickOpen = g.el;
+  n();
+}
+function titleStatus() {
+  const titleStatusElement = document.getElementById('title-status');
+  let l = false,
+    D = null;
+  const W = h(
+      'button',
+      {
+        class: 'btn sm icon ghost',
+        title: 'Справка, тур, что нового, сообщить о проблеме',
+        dataset: {
+          tour: 'help',
+        },
+        onClick: helpMenu,
+      },
+      icon('circle-help')
+    ),
+    J = () =>
+      clear(
+        titleStatusElement,
+        W,
+        l
+          ? h(
+              'button',
+              {
+                class: 'btn sm active',
+                title: 'Режим «Не спать» включён',
+                onClick: () => navigate('awake'),
+              },
+              icon('coffee'),
+              'Не спать'
+            )
+          : null,
+        D
+          ? h(
+              'button',
+              {
+                class: 'btn sm',
+                title: 'Активное рабочее пространство',
+                onClick: () => navigate('workspaces'),
+              },
+              icon('layout-grid'),
+              D
+            )
+          : null
+      );
+  api
+    .get('/awake')
+    .then((P) => {
+      l = P.enabled;
+      J();
+    })
+    .catch(() => {});
+  api.on('awake.changed', (P) => {
+    l = P.enabled;
+    J();
+  });
+  const z = async () => {
+    try {
+      const workspacesData = await api.get('/workspaces');
+      D = workspacesData.items.find((n) => n.id === workspacesData.state.active)?.name || null;
+      J();
+    } catch {}
+  };
+  z();
+  api.on('workspace.changed', z);
+}
+async function main() {
+  await initApi();
+  const o = await settings.load();
+  initTheme('main');
+  settings.onChange(() => buildSidebar());
+  try {
+    if (localStorage.getItem('sidebar-collapsed'))
+      document.getElementById('body').classList.add('collapsed');
+  } catch {}
+  buildSidebar();
+  const quickSearchElement = document.getElementById('quick-search');
+  clear(
+    quickSearchElement,
+    icon('search', 15),
+    h('span', 'Поиск модулей и команд'),
+    h(
+      'span',
+      {
+        class: 'kbd',
+      },
+      hotkeyLabel(settings.get().localHotkeys?.quick ?? 'Ctrl+K')
+    )
+  );
+  quickSearchElement.addEventListener('click', openQuick);
+  titleStatus();
+  initStreamer();
+  window.omni.on('navigate', (n, S) => navigate(n, S));
+  document.addEventListener('keydown', (event) => {
+    if (!(event.ctrlKey || event.metaKey) || event.altKey) return;
+    const S =
+      event.code === 'Equal' || event.code === 'NumpadAdd' || event.key === '+'
+        ? 1
+        : event.code === 'Minus' || event.code === 'NumpadSubtract'
+          ? -1
+          : (event.code === 'Digit0' || event.code === 'Numpad0') && !event.shiftKey
+            ? 0
+            : null;
+    if (S === null) return;
+    event.preventDefault();
+    D(S);
+  });
+  window.omni.on('zoom:step', (n) => D(n));
+  function D(n) {
+    const S = currentScale(),
+      j =
+        n === 0
+          ? defaultScale()
+          : n > 0
+            ? (SCALE_STEPS.find((g) => g > S + 0.001) ?? 1.5)
+            : ([...SCALE_STEPS].reverse().find((g) => g < S - 0.001) ?? 0.7);
+    setSessionScale(j);
+    toast(
+      'Масштаб ' + Math.round(j * 100) + '%',
+      n === 0
+        ? 'Вернули масштаб по умолчанию'
+        : 'По умолчанию — ' + Math.round(defaultScale() * 100) + '% (Настройки → Масштаб)',
+      'info',
+      null,
+      1600
+    );
+  }
+  api.on('notify', (n) => {
+    if (!document.hasFocus()) return;
+    if (n.extra?.im) return W(n);
+    toast(n.title, n.body, n.kind || 'info', n.module ? () => navigate(n.module) : null);
+  });
+  function W(n) {
+    const S = n.extra || {};
+    if (S.inApp === false || window.__omniImChat === S.chat) return;
+    const toastsElement = document.getElementById('toasts');
+    if (!toastsElement) return;
+    const g = [
+        '#7c5cff',
+        '#3b82f6',
+        '#22c55e',
+        '#f59e0b',
+        '#ef4444',
+        '#06b6d4',
+        '#ec4899',
+        '#a855f7',
+        '#14b8a6',
+        '#f97316',
+      ],
+      m = S.seed || S.name || '',
+      X = (S.name || '')
+        .trim()
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((f) => f[0])
+        .join('')
+        .toUpperCase(),
+      F = S.avatar
+        ? h('img', {
+            class: 'im-toast-ava',
+            src: S.avatar,
+            alt: '',
+          })
+        : h(
+            'div',
+            {
+              class: 'im-toast-ava',
+              style: {
+                background: g[[...m].reduce((f, i) => (f * 31 + i.charCodeAt(0)) >>> 0, 7) % g.length],
+              },
+            },
+            X || icon('message-circle-more', 18)
+          ),
+      imToastElement = h(
+        'div',
+        {
+          class: 'toast im-toast',
+        },
+        F,
+        h(
+          'div',
+          {
+            class: 'grow',
+            style: {
+              minWidth: 0,
+            },
+          },
+          h(
+            'b',
+            S.name || n.title || 'Мессенджер',
+            S.group
+              ? h(
+                  'span',
+                  {
+                    class: 'im-toast-group',
+                  },
+                  ' · ' + S.group
+                )
+              : null
+          ),
+          n.body
+            ? h(
+                'div',
+                {
+                  class: 'tb im-toast-text',
+                },
+                n.body
+              )
+            : null
+        )
+      );
+    imToastElement.addEventListener('click', () => {
+      imToastElement.remove();
+      navigate(
+        'messenger',
+        S.chat
+          ? {
+              chat: S.chat,
+            }
+          : {}
+      );
+    });
+    toastsElement.appendChild(imToastElement);
+    while (toastsElement.children.length > 3) toastsElement.firstChild.remove();
+    setTimeout(() => imToastElement.remove(), 6000);
+  }
+  document.addEventListener('keydown', (event) => {
+    const S = settings.get().localHotkeys || {};
+    matchHotkey(event, S.quick ?? 'Ctrl+K') && (event.preventDefault(), openQuick());
+    matchHotkey(event, S.sidebar ?? 'Ctrl+B') &&
+      !event.target.closest('.monaco-editor, textarea, input') &&
+      (event.preventDefault(), toggleSidebar());
+  });
+  document.addEventListener('dragover', (event) => event.preventDefault());
+  document.addEventListener('drop', (event) => {
+    event.preventDefault();
+    const S = event.dataTransfer?.files?.[0];
+    if (S)
+      navigate('viewer', {
+        path: window.omni.pathForFile(S),
+      });
+  });
+  let J = false;
+  try {
+    J = !localStorage.getItem('last-module') && !localStorage.getItem('whatsnew-seen');
+  } catch {}
+  try {
+    const n = await import('./whatsnew.js');
+    newModules = n
+      .newModuleIds()
+      .filter((S) => {
+        try {
+          return !localStorage.getItem('seen-new-' + S);
+        } catch {
+          return true;
+        }
+      })
+      .reduce((S, j) => S.add(j), new Set());
+    sidebarKey = '';
+    buildSidebar();
+    setTimeout(
+      () =>
+        n
+          .afterStart({
+            navigate: navigate,
+            firstRun: J,
+          })
+          .catch((error) => console.error(error)),
+      1200
+    );
+  } catch (error) {
+    console.error(error);
+  }
+  const z = await window.omni.invoke('app:pendingFile');
+  let P = 'dashboard';
+  try {
+    P = localStorage.getItem('last-module') || 'dashboard';
+  } catch {}
+  if (z)
+    navigate('viewer', {
+      path: z,
+    });
+  else
+    navigate(
+      byId[P] && !byId[P].unavailable && settings.get().windows?.[P] !== 'window' ? P : 'dashboard',
+      {
+        restore: true,
+      }
+    );
+}
+main().catch((error) => {
+  console.error(error);
+  document.body.append(
+    h(
+      'div',
+      {
+        class: 'empty',
+        style: {
+          position: 'fixed',
+          inset: 0,
+          background: 'var(--bg)',
+        },
+      },
+      h('b', 'Не удалось подключиться к бэкенду'),
+      String(error)
+    )
+  );
+});

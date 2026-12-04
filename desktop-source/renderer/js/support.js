@@ -1,1 +1,491 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x18b;let z=D[W];if(E['IzpNQW']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['KLQkeK']=P,o=arguments,E['IzpNQW']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['KLQkeK'](z),o[S]=z):z=j,z;},E(o,l);}const q=E;(function(o,l){const u=E,D=o();while(!![]){try{const W=parseInt(u(0x19e))/0x1+parseInt(u(0x1ba))/0x2+parseInt(u(0x1bb))/0x3*(-parseInt(u(0x1c6))/0x4)+-parseInt(u(0x1f3))/0x5*(parseInt(u(0x1ed))/0x6)+parseInt(u(0x1f9))/0x7+-parseInt(u(0x200))/0x8*(parseInt(u(0x1f0))/0x9)+parseInt(u(0x1f4))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x8c13f));import{api}from'./api.js';function p(){const A=['y2HLy2TIB3G','yNjLywSTD29Yza','C2HVDa','Dgv4DenVBNrLBNq','Bxv0zwqGC21HBgW','zMLSzq','yNv0Dg9U','CM93','0khqVDc40lZqVTc6incY0yhqTDcZ0l4G0y3qUTga0ldqVDcWicJqVTc60l3qVIbpBw5PrgvZAYdqVDcWinc80lpqVDc+0llqTDc90lJqTsdrGDc60ydqVTc10ylrGDgpkq','C3rHCNrZv2L0Aa','4PYj77Ipincu0ydrG9cZ0l7qTq','zM9SzgvYlw9Wzw4','lNbUzW','ywrKrxzLBNrmAxn0zw5LCG','0l7qUTc90l4T','y2XPy2S','0j3qTsdrG9c00ldqU9c+0yhrJcdqVTgc0l/rGncW0llqUngc0yW','AxrLBxm','Cg9PBNrLCG','mteYogTgsNzVva','D2LMAs1VzMy','ChjLDMvUDerLzMf1Bhq','nJu3ovzjvgLMqW','y2LYy2XL','Aw1Hz2uV','mJK0nxDpA3nntW','mtC5otu1mgztrMH2ta','BwfW','yNrUihnT','C3rHDhvZ','0jRqSnc6ingbincY0ldqVnc4ingb0llrJ9c30ldrGTgm0yhrJYWG0lxrGDc70lGG0l3rG9c20l3qVIdrG9gc0l7rH9c90lJrGTgmoIbuzwXLz3jHBsWG0l/qVTgh0ylqScaO0l3qTDc+0lhrJ9c30ldrGTc10lVrJnc90l4P','mtGZnte2mLbpEurRAa','0j/qVTc60ldqT9cW0ylrJcdrHncW0lNqUW','ChvZAa','Aw1Hz2uUCg5N','Bw9KDwXL','0j7qSDga0ldrIDc10l3qUnc1ingb0l7rHDga0ldqVDc10l3qVIdqSnga0yxqUncY0l7qVcdIGjqG0lxqS9c+inc80l7qTTc90l4G0l7rGTc/0ydqSncY0lJrGTgminga0ldqT9ga0ldqSDc+0ylrH9c40lRrGYdqSTga0yprH9c90yprJIaOvgvSzwDYyw0Sinc/0l7rH9gc0laPoG','zgf0yq','ndi3mMfnwxDruG','Aw52B2TL','C2f2zwq','yxbWoMnHChr1CMvty3jLzw4','C2HLBgW6C2HVDW','0l3qTDgcingb0llrJ9c30lGG0yeG0yhqTDga0llqTDga0l7qVa','C2L6zq','BgfIzwW','DMfYkc0TDgv4Dc1KAw0P','l3n1ChbVCNqVCMvWB3j0','y29S','CM93ihDYyxa','8j+sOsdqN9ga0lxqTnc70l7qTTc10l3qUnc1','zML4tgfIzwW','y2fYzcbJB2W','0j3qVTc80lxrGca','B25SB2fK','CgfWzxjJBgLW','Dgv4DgfYzwe','Ec1JAxjJBgu','DhjPBq','z2v0sxrLBq','0khqVDc40lZqVTc6inc+0lRqVDcW','y2f0zwDVCNK','cGOO0j7rGTc60ydrI9gc0l4G0lJqTYdqVnc+0ltrG9c70y86ia','DhLWzq','C3bSAwnL','B21UAq','DMfYkc0TzgfUz2vYlcaJzwy0ndq0kq','BM9Uzq','zMXLEc1ZDgfYDa','y2HLy2TLza','zMLSDgvY','DgfYz2v0','0j7rGTc60ydrI9gc0yW','nde2ntm3rgP4z0fP','yxbWlxDPBMrVDW','ohb4','zgL2','DMfSDwu','AwrLyq','Bw9UBYbZBwfSBa','yNjLywSTywXS','zgLZywjSzwq','0j7rGTc/0ydqSncY0lJrGTgm','0j3qTsdqSDc+0lVrJngi0luGmtaG0llqU9c+0lBqTDc90lJqUq','zM9JDxm','DMvYDgLJywW','zgf0ytPPBwfNzs8','n3b4ida','DMfYkc0TD2fYBMLUzYWGi2y1owuWyIK','ywXLCNqTDhjPyw5NBgu','CMvWB3j0lwnVBNrHy3q','B3rOzxi','0j/rGnc40lRrGnc10l/qUngc0yWG0ytqSnc50lS','0khqVDc40lZqVTc6ingn0lRrGncW0l3qSa','C21HBgW','DgLUEsbLBgXPChnPCW','y2XPCgjVyxjKrgf0yq','0jRqVTga0l7rGTc60l46ingh0ylqVIdrGDc70yprH9c40lVqVTgb0yWGknc90lxqVTcX0y/qT9cW0ylqTDc70yZqVDc+kq','0j7rGTc/0ydqSncY0lVrJ9go4OcM','BgLMzs1IDw95','z3jVDW','mtq4mdq0mNzmBuP2za','mJyYmde3DMfeDLrV','mtbWEa','Dgv4Da','DgL0Bgu','0llrGDgc0ldqSTc60laT','0j/rGnc40lVqVTc20lJrGTgminc20yprGnc90ldqU9glie9TBMLezxnRinc4inga0lxqT9gd0lVrJngc0ldrGIdcQ9cF0ydqVTcY0lxrGnc60lGG0j/qMSk7iokaLcdqSDc10lCG0l/qSnga0l7qU9c10lKSinc60lVrJTgh0lxqUsdqUcdqSTcW0yJqUngfinge0ldqUDc70l7qSI4G0khqUnc70yZqVDc+inc/0l7qVnc+0lpqSnc10yiG0l3qSnc50ylqUcdqV9ga0lJrH9c40l3rGY4','yNvN','C21HBgWGBxv0zwq','BMfTzq','mcaWidzWEa','zMLSzxm','mJrhyxnzCui','0j7qSDga0ldrIDc10l3qUnc1inc+0ylqV9ga0ldqSTc70lxqVDc+','WRSG0lhqVTc70yZrInc1ide1incC0je','yxbWoMnHChr1CMu','BM93','zxjYB3i','0khqVDc40lZqVTc6ingn0ylqVTcZ0l4G0l7qUTc90laGt21UAurLC2S','BgvUz3rO','y2vUDgvY','Aw5WDxq','lIdqNTgc0llqTDgcinga0ldqT9ga0ldqSDc+0ylrH9c40lRqScdqV9c+0y/qSTc40ylrGDgpincYimkR0j/qVTc00ltqTDga0lBqUTcWiokgKIdqNnc+0lGG0l7qSDga0ldrIDc10l3qUngpWRSU','0kpqSDga0ldrGTgm','C3bHBG','mNb4','mtrWEa','CMvWB3j0lwf0Dc1MAwXL','C2vUza','Aw5MBW','z3jVDxa','CMvZDwX0'];p=function(){return A;};return p();}import{h,clear,icon,btn,toast,modal,guard}from'./ui.js';export const CATEGORIES=[[q(0x1c1),'🐞\x20Ошибка'],[q(0x1a3),q(0x20c)],['question','❓\x20Вопрос'],[q(0x1b0),q(0x1e4)]];const MAX_FILE=0xf*0x400*0x400,readAsDataUrl=o=>new Promise((l,D)=>{const y=q,W=new FileReader();W[y(0x18b)]=()=>l(W[y(0x1d9)]),W['onerror']=()=>D(W[y(0x1cb)]),W['readAsDataURL'](o);});export function reportForm(o,{preset:preset={},onSent:l,compact:compact=![]}={}){const H=q;let D=preset[H(0x192)]||'bug';const W=[],J=h(H(0x1cf),{'class':'input','placeholder':H(0x1b6),'maxLength':0xc8}),z=h(H(0x18d),{'class':H(0x1cf),'rows':compact?0x6:0x9,'style':{'resize':H(0x1aa)},'placeholder':'Опишите\x20подробно:\x0a•\x20что\x20делали\x20перед\x20этим\x20(модуль,\x20кнопка,\x20файл);\x0a•\x20что\x20ожидали\x20и\x20что\x20получилось\x20на\x20самом\x20деле;\x0a•\x20повторяется\x20ли\x20—\x20и\x20как\x20это\x20повторить.\x0a\x0aМожно\x20вставить\x20снимок\x20экрана\x20прямо\x20сюда\x20(Ctrl+V).'});if(preset['text'])z[H(0x1a2)]=preset[H(0x1bd)];const P=h('input',{'class':H(0x1cf),'placeholder':H(0x1f8),'maxLength':0xc8});try{P[H(0x1a2)]=localStorage[H(0x190)]('report-contact')||'';}catch{}const n=h(H(0x1cf),{'type':H(0x1da),'checked':!![]}),S=h(H(0x1a1),{'class':'row\x20wrap','style':{'gap':'6px'}}),j=h(H(0x1a1),{'class':H(0x20b),'style':{'gap':H(0x1a0)}}),g=h('div',{'class':H(0x1c2)}),m=()=>clear(S,CATEGORIES[H(0x1f5)](([i,s])=>h('button',{'class':[H(0x1f6),D===i&&'primary'],'type':H(0x1e0),'onClick':()=>{D=i,m();}},s))),x=()=>clear(j,W[H(0x1f5)]((s,M)=>h(H(0x1a1),{'class':'report-att','title':s[H(0x1c3)]},s[H(0x1ff)][H(0x1e3)](H(0x1ab))?h('img',{'src':s[H(0x1ff)],'alt':''}):h(H(0x1a1),{'class':H(0x1d5)},icon(H(0x1df),0x16),h(H(0x1d2),{'class':H(0x1b4)},s['name'])),h(H(0x1e0),{'class':'report-att-x','type':H(0x1e0),'title':H(0x1d1),'onClick':()=>{const c=H;W[c(0x195)](M,0x1),x();}},'×')))),X=(i,s)=>{const Q=H;if(W[Q(0x1cd)]>=0xa)return toast(Q(0x1a8),'',Q(0x1cb));W['push']({'name':i,'data':s}),x();},F=async i=>{const r=H;for(const s of i){if(s[r(0x206)]>MAX_FILE){toast('«'+s[r(0x1c3)]+r(0x1c8),'Пришлите\x20его\x20через\x20облако\x20и\x20вставьте\x20ссылку\x20в\x20текст',r(0x1cb));continue;}X(s[r(0x1c3)],await readAsDataUrl(s));}},U=h(H(0x1cf),{'type':'file','multiple':!![],'style':{'display':'none'},'onChange':async i=>{const K=H;await F([...i[K(0x19c)][K(0x1c5)]]),i[K(0x19c)][K(0x1a2)]='';}});z[H(0x1e7)]('paste',async i=>{const Z=H,s=[...i[Z(0x1b5)]?.['files']||[]][Z(0x19b)](M=>M[Z(0x194)][Z(0x1e3)](Z(0x1f2)));if(!s[Z(0x1cd)])return;i[Z(0x1ef)](),await F(s[Z(0x1f5)]((M,I)=>new File([M],M[Z(0x1c3)]&&M[Z(0x1c3)]!==Z(0x1fc)?M[Z(0x1c3)]:Z(0x1bf)+Date['now']()+'-'+I+'.png',{'type':M[Z(0x194)]})));});if(preset[H(0x1dc)])X('окно\x20OmniDesk.png',preset[H(0x1dc)]);const f=btn(H(0x1a7),{'cls':'primary','icon':H(0x1d6)});f[H(0x1e7)](H(0x1e9),()=>guard(async()=>{const Y=H;if(z[Y(0x1a2)][Y(0x18f)]()[Y(0x1cd)]<0x5)return z[Y(0x1a9)](),toast('Опишите\x20проблему\x20хотя\x20бы\x20парой\x20слов','','error');f[Y(0x1a6)]=!![],g['textContent']=Y(0x1b7);try{localStorage['setItem'](Y(0x1af),P[Y(0x1a2)][Y(0x18f)]());}catch{}try{const i=await api['post'](Y(0x209),{'category':D,'title':J[Y(0x1a2)][Y(0x18f)]()||null,'contact':P[Y(0x1a2)][Y(0x18f)]()||null,'text':z[Y(0x1a2)]['trim']()+(preset[Y(0x1fd)]?Y(0x193)+preset[Y(0x1fd)]+')':''),'includeLogs':n[Y(0x19a)],'includeDiag':n[Y(0x19a)],'attachments':W['map'](s=>({'name':s[Y(0x1c3)],'data':s['data']}))});i['ok']?(g['textContent']='',toast(Y(0x1c7),Y(0x20f)+i['id']+Y(0x1d0),'success',null,0x1f40),z[Y(0x1a2)]='',J['value']='',W[Y(0x1cd)]=0x0,x(),l?.(i)):(g['textContent']='',modal({'title':Y(0x1ea),'icon':Y(0x1ee),'body':h('div',{'class':Y(0x20a),'style':{'gap':Y(0x1a0),'maxWidth':'460px'}},h(Y(0x1a1),'Причина:\x20'+(i[Y(0x1cb)]||Y(0x205))+'.'),h(Y(0x1a1),Y(0x1fe)),h(Y(0x1a1),{'class':Y(0x1a4),'style':{'wordBreak':Y(0x1a5)}},i[Y(0x202)])),'actions':[{'label':Y(0x1fa),'icon':Y(0x1e5),'onClick':()=>window[Y(0x196)][Y(0x201)](Y(0x204),i[Y(0x202)])},{'label':'Закрыть','primary':!![]}]}));}finally{f[Y(0x1a6)]=![];if(g[Y(0x1dd)]===Y(0x1b7))g['textContent']='';}})),clear(o,h(H(0x1a1),{'class':'col','style':{'gap':H(0x1bc)}},S,J,z,h('div',{'class':H(0x20b),'style':{'gap':'8px'}},btn(H(0x191),{'cls':'sm','icon':H(0x19f),'title':H(0x1cc),'onClick':()=>guard(async()=>X(H(0x1e8)+Date[H(0x1ca)]()+H(0x1e6),await window['omni'][H(0x201)](H(0x1c9))))}),btn(H(0x1b2),{'cls':'sm','icon':'monitor','title':H(0x1e2),'onClick':()=>guard(async()=>X('экран-'+Date['now']()+H(0x1e6),await window[H(0x196)][H(0x201)](H(0x203))))}),btn(H(0x1b1),{'cls':'sm','icon':H(0x18c),'onClick':()=>U[H(0x1e9)]()}),U),j,P,h(H(0x207),{'class':'row','style':{'gap':'8px','cursor':H(0x1ec)}},n,h(H(0x1d2),{'class':'small'},H(0x1c0))),h(H(0x1a1),{'class':'row','style':{'gap':H(0x1bc),'alignItems':H(0x1ce)}},f,g))),m(),x(),setTimeout(()=>z[H(0x1a9)](),0x32);}export async function openReport(o={}){const G=q;let l=null;try{l=await window[G(0x196)][G(0x201)](G(0x1c9));}catch{}const D=h(G(0x1a1),{'style':{'width':'min(640px,\x2086vw)'}}),W=modal({'title':'Сообщить\x20о\x20проблеме','icon':G(0x1b8),'body':D,'key':'report','wide':!![]});reportForm(D,{'preset':{...o,'shot':l},'onSent':()=>W['close'](),'compact':!![]});}const ST={'ok':['check-circle-2','var(--success,\x20#22c55e)'],'warn':[q(0x1ae),q(0x1ad)],'fail':[q(0x18e),q(0x197)],'info':[q(0x1d7),'var(--text-dim)']};export function diagList(o,l){const t=q,D=[];for(const W of o['checks']){let J=D['find'](z=>z[t(0x1c3)]===W[t(0x1d8)]);if(!J)D[t(0x1fb)](J={'name':W[t(0x1d8)],'items':[]});J[t(0x1eb)][t(0x1fb)](W);}return h('div',{'class':t(0x20a),'style':{'gap':t(0x1d4)}},D[t(0x1f5)](z=>h('div',{'class':t(0x20e),'style':{'gap':t(0x1d3)}},h('h3',{'style':{'margin':t(0x1c4)}},z[t(0x1c3)]),z[t(0x1eb)][t(0x1f5)](P=>h('div',{'class':t(0x1e1),'style':{'gap':t(0x1bc),'alignItems':t(0x199),'padding':t(0x1ac),'borderTop':'1px\x20solid\x20var(--border)'}},h(t(0x1d2),{'style':{'color':ST[P[t(0x1f7)]]?.[0x1],'flex':t(0x198),'marginTop':'1px'}},icon(ST[P[t(0x1f7)]]?.[0x0]||t(0x1f1),0x12)),h(t(0x1a1),{'class':t(0x1b9),'style':{'minWidth':0x0}},h('div',{'class':t(0x20b),'style':{'gap':'8px'}},h('b',P[t(0x1be)]),h(t(0x1d2),{'class':t(0x1de),'style':{'wordBreak':t(0x1db)}},P[t(0x1a2)])),P['hint']?h('div',{'class':t(0x1b3),'style':{'color':P['status']==='info'?t(0x208):ST[P[t(0x1f7)]]?.[0x1],'marginTop':t(0x1d3)}},P['hint']):null),P[t(0x1fd)]&&l?btn(P[t(0x20d)]||t(0x19d),{'cls':'sm','onClick':()=>l(P[t(0x1fd)])}):null)))));}
+import { api } from './api.js';
+import { h, clear, icon, btn, toast, modal, guard } from './ui.js';
+export const CATEGORIES = [
+  ['bug', '🐞 Ошибка'],
+  ['idea', '💡 Предложение'],
+  ['question', '❓ Вопрос'],
+  ['other', '✉️ Другое'],
+];
+const MAX_FILE = 15 * 1024 * 1024,
+  readAsDataUrl = (o) =>
+    new Promise((l, D) => {
+      const fileReader = new FileReader();
+      fileReader.onload = () => l(fileReader.result);
+      fileReader.onerror = () => D(fileReader.error);
+      fileReader.readAsDataURL(o);
+    });
+export function reportForm(o, { preset = {}, onSent: onSent, compact = false } = {}) {
+  let D = preset.category || 'bug';
+  const W = [],
+    J = h('input', {
+      class: 'input',
+      placeholder: 'Коротко: что случилось (необязательно)',
+      maxLength: 200,
+    }),
+    z = h('textarea', {
+      class: 'input',
+      rows: compact ? 6 : 9,
+      style: {
+        resize: 'vertical',
+      },
+      placeholder:
+        'Опишите подробно:\n• что делали перед этим (модуль, кнопка, файл);\n• что ожидали и что получилось на самом деле;\n• повторяется ли — и как это повторить.\n\nМожно вставить снимок экрана прямо сюда (Ctrl+V).',
+    });
+  if (preset.text) z.value = preset.text;
+  const P = h('input', {
+    class: 'input',
+    placeholder: 'Как с вами связаться, если нужно уточнить: Telegram, почта (необязательно)',
+    maxLength: 200,
+  });
+  try {
+    P.value = localStorage.getItem('report-contact') || '';
+  } catch {}
+  const n = h('input', {
+      type: 'checkbox',
+      checked: true,
+    }),
+    S = h('div', {
+      class: 'row wrap',
+      style: {
+        gap: '6px',
+      },
+    }),
+    j = h('div', {
+      class: 'row wrap',
+      style: {
+        gap: '8px',
+      },
+    }),
+    g = h('div', {
+      class: 'small muted',
+    }),
+    m = () =>
+      clear(
+        S,
+        CATEGORIES.map(([i, s]) =>
+          h(
+            'button',
+            {
+              class: ['btn sm', D === i && 'primary'],
+              type: 'button',
+              onClick: () => {
+                D = i;
+                m();
+              },
+            },
+            s
+          )
+        )
+      ),
+    x = () =>
+      clear(
+        j,
+        W.map((s, M) =>
+          h(
+            'div',
+            {
+              class: 'report-att',
+              title: s.name,
+            },
+            s.data.startsWith('data:image/')
+              ? h('img', {
+                  src: s.data,
+                  alt: '',
+                })
+              : h(
+                  'div',
+                  {
+                    class: 'report-att-file',
+                  },
+                  icon('file', 22),
+                  h(
+                    'span',
+                    {
+                      class: 'tiny ellipsis',
+                    },
+                    s.name
+                  )
+                ),
+            h(
+              'button',
+              {
+                class: 'report-att-x',
+                type: 'button',
+                title: 'Убрать',
+                onClick: () => {
+                  W.splice(M, 1);
+                  x();
+                },
+              },
+              '×'
+            )
+          )
+        )
+      ),
+    X = (i, s) => {
+      if (W.length >= 10) return toast('Не больше 10 вложений', '', 'error');
+      W.push({
+        name: i,
+        data: s,
+      });
+      x();
+    },
+    F = async (i) => {
+      for (const s of i) {
+        if (s.size > MAX_FILE) {
+          toast(
+            '«' + s.name + '» больше 15 МБ',
+            'Пришлите его через облако и вставьте ссылку в текст',
+            'error'
+          );
+          continue;
+        }
+        X(s.name, await readAsDataUrl(s));
+      }
+    },
+    U = h('input', {
+      type: 'file',
+      multiple: true,
+      style: {
+        display: 'none',
+      },
+      onChange: async (i) => {
+        await F([...i.target.files]);
+        i.target.value = '';
+      },
+    });
+  z.addEventListener('paste', async (event) => {
+    const s = [...(event.clipboardData?.files || [])].filter((M) => M.type.startsWith('image/'));
+    if (!s.length) return;
+    event.preventDefault();
+    await F(
+      s.map(
+        (M, I) =>
+          new File(
+            [M],
+            M.name && M.name !== 'image.png' ? M.name : 'вставка-' + Date.now() + '-' + I + '.png',
+            {
+              type: M.type,
+            }
+          )
+      )
+    );
+  });
+  if (preset.shot) X('окно OmniDesk.png', preset.shot);
+  const f = btn('Отправить', {
+    cls: 'primary',
+    icon: 'send',
+  });
+  f.addEventListener('click', () =>
+    guard(async () => {
+      if (z.value.trim().length < 5)
+        return (z.focus(), toast('Опишите проблему хотя бы парой слов', '', 'error'));
+      f.disabled = true;
+      g.textContent = 'Отправляю…';
+      try {
+        localStorage.setItem('report-contact', P.value.trim());
+      } catch {}
+      try {
+        const i = await api.post('/support/report', {
+          category: D,
+          title: J.value.trim() || null,
+          contact: P.value.trim() || null,
+          text: z.value.trim() + (preset.module ? '\n\n(Открыто из модуля: ' + preset.module + ')' : ''),
+          includeLogs: n.checked,
+          includeDiag: n.checked,
+          attachments: W.map((s) => ({
+            name: s.name,
+            data: s.data,
+          })),
+        });
+        i.ok
+          ? ((g.textContent = ''),
+            toast(
+              'Обращение отправлено',
+              'Номер ' + i.id + '. Ответ разработчика появится в «Поддержка → Мои обращения».',
+              'success',
+              null,
+              8000
+            ),
+            (z.value = ''),
+            (J.value = ''),
+            (W.length = 0),
+            x(),
+            onSent?.(i))
+          : ((g.textContent = ''),
+            modal({
+              title: 'Не удалось отправить',
+              icon: 'wifi-off',
+              body: h(
+                'div',
+                {
+                  class: 'col',
+                  style: {
+                    gap: '8px',
+                    maxWidth: '460px',
+                  },
+                },
+                h('div', 'Причина: ' + (i.error || 'нет связи с сервером') + '.'),
+                h(
+                  'div',
+                  'Обращение сохранено архивом — его можно отправить разработчику вручную (Telegram, почта):'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'mono small',
+                    style: {
+                      wordBreak: 'break-all',
+                    },
+                  },
+                  i.saved
+                )
+              ),
+              actions: [
+                {
+                  label: 'Показать файл',
+                  icon: 'folder-open',
+                  onClick: () => window.omni.invoke('shell:show', i.saved),
+                },
+                {
+                  label: 'Закрыть',
+                  primary: true,
+                },
+              ],
+            }));
+      } finally {
+        f.disabled = false;
+        if (g.textContent === 'Отправляю…') g.textContent = '';
+      }
+    })
+  );
+  clear(
+    o,
+    h(
+      'div',
+      {
+        class: 'col',
+        style: {
+          gap: '10px',
+        },
+      },
+      S,
+      J,
+      z,
+      h(
+        'div',
+        {
+          class: 'row wrap',
+          style: {
+            gap: '8px',
+          },
+        },
+        btn('Снимок окна', {
+          cls: 'sm',
+          icon: 'app-window',
+          title: 'Снимок этого окна OmniDesk',
+          onClick: () =>
+            guard(async () => X('окно-' + Date.now() + '.png', await window.omni.invoke('app:capture'))),
+        }),
+        btn('Снимок экрана', {
+          cls: 'sm',
+          icon: 'monitor',
+          title: 'Снимок всего экрана (окно OmniDesk на мгновение скроется)',
+          onClick: () =>
+            guard(async () =>
+              X('экран-' + Date.now() + '.png', await window.omni.invoke('app:captureScreen'))
+            ),
+        }),
+        btn('Прикрепить файл', {
+          cls: 'sm',
+          icon: 'paperclip',
+          onClick: () => U.click(),
+        }),
+        U
+      ),
+      j,
+      P,
+      h(
+        'label',
+        {
+          class: 'row',
+          style: {
+            gap: '8px',
+            cursor: 'pointer',
+          },
+        },
+        n,
+        h(
+          'span',
+          {
+            class: 'small',
+          },
+          'Приложить журналы OmniDesk и результат «Проверки ПК» — без паролей, ключей и ваших файлов. Сильно помогает найти причину.'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'row',
+          style: {
+            gap: '10px',
+            alignItems: 'center',
+          },
+        },
+        f,
+        g
+      )
+    )
+  );
+  m();
+  x();
+  setTimeout(() => z.focus(), 50);
+}
+export async function openReport(o = {}) {
+  let l = null;
+  try {
+    l = await window.omni.invoke('app:capture');
+  } catch {}
+  const D = h('div', {
+      style: {
+        width: 'min(640px, 86vw)',
+      },
+    }),
+    W = modal({
+      title: 'Сообщить о проблеме',
+      icon: 'life-buoy',
+      body: D,
+      key: 'report',
+      wide: true,
+    });
+  reportForm(D, {
+    preset: {
+      ...o,
+      shot: l,
+    },
+    onSent: () => W.close(),
+    compact: true,
+  });
+}
+const ST = {
+  ok: ['check-circle-2', 'var(--success, #22c55e)'],
+  warn: ['alert-triangle', 'var(--warning, #f59e0b)'],
+  fail: ['x-circle', 'var(--danger, #ef4444)'],
+  info: ['info', 'var(--text-dim)'],
+};
+export function diagList(o, l) {
+  const D = [];
+  for (const W of o.checks) {
+    let J = D.find((z) => z.name === W.group);
+    if (!J)
+      D.push(
+        (J = {
+          name: W.group,
+          items: [],
+        })
+      );
+    J.items.push(W);
+  }
+  return h(
+    'div',
+    {
+      class: 'col',
+      style: {
+        gap: '14px',
+      },
+    },
+    D.map((z) =>
+      h(
+        'div',
+        {
+          class: 'card col',
+          style: {
+            gap: '2px',
+          },
+        },
+        h(
+          'h3',
+          {
+            style: {
+              margin: '0 0 6px',
+            },
+          },
+          z.name
+        ),
+        z.items.map((P) =>
+          h(
+            'div',
+            {
+              class: 'row',
+              style: {
+                gap: '10px',
+                alignItems: 'flex-start',
+                padding: '7px 0',
+                borderTop: '1px solid var(--border)',
+              },
+            },
+            h(
+              'span',
+              {
+                style: {
+                  color: ST[P.status]?.[1],
+                  flex: 'none',
+                  marginTop: '1px',
+                },
+              },
+              icon(ST[P.status]?.[0] || 'circle', 18)
+            ),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'row wrap',
+                  style: {
+                    gap: '8px',
+                  },
+                },
+                h('b', P.title),
+                h(
+                  'span',
+                  {
+                    class: 'muted small',
+                    style: {
+                      wordBreak: 'break-word',
+                    },
+                  },
+                  P.value
+                )
+              ),
+              P.hint
+                ? h(
+                    'div',
+                    {
+                      class: 'small',
+                      style: {
+                        color: P.status === 'info' ? 'var(--text-dim)' : ST[P.status]?.[1],
+                        marginTop: '2px',
+                      },
+                    },
+                    P.hint
+                  )
+                : null
+            ),
+            P.module && l
+              ? btn(P.fixLabel || 'Открыть', {
+                  cls: 'sm',
+                  onClick: () => l(P.module),
+                })
+              : null
+          )
+        )
+      )
+    )
+  );
+}

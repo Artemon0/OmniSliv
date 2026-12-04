@@ -1,1 +1,3687 @@
-const pT=E;(function(o,l){const pb=E,D=o();while(!![]){try{const W=parseInt(pb(0x2d2))/0x1+-parseInt(pb(0x198))/0x2+parseInt(pb(0x1f9))/0x3*(-parseInt(pb(0x280))/0x4)+-parseInt(pb(0x17a))/0x5+parseInt(pb(0x36a))/0x6*(parseInt(pb(0x30a))/0x7)+parseInt(pb(0x217))/0x8+parseInt(pb(0x319))/0x9;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x622cd));import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,input,select,toggle,kv,pageHead,empty,tabs,seg,toast,guard,modal,confirmDialog,ctxMenu,bytes,speed,sparkline,copy}from'../ui.js';const gb=(o,...l)=>window[pT(0x19d)][pT(0x23a)]('gb:'+o,...l),errText=o=>String(o?.[pT(0x252)]||o)[pT(0x193)](/^Error invoking remote method '[^']+': (Error: )?/,''),STATE_TITLE={'idle':'Не\x20подключено','connecting':pT(0x34e),'connected':pT(0x25c),'error':pT(0x2df)},PROTO_NAME={'hy2':pT(0x11d),'reality':pT(0x208)},PROTO_HINT={'auto':pT(0x284),'hy2':pT(0x276),'reality':'TCP,\x20маскировка\x20под\x20HTTPS\x20—\x20если\x20UDP\x20блокируют'},SOURCE_NAME={'steam':pT(0x16c),'epic':pT(0x313),'rockstar':'Rockstar','riot':pT(0x341),'battlenet':pT(0x202),'ea':pT(0x2c2),'ubisoft':'Ubisoft','gog':pT(0x1c0),'xbox':'Xbox','other':pT(0x107),'apps':pT(0xfd)},SOURCE_ORDER=Object['keys'](SOURCE_NAME),NOTE={'steam':pT(0x30e),'launcher':o=>pT(0xfa)+o+pT(0x14f),'other':'Через\x20сервер\x20идут\x20все\x20программы\x20из\x20папки\x20игры.\x20Остальной\x20трафик\x20компьютера\x20—\x20напрямую.','running':pT(0x168),'vpn':'Включён\x20режим\x20VPN:\x20через\x20сервер\x20идёт\x20весь\x20трафик\x20компьютера.\x20Запуск\x20игры\x20отсюда\x20переключит\x20бустер\x20в\x20режим\x20«Игры».','noProfile':pT(0x100),'app':o=>pT(0x24e)+o+',\x20остальной\x20трафик\x20компьютера\x20—\x20напрямую.\x20Если\x20'+o+'\x20уже\x20открыт,\x20перезапустите\x20его:\x20старые\x20соединения\x20он\x20держит\x20долго.'},DAY_NAMES=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];function fmtUptime(o){const pO=pT,l=Math[pO(0x1c6)](0x0,Math[pO(0x348)](o/0x3e8)),D=W=>String(W)[pO(0x212)](0x2,'0');return D(Math[pO(0x348)](l/0xe10))+':'+D(Math[pO(0x348)](l%0xe10/0x3c))+':'+D(l%0x3c);}function fmtDur(o){const E0=pT,l=Math[E0(0x323)]((o||0x0)/0x3c);if(l<0x3c)return l+'\x20мин';const D=Math[E0(0x348)](l/0x3c);return l%0x3c?D+E0(0x183)+l%0x3c+'\x20мин':D+'\x20ч';}function fmtAgo(o){const E1=pT;if(!o)return'';const l=new Date(o),D=new Date(),W=Math[E1(0x348)]((D-l)/0xea60),J=l[E1(0x2a9)]('ru-RU',{'hour':'2-digit','minute':'2-digit'});if(W<0x1)return E1(0x2be);if(W<0x3c)return W+E1(0x1bb);const z=n=>new Date(n[E1(0x164)](),n[E1(0x311)](),n[E1(0x12e)]())['getTime'](),P=Math['round']((z(D)-z(l))/0x5265c00);if(P===0x0)return E1(0x129)+J;if(P===0x1)return E1(0x1de)+J;if(P<0x7)return P+E1(0x1f5);return l['toLocaleDateString']('ru-RU',{'day':E1(0x112),'month':E1(0x1d6),...l['getFullYear']()!==D[E1(0x164)]()?{'year':E1(0x112)}:{}});}function p(){const oj=['ywXYzwfKEvj1BM5PBMC','Bwv0CMLJCW','z2iTyG','C2vYDMvY','B25SAw5L','ywn0Aw9UCW','0jtqVTcX0ldqSTc40ylrJcdcQ9cC0ldqUTgb0lJqVncW0lVrJnc90ldrJYdqV9ga0l7qUnc30llqVTc00lJrGTc10lVrJnc90l7rGDgc0yZcUW','inc80lJqVsdqVDcW0lFqSnc0','ywn0Aw9UCYbZBwfSBcbTDxrLzcbYB3C','0j/qSnc80y/rGTgminc+0yFqUngj0lxqVDcW','Cg9ZDa','DgHLywq','r09h','0jtqVTcX0ydqVIdqV9c+0lBqSnc70l7qSTcW0ylrJcdqSIbhyw1LiejVB3n0zxi','inc80yeGWRCG0yhqV9cW0yhqTDc90l4G','CM93ig10','BM9Uzq','0jpqVTc70l7rGDc+0llqVTc5ingh0ldrGIdqV9c+0lNqTngr0yiG0ylqTDc8inc20luG0l/rG9gc0zhqVcWG0yFrGTc+inc4inc40lprGncW','Bwf4','Bg9NC09Wzw4','Bg9JywXLq29TCgfYzq','z2iTyIbVBMXPBMu','0jJqS9ga0yS','0kdqTDc20lJqVcbwue4','C2vYDMLJzq','zg9Uzq','nJiWChG','yxv0BW','0kprGDc60l7rGnc10l3qUnc1','0jRqVTc80l/rJngo0ylqTDgaincYinc40lprGnc+0llqVTc8inga0lxqTTc40lZqTq','shLZDgvYAweYlcdqScdqTDgb0lVqUcbvrfaG0ydqTDc20yprGIdIGjqGuMvHBgL0Eq','CMvMCMvZAa','B3rOzxi','AgLKzgvU','C2HVCNq','y2HHCKnVzgvbDa','CM93ihDYyxaGBxqTCW','DgHLBG','C3rVCfbYB3bHz2f0Aw9U','0jFqSnc/0yprIDc10l3qSa','Dg9Nz2XLCW','C3vJy2vZCW','0llrH9c10ydqScdqSIa','0j3qUngh0lxqS9c+inc90luG0l3qSnc50ltqTDc90l4','imk3iokgKsa','0jFqSnc/0yprGDc60ldrJIa','Bxv0zwqGC21HBgW','0j7rGTc+0lFqSTcW0ylrJa','ywjVDxq','l2jVB3n0zxiVA2LSBa','ChvZAa','0jJqS9ga0ySG0lxrIDgrinc40yNrG9gc0yhrJ+kaPG','AM9PBG','D2L6yxjKrg9Uzq','B3v0yM91BMq','Dg9Nz2XLqM9VC3q','D2fYBG','inc/0ldqUI4','y2HLy2TZ','z2iTzgLHzY1PyW','0jBrG9ga0l3qSnc7ingp0ltrGncW','DNbU','Dgv4DenVBNrLBNq','incY0lRqU9go0yFqTDc90l4','0jtqSnc70lxqTq','inc00l0Uinc90ldqT9cW0lq','zgf0zq','yMfKz2u','0j/qVTcY0ylqVTga0lJrGTgm','nM5hBhf3Eq','uMvHBgL0Eq','Bw9UAxrVCG','C2HPzNq','lMDIlwHVBwu','C3rHDgu','z2iTz3a','z2iTD3OTyM9KEq','DhjPBw1Lza','qMf0DgXLlM5LDa','0j3qTsdrG9gb0lRqVTga0y/rGTgm','DgLSzxm','0lhrI9c7incYingb0lxrGTc4ia','Bg9HzgvY','CMvUzgvY','uMvHBgL0EsaOvenqkq','zgfUz2vY','z2iTyMfKz2vZ','zxLLlw9MzG','zw50CMLLCW','l2jVB3n0zxiVC3rHDgu','C2nYB2XSvg9W','DMfSDwu','zMvJ','0l3qTDgcincW0lRrGTc40llqVDgl0yu','CgfKu3rHCNq','CMfKAw8TDg93zxi','C21HBgWGBxv0zwq','C2v0DgLUz3m','0jJqS9ga0ySG0ltqU9gpingd0yhqUTc+0ydqTDc90lJrJYdqVnc+0lBqVDc+incY0yVqSDga0ldrGTgmincY0l4G0llqUTc70ldqTnc60luGWQVqMncZ0ydrI8k7','ndq1ndK5mM1QAu9lwa','BgfIzwW','0j7rGTc60ydrI9gc0yWG0ydqSngb0l/qVTc70l7qTTc10l3qUnc1','y2XVC2u','AgfZtg9JyxrPB24','y29Yzq','0ktrG9c90lRrHTc40lGG0yhqTDga0llqTDga0la','DMvYC2LVBG','r2fTzsbcB29ZDgvY','DMfYkc0TzgfUz2vYkq','0l/rGnc+0llqTDga0y/rJUkaPG','z2iTCgfNzq','z2iTBMfTzsbLBgXPChnPCW','BgLZDa','0l3qSnc/0ydrJ9c80yprJIb+','yNLqCM9JzxnZ','0j/qVTgb0lVqTDc00l3qUnc5inc30ldqV9gd0yhqUJOG','yxzHAwXHyMXL','0j7rGTc60ydqTDc/0lJrGTgm','0j7qSDc90l7qSTc40ylrJa','ywn0AxzL','l2jVB3n0zxiVy2fUzgLKyxrLCW','Dg9W','0jRqVTcZ0ltqScbhyw1LiejVB3n0zxiG0lFqSnc/0yprGDc60ldqTDgcinc40lprGngdinc40lVqUcdqV9c+0ltqUTc70y7rH9cW0lxrGTgb0y8G0yhqSnc8iokaLcdqUcdqSTc+0lFqSTga0ldrGIdqUTcW0lOG0lhrI9c70l4Sinc60l7qS9c00laG0lJqS9ga0laG0lFqSnc60ydqVTc10ylrGDgp','z2v0','0j/qVTc00lRqU9go0yFqSngo0yhrJcdqUIdrGDc10ydqSTc10ydrG+kaPG','imk3ingb0l7qTDc00lJqVDc10l3qUnc5ia','D2vLAW','y3vYCMvUDfrHCMDLDa','0kprGDc60l7rGngp0lxrGTgb0y8','C21HBgWGBxv0zwqGBxqTCW','y2XVC2vtDgfUzgfSB25L','ingd0lBqTsdqVTgc0lRrGngl0yi','zg93BG','0ltqVTgb0ylrG9c/0l3qScdcTYa','Aw52B2TL','0j7rGTc60ydrI9gc0yWG0lRqSnga0ylqVTgh0lRrGYdqUncZ0ydrIW','uMvHBgL0EsdIGjqG0lxrGDc70lGG0l/rGnc+0llqSnc50ltqTDgainga0lxqTTc10yiGvurq','z2fTzxbHzc0Y','C21HBgWGBxv0zwqGCM93','z2iTyM9VC3q','DhjVCgH5','0jlrGDgrincYinc/0l7rGngp0ltqUTc1oIdqUncZ0ydrIYdqV9c+0lNqTngd0yiG0yFqTDga0lxqTYbiExn0zxjPytiG4Ocuingn0ylqVIdqU9gd0yFrInc40lKG0llqSnga0lJqSnc90yiG0ltqU9gpinc40lprGc4','z2iTy292zxi','0jFqSncY0lxrGngi0lxqVDc+inc/0ydqVTgg0lxrGDgb0l7qSJOG','0khqVTc10ltqUnc90lxqVDc40lK','0jZqSngb0ylqTDga','z2iTB25IB2fYzc1Py29U','zNjPzw5Kq29WEq','zgLZy29UBMvJDa','0jiG0lJqS9ga0luG0yFqTDga0lxqTYdrGDc10ydqSTc10yaG','0j/qTDga0lxqT9cW0l/rG9gb0ylqUngc0luG0lxqS9c+lcdrH9gc0l7qSDglingh0lxrGnc10lCG0yhqTDga0llqTDgainc/0l7rInc70lGG0llrGDc1ingb0l7qTDc00lJqVDc10l3qUngp','z2iTD3OTC3rLChm','y29UBMvJDa','CgLUzW','0kFqTDga0lxqTYdrGDc10ydqSTc10yaG0lJqTngr0yiG0ylqVTc70yZqUTc+ia','0jlrGnc10lZrJYdqSIdqUncZ0ydqSngf','0j7rGTc80lxrGTgm0ylqTsdqV9ga0l7qS9ga0ldqVnc80ySG0liG0ylqSncX0lVqUngg0luG0l3qUnc20luG4Ocuinc+0l3qUcdqSDgd0ltrG9gcinc30ldqUTga0yVqSTcW0ylrJngb0y8G0l/rGnc4inc+0l/rGTc40lZqUnc30ldrHTc40lGU','0jlqVnc10yhrGTc1ingbinc40lprGnc+0lK','BwvZC2fNzq','0jlqUTc70y7rH9c40ylrJa','z2iTD2fYBG','CNr0','C2XPzgvYCY1OB3jPEM9UDgfS','Dgv4DgfYzwe','0khqUTga0yVrGTgl0lu','0j7qVDc70ldqUDc9','z2fTzxbPBMC','BMv4Da','0j/qVTc00lRqU9go0yFqTDc90l4','0kdqSncX0l7rGTcW0lxrGIdcTYa','z2iTDg9Wlw51Bq','CMvZy3vLza','0j/qTDga0lxqVDc10yhqTDc90l4G0lJqTYdqVTgc0ltqTDc70yZqVDc+0lpqVIbhyw1LiejVB3n0zxi6inc90ldrGDgc0ydqVTc50lRqUcWG0lJqS9ga0ySSingb0ylqSngc0lJrGDgc0lJqUTcWinc4inc+0lhqU9c+0lBqUTc4','y2XHC3nmAxn0','D2fUzc0Y','0kprGDc60l7rGnc10l3qUnc1inc00lVrJYa','mNb4','EMfW','ChjVDg9JB2W','0jlrGDc1','0khqVTgf0ydqSnc90lJrGTgm','C3rLyw0','0j/qU9cW0l0G0l/qUngc0ldqVDc40y8Sinc30ldqUTga0yVrGTc40luG0llrI9cX0ydqSnc90l3rI9gfinc/0ydqVTcZ0ydqSnc80lWG0lGG0l7rH9c40yhrGTc60laG0l/qSnc80y/rGTc4iokaLcdqUcdqSTc+0lFqSTga0ldrGIdqUTcW0lOG0lhrI9c70l4Sinc60l7qS9c00laG0lJqS9ga0laG0lFqSnc60ydqVTc10ylrGDgpicJqSTc60lVqSnc00lRqScdcQ9cE0l/rGTc40lZqUnc30ldrHTc40y8G0j/qMSk7kq','AgvYBW','0l3qTsdqVTgc0llqTDgh0ldqTDgc','0khrGTcW0ylqUngb0ylqUnc60laG0yhqVTcX0lJrGncW0lxrGTgb0y8Sinc/0l7qUTcWie9TBMLezxnRinc+0ylqUTga0yVrGIdqUnc70lGG0yhqSTgr0ydqVDgd0yiG0liG0ylrGnc10lKU','0jlrI9c60lSU','0j7rGTc00lxqU9gm0l3rI9c5ieDHBwuGqM9VC3rLCG','0jRqU9go0yCG0yhqTDga0llqTDga0laG0yhqVTgf0ydqSnc90zhqVq','0j3qTDgcinc60lVrJTgh0laG0yhqTDga0llqTDga0la','yM9VC3q','0khqTDga0llqTDga0ySG','zNjPzw5KCW','z2fPBG','vurqlcdqVnc40l3qUnc80ldqU9gm0l3qSngpinc30ldqTnc10ydqTTc60laG4Ocuinc70yprH9gi0lJqUsdqTnc70y8G0lJqS9ga','DxnLCI1WBhvZ','vurqlcdqVnc40l3qUnc80ldqU9gm0l3qSngpinc30ldqTnc10ydqTTc60la','0yhqTDga0llqTDgaoIdqV9ga0l7rHTc10yhrGDc+0yaG','yMfUBMvYig10','ywn0AxzPDhK','incC0lhqUngcl9gb','CxvLCNLtzwXLy3rVCG','inc/0ydqVTgg0lxrGDgb0l7qSG','z2iTBgvNzw5KigjVB3n0','nJGXnJCYBhvnre52','z3jPzcbJmIbTDa','ingd0lBqTsdqT9cW0l/rG9gj0lxqVDcW','0j/qVTc00lRqU9go0yFqUngc0luG0yhqSTc+0lKG0yhqTDga0llqTDga','0khqVDcW0yFqSnc70laGshLZDgvYAweYlcdqTDgb0lVqUcbvrfaG0ydqTDc20yprGIdIGjqGuMvHBgL0Eq','0jFqSnc60ydqTDc/0lVrKDc90l3rI9gfinc40lprGcdqVDc10yi','C3rHDhm','ywXS','0j/qUnc90lmG0lFqScaYinc80lJqVDgd0ylrIW','y2fYzcbNyI1OzxjV','CMvHy2G','CMvTB3zL','z2iTDg9WlwjHCG','CgLUBMvK','0jRqVTc/0lJrGnc+0llqSngc0yW','CM93ihDYyxaGBxq','imk3ingb0l7qTDc00lJqVDc10l3qUnc5oIa','0jpqVTgc0l7qSTc+','z2iTCg93zxiG','C2vYDMvYlw9MzG','CNvUBMLUzW','AwnVBG','otjWEa','0lFqScdqVnc10yhrJ9gg','0khqVTc30ltqSngc0yWG0lRqU9go0yC','0jhqVTc70yZrInc1incY0yhqTDcZ0l4G0lJqS9ga0ldqU9c4','0yhrGTcW0ydqSngpincY0lxrGngb0lJrJYdrGDc10ydqSTc10ydqScdIGjqG0l7qSDc90l7qSTc40ylqTsdqTDcZ0l4GkgLUC3rHBgWUC2GP','Ag9Tzq','WRSG0l7rGTc+0lFqSTcW0l0','0ktqVTc90l7qSTgl0luG0l/rGnc+0lprGncW0lZqVngl','inc80ye','0jhqTDc3ingb0lVrG9c20lhrIYdqUnc70lGG0l/rGncW0liG0ldqTnc80lJqVDc40yhrGTga0ldrGTc+0ydqScdqV9c+0ltqUTc70y7rH9c40ylrJngb0y8G0l3qTsdqV9c+0lVrG9gh0lJrGTgb0y8U','yM9VC3rLze9UBhK','y2XHC3noyw1L','z2i6zxzLBNq','C291CMnL','DgfICW','0k/qTnga0l4GC2LUzY1IB3G','y29UBMvJDgLUzW','y29YzuzHAwXLza','Dg9vChbLCKnHC2u','Dg9mB2nHBgvuAw1Lu3rYAw5N','z2iTz3aTBwv0yq','zw1WDhK','z3jPza','0jRqU9go0yCG0yhrGncW0lFrGYdqV9c+0l/qSnc00zhrGIdqSIdqSDgd0ytqTDgainc+0lhqVnc10l3qScdIGjqG0lxqS9c+inc+0yhrGTcW0zhrGTgb0y8G0ylqVTc70yZqUTc+inc+0ylqV9ga0ldqSTc40ylrJcdqTnga0ypqS9gdlIdqKIdqUnc90ylqTDga0ytqTDc50yhqTsdqUTc70y7rH9c4inc90luG0l/qVTc60ldqT9gl0llqSngo0ylrGDgplG','CM93ig10ig1I','zxjYB3i','lMDIlxvWDgLTzq','z3jPzcbJmYbTDa','Aw5KzxHpzG','0yhqTDga0llqTDgainc90luG0l7rGTcY0lxrH9cW0lxrGG','CMvJzw50','C2HPzwXKlwfSzxj0','0jZqSnc60yhqUnc80ldqU9gm0l3qSngpinc/0ydqVTc40lFqSTc+0ltqUngc0lxqU9gm0l3qVTgb0ylrJa','z2iTD3OTB3b0','0l3qTsdqVTgc0llqTDgh0ldqTDgciokaLcdrG9gb0ylqSnc90l7qSTc40ylqTsbhyw1LiejVB3n0zxiG0lJqU9c4inc30ldqV9gd0yhrGTc40ylqTsbpBw5PrgvZAYdqVTgcincW0ltqVnc40l3qUngb0ylrGncW0ylqVTga0la','imk3inc60lVrJTghingbia','0j/qTDga0lxqUTc70y7rH9c40yiG0l/qU9cW0l0G0l/qUngc0ldqVDc40y8G0l3qScdqV9ga0l7qUnc30llqVTc00lJrGTc10lVrJnc90yVqUsWG0lFqSnc60ydqVTc10yiG0llrI9cX0ydqSnc90l3rI9c1inge0l7qVDc+0llrI9c1inc/0ydqVTcZ0ydqSnc80lZrIYdqUcdqVTgb0llqVTcX0l7qTnc40yiG0l7qV9c10ydqSngc0lJqSTc90yprJIdqV9cW0lZrJ9gc0yWU','C3rHDhvZ','0kFqTDga0lxqTYdrGDc10ydqSTc10ya','ChjVDg8','0ylqVTc70yZqUTc+ingh0ylqVG','y2HPCa','0j3qTsdqT9cW0l/rG9gb0ylqUnc70l7rGDgmingp0ltrGnc+incX0yprGDgc0lxrGncWicG','0jRqVTcZ0ltqScdqT9cW0l/rG9gj0lxqVDcWingd0yhqUTc+0ydrJ9c10lZqSngpinc40lprGncWiokaLcdqV9c+0ltqUTc70y7rH9c40ylrJngb0y8SincWinc60l7qS9c00laG0l7qVDcWinc30ldqUTga0l7qTDgc0yhrJYdIGjqG0l7rGTc60lVrJTgh0lJrGTgm0yhrJW','rueGyxbW','0jRqVTc0incW0ltqVnc40l3qUngb0ylrGncW0ylqVTga0la','0ydqTDc60l7qVnc10l3qTngd0lxqVa','zhjHDW','C21HBgW','CMfUz2u','A2LSBeXPC3q','AhKY','0j7qVDcWinc/0lxrGncY0ldrJYdqSIdrGDc/0lJrGDc60luSinc90laG0llqUTc70ldqTnc60luGWQVqO9gb0lRqVTga0lxqVDc40lxcUYdqUcdqSIdqVnc10l3rJIdrGTga0lxrJW','0j3qTsdqV9c+0lVrG9gh0lJqU9c+0yhrJa','0j/rGnc+0llqTDga0lRqSa','zgLZy29Yza','0j7rGTc60lVrJTgh0lJrGTgm','0jlqTDgb0yWG0ylrGncW0ytqUnc6inc60l7qVnc/0yZrJTgc0lxrGncWinc40ltrKDgcingh0lxrGnc10lCG0yhqTDga0llqTDgalcdqUTcW0lOG0liG0l7qSDgl0yFqVDc+0lWGvLbolG','Bgf6Eq','0j7qVDcWincX0ypqTnc10yiG0yprGDc60l7rGngp0ylrJngb0y8','mtCXmtCWtgPgCvnq','B3bLBG','zxLL','Bg9NC0zVBgrLCG','0kprGDc60l7rGngp0ylrJcWG0ltqSnc20luG0lxrGDc70lGG0lFqSnc/0yprGDc60ldrGTgminc40lprGngdinc90luG0l7rGTgb0y7qTncW','0j/rGnc+0llqTDga0lJqVcdqSTc10yhrJcdqV9gd0ylrJdOG0yhqU9gd0lBqSDcWiokgKIdrGDc10ydqSTc10yaG4OAsinc/0ydqVTgc0l7qUTc+0lVrIYdIHPiG0ytrG9c90lRrHTc40lGG0yhqTDga0llqTDga0laG4OAsinc30ldrIDc40ylqScdqVTgcinc/0l7rGTc10ydrJc4G0jFqSnc50lZrKDgcinc00l4GmtuG0yhqTDc60ypqVDc0lG','mtHWEa','z2iTy292zxiTBMfTzq','CM93ig1I','0j/rGnc40lZqTDga0l3rI9c5inc/0lJqVDcZ','0jRqSnc20ltrI9c5ifveuc3qV9cW0lRqTDgcinc40lprGnglinc40ltrKDgcinc00llqSnc20ltrIYdqV9c+inc+0ylqTnc10lVrJnc90l7qVngdinc60ldqVDcW0lVrGZOG0l/qVTc80l7qS9cW0lxrGIdqVDcWifDPluzPinc4inc80l7qSDc40lVrJnc90l7qVcdqUnc90ylqTDga0l3qTDgc0luSingc0ydqSnge0lJqUTcWincY0ltqSTc+0luG0lhqVTc70yZrInc1','BgvUz3rO','y2f0y2G','0j7rInc40lhqUTcW','ChjVzMLSzvjLBw92zq','0j7rGTc/0ydqSncY0yZrGTc1inc10lpqVIdqTnga0ypqS9gd','0j/qU9cW0l3rIYdrJDc70lxqUTgc0ydqVTc/0lJrGTcW0l3qUngp','yMfK','AgLNAa','0lJqS9ga0l7qSTc+0lKG0yhqTDga0llqTDgainc90luG0l7rGTcY0lxrH9cW0lxrGIdqVDcWinc/0lJqVDcZ','y29Kzq','CMvTB3zLq3vZDg9T','0jFqScdrJDgc0ymG0l3qTDc00lxqU9goinc40lprGcdqVDc1incX0yVqU9c+','CMvWB3j0','BNvT','z2iXoI4UlG','CNvU','C2HPzwXK','Bg9N','Aw1N','ChjPBwfYEsbSzW','0klqVTc70yZqUTc+ingd0yhqUTc+0ydqUngc0yW','CgLU','C2L6zq','yMfKz2uGywnJzw50','CMvMCMvZAc1JDW','0j3qVTcY0yVqTsdrGDc+0lxqTnc40l3qTDc90lJrJYdqUnc00yprGIdrH9c10ydqTDc3ingb0lxrGncY0lxrGc4G0jtqU9gpinc/0l7qU9c90l7qS9c+ingn0ytrHnc10lRrGTcWinc/0lxrGnc10lFqSnc50ltqUngc0luG0liG0lZqSngc0yCU','yMfKz2uG','yxj0','zgLZywjSzwq','A2v5','y291BNq','0jJqS9ga0ySG0yFqTDga0lxqTYdqSTcW0yGG0yhqTDga0llqTDgaoIdrGDgc0ldqSDc40lVrJnc90yVqUsdqV9c40l3qSYWG0lFqSngj0lJrGTcWinc+0yiG0l/qVTgc0lxrGngminc4inc/0l7qTncZ0l7rGTc+0llqUTcWinc60l7qVnc/0yZrJTgc0lxrGncWinc6inc40lprGnc1','yxbWzw5K','rgLZy29YzcdrH9c10ydqTDc3ingb0lxrGncY0lxrGa','DgjVzhK','0jpqVTgc0l7qSTc+iq','0jVqSngc0lJqVDc40yBqScWG0yBqUnge0ydrIYdqUcbFic4GlsaO0ltqVIaZmIdrGDc40lZqSTc+0lVqVTcYkq','y3b1','0j4G0lRqVTc80l/qVTc90lxqVDgc0ldrHq','Bw9Kzq','Aw1WB3j0zwq','z3jVDYbJB2W','B3b0Aw1PEMvqyW','0ylrGncW0ytqUnc6inc40lprGa','C3bPBM5LCG','nte3ndrnEMfZCvO','AgLZDg9YEq','z2fTzxnszwfKEq','0j7rGTc60ydrI9gc0yW','0jFqSnc/0yprGDc60ldqUDgc0luG0lJqS9ga0ymG0l7rGTgb0y7qTncWinc40lVqUcdqUnc3ifn0zwfToIdrH9c10ydqTDc3ingb0lxrGncY0lxrGcdqUnc00zhrGIdrGTc+0lVrJnc60l4G0yhqSnc80laG0lJqS9ga0laSincWifn0zwfTinc4inc10lpqVIdqT9cW0lprGngd0lFqUTc4inga0ldqSDc+0ylqSngo0yiG0l3qSnc/0ydrJ9c80yprJI4','ChjL','0jJqVngpinc00ydrG9cZ0laGknc70ldrGTc40l3qUngg0laP','z2v0tw9UDgG','ChjPBwfYEq','rxbPyYbhyw1LCW','Bxv0zwq','z3vPza','0j/rGnc+0lprGncW0lZqVncW','y2fYza','0j7rGTc00lxqU9gm0l3rI9c5ieDHBwuGqM9VC3rLCIdqT9cW0lRrGngl0yi','ndqYnJu1mwXjBuHVBa','z2iTAwnVBG','C2XPy2u','C21HBgWGBxv0zwqGzwXSAxbZAxm','zMLUza','DgfYz2v0','l2jVB3n0zxiVDwX0Aw1HDgu','y2HLy2S','0jFqSnc60ydrI9gc0yWG0llrGDc1inc/0ydqVTgg0lxrGDgb0ySGWQS','DgLUEsbTDxrLzcbLBgXPChnPCW','CM91BMq','0j/qSnc/0lRqScdrJ9c00ydqSa','iokaLcdqV9c+0ltrGnc+0lhqVDc10luG0llqVIdqSTc60lVqSnc00lRqTsdcQ9cH0ylqSngc0lJrGDgc0lJqUTcWWRS','0khqUTga0yVrGTgm','0j3qTDc00ldqSTc90lJqTq','0j/qSnc/0lRqSa','0jlqUTc7lG','0jFqSnc60ydqTDc/0lVrKDc90l3rI9c1inc40lprGngl','zwXSAxbZAxm','0khqUTc+0l/qUnga0l7qSTcW0ylrJcdqUTc70y7rHW','CgXHEq','CgX1CW','Aw5MBW','0j/rGnc+0llqTDga0lJrGTgminc10yNrKsdrGncW0lC','CMvKDwnL','0j/qVTc00lpqVTgc0l7qSTc60laG0lRqVTc80l/rJngo0ylqTDga0laG0lOG0lJqS9ga0lu','C3j2','y2XPy2S','0l3qTDgcingb0l7qTDc00lJqVDc10l3qUnc5ingh0lxrGnc10lCG0yhqTDga0llqTDga','zgLZCgXHEq','0jRqU9go0yCG0yhqTDga0llqTDga0la','nhb4','0j/rGnc+0llqTDga0y/qTDc8incY0lxrGDgminc/0yprGTgmoIdrGDc70ypqTTcX0laG4OAsingb0lxrGncY0lxrGcdIHPiG0l/rGnc+0ylqVTc60l7qU9gllIdqL9cW0lNqVngr0yiG0ltqVIaXnsdrGDc10lRrG9c90lqU','z2iTz2fTzsbNyI1Hzgq','DhjPBq','BwfW','z2iTyxj0','WRS/incu0ydrG9cZingb0ydqSnc30ymG0l/qVTgc0lxrGngp0lxrGIdqTnc+0yhrGTgd0l8G0lOG0yhqTDga0llqTDga0ymU','z2iTBM9Kzs1PyW','0lhrI9gb0ylrGnc10luSingh0lxqVcdqVDcW0l/rGngp0lZrG9go','uMLVDcbhyw1LCW','z2iTC3rHDgu','0jJrGTc+0lpqUcdqVDc10ltqTDc70lGG0liG0lJqS9ga0ldrHq','0jxrIDgrinc90luG0lFqSnc/0yprGDc60ldqU9cW0yhrJa','0lhqTDc3ingd0yhqUTc+0ydqTDc90lJrJW','0j/rGnc+0ylqVTc60l7qUW','z2iTzgf5CW','zMXVB3i','C3vKBYbIB29ZDgvYlwfKBwLUihnOB3CGB3DUzxi','y292zxi','y2fYzcbICY1OzxjV','0j7rH9c40yNqSngc0yWG0l/qSnc80y/rGTgminc/0ydqUcdqVTc/0ylqUnc80lJqT9cW0yBqUnc4','CgLUlw9MzG','0j/qVTc00lRqU9go0yFqTDc90lJqTEkaPG','zgLHzW','jsdcTYdIHPmG','0j/qUnc90lmG0ltqVIdrGDc10ydqSTc10ydqSa','D2fYBMLUzW','Aw5WDxqGBw9UBW','0keG0yprGDc60l7rGnc10l3qUnc10lW','inc4inc/0lxrGnc10lFqSnc/0yprGDgc0lJrGTc1ie9TBMLezxnRlG','0jlqUTc70y7rH9c40ylrGDgpinc/0ydqUcdqV9c+0ltqUTc70y7rH9c10l3qUnc4','CM93ihDYyxaGz2iTzMLSDgvYCW','C3rLCa','DgL0Bgu','DhjHC2GTmG','zM9SzgvYlw9Wzw4','CMvMCMvZAeLMu3rHBgu','z2iTDg9Nz2XL','0l3qSnc/0ydrJ9c80yprJIdqSDgl0lVqVIdqVDc1ingf0ypqTTc1','0kFqTDga0lxqTYdrGDc10ydqSTc10yaG0lJqTngd0yiG0ylqVTc70yZqUTc+incY0yVqSDga0ldqVDc90yVqTsdqUncZ0ydrIY4G0jhrGncW0ypqT9c10yaSinc30ldqS9ga0ypqT9c60lGG0lGG0llrGDgrinc+0yhrGTcW0lVrJnc90l7qTsdrGncW0lhqVTgc0ldrJTgcinc90ldqV9ga0y/qVngd0y4U','zMvJsw5MBW','z2iTyxj0ihDPzgu','z2iTCgLU','yM9VC3rLza','0ltqVIdqUncZ0ydqVTcY0l7qS9c+ingb0lxrGncY0lxrGncW','zgL2','z3jVDYbTB25V','z2iTzgf5lwnVBa','Bg9Hza','0ldqUTgc0lJqSTc10l0','ndq0A3HJAuDO','0khqTDc50yFqSngbinc90lxqTnc+0yhrGTgd0l/qVDcWoIdrGDc10ydqSTc10yaG0l3qTsdqVTgc0llqTDgc0lJqUYdqVDcWinc60ldqVDcW0lVqTsdqT9cW0yNqUngc0ySUincs0lRqU9go0yFqUngc0luSinc60l7qS9c00laG0l7qSDc90l7qSTc40ylqTsdrGDc10ydqSTc10yaU','CMvHBgL0Eq','0yeG0yprGDc60l7rGnc10l3qUnc10lW','yxbWCW','AwrSzq','0jFqSnc80lxqVDc40ylrJcdqUTc70y7rHYdqVnc+0lBqVDc+incYinc90ldrGDgc0ydqVTc50lRqSngfinc80l7qTngd0lVrJY4','0khqV9cW0yhqTDc90l4G0l/qSnc60lxrGTc+0li','CgLUCW','zM9SzgvYlwLUChv0','DgvYBsbNyI1SB2DZ','0jZqSngb0ylqTDgainc90ldrGDgc0ydqVTc50lRqUa','CM93','0khqTDga0llqTDgainc00l7rGDgc0ypqV9c10l0','z3jPzcbJmG','0jFqSnc/0yprGDc64OcM','y2HLDNjVBI1Szwz0','venqinc/0l7qTcdqSTc40ltqVTc8ieHuvfbtiokaLcdqTDgb0lVqUcbvrfaG0lhqU9c+0lRqUnga0yprJTgc','C2v0ugLUBMvK','Cg93zxi','0jlrI9c60lVrJTgh0lxqVDcWoIdqUTcW0lBqTngl0lKGvurqlDc/0ldqUTc10yiG0lJqS9ga0ySG0lZqVTc20l3qVIdrGDc70ldrGTgminc00llqSnc20ltrIW','0khqSTc+0y8G0lJqS9ga0laGkc5LEguP','z2iTz2fTzq','0khqTDga0llqTDgainc90lxqTnc+0yhrGTgd0l/qTDc9','0kFrGTc+0lhrIYdrGncW0lFqTncW0llqSngc0yWG0lRqU9go0yFqUcdqTnga0ypqT9gm0y/qVcWG0l3rG9c20lxqVsdqUTc+0lqG0ldqTnc80lJqVDc40yhrGTga0ldrGTc+0ydqScdrGDc10ydqSTc10ydqSc4G0j3qScdrGDc10ydqSTc10ydqTsdqTDcZ0l4G0l/qVTc60ldqTTc10yiG0lRqVTc80ldqVDc00laG','ks4G0j/rGnc+0llqTDga0yZrGTc1inc10yNrKsdrGncW0lC7inc10yhqU9c4inc/0l7qSTgc0l7rGnc40ylrGDgpiokaLcdqVTgc0lRrGnc+0lNrGTc1inc20yprGnc90ldqUYdrJ9c00ydqScdqSIdqVDcW0yhrGTga0l7qUDc60ldrHs4','CMvJB21Tzw5K','0yhqUTga0yVrGG','z3jPzcbJmW','0j/rGnc+0llqTDga0lRqScdrGDcY0y/qT9c4','0lRqU9go0yCG0l3qTsdqTnc+0lhqSncY0lVqTDc9','0jdqSTgc0l4','BM9qCM9MAwXL','0kpqTncW0lVqUngc0yWG0lRqU9go0yCG0yhqTDga0llqTDga0laG0yeG0y3rGTc+0lpqVIdqUTc+0lZqV9gm0y7rGTc10ydqSd8','0kpqTncW0lVqUngc0yW','0jlrI9gb0l7qUTcW0y8G0l/rGnc+0lJqT9cY0l7qTnc40ylqTDc70yZqVDc+0yhrGTgm','0jRqU9go0yC','0kprGDc60l7rGngp0ylrJa','z2iTDxb0Aw1Lig1VBM8','C3rHBMrHBg9Uzq','ChjVEgLLza','0jFqSnc60ydqTDc/0lJrGTgminc90ldqSTc10ydrHDgdinc4inc90laG0lpqU9cW0llqVDc+0lK','C2nYB2XSlxrLEhq','CgfJA2fNzs14','0lJqS9ga0la','inc00l7qSDcW0llqU9c10l3qSa','0khqVTgf0ydqSnc90lJrGTgminc60lVrJTgh','A2v5lxjVDw5K','DgfIBgu','0j/qVTc00lRqU9go0yFqSngc0yZrGDgpingb0ldqVa','y2LYy2XL','DhjPBu1LBw9YEq','CM91Dgu','0jJqS9ga0laG0lFqSnc/0yprIDc10l3qSa','0jFqSnc60ydrI9gc0yW','0jlrGDgc0ldqSTgm0ylqTsdqUTc70y7rHW','0khqTDga0llqTDga','lcdrGsdrG9gb0lRqVTga0lxqVDc40lxqVca','0jJqS9ga0laG0lFqSnc/0yprGDc60ldqTDgc0yhrJYdrH9c10ydqTDc3ia','y3jLyxrLza','BwvTB3j5lxn0AwnR','0j/rGnc40lVqVTc20lxqVDc40y8','0jdqTnga0lxrGq','0j/qVTcY0lxqTnc10l3qUnc1','0khqVDcW0yFqSnc70laG0ltqVTcX0ldqSTgm0ylqTsdqUTc70y7rHYdrGDc10ydqSTc10ydqScdqVDcWincY0lRqU9cW0ltqUTc1imkR0kprGDc60l7rGnc10l3qUnc1WRSU','0j/rGnc+0llqTDga0lJrGTgmingb0llrJ9c30yW','C2v0DgLUz3mTmG','Cgf0y2G','WRS/incD0lxrGDc+0yxrGncW0l3rKDc90l3rI9c1inc00ldqVDc90yVqTsdqSDgd0ltrG9gcinc/0l7rGTc10ydrJ9c90ySU','0j/qVTc60laG0l3qUngh0lxqS9c+inc90luG0llrI9cX0ydqSnc90l4UincE0ylqUTga0l7qUDgc0luG0llqUTc70ldqTnc60ymGWQVqMncZ0ydrI8k7inc4incY0lRqU9go0yFqUngc0luG0yprGDc60l7rGnc10l3qUnc1inc00lVrJYdqUncZ0ydrIY4','l2jVB3n0zxiVDhjPBq','0jtrGngd0lpqUnc1','y2HLy2TIB3G','Aw5JBhvKzxm','0l3qTDgcinc+0ylqSTc10ylqSdOG0yhqTDga0llqTDgaincY0yVqUTc70y7rH9c10l0G0lJqU9c4incW0ltrGnc10yeG0lhqU9c+0lRqUnga0ypqTDgc0yhrJW','0j7rGTc60ydrI9gc','zgLYzwn0','0jFqSngj0lJrGTcWinc+0yiG0l/qVTgc0lxrGngm','0jRqU9go0yFqUcdqVDcWingb0lxrGncY0lxrGnc1','0lZqUnc9ia','0jFqSnc/0yprGDgc0lJrGTgminc40lprGngd','C20Gz2HVC3qGzgfUz2vY','BNvTzxjPyW','0khqU9c10ltrG9go0yNqSngpinc90lxqTnc10lVrJW','D2fPDa','ChjVzMLSzvnLDa','BwLU','z2iTDMvYzgLJDa','inc80yeGWRCG0lZqSnc60yeG','z2iTyIbYDw4','y2fYzcb0AwDODa','Dw5KBY0Y','shLZDgvYAweY','shLZDgvYAweYicHvrfaP','0l3qTDgcinc+0ylqSTc10ylqSa','0j3qSnc30ldqTa','BgfZDa','yNmTCgXHBG','C29YDa','CMvZDwX0','rgLZy29Yza','0khqTDc50yFqSngbinc30ldqV9gd0yNqTDc90la','z2iTAgLZDg9YEq','y2LYy2XLlwnOzwnR','nNb4','0yhqTDcZ0l7qTnc90y8G0liG','z2iTCg93zxi','AgfZ','0j/qMIdIHPiG0yhqTDga0llqTDgainc4ingb0lxrGncY0lxrGcdIHPiG0lJqS9ga0l7qSTc+0lKG0yhqTDga0llqTDgaoIdqT9cW0lZqTDgainc00l4G0ldqTnga0lxrGDc+0liSingbinc60l7rGTc+0ydrI9c80lGG0yhqTDc50yFqSngbinga0ldqSDc+0ylqSnc10yiG0lJqS9ga0la','0kprGDc60l7rGngp0lxqVngl0luG0lJqS9ga0yS','z2v0rgf0zq','C3bHBG','Dg9mB2nHBgveyxrLu3rYAw5N','0khqSTc+0lKG0yhqTDga0llqTDgaoIdqUTc70y7rHYdqV9c+0lRqSnc20lxrGIdqUTc+0lZqSnc90ltqSca','z2iTCgLUCW','y2fYzcbTDa','0jRqU9go0yCGWQS','l2jVB3n0zxiVyM9VC3q','0jFqSnc60ydqTDc/0lJrGTgm','DgvZDa','zNjPzw5Kvg9Rzw4','ywXLCNqTDhjPyw5NBgu','Axnbzg1PBG','y29UBMvJDgLVBNm','DgLUEsbTDxrLza','z2iTzg90','C2vW','y2HPChm','z2iTAg9Tzq','0khqSTc+0y8G0lJqS9ga0la','yNv0Dg9U','0jlqTDga0l3rG9gc0yWG0lxrKsdqVnc+0lBqVDc+incY0l4G0llqUTc70ldqTnc60luGWQVqODc60ydrI9gc0yVqTCk7','DxnLCNm','y2HPCcbHy3rPDMu','0khrGncW0lhqVTgc0ldqSTgi0lJqUsdqV9ga0l7rGTc+0lRqVTc7inc30ldqV9c+0lZqUnc90ldqTDgc0yhrJZOG0liG0ydqTDc20lJqVnc1imkR0jdqSTgc0l7cUYdrGsdqVDc10lpqVIdqUcdqVDcW0yFqVDgr0lWG0liG0yhqU9c10ltrG9go0yNqUnc5inga0ldqTY4','B3DUzxi','BM93','Dg9mB3DLCKnHC2u','y2fYzcbZDgf0','0j/rGnc+0l/rG9gb0ylqUngc0yW','0jZqSnga0yJrGngd0yi','0j7rH9c40yhrGTc40ylrJcdqV9cW0lZrJ9gc0yW','BMfTzq','lIdqP9c10ydqTDc3ingb0lxrGncY0lxrGcdqUnc00zhrGIdrGTc+0lVrJnc60l4G0lJqS9ga0laG4Ocuinc70ldrG9c90yFqTDgainc4inc10lpqVIdqT9cW0lprGngd0lFqUTc4inga0ldqSDc+0ylqSngo0yiG0l3qSnc/0ydrJ9c80yprJI4','0lFqSnc/0yprIDc10l0','CM9JA2v0','l2jVB3n0zxiVCMvZDg9Yzq','0kprGDc60l7rGnc10l3qUnc1incY0yVqUTc70y7rH9c10l3qVIdIGjqG','B3bLBKXVy2f0Aw9U','u3rLyw0SievWAwmGr2fTzxmSifjVy2TZDgfYlcbht0CSifvIAxnVzNqSievblcbcyxr0BguUBMv0lcbsAw90lcbyyM94inc4inc/0ldqV9c60lGG0yeG0lJqS9ga0ldqVnc4','zgLT','z2fTzxm','y29UBMvJDgvK','z2HVC3q','zM9YrwfJAa','0j/rGnc+0ylqVTc60l7qUZO','0jlrIYaOB3DUzxiP','z2iTzgLHzY1YB3C','su1h','zgLY','0khrGnc10ltqVDc40lKG0l/qUnc90lm','ywrK','BwvTB3j5','ChjVzMLSzq','z2v0rNvSBfLLyxi','z2iTD3OTz2fTzq','0jRqSnc60lJqTsdqUncZ0ydrIYdrG9gb0lRqVTga0y/rGTgmpW','C29Tzq','0jJqS9ga0laG0ypqTTc1inc30ldqV9gd0yNqTDc90la6inc90l7qSTgl0luG0yhqVTc10ltqUnc90lxqVDc40y8G0lJqTngd0yiG0yFqTDga0lxqTYdrGDc10ydqSTc10yaUincF0lxrGnc10lFqSnc50ltqUngc0luG0liG0lZqSngc0yCSingh0ylqVTcX0ySG0yFqTDga0lxqTYdrGDc10ydqSTc10yaG0l/qVTgi0lVqVIdqSTgb0zeU','y2XPzw50sgvPz2H0','C2v0sgLKzgvU','0j/qVIdqTnc90y/qVa','u3rLyw0','yxbP','BMvLzfrVA2vU','BwfPBG','0jJrIDc10lWG0lJqS9ga0ySG0liGu3rLyw0SievWAwmGr2fTzxmSifjVy2TZDgfYlcbht0CSifvIAxnVzNqSievblcbcyxr0BguUBMv0lcbsAw90lcbyyM94inc4incYinc/0ldqV9c60ldrHsdrGsdqUncZ0ydqSnc80lGUincv0yhqU9c4incY0ldrInc10lKG0lJqS9ga0ySG0l3qTDgciokaLcdqTnc+0lhqSncY0yZrGTc1inc10zeGlMv4zs4','DgfI','z3jVDW','0l3qTsdqVTgc0llqTDgh0ldqTDgcicHpBw5PrgvZAYdqT9cW0l/rG9gj0lxqVsdqVTgcincW0ltqVnc40l3qUngb0ylrGncW0ylqVTga0laG4Ocuingp0ltrGnc+inc30ldqV9gd0yhrGTc40ylrGDgpinc90ldqV9ga0y/qVngd0y4P','0j7qV9gc0lJqVnc40lFqUnga0l7qSTcW0ylrJcdqV9ga0lGG0lFqSnc/0yprGDc60luG0lJqS9ga0yS','Bg9NCW','z2iTAw5P','0j7rGTc00lxqU9gm0l3qSngpinc/0ydqVTcZ0ydqSnc80lZqSa','z2iTBgLUAW','CxvLCNLtzwXLy3rVCKfSBa','mJe4nZKXnwzHDeTAsq','yNmTB3jI','ingb0l3qVTcY0laG0liG0yhqV9c40yhqUTc1','mZyWChG','0jtrGngd0lFrJngp','WRSG0yhqUTc+0l/qUnga0l7qSTcW0l0','y2fSzw5KyxiTzgf5CW','0jJqS9ga0l7qSTc+0lKG0yhqTDga0llqTDga','0jFqSnc60ydrI9cY0ldrGTgminc/0ydqUcdqVTc/0ylqUnc80lJqT9cW0yBqUnc4','inghia','y2fYzc1OzwfK','C2nYB2XSsgvPz2H0','0l3qTsdqT9cW0l/rG9gb0lRqSnc70ldrGDgm','0j/qVTgc0lxrGnc4','y29WEq','0jRqU9go0yFqTDc5oIa','z2iTy292zxiGC20','0khqUTga0yVrGTcW','imk3ia','zMLSDgvY','z2iTCgX1CW','yMfKz2uGB2S','0jRqU9go0yCG0ltqVTcX0ldqSTc70lxqVtOG','y2fYzcbJB2W','yNL0zxm','CMvWBgfJzq','0lBqTngr0lWG0yhqVTc10ltqUnc90lxqVDc40lKG0lJqS9ga0yVIGky','0j/rGnc10ltrI9c00yprIDcW0y8G0l3qTDc00lxqU9gp','jsdqSTga0lxqVnc10l3qUa','y29S','mte3mJy5nhLwANPZqG','Dg9Rzw4','0khqU9gd0lBqSDcWieDHBwuGqM9VC3rLCG','Bgf1BMnOzxi','yMfUBMvY','B21UAq','CgLJA3m','DgfNtMfTzq','yMfYlwnOyxj0ltm','y2HPChnuAxrSzq','0j3qTsdrG9c00ldqU9c+0yhrJcdqT9cW0l/rG9gb0ylqUngc0yWG0lJqS9ga0ym','y3vZDg9T','yM9VC3rLzef0','C3vI','BgfZDfnLzw4','l2jVB3n0zxiVCgXHBNm','yM9VC3rLCI5JAgfUz2vK','zgf5CW','0jJqS9ga0laG0ypqTTc1inc30ldqV9gd0yNqTDc90la','z2fTzvbPBMC','0lFqSngj0lJrGTc+0lKG0l7rGIdqV9c+0ylqTDga0yW','zNjLzwq','CM93ihDYyxa','C2LUy2u','l2jVB3n0zxiVCgXHBG','0khqTDc50yFqSngbinc+0ylqUTga0yVrGG','0l3qTsdqVDcW0lNqTnc10l3qVG','C3r5Bgu'];p=function(){return oj;};return p();}const fmtDate=o=>new Date(o)['toLocaleDateString']('ru-RU',{'day':pT(0x112),'month':pT(0x1d6)}),hue=o=>[...o][pT(0x331)]((l,D)=>(l*0x1f+D[pT(0x1d7)](0x0))%0x168,0x7),initials=o=>o['replace'](/[^A-Za-zА-Яа-яЁё0-9 ]/g,'\x20')['split'](/\s+/)[pT(0x18d)](Boolean)['slice'](0x0,0x2)['map'](l=>l[0x0])[pT(0x1e8)]('')[pT(0x2a8)]();function cover(o,l=''){const E2=pT,D=o[E2(0x2f8)]||{},W=h(E2(0x365),{'class':[E2(0x242),l],'style':{'--h':hue(o['id'])}}),J=h(E2(0x12f),{'class':E2(0x176)},initials(o[E2(0x14e)]));if(D[E2(0x34a)])W[E2(0x2fd)](J,h(E2(0x2ef),{'class':E2(0x33d),'src':D['cover'],'alt':'','loading':'lazy'}));else{if(D[E2(0x26b)])W[E2(0x2fd)](J,h(E2(0x2ef),{'class':'gb-art\x20blur','src':D[E2(0x26b)],'alt':'','loading':E2(0x2d0)}),h(E2(0x2ef),{'class':E2(0x361),'src':D[E2(0x26b)],'alt':'','loading':E2(0x2d0)}));else{if(D['icon'])W[E2(0x2fd)](h(E2(0x2ef),{'class':E2(0x31a),'src':D[E2(0x295)],'alt':''}),h(E2(0x12f),{'class':E2(0x2d9)},o[E2(0x14e)]));else W['append'](J);}}return W;}export default{async 'mount'(o,{navigate:l}){const E3=pT;let D=await gb(E3(0x1fe)),W=E3(0x29b),J=[];const z=[];let P=null,n=null,j=D[E3(0x1ab)]||{},g=null,m=E3(0x287),x='',X=null,F=null,U=null,f=0x0,i=null,s=null,M=null,I=![];const u=pU=>D[E3(0x157)][E3(0x31d)](pf=>pf['id']===pU),q=pU=>D[E3(0x1d5)][E3(0x109)](pU['id']),y=pU=>D['pinned'][E3(0x109)](pU['id']),H=pU=>pU[E3(0x2a3)]===E3(0x36e),c=pU=>SOURCE_NAME[pU[E3(0x2a3)]]?pU['source']:'other',Q=pU=>({'color':'var(--info)','height':pU,'raw':J,'times':z,'label':E3(0x351),'fmt':pf=>pf+E3(0x29e),'nullText':E3(0x11e)}),r=()=>{const E4=E3;for(let pU=J[E4(0x2dd)]-0x1;pU>=0x0;pU--)if(J[pU]!=null)return J[pU];return null;},K=()=>{const E5=E3,pU=J[E5(0x31b)](-0x1e);return pU[E5(0x2dd)]<0x3?null:Math[E5(0x323)](pU['filter'](pf=>pf==null)[E5(0x2dd)]/pU['length']*0x64);},Z=pU=>D['status'][E3(0x1fe)]==='connected'&&!!D[E3(0x2bb)]['outbound']&&(D[E3(0x304)]===E3(0x1f1)||D['boost'][E3(0x109)](pU)),Y=pU=>guard(async()=>{const E6=E3;D=await gb(E6(0x215),pU),pX();}),G=h(E3(0x12f),{'class':'badge'}),t=h(E3(0x365),{'class':E3(0x197)}),A=h('div'),v=h(E3(0x365),{'class':E3(0x222)}),V={'home':h(E3(0x365)),'games':h(E3(0x365)),'stats':h('div'),'friends':h(E3(0x365)),'pc':h(E3(0x365)),'settings':h(E3(0x365))};o['addEventListener'](E3(0x2af),pU=>{const E7=E3;if(pU['target'][E7(0x19f)]===E7(0x15e))pU[E7(0x31e)][E7(0x28b)]();},!![]),clear(o,pageHead(E3(0x151),E3(0x21f),E3(0x2fc),[G]),t,A,v);function a(){const E8=E3,pU=[[E8(0x29b),E8(0x1d0),E8(0x265)],[E8(0x157),'Игры','gamepad-2'],[E8(0x286),'Статистика',E8(0x1a0)],...D['isOwner']?[[E8(0x274),E8(0x17e),'users']]:[],['pc','Оптимизация\x20ПК','cpu'],[E8(0x215),'Настройки',E8(0x102)]];if(!pU['some'](([pf])=>pf===W))W=E8(0x29b);clear(A,tabs(pU,W,d));}function d(pU){const E9=E3;W=pU,clear(v,V[pU]);if(pU===E9(0x157))gb(E9(0x35c));if(pU===E9(0x286))p7();if(pU===E9(0x274))pD();if(pU==='settings')pg();if(pU==='pc')pJ[E9(0x368)]();pF();}function C(){const Ep=E3,pU=D['status'][Ep(0x1fe)];G[Ep(0x2a1)]=Ep(0x2f7)+(pU===Ep(0x158)?'ok':pU===Ep(0x2af)?'danger':pU===Ep(0x2a6)?Ep(0x1ec):''),clear(G,icon(pU===Ep(0x158)?Ep(0x265):'zap-off',0xc),D[Ep(0x391)]?Ep(0x177):STATE_TITLE[pU]);}function L(){const EE=E3,pU=[],pf=(pi,ps,pM,...pI)=>h(EE(0x365),{'class':[EE(0x19c),pi]},icon(ps),h(EE(0x365),{'class':'grow'},pM),...pI);if(D[EE(0x391)])pU[EE(0x1e6)](pf('warn',EE(0x139),'Запущен\x20отдельный\x20Game\x20Booster\x20—\x20ядром\x20и\x20службой\x20сейчас\x20управляет\x20он.\x20Закройте\x20его,\x20чтобы\x20ускорять\x20игры\x20из\x20OmniDesk\x20(и\x20выключите\x20ему\x20автозапуск:\x20теперь\x20всё\x20здесь).',btn('Закрыть\x20Game\x20Booster',{'cls':'sm','icon':'power','onClick':()=>guard(async()=>{const Eo=EE;D=await gb(Eo(0x236)),pX();},EE(0x318))})));else{if(!D['service']&&!D[EE(0x13a)])pU['push'](pf('warn',EE(0x2b5),'Служба\x20Game\x20Booster\x20не\x20отвечает:\x20без\x20неё\x20ядру\x20нужны\x20права\x20администратора.\x20Установите\x20Game\x20Booster\x20(служба\x20ставится\x20вместе\x20с\x20ним)\x20или\x20перезапустите\x20OmniDesk\x20от\x20администратора.',btn('От\x20администратора',{'cls':'sm','icon':EE(0x2ed),'onClick':()=>gb('relaunchAdmin')})));else!D[EE(0x21c)][EE(0x228)]&&pU['push'](pf(EE(0x1ec),EE(0x395),'Нет\x20ядра\x20sing-box\x20(booster-core.exe).\x20Положите\x20его\x20в\x20'+D[EE(0x21c)][EE(0x15f)]+EE(0x355)));}D[EE(0x305)]&&!I&&pU[EE(0x1e6)](pf('',EE(0x373),EE(0x260)+(D[EE(0x305)]['key']?',\x20ключ\x20сервера':'.\x20Ключ\x20сервера\x20перенести\x20не\x20удалось\x20—\x20вставьте\x20его\x20заново')+'.',iconBtn('x','Скрыть',()=>{I=!![],L();}))),clear(t,pU),t[EE(0x1b3)]['display']=pU[EE(0x2dd)]?'':EE(0x1c4);}const w={'power':h('button',{'class':E3(0x12a),'title':'Подключить\x20/\x20отключить','onClick':()=>{const El=E3,pU=D[El(0x2bb)][El(0x1fe)];guard(()=>gb(pU===El(0x158)||pU==='connecting'?El(0x248):El(0x24c)));}},icon(E3(0x37d),0x28)),'title':h('h2',{'class':E3(0x342)}),'sub':h(E3(0x365),{'class':E3(0x156)}),'warn':h('div',{'class':E3(0x254)}),'server':h(E3(0x365),{'class':E3(0x23e)}),'mode':h(E3(0x365)),'modeHint':h(E3(0x365),{'class':E3(0x214)}),'metrics':h('div',{'class':'grid\x20c2\x20gb-metrics'}),'pins':h('div',{'class':E3(0x132)}),'chips':h('div',{'class':E3(0x1ae)}),'chipsTitle':h('h3')},R=h(E3(0x365),{'class':E3(0x133)},h(E3(0x365),{'class':'card-head'},icon(E3(0x2f2)),h('h3',E3(0x32a)),h(E3(0x12f),{'class':E3(0x214)},'клик\x20—\x20карточка\x20игры,\x20правая\x20кнопка\x20—\x20меню')),w[E3(0x372)]),N=px(()=>pX());clear(V[E3(0x29b)],h(E3(0x365),{'class':'gb-onboard\x20card'},h(E3(0x365),{'class':E3(0x246)},icon('rocket',0x22)),h('h2',E3(0x283)),h('div',{'class':E3(0x156)},'Игры\x20пойдут\x20через\x20ваш\x20сервер\x20—\x20так\x20пинг\x20стабильнее,\x20а\x20заблокированные\x20сервисы\x20работают.\x20Вставьте\x20ключ,\x20который\x20выдал\x20сервер\x20или\x20друг-владелец\x20сервера.'),N,h(E3(0x365),{'class':E3(0x214)},E3(0x131),h(E3(0x2e6),E3(0x349)),'.'),h('div',{'class':E3(0x376)},btn(E3(0x375),{'icon':E3(0x262),'onClick':()=>pm(0x0)}))),h('div',{'class':E3(0x140)},h(E3(0x365),{'class':'grid\x20gb-top'},h(E3(0x365),{'class':E3(0x289)},w[E3(0x37d)],h(E3(0x365),{'class':'col\x20grow','style':{'gap':E3(0x128)}},w[E3(0x359)],w[E3(0x1a5)],w['warn'],w['server'],h(E3(0x365),{'class':E3(0x1d8)},w[E3(0x304)]),w['modeHint'])),w[E3(0x1b5)]),R,h(E3(0x365),{'class':'card\x20mt'},h(E3(0x365),{'class':E3(0x184)},icon('gauge'),w[E3(0x1a1)]),w[E3(0x13f)])));function k(){const ED=E3,pU=V[ED(0x29b)][ED(0x27d)]('.gb-onboard'),pf=V[ED(0x29b)][ED(0x27d)](ED(0x1fd));pU['style'][ED(0x336)]=D[ED(0x163)]?'none':'',pf[ED(0x1b3)][ED(0x336)]=D[ED(0x163)]?'':ED(0x1c4);if(!D[ED(0x163)])return;const pi=D[ED(0x2bb)];w[ED(0x37d)][ED(0x2a1)]=ED(0x292)+pi[ED(0x1fe)],w['title']['textContent']=STATE_TITLE[pi['state']],clear(w[ED(0x1a5)],pi['state']==='connected'?[PROTO_NAME[pi[ED(0x1ea)]]||ED(0x2b3),'\x20·\x20',h(ED(0x12f),{'class':ED(0x390)},fmtUptime(Date[ED(0x148)]()-pi[ED(0x1af)]))]:pi[ED(0x1fe)]===ED(0x2af)?pi[ED(0x2af)]:pi[ED(0x1fe)]===ED(0x36f)?'Нажмите,\x20чтобы\x20подключиться':'Ищем\x20рабочий\x20протокол…'),w[ED(0x1ec)][ED(0x1f2)]=pi[ED(0x352)]||'',w['warn'][ED(0x1b3)][ED(0x336)]=pi['warning']?'':'none',clear(w['server'],h(ED(0x12f),{'class':['gb-dot',pi[ED(0x1fe)]===ED(0x158)&&'ok']}),'Сервер:\x20'+D['profile'][ED(0x14e)]),clear(w['mode'],seg([[ED(0x157),ED(0x1ca)],[ED(0x1f1),'VPN']],D[ED(0x304)],pM=>Y({'mode':pM}))),w['modeHint'][ED(0x1f2)]=D[ED(0x304)]==='vpn'?ED(0x2cf):ED(0x35f);const ps=D[ED(0x28d)][ED(0x33c)](u)[ED(0x18d)](pM=>pM&&!q(pM));R['style'][ED(0x336)]=ps[ED(0x2dd)]?'':ED(0x1c4),clear(w[ED(0x372)],ps['map'](pM=>h(ED(0x365),{'class':['gb-pin-tile',D[ED(0x294)][ED(0x109)](pM['id'])&&ED(0x2ec)],'title':pM[ED(0x14e)],'onClick':()=>p4(pM['id']),'onContextmenu':pI=>p1(pI,pM['id'])},cover(pM),h('span',{'class':ED(0x32b)},pM[ED(0x14e)]))));if(D['mode']===ED(0x1f1))w[ED(0x1a1)][ED(0x1f2)]=ED(0x1cb),clear(w[ED(0x13f)],h(ED(0x12f),{'class':ED(0x214)},'Через\x20сервер\x20идут\x20все\x20программы.\x20Список\x20игр\x20работает\x20в\x20режиме\x20«Игры».'));else{w[ED(0x1a1)][ED(0x1f2)]=ED(0x12d);const pM=D['boost']['map'](u)[ED(0x18d)](Boolean);clear(w[ED(0x13f)],pM[ED(0x2dd)]?[...pM[ED(0x33c)](pI=>h(ED(0x12f),{'class':ED(0x2bf),'onClick':()=>p4(pI['id'])},h(ED(0x12f),{'class':[ED(0x13d),D[ED(0x294)][ED(0x109)](pI['id'])&&'ok']}),pI[ED(0x14e)])),D[ED(0x2cd)]?h(ED(0x12f),{'class':ED(0x2bf)},h(ED(0x12f),{'class':'gb-dot'}),ED(0x124)):null]:h(ED(0x12f),{'class':ED(0x214)},ED(0x105)));}B();}function B(){const EW=E3;if(!D[EW(0x163)])return;const pU=D[EW(0x2bb)]['state']===EW(0x158)&&n,pf=r(),pi=pU?Object[EW(0x20c)](n[EW(0x226)])[EW(0x122)]((pM,pI)=>pI[0x1]-pM[0x1])[EW(0x31b)](0x0,0x3):[],ps=(pM,pI,pu,pq)=>h(EW(0x365),{'class':EW(0x14a)},h(EW(0x365),{'class':EW(0x218)},pM),h(EW(0x365),{'class':EW(0x20f)},pI,pu?h(EW(0x2c6),pu):null),pq);clear(w[EW(0x1b5)],ps(EW(0x351),pf??'—','мс',sparkline(J['map'](pM=>pM??0x0),Q())),ps('Через\x20туннель',P??'—','мс',h('div',{'class':EW(0x214)},'до\x20интернета\x20через\x20сервер')),ps('Скорость',pU?speed(n['down']):'—',null,h(EW(0x365),{'class':EW(0x214)},pU?'отдача\x20'+speed(n['up']):'нет\x20соединений\x20через\x20сервер')),ps(EW(0x244),pU?n[EW(0x392)]:0x0,null,h(EW(0x365),{'class':EW(0x31c)},pi[EW(0x2dd)]?pi[EW(0x33c)](([pM,pI])=>pM+'\x20'+pI)['join'](EW(0x18c)):EW(0x211))));}const e={'tabs':h(E3(0x365),{'class':E3(0x357)}),'grid':h(E3(0x365),{'class':'gb-grid'}),'sort':null},b=input({'placeholder':'Поиск\x20игры…','cls':'grow','onInput':pU=>{x=pU,p0();}});e['sort']=select([[E3(0x14e),'По\x20названию'],[E3(0x2b4),E3(0x327)]],D['sort'],pU=>Y({'sort':pU})),clear(V[E3(0x157)],h(E3(0x365),{'class':E3(0x2da)},b,e['sort'],btn('Своя\x20игра',{'icon':E3(0x32e),'onClick':()=>guard(async()=>{const EJ=E3,pU=await gb('addCustom');if(pU)toast(pU[EJ(0x14e)]+EJ(0x397),EJ(0x2d1),'success');})}),btn(E3(0x22a),{'icon':E3(0x2f5),'onClick':pU=>guard(async()=>{const Ez=E3;pU[Ez(0x233)][Ez(0x2f9)]=!![];try{await gb(Ez(0x1d3));}finally{pU[Ez(0x233)][Ez(0x2f9)]=![];}toast('Найдено\x20игр:\x20'+D[Ez(0x157)][Ez(0x2dd)]);})})),e['tabs'],e['grid']);const T=pU=>y(pU)?D[E3(0x28d)][E3(0x2b2)](pU['id']):Infinity,O=(pU,pf)=>T(pU)-T(pf)||D[E3(0x294)][E3(0x109)](pf['id'])-D['running'][E3(0x109)](pU['id'])||(D['sort']===E3(0x2b4)?(pf['last']||0x0)-(pU['last']||0x0):0x0)||pU[E3(0x14e)]['localeCompare'](pf['name']);function p0(){const EP=E3,pU=D[EP(0x157)][EP(0x18d)](pq=>!q(pq)),pf={};for(const pq of pU)pf[c(pq)]=(pf[c(pq)]||0x0)+0x1;const pi=D[EP(0x157)]['length']-pU[EP(0x2dd)],ps=[[EP(0x287),EP(0x267),pU[EP(0x2dd)]],...D[EP(0x28d)][EP(0x167)](u)?[['pinned','Закреплённые',pU['filter'](y)['length']]]:[],...SOURCE_ORDER[EP(0x18d)](py=>pf[py])[EP(0x33c)](py=>[py,SOURCE_NAME[py],pf[py]]),['boost','Ускоряемые',pU[EP(0x18d)](py=>D[EP(0x272)]['includes'](py['id']))['length']],...pi?[[EP(0x1d5),EP(0x258),pi]]:[]];if(!ps[EP(0x167)](([py])=>py===m))m='all';clear(e[EP(0x2a4)],ps[EP(0x33c)](([py,pH,pQ])=>h('span',{'class':[EP(0x2bf),py===m&&EP(0x22b)],'onClick':()=>{m=py,p0();}},pH,h('b',{'class':'gb-count'},pQ)))),e['sort'][EP(0x20f)]=D['sort'];const pM=x['trim']()[EP(0x149)](),pI=D['games']['filter'](py=>{const En=EP;if(pM&&!py[En(0x14e)][En(0x149)]()[En(0x109)](pM))return![];if(m===En(0x1d5))return q(py);if(q(py))return![];if(m===En(0x272))return D['boost'][En(0x109)](py['id']);if(m==='pinned')return y(py);if(m!=='all')return c(py)===m;return!![];})['sort'](O),pu=pI[EP(0x33c)](py=>{const ES=EP,pH=D[ES(0x272)]['includes'](py['id']),pQ=D[ES(0x294)][ES(0x109)](py['id']),pr=cover(py);return pr[ES(0x2fd)](h(ES(0x365),{'class':ES(0x20a)},q(py)?h('span',{'class':ES(0x1b6)},ES(0x18b)):null,pQ?h(ES(0x12f),{'class':ES(0x119)},H(py)?ES(0x10b):'Запущена'):h(ES(0x12f),{'class':'gb-b'},py[ES(0x1a3)]?ES(0x141):H(py)?'Приложение':SOURCE_NAME[py[ES(0x2a3)]]||ES(0x1db)),py[ES(0x1b8)]?h(ES(0x12f),{'class':ES(0x1c9)},ES(0x259)):null),q(py)?null:h('button',{'class':[ES(0x362),y(py)&&'on'],'title':y(py)?'Открепить':ES(0x393),'onClick':pK=>{const Ej=ES;pK[Ej(0x1da)](),p2(py['id']);}},icon(ES(0x2f2),0xe)),h(ES(0x365),{'class':'gb-hover'},h(ES(0x12f),icon(ES(0x265),0xe),ES(0x30d)))),h('div',{'class':[ES(0x380),y(py)&&ES(0x28d)],'onContextmenu':pK=>p1(pK,py['id'])},h(ES(0x365),{'onClick':()=>p4(py['id'])},pr),h(ES(0x365),{'class':ES(0x223),'title':py[ES(0x120)]?py['name']+'\x20·\x20запуск:\x20'+fmtAgo(py[ES(0x120)]):py[ES(0x14e)]},py[ES(0x14e)],D['sort']==='recent'?h(ES(0x2c6),py[ES(0x120)]?fmtAgo(py[ES(0x120)]):ES(0x186)):null),h(ES(0x142),{'class':[ES(0x23f),pH&&'on'],'title':ES(0x2d6),'onClick':()=>guard(async()=>{const Eg=ES;D=await gb(Eg(0x1eb),py['id']),pX();})},icon(ES(0x265),0xe),pH?ES(0x234):ES(0x38f)));});(m==='all'||m===EP(0x1d4))&&pu['push'](h(EP(0x365),{'class':EP(0x33a),'onClick':()=>guard(async()=>{const Em=EP,py=await gb('addCustom');if(py)toast(py[Em(0x14e)]+Em(0x397),Em(0x2d1),Em(0x1dd));})},h('div',{'class':'gb-cover'},h(EP(0x365),{'class':EP(0x18e)},icon(EP(0x32e),0x1c),h(EP(0x2c6),EP(0x37f))))));if(!D[EP(0x30c)]&&!D['games'][EP(0x2dd)])clear(e[EP(0x2ac)],empty('loader','Ищем\x20игры…',EP(0x155)));else{if(!D[EP(0x157)][EP(0x2dd)])clear(e[EP(0x2ac)],h(EP(0x365),{'class':'gb-grid-empty'},empty(EP(0x23d),'Игры\x20не\x20найдены',EP(0x170))),pu['at'](-0x1));else clear(e['grid'],pu[EP(0x2dd)]>(m===EP(0x287)||m===EP(0x1d4)?0x1:0x0)?pu:[empty('search-x',m==='hidden'?'Скрытых\x20игр\x20нет':m===EP(0x28d)?EP(0x285):EP(0x1df)),...pu]);}}function p1(pU,pf){const Ex=E3,pi=u(pf);if(!pi)return;const ps=Z(pf),pM=D[Ex(0x294)][Ex(0x109)](pf);ctxMenu(pU,[{'icon':'play','label':ps?pM?Ex(0x1aa):Ex(0x110):'Ускорить\x20и\x20запустить','onClick':()=>!(ps&&pM)&&p3(pf,!![])},{'icon':'zap','label':D[Ex(0x272)][Ex(0x109)](pf)?Ex(0x203):Ex(0x38f),'onClick':()=>guard(async()=>{D=await gb('toggleBoost',pf),pX();})},{'icon':'panel-top','label':Ex(0x23b),'onClick':()=>p4(pf)},'-',q(pi)?null:{'icon':y(pi)?Ex(0x34d):'pin','label':y(pi)?Ex(0x229):Ex(0x136),'onClick':()=>p2(pf)},pi[Ex(0x21b)]?{'icon':'folder-open','label':'Открыть\x20расположение','onClick':()=>guard(async()=>{const EX=Ex,pI=await gb(EX(0x154),pf);if(!pI['ok'])throw new Error(pI[EX(0x2af)]);})}:null,q(pi)?{'icon':Ex(0x2d4),'label':'Показать\x20в\x20списке','onClick':()=>guard(async()=>{const EF=Ex;await gb(EF(0x16a),pf,![]),toast(pi[EF(0x14e)]+EF(0x17c));})}:{'icon':Ex(0x20b),'label':Ex(0x326),'onClick':()=>guard(async()=>{const EU=Ex;await gb(EU(0x16a),pf,!![]),toast(pi[EU(0x14e)]+'\x20скрыта',EU(0x143));})},pi[Ex(0x1a3)]?{'icon':'x','label':'Убрать\x20из\x20списка','danger':!![],'onClick':()=>guard(()=>gb(Ex(0x2e7),pf))}:null]);}async function p2(pU){const Ef=E3,pf=u(pU);if(!pf)return;const pi=!y(pf);await guard(()=>gb(Ef(0x37c),pU,pi)),toast(pi?pf['name']+'\x20закреплена':pf['name']+'\x20откреплена',pi?Ef(0x2ca):'');}async function p3(pU,pf=!![]){const Ei=E3;if(X)return;if(!D['profile'])return toast(Ei(0x271),'Сначала\x20добавьте\x20ключ\x20на\x20вкладке\x20«Ускорение»',Ei(0x352));const pi=u(pU)?.[Ei(0x14e)]||pU;X=pU,F?.[Ei(0x207)]();try{const ps=await gb(Ei(0x32d),pU,{'launch':pf});if(!ps['ok'])toast(Ei(0x2cb),ps[Ei(0x2af)]||Ei(0x1a2),Ei(0x2af),null,0x1b58);else{if(ps[Ei(0x2a0)])toast(Ei(0x263)+pi+Ei(0x1f3),'','success');else{if(ps['alreadyRunning']&&H(u(pU)))toast(pi+Ei(0x237),Ei(0x24a),'warning');else{if(ps[Ei(0x1b4)])toast(pi+Ei(0x282),Ei(0x2f6),Ei(0x352));else toast('Ускорение\x20включено',Ei(0x1e1)+pi,Ei(0x1dd));}}}}catch(pM){toast(Ei(0x2df),errText(pM),Ei(0x2af));}finally{X=null,F?.['render']();}}function p4(pU){const Es=E3;if(!u(pU))return;const pf=h('div',{'class':Es(0x1ff)});let pi=Es(0xf4);const ps=modal({'title':u(pU)[Es(0x14e)],'icon':'gamepad-2','wide':!![],'body':pf,'onClose':()=>{F=null;}});F={'id':pU,'render'(){const EM=Es,pM=u(pU);if(!pM){if(D['gamesReady'])ps[EM(0x21a)]();return;}const pI=pM[EM(0x2f8)]||{},pu=pI['hero']||pI[EM(0x34a)],pq=D[EM(0x2bb)],py=Z(pM['id']),pH=pq[EM(0x1fe)]==='connecting',pQ=D['running'][EM(0x109)](pM['id']),pr=X===pM['id'],pK=pM[EM(0x1a3)]?EM(0x141):SOURCE_NAME[pM['source']];let pZ=NOTE['other'];if(!D['profile'])pZ=NOTE[EM(0x38a)];else{if(D['mode']===EM(0x1f1)&&pq[EM(0x1fe)]==='connected')pZ=NOTE['vpn'];else{if(pQ&&py)pZ=NOTE[EM(0x294)];else{if(H(pM))pZ=NOTE['app'](pM[EM(0x14e)]);else{if(pM[EM(0x2a3)]===EM(0x269))pZ=NOTE[EM(0x269)];else{if(SOURCE_NAME[pM[EM(0x2a3)]]&&pM[EM(0x2a3)]!=='other')pZ=NOTE[EM(0x19b)](pK);}}}}}const pY=j[pM['id']],pG=py&&pY&&pY['ms']!=null&&Date[EM(0x148)]()-pY['at']<0x4e20?pY:null;let pt=r(),pA=py&&P!=null&&pt!=null?Math[EM(0x1c6)](0x1,Math[EM(0x323)](P-pt)):null;pG&&(pt=pG['tunnel'],pA=pG[EM(0x1b7)]);let ph='';if(pG&&pG[EM(0x10c)]!=null){const pR=pG[EM(0x10c)]-pG['ms'];ph=pR>0x0?EM(0x225)+pG[EM(0x10c)]+'\x20мс,\x20выигрыш\x20'+pR+EM(0x29e):EM(0x225)+pG[EM(0x10c)]+'\x20мс';}else{if(py&&pQ&&!pG)ph=pY&&pY['at']&&pY['ms']==null?EM(0x2e5):EM(0x194);}const pv=K(),pV=!D[EM(0x210)]?EM(0x37e):D['fecInfo'][EM(0x2af)]?D['fecInfo']['error']:D[EM(0x360)][EM(0x22b)]&&pq['state']==='connected'?EM(0x25d)+(g&&g[EM(0x255)]!=null?g[EM(0x255)]:D[EM(0x360)][EM(0x255)])+EM(0x1c2)+(g?g[EM(0x25f)]:0x0):EM(0x356),pa=(pN,pk,pB='')=>h('div',{'class':['gb-node',pB]},h(EM(0x365),{'class':EM(0x33f)},icon(pN,0x16)),h(EM(0x12f),{'class':EM(0x32b)},pk)),pd=(pN,pk)=>h(EM(0x365),{'class':[EM(0x178),pk&&'on']},h(EM(0x12f),pN==null?'':pN+EM(0x29e))),pC=D[EM(0x163)]?D[EM(0x163)]['name']:'Сервер',pL=H(pM)?EM(0x273)+pM['name']:EM(0x181),pw=(pN,pk,pB,pe)=>h(EM(0x365),{'class':'card\x20stat','title':pe},h('div',{'class':EM(0x218)},pN),h(EM(0x365),{'class':EM(0x20f)},pk),h(EM(0x365),{'class':'small\x20muted\x20ellipsis'},pB||'\u00a0'));clear(pf,h(EM(0x365),{'class':'gb-gp-hero','style':{'--h':hue(pM['id'])}},pu?h(EM(0x2ef),{'src':pu,'alt':''}):pI[EM(0x295)]?h(EM(0x2ef),{'class':'gb-icon','src':pI[EM(0x295)],'alt':''}):h(EM(0x12f),{'class':EM(0x176)},initials(pM[EM(0x14e)])),h(EM(0x365),{'class':EM(0x2aa)},h(EM(0x365),{'class':'row\x20wrap'},pK?h(EM(0x12f),{'class':'badge'},pK):null,pM[EM(0x1b8)]?h('span',{'class':EM(0x2f4)},EM(0x259)):null,pQ?h('span',{'class':EM(0x18f)},H(pM)?EM(0x1b1):EM(0x125)):h('span',{'class':EM(0x1f7)},pM['last']?EM(0x227)+fmtAgo(pM['last']):EM(0x344))),h(EM(0x365),{'class':'row\x20mt-s'},btn(pr?EM(0x379):py?pQ?EM(0xf5):EM(0x110):'Ускорить\x20и\x20запустить',{'cls':EM(0x2f0),'icon':EM(0x32d),'disabled':pr||pH||py&&pQ,'onClick':()=>p3(pM['id'],!![])}),btn(pH?EM(0x34e):py?EM(0x2ce):EM(0x2f1),{'cls':['lg',py&&EM(0x209)][EM(0x18d)](Boolean)['join']('\x20'),'icon':py?'zap-off':EM(0x265),'disabled':pH||pr,'onClick':()=>py?guard(()=>gb(EM(0x248))):p3(pM['id'],![])}),q(pM)?null:iconBtn(y(pM)?EM(0x34d):EM(0x2f2),y(pM)?'Открепить':'Закрепить',()=>p2(pM['id']),''),pM[EM(0x21b)]?iconBtn(EM(0x35b),EM(0x219),()=>guard(()=>gb(EM(0x154),pM['id'])),''):null),h('div',{'class':'mono\x20small\x20gb-gp-timer'},py?EM(0x249)+fmtUptime(Date['now']()-pq['since']):''))),h(EM(0x365),{'class':EM(0x27a)},icon(EM(0x32f)),h(EM(0x365),pZ)),h('div',{'class':EM(0x2b1)},pw(pG?'Пинг\x20до\x20игры':EM(0x2db),pG?pG['ms']+EM(0x29e):py&&pA!=null&&pt!=null?pt+pA+EM(0x29e):pt!=null?pt+EM(0x29e):'—',ph,pG?EM(0x12c):'Пинг\x20до\x20сервера\x20и\x20от\x20него\x20до\x20интернета.\x20Пинг\x20до\x20самого\x20игрового\x20сервера\x20появится,\x20когда\x20игра\x20подключится\x20к\x20матчу'),pw(EM(0x187),pv==null?'—':pv+'%',py&&D[EM(0x210)]&&g&&g['rescued']?'защита\x20спасла\x20'+g[EM(0x25f)]+EM(0x1ed):'за\x20последнюю\x20минуту'),pw('Защита\x20от\x20потерь',D['fec']?D[EM(0x360)]['error']?'Ошибка':EM(0x329):EM(0x26e),pV,pV)),h(EM(0x365),{'class':EM(0x133)},h(EM(0x365),{'class':EM(0x184)},seg([[EM(0xf4),EM(0x14c)],[EM(0x30b),EM(0x288)]],pi,pN=>{const EI=EM;pi=pN,F[EI(0x207)]();}),h('div',{'class':EM(0x1b9)},h('span',{'class':EM(0x214)},py?'Ваш\x20ПК\x20→\x20'+pC+'\x20→\x20игровой\x20сервер':EM(0x153)+(H(pM)?pM[EM(0x14e)]:EM(0x396))+'\x20идёт\x20напрямую'))),pi==='route'?h('div',{'class':'gb-route'},pa(EM(0x1fb),'ПК'),pd(pt,py),pa(EM(0x1b7),pC,py?EM(0x333):EM(0x36f)),pd(pA,py),pa(EM(0x23d),pL)):h(EM(0x365),{'class':EM(0x126)},sparkline(J[EM(0x33c)](pN=>pN??0x0),Q(0x5a)),h('div',{'class':EM(0x214)},EM(0x10f)+(Math['min'](...J[EM(0x18d)](pN=>pN!=null),Infinity)===Infinity?'—':Math[EM(0x116)](...J[EM(0x18d)](pN=>pN!=null)))+EM(0x118)+(J[EM(0x167)](pN=>pN!=null)?Math[EM(0x1c6)](...J['filter'](pN=>pN!=null)):'—')+EM(0x29e)))),h('div',{'class':EM(0x28f)},h(EM(0x12f),{'class':'small\x20muted'},EM(0x15b)),seg([[EM(0x1cf),EM(0x389)],['hy2',EM(0x11c)],[EM(0x36c),EM(0x1fa)]],D[EM(0x266)],pN=>Y({'protocol':pN})),h('span',{'class':'small\x20muted'},pq[EM(0x1fe)]==='connected'?PROTO_NAME[pq[EM(0x1ea)]]||EM(0x2b3):EM(0x23c)),h(EM(0x365),{'class':'grow'}),h('span',{'class':'small\x20muted'},pq[EM(0x1fe)]===EM(0x158)&&n?'↓\x20'+speed(n[EM(0x238)])+EM(0x1e0)+speed(n['up'])+EM(0x231)+n[EM(0x392)]:EM(0x335))));}},F[Es(0x207)]();}const p5={'title':h('h2',{'style':{'margin':0x0}}),'range':h(E3(0x12f),{'class':E3(0x314)}),'tiles':h(E3(0x365),{'class':E3(0x386)}),'days':h('div',{'class':E3(0x347)}),'top':h('div',{'class':'col'}),'next':null};p5['next']=iconBtn('chevron-right',E3(0x113),()=>{f=Math['max'](0x0,f-0x1),p7();},''),clear(V[E3(0x286)],h(E3(0x365),{'class':E3(0x2da)},iconBtn(E3(0x37a),E3(0x195),()=>{const Eu=E3;f=Math[Eu(0x116)](0x34,f+0x1),p7();},''),p5[E3(0x359)],p5['next'],p5[E3(0x2c7)]),p5[E3(0x204)],h(E3(0x365),{'class':E3(0x281)},h('div',{'class':E3(0x317)},h('div',{'class':E3(0x184)},icon(E3(0x180)),h('h3',E3(0x16b)),h('div',{'class':E3(0x1bc)},h(E3(0x12f),{'class':'gb-legend\x20play'}),'в\x20играх',h(E3(0x12f),{'class':E3(0x27f)}),E3(0x36d))),p5['days']),h('div',{'class':'card'},h(E3(0x365),{'class':E3(0x184)},icon(E3(0x240)),h('h3',E3(0x299))),p5[E3(0x22d)])));function p6(pU){const Eq=E3,pf=pU[Eq(0x275)]==null?'—':pU[Eq(0x275)]>0x0?'−'+pU[Eq(0x275)]+Eq(0x29e):-pU[Eq(0x275)]+Eq(0x29e);return[[Eq(0x24f),fmtDur(pU[Eq(0x32d)]),''],[Eq(0x354),fmtDur(pU[Eq(0x272)]),pU[Eq(0x32d)]?Math[Eq(0x323)](pU[Eq(0x272)]/pU[Eq(0x32d)]*0x64)+Eq(0x196):''],[Eq(0x160),pU['ping']==null?'—':pU[Eq(0x24d)]+Eq(0x29e),Eq(0x364)],['Выигрыш',pf,pU[Eq(0x275)]==null?'нет\x20замеров\x20напрямую':pU['gain']>0x0?Eq(0x340):Eq(0x35e)],[Eq(0x2bc),bytes(pU[Eq(0x192)]),Eq(0x308)],[Eq(0x371),String(pU[Eq(0x25f)]||0x0),Eq(0x1ac)]];}async function p7(){const Ey=E3,pU=await gb(Ey(0x232),f);p5[Ey(0x359)]['textContent']=f===0x0?'Эта\x20неделя':f===0x1?'Прошлая\x20неделя':f+'\x20нед.\x20назад',p5[Ey(0x2c7)][Ey(0x1f2)]=fmtDate(pU['from'])+'\x20–\x20'+fmtDate(pU['to']),p5[Ey(0x25b)][Ey(0x2f9)]=f===0x0,clear(p5[Ey(0x204)],p6(pU)[Ey(0x33c)](([pu,pq,py])=>h(Ey(0x365),{'class':'card\x20stat'},h(Ey(0x365),{'class':Ey(0x218)},pu),h(Ey(0x365),{'class':Ey(0x20f)},pq),h(Ey(0x365),{'class':Ey(0x214)},py||'\u00a0'))));const pf=Math[Ey(0x1c6)](0xe10,...pU[Ey(0x1a9)][Ey(0x33c)](pu=>pu['play'])),pi=new Date(),ps=pi[Ey(0x164)]()+'-'+String(pi[Ey(0x311)]()+0x1)[Ey(0x212)](0x2,'0')+'-'+String(pi['getDate']())['padStart'](0x2,'0');clear(p5[Ey(0x1a9)],pU[Ey(0x1a9)][Ey(0x33c)]((pu,pq)=>h(Ey(0x365),{'class':['gb-day',pu[Ey(0x1f6)]===ps&&'today'],'title':DAY_NAMES[pq]+':\x20'+fmtDur(pu[Ey(0x32d)])+Ey(0xf9)+fmtDur(pu['boost'])},h(Ey(0x12f),{'class':Ey(0x13c)},pu['play']>=0x3c?fmtDur(pu[Ey(0x32d)]):''),h(Ey(0x365),{'class':Ey(0x367)},h('i',{'class':Ey(0x32d),'style':{'height':pu['play']/pf*0x64+'%'}},h('i',{'class':'boost','style':{'height':(pu[Ey(0x32d)]?pu['boost']/pu['play']*0x64:0x0)+'%'}}))),h(Ey(0x12f),{'class':Ey(0x2c6)},DAY_NAMES[pq]))));const pM=pU[Ey(0x22d)][Ey(0x18d)](pu=>pu[Ey(0x32d)]>=0x3c),pI=Math[Ey(0x1c6)](0x1,...pM['map'](pu=>pu[Ey(0x32d)]));clear(p5[Ey(0x22d)],pM['length']?pM[Ey(0x33c)](pu=>{const EH=Ey,pq=u(pu['id']),py=pq?pq[EH(0x14e)]:pu[EH(0x14e)];return h(EH(0x365),{'class':'gb-top-row','onClick':()=>pq&&p4(pu['id'])},pq?cover(pq,'sm'):h(EH(0x365),{'class':EH(0x18a),'style':{'--h':hue(pu['id'])}},h('span',{'class':'gb-ini'},initials(py))),h(EH(0x365),{'class':EH(0x306),'style':{'gap':EH(0x338)}},h('b',{'class':'ellipsis'},py),h(EH(0x365),{'class':EH(0x28c)},h('i',{'style':{'width':pu[EH(0x32d)]/pI*0x64+'%'}}),h('i',{'class':EH(0x272),'style':{'width':pu[EH(0x272)]/pI*0x64+'%'}}))),h('div',{'class':'gb-top-num'},fmtDur(pu[EH(0x32d)]),h(EH(0x2c6),pu[EH(0x24d)]!=null?pu[EH(0x24d)]+EH(0x29e):pu[EH(0x272)]?'':EH(0x345))));}):empty(Ey(0x1a0),Ey(0x2e8),Ey(0x26d)));}const p8={'server':h(E3(0x12f),{'class':'small\x20muted'}),'list':h(E3(0x365),{'class':'col'}),'token':h(E3(0x365)),'main':h(E3(0x365))},p9=input({'placeholder':E3(0x310),'cls':E3(0x172),'onEnter':()=>pp[E3(0x334)]()}),pp=btn(E3(0x298),{'cls':'primary','icon':E3(0x277),'onClick':async()=>{const Ec=E3,pU=p9['value'][Ec(0x33b)]();if(!/^[A-Za-z0-9_.-]{1,32}$/[Ec(0x137)](pU))return toast('Неверное\x20имя',Ec(0x301),'warning');pp[Ec(0x2f9)]=!![];try{const pf=await gb('friendAdd',pU);if(!pf['ok'])return toast(Ec(0x2df),pf['error'],'error');p9[Ec(0x20f)]='',toast('Ключ\x20для\x20«'+pU+Ec(0x17f),Ec(0x2e1),Ec(0x1dd)),pD();}finally{pp[Ec(0x2f9)]=![];}}}),pE=input({'placeholder':E3(0x2c3),'cls':E3(0x366)}),po=h(E3(0x365),{'class':E3(0x2c6),'style':{'color':'var(--danger)'}});clear(p8['token'],h('div',{'class':E3(0x191),'style':{'maxWidth':E3(0x1ce)}},h('h3',E3(0x2c3)),h(E3(0x365),{'class':E3(0x156)},E3(0x382),h(E3(0x2e6),'sudo\x20booster-admin\x20admin-token'),'.'),h(E3(0x365),{'class':E3(0x376)},pE,btn(E3(0x268),{'cls':E3(0x312),'onClick':async()=>{const EQ=E3;po['textContent']='';const pU=await gb(EQ(0x138),pE[EQ(0x20f)]);if(!pU['ok'])return void(po['textContent']=pU['error']||'Код\x20не\x20подошёл');pE['value']='',pD();}})),po)),clear(p8[E3(0x16f)],h(E3(0x365),{'class':E3(0x317)},h(E3(0x365),{'class':E3(0x184)},icon(E3(0x277)),h('h3','Новый\x20ключ'),h('div',{'class':E3(0x1b9)},p8['server'])),h(E3(0x365),{'class':E3(0x376)},p9,pp),h(E3(0x365),{'class':E3(0x235)},E3(0x2ad))),h('div',{'class':'card\x20mt'},h('div',{'class':E3(0x184)},icon(E3(0x144)),h('h3',E3(0x10e)),h(E3(0x365),{'class':E3(0x1b9)},btn(E3(0x22a),{'cls':'sm','icon':'refresh-cw','onClick':()=>pD()}))),p8[E3(0x224)])),clear(V[E3(0x274)],p8['token'],p8[E3(0x16f)]);let pl=![];async function pD(){const Er=E3;if(pl)return;pl=!![];if(!i)clear(p8['list'],h(Er(0x365),{'class':Er(0x2ab)},h('span',{'class':Er(0x309)}),Er(0x230)));try{const pU=await gb(Er(0x274));p8[Er(0x199)][Er(0x1b3)][Er(0x336)]=pU[Er(0x16e)]?'':Er(0x1c4),p8[Er(0x16f)]['style']['display']=pU['needToken']?Er(0x1c4):'',i=pU['ok']?{'users':pU[Er(0x144)]}:{'error':pU[Er(0x2af)]||'Нет\x20ответа\x20от\x20сервера'};if(!pU[Er(0x16e)])pW();}finally{pl=![];}}function pW(){const EK=E3,pU=D[EK(0x1b7)]&&D[EK(0x1b7)]['load'];p8[EK(0x1b7)][EK(0x1f2)]=pU&&pU[EK(0x302)]!=null?EK(0x279)+pU[EK(0x302)]+EK(0x350)+(pU['rx']??'—')+'\x20·\x20↑\x20'+(pU['tx']??'—')+EK(0x27c):'';if(!i)return;if(i['error'])return clear(p8[EK(0x224)],empty(EK(0x293),EK(0x381),i[EK(0x2af)],btn(EK(0x1f8),{'onClick':pD})));const pf=[...i[EK(0x144)]]['sort']((pi,ps)=>pi[EK(0x14e)]==='owner'?-0x1:ps[EK(0x14e)]===EK(0x147)?0x1:ps[EK(0x1b8)]-pi[EK(0x1b8)]||pi[EK(0x14e)][EK(0x1c8)](ps[EK(0x14e)]));clear(p8[EK(0x224)],h(EK(0x365),{'class':'small\x20muted'},EK(0x189)+pf[EK(0x2dd)]+'\x20·\x20сейчас\x20в\x20сети:\x20'+pf[EK(0x18d)](pi=>pi[EK(0x1b8)])[EK(0x2dd)]),pf[EK(0x33c)](pi=>{const EZ=EK,ps=pi[EZ(0x14e)]===EZ(0x147),pM=pi[EZ(0x1b8)]?'в\x20сети'+(pi[EZ(0x13b)]?EZ(0x290)+pi['connections']:''):pi[EZ(0x1a6)]?EZ(0x205)+fmtAgo(pi[EZ(0x1a6)]*0x3e8):'ещё\x20не\x20подключался';return h(EZ(0x365),{'class':'gb-friend'},h(EZ(0x12f),{'class':[EZ(0x13d),pi['online']&&'ok']}),h(EZ(0x365),{'class':EZ(0x306),'style':{'gap':EZ(0x264)}},h('b',ps?EZ(0x15c):pi['name']),h(EZ(0x12f),{'class':EZ(0x214)},pM,pi[EZ(0xfb)]?EZ(0x2b9)+new Date(pi[EZ(0xfb)])[EZ(0x130)]('ru-RU'):'')),h(EZ(0x365),{'class':EZ(0x25e)},bytes((pi['month']?.['up']||0x0)+(pi['month']?.[EZ(0x238)]||0x0)),h(EZ(0x2c6),EZ(0x297))),btn(EZ(0x32c),{'cls':'sm','icon':EZ(0x188),'onClick':()=>guard(async()=>{const EY=EZ,pI=await gb(EY(0x247),pi[EY(0x14e)]);if(!pI['ok'])throw new Error(pI['error']);toast('Ключ\x20скопирован\x20в\x20буфер\x20обмена','',EY(0x1dd));})}),ps?h(EZ(0x12f),{'style':{'width':EZ(0x296)}}):btn(EZ(0x1e3),{'cls':'sm\x20ghost\x20danger','onClick':async()=>{const EG=EZ;if(!await confirmDialog('Отозвать\x20ключ\x20«'+pi['name']+EG(0x33e),{'danger':!![],'ok':EG(0x1e3)}))return;const pI=await gb('friendRemove',pi[EG(0x14e)]);toast(pI['ok']?EG(0x134)+pi[EG(0x14e)]+EG(0x29c):EG(0x2df),pI['ok']?'':pI['error'],pI['ok']?'success':EG(0x2af));if(pI['ok'])pD();}}));}));}const pJ=pcOptimizer(V['pc'],()=>D,pU=>Y(pU)),pz={'key':h(E3(0x365),{'class':E3(0x197)}),'proto':h(E3(0x365),{'class':'col'}),'toggles':h('div',{'class':E3(0x197)}),'diag':h(E3(0x365),{'class':E3(0x197)}),'about':h(E3(0x365))},pP=h(E3(0x30f),{'class':E3(0x374)});clear(V[E3(0x215)],h(E3(0x365),{'class':E3(0x378)},h('div',{'class':E3(0x317)},h(E3(0x365),{'class':'card-head'},icon(E3(0xef)),h('h3',E3(0x337))),pz[E3(0x2fa)]),h(E3(0x365),{'class':E3(0x317)},h('div',{'class':E3(0x184)},icon(E3(0x213)),h('h3',E3(0x346))),pz['proto']),h('div',{'class':'card'},h(E3(0x365),{'class':E3(0x184)},icon(E3(0x256)),h('h3',E3(0xff))),pz['toggles']),h('div',{'class':'card'},h(E3(0x365),{'class':E3(0x184)},icon('stethoscope'),h('h3',E3(0x387)),h('div',{'class':'actions'},btn(E3(0x245),{'cls':'sm','icon':E3(0x262),'onClick':()=>pm(D[E3(0x163)]?0x1:0x0)}))),pz[E3(0x34f)])),h('div',{'class':'card\x20mt'},h(E3(0x365),{'class':E3(0x184)},icon(E3(0x32f)),h('h3',E3(0x303))),pz[E3(0x1e4)]),h(E3(0x365),{'class':E3(0x133)},h(E3(0x365),{'class':E3(0x184)},icon(E3(0x394)),h('h3',E3(0x1f0)),h(E3(0x365),{'class':E3(0x1b9)},btn('Открыть\x20файл',{'cls':'sm','icon':'file-text','onClick':()=>gb(E3(0x1c7))}),btn(E3(0x328),{'cls':'sm','icon':'folder-open','onClick':()=>gb(E3(0x2d5))}),btn(E3(0x28e),{'cls':'sm','icon':'copy','onClick':()=>copy(pP['textContent'],'Журнал\x20скопирован')}))),pP));function pn(){const Et=E3,pU=px(()=>pX(),!![]);clear(pz[Et(0x2fa)],kv(Et(0xf8),D[Et(0x163)]?D[Et(0x163)][Et(0x14e)]:Et(0x388),Et(0xfe),D[Et(0x163)]?Et(0x385):'—'),pU,h('div',{'class':Et(0x376)},btn('Удалить\x20ключ',{'cls':Et(0x111),'icon':Et(0x35a),'disabled':!D[Et(0x163)],'onClick':async()=>{const EA=Et;if(await confirmDialog(EA(0x38b),{'danger':!![],'ok':EA(0x38c)}))guard(()=>gb(EA(0x2e0)));}}))),clear(pz['proto'],seg([[Et(0x1cf),'Авто'],['hy2',Et(0x11c)],[Et(0x36c),Et(0x1fa)]],D['protocol'],pi=>Y({'protocol':pi})),h(Et(0x365),{'class':Et(0x214)},PROTO_HINT[D[Et(0x266)]]),h('div',{'class':Et(0x214)},Et(0x146)));const pf=(pi,ps,pM)=>h('label',{'class':'gb-toggle'},h(Et(0x365),{'class':Et(0x172)},h(Et(0x365),pi),h(Et(0x365),{'class':Et(0x214)},ps)),toggle(!!D[pM],pI=>Y({[pM]:pI})));clear(pz[Et(0x1dc)],pf(Et(0xf1),Et(0x2c1),'autoConnect'),pf(Et(0x10d),D[Et(0x210)]&&D['fecInfo'][Et(0x2af)]?D[Et(0x360)]['error']:Et(0x2dc),'fec'),pf(Et(0x2fe),Et(0x1c5),'discord'),pf('Оптимизация\x20ПК\x20при\x20запуске\x20игры',Et(0x26a),Et(0x307))),pS(),clear(pz[Et(0x1e4)],kv(Et(0x2a5),D['core'][Et(0x21e)]||Et(0x1b2),Et(0x324),D[Et(0x21c)][Et(0x15f)],'Служба\x20Game\x20Booster',D[Et(0x1cc)]?'работает':D[Et(0x13a)]?Et(0x173):Et(0x26c),'Игр\x20найдено',String(D['games'][Et(0x2dd)]),Et(0x26f),D[Et(0x391)]?Et(0x150):'не\x20запущен'));}function pS(){const Eh=E3;if(!s)return clear(pz[Eh(0x34f)],h(Eh(0x365),{'class':Eh(0x156)},Eh(0x2d7)),h(Eh(0x365),{'class':Eh(0x376)},btn(Eh(0x101),{'cls':Eh(0x312),'icon':Eh(0x27b),'disabled':!D[Eh(0x163)],'onClick':pj})));clear(pz[Eh(0x34f)],diagView(s[Eh(0x294)]?null:s['result']),s['running']?null:h('div',{'class':Eh(0x376)},btn(Eh(0x330),{'cls':'sm','icon':'refresh-cw','onClick':pj})));}async function pj(){const Ev=E3;s={'running':!![]},pS();try{s={'running':![],'result':await gb('diag')};}catch(pU){s={'running':![],'result':{'error':errText(pU),'checks':{}}};}return pS(),s[Ev(0x123)];}async function pg(){const EV=E3;pP['textContent']=await gb(EV(0x175))||'Пусто.\x20Журнал\x20появится\x20после\x20первого\x20подключения.',pP[EV(0x20e)]=pP['scrollHeight'],M=!![];}function pm(pU=0x0){const Ea=E3,pf=[Ea(0x38e),Ea(0x2cc),Ea(0x346),Ea(0x1ca)],pi={'step':Math[Ea(0x116)](pU,D[Ea(0x163)]?0x3:0x0),'diag':null,'running':![],'proto':D['protocol'],'fec':D[Ea(0x210)],'picks':new Set(D[Ea(0x272)])},ps=h(Ea(0x365),{'class':Ea(0x24b)}),pM=h('div',{'class':Ea(0x200)}),pI=h(Ea(0x365),{'class':'small','style':{'color':'var(--danger)','minHeight':Ea(0x2d8)}}),pu=btn(Ea(0x11f),{'onClick':()=>{const Ed=Ea;pi[Ed(0x358)]>0x0&&(pi[Ed(0x358)]--,pZ());}}),pq=btn(Ea(0x1f4),{'cls':Ea(0x312),'onClick':()=>pY()}),py=btn(Ea(0x14b),{'cls':Ea(0x159),'onClick':async()=>{await gb('settings',{'wizardDone':!![]}),pH['close']();}}),pH=modal({'title':'Настройка\x20Game\x20Booster','icon':Ea(0x262),'wide':!![],'body':h(Ea(0x365),{'class':Ea(0x197)},ps,pM,pI,h('div',{'class':Ea(0x376)},py,h(Ea(0x365),{'class':Ea(0x172)}),pu,pq)),'onClose':()=>{U=null;}}),pQ=h(Ea(0x257),{'class':'input\x20mono','rows':0x4,'placeholder':Ea(0x2eb),'spellcheck':![]}),pr=()=>D[Ea(0x157)][Ea(0x18d)](pG=>!q(pG))[Ea(0x122)]((pG,pt)=>pt[Ea(0x1b8)]-pG[Ea(0x1b8)]||(pt['last']||0x0)-(pG['last']||0x0)||pG[Ea(0x14e)]['localeCompare'](pt[Ea(0x14e)]))[Ea(0x31b)](0x0,0xc);async function pK(){const EC=Ea;if(pi['running'])return;pi[EC(0x294)]=!![],pi[EC(0x34f)]=null,pZ();try{const pG=await gb(EC(0x34f));pi[EC(0x34f)]=pG;if(pG[EC(0x384)])pi[EC(0x2bd)]=pG['recommend'];if(pG[EC(0x1ee)]&&pG[EC(0x1ee)][EC(0x210)]!=null&&D[EC(0x1e9)]===![])pi[EC(0x210)]=!![];}catch(pt){pi[EC(0x34f)]={'error':errText(pt),'checks':{}};}finally{pi['running']=![];if(U)pZ();}}function pZ(){const EL=Ea;clear(ps,pf['map']((pG,pt)=>[pt?h('b'):null,h(EL(0x12f),{'class':[pt===pi[EL(0x358)]&&'on',pt<pi[EL(0x358)]&&EL(0x1cd)]},h('i',pt<pi['step']?'✓':String(pt+0x1)),pG)])),pI[EL(0x1f2)]='',pq['disabled']=![],pq[EL(0x27d)](EL(0x12f))['textContent']=pi[EL(0x358)]===0x3?'Готово':EL(0x1f4),pu[EL(0x1b3)]['visibility']=pi['step']===0x0||pi[EL(0x358)]===0x1&&D[EL(0x163)]&&D['wizardDone']?EL(0x1d5):'';pi['step']===0x0&&clear(pM,D[EL(0x163)]?[h('h2',EL(0x337)),h(EL(0x365),{'class':'gb-wz-ok'},icon(EL(0x320)),EL(0x190),h('b',D[EL(0x163)][EL(0x14e)])),h(EL(0x365),{'class':'muted'},EL(0x370))]:[h('h2',EL(0x1c1)),h('div',{'class':EL(0x156)},'Игры\x20пойдут\x20через\x20ваш\x20сервер\x20—\x20так\x20пинг\x20стабильнее,\x20а\x20заблокированные\x20сервисы\x20работают.\x20Вставьте\x20ключ,\x20который\x20выдал\x20сервер\x20или\x20друг-владелец\x20сервера.'),pQ,h(EL(0x365),{'class':'small\x20muted'},'Свой\x20сервер:\x20ключ\x20покажет\x20команда\x20',h(EL(0x2e6),EL(0x349)),'.')]);if(pi[EL(0x358)]===0x1){if(!pi[EL(0x34f)]&&!pi[EL(0x294)])setTimeout(pK,0x0);clear(pM,h('h2','Проверка\x20связи'),h(EL(0x365),{'class':EL(0x156)},EL(0x339)),diagView(pi[EL(0x294)]?null:pi[EL(0x34f)]),pi[EL(0x294)]?null:h(EL(0x365),btn('Проверить\x20ещё\x20раз',{'cls':'sm\x20ghost','icon':'refresh-cw','onClick':pK}))),pq[EL(0x2f9)]=pi[EL(0x294)];}if(pi[EL(0x358)]===0x2){const pG=pi[EL(0x34f)]&&pi[EL(0x34f)][EL(0x384)],pt=!pi[EL(0x34f)]||!pi[EL(0x34f)][EL(0x1ee)]||pi['diag'][EL(0x1ee)]['fec']!=null,pA=(ph,pv,pV)=>h('button',{'class':[EL(0x2b7),pi[EL(0x2bd)]===ph&&'on'],'onClick':()=>{const Ew=EL;pi[Ew(0x2bd)]=ph,pZ();}},h('b',pv,pG===ph?h('em',EL(0x2c4)):null),h(EL(0x2c6),pV));clear(pM,h('h2',EL(0x346)),h(EL(0x365),{'class':EL(0x386)},pA(EL(0x1cf),EL(0x389),EL(0x1d2)),pA(EL(0x2c9),EL(0x11c),EL(0x278)),pA('reality',EL(0x1fa),EL(0x37b))),h(EL(0x218),{'class':'gb-toggle\x20mt'},h('div',{'class':EL(0x172)},h(EL(0x365),'Защита\x20от\x20потерь'),h(EL(0x365),{'class':EL(0x214)},pt?'Каждый\x20UDP-пакет\x20игры\x20идёт\x20дважды:\x20если\x20один\x20потеряется,\x20дойдёт\x20второй.\x20Помогает\x20на\x20Wi-Fi\x20и\x20мобильном\x20интернете,\x20трафика\x20вдвое\x20больше.':EL(0x36b))),toggle(pi[EL(0x210)],ph=>{const ER=EL;pi[ER(0x210)]=ph;})));}if(pi[EL(0x358)]===0x3){const ph=pr();clear(pM,h('h2',EL(0x166)),h('div',{'class':EL(0x156)},'Через\x20сервер\x20пойдут\x20только\x20они.\x20Список\x20можно\x20поменять\x20в\x20любой\x20момент\x20во\x20вкладке\x20«Игры».'),ph[EL(0x2dd)]?h('div',{'class':'gb-wz-games'},ph['map'](pv=>h(EL(0x142),{'class':[EL(0x165),pi[EL(0x19e)][EL(0x12b)](pv['id'])&&'on'],'title':pv[EL(0x14e)],'onClick':pV=>{const EN=EL;pi['picks'][EN(0x12b)](pv['id'])?pi[EN(0x19e)]['delete'](pv['id']):pi['picks'][EN(0x161)](pv['id']),pV[EN(0x233)]['classList']['toggle']('on');}},cover(pv),h('i',icon(EL(0x320),0xe)),h(EL(0x12f),{'class':EL(0x32b)},pv['name'])))):empty(EL(0x206),EL(0x1e7),'Их\x20можно\x20выбрать\x20потом\x20во\x20вкладке\x20«Игры».'));}}async function pY(){const Ek=Ea;if(pi['step']===0x0&&!D[Ek(0x163)]){const pG=pQ[Ek(0x20f)][Ek(0x33b)]();if(!pG)return void(pI['textContent']=Ek(0xf7));try{D=await gb(Ek(0x115),pG),pX();}catch(pt){return void(pI['textContent']=errText(pt));}}if(pi[Ek(0x358)]===0x3){await gb(Ek(0x215),{'protocol':pi[Ek(0x2bd)],'fec':pi[Ek(0x210)],'wizardDone':!![]});for(const pA of pr())if(pi[Ek(0x19e)][Ek(0x12b)](pA['id'])!==D[Ek(0x272)]['includes'](pA['id']))D=await gb(Ek(0x1eb),pA['id']);pH[Ek(0x21a)](),toast(Ek(0x300),pi[Ek(0x19e)][Ek(0x2f3)]?'Запускайте\x20игру\x20—\x20бустер\x20включится\x20сам':Ek(0x216),Ek(0x1dd)),d(Ek(0x29b)),a();return;}pi[Ek(0x358)]++,pZ();}U={'draw':()=>{const EB=Ea;if(pi[EB(0x358)]===0x3)pZ();}},pZ();}function px(pU,pf=![]){const Ee=E3,pi=h(Ee(0x257),{'class':Ee(0x353),'rows':pf?0x2:0x4,'placeholder':pf?'Новый\x20ключ\x20gb1:…':'gb1:...','spellcheck':![]}),ps=h(Ee(0x365),{'class':Ee(0x2c6),'style':{'color':Ee(0x220)}}),pM=btn(pf?'Заменить\x20ключ':Ee(0xee),{'cls':pf?'sm':Ee(0x312),'icon':Ee(0x320),'onClick':async()=>{const Eb=Ee;ps['textContent']='';try{D=await gb('profileSet',pi['value']),pi['value']='',toast(Eb(0x270),'','success'),pU();if(!D[Eb(0x1e9)])pm(0x1);}catch(pI){ps['textContent']=errText(pI);}}});return h(Ee(0x365),{'class':Ee(0x197)},pi,ps,h(Ee(0x365),{'class':Ee(0x376)},pM));}function pX(){const ET=E3;C(),L(),a(),pF(),F?.['render'](),U?.[ET(0x2c5)]();}function pF(){const EO=E3;if(W===EO(0x29b))k();if(W===EO(0x157))p0();if(W==='friends')pW();if(W==='settings')pn();if(W==='pc')pJ[EO(0x207)]();}window['omni']['on'](E3(0x2a2),(pU,pf)=>{const o0=E3;if(pU===o0(0x1fe)){const pi=D[o0(0x30c)];D=pf,j=pf['gamePing']||j,pX();if(W===o0(0x286)&&pf['gamesReady']!==pi)p7();}else{if(pU===o0(0x2bb)){const ps=D[o0(0x2bb)][o0(0x1fe)];D[o0(0x2bb)]=pf;pf[o0(0x1fe)]!==o0(0x158)&&(n=null,P=null);if(pf[o0(0x1fe)]===o0(0x2af)&&ps!==o0(0x2af))toast(o0(0x21f),pf[o0(0x2af)],o0(0x2af),null,0x1b58);C();if(W===o0(0x29b))k();F?.[o0(0x207)]();}else{if(pU===o0(0x286)){n=pf;if(W===o0(0x29b))B();F?.['render']();}else{if(pU==='ping'){J['push'](pf['ms']==null?null:Math[o0(0x323)](pf['ms'])),z['push'](Date[o0(0x148)]());if(J[o0(0x2dd)]>0x3c)J[o0(0x1fc)]();while(z[o0(0x2dd)]>J['length'])z[o0(0x1fc)]();if(W===o0(0x29b))B();F?.[o0(0x207)]();}else{if(pU==='tunnel'){P=pf['ms'];if(W===o0(0x29b))B();}else{if(pU===o0(0x25a))j=pf['games']||{},g=pf[o0(0x210)],F?.[o0(0x207)]();else{if(pU===o0(0x2ee)){if(!M)return;const pM=pP['scrollTop']+pP[o0(0x169)]>=pP[o0(0x185)]-0x4;pP[o0(0x1f2)]+='\x0a'+pf;if(pM)pP[o0(0x20e)]=pP[o0(0x185)];}else pU==='weekly'&&toast(o0(0x343),fmtDur(pf[o0(0x32d)])+o0(0xf9)+fmtDur(pf['boost'])+o0(0x325),o0(0x32f),()=>{f=0x1,d('stats'),a();},0x2710);}}}}}}}),setInterval(()=>{const o1=E3;if(!D[o1(0x2bb)]['since']||D[o1(0x2bb)][o1(0x1fe)]!==o1(0x158)||!o[o1(0x261)]['contains'](o1(0x22b)))return;o[o1(0x179)](o1(0x2b0))[o1(0x15a)](pf=>{const o2=o1;pf[o2(0x1f2)]=fmtUptime(Date[o2(0x148)]()-D[o2(0x2bb)][o2(0x1af)]);});const pU=document[o1(0x27d)]('.gb-gp-timer');if(pU&&F&&Z(F['id']))pU[o1(0x1f2)]=o1(0x249)+fmtUptime(Date[o1(0x148)]()-D[o1(0x2bb)][o1(0x1af)]);},0x3e8),this[E3(0x2d3)]=(pU={})=>{const o3=E3;if(pU[o3(0x171)]&&V[pU[o3(0x171)]])d(pU['tab']);if(pU['game'])p4(pU['game']);},pX(),d(E3(0x29b));if(D['wizardDone']===![]&&!D[E3(0x391)])pm(D[E3(0x163)]?0x1:0x0);},'show'(o){const o4=pT;this[o4(0x2d3)]?.(o);}};function E(o,l){const D=p();return E=function(W,J){W=W-0xee;let z=D[W];if(E['aCvIoc']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['UDbRCk']=P,o=arguments,E['aCvIoc']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['UDbRCk'](z),o[S]=z):z=j,z;},E(o,l);}function diagView(o){const o5=pT,l=[o5(0x19a),o5(0x377),o5(0x11d),'Reality\x20(TCP)','Функции\x20сервера',o5(0x10d)];let D;if(!o)D=l[o5(0x33c)](S=>[S,o5(0x114),o5(0x221)]);else{const n=o[o5(0x1ee)]||{},S=j=>j+o5(0x29e);D=[[o5(0x19a),o[o5(0x1cc)]&&o[o5(0x21c)]?'ok':o5(0x2e3),o['service']&&o[o5(0x21c)]?'работает':o5(0x2b8)]];if(o[o5(0x1cc)]&&o[o5(0x21c)]){if(o5(0x28a)in n)D[o5(0x1e6)]([o5(0x377),n['reach']!=null?'ok':o5(0x2e3),n['reach']!=null?S(n[o5(0x28a)]):o5(0x10a)]);o5(0x2c9)in n&&(D[o5(0x1e6)]([o5(0x11d),n[o5(0x2c9)]!=null?'ok':'warn',n[o5(0x2c9)]!=null?S(n['hy2']):'нет\x20ответа:\x20провайдер\x20режет\x20UDP\x20—\x20подойдёт\x20Reality']),D[o5(0x1e6)]([o5(0x208),n[o5(0x36c)]!=null?'ok':n['hy2']!=null?o5(0x1ec):o5(0x2e3),n[o5(0x36c)]!=null?S(n[o5(0x36c)]):o5(0x11e)]));if(o5(0x16d)in n)D['push']([o5(0x21d),n['api']?'ok':o5(0x1ec),n[o5(0x16d)]?'пинг\x20до\x20игр,\x20друзья':o5(0x29a)]);if(o5(0x210)in n)D[o5(0x1e6)]([o5(0x10d),n[o5(0x210)]!=null?'ok':'warn',n[o5(0x210)]!=null?o5(0x239)+S(n[o5(0x210)]):'недоступна:\x20UDP-порт\x20закрыт\x20или\x20сервер\x20старый']);}}const W={'ok':'check','warn':o5(0x139),'bad':'x','wait':'loader'},J=h('div',{'class':'gb-diag'},D[o5(0x33c)](([j,g,m])=>h(o5(0x365),{'class':[o5(0x15d),g]},h(o5(0x12f),{'class':o5(0x1ef)},g===o5(0x114)?h('span',{'class':o5(0x309)}):icon(W[g],0xe)),h('b',j),h('span',{'class':'dim'},m))));if(!o)return J;const z=o[o5(0x1ee)]||{};let P;if(o['standalone'])P=[o5(0x1ec),o['error']];else{if(!(o[o5(0x1cc)]&&o[o5(0x21c)]))P=[o5(0x2e3),o5(0x29f)];else{if(o[o5(0x2af)]&&!('reach'in z))P=['bad',o[o5(0x2af)]];else{if(o[o5(0x2a7)])P=['bad',o5(0x2c0)+String(o['error'])['replace'](/^--- служебное подключение: /,'')['replace'](/\.$/,'')+o5(0x383)];else{if(o['error']&&z[o5(0x2c9)]==null&&z['reality']==null)P=[o5(0x2e3),'Сервер\x20не\x20ответил\x20ни\x20по\x20одному\x20протоколу.\x20Проверьте,\x20что\x20он\x20включён\x20и\x20порты\x20открыты.'];else{if(z['hy2']!=null)P=['ok',o5(0x241)];else{if(z[o5(0x36c)]!=null)P=['warn','UDP\x20до\x20сервера\x20не\x20проходит,\x20поэтому\x20будет\x20Reality\x20(TCP).\x20Играть\x20можно,\x20но\x20пинг\x20чуть\x20выше.'];else P=['bad','Сервер\x20не\x20отвечает.'];}}}}}}return h(o5(0x365),{'class':o5(0x197)},J,h('div',{'class':[o5(0x117),P[0x0]]},P[0x1]));}function pcOptimizer(o,l,D){const o6=pT;let W=null,J=[];const z=()=>settings[o6(0x22f)]()['booster']||{},P=h(o6(0x365),{'class':o6(0x34b)}),n=h(o6(0x365),{'class':o6(0x197)}),S=h(o6(0x2ff)),j=h(o6(0x365),{'class':'row\x20wrap'}),g=h(o6(0x365),{'class':o6(0x197)});let m=![];clear(o,P,h('div',{'class':o6(0x281)},h(o6(0x365),{'class':o6(0x317)},h('h3',o6(0x2e2)),n),h(o6(0x365),{'class':'card\x20col'},h('h3','Закрывать\x20при\x20ускорении'),j,h(o6(0x365),{'class':o6(0x13e)}),h('h3',o6(0x251)),g)),h(o6(0x365),{'class':o6(0x2ae)},h('h2',{'style':{'margin':0x0}},o6(0x29d)),h('span',{'class':'muted\x20small'},'по\x20потреблению\x20памяти'),h(o6(0x365),{'class':o6(0x172)}),btn(o6(0x22a),{'icon':o6(0x2f5),'cls':'sm','onClick':()=>F()})),h(o6(0x365),{'class':o6(0x11a),'style':{'padding':0x0}},h(o6(0xf0),{'class':o6(0xf0)},h(o6(0x1bf),h('tr',h('th',''),h('th',o6(0x316)),h('th',{'class':'num'},'Память'),h('th',{'class':o6(0x2ea)},'ЦП'),h('th',''))),S)));function x(){const o7=o6;if(!W)return;clear(P,h(o7(0x365),{'class':[o7(0x17b),W[o7(0x363)]&&'on']},icon(o7(0x302),0x2e)),h('div',{'class':o7(0x172)},h('h2',{'style':{'fontSize':'22px'}},W[o7(0x363)]?o7(0x1d1):o7(0x332)),h(o7(0x365),{'class':o7(0x156)},W['boosted']?'С\x20'+new Date(W[o7(0x1a4)])[o7(0x2a9)]('ru-RU')+o7(0x18c)+W[o7(0x2e9)]['join'](o7(0x18c)):o7(0x2ba)),h(o7(0x365),{'class':o7(0x1c3)},W['boosted']?btn('Вернуть\x20как\x20было',{'icon':o7(0x11b),'cls':'lg','onClick':()=>guard(async()=>{const o8=o7;W=await api['post'](o8(0x152)),x(),X();})}):btn('Оптимизировать',{'icon':o7(0x265),'cls':'primary\x20lg','onClick':()=>guard(async()=>{const o9=o7;W=await api[o9(0x1be)](o9(0x135)),x(),X(),F();})}),btn(o7(0x14d),{'icon':o7(0xfc),'onClick':()=>guard(async()=>{const op=o7,s=await api['post'](op(0x106));toast(op(0x1bd),'Освобождено\x20'+bytes(s[op(0x1ad)])+'\x20у\x20'+s[op(0x201)]+op(0x27e),op(0x1dd)),F();})}))));}async function X(){const oE=o6,s=await api['get'](oE(0x1a7))[oE(0x2de)](()=>[]);clear(n,s['map'](M=>h(oE(0x365),{'class':[oE(0x121),M[oE(0x22b)]&&oE(0x22b)]},icon(M[oE(0x22b)]?oE(0x127):oE(0xf2)),h(oE(0x12f),{'class':oE(0x172)},M['name']),M[oE(0x22b)]?h(oE(0x12f),{'class':oE(0x18f)},oE(0x369)):btn(oE(0x253),{'cls':'sm','onClick':()=>guard(async()=>{const oo=oE;await api['post'](oo(0x1b0),{'guid':M[oo(0x315)]}),X();})}))),h(oE(0x365),{'class':'row\x20mt-s'},btn(oE(0x1ba),{'cls':'sm','icon':oE(0x32e),'onClick':()=>guard(async()=>{const ol=oE;await api[ol(0x1be)](ol(0x31f)),X();},'План\x20добавлен')})),h(oE(0x365),{'class':'field'},h(oE(0x218),'План\x20при\x20оптимизации'),select([['high',oE(0x38d)],['ultimate',oE(0x2b6)],...s[oE(0x33c)](M=>[M[oE(0x315)],M[oE(0x14e)]])],z()['powerPlan']||oE(0x2e4),M=>settings['patch']({'booster':{'powerPlan':M}}))));}async function F(){const oD=o6;J=await api['get'](oD(0x22c))[oD(0x2de)](()=>[]);const s=new Set((z()['killList']||[])['map'](M=>M[oD(0x149)]()));clear(S,J['map'](M=>h('tr',h('td',h('input',{'type':oD(0x108),'checked':s['has'](M[oD(0x14e)][oD(0x149)]()),'title':oD(0x182),'onChange':I=>U(M[oD(0x14e)],I[oD(0x31e)]['checked'])})),h('td',h('b',M[oD(0x14e)]),M['count']>0x1?h(oD(0x12f),{'class':oD(0x1e2)},'\x20×'+M[oD(0x2fb)]):null,M['title']?h('div',{'class':oD(0x322),'style':{'maxWidth':oD(0x17d)}},M[oD(0x359)]):null),h('td',{'class':'num'},bytes(M[oD(0x162)])),h('td',{'class':oD(0x2ea)},M['cpu']+'%'),h('td',btn(oD(0xf6),{'cls':oD(0x111),'onClick':async()=>{const oW=oD;if(await confirmDialog(oW(0x321)+M[oW(0x14e)]+oW(0x104),{'danger':!![],'ok':'Закрыть'}))guard(async()=>{const oJ=oW,I=await api['post'](oJ(0x1e5),{'names':[M['name']]});toast(oJ(0x291),oJ(0x243)+I['killed'],oJ(0x1dd)),F();});}}))))),f();}function U(s,M){const oz=o6,I=new Set(z()[oz(0x2c8)]||[]);M?I[oz(0x161)](s):I['delete'](s),settings[oz(0x103)]({'booster':{'killList':[...I]}})[oz(0x1d9)](f);}function f(){const oP=o6,s=z()[oP(0x2c8)]||[];clear(j,s[oP(0x2dd)]?s['map'](M=>h(oP(0x12f),{'class':oP(0x145)},M,h(oP(0x12f),{'onClick':()=>U(M,![])},icon('x',0xc)))):h(oP(0x12f),{'class':oP(0x1e2)},oP(0x250)));}function i(){const on=o6,s=l();clear(g,h(on(0x218),{'class':'gb-toggle'},h(on(0x365),{'class':'grow'},h(on(0x365),on(0x174)),h(on(0x365),{'class':'small\x20muted'},on(0x22e))),toggle(!!s['optimizePc'],M=>D({'optimizePc':M}))),h(on(0x218),{'class':on(0x35d)},h(on(0x365),{'class':on(0x172)},h('div',on(0x34c)),h(on(0x365),{'class':'small\x20muted'},'Сбросить\x20рабочие\x20наборы\x20фоновых\x20процессов')),toggle(z()[on(0xf3)]!==![],M=>settings['patch']({'booster':{'trimMemory':M}}))));}return api['on'](o6(0x1a8),M=>{W=M,x();}),{async 'load'(){const oS=o6;!m&&(m=!![],W=await api[oS(0x22f)](oS(0x20d))['catch'](()=>null),x(),X()),F(),i();},'render':i};}
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  input,
+  select,
+  toggle,
+  kv,
+  pageHead,
+  empty,
+  tabs,
+  seg,
+  toast,
+  guard,
+  modal,
+  confirmDialog,
+  ctxMenu,
+  bytes,
+  speed,
+  sparkline,
+  copy,
+} from '../ui.js';
+const gb = (o, ...l) => window.omni.invoke('gb:' + o, ...l),
+  errText = (o) =>
+    String(o?.message || o).replace(/^Error invoking remote method '[^']+': (Error: )?/, ''),
+  STATE_TITLE = {
+    idle: 'Не подключено',
+    connecting: 'Подключение…',
+    connected: 'Подключено',
+    error: 'Ошибка',
+  },
+  PROTO_NAME = {
+    hy2: 'Hysteria2 (UDP)',
+    reality: 'Reality (TCP)',
+  },
+  PROTO_HINT = {
+    auto: 'Сначала Hysteria2, если UDP режут — Reality',
+    hy2: 'UDP, минимальная задержка — лучший для игр',
+    reality: 'TCP, маскировка под HTTPS — если UDP блокируют',
+  },
+  SOURCE_NAME = {
+    steam: 'Steam',
+    epic: 'Epic Games',
+    rockstar: 'Rockstar',
+    riot: 'Riot Games',
+    battlenet: 'Battle.net',
+    ea: 'EA app',
+    ubisoft: 'Ubisoft',
+    gog: 'GOG',
+    xbox: 'Xbox',
+    other: 'Другие',
+    apps: 'Приложения',
+  },
+  SOURCE_ORDER = Object.keys(SOURCE_NAME),
+  NOTE = {
+    steam:
+      'Запускайте игру отсюда или из Steam: через сервер идёт только сама игра, а Steam и его загрузки работают напрямую.',
+    launcher: (o) =>
+      'Игра запускается через ' +
+      o +
+      '. Через сервер идёт только игра — лаунчер и его загрузки работают напрямую.',
+    other: 'Через сервер идут все программы из папки игры. Остальной трафик компьютера — напрямую.',
+    running:
+      'Игра уже запущена: новые соединения идут через сервер. Перезайдите в матч, чтобы через сервер пошло всё.',
+    vpn: 'Включён режим VPN: через сервер идёт весь трафик компьютера. Запуск игры отсюда переключит бустер в режим «Игры».',
+    noProfile: 'Сначала добавьте ключ сервера на вкладке «Ускорение».',
+    app: (o) =>
+      'Через сервер идёт только ' +
+      o +
+      ', остальной трафик компьютера — напрямую. Если ' +
+      o +
+      ' уже открыт, перезапустите его: старые соединения он держит долго.',
+  },
+  DAY_NAMES = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+function fmtUptime(o) {
+  const l = Math.max(0, Math.floor(o / 1000)),
+    D = (W) => String(W).padStart(2, '0');
+  return D(Math.floor(l / 3600)) + ':' + D(Math.floor((l % 3600) / 60)) + ':' + D(l % 60);
+}
+function fmtDur(o) {
+  const l = Math.round((o || 0) / 60);
+  if (l < 60) return l + ' мин';
+  const D = Math.floor(l / 60);
+  return l % 60 ? D + ' ч ' + (l % 60) + ' мин' : D + ' ч';
+}
+function fmtAgo(o) {
+  if (!o) return '';
+  const date = new Date(o),
+    date2 = new Date(),
+    W = Math.floor((date2 - date) / 60000),
+    J = date.toLocaleTimeString('ru-RU', {
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+  if (W < 1) return 'только что';
+  if (W < 60) return W + ' мин назад';
+  const z = (n) => new Date(n.getFullYear(), n.getMonth(), n.getDate()).getTime(),
+    P = Math.round((z(date2) - z(date)) / 86400000);
+  if (P === 0) return 'сегодня в ' + J;
+  if (P === 1) return 'вчера в ' + J;
+  if (P < 7) return P + ' дн. назад';
+  return date.toLocaleDateString('ru-RU', {
+    day: 'numeric',
+    month: 'short',
+    ...(date.getFullYear() !== date2.getFullYear()
+      ? {
+          year: 'numeric',
+        }
+      : {}),
+  });
+}
+const fmtDate = (o) =>
+    new Date(o).toLocaleDateString('ru-RU', {
+      day: 'numeric',
+      month: 'short',
+    }),
+  hue = (o) => [...o].reduce((l, D) => (l * 31 + D.charCodeAt(0)) % 360, 7),
+  initials = (o) =>
+    o
+      .replace(/[^A-Za-zА-Яа-яЁё0-9 ]/g, ' ')
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map((l) => l[0])
+      .join('')
+      .toUpperCase();
+function cover(o, l = '') {
+  const D = o.art || {},
+    W = h('div', {
+      class: ['gb-cover', l],
+      style: {
+        '--h': hue(o.id),
+      },
+    }),
+    gbIniElement = h(
+      'span',
+      {
+        class: 'gb-ini',
+      },
+      initials(o.name)
+    );
+  if (D.cover)
+    W.append(
+      gbIniElement,
+      h('img', {
+        class: 'gb-art',
+        src: D.cover,
+        alt: '',
+        loading: 'lazy',
+      })
+    );
+  else {
+    if (D.hero)
+      W.append(
+        gbIniElement,
+        h('img', {
+          class: 'gb-art blur',
+          src: D.hero,
+          alt: '',
+          loading: 'lazy',
+        }),
+        h('img', {
+          class: 'gb-art wide',
+          src: D.hero,
+          alt: '',
+          loading: 'lazy',
+        })
+      );
+    else {
+      if (D.icon)
+        W.append(
+          h('img', {
+            class: 'gb-icon',
+            src: D.icon,
+            alt: '',
+          }),
+          h(
+            'span',
+            {
+              class: 'gb-cover-name',
+            },
+            o.name
+          )
+        );
+      else W.append(gbIniElement);
+    }
+  }
+  return W;
+}
+export default {
+  async mount(root, { navigate: navigate }) {
+    let D = await gb('state'),
+      W = 'home',
+      J = [];
+    const z = [];
+    let P = null,
+      n = null,
+      j = D.gamePing || {},
+      g = null,
+      m = 'all',
+      x = '',
+      X = null,
+      F = null,
+      U = null,
+      f = 0,
+      i = null,
+      s = null,
+      M = null,
+      I = false;
+    const u = (pU) => D.games.find((pf) => pf.id === pU),
+      q = (pU) => D.hidden.includes(pU.id),
+      y = (pU) => D.pinned.includes(pU.id),
+      H = (pU) => pU.source === 'apps',
+      c = (pU) => (SOURCE_NAME[pU.source] ? pU.source : 'other'),
+      Q = (pU) => ({
+        color: 'var(--info)',
+        height: pU,
+        raw: J,
+        times: z,
+        label: 'Пинг до сервера',
+        fmt: (pf) => pf + ' мс',
+        nullText: 'нет ответа',
+      }),
+      r = () => {
+        for (let pU = J.length - 1; pU >= 0; pU--) if (J[pU] != null) return J[pU];
+        return null;
+      },
+      K = () => {
+        const pU = J.slice(-30);
+        return pU.length < 3
+          ? null
+          : Math.round((pU.filter((pf) => pf == null).length / pU.length) * 100);
+      },
+      Z = (pU) =>
+        D.status.state === 'connected' &&
+        !!D.status.outbound &&
+        (D.mode === 'vpn' || D.boost.includes(pU)),
+      Y = (pU) =>
+        guard(async () => {
+          D = await gb('settings', pU);
+          pX();
+        }),
+      G = h('span', {
+        class: 'badge',
+      }),
+      t = h('div', {
+        class: 'col',
+      }),
+      A = h('div'),
+      gbPageElement = h('div', {
+        class: 'gb-page',
+      }),
+      V = {
+        home: h('div'),
+        games: h('div'),
+        stats: h('div'),
+        friends: h('div'),
+        pc: h('div'),
+        settings: h('div'),
+      };
+    root.addEventListener(
+      'error',
+      (event) => {
+        if (event.target.tagName === 'IMG') event.target.remove();
+      },
+      true
+    );
+    clear(
+      root,
+      pageHead(
+        'rocket',
+        'Game Booster',
+        'Игры через ваш сервер: стабильный пинг, защита от потерь и подготовка компьютера к игре',
+        [G]
+      ),
+      t,
+      A,
+      gbPageElement
+    );
+    function a() {
+      const pU = [
+        ['home', 'Ускорение', 'zap'],
+        ['games', 'Игры', 'gamepad-2'],
+        ['stats', 'Статистика', 'bar-chart-3'],
+        ...(D.isOwner ? [['friends', 'Друзья', 'users']] : []),
+        ['pc', 'Оптимизация ПК', 'cpu'],
+        ['settings', 'Настройки', 'settings-2'],
+      ];
+      if (!pU.some(([pf]) => pf === W)) W = 'home';
+      clear(A, tabs(pU, W, d));
+    }
+    function d(pU) {
+      W = pU;
+      clear(gbPageElement, V[pU]);
+      if (pU === 'games') gb('refreshIfStale');
+      if (pU === 'stats') p7();
+      if (pU === 'friends') pD();
+      if (pU === 'settings') pg();
+      if (pU === 'pc') pJ.load();
+      pF();
+    }
+    function C() {
+      const state = D.status.state;
+      G.className =
+        'badge ' +
+        (state === 'connected'
+          ? 'ok'
+          : state === 'error'
+            ? 'danger'
+            : state === 'connecting'
+              ? 'warn'
+              : '');
+      clear(
+        G,
+        icon(state === 'connected' ? 'zap' : 'zap-off', 12),
+        D.standalone ? 'Отдельная программа' : STATE_TITLE[state]
+      );
+    }
+    function L() {
+      const pU = [],
+        pf = (pi, ps, pM, ...pI) =>
+          h(
+            'div',
+            {
+              class: ['banner', pi],
+            },
+            icon(ps),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              pM
+            ),
+            ...pI
+          );
+      if (D.standalone)
+        pU.push(
+          pf(
+            'warn',
+            'alert-triangle',
+            'Запущен отдельный Game Booster — ядром и службой сейчас управляет он. Закройте его, чтобы ускорять игры из OmniDesk (и выключите ему автозапуск: теперь всё здесь).',
+            btn('Закрыть Game Booster', {
+              cls: 'sm',
+              icon: 'power',
+              onClick: () =>
+                guard(async () => {
+                  D = await gb('closeStandalone');
+                  pX();
+                }, 'Отдельный Game Booster закрыт'),
+            })
+          )
+        );
+      else {
+        if (!D.service && !D.isAdmin)
+          pU.push(
+            pf(
+              'warn',
+              'shield-alert',
+              'Служба Game Booster не отвечает: без неё ядру нужны права администратора. Установите Game Booster (служба ставится вместе с ним) или перезапустите OmniDesk от администратора.',
+              btn('От администратора', {
+                cls: 'sm',
+                icon: 'shield',
+                onClick: () => gb('relaunchAdmin'),
+              })
+            )
+          );
+        else
+          !D.core.available &&
+            pU.push(
+              pf(
+                'warn',
+                'package-x',
+                'Нет ядра sing-box (booster-core.exe). Положите его в ' +
+                  D.core.dir +
+                  ' и перезапустите OmniDesk.'
+              )
+            );
+      }
+      D.imported &&
+        !I &&
+        pU.push(
+          pf(
+            '',
+            'folder-input',
+            'Перенесено из отдельного Game Booster: настройки, игры, статистика и обложки' +
+              (D.imported.key
+                ? ', ключ сервера'
+                : '. Ключ сервера перенести не удалось — вставьте его заново') +
+              '.',
+            iconBtn('x', 'Скрыть', () => {
+              I = true;
+              L();
+            })
+          )
+        );
+      clear(t, pU);
+      t.style.display = pU.length ? '' : 'none';
+    }
+    const w = {
+        power: h(
+          'button',
+          {
+            class: 'gb-power',
+            title: 'Подключить / отключить',
+            onClick: () => {
+              const state = D.status.state;
+              guard(() =>
+                gb(state === 'connected' || state === 'connecting' ? 'disconnect' : 'connect')
+              );
+            },
+          },
+          icon('power', 40)
+        ),
+        title: h('h2', {
+          class: 'gb-state',
+        }),
+        sub: h('div', {
+          class: 'dim',
+        }),
+        warn: h('div', {
+          class: 'gb-warn',
+        }),
+        server: h('div', {
+          class: 'small muted row',
+        }),
+        mode: h('div'),
+        modeHint: h('div', {
+          class: 'small muted',
+        }),
+        metrics: h('div', {
+          class: 'grid c2 gb-metrics',
+        }),
+        pins: h('div', {
+          class: 'gb-pins',
+        }),
+        chips: h('div', {
+          class: 'row wrap',
+        }),
+        chipsTitle: h('h3'),
+      },
+      R = h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('pin'),
+          h('h3', 'Закреплённые игры'),
+          h(
+            'span',
+            {
+              class: 'small muted',
+            },
+            'клик — карточка игры, правая кнопка — меню'
+          )
+        ),
+        w.pins
+      ),
+      N = px(() => pX());
+    clear(
+      V.home,
+      h(
+        'div',
+        {
+          class: 'gb-onboard card',
+        },
+        h(
+          'div',
+          {
+            class: 'gb-onboard-icon',
+          },
+          icon('rocket', 34)
+        ),
+        h('h2', 'Подключите свой сервер'),
+        h(
+          'div',
+          {
+            class: 'dim',
+          },
+          'Игры пойдут через ваш сервер — так пинг стабильнее, а заблокированные сервисы работают. Вставьте ключ, который выдал сервер или друг-владелец сервера.'
+        ),
+        N,
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Свой сервер: ключ покажет команда ',
+          h('code', 'sudo booster-admin show owner'),
+          '.'
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          btn('Мастер настройки', {
+            icon: 'wand-2',
+            onClick: () => pm(0),
+          })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'gb-home',
+        },
+        h(
+          'div',
+          {
+            class: 'grid gb-top',
+          },
+          h(
+            'div',
+            {
+              class: 'card gb-hero',
+            },
+            w.power,
+            h(
+              'div',
+              {
+                class: 'col grow',
+                style: {
+                  gap: '6px',
+                },
+              },
+              w.title,
+              w.sub,
+              w.warn,
+              w.server,
+              h(
+                'div',
+                {
+                  class: 'row wrap mt-s',
+                },
+                w.mode
+              ),
+              w.modeHint
+            )
+          ),
+          w.metrics
+        ),
+        R,
+        h(
+          'div',
+          {
+            class: 'card mt',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('gauge'),
+            w.chipsTitle
+          ),
+          w.chips
+        )
+      )
+    );
+    function k() {
+      const gbOnboardElement = V.home.querySelector('.gb-onboard'),
+        pf = V.home.querySelector('.gb-home');
+      gbOnboardElement.style.display = D.profile ? 'none' : '';
+      pf.style.display = D.profile ? '' : 'none';
+      if (!D.profile) return;
+      const pi = D.status;
+      w.power.className = 'gb-power ' + pi.state;
+      w.title.textContent = STATE_TITLE[pi.state];
+      clear(
+        w.sub,
+        pi.state === 'connected'
+          ? [
+              PROTO_NAME[pi.outbound] || 'сервер не отвечает',
+              ' · ',
+              h(
+                'span',
+                {
+                  class: 'gb-uptime mono',
+                },
+                fmtUptime(Date.now() - pi.since)
+              ),
+            ]
+          : pi.state === 'error'
+            ? pi.error
+            : pi.state === 'idle'
+              ? 'Нажмите, чтобы подключиться'
+              : 'Ищем рабочий протокол…'
+      );
+      w.warn.textContent = pi.warning || '';
+      w.warn.style.display = pi.warning ? '' : 'none';
+      clear(
+        w.server,
+        h('span', {
+          class: ['gb-dot', pi.state === 'connected' && 'ok'],
+        }),
+        'Сервер: ' + D.profile.name
+      );
+      clear(
+        w.mode,
+        seg(
+          [
+            ['games', 'Игры'],
+            ['vpn', 'VPN'],
+          ],
+          D.mode,
+          (pM) =>
+            Y({
+              mode: pM,
+            })
+        )
+      );
+      w.modeHint.textContent =
+        D.mode === 'vpn'
+          ? 'Весь трафик компьютера идёт через сервер, как в обычном VPN.'
+          : 'Через сервер идут только выбранные игры. Браузер, загрузки и всё остальное работают напрямую.';
+      const ps = D.pinned.map(u).filter((pM) => pM && !q(pM));
+      R.style.display = ps.length ? '' : 'none';
+      clear(
+        w.pins,
+        ps.map((pM) =>
+          h(
+            'div',
+            {
+              class: ['gb-pin-tile', D.running.includes(pM.id) && 'run'],
+              title: pM.name,
+              onClick: () => p4(pM.id),
+              onContextmenu: (pI) => p1(pI, pM.id),
+            },
+            cover(pM),
+            h(
+              'span',
+              {
+                class: 'ellipsis',
+              },
+              pM.name
+            )
+          )
+        )
+      );
+      if (D.mode === 'vpn')
+        ((w.chipsTitle.textContent = 'Режим VPN'),
+          clear(
+            w.chips,
+            h(
+              'span',
+              {
+                class: 'small muted',
+              },
+              'Через сервер идут все программы. Список игр работает в режиме «Игры».'
+            )
+          ));
+      else {
+        w.chipsTitle.textContent = 'Ускоряемые игры';
+        const pM = D.boost.map(u).filter(Boolean);
+        clear(
+          w.chips,
+          pM.length
+            ? [
+                ...pM.map((pI) =>
+                  h(
+                    'span',
+                    {
+                      class: 'chip',
+                      onClick: () => p4(pI.id),
+                    },
+                    h('span', {
+                      class: ['gb-dot', D.running.includes(pI.id) && 'ok'],
+                    }),
+                    pI.name
+                  )
+                ),
+                D.discord
+                  ? h(
+                      'span',
+                      {
+                        class: 'chip',
+                      },
+                      h('span', {
+                        class: 'gb-dot',
+                      }),
+                      'Discord'
+                    )
+                  : null,
+              ]
+            : h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                'Пока ничего не выбрано. Откройте вкладку «Игры» и включите ускорение для игры.'
+              )
+        );
+      }
+      B();
+    }
+    function B() {
+      if (!D.profile) return;
+      const pU = D.status.state === 'connected' && n,
+        pf = r(),
+        pi = pU
+          ? Object.entries(n.byProcess)
+              .sort((left, right) => right[1] - left[1])
+              .slice(0, 3)
+          : [],
+        ps = (pM, pI, pu, pq) =>
+          h(
+            'div',
+            {
+              class: 'card stat',
+            },
+            h(
+              'div',
+              {
+                class: 'label',
+              },
+              pM
+            ),
+            h(
+              'div',
+              {
+                class: 'value',
+              },
+              pI,
+              pu ? h('small', pu) : null
+            ),
+            pq
+          );
+      clear(
+        w.metrics,
+        ps(
+          'Пинг до сервера',
+          pf ?? '—',
+          'мс',
+          sparkline(
+            J.map((pM) => pM ?? 0),
+            Q()
+          )
+        ),
+        ps(
+          'Через туннель',
+          P ?? '—',
+          'мс',
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'до интернета через сервер'
+          )
+        ),
+        ps(
+          'Скорость',
+          pU ? speed(n.down) : '—',
+          null,
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            pU ? 'отдача ' + speed(n.up) : 'нет соединений через сервер'
+          )
+        ),
+        ps(
+          'Соединений',
+          pU ? n.proxied : 0,
+          null,
+          h(
+            'div',
+            {
+              class: 'small muted ellipsis',
+            },
+            pi.length ? pi.map(([pM, pI]) => pM + ' ' + pI).join(' · ') : 'нет активных'
+          )
+        )
+      );
+    }
+    const e = {
+        tabs: h('div', {
+          class: 'row wrap gb-filters',
+        }),
+        grid: h('div', {
+          class: 'gb-grid',
+        }),
+        sort: null,
+      },
+      b = input({
+        placeholder: 'Поиск игры…',
+        cls: 'grow',
+        onInput: (pU) => {
+          x = pU;
+          p0();
+        },
+      });
+    e.sort = select(
+      [
+        ['name', 'По названию'],
+        ['recent', 'Недавние'],
+      ],
+      D.sort,
+      (pU) =>
+        Y({
+          sort: pU,
+        })
+    );
+    clear(
+      V.games,
+      h(
+        'div',
+        {
+          class: 'row mb',
+        },
+        b,
+        e.sort,
+        btn('Своя игра', {
+          icon: 'plus',
+          onClick: () =>
+            guard(async () => {
+              const pU = await gb('addCustom');
+              if (pU) toast(pU.name + ' добавлена', 'Она будет ускоряться', 'success');
+            }),
+        }),
+        btn('Обновить', {
+          icon: 'refresh-cw',
+          onClick: (event) =>
+            guard(async () => {
+              event.currentTarget.disabled = true;
+              try {
+                await gb('refresh');
+              } finally {
+                event.currentTarget.disabled = false;
+              }
+              toast('Найдено игр: ' + D.games.length);
+            }),
+        })
+      ),
+      e.tabs,
+      e.grid
+    );
+    const T = (pU) => (y(pU) ? D.pinned.indexOf(pU.id) : Infinity),
+      O = (pU, pf) =>
+        T(pU) - T(pf) ||
+        D.running.includes(pf.id) - D.running.includes(pU.id) ||
+        (D.sort === 'recent' ? (pf.last || 0) - (pU.last || 0) : 0) ||
+        pU.name.localeCompare(pf.name);
+    function p0() {
+      const pU = D.games.filter((pq) => !q(pq)),
+        pf = {};
+      for (const pq of pU) pf[c(pq)] = (pf[c(pq)] || 0) + 1;
+      const pi = D.games.length - pU.length,
+        ps = [
+          ['all', 'Все', pU.length],
+          ...(D.pinned.some(u) ? [['pinned', 'Закреплённые', pU.filter(y).length]] : []),
+          ...SOURCE_ORDER.filter((py) => pf[py]).map((py) => [py, SOURCE_NAME[py], pf[py]]),
+          ['boost', 'Ускоряемые', pU.filter((py) => D.boost.includes(py.id)).length],
+          ...(pi ? [['hidden', 'Скрытые', pi]] : []),
+        ];
+      if (!ps.some(([py]) => py === m)) m = 'all';
+      clear(
+        e.tabs,
+        ps.map(([py, pH, pQ]) =>
+          h(
+            'span',
+            {
+              class: ['chip', py === m && 'active'],
+              onClick: () => {
+                m = py;
+                p0();
+              },
+            },
+            pH,
+            h(
+              'b',
+              {
+                class: 'gb-count',
+              },
+              pQ
+            )
+          )
+        )
+      );
+      e.sort.value = D.sort;
+      const pM = x.trim().toLowerCase(),
+        pI = D.games
+          .filter((py) => {
+            if (pM && !py.name.toLowerCase().includes(pM)) return false;
+            if (m === 'hidden') return q(py);
+            if (q(py)) return false;
+            if (m === 'boost') return D.boost.includes(py.id);
+            if (m === 'pinned') return y(py);
+            if (m !== 'all') return c(py) === m;
+            return true;
+          })
+          .sort(O),
+        pu = pI.map((py) => {
+          const pH = D.boost.includes(py.id),
+            pQ = D.running.includes(py.id),
+            pr = cover(py);
+          pr.append(
+            h(
+              'div',
+              {
+                class: 'gb-badges',
+              },
+              q(py)
+                ? h(
+                    'span',
+                    {
+                      class: 'gb-b',
+                    },
+                    'Скрыта'
+                  )
+                : null,
+              pQ
+                ? h(
+                    'span',
+                    {
+                      class: 'gb-b run',
+                    },
+                    H(py) ? 'Открыт' : 'Запущена'
+                  )
+                : h(
+                    'span',
+                    {
+                      class: 'gb-b',
+                    },
+                    py.custom ? 'Своя игра' : H(py) ? 'Приложение' : SOURCE_NAME[py.source] || 'Запущена'
+                  ),
+              py.online
+                ? h(
+                    'span',
+                    {
+                      class: 'gb-b online',
+                    },
+                    'Онлайн'
+                  )
+                : null
+            ),
+            q(py)
+              ? null
+              : h(
+                  'button',
+                  {
+                    class: ['gb-pin', y(py) && 'on'],
+                    title: y(py) ? 'Открепить' : 'Закрепить наверху и на главной',
+                    onClick: (event) => {
+                      event.stopPropagation();
+                      p2(py.id);
+                    },
+                  },
+                  icon('pin', 14)
+                ),
+            h(
+              'div',
+              {
+                class: 'gb-hover',
+              },
+              h('span', icon('zap', 14), 'Открыть')
+            )
+          );
+          return h(
+            'div',
+            {
+              class: ['gb-game', y(py) && 'pinned'],
+              onContextmenu: (pK) => p1(pK, py.id),
+            },
+            h(
+              'div',
+              {
+                onClick: () => p4(py.id),
+              },
+              pr
+            ),
+            h(
+              'div',
+              {
+                class: 'gb-name ellipsis',
+                title: py.last ? py.name + ' · запуск: ' + fmtAgo(py.last) : py.name,
+              },
+              py.name,
+              D.sort === 'recent' ? h('small', py.last ? fmtAgo(py.last) : 'не запускалась') : null
+            ),
+            h(
+              'button',
+              {
+                class: ['gb-boost', pH && 'on'],
+                title: 'Ускорять, даже если запускать игру не отсюда',
+                onClick: () =>
+                  guard(async () => {
+                    D = await gb('toggleBoost', py.id);
+                    pX();
+                  }),
+              },
+              icon('zap', 14),
+              pH ? 'Ускоряется' : 'Ускорять'
+            )
+          );
+        });
+      (m === 'all' || m === 'other') &&
+        pu.push(
+          h(
+            'div',
+            {
+              class: 'gb-game gb-add',
+              onClick: () =>
+                guard(async () => {
+                  const py = await gb('addCustom');
+                  if (py) toast(py.name + ' добавлена', 'Она будет ускоряться', 'success');
+                }),
+            },
+            h(
+              'div',
+              {
+                class: 'gb-cover',
+              },
+              h(
+                'div',
+                {
+                  class: 'gb-plus',
+                },
+                icon('plus', 28),
+                h('small', 'Своя игра (.exe)')
+              )
+            )
+          )
+        );
+      if (!D.gamesReady && !D.games.length)
+        clear(
+          e.grid,
+          empty(
+            'loader',
+            'Ищем игры…',
+            'Steam, Epic Games, Rockstar, GOG, Ubisoft, EA, Battle.net, Riot, Xbox и папки с играми'
+          )
+        );
+      else {
+        if (!D.games.length)
+          clear(
+            e.grid,
+            h(
+              'div',
+              {
+                class: 'gb-grid-empty',
+              },
+              empty(
+                'gamepad-2',
+                'Игры не найдены',
+                'Ищем игры в Steam, Epic Games, Rockstar, GOG, Ubisoft, EA, Battle.net, Riot, Xbox и в папках с играми. Если вашей игры нет — добавьте её .exe.'
+              )
+            ),
+            pu.at(-1)
+          );
+        else
+          clear(
+            e.grid,
+            pu.length > (m === 'all' || m === 'other' ? 1 : 0)
+              ? pu
+              : [
+                  empty(
+                    'search-x',
+                    m === 'hidden'
+                      ? 'Скрытых игр нет'
+                      : m === 'pinned'
+                        ? 'Закреплённых игр нет'
+                        : 'Ничего не найдено'
+                  ),
+                  ...pu,
+                ]
+          );
+      }
+    }
+    function p1(pU, pf) {
+      const pi = u(pf);
+      if (!pi) return;
+      const ps = Z(pf),
+        pM = D.running.includes(pf);
+      ctxMenu(pU, [
+        {
+          icon: 'play',
+          label: ps ? (pM ? 'Игра уже запущена' : 'Запустить игру') : 'Ускорить и запустить',
+          onClick: () => !(ps && pM) && p3(pf, true),
+        },
+        {
+          icon: 'zap',
+          label: D.boost.includes(pf) ? 'Не ускорять' : 'Ускорять',
+          onClick: () =>
+            guard(async () => {
+              D = await gb('toggleBoost', pf);
+              pX();
+            }),
+        },
+        {
+          icon: 'panel-top',
+          label: 'Открыть карточку игры',
+          onClick: () => p4(pf),
+        },
+        '-',
+        q(pi)
+          ? null
+          : {
+              icon: y(pi) ? 'pin-off' : 'pin',
+              label: y(pi) ? 'Открепить' : 'Закрепить',
+              onClick: () => p2(pf),
+            },
+        pi.hasLocation
+          ? {
+              icon: 'folder-open',
+              label: 'Открыть расположение',
+              onClick: () =>
+                guard(async () => {
+                  const pI = await gb('openLocation', pf);
+                  if (!pI.ok) throw new Error(pI.error);
+                }),
+            }
+          : null,
+        q(pi)
+          ? {
+              icon: 'eye',
+              label: 'Показать в списке',
+              onClick: () =>
+                guard(async () => {
+                  await gb('setHidden', pf, false);
+                  toast(pi.name + ' снова в списке');
+                }),
+            }
+          : {
+              icon: 'eye-off',
+              label: 'Скрыть',
+              onClick: () =>
+                guard(async () => {
+                  await gb('setHidden', pf, true);
+                  toast(pi.name + ' скрыта', 'Вернуть её можно во вкладке «Скрытые»');
+                }),
+            },
+        pi.custom
+          ? {
+              icon: 'x',
+              label: 'Убрать из списка',
+              danger: true,
+              onClick: () => guard(() => gb('removeCustom', pf)),
+            }
+          : null,
+      ]);
+    }
+    async function p2(pU) {
+      const pf = u(pU);
+      if (!pf) return;
+      const pi = !y(pf);
+      await guard(() => gb('setPinned', pU, pi));
+      toast(
+        pi ? pf.name + ' закреплена' : pf.name + ' откреплена',
+        pi ? 'Она первая в списке, на вкладке «Ускорение» и в меню трея' : ''
+      );
+    }
+    async function p3(pU, pf = true) {
+      if (X) return;
+      if (!D.profile)
+        return toast('Нет ключа сервера', 'Сначала добавьте ключ на вкладке «Ускорение»', 'warning');
+      const pi = u(pU)?.name || pU;
+      X = pU;
+      F?.render();
+      try {
+        const ps = await gb('play', pU, {
+          launch: pf,
+        });
+        if (!ps.ok) toast('Не получилось', ps.error || 'Не удалось запустить игру', 'error', null, 7000);
+        else {
+          if (ps.boostedOnly) toast('Ускорение для ' + pi + ' включено', '', 'success');
+          else {
+            if (ps.alreadyRunning && H(u(pU)))
+              toast(
+                pi + ' уже открыт',
+                'Перезапустите его, чтобы через сервер пошли все соединения',
+                'warning'
+              );
+            else {
+              if (ps.alreadyRunning)
+                toast(
+                  pi + ' уже запущена',
+                  'Новые соединения идут через сервер. Для полного эффекта перезайдите в матч.',
+                  'warning'
+                );
+              else toast('Ускорение включено', 'Запускаю ' + pi, 'success');
+            }
+          }
+        }
+      } catch (error) {
+        toast('Ошибка', errText(error), 'error');
+      } finally {
+        X = null;
+        F?.render();
+      }
+    }
+    function p4(pU) {
+      if (!u(pU)) return;
+      const pf = h('div', {
+        class: 'gb-gp',
+      });
+      let pi = 'route';
+      const ps = modal({
+        title: u(pU).name,
+        icon: 'gamepad-2',
+        wide: true,
+        body: pf,
+        onClose: () => {
+          F = null;
+        },
+      });
+      F = {
+        id: pU,
+        render() {
+          const pM = u(pU);
+          if (!pM) {
+            if (D.gamesReady) ps.close();
+            return;
+          }
+          const pI = pM.art || {},
+            pu = pI.hero || pI.cover,
+            pq = D.status,
+            py = Z(pM.id),
+            pH = pq.state === 'connecting',
+            pQ = D.running.includes(pM.id),
+            pr = X === pM.id,
+            pK = pM.custom ? 'Своя игра' : SOURCE_NAME[pM.source];
+          let other = NOTE.other;
+          if (!D.profile) other = NOTE.noProfile;
+          else {
+            if (D.mode === 'vpn' && pq.state === 'connected') other = NOTE.vpn;
+            else {
+              if (pQ && py) other = NOTE.running;
+              else {
+                if (H(pM)) other = NOTE.app(pM.name);
+                else {
+                  if (pM.source === 'steam') other = NOTE.steam;
+                  else {
+                    if (SOURCE_NAME[pM.source] && pM.source !== 'other') other = NOTE.launcher(pK);
+                  }
+                }
+              }
+            }
+          }
+          const pY = j[pM.id],
+            pG = py && pY && pY.ms != null && Date.now() - pY.at < 20000 ? pY : null;
+          let pt = r(),
+            pA = py && P != null && pt != null ? Math.max(1, Math.round(P - pt)) : null;
+          pG && ((pt = pG.tunnel), (pA = pG.server));
+          let ph = '';
+          if (pG && pG.direct != null) {
+            const pR = pG.direct - pG.ms;
+            ph =
+              pR > 0
+                ? 'напрямую ~' + pG.direct + ' мс, выигрыш ' + pR + ' мс'
+                : 'напрямую ~' + pG.direct + ' мс';
+          } else {
+            if (py && pQ && !pG)
+              ph =
+                pY && pY.at && pY.ms == null
+                  ? 'игровой сервер не отвечает на пинг'
+                  : 'ждём соединений игры…';
+          }
+          const pv = K(),
+            pV = !D.fec
+              ? 'Выключена: каждый UDP-пакет игры можно слать дважды'
+              : D.fecInfo.error
+                ? D.fecInfo.error
+                : D.fecInfo.active && pq.state === 'connected'
+                  ? 'Работает · ' +
+                    (g && g.rtt != null ? g.rtt : D.fecInfo.rtt) +
+                    ' мс · спасено ' +
+                    (g ? g.rescued : 0)
+                  : 'Включится при подключении',
+            pa = (pN, pk, pB = '') =>
+              h(
+                'div',
+                {
+                  class: ['gb-node', pB],
+                },
+                h(
+                  'div',
+                  {
+                    class: 'gb-node-ic',
+                  },
+                  icon(pN, 22)
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'ellipsis',
+                  },
+                  pk
+                )
+              ),
+            pd = (pN, pk) =>
+              h(
+                'div',
+                {
+                  class: ['gb-link', pk && 'on'],
+                },
+                h('span', pN == null ? '' : pN + ' мс')
+              ),
+            pC = D.profile ? D.profile.name : 'Сервер',
+            pL = H(pM) ? 'Серверы ' + pM.name : 'Игровой сервер',
+            pw = (pN, pk, pB, pe) =>
+              h(
+                'div',
+                {
+                  class: 'card stat',
+                  title: pe,
+                },
+                h(
+                  'div',
+                  {
+                    class: 'label',
+                  },
+                  pN
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'value',
+                  },
+                  pk
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'small muted ellipsis',
+                  },
+                  pB || '\xA0'
+                )
+              );
+          clear(
+            pf,
+            h(
+              'div',
+              {
+                class: 'gb-gp-hero',
+                style: {
+                  '--h': hue(pM.id),
+                },
+              },
+              pu
+                ? h('img', {
+                    src: pu,
+                    alt: '',
+                  })
+                : pI.icon
+                  ? h('img', {
+                      class: 'gb-icon',
+                      src: pI.icon,
+                      alt: '',
+                    })
+                  : h(
+                      'span',
+                      {
+                        class: 'gb-ini',
+                      },
+                      initials(pM.name)
+                    ),
+              h(
+                'div',
+                {
+                  class: 'gb-gp-meta',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row wrap',
+                  },
+                  pK
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge',
+                        },
+                        pK
+                      )
+                    : null,
+                  pM.online
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge accent',
+                        },
+                        'Онлайн'
+                      )
+                    : null,
+                  pQ
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge ok',
+                        },
+                        H(pM) ? 'Сейчас открыт' : 'Сейчас запущена'
+                      )
+                    : h(
+                        'span',
+                        {
+                          class: 'badge',
+                        },
+                        pM.last ? 'Последний запуск: ' + fmtAgo(pM.last) : 'Ещё не запускалась'
+                      )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row mt-s',
+                  },
+                  btn(
+                    pr
+                      ? 'Запуск…'
+                      : py
+                        ? pQ
+                          ? 'Игра запущена'
+                          : 'Запустить игру'
+                        : 'Ускорить и запустить',
+                    {
+                      cls: 'primary lg',
+                      icon: 'play',
+                      disabled: pr || pH || (py && pQ),
+                      onClick: () => p3(pM.id, true),
+                    }
+                  ),
+                  btn(pH ? 'Подключение…' : py ? 'Отключить' : 'Только ускорить', {
+                    cls: ['lg', py && 'danger'].filter(Boolean).join(' '),
+                    icon: py ? 'zap-off' : 'zap',
+                    disabled: pH || pr,
+                    onClick: () => (py ? guard(() => gb('disconnect')) : p3(pM.id, false)),
+                  }),
+                  q(pM)
+                    ? null
+                    : iconBtn(
+                        y(pM) ? 'pin-off' : 'pin',
+                        y(pM) ? 'Открепить' : 'Закрепить',
+                        () => p2(pM.id),
+                        ''
+                      ),
+                  pM.hasLocation
+                    ? iconBtn(
+                        'folder-open',
+                        'Открыть расположение',
+                        () => guard(() => gb('openLocation', pM.id)),
+                        ''
+                      )
+                    : null
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'mono small gb-gp-timer',
+                  },
+                  py ? 'В игре через сервер ' + fmtUptime(Date.now() - pq.since) : ''
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'banner mt',
+              },
+              icon('info'),
+              h('div', other)
+            ),
+            h(
+              'div',
+              {
+                class: 'grid c3 mt',
+              },
+              pw(
+                pG ? 'Пинг до игры' : 'Примерный пинг',
+                pG
+                  ? pG.ms + ' мс'
+                  : py && pA != null && pt != null
+                    ? pt + pA + ' мс'
+                    : pt != null
+                      ? pt + ' мс'
+                      : '—',
+                ph,
+                pG
+                  ? 'ПК → сервер и сервер → игровой сервер: замер до адресов, с которыми сейчас работает игра'
+                  : 'Пинг до сервера и от него до интернета. Пинг до самого игрового сервера появится, когда игра подключится к матчу'
+              ),
+              pw(
+                'Потери',
+                pv == null ? '—' : pv + '%',
+                py && D.fec && g && g.rescued
+                  ? 'защита спасла ' + g.rescued + ' пак.'
+                  : 'за последнюю минуту'
+              ),
+              pw('Защита от потерь', D.fec ? (D.fecInfo.error ? 'Ошибка' : 'Вкл.') : 'Выкл.', pV, pV)
+            ),
+            h(
+              'div',
+              {
+                class: 'card mt',
+              },
+              h(
+                'div',
+                {
+                  class: 'card-head',
+                },
+                seg(
+                  [
+                    ['route', 'Маршрут'],
+                    ['history', 'Пинг за 2 минуты'],
+                  ],
+                  pi,
+                  (pN) => {
+                    pi = pN;
+                    F.render();
+                  }
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'actions',
+                  },
+                  h(
+                    'span',
+                    {
+                      class: 'small muted',
+                    },
+                    py
+                      ? 'Ваш ПК → ' + pC + ' → игровой сервер'
+                      : 'Ускорение выключено — ' + (H(pM) ? pM.name : 'игра') + ' идёт напрямую'
+                  )
+                )
+              ),
+              pi === 'route'
+                ? h(
+                    'div',
+                    {
+                      class: 'gb-route',
+                    },
+                    pa('monitor', 'ПК'),
+                    pd(pt, py),
+                    pa('server', pC, py ? 'srv' : 'idle'),
+                    pd(pA, py),
+                    pa('gamepad-2', pL)
+                  )
+                : h(
+                    'div',
+                    {
+                      class: 'gb-history',
+                    },
+                    sparkline(
+                      J.map((pN) => pN ?? 0),
+                      Q(90)
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'small muted',
+                      },
+                      'мин ' +
+                        (Math.min(...J.filter((pN) => pN != null), Infinity) === Infinity
+                          ? '—'
+                          : Math.min(...J.filter((pN) => pN != null))) +
+                        ' мс · макс ' +
+                        (J.some((pN) => pN != null) ? Math.max(...J.filter((pN) => pN != null)) : '—') +
+                        ' мс'
+                    )
+                  )
+            ),
+            h(
+              'div',
+              {
+                class: 'row wrap mt',
+              },
+              h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                'Протокол:'
+              ),
+              seg(
+                [
+                  ['auto', 'Авто'],
+                  ['hy2', 'Hysteria2'],
+                  ['reality', 'Reality'],
+                ],
+                D.protocol,
+                (pN) =>
+                  Y({
+                    protocol: pN,
+                  })
+              ),
+              h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                pq.state === 'connected'
+                  ? PROTO_NAME[pq.outbound] || 'сервер не отвечает'
+                  : 'Reality — если провайдер режет UDP'
+              ),
+              h('div', {
+                class: 'grow',
+              }),
+              h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                pq.state === 'connected' && n
+                  ? '↓ ' + speed(n.down) + ' · ↑ ' + speed(n.up) + ' · соединений ' + n.proxied
+                  : 'нет соединений через сервер'
+              )
+            )
+          );
+        },
+      };
+      F.render();
+    }
+    const p5 = {
+      title: h('h2', {
+        style: {
+          margin: 0,
+        },
+      }),
+      range: h('span', {
+        class: 'muted',
+      }),
+      tiles: h('div', {
+        class: 'grid c3',
+      }),
+      days: h('div', {
+        class: 'gb-days',
+      }),
+      top: h('div', {
+        class: 'col',
+      }),
+      next: null,
+    };
+    p5.next = iconBtn(
+      'chevron-right',
+      'Следующая неделя',
+      () => {
+        f = Math.max(0, f - 1);
+        p7();
+      },
+      ''
+    );
+    clear(
+      V.stats,
+      h(
+        'div',
+        {
+          class: 'row mb',
+        },
+        iconBtn(
+          'chevron-left',
+          'Предыдущая неделя',
+          () => {
+            f = Math.min(52, f + 1);
+            p7();
+          },
+          ''
+        ),
+        p5.title,
+        p5.next,
+        p5.range
+      ),
+      p5.tiles,
+      h(
+        'div',
+        {
+          class: 'grid c2 mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('calendar-days'),
+            h('h3', 'По дням'),
+            h(
+              'div',
+              {
+                class: 'actions small muted row',
+              },
+              h('span', {
+                class: 'gb-legend play',
+              }),
+              'в играх',
+              h('span', {
+                class: 'gb-legend boost',
+              }),
+              'с ускорением'
+            )
+          ),
+          p5.days
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('trophy'),
+            h('h3', 'Больше всего играли')
+          ),
+          p5.top
+        )
+      )
+    );
+    function p6(pU) {
+      const pf = pU.gain == null ? '—' : pU.gain > 0 ? '−' + pU.gain + ' мс' : -pU.gain + ' мс';
+      return [
+        ['Время в играх', fmtDur(pU.play), ''],
+        [
+          'С ускорением',
+          fmtDur(pU.boost),
+          pU.play ? Math.round((pU.boost / pU.play) * 100) + '% времени' : '',
+        ],
+        ['Средний пинг', pU.ping == null ? '—' : pU.ping + ' мс', 'до игрового сервера'],
+        [
+          'Выигрыш',
+          pf,
+          pU.gain == null
+            ? 'нет замеров напрямую'
+            : pU.gain > 0
+              ? 'быстрее, чем напрямую'
+              : 'напрямую было не хуже',
+        ],
+        ['Через сервер', bytes(pU.bytes), 'трафик игр'],
+        ['Спасено пакетов', String(pU.rescued || 0), 'защитой от потерь'],
+      ];
+    }
+    async function p7() {
+      const pU = await gb('week', f);
+      p5.title.textContent = f === 0 ? 'Эта неделя' : f === 1 ? 'Прошлая неделя' : f + ' нед. назад';
+      p5.range.textContent = fmtDate(pU.from) + ' – ' + fmtDate(pU.to);
+      p5.next.disabled = f === 0;
+      clear(
+        p5.tiles,
+        p6(pU).map(([pu, pq, py]) =>
+          h(
+            'div',
+            {
+              class: 'card stat',
+            },
+            h(
+              'div',
+              {
+                class: 'label',
+              },
+              pu
+            ),
+            h(
+              'div',
+              {
+                class: 'value',
+              },
+              pq
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              py || '\xA0'
+            )
+          )
+        )
+      );
+      const pf = Math.max(3600, ...pU.days.map((pu) => pu.play)),
+        pi = new Date(),
+        ps =
+          pi.getFullYear() +
+          '-' +
+          String(pi.getMonth() + 1).padStart(2, '0') +
+          '-' +
+          String(pi.getDate()).padStart(2, '0');
+      clear(
+        p5.days,
+        pU.days.map((pu, pq) =>
+          h(
+            'div',
+            {
+              class: ['gb-day', pu.date === ps && 'today'],
+              title: DAY_NAMES[pq] + ': ' + fmtDur(pu.play) + ', с ускорением ' + fmtDur(pu.boost),
+            },
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              pu.play >= 60 ? fmtDur(pu.play) : ''
+            ),
+            h(
+              'div',
+              {
+                class: 'gb-day-col',
+              },
+              h(
+                'i',
+                {
+                  class: 'play',
+                  style: {
+                    height: (pu.play / pf) * 100 + '%',
+                  },
+                },
+                h('i', {
+                  class: 'boost',
+                  style: {
+                    height: (pu.play ? (pu.boost / pu.play) * 100 : 0) + '%',
+                  },
+                })
+              )
+            ),
+            h(
+              'span',
+              {
+                class: 'small',
+              },
+              DAY_NAMES[pq]
+            )
+          )
+        )
+      );
+      const pM = pU.top.filter((pu) => pu.play >= 60),
+        pI = Math.max(1, ...pM.map((pu) => pu.play));
+      clear(
+        p5.top,
+        pM.length
+          ? pM.map((pu) => {
+              const pq = u(pu.id),
+                py = pq ? pq.name : pu.name;
+              return h(
+                'div',
+                {
+                  class: 'gb-top-row',
+                  onClick: () => pq && p4(pu.id),
+                },
+                pq
+                  ? cover(pq, 'sm')
+                  : h(
+                      'div',
+                      {
+                        class: 'gb-cover sm',
+                        style: {
+                          '--h': hue(pu.id),
+                        },
+                      },
+                      h(
+                        'span',
+                        {
+                          class: 'gb-ini',
+                        },
+                        initials(py)
+                      )
+                    ),
+                h(
+                  'div',
+                  {
+                    class: 'grow col',
+                    style: {
+                      gap: '4px',
+                    },
+                  },
+                  h(
+                    'b',
+                    {
+                      class: 'ellipsis',
+                    },
+                    py
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'gb-top-bar',
+                    },
+                    h('i', {
+                      style: {
+                        width: (pu.play / pI) * 100 + '%',
+                      },
+                    }),
+                    h('i', {
+                      class: 'boost',
+                      style: {
+                        width: (pu.boost / pI) * 100 + '%',
+                      },
+                    })
+                  )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'gb-top-num',
+                  },
+                  fmtDur(pu.play),
+                  h('small', pu.ping != null ? pu.ping + ' мс' : pu.boost ? '' : 'без ускорения')
+                )
+              );
+            })
+          : empty(
+              'bar-chart-3',
+              'За эту неделю игр не было',
+              'Статистика собирается, пока OmniDesk открыт или свёрнут в трей.'
+            )
+      );
+    }
+    const p8 = {
+        server: h('span', {
+          class: 'small muted',
+        }),
+        list: h('div', {
+          class: 'col',
+        }),
+        token: h('div'),
+        main: h('div'),
+      },
+      p9 = input({
+        placeholder: 'Имя друга (латиница)',
+        cls: 'grow',
+        onEnter: () => pp.click(),
+      }),
+      pp = btn('Создать ключ', {
+        cls: 'primary',
+        icon: 'user-plus',
+        onClick: async () => {
+          const pU = p9.value.trim();
+          if (!/^[A-Za-z0-9_.-]{1,32}$/.test(pU))
+            return toast('Неверное имя', 'Латиница, цифры и _ . - (до 32 символов)', 'warning');
+          pp.disabled = true;
+          try {
+            const pf = await gb('friendAdd', pU);
+            if (!pf.ok) return toast('Ошибка', pf.error, 'error');
+            p9.value = '';
+            toast('Ключ для «' + pU + '» скопирован', 'Отправьте его другу', 'success');
+            pD();
+          } finally {
+            pp.disabled = false;
+          }
+        },
+      }),
+      pE = input({
+        placeholder: 'Код администратора',
+        cls: 'grow mono',
+      }),
+      po = h('div', {
+        class: 'small',
+        style: {
+          color: 'var(--danger)',
+        },
+      });
+    clear(
+      p8.token,
+      h(
+        'div',
+        {
+          class: 'card col',
+          style: {
+            maxWidth: '620px',
+          },
+        },
+        h('h3', 'Код администратора'),
+        h(
+          'div',
+          {
+            class: 'dim',
+          },
+          'Чтобы раздавать ключи друзьям, нужен код администратора сервера. На сервере его покажет команда ',
+          h('code', 'sudo booster-admin admin-token'),
+          '.'
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          pE,
+          btn('Сохранить', {
+            cls: 'primary',
+            onClick: async () => {
+              po.textContent = '';
+              const pU = await gb('friendToken', pE.value);
+              if (!pU.ok) return void (po.textContent = pU.error || 'Код не подошёл');
+              pE.value = '';
+              pD();
+            },
+          })
+        ),
+        po
+      )
+    );
+    clear(
+      p8.main,
+      h(
+        'div',
+        {
+          class: 'card',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('user-plus'),
+          h('h3', 'Новый ключ'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            p8.server
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          p9,
+          pp
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted mt-s',
+          },
+          'Ключ сразу попадёт в буфер обмена — его остаётся только отправить другу. В интерфейсе ключи не показываются.'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('users'),
+          h('h3', 'Ключи на сервере'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            btn('Обновить', {
+              cls: 'sm',
+              icon: 'refresh-cw',
+              onClick: () => pD(),
+            })
+          )
+        ),
+        p8.list
+      )
+    );
+    clear(V.friends, p8.token, p8.main);
+    let pl = false;
+    async function pD() {
+      if (pl) return;
+      pl = true;
+      if (!i)
+        clear(
+          p8.list,
+          h(
+            'div',
+            {
+              class: 'empty',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Подключаюсь к серверу…'
+          )
+        );
+      try {
+        const pU = await gb('friends');
+        p8.token.style.display = pU.needToken ? '' : 'none';
+        p8.main.style.display = pU.needToken ? 'none' : '';
+        i = pU.ok
+          ? {
+              users: pU.users,
+            }
+          : {
+              error: pU.error || 'Нет ответа от сервера',
+            };
+        if (!pU.needToken) pW();
+      } finally {
+        pl = false;
+      }
+    }
+    function pW() {
+      const pU = D.server && D.server.load;
+      p8.server.textContent =
+        pU && pU.cpu != null
+          ? 'сервер: процессор ' +
+            pU.cpu +
+            '% · ↓ ' +
+            (pU.rx ?? '—') +
+            ' · ↑ ' +
+            (pU.tx ?? '—') +
+            ' Мбит/с'
+          : '';
+      if (!i) return;
+      if (i.error)
+        return clear(
+          p8.list,
+          empty(
+            'server-off',
+            'Сервер недоступен',
+            i.error,
+            btn('Повторить', {
+              onClick: pD,
+            })
+          )
+        );
+      const pf = [...i.users].sort((pi, ps) =>
+        pi.name === 'owner'
+          ? -1
+          : ps.name === 'owner'
+            ? 1
+            : ps.online - pi.online || pi.name.localeCompare(ps.name)
+      );
+      clear(
+        p8.list,
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Ключей: ' + pf.length + ' · сейчас в сети: ' + pf.filter((pi) => pi.online).length
+        ),
+        pf.map((pi) => {
+          const ps = pi.name === 'owner',
+            pM = pi.online
+              ? 'в сети' + (pi.connections ? ' · соединений: ' + pi.connections : '')
+              : pi.lastSeen
+                ? 'был в сети ' + fmtAgo(pi.lastSeen * 1000)
+                : 'ещё не подключался';
+          return h(
+            'div',
+            {
+              class: 'gb-friend',
+            },
+            h('span', {
+              class: ['gb-dot', pi.online && 'ok'],
+            }),
+            h(
+              'div',
+              {
+                class: 'grow col',
+                style: {
+                  gap: '2px',
+                },
+              },
+              h('b', ps ? 'Вы (owner)' : pi.name),
+              h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                pM,
+                pi.created ? ' · ключ с ' + new Date(pi.created).toLocaleDateString('ru-RU') : ''
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'gb-top-num',
+              },
+              bytes((pi.month?.up || 0) + (pi.month?.down || 0)),
+              h('small', 'за месяц')
+            ),
+            btn('Скопировать ключ', {
+              cls: 'sm',
+              icon: 'copy',
+              onClick: () =>
+                guard(async () => {
+                  const pI = await gb('friendCopy', pi.name);
+                  if (!pI.ok) throw new Error(pI.error);
+                  toast('Ключ скопирован в буфер обмена', '', 'success');
+                }),
+            }),
+            ps
+              ? h('span', {
+                  style: {
+                    width: '92px',
+                  },
+                })
+              : btn('Отозвать', {
+                  cls: 'sm ghost danger',
+                  onClick: async () => {
+                    if (
+                      !(await confirmDialog(
+                        'Отозвать ключ «' + pi.name + '»? Друг сразу потеряет доступ к серверу.',
+                        {
+                          danger: true,
+                          ok: 'Отозвать',
+                        }
+                      ))
+                    )
+                      return;
+                    const pI = await gb('friendRemove', pi.name);
+                    toast(
+                      pI.ok ? 'Ключ «' + pi.name + '» отозван' : 'Ошибка',
+                      pI.ok ? '' : pI.error,
+                      pI.ok ? 'success' : 'error'
+                    );
+                    if (pI.ok) pD();
+                  },
+                })
+          );
+        })
+      );
+    }
+    const pJ = pcOptimizer(
+        V.pc,
+        () => D,
+        (pU) => Y(pU)
+      ),
+      pz = {
+        key: h('div', {
+          class: 'col',
+        }),
+        proto: h('div', {
+          class: 'col',
+        }),
+        toggles: h('div', {
+          class: 'col',
+        }),
+        diag: h('div', {
+          class: 'col',
+        }),
+        about: h('div'),
+      },
+      gbLogsElement = h('pre', {
+        class: 'term gb-logs',
+      });
+    clear(
+      V.settings,
+      h(
+        'div',
+        {
+          class: 'grid c2',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('key-round'),
+            h('h3', 'Ключ сервера')
+          ),
+          pz.key
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('radio-tower'),
+            h('h3', 'Протокол')
+          ),
+          pz.proto
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('sliders-horizontal'),
+            h('h3', 'Поведение')
+          ),
+          pz.toggles
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'card-head',
+            },
+            icon('stethoscope'),
+            h('h3', 'Проверка связи'),
+            h(
+              'div',
+              {
+                class: 'actions',
+              },
+              btn('Мастер', {
+                cls: 'sm',
+                icon: 'wand-2',
+                onClick: () => pm(D.profile ? 1 : 0),
+              })
+            )
+          ),
+          pz.diag
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('info'),
+          h('h3', 'О компонентах')
+        ),
+        pz.about
+      ),
+      h(
+        'div',
+        {
+          class: 'card mt',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('scroll-text'),
+          h('h3', 'Журнал ядра'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            btn('Открыть файл', {
+              cls: 'sm',
+              icon: 'file-text',
+              onClick: () => gb('logsOpen'),
+            }),
+            btn('Папка', {
+              cls: 'sm',
+              icon: 'folder-open',
+              onClick: () => gb('logsFolder'),
+            }),
+            btn('Копировать', {
+              cls: 'sm',
+              icon: 'copy',
+              onClick: () => copy(gbLogsElement.textContent, 'Журнал скопирован'),
+            })
+          )
+        ),
+        gbLogsElement
+      )
+    );
+    function pn() {
+      const pU = px(() => pX(), true);
+      clear(
+        pz.key,
+        kv(
+          'Сервер',
+          D.profile ? D.profile.name : 'ключ не добавлен',
+          'Адрес',
+          D.profile ? 'скрыт' : '—'
+        ),
+        pU,
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          btn('Удалить ключ', {
+            cls: 'sm ghost danger',
+            icon: 'trash-2',
+            disabled: !D.profile,
+            onClick: async () => {
+              if (
+                await confirmDialog('Удалить ключ сервера с этого компьютера?', {
+                  danger: true,
+                  ok: 'Удалить',
+                })
+              )
+                guard(() => gb('profileRemove'));
+            },
+          })
+        )
+      );
+      clear(
+        pz.proto,
+        seg(
+          [
+            ['auto', 'Авто'],
+            ['hy2', 'Hysteria2'],
+            ['reality', 'Reality'],
+          ],
+          D.protocol,
+          (pi) =>
+            Y({
+              protocol: pi,
+            })
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          PROTO_HINT[D.protocol]
+        ),
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Сработавший протокол запоминается: в режиме «Авто» с него и начнём в следующий раз.'
+        )
+      );
+      const pf = (pi, ps, pM) =>
+        h(
+          'label',
+          {
+            class: 'gb-toggle',
+          },
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h('div', pi),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              ps
+            )
+          ),
+          toggle(!!D[pM], (pI) =>
+            Y({
+              [pM]: pI,
+            })
+          )
+        );
+      clear(
+        pz.toggles,
+        pf(
+          'Подключаться сам',
+          'Когда запущена ускоряемая игра — подключиться, а когда она закроется — отключиться',
+          'autoConnect'
+        ),
+        pf(
+          'Защита от потерь',
+          D.fec && D.fecInfo.error
+            ? D.fecInfo.error
+            : 'Каждый UDP-пакет игры идёт дважды по отдельному каналу: помогает на Wi-Fi и мобильном интернете, трафика вдвое больше',
+          'fec'
+        ),
+        pf('Discord через сервер', 'Голосовой чат пойдёт тем же путём, что и игра', 'discord'),
+        pf(
+          'Оптимизация ПК при запуске игры',
+          'План питания, закрытие выбранных программ и очистка памяти — и возврат как было, когда игра закроется (вкладка «Оптимизация ПК»)',
+          'optimizePc'
+        )
+      );
+      pS();
+      clear(
+        pz.about,
+        kv(
+          'Ядро sing-box',
+          D.core.version || 'не найдено',
+          'Папка ядра',
+          D.core.dir,
+          'Служба Game Booster',
+          D.service
+            ? 'работает'
+            : D.isAdmin
+              ? 'не отвечает (OmniDesk запущен от администратора — ядро запустится напрямую)'
+              : 'не отвечает',
+          'Игр найдено',
+          String(D.games.length),
+          'Отдельный Game Booster',
+          D.standalone ? 'запущен' : 'не запущен'
+        )
+      );
+    }
+    function pS() {
+      if (!s)
+        return clear(
+          pz.diag,
+          h(
+            'div',
+            {
+              class: 'dim',
+            },
+            'Проверим весь путь: служба → сервер → протоколы → функции сервера → защита от потерь. Займёт до 15 секунд.'
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Проверить связь', {
+              cls: 'primary',
+              icon: 'activity',
+              disabled: !D.profile,
+              onClick: pj,
+            })
+          )
+        );
+      clear(
+        pz.diag,
+        diagView(s.running ? null : s.result),
+        s.running
+          ? null
+          : h(
+              'div',
+              {
+                class: 'row',
+              },
+              btn('Проверить ещё раз', {
+                cls: 'sm',
+                icon: 'refresh-cw',
+                onClick: pj,
+              })
+            )
+      );
+    }
+    async function pj() {
+      s = {
+        running: true,
+      };
+      pS();
+      try {
+        s = {
+          running: false,
+          result: await gb('diag'),
+        };
+      } catch (error) {
+        s = {
+          running: false,
+          result: {
+            error: errText(error),
+            checks: {},
+          },
+        };
+      }
+      pS();
+      return s.result;
+    }
+    async function pg() {
+      gbLogsElement.textContent =
+        (await gb('logs')) || 'Пусто. Журнал появится после первого подключения.';
+      gbLogsElement.scrollTop = gbLogsElement.scrollHeight;
+      M = true;
+    }
+    function pm(pU = 0) {
+      const pf = ['Ключ', 'Проверка', 'Протокол', 'Игры'],
+        pi = {
+          step: Math.min(pU, D.profile ? 3 : 0),
+          diag: null,
+          running: false,
+          proto: D.protocol,
+          fec: D.fec,
+          picks: new Set(D.boost),
+        },
+        ps = h('div', {
+          class: 'gb-wz-steps',
+        }),
+        gbWzBodyElement = h('div', {
+          class: 'gb-wz-body',
+        }),
+        pI = h('div', {
+          class: 'small',
+          style: {
+            color: 'var(--danger)',
+            minHeight: '18px',
+          },
+        }),
+        pu = btn('Назад', {
+          onClick: () => {
+            pi.step > 0 && (pi.step--, pZ());
+          },
+        }),
+        pq = btn('Далее', {
+          cls: 'primary',
+          onClick: () => pY(),
+        }),
+        py = btn('Пропустить', {
+          cls: 'ghost',
+          onClick: async () => {
+            await gb('settings', {
+              wizardDone: true,
+            });
+            pH.close();
+          },
+        }),
+        pH = modal({
+          title: 'Настройка Game Booster',
+          icon: 'wand-2',
+          wide: true,
+          body: h(
+            'div',
+            {
+              class: 'col',
+            },
+            ps,
+            gbWzBodyElement,
+            pI,
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              py,
+              h('div', {
+                class: 'grow',
+              }),
+              pu,
+              pq
+            )
+          ),
+          onClose: () => {
+            U = null;
+          },
+        }),
+        pQ = h('textarea', {
+          class: 'input mono',
+          rows: 4,
+          placeholder: 'gb1:...',
+          spellcheck: false,
+        }),
+        pr = () =>
+          D.games
+            .filter((pG) => !q(pG))
+            .sort(
+              (left, pt) =>
+                pt.online - left.online ||
+                (pt.last || 0) - (left.last || 0) ||
+                left.name.localeCompare(pt.name)
+            )
+            .slice(0, 12);
+      async function pK() {
+        if (pi.running) return;
+        pi.running = true;
+        pi.diag = null;
+        pZ();
+        try {
+          const pG = await gb('diag');
+          pi.diag = pG;
+          if (pG.recommend) pi.proto = pG.recommend;
+          if (pG.checks && pG.checks.fec != null && D.wizardDone === false) pi.fec = true;
+        } catch (pt) {
+          pi.diag = {
+            error: errText(pt),
+            checks: {},
+          };
+        } finally {
+          pi.running = false;
+          if (U) pZ();
+        }
+      }
+      function pZ() {
+        clear(
+          ps,
+          pf.map((pG, pt) => [
+            pt ? h('b') : null,
+            h(
+              'span',
+              {
+                class: [pt === pi.step && 'on', pt < pi.step && 'done'],
+              },
+              h('i', pt < pi.step ? '✓' : String(pt + 1)),
+              pG
+            ),
+          ])
+        );
+        pI.textContent = '';
+        pq.disabled = false;
+        pq.querySelector('span').textContent = pi.step === 3 ? 'Готово' : 'Далее';
+        pu.style.visibility =
+          pi.step === 0 || (pi.step === 1 && D.profile && D.wizardDone) ? 'hidden' : '';
+        pi.step === 0 &&
+          clear(
+            gbWzBodyElement,
+            D.profile
+              ? [
+                  h('h2', 'Ключ сервера'),
+                  h(
+                    'div',
+                    {
+                      class: 'gb-wz-ok',
+                    },
+                    icon('check'),
+                    'Ключ добавлен: ',
+                    h('b', D.profile.name)
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'muted',
+                    },
+                    'Заменить ключ можно в настройках модуля.'
+                  ),
+                ]
+              : [
+                  h('h2', 'Добро пожаловать в Game Booster'),
+                  h(
+                    'div',
+                    {
+                      class: 'dim',
+                    },
+                    'Игры пойдут через ваш сервер — так пинг стабильнее, а заблокированные сервисы работают. Вставьте ключ, который выдал сервер или друг-владелец сервера.'
+                  ),
+                  pQ,
+                  h(
+                    'div',
+                    {
+                      class: 'small muted',
+                    },
+                    'Свой сервер: ключ покажет команда ',
+                    h('code', 'sudo booster-admin show owner'),
+                    '.'
+                  ),
+                ]
+          );
+        if (pi.step === 1) {
+          if (!pi.diag && !pi.running) setTimeout(pK, 0);
+          clear(
+            gbWzBodyElement,
+            h('h2', 'Проверка связи'),
+            h(
+              'div',
+              {
+                class: 'dim',
+              },
+              'Проверяем весь путь: служба → сервер → протоколы. Займёт до 15 секунд.'
+            ),
+            diagView(pi.running ? null : pi.diag),
+            pi.running
+              ? null
+              : h(
+                  'div',
+                  btn('Проверить ещё раз', {
+                    cls: 'sm ghost',
+                    icon: 'refresh-cw',
+                    onClick: pK,
+                  })
+                )
+          );
+          pq.disabled = pi.running;
+        }
+        if (pi.step === 2) {
+          const pG = pi.diag && pi.diag.recommend,
+            pt = !pi.diag || !pi.diag.checks || pi.diag.checks.fec != null,
+            pA = (ph, pv, pV) =>
+              h(
+                'button',
+                {
+                  class: ['gb-wz-opt', pi.proto === ph && 'on'],
+                  onClick: () => {
+                    pi.proto = ph;
+                    pZ();
+                  },
+                },
+                h('b', pv, pG === ph ? h('em', 'рекомендуем') : null),
+                h('small', pV)
+              );
+          clear(
+            gbWzBodyElement,
+            h('h2', 'Протокол'),
+            h(
+              'div',
+              {
+                class: 'grid c3',
+              },
+              pA('auto', 'Авто', 'Hysteria2, а если UDP режут — Reality'),
+              pA('hy2', 'Hysteria2', 'UDP, минимальная задержка'),
+              pA('reality', 'Reality', 'TCP под видом HTTPS — если UDP блокируют')
+            ),
+            h(
+              'label',
+              {
+                class: 'gb-toggle mt',
+              },
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                h('div', 'Защита от потерь'),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  pt
+                    ? 'Каждый UDP-пакет игры идёт дважды: если один потеряется, дойдёт второй. Помогает на Wi-Fi и мобильном интернете, трафика вдвое больше.'
+                    : 'Сейчас недоступна: сервер не ответил на канале защиты. Включите, когда обновите сервер.'
+                )
+              ),
+              toggle(pi.fec, (ph) => {
+                pi.fec = ph;
+              })
+            )
+          );
+        }
+        if (pi.step === 3) {
+          const ph = pr();
+          clear(
+            gbWzBodyElement,
+            h('h2', 'Какие игры ускорять?'),
+            h(
+              'div',
+              {
+                class: 'dim',
+              },
+              'Через сервер пойдут только они. Список можно поменять в любой момент во вкладке «Игры».'
+            ),
+            ph.length
+              ? h(
+                  'div',
+                  {
+                    class: 'gb-wz-games',
+                  },
+                  ph.map((pv) =>
+                    h(
+                      'button',
+                      {
+                        class: ['gb-wz-game', pi.picks.has(pv.id) && 'on'],
+                        title: pv.name,
+                        onClick: (event) => {
+                          pi.picks.has(pv.id) ? pi.picks.delete(pv.id) : pi.picks.add(pv.id);
+                          event.currentTarget.classList.toggle('on');
+                        },
+                      },
+                      cover(pv),
+                      h('i', icon('check', 14)),
+                      h(
+                        'span',
+                        {
+                          class: 'ellipsis',
+                        },
+                        pv.name
+                      )
+                    )
+                  )
+                )
+              : empty('loader', 'Игры ещё ищутся…', 'Их можно выбрать потом во вкладке «Игры».')
+          );
+        }
+      }
+      async function pY() {
+        if (pi.step === 0 && !D.profile) {
+          const pG = pQ.value.trim();
+          if (!pG) return void (pI.textContent = 'Вставьте ключ');
+          try {
+            D = await gb('profileSet', pG);
+            pX();
+          } catch (pt) {
+            return void (pI.textContent = errText(pt));
+          }
+        }
+        if (pi.step === 3) {
+          await gb('settings', {
+            protocol: pi.proto,
+            fec: pi.fec,
+            wizardDone: true,
+          });
+          for (const pA of pr())
+            if (pi.picks.has(pA.id) !== D.boost.includes(pA.id)) D = await gb('toggleBoost', pA.id);
+          pH.close();
+          toast(
+            'Готово!',
+            pi.picks.size
+              ? 'Запускайте игру — бустер включится сам'
+              : 'Игры для ускорения можно выбрать во вкладке «Игры»',
+            'success'
+          );
+          d('home');
+          a();
+          return;
+        }
+        pi.step++;
+        pZ();
+      }
+      U = {
+        draw: () => {
+          if (pi.step === 3) pZ();
+        },
+      };
+      pZ();
+    }
+    function px(pU, pf = false) {
+      const pi = h('textarea', {
+          class: 'input mono',
+          rows: pf ? 2 : 4,
+          placeholder: pf ? 'Новый ключ gb1:…' : 'gb1:...',
+          spellcheck: false,
+        }),
+        ps = h('div', {
+          class: 'small',
+          style: {
+            color: 'var(--danger)',
+          },
+        }),
+        pM = btn(pf ? 'Заменить ключ' : 'Сохранить ключ', {
+          cls: pf ? 'sm' : 'primary',
+          icon: 'check',
+          onClick: async () => {
+            ps.textContent = '';
+            try {
+              D = await gb('profileSet', pi.value);
+              pi.value = '';
+              toast('Ключ сервера сохранён', '', 'success');
+              pU();
+              if (!D.wizardDone) pm(1);
+            } catch (error) {
+              ps.textContent = errText(error);
+            }
+          },
+        });
+      return h(
+        'div',
+        {
+          class: 'col',
+        },
+        pi,
+        ps,
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          pM
+        )
+      );
+    }
+    function pX() {
+      C();
+      L();
+      a();
+      pF();
+      F?.render();
+      U?.draw();
+    }
+    function pF() {
+      if (W === 'home') k();
+      if (W === 'games') p0();
+      if (W === 'friends') pW();
+      if (W === 'settings') pn();
+      if (W === 'pc') pJ.render();
+    }
+    window.omni.on('gb:event', (pU, pf) => {
+      if (pU === 'state') {
+        const pi = D.gamesReady;
+        D = pf;
+        j = pf.gamePing || j;
+        pX();
+        if (W === 'stats' && pf.gamesReady !== pi) p7();
+      } else {
+        if (pU === 'status') {
+          const ps = D.status.state;
+          D.status = pf;
+          pf.state !== 'connected' && ((n = null), (P = null));
+          if (pf.state === 'error' && ps !== 'error')
+            toast('Game Booster', pf.error, 'error', null, 7000);
+          C();
+          if (W === 'home') k();
+          F?.render();
+        } else {
+          if (pU === 'stats') {
+            n = pf;
+            if (W === 'home') B();
+            F?.render();
+          } else {
+            if (pU === 'ping') {
+              J.push(pf.ms == null ? null : Math.round(pf.ms));
+              z.push(Date.now());
+              if (J.length > 60) J.shift();
+              while (z.length > J.length) z.shift();
+              if (W === 'home') B();
+              F?.render();
+            } else {
+              if (pU === 'tunnel') {
+                P = pf.ms;
+                if (W === 'home') B();
+              } else {
+                if (pU === 'gameping') ((j = pf.games || {}), (g = pf.fec), F?.render());
+                else {
+                  if (pU === 'log') {
+                    if (!M) return;
+                    const pM =
+                      gbLogsElement.scrollTop + gbLogsElement.clientHeight >=
+                      gbLogsElement.scrollHeight - 4;
+                    gbLogsElement.textContent += '\n' + pf;
+                    if (pM) gbLogsElement.scrollTop = gbLogsElement.scrollHeight;
+                  } else
+                    pU === 'weekly' &&
+                      toast(
+                        'Итоги недели в играх',
+                        fmtDur(pf.play) +
+                          ', с ускорением ' +
+                          fmtDur(pf.boost) +
+                          ' — подробнее во вкладке «Статистика»',
+                        'info',
+                        () => {
+                          f = 1;
+                          d('stats');
+                          a();
+                        },
+                        10000
+                      );
+                }
+              }
+            }
+          }
+        }
+      }
+    });
+    setInterval(() => {
+      if (!D.status.since || D.status.state !== 'connected' || !root.classList.contains('active'))
+        return;
+      root.querySelectorAll('.gb-uptime').forEach((pf) => {
+        pf.textContent = fmtUptime(Date.now() - D.status.since);
+      });
+      const gbGpTimerElement = document.querySelector('.gb-gp-timer');
+      if (gbGpTimerElement && F && Z(F.id))
+        gbGpTimerElement.textContent = 'В игре через сервер ' + fmtUptime(Date.now() - D.status.since);
+    }, 1000);
+    this.open = (pU = {}) => {
+      if (pU.tab && V[pU.tab]) d(pU.tab);
+      if (pU.game) p4(pU.game);
+    };
+    pX();
+    d('home');
+    if (D.wizardDone === false && !D.standalone) pm(D.profile ? 1 : 0);
+  },
+  show(params) {
+    this.open?.(params);
+  },
+};
+function diagView(o) {
+  const l = [
+    'Служба Game Booster',
+    'Сервер доступен',
+    'Hysteria2 (UDP)',
+    'Reality (TCP)',
+    'Функции сервера',
+    'Защита от потерь',
+  ];
+  let D;
+  if (!o) D = l.map((S) => [S, 'wait', 'проверяю…']);
+  else {
+    const n = o.checks || {},
+      S = (j) => j + ' мс';
+    D = [
+      [
+        'Служба Game Booster',
+        o.service && o.core ? 'ok' : 'bad',
+        o.service && o.core
+          ? 'работает'
+          : 'не отвечает — установите Game Booster или запустите OmniDesk от администратора',
+      ],
+    ];
+    if (o.service && o.core) {
+      if ('reach' in n)
+        D.push([
+          'Сервер доступен',
+          n.reach != null ? 'ok' : 'bad',
+          n.reach != null ? S(n.reach) : 'нет ответа: сервер выключен или адрес блокируется',
+        ]);
+      'hy2' in n &&
+        (D.push([
+          'Hysteria2 (UDP)',
+          n.hy2 != null ? 'ok' : 'warn',
+          n.hy2 != null ? S(n.hy2) : 'нет ответа: провайдер режет UDP — подойдёт Reality',
+        ]),
+        D.push([
+          'Reality (TCP)',
+          n.reality != null ? 'ok' : n.hy2 != null ? 'warn' : 'bad',
+          n.reality != null ? S(n.reality) : 'нет ответа',
+        ]));
+      if ('api' in n)
+        D.push([
+          'Функции сервера',
+          n.api ? 'ok' : 'warn',
+          n.api ? 'пинг до игр, друзья' : 'старая версия сервера — обновите его (install.sh)',
+        ]);
+      if ('fec' in n)
+        D.push([
+          'Защита от потерь',
+          n.fec != null ? 'ok' : 'warn',
+          n.fec != null ? 'доступна · ' + S(n.fec) : 'недоступна: UDP-порт закрыт или сервер старый',
+        ]);
+    }
+  }
+  const W = {
+      ok: 'check',
+      warn: 'alert-triangle',
+      bad: 'x',
+      wait: 'loader',
+    },
+    gbDiagElement = h(
+      'div',
+      {
+        class: 'gb-diag',
+      },
+      D.map(([j, g, m]) =>
+        h(
+          'div',
+          {
+            class: ['gb-diag-row', g],
+          },
+          h(
+            'span',
+            {
+              class: 'gb-diag-ic',
+            },
+            g === 'wait'
+              ? h('span', {
+                  class: 'spinner',
+                })
+              : icon(W[g], 14)
+          ),
+          h('b', j),
+          h(
+            'span',
+            {
+              class: 'dim',
+            },
+            m
+          )
+        )
+      )
+    );
+  if (!o) return gbDiagElement;
+  const z = o.checks || {};
+  let P;
+  if (o.standalone) P = ['warn', o.error];
+  else {
+    if (!(o.service && o.core))
+      P = ['bad', 'Без службы или прав администратора подключиться не получится.'];
+    else {
+      if (o.error && !('reach' in z)) P = ['bad', o.error];
+      else {
+        if (o.coreFailed)
+          P = [
+            'bad',
+            'Не запустилось ядро бустера (' +
+              String(o.error)
+                .replace(/^--- служебное подключение: /, '')
+                .replace(/\.$/, '') +
+              '). Проверьте ещё раз; если повторится — откройте журнал ядра в настройках.',
+          ];
+        else {
+          if (o.error && z.hy2 == null && z.reality == null)
+            P = [
+              'bad',
+              'Сервер не ответил ни по одному протоколу. Проверьте, что он включён и порты открыты.',
+            ];
+          else {
+            if (z.hy2 != null)
+              P = ['ok', 'Всё в порядке: игры пойдут через Hysteria2 — это лучший вариант для игр.'];
+            else {
+              if (z.reality != null)
+                P = [
+                  'warn',
+                  'UDP до сервера не проходит, поэтому будет Reality (TCP). Играть можно, но пинг чуть выше.',
+                ];
+              else P = ['bad', 'Сервер не отвечает.'];
+            }
+          }
+        }
+      }
+    }
+  }
+  return h(
+    'div',
+    {
+      class: 'col',
+    },
+    gbDiagElement,
+    h(
+      'div',
+      {
+        class: ['gb-verdict', P[0]],
+      },
+      P[1]
+    )
+  );
+}
+function pcOptimizer(o, l, D) {
+  let W = null,
+    J = [];
+  const z = () => settings.get().booster || {},
+    bsHeroElement = h('div', {
+      class: 'card bs-hero',
+    }),
+    n = h('div', {
+      class: 'col',
+    }),
+    S = h('tbody'),
+    j = h('div', {
+      class: 'row wrap',
+    }),
+    g = h('div', {
+      class: 'col',
+    });
+  let m = false;
+  clear(
+    o,
+    bsHeroElement,
+    h(
+      'div',
+      {
+        class: 'grid c2 mt',
+      },
+      h(
+        'div',
+        {
+          class: 'card',
+        },
+        h('h3', 'Планы электропитания'),
+        n
+      ),
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        h('h3', 'Закрывать при ускорении'),
+        j,
+        h('div', {
+          class: 'sep',
+        }),
+        h('h3', 'Вместе с игрой'),
+        g
+      )
+    ),
+    h(
+      'div',
+      {
+        class: 'row mt mb',
+      },
+      h(
+        'h2',
+        {
+          style: {
+            margin: 0,
+          },
+        },
+        'Фоновые программы'
+      ),
+      h(
+        'span',
+        {
+          class: 'muted small',
+        },
+        'по потреблению памяти'
+      ),
+      h('div', {
+        class: 'grow',
+      }),
+      btn('Обновить', {
+        icon: 'refresh-cw',
+        cls: 'sm',
+        onClick: () => F(),
+      })
+    ),
+    h(
+      'div',
+      {
+        class: 'card tight',
+        style: {
+          padding: 0,
+        },
+      },
+      h(
+        'table',
+        {
+          class: 'table',
+        },
+        h(
+          'thead',
+          h(
+            'tr',
+            h('th', ''),
+            h('th', 'Программа'),
+            h(
+              'th',
+              {
+                class: 'num',
+              },
+              'Память'
+            ),
+            h(
+              'th',
+              {
+                class: 'num',
+              },
+              'ЦП'
+            ),
+            h('th', '')
+          )
+        ),
+        S
+      )
+    )
+  );
+  function x() {
+    if (!W) return;
+    clear(
+      bsHeroElement,
+      h(
+        'div',
+        {
+          class: ['bs-orb', W.boosted && 'on'],
+        },
+        icon('cpu', 46)
+      ),
+      h(
+        'div',
+        {
+          class: 'grow',
+        },
+        h(
+          'h2',
+          {
+            style: {
+              fontSize: '22px',
+            },
+          },
+          W.boosted ? 'Компьютер в игровом режиме' : 'Подготовка компьютера к игре'
+        ),
+        h(
+          'div',
+          {
+            class: 'dim',
+          },
+          W.boosted
+            ? 'С ' + new Date(W.boostedAt).toLocaleTimeString('ru-RU') + ' · ' + W.report.join(' · ')
+            : 'Переключит план питания на производительный, закроет выбранные фоновые программы и освободит оперативную память.'
+        ),
+        h(
+          'div',
+          {
+            class: 'row mt',
+          },
+          W.boosted
+            ? btn('Вернуть как было', {
+                icon: 'undo-2',
+                cls: 'lg',
+                onClick: () =>
+                  guard(async () => {
+                    W = await api.post('/booster/restore');
+                    x();
+                    X();
+                  }),
+              })
+            : btn('Оптимизировать', {
+                icon: 'zap',
+                cls: 'primary lg',
+                onClick: () =>
+                  guard(async () => {
+                    W = await api.post('/booster/boost');
+                    x();
+                    X();
+                    F();
+                  }),
+              }),
+          btn('Очистить память', {
+            icon: 'memory-stick',
+            onClick: () =>
+              guard(async () => {
+                const s = await api.post('/booster/trim');
+                toast(
+                  'Память очищена',
+                  'Освобождено ' + bytes(s.freed) + ' у ' + s.trimmed + ' процессов',
+                  'success'
+                );
+                F();
+              }),
+          })
+        )
+      )
+    );
+  }
+  async function X() {
+    const s = await api.get('/booster/plans').catch(() => []);
+    clear(
+      n,
+      s.map((M) =>
+        h(
+          'div',
+          {
+            class: ['bs-plan', M.active && 'active'],
+          },
+          icon(M.active ? 'circle-check' : 'circle'),
+          h(
+            'span',
+            {
+              class: 'grow',
+            },
+            M.name
+          ),
+          M.active
+            ? h(
+                'span',
+                {
+                  class: 'badge ok',
+                },
+                'активен'
+              )
+            : btn('Включить', {
+                cls: 'sm',
+                onClick: () =>
+                  guard(async () => {
+                    await api.post('/booster/plan', {
+                      guid: M.guid,
+                    });
+                    X();
+                  }),
+              })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'row mt-s',
+        },
+        btn('Добавить «Максимальная производительность»', {
+          cls: 'sm',
+          icon: 'plus',
+          onClick: () =>
+            guard(async () => {
+              await api.post('/booster/ultimate');
+              X();
+            }, 'План добавлен'),
+        })
+      ),
+      h(
+        'div',
+        {
+          class: 'field',
+        },
+        h('label', 'План при оптимизации'),
+        select(
+          [
+            ['high', 'Высокая производительность'],
+            ['ultimate', 'Максимальная производительность'],
+            ...s.map((M) => [M.guid, M.name]),
+          ],
+          z().powerPlan || 'high',
+          (M) =>
+            settings.patch({
+              booster: {
+                powerPlan: M,
+              },
+            })
+        )
+      )
+    );
+  }
+  async function F() {
+    J = await api.get('/booster/candidates').catch(() => []);
+    const s = new Set((z().killList || []).map((M) => M.toLowerCase()));
+    clear(
+      S,
+      J.map((M) =>
+        h(
+          'tr',
+          h(
+            'td',
+            h('input', {
+              type: 'checkbox',
+              checked: s.has(M.name.toLowerCase()),
+              title: 'Закрывать при оптимизации',
+              onChange: (I) => U(M.name, I.target.checked),
+            })
+          ),
+          h(
+            'td',
+            h('b', M.name),
+            M.count > 1
+              ? h(
+                  'span',
+                  {
+                    class: 'muted small',
+                  },
+                  ' ×' + M.count
+                )
+              : null,
+            M.title
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny muted ellipsis',
+                    style: {
+                      maxWidth: '360px',
+                    },
+                  },
+                  M.title
+                )
+              : null
+          ),
+          h(
+            'td',
+            {
+              class: 'num',
+            },
+            bytes(M.memory)
+          ),
+          h(
+            'td',
+            {
+              class: 'num',
+            },
+            M.cpu + '%'
+          ),
+          h(
+            'td',
+            btn('Закрыть', {
+              cls: 'sm ghost danger',
+              onClick: async () => {
+                if (
+                  await confirmDialog(
+                    'Закрыть все процессы «' + M.name + '»? Несохранённые данные будут потеряны.',
+                    {
+                      danger: true,
+                      ok: 'Закрыть',
+                    }
+                  )
+                )
+                  guard(async () => {
+                    const I = await api.post('/booster/kill', {
+                      names: [M.name],
+                    });
+                    toast('Готово', 'Завершено процессов: ' + I.killed, 'success');
+                    F();
+                  });
+              },
+            })
+          )
+        )
+      )
+    );
+    f();
+  }
+  function U(s, M) {
+    const I = new Set(z().killList || []);
+    M ? I.add(s) : I.delete(s);
+    settings
+      .patch({
+        booster: {
+          killList: [...I],
+        },
+      })
+      .then(f);
+  }
+  function f() {
+    const s = z().killList || [];
+    clear(
+      j,
+      s.length
+        ? s.map((M) =>
+            h(
+              'span',
+              {
+                class: 'chip active',
+              },
+              M,
+              h(
+                'span',
+                {
+                  onClick: () => U(M, false),
+                },
+                icon('x', 12)
+              )
+            )
+          )
+        : h(
+            'span',
+            {
+              class: 'muted small',
+            },
+            'Отметьте программы в таблице ниже — они будут закрываться при оптимизации.'
+          )
+    );
+  }
+  function i() {
+    const s = l();
+    clear(
+      g,
+      h(
+        'label',
+        {
+          class: 'gb-toggle',
+        },
+        h(
+          'div',
+          {
+            class: 'grow',
+          },
+          h('div', 'Оптимизировать при запуске игры'),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Когда Game Booster запускает игру или подключается сам — и возврат как было, когда игра закроется'
+          )
+        ),
+        toggle(!!s.optimizePc, (M) =>
+          D({
+            optimizePc: M,
+          })
+        )
+      ),
+      h(
+        'label',
+        {
+          class: 'gb-toggle',
+        },
+        h(
+          'div',
+          {
+            class: 'grow',
+          },
+          h('div', 'Очищать память при оптимизации'),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'Сбросить рабочие наборы фоновых процессов'
+          )
+        ),
+        toggle(z().trimMemory !== false, (M) =>
+          settings.patch({
+            booster: {
+              trimMemory: M,
+            },
+          })
+        )
+      )
+    );
+  }
+  api.on('booster.changed', (M) => {
+    W = M;
+    x();
+  });
+  return {
+    async load() {
+      !m && ((m = true), (W = await api.get('/booster/state').catch(() => null)), x(), X());
+      F();
+      i();
+    },
+    render: i,
+  };
+}

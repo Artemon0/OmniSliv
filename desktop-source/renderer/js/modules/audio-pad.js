@@ -1,1 +1,761 @@
-const p5=E;(function(o,l){const p4=E,D=o();while(!![]){try{const W=-parseInt(p4(0x230))/0x1*(-parseInt(p4(0x23a))/0x2)+parseInt(p4(0x260))/0x3+parseInt(p4(0x208))/0x4*(-parseInt(p4(0x219))/0x5)+-parseInt(p4(0x256))/0x6+parseInt(p4(0x206))/0x7+parseInt(p4(0x262))/0x8*(-parseInt(p4(0x235))/0x9)+parseInt(p4(0x21b))/0xa*(-parseInt(p4(0x1c9))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xedb6a));import{api,settings}from'../api.js';import{h,clear,icon,btn,iconBtn,toggle,seg,guard,toast,promptDialog,confirmDialog,keycaps,input,debounce,ctxMenu,modal,empty,pickFiles,pickFolder}from'../ui.js';import{recordHotkey}from'../hotkey-recorder.js';import{slider}from'../audio-mixer.js';import{hotkeyButton}from'./audio-voice.js';function p(){const pc=['0j7rH9c10ydqTDc00yW','CMvSyxrLzfrHCMDLDa','C3f1yxjL','Dg9mB3DLCKnHC2u','0kpqSDga0ldrGTgminc40lCG0lJqT9cX0ydqSnc90l3qVTcZ0l4','y29SB3i','CM93ihrPBNK','BtrH','zMf2B3jPDgu','zgL2','A2v5yM9HCMq','lMf1lxbHzgjHCG','mJmWmZe1nePXrvn3uq','l2f1zgLVl3nVDw5KCW','mJe0nfLOBhLvvq','0j7rInc40lhqUTcW','zhjHz292zxi','Ag90A2v5CW','C2L6zq','0jhqUncX0lVqUnc+0ylqTDc60laG0l/rG9gb0ylqSa','D2LKDgG','0jRqSngc0lxqS9c+0ydqUngp','Dg9gAxHLza','CM93ihnTywXSig1VBM8','0jJqS9ga0ldrGTgm','CgXHEwLUzW','B21UAq','D2vIBq','yxvKAw8TBgLUzxm','zMLSzxm','CM91BMq','mZG5mhPLuxDgsW','CMvTB3zL','mte5mJKWyxvKqMXs','AgvHzhbOB25LCW','0j3qSnc20ldrGTc40lu','CgvUy2LS','Cgf0Aa','BgvUz3rO','BwvZC2fNzq','0klrJ9c90lJrGTc1incX0lxqU9gl0luG0lZqTDgc0lRqUdOG0l3qSngh0ldqU9c+inc4inc60l7qVDc10yyUincA0ydqSngpinc30llrG9c60laG0yhqS9c70ldqTTc40llqSngo0ylrGDgplcdrIDc10lVrH9c60l7qSIdqVDc1incX0ypqTnc10yiU','0j3qVTcY0yVrHsdqT9cY0ypqUTc+0liG0l3qTDgc','0j3qSnc30llqSnc90lJqTq','WQVqNTc00lJqVsdqT9cY0ypqUSk7iokaLcdqVDc+0llrI9c5inc+0yhrGTcW0l3qSncY0lVqUncY0ldqTDgcinc+0yhrGTcW0lVrJnc90yVqTtSGWQVqN9c10ydqTDc30ldqV9gd0yhqUSk7iokaLcdqV9c+0llrGTc+0ydqVDc+0luG0l3qSnc20ldrGTc40luG0l3qSngh0lJqVDcW0lxrGIdqT9cY0ypqUIdqT9cW0l3qVTcY0l47imkR0jlqUTc7l9cY0yVqUTc7WRSG4Ocuinc/0l7qSTgc0l7rGnc90l7qTsdqVDcW0lBqSngc0lJqTsdqVTgb0ylqSnc90ldqSTc70lJqSTcW0lxrGJSGWQVqNTgh0lxrGnc10ltrJmk7iokaLcdqV9c+inc+0ltqVDc+0lZrGY4G0khqTDcX0luG4Ocuinc90laG0yprGDgc0ydqVTc50yhrGTcY0l4GWQVqODc70yVrIncW0ylrJcdrGDc10lhrJ8k7inc40lCG0llqVTc50yhrH9c10l3qTnc20lxrGncWlG','Ag90A2v5','CM93','BMfTzq','DgLUEsbTDxrLza','yxuTCgfKDgLSzq','0jlrGDc1imk3ia','0kpqSDga0ldrGTgminc40lCG0lhqUncX0lVqUnc+0ylqTDc60lG','zhjHz2XLyxzL','0jFqSTgd0lRqUcdrGDc70yVrInc90l4G0ylqVTc70yZqUTc+incY0ldqVdOG0l3qTDgcifzclunbqKXflcdqV9c+0y3rGTc+0lZrGYdqSIbeAxnJB3jKl9c40lprGngdinc+0l3qUcdqVDc1inc/0l7qV9cW0ltrG9gclIdqO9gb0ylqSnc90l7qSTc60laG4OcuincY0l4G0llqUTc70ldqTnc60luGWQVqKTc+0lNrGDgh0lxqVDc00lBqTDgaWRSGkngc0ldqVcdqTTc1inc80l7qTTc90l4G0llrI9cX0ydqSngc0yWG0llrI9gf0l7qTcdqSTga0yprH9c90yprJIKU','zhjVCa','m3rICwfbBG','zMLSDgvY','l2f1zgLVl3nVDw5KCY8','Cgf0y2G','ywn0AxzL','odi1m1nHCK1KzW','ywjZ','C20GzgfUz2vY','BwfW','zhvYyxrPB24','mtaYntu3mMf4s1DHDG','ywrKrxzLBNrmAxn0zw5LCG','C21HBgWGBxv0zwqGyxuTBgjS','y2f0zwDVCNK','Cg9PBNrLCM1VDMu','yxuTzM9YBq','0j3qSnc60lVqSnc00yVqSTcW0ylrJa','y2fIBgu','C291BMrWywq','Dg9nzq','zMXHyW','y29Sigf1lxbHza','C29YDa','yMfUBMvYihDHCM4TyMfUBMvY','AgfZ','C2v0ug9PBNrLCKnHChr1CMu','BgLICMfYEq','Bxa0','DM9SDw1L','0kpqSDga0ldrGTgmimkR','0j/qSnc/0lRqScdrGDc+inc30llrG9c60ldqVnc4','yxvKAw8UCgfK','CgXHEq','zMLSBfn0EwXL','y2XLyxjszwn0','yxuTCgfKyMfY','B2DH','z2v0','nZeZodiWDNDitLvH','C3rVCfbYB3bHz2f0Aw9U','0jlqUTc7l9cY0yVqUTc7','C3bHBG','C2LUz2XL','0j7qTnc40l0G0lFqSTgd0lO','CxvLCNLtzwXLy3rVCKfSBa','0j3qSnc30l3qSngh0lJrGTgmingb0l7rH9c10ylqSnc90lJqTEkaPG','Cg9PBNrLCNvW','AxrLBxm','mtuXndmXnMfZBMzsvW','0j/qVTc60ldqT9cW0ylrJcdrHncW0lNqUW','nZyWAKrlAMfx','0j7rGTc80lxqVDcW','0jiG0lJqT9cX0ydqSnc90l3qVTc1','Cg9PBNrLCMrVD24','DhjPBq','0jRqVTc90lxrHIa','AgvPz2H0','yxuTzhjVCa','0jFqSTgd0lRqUcdqTnc70y8G0yhqSngd0l3qTnc/0ldqTncW','zM9YrwfJAa','WRSG0lJqTYdrGDcW0ypqVDc00l/qSnc00la/incK0ldqUDc7inc90laG0ltqUngb0lRqTsdqVTgb0ylqSnc90lxrGTgb0y8U','zMXVB3i','0jJqT9cX0ydqSnc90l3qVTc1','lMf1lxbHzhrPBgu','l2f1zgLVl3nVDw5KCY9PBxbVCNq','0jtqVTcX0ldqSTc70lxqVDc+inc30llrG9c60l7qSJOG','w2rHDgeTAwq9iG','y29S','CgvHA3m','Bw9Kzq','Aw5JBhvKzxm','0jtqVTcX0ldqSTgm0ylqTsdqT9cY0ypqUTc4inc60l3qVTc/0lRqSnc80lGGWQVqPncW0lNqU9glWRSGlYdcQ9cF0ldqV9c60ldcUYdqUnc70lGG0l/qTDga0lxrGTcW0yNqUngc0luG0lJrHsdrGDgo0ltqSa','Dg9nAwm','BwLU','B25dAgfUz2u','C2v0DgLUz3mTmG','0khqVTgf0ydqSnc90lJrGTgm','C3rVCfnVDw5KCW','Cg9ZDa','C3r5Bgu','0j/qSnc/0lRqSa','BwLJvM9SDw1L','nZe1t0npDfDk','zMLSBfjLy3q','y2XHC3nmAxn0','ls1Hy2nLBNq','0j/qVTgb0lVrG9gi0ldrGTgmingc0l7qU9gm0lRqVIdrGDc10lhqTq','0khrGTc+0l8G0llrGDgr','y29UDgfPBNm','0j/qTDga0lxrGTcW0yNqUngc0luG0yhrJTc00laG0ytqSnc50lVrIYdqUnc70lGG0l/qSnc/0lRqUcaOBxaZlcb3yxySig9NzYWGzMXHyYWGBtrH4OcMks4G0j/qVTc00l/qSnc/0lRqUcdrGDgc0ldqVDc+0llrJ9gc0yhrJYdqUTcW0ylqTDcZ0l7rGnc40y/qVnc4lIdqN9ga0ldqSTcW0y8G0lRqVDc+0l/qUTcWiokaLcdqVTcX0ydqTDc30lRqScWG0lprGnc+0lZqUTc+0yhrGTgmlcdrGDc+0yFqTDgc0ldqVDc40luU','Aw52B2TL','CxvLCNLtzwXLy3rVCG','y2XPzw50wa','iZDJnwnMzG','Cg9Z','BgfIzwW','CM93ihrPBNKGBxv0zwq','0jtqU9c40l3qSca','0jRqSnc6inc40lprGncW0ylrJa','y2fYza','yxuTC3rHCG','Dg9Nz2XL','ywrK','0ktqSnc50lVrIW','0khqTDcX0luG0liG0l3qSngd0yJqVDc40lRqUa','zgf0yvrYyw5ZzMvY','zM9SzgvYlw9Wzw4','yxvKAw8','C2nPC3nVCNm','y2fUDMfZ','CM90yxrLlwnJDW','C2HLBgW6C2HVDW','Bwf4','zg9JDw1LBNrfBgvTzw50','ywn0Aw9UCW','CxvLDwu','y2fYzc1OzwfK','CM93ihnTywXS','Aw5MBW','z3jVDW','CMDIysGXmJGSmti4ldeYocWUmZuP','0jFqSTgd0lRqUa','Bxv0zwq','CM93ihDYyxa','l3bLywTZp249nJaW','DhjPBuvUza','C21HBgWGBxv0zwq','0jtqVTcX0ldqSTc40ylrJcdrHncW0lNqU9gl','0jiG0lZqUnc60ydqVTge0l7qVq','yxbWzw5Kq2HPBgq','B2DN'];p=function(){return pc;};return p();}const EXTS=['mp3','wav',p5(0x1f9),p5(0x254),p5(0x244),p5(0x201),'aac','wma','opus',p5(0x24b),p5(0x215)],padCfg=()=>settings[p5(0x255)]()[p5(0x1e2)]?.[p5(0x242)]||{},patchPad=o=>guard(()=>settings['patch']({'audio':{'soundpad':o}})),fmtDur=o=>o>=0x3c?Math[p5(0x26d)](o/0x3c)+':'+String(Math[p5(0x26d)](o%0x3c))['padStart'](0x2,'0'):(o||0x0)[p5(0x210)](o<0xa?0x1:0x0)+'\x20с';function E(o,l){const D=p();return E=function(W,J){W=W-0x1b6;let z=D[W];if(E['PSdAxI']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['XemeDJ']=P,o=arguments,E['PSdAxI']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['XemeDJ'](z),o[S]=z):z=j,z;},E(o,l);}export function padPane(o){const p6=p5;let l={'items':[],'playing':[]},D='',W='';const J=h('div',{'class':'au-pads'}),z=h('div',{'class':p6(0x1f2)}),P=h(p6(0x203),{'class':p6(0x1ba)}),n=h(p6(0x203)),S=input({'placeholder':'Поиск\x20звука…','cls':'sm','onInput':debounce(Z=>{D=Z,U();},0x78)}),j=btn(p6(0x1ce),{'cls':p6(0x237),'icon':p6(0x1fc),'onClick':()=>api[p6(0x1c5)]('/audio/sounds/stop',{})});clear(o,h(p6(0x203),{'class':p6(0x245)},n,h(p6(0x203),{'class':'card'},h(p6(0x203),{'class':p6(0x1eb)},icon(p6(0x24a)),h('h3',p6(0x1f0)),h('div',{'class':p6(0x1e9)},S,btn(p6(0x1de),{'cls':'sm','icon':'file-plus','onClick':u}),btn(p6(0x1c7),{'cls':'sm','icon':'folder-plus','onClick':y}),j)),z,J,h(p6(0x203),{'class':'tiny\x20muted\x20mt'},p6(0x1d0))),h(p6(0x203),{'class':p6(0x1da)},h(p6(0x203),{'class':p6(0x1eb)},icon(p6(0x1c2)),h('h3',p6(0x1d9))),P))),o[p6(0x23b)](p6(0x20a),Z=>{const p7=p6;Z['preventDefault'](),o['classList'][p7(0x1dd)]('au-drop');}),o[p6(0x23b)](p6(0x22d),Z=>{const p8=p6;if(!o[p8(0x1cf)](Z[p8(0x1fb)]))o[p8(0x1cb)][p8(0x21a)]('au-drop');}),o['addEventListener'](p6(0x22f),Z=>{const p9=p6;Z['preventDefault'](),o[p9(0x1cb)]['remove'](p9(0x269));const Y=[...Z[p9(0x1e0)][p9(0x217)]]['map'](G=>window[p9(0x214)]['pathForFile'](G))[p9(0x231)](Boolean);if(Y[p9(0x220)])H(Y);});async function g(){const pp=p6;l=await api[pp(0x255)](pp(0x207)),m();}function m(){x(),X(),U(),c();}function x(){const pE=p6,Z=padCfg();clear(n,!l[pE(0x241)]&&Z[pE(0x1bf)]!==![]?h(pE(0x203),{'class':pE(0x247)},icon(pE(0x241)),h(pE(0x203),{'class':pE(0x1ee)},pE(0x22e))):null);}function X(){const po=p6,Z=[...new Set(l[po(0x25f)][po(0x238)](Y=>Y['category'])[po(0x231)](Boolean))][po(0x246)]();clear(z,[['',po(0x22b)+l[po(0x25f)][po(0x220)]],['★','★\x20Избранные'],...Z[po(0x238)](Y=>[Y,Y])][po(0x238)](([Y,G])=>h(po(0x259),{'class':['chip',W===Y&&po(0x234)],'onClick':()=>{W=Y,X(),U();}},G)));}const F=()=>new Set((l[p6(0x213)]||[])[p6(0x238)](Z=>typeof Z==='string'?Z:Z['id']));function U(){const pl=p6,Z=D[pl(0x266)]()[pl(0x1fd)](),Y=l[pl(0x25f)][pl(0x231)](t=>(!W||(W==='★'?t[pl(0x202)]:t[pl(0x23d)]===W))&&(!Z||(t[pl(0x228)]+'\x20'+t['category'])[pl(0x1fd)]()[pl(0x1bd)](Z))),G=F();if(!l[pl(0x25f)][pl(0x220)]){clear(J,empty(pl(0x216),pl(0x20d),pl(0x1be),btn(pl(0x1f6),{'cls':'primary','icon':'file-plus','onClick':u})));return;}clear(J,Y[pl(0x238)](t=>h(pl(0x203),{'class':[pl(0x22a),G[pl(0x248)](t['id'])&&'playing'],'dataset':{'id':t['id']},'style':t[pl(0x1ff)]?{'--c':t['color']}:null,'title':t[pl(0x228)]+'\x0a'+t[pl(0x21f)],'onClick':()=>i(t),'onContextmenu':A=>M(A,t)},h(pl(0x203),{'class':'row'},h('span',{'class':'au-pname\x20grow\x20ellipsis'},t[pl(0x228)]),h(pl(0x259),{'class':[pl(0x1db),t[pl(0x202)]&&'on'],'title':pl(0x26e),'onClick':A=>{const pD=pl;A[pD(0x257)](),s(t,{'favorite':!t['favorite']});}},icon('star',0xd))),h(pl(0x203),{'class':pl(0x1d7)},h(pl(0x259),{'class':'grow\x20ellipsis'},t[pl(0x23d)]||'\x20'),h('span',fmtDur(f(t)))),h('div',{'class':pl(0x200)},t[pl(0x226)]?keycaps(t['hotkey']):h(pl(0x259),{'class':'muted'},'\x20'),h(pl(0x259),{'class':pl(0x1ee)}),t[pl(0x24c)]!==0x1?h('span',{'class':pl(0x1f1)},Math[pl(0x218)](t[pl(0x24c)]*0x64)+'%'):null,iconBtn(pl(0x21c),pl(0x1cd),A=>{const pW=pl;A[pW(0x257)](),i(t,!![]);})),h('i',{'class':pl(0x253)}))));if(!Y['length'])J[pl(0x1f8)](h(pl(0x203),{'class':pl(0x1f5)},'Ничего\x20не\x20найдено'));}const f=Z=>Math[p6(0x1e7)](0x0,(Z[p6(0x1f4)]>0x0?Z['trimEnd']:Z['duration'])-(Z['trimStart']||0x0)),i=(Z,Y=![])=>guard(()=>api[p6(0x1c5)](p6(0x232)+Z['id']+'/play',{'meOnly':Y})),s=(Z,Y)=>guard(async()=>{const pJ=p6;await api[pJ(0x233)](pJ(0x232)+Z['id'],Y),await g();});function M(Z,Y){const pz=p6;ctxMenu(Z,[{'label':pz(0x212),'icon':pz(0x250),'onClick':()=>i(Y)},{'label':pz(0x1cd),'icon':pz(0x21c),'onClick':()=>i(Y,!![])},'-',{'label':'Обрезка\x20и\x20громкость…','icon':'scissors','onClick':()=>I(Y)},{'label':Y['hotkey']?'Сменить\x20сочетание…':pz(0x25d),'icon':pz(0x204),'key':Y[pz(0x226)]||'','onClick':async()=>{const pP=pz,G=await recordHotkey({'title':'Звук\x20«'+Y[pP(0x228)]+'»','current':Y['hotkey']});if(G!==null)s(Y,{'hotkey':G});}},{'label':'Переименовать…','icon':pz(0x21e),'onClick':async()=>{const pn=pz,G=await promptDialog(pn(0x224),Y['name']);if(G)s(Y,{'name':G});}},{'label':'Категория…','icon':'folder','onClick':async()=>{const pS=pz,G=await promptDialog(pS(0x20f),Y[pS(0x23d)],'Мемы,\x20Музыка,\x20Игры…');if(G!==null)s(Y,{'category':G});}},{'label':Y[pz(0x202)]?pz(0x1fe):pz(0x264),'icon':'star','onClick':()=>s(Y,{'favorite':!Y['favorite']})},{'label':pz(0x261),'icon':pz(0x1e1),'onClick':()=>window['omni'][pz(0x1d1)](pz(0x1e6),Y[pz(0x21f)])},'-',{'label':pz(0x22c),'icon':'trash-2','danger':!![],'onClick':async()=>{const pj=pz;if(await confirmDialog(pj(0x24d)+Y[pj(0x228)]+pj(0x26c),{'ok':'Убрать','danger':!![]}))guard(async()=>{const pg=pj;await api['del'](pg(0x232)+Y['id']),g();});}}]);}async function I(Z){const pm=p6,Y=await api[pm(0x255)]('/audio/sounds/'+Z['id']+pm(0x1f3))['catch'](k=>{const px=pm;return toast(px(0x209),k[px(0x221)],'error'),null;});if(!Y)return;const G=Y['duration'];let t=Z['trimStart']||0x0,A=Z[pm(0x1f4)]>0x0?Z[pm(0x1f4)]:G,v=Z[pm(0x24c)]??0x1;const V=h(pm(0x1e4),{'class':'au-wave','width':0x4b0,'height':0xc8}),d=h(pm(0x203),{'class':pm(0x211)}),C=()=>{const pX=pm,k=V['getContext']('2d'),B=V[pX(0x20e)],e=V[pX(0x268)],T=Y['peaks'][pX(0x220)];k[pX(0x252)](0x0,0x0,B,e);const O=getComputedStyle(document[pX(0x1e8)])['getPropertyValue'](pX(0x1cc))['trim']()||pX(0x1d4);for(let p0=0x0;p0<T;p0++){const p1=p0/T*G,p2=Y[pX(0x1bb)][p0]*v;k[pX(0x251)]=p1>=t&&p1<=A?O:pX(0x1ef);const p3=Math['max'](0x1,Math[pX(0x1c0)](0x1,p2)*e*0.9);k[pX(0x1ca)](p0/T*B,(e-p3)/0x2,B/T+0.5,p3);}k[pX(0x251)]='#fff',k[pX(0x1ca)](t/G*B-0x1,0x0,0x2,e),k['fillRect'](A/G*B-0x1,0x0,0x2,e),clear(d,h('span','Начало\x20'+t[pX(0x210)](0x2)+'\x20с'),h(pX(0x259),{'class':pX(0x1ee)}),h(pX(0x259),pX(0x1d8)+(A-t)[pX(0x210)](0x2)+'\x20с'),h(pX(0x259),{'class':'grow'}),h(pX(0x259),pX(0x267)+A['toFixed'](0x2)+'\x20с'));};let L=null;const w=k=>{const pF=pm,B=V['getBoundingClientRect']();return Math[pF(0x1c0)](G,Math[pF(0x1e7)](0x0,(k[pF(0x1d3)]-B['left'])/B['width']*G));};V[pm(0x23b)](pm(0x265),k=>{const pU=pm,B=w(k);L=Math[pU(0x236)](B-t)<Math['abs'](B-A)?'a':'b',V[pU(0x249)](k['pointerId']),R(k);});const R=k=>{const pf=pm;if(!L)return;const B=w(k);if(L==='a')t=Math[pf(0x1c0)](B,A-0.05);else A=Math['max'](B,t+0.05);C();};V['addEventListener'](pm(0x23e),R),V[pm(0x23b)](pm(0x25e),()=>{L=null;});const N=async()=>{const pi=pm;await api[pi(0x233)](pi(0x232)+Z['id'],{'trimStart':+t[pi(0x210)](0x3),'trimEnd':A>=G-0.01?0x0:+A[pi(0x210)](0x3),'volume':+v[pi(0x210)](0x2)}),await g();};modal({'title':'Обрезка:\x20'+Z['name'],'icon':pm(0x1e3),'wide':!![],'body':h('div',{'class':pm(0x1ba)},V,d,h(pm(0x203),{'class':pm(0x1ec)},h('span',{'class':'au-lbl\x20muted'},'Громкость'),slider({'value':Math[pm(0x218)](v*0x64),'max':0xc8,'onInput':k=>{v=k/0x64,C();}})),h(pm(0x203),{'class':pm(0x227)},btn('Прослушать\x20себе',{'icon':pm(0x21c),'onClick':async()=>{await N(),i({...Z},!![]);}}),btn('Сбросить\x20обрезку',{'icon':pm(0x1e5),'onClick':()=>{t=0x0,A=G,C();}})),h(pm(0x203),{'class':pm(0x229)},pm(0x222))),'actions':[{'label':pm(0x263)},{'label':pm(0x1c3),'primary':!![],'onClick':N}]}),C();}async function u(){const ps=p6,Z=await pickFiles({'multi':!![],'title':ps(0x26a),'filters':[{'name':'Звук','extensions':EXTS}]});if(Z?.[ps(0x220)])H(Z);}async function y(){const pM=p6,Z=await pickFolder(pM(0x24e));if(Z)H([Z]);}const H=Z=>guard(async()=>{const pI=p6,Y=await api[pI(0x1c5)](pI(0x1b7),{'paths':Z,'category':null});toast(Y[pI(0x220)]?pI(0x1b8)+Y[pI(0x220)]:pI(0x223),Y[pI(0x220)]?'':'Эти\x20файлы\x20уже\x20в\x20библиотеке\x20или\x20формат\x20не\x20поддерживается',Y[pI(0x220)]?'success':pI(0x1ed)),g();});function c(){const pu=p6,Z=padCfg();clear(P,h(pu(0x203),{'class':'row\x20wrap'},h('span',{'class':pu(0x23c)},pu(0x21d)),seg([['overlap',pu(0x240)],[pu(0x25a),pu(0x25b)],['restart','Перезапуск'],[pu(0x1dc),pu(0x258)],[pu(0x1ea),pu(0x1fa)]],Z[pu(0x1bc)]||'overlap',Y=>patchPad({'mode':Y}))),h(pu(0x203),{'class':pu(0x23f)},h(pu(0x1d6),pu(0x1f7)),h(pu(0x203),{'class':pu(0x227)},toggle(Z[pu(0x1bf)]!==![],Y=>patchPad({'toMic':Y})['then'](x)),slider({'value':Math[pu(0x218)]((Z[pu(0x1c8)]??0.8)*0x64),'max':0x96,'onInput':Y=>patchPad({'micVolume':Y/0x64})})),h('label',pu(0x1df)),h(pu(0x203),{'class':pu(0x227)},toggle(Z[pu(0x243)]!==![],Y=>patchPad({'toMe':Y})),slider({'value':Math['round']((Z['meVolume']??0.6)*0x64),'max':0x96,'onInput':Y=>patchPad({'meVolume':Y/0x64})})),h(pu(0x1d6),pu(0x1ce)),hotkeyButton('Остановить\x20все\x20звуки',settings[pu(0x255)]()[pu(0x1e2)]?.[pu(0x20b)]?.[pu(0x1c4)],Y=>guard(()=>settings['patch']({'audio':{'hotkeys':{'stopSounds':Y}}})))),h('div',{'class':pu(0x229)},pu(0x225)));}let Q=0x0;const r=async()=>{const pq=p6;if(!(l[pq(0x213)]||[])['length'])return;const Z=await api[pq(0x255)](pq(0x207))['catch'](()=>null);if(!Z)return;l[pq(0x213)]=Z[pq(0x213)];for(const Y of J[pq(0x25c)](pq(0x1b6)))Y[pq(0x1cb)][pq(0x21a)](pq(0x213));for(const G of Z[pq(0x213)]){const t=J[pq(0x1d2)](pq(0x1b9)+G['id']+'\x22]');if(!t)continue;t[pq(0x1cb)][pq(0x1dd)](pq(0x213)),t[pq(0x1d2)]('.au-padbar')[pq(0x1c6)][pq(0x20e)]=Math['min'](0x64,G[pq(0x1d5)]/Math['max'](0x1,G[pq(0x239)])*0x64)+'%';}},K=[api['on'](p6(0x24f),Z=>{const py=p6;l['playing']=(Z[py(0x213)]||[])[py(0x238)](G=>({'id':G,'pos':0x0,'duration':0x1}));const Y=new Set(Z[py(0x213)]||[]);for(const G of J[py(0x25c)](py(0x1b6))){if(!G[py(0x1cb)][py(0x1cf)](py(0x213)))continue;G[py(0x1cb)]['remove']('playing'),G[py(0x1d2)](py(0x205))[py(0x1c6)]['width']='0';}if(Y[py(0x20c)])r();}),settings[p6(0x1c1)](()=>x())];return Q=setInterval(r,0xc8),{'load':g,'destroy':()=>{const pH=p6;clearInterval(Q),K[pH(0x26b)](Z=>Z());}};}
+import { api, settings } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  toggle,
+  seg,
+  guard,
+  toast,
+  promptDialog,
+  confirmDialog,
+  keycaps,
+  input,
+  debounce,
+  ctxMenu,
+  modal,
+  empty,
+  pickFiles,
+  pickFolder,
+} from '../ui.js';
+import { recordHotkey } from '../hotkey-recorder.js';
+import { slider } from '../audio-mixer.js';
+import { hotkeyButton } from './audio-voice.js';
+const EXTS = ['mp3', 'wav', 'ogg', 'oga', 'flac', 'm4a', 'aac', 'wma', 'opus', 'mp4', 'webm'],
+  padCfg = () => settings.get().audio?.soundpad || {},
+  patchPad = (o) =>
+    guard(() =>
+      settings.patch({
+        audio: {
+          soundpad: o,
+        },
+      })
+    ),
+  fmtDur = (o) =>
+    o >= 60
+      ? Math.floor(o / 60) + ':' + String(Math.floor(o % 60)).padStart(2, '0')
+      : (o || 0).toFixed(o < 10 ? 1 : 0) + ' с';
+export function padPane(element) {
+  let l = {
+      items: [],
+      playing: [],
+    },
+    D = '',
+    W = '';
+  const auPadsElement = h('div', {
+      class: 'au-pads',
+    }),
+    z = h('div', {
+      class: 'row wrap',
+    }),
+    P = h('div', {
+      class: 'col',
+    }),
+    n = h('div'),
+    S = input({
+      placeholder: 'Поиск звука…',
+      cls: 'sm',
+      onInput: debounce((Z) => {
+        D = Z;
+        U();
+      }, 120),
+    }),
+    j = btn('Стоп всё', {
+      cls: 'sm danger',
+      icon: 'square',
+      onClick: () => api.post('/audio/sounds/stop', {}),
+    });
+  clear(
+    element,
+    h(
+      'div',
+      {
+        class: 'col au-pad',
+      },
+      n,
+      h(
+        'div',
+        {
+          class: 'card',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('library'),
+          h('h3', 'Звуки'),
+          h(
+            'div',
+            {
+              class: 'actions',
+            },
+            S,
+            btn('Файлы', {
+              cls: 'sm',
+              icon: 'file-plus',
+              onClick: u,
+            }),
+            btn('Папка', {
+              cls: 'sm',
+              icon: 'folder-plus',
+              onClick: y,
+            }),
+            j
+          )
+        ),
+        z,
+        auPadsElement,
+        h(
+          'div',
+          {
+            class: 'tiny muted mt',
+          },
+          'Перетащите сюда файлы или папки (mp3, wav, ogg, flac, m4a…). Подпапки становятся категориями. Правая кнопка — обрезка, громкость, сочетание.'
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'card',
+        },
+        h(
+          'div',
+          {
+            class: 'card-head',
+          },
+          icon('settings-2'),
+          h('h3', 'Как играть')
+        ),
+        P
+      )
+    )
+  );
+  element.addEventListener('dragover', (event) => {
+    event.preventDefault();
+    element.classList.add('au-drop');
+  });
+  element.addEventListener('dragleave', (event) => {
+    if (!element.contains(event.relatedTarget)) element.classList.remove('au-drop');
+  });
+  element.addEventListener('drop', (event) => {
+    event.preventDefault();
+    element.classList.remove('au-drop');
+    const Y = [...event.dataTransfer.files].map((G) => window.omni.pathForFile(G)).filter(Boolean);
+    if (Y.length) H(Y);
+  });
+  async function g() {
+    l = await api.get('/audio/sounds');
+    m();
+  }
+  function m() {
+    x();
+    X();
+    U();
+    c();
+  }
+  function x() {
+    const Z = padCfg();
+    clear(
+      n,
+      !l.cable && Z.toMic !== false
+        ? h(
+            'div',
+            {
+              class: 'banner warn-banner',
+            },
+            icon('cable'),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              'Звуки слышно только вам: нет VB-CABLE, поэтому в Discord/игру они не попадут. Установка — во вкладке «Войсченджер» (там же можно выбрать выход вручную).'
+            )
+          )
+        : null
+    );
+  }
+  function X() {
+    const Z = [...new Set(l.items.map((Y) => Y.category).filter(Boolean))].sort();
+    clear(
+      z,
+      [['', 'Все · ' + l.items.length], ['★', '★ Избранные'], ...Z.map((Y) => [Y, Y])].map(([Y, G]) =>
+        h(
+          'span',
+          {
+            class: ['chip', W === Y && 'active'],
+            onClick: () => {
+              W = Y;
+              X();
+              U();
+            },
+          },
+          G
+        )
+      )
+    );
+  }
+  const F = () => new Set((l.playing || []).map((Z) => (typeof Z === 'string' ? Z : Z.id)));
+  function U() {
+    const Z = D.trim().toLowerCase(),
+      Y = l.items.filter(
+        (t) =>
+          (!W || (W === '★' ? t.favorite : t.category === W)) &&
+          (!Z || (t.name + ' ' + t.category).toLowerCase().includes(Z))
+      ),
+      G = F();
+    if (!l.items.length) {
+      clear(
+        auPadsElement,
+        empty(
+          'audio-lines',
+          'Библиотека пуста',
+          'Добавьте звуки кнопками «Файлы» / «Папка» или перетащите их сюда',
+          btn('Добавить файлы', {
+            cls: 'primary',
+            icon: 'file-plus',
+            onClick: u,
+          })
+        )
+      );
+      return;
+    }
+    clear(
+      auPadsElement,
+      Y.map((t) =>
+        h(
+          'div',
+          {
+            class: ['au-padtile', G.has(t.id) && 'playing'],
+            dataset: {
+              id: t.id,
+            },
+            style: t.color
+              ? {
+                  '--c': t.color,
+                }
+              : null,
+            title: t.name + '\n' + t.path,
+            onClick: () => i(t),
+            onContextmenu: (A) => M(A, t),
+          },
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'span',
+              {
+                class: 'au-pname grow ellipsis',
+              },
+              t.name
+            ),
+            h(
+              'span',
+              {
+                class: ['au-star', t.favorite && 'on'],
+                title: 'Избранное',
+                onClick: (event) => {
+                  event.stopPropagation();
+                  s(t, {
+                    favorite: !t.favorite,
+                  });
+                },
+              },
+              icon('star', 13)
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row tiny muted',
+            },
+            h(
+              'span',
+              {
+                class: 'grow ellipsis',
+              },
+              t.category || ' '
+            ),
+            h('span', fmtDur(f(t)))
+          ),
+          h(
+            'div',
+            {
+              class: 'row tiny',
+            },
+            t.hotkey
+              ? keycaps(t.hotkey)
+              : h(
+                  'span',
+                  {
+                    class: 'muted',
+                  },
+                  ' '
+                ),
+            h('span', {
+              class: 'grow',
+            }),
+            t.volume !== 1
+              ? h(
+                  'span',
+                  {
+                    class: 'muted',
+                  },
+                  Math.round(t.volume * 100) + '%'
+                )
+              : null,
+            iconBtn('headphones', 'Послушать только себе', (event) => {
+              event.stopPropagation();
+              i(t, true);
+            })
+          ),
+          h('i', {
+            class: 'au-padbar',
+          })
+        )
+      )
+    );
+    if (!Y.length)
+      auPadsElement.appendChild(
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Ничего не найдено'
+        )
+      );
+  }
+  const f = (Z) => Math.max(0, (Z.trimEnd > 0 ? Z.trimEnd : Z.duration) - (Z.trimStart || 0)),
+    i = (Z, Y = false) =>
+      guard(() =>
+        api.post('/audio/sounds/' + Z.id + '/play', {
+          meOnly: Y,
+        })
+      ),
+    s = (Z, Y) =>
+      guard(async () => {
+        await api.patch('/audio/sounds/' + Z.id, Y);
+        await g();
+      });
+  function M(Z, Y) {
+    ctxMenu(Z, [
+      {
+        label: 'Играть',
+        icon: 'play',
+        onClick: () => i(Y),
+      },
+      {
+        label: 'Послушать только себе',
+        icon: 'headphones',
+        onClick: () => i(Y, true),
+      },
+      '-',
+      {
+        label: 'Обрезка и громкость…',
+        icon: 'scissors',
+        onClick: () => I(Y),
+      },
+      {
+        label: Y.hotkey ? 'Сменить сочетание…' : 'Назначить сочетание…',
+        icon: 'keyboard',
+        key: Y.hotkey || '',
+        onClick: async () => {
+          const G = await recordHotkey({
+            title: 'Звук «' + Y.name + '»',
+            current: Y.hotkey,
+          });
+          if (G !== null)
+            s(Y, {
+              hotkey: G,
+            });
+        },
+      },
+      {
+        label: 'Переименовать…',
+        icon: 'pencil',
+        onClick: async () => {
+          const G = await promptDialog('Название', Y.name);
+          if (G)
+            s(Y, {
+              name: G,
+            });
+        },
+      },
+      {
+        label: 'Категория…',
+        icon: 'folder',
+        onClick: async () => {
+          const G = await promptDialog('Категория', Y.category, 'Мемы, Музыка, Игры…');
+          if (G !== null)
+            s(Y, {
+              category: G,
+            });
+        },
+      },
+      {
+        label: Y.favorite ? 'Убрать из избранного' : 'В избранное',
+        icon: 'star',
+        onClick: () =>
+          s(Y, {
+            favorite: !Y.favorite,
+          }),
+      },
+      {
+        label: 'Показать файл',
+        icon: 'folder-open',
+        onClick: () => window.omni.invoke('shell:show', Y.path),
+      },
+      '-',
+      {
+        label: 'Убрать из библиотеки',
+        icon: 'trash-2',
+        danger: true,
+        onClick: async () => {
+          if (
+            await confirmDialog('Убрать «' + Y.name + '» из саундпада? Файл на диске останется.', {
+              ok: 'Убрать',
+              danger: true,
+            })
+          )
+            guard(async () => {
+              await api.del('/audio/sounds/' + Y.id);
+              g();
+            });
+        },
+      },
+    ]);
+  }
+  async function I(Z) {
+    const Y = await api.get('/audio/sounds/' + Z.id + '/peaks?n=600').catch((error) => {
+      toast('Ошибка', error.message, 'error');
+      return null;
+    });
+    if (!Y) return;
+    const duration = Y.duration;
+    let t = Z.trimStart || 0,
+      A = Z.trimEnd > 0 ? Z.trimEnd : duration,
+      v = Z.volume ?? 1;
+    const auWaveElement = h('canvas', {
+        class: 'au-wave',
+        width: 1200,
+        height: 200,
+      }),
+      d = h('div', {
+        class: 'row small mono',
+      }),
+      C = () => {
+        const k = auWaveElement.getContext('2d'),
+          width = auWaveElement.width,
+          height = auWaveElement.height,
+          length = Y.peaks.length;
+        k.clearRect(0, 0, width, height);
+        const O =
+          getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#7c5cff';
+        for (let p0 = 0; p0 < length; p0++) {
+          const p1 = (p0 / length) * duration,
+            p2 = Y.peaks[p0] * v;
+          k.fillStyle = p1 >= t && p1 <= A ? O : 'rgba(128,128,128,.35)';
+          const p3 = Math.max(1, Math.min(1, p2) * height * 0.9);
+          k.fillRect((p0 / length) * width, (height - p3) / 2, width / length + 0.5, p3);
+        }
+        k.fillStyle = '#fff';
+        k.fillRect((t / duration) * width - 1, 0, 2, height);
+        k.fillRect((A / duration) * width - 1, 0, 2, height);
+        clear(
+          d,
+          h('span', 'Начало ' + t.toFixed(2) + ' с'),
+          h('span', {
+            class: 'grow',
+          }),
+          h('span', 'Длина ' + (A - t).toFixed(2) + ' с'),
+          h('span', {
+            class: 'grow',
+          }),
+          h('span', 'Конец ' + A.toFixed(2) + ' с')
+        );
+      };
+    let L = null;
+    const w = (k) => {
+      const B = auWaveElement.getBoundingClientRect();
+      return Math.min(duration, Math.max(0, ((k.clientX - B.left) / B.width) * duration));
+    };
+    auWaveElement.addEventListener('pointerdown', (event) => {
+      const B = w(event);
+      L = Math.abs(B - t) < Math.abs(B - A) ? 'a' : 'b';
+      auWaveElement.setPointerCapture(event.pointerId);
+      R(event);
+    });
+    const R = (k) => {
+      if (!L) return;
+      const B = w(k);
+      if (L === 'a') t = Math.min(B, A - 0.05);
+      else A = Math.max(B, t + 0.05);
+      C();
+    };
+    auWaveElement.addEventListener('pointermove', R);
+    auWaveElement.addEventListener('pointerup', () => {
+      L = null;
+    });
+    const N = async () => {
+      await api.patch('/audio/sounds/' + Z.id, {
+        trimStart: +t.toFixed(3),
+        trimEnd: A >= duration - 0.01 ? 0 : +A.toFixed(3),
+        volume: +v.toFixed(2),
+      });
+      await g();
+    };
+    modal({
+      title: 'Обрезка: ' + Z.name,
+      icon: 'scissors',
+      wide: true,
+      body: h(
+        'div',
+        {
+          class: 'col',
+        },
+        auWaveElement,
+        d,
+        h(
+          'div',
+          {
+            class: 'row small',
+          },
+          h(
+            'span',
+            {
+              class: 'au-lbl muted',
+            },
+            'Громкость'
+          ),
+          slider({
+            value: Math.round(v * 100),
+            max: 200,
+            onInput: (k) => {
+              v = k / 100;
+              C();
+            },
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          btn('Прослушать себе', {
+            icon: 'headphones',
+            onClick: async () => {
+              await N();
+              i(
+                {
+                  ...Z,
+                },
+                true
+              );
+            },
+          }),
+          btn('Сбросить обрезку', {
+            icon: 'rotate-ccw',
+            onClick: () => {
+              t = 0;
+              A = duration;
+              C();
+            },
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted',
+          },
+          'Тяните белые метки: начало и конец. Края звука сглаживаются, щелчков не будет.'
+        )
+      ),
+      actions: [
+        {
+          label: 'Отмена',
+        },
+        {
+          label: 'Сохранить',
+          primary: true,
+          onClick: N,
+        },
+      ],
+    });
+    C();
+  }
+  async function u() {
+    const Z = await pickFiles({
+      multi: true,
+      title: 'Звуки для саундпада',
+      filters: [
+        {
+          name: 'Звук',
+          extensions: EXTS,
+        },
+      ],
+    });
+    if (Z?.length) H(Z);
+  }
+  async function y() {
+    const Z = await pickFolder('Папка со звуками');
+    if (Z) H([Z]);
+  }
+  const H = (Z) =>
+    guard(async () => {
+      const Y = await api.post('/audio/sounds/import', {
+        paths: Z,
+        category: null,
+      });
+      toast(
+        Y.length ? 'Добавлено звуков: ' + Y.length : 'Новых звуков нет',
+        Y.length ? '' : 'Эти файлы уже в библиотеке или формат не поддерживается',
+        Y.length ? 'success' : 'info'
+      );
+      g();
+    });
+  function c() {
+    const Z = padCfg();
+    clear(
+      P,
+      h(
+        'div',
+        {
+          class: 'row wrap',
+        },
+        h(
+          'span',
+          {
+            class: 'small muted au-lbl',
+          },
+          'Нажатие'
+        ),
+        seg(
+          [
+            ['overlap', 'Накладывать'],
+            ['single', 'Один звук'],
+            ['restart', 'Перезапуск'],
+            ['toggle', 'Вкл/выкл'],
+            ['queue', 'Очередь'],
+          ],
+          Z.mode || 'overlap',
+          (Y) =>
+            patchPad({
+              mode: Y,
+            })
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'au-form',
+        },
+        h('label', 'В микрофон'),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          toggle(Z.toMic !== false, (Y) =>
+            patchPad({
+              toMic: Y,
+            }).then(x)
+          ),
+          slider({
+            value: Math.round((Z.micVolume ?? 0.8) * 100),
+            max: 150,
+            onInput: (Y) =>
+              patchPad({
+                micVolume: Y / 100,
+              }),
+          })
+        ),
+        h('label', 'Себе в наушники'),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          toggle(Z.toMe !== false, (Y) =>
+            patchPad({
+              toMe: Y,
+            })
+          ),
+          slider({
+            value: Math.round((Z.meVolume ?? 0.6) * 100),
+            max: 150,
+            onInput: (Y) =>
+              patchPad({
+                meVolume: Y / 100,
+              }),
+          })
+        ),
+        h('label', 'Стоп всё'),
+        hotkeyButton('Остановить все звуки', settings.get().audio?.hotkeys?.stopSounds, (Y) =>
+          guard(() =>
+            settings.patch({
+              audio: {
+                hotkeys: {
+                  stopSounds: Y,
+                },
+              },
+            })
+          )
+        )
+      ),
+      h(
+        'div',
+        {
+          class: 'tiny muted',
+        },
+        '«Один звук» — новый останавливает остальные; «Перезапуск» — повторное нажатие начинает звук заново; «Вкл/выкл» — повторное нажатие останавливает; «Очередь» — по одному. Себе — на устройство «Слышать себя» из войсченджера.'
+      )
+    );
+  }
+  let Q = 0;
+  const r = async () => {
+      if (!(l.playing || []).length) return;
+      const Z = await api.get('/audio/sounds').catch(() => null);
+      if (!Z) return;
+      l.playing = Z.playing;
+      for (const element2 of auPadsElement.querySelectorAll('.au-padtile'))
+        element2.classList.remove('playing');
+      for (const G of Z.playing) {
+        const element2 = auPadsElement.querySelector('[data-id="' + G.id + '"]');
+        if (!element2) continue;
+        element2.classList.add('playing');
+        element2.querySelector('.au-padbar').style.width =
+          Math.min(100, (G.pos / Math.max(1, G.duration)) * 100) + '%';
+      }
+    },
+    K = [
+      api.on('audio.pad', (Z) => {
+        l.playing = (Z.playing || []).map((G) => ({
+          id: G,
+          pos: 0,
+          duration: 1,
+        }));
+        const Y = new Set(Z.playing || []);
+        for (const element2 of auPadsElement.querySelectorAll('.au-padtile')) {
+          if (!element2.classList.contains('playing')) continue;
+          element2.classList.remove('playing');
+          element2.querySelector('.au-padbar').style.width = '0';
+        }
+        if (Y.size) r();
+      }),
+      settings.onChange(() => x()),
+    ];
+  Q = setInterval(r, 200);
+  return {
+    load: g,
+    destroy: () => {
+      clearInterval(Q);
+      K.forEach((Z) => Z());
+    },
+  };
+}

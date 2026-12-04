@@ -1,1 +1,287 @@
-(function(o,l){const U=E,D=o();while(!![]){try{const W=-parseInt(U(0xdc))/0x1*(parseInt(U(0xe1))/0x2)+parseInt(U(0xe5))/0x3*(-parseInt(U(0xe9))/0x4)+-parseInt(U(0xb9))/0x5+parseInt(U(0xae))/0x6+-parseInt(U(0xbf))/0x7+parseInt(U(0xbe))/0x8*(-parseInt(U(0xf9))/0x9)+parseInt(U(0xc8))/0xa*(parseInt(U(0xd4))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x8973c));import{api}from'../api.js';import{h,clear,icon,btn,pageHead,seg,copy,toggle,guard}from'../ui.js';function E(o,l){const D=p();return E=function(W,J){W=W-0xae;let z=D[W];if(E['iIMKxb']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['wTEZYd']=P,o=arguments,E['iIMKxb']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['wTEZYd'](z),o[S]=z):z=j,z;},E(o,l);}function p(){const u=['zgLTihnTywXS','mtu5ndb6tKXgrNG','BNvTyMvYCW','A2v5lxjVDw5K','0khqU9c+0lBqVDgl0lK','ChCTB3b0CW','CgLU','0khqU9c+0li','0khrGTga0l7rH9c90yVqTsbHlxO','C3LTyM9S','0kBqUnge0yaG0liG0lRqVTc90yBqTq','Bw9UBYbNCM93ihnLBgvJDgfIBgu','ueLo','mtu3otzmD25ZDKe','CMvMCMvZAc1JDW','zMLLBgq','Bg93zxi','y29WEq','Bxv0zwqGC21HBgW','DgfYz2v0','0l/rGnc+0lhqTDc7','m29gBeXVzG','y29S','CMfUzg9T','0ktrGncW0lFqScdqSTc40ltqScdqN9ga0lJqU9cW0lpqSngc0lxqU9gm0l3qVTc1lDcH0yprIDc10yhrGTcY0lJrGTc10lVrJnc90l7qTs3qK9c70ldqS9c+0lST4OcMlDgh0lJrGDc70l4T0yhqUnc80llqVTc7lIdqM9c10lpqUTc+inc30ldqV9c+0lZqVDc40ylrJcdqUcdqVDcW0lhrGncW0ylrJcWG0l3qVIdrGDc70l7qTTc90l4G0l/qVTc00l7qSDga0ldrGTgmlG','CM93','mtyXmZaYt3jgENHK','BgfIzwW','0j/qSnga0l7qU9c4ingb0l7qT9c00ldrJTgc0yhrJYdqUTga0lJqV9gc0l7qS9ga0ldrHnc40yFqTDgb0lRqUcdrGDgc0l7qUDc60lJqVcdqS9c10l3qTDga0ldrGTc+0ydqVTc8icHsyw5KB21oDw1Izxjhzw5LCMf0B3iPinc4inc90lJqS9c00luG0l3qTsdrGDc+0yxrGncW0l3rJ9go0ylrGDgp','C2v0sxrLBq','mJC3odiWn0jxrMP5Dq','Cg9ZDa','zgL2','z2v0sxrLBq','nhHMB2PjBq','CgfZC3bOCMfZzq','BgvUz3rO','y2fWAxrHBgL6zq','0l3qTDgc','C3rYzw5NDgG','ChjPBwfYEq','zgLNAxrZ','B24GBa','BNvSBa','BM9bBwjPz3vVDxm','Aw5WDxq','CxvLCNLtzwXLy3rVCG','ChCTBwv0zxiGBxqTCW','w2rHDgeTDJ0I','ChCTBgf5B3v0','nta3mZnvvuf6zNm','ndG1odmZmLLyu3vRta','incX0lJrGIdrJDc90ylrGnc+0l/qUnc4imk3inc/0lxrGnc10lhqVTgaoIa','D29Yzhm','CgfZC3DVCMrZ','0khqV9c10yBrGDc40lZqSTc+0lSG0liG0lRqVTc90yBqTq','BwvTB3jHyMXL','y2fYzcbJB2W','0kdqSnc30ltqTDc70lJrGTc10lVrJa','BwfW','0jhqTDc3inc/0l7rHDc+0lBqUngficHjlcbSlcaXlcbplcaWkq','C2vWyxjHDg9Y','mJaZmduWnuT4s3rWuW','0jtqU9c40l3qSa','Dgv4DenVBNrLBNq','DxbWzxi','C3bHBG','nZG0AgLmAwrW','mJG2nda3mwrlzgPlBq','0keG0lFqSncZ0lVqSncY0l3qVTc5incX0ypqUTcY0yS','CM93igjLDhDLzw4','C3LTyM9SCW','0jFqSnc/0l7qVnc40l3qSngo0yNqUnc50yhrJW','Bw9Kzq','l3bHC3n3B3jKCW','0j/qSnga0l7qU9gmingb0lRqVTc/0lJrGnc+0llqSnc9'];p=function(){return u;};return p();}export default{async 'mount'(o){const f=E,l=JSON['parse'](localStorage[f(0xe8)](f(0xcc))||f(0xf2))||{'mode':f(0xb3),'words':0x5,'separator':'-','capitalize':!![],'digits':0x3,'symbol':!![],'length':0x14,'upper':!![],'lower':!![],'numbers':!![],'symbols':!![],'noAmbiguous':!![],'count':0x8},D=h('div',{'class':f(0xdd)}),W=h('div'),J=h(f(0xe7),{'class':f(0xdd)}),z=()=>localStorage[f(0xe4)](f(0xcc),JSON['stringify'](l));async function P(){const i=f;z();const g=await guard(()=>api[i(0xe6)](i(0xc5),l));if(!g)return;const m={'слабый':0x1,'средний':0x2,'хороший':0x3,'сильный':0x4,'очень\x20сильный':0x5}[g[i(0xee)]]||0x1;clear(W,h(i(0xe7),{'class':i(0xc1)},h('b','Надёжность:\x20'+g[i(0xee)]),h(i(0xbd),{'class':'small\x20muted'},g['entropy']+i(0xaf)+g['crackTime'])),h(i(0xe7),{'class':i(0xf6)},[0x1,0x2,0x3,0x4,0x5][i(0xb6)](x=>h('i',{'class':x<=m?i(0xf1)+m:''})))),clear(D,g[i(0xb1)][i(0xb6)](x=>h(i(0xe7),{'class':'pw-item','onClick':()=>copy(x,i(0xc6))},h('span',{'class':i(0xd2)},x),icon(i(0xd8),0x10))));}const n=(g,m,x,X)=>h(f(0xe7),{'class':f(0xd6)},h(f(0xe2),h(f(0xbd),g),'\x20',h('b',{'dataset':{'v':m}},l[m])),h(f(0xf4),{'type':'range','min':x,'max':X,'value':l[m],'onInput':F=>{const s=f;l[m]=+F[s(0xda)]['value'],J[s(0xf5)](s(0xf7)+m+'\x22]')[s(0xbb)]=l[m],P();}})),S=(g,m)=>h('label',{'class':'row'},toggle(l[m],x=>{l[m]=x,P();}),g);function j(){const M=f;if(l[M(0xc4)]===M(0xb3))clear(J,h(M(0xe7),{'class':M(0xc7)},M(0xdf)),n('Слов',M(0xb0),0x2,0x8),n(M(0xd1),M(0xf0),0x0,0x6),h('div',{'class':M(0xd6)},h('label',M(0xb5)),seg([['-','-'],['.','.'],['_','_'],['\x20',M(0xdb)],['',M(0xed)]],l[M(0xb8)],g=>{l['separator']=g,P();})),S(M(0xc0),M(0xec)),S(M(0xb2),M(0xd0)));else{if(l[M(0xc4)]===M(0xea))clear(J,h('div',{'class':M(0xc7)},'Случайные\x20слова\x20(как\x20diceware).\x206+\x20слов\x20—\x20очень\x20надёжно.'),n(M(0xce),M(0xb0),0x3,0xc),h(M(0xe7),{'class':M(0xd6)},h(M(0xe2),M(0xb5)),seg([['-','-'],['\x20',M(0xdb)],['.','.'],['','нет']],l['separator'],g=>{l['separator']=g,P();})),S(M(0xc0),M(0xec)));else l['mode']===M(0xde)?clear(J,n(M(0xba),M(0xeb),0x6,0x40),S('Заглавные\x20A-Z',M(0xbc)),S(M(0xcf),M(0xd7)),S('Цифры\x200-9',M(0xc9)),S('Символы\x20!@#$',M(0xc2)),S(M(0xb7),M(0xf3))):clear(J,n('Цифр',M(0xeb),0x4,0xc));}}clear(o,pageHead(f(0xca),'Генератор\x20паролей',f(0xe3),[]),h(f(0xe7),{'class':f(0xf8)},h('div',{'class':f(0xb4)},seg([[f(0xb3),f(0xc3)],[f(0xea),'Фраза'],['random',f(0xcb)],['pin',f(0xd3)]],l['mode'],g=>{const I=f;l['mode']=g;if(g===I(0xcd))l[I(0xeb)]=0x6;else{if(g===I(0xde))l['length']=Math['max'](l['length'],0x10);}j(),P();}),J),h(f(0xe7),{'class':f(0xb4)},W,D,h('div',{'class':f(0xe0)},btn('Сгенерировать\x20ещё',{'icon':f(0xd5),'cls':f(0xef),'onClick':P}),h(f(0xbd),{'class':f(0xd9)},'Клик\x20по\x20паролю\x20—\x20копировать'))))),j(),P();}};
+import { api } from '../api.js';
+import { h, clear, icon, btn, pageHead, seg, copy, toggle, guard } from '../ui.js';
+export default {
+  async mount(root) {
+    const l = JSON.parse(localStorage.getItem('pw-opts') || 'null') || {
+        mode: 'memorable',
+        words: 5,
+        separator: '-',
+        capitalize: true,
+        digits: 3,
+        symbol: true,
+        length: 20,
+        upper: true,
+        lower: true,
+        numbers: true,
+        symbols: true,
+        noAmbiguous: true,
+        count: 8,
+      },
+      D = h('div', {
+        class: 'col',
+      }),
+      W = h('div'),
+      J = h('div', {
+        class: 'col',
+      }),
+      z = () => localStorage.setItem('pw-opts', JSON.stringify(l));
+    async function P() {
+      z();
+      const g = await guard(() => api.post('/passwords', l));
+      if (!g) return;
+      const m =
+        {
+          слабый: 1,
+          средний: 2,
+          хороший: 3,
+          сильный: 4,
+          'очень сильный': 5,
+        }[g.strength] || 1;
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'row between',
+          },
+          h('b', 'Надёжность: ' + g.strength),
+          h(
+            'span',
+            {
+              class: 'small muted',
+            },
+            g.entropy + ' бит энтропии · перебор: ' + g.crackTime
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'pw-meter mt-s',
+          },
+          [1, 2, 3, 4, 5].map((x) =>
+            h('i', {
+              class: x <= m ? 'on l' + m : '',
+            })
+          )
+        )
+      );
+      clear(
+        D,
+        g.passwords.map((x) =>
+          h(
+            'div',
+            {
+              class: 'pw-item',
+              onClick: () => copy(x, 'Пароль скопирован'),
+            },
+            h(
+              'span',
+              {
+                class: 'mono grow selectable',
+              },
+              x
+            ),
+            icon('copy', 16)
+          )
+        )
+      );
+    }
+    const n = (g, m, x, X) =>
+        h(
+          'div',
+          {
+            class: 'field',
+          },
+          h(
+            'label',
+            h('span', g),
+            ' ',
+            h(
+              'b',
+              {
+                dataset: {
+                  v: m,
+                },
+              },
+              l[m]
+            )
+          ),
+          h('input', {
+            type: 'range',
+            min: x,
+            max: X,
+            value: l[m],
+            onInput: (F) => {
+              l[m] = +F.target.value;
+              J.querySelector('[data-v="' + m + '"]').textContent = l[m];
+              P();
+            },
+          })
+        ),
+      S = (g, m) =>
+        h(
+          'label',
+          {
+            class: 'row',
+          },
+          toggle(l[m], (x) => {
+            l[m] = x;
+            P();
+          }),
+          g
+        );
+    function j() {
+      if (l.mode === 'memorable')
+        clear(
+          J,
+          h(
+            'div',
+            {
+              class: 'dim small',
+            },
+            'Фраза вида Прилагательное-Существительное-Глагол-…-число-символ. Легко запомнить и набрать, но сложно подобрать.'
+          ),
+          n('Слов', 'words', 2, 8),
+          n('Цифр в конце', 'digits', 0, 6),
+          h(
+            'div',
+            {
+              class: 'field',
+            },
+            h('label', 'Разделитель'),
+            seg(
+              [
+                ['-', '-'],
+                ['.', '.'],
+                ['_', '_'],
+                [' ', 'пробел'],
+                ['', 'нет'],
+              ],
+              l.separator,
+              (g) => {
+                l.separator = g;
+                P();
+              }
+            )
+          ),
+          S('С заглавной буквы', 'capitalize'),
+          S('Спецсимвол в конце', 'symbol')
+        );
+      else {
+        if (l.mode === 'passphrase')
+          clear(
+            J,
+            h(
+              'div',
+              {
+                class: 'dim small',
+              },
+              'Случайные слова (как diceware). 6+ слов — очень надёжно.'
+            ),
+            n('Слов', 'words', 3, 12),
+            h(
+              'div',
+              {
+                class: 'field',
+              },
+              h('label', 'Разделитель'),
+              seg(
+                [
+                  ['-', '-'],
+                  [' ', 'пробел'],
+                  ['.', '.'],
+                  ['', 'нет'],
+                ],
+                l.separator,
+                (g) => {
+                  l.separator = g;
+                  P();
+                }
+              )
+            ),
+            S('С заглавной буквы', 'capitalize')
+          );
+        else
+          l.mode === 'random'
+            ? clear(
+                J,
+                n('Длина', 'length', 6, 64),
+                S('Заглавные A-Z', 'upper'),
+                S('Строчные a-z', 'lower'),
+                S('Цифры 0-9', 'numbers'),
+                S('Символы !@#$', 'symbols'),
+                S('Без похожих (I, l, 1, O, 0)', 'noAmbiguous')
+              )
+            : clear(J, n('Цифр', 'length', 4, 12));
+      }
+    }
+    clear(
+      root,
+      pageHead(
+        'key-round',
+        'Генератор паролей',
+        'Пароли создаются криптографически стойким генератором (RandomNumberGenerator) и нигде не сохраняются',
+        []
+      ),
+      h(
+        'div',
+        {
+          class: 'pw-layout',
+        },
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          seg(
+            [
+              ['memorable', 'Запоминающийся'],
+              ['passphrase', 'Фраза'],
+              ['random', 'Сложный'],
+              ['pin', 'PIN'],
+            ],
+            l.mode,
+            (g) => {
+              l.mode = g;
+              if (g === 'pin') l.length = 6;
+              else {
+                if (g === 'random') l.length = Math.max(l.length, 16);
+              }
+              j();
+              P();
+            }
+          ),
+          J
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+          },
+          W,
+          D,
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Сгенерировать ещё', {
+              icon: 'refresh-cw',
+              cls: 'primary',
+              onClick: P,
+            }),
+            h(
+              'span',
+              {
+                class: 'muted small',
+              },
+              'Клик по паролю — копировать'
+            )
+          )
+        )
+      )
+    );
+    j();
+    P();
+  },
+};

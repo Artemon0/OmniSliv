@@ -1,1 +1,1204 @@
-const pZ=E;function E(o,l){const D=p();return E=function(W,J){W=W-0xcb;let z=D[W];if(E['PIKDnJ']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['MUvKLp']=P,o=arguments,E['PIKDnJ']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['MUvKLp'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const pK=E,D=o();while(!![]){try{const W=-parseInt(pK(0xda))/0x1*(-parseInt(pK(0x159))/0x2)+-parseInt(pK(0x15b))/0x3*(parseInt(pK(0xeb))/0x4)+-parseInt(pK(0x145))/0x5*(parseInt(pK(0x156))/0x6)+parseInt(pK(0x10c))/0x7*(-parseInt(pK(0x116))/0x8)+-parseInt(pK(0x12b))/0x9+-parseInt(pK(0x13f))/0xa+-parseInt(pK(0x132))/0xb*(-parseInt(pK(0x18f))/0xc);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xb86f7));import{api}from'../api.js';import{h,clear,icon,btn,iconBtn,debounce,promptDialog,confirmDialog,guard,toast,relTime,ctxMenu,keyOf,drawArrow}from'../ui.js';const TOOLS=[['select',pZ(0x131),'Выделение\x20и\x20перемещение\x20(V)'],[pZ(0x15e),pZ(0x15e),'Рука\x20—\x20панорама\x20(H\x20/\x20пробел)'],[pZ(0x1a8),pZ(0xed),'Перо\x20(P)'],['marker',pZ(0x126),pZ(0x15d)],[pZ(0x183),pZ(0x183),pZ(0xf5)],[pZ(0xdb),'minus','Линия\x20(L)'],['arrow','move-up-right','Стрелка\x20(A)'],[pZ(0xd4),pZ(0x11a),pZ(0x165)],[pZ(0x150),'circle',pZ(0x185)],[pZ(0x1a9),pZ(0xe4),pZ(0x186)],['sticky',pZ(0x142),'Стикер\x20(S)']],KEYS={'v':pZ(0x117),'h':pZ(0x15e),'p':pZ(0x1a8),'m':'marker','e':'eraser','l':pZ(0xdb),'a':'arrow','r':pZ(0xd4),'o':'ellipse','t':pZ(0x1a9),'s':'sticky'},PALETTE=[pZ(0x16a),pZ(0x19d),'#ef4444','#f59e0b','#eab308',pZ(0x13c),pZ(0x14e),pZ(0xfc),pZ(0x158),pZ(0x1ab)];let disposeKeys=null;function p(){const Es=['D2HLzwW','yM9HCMrKyxrH','0kpqTncW0lVqUngc0yW','CMv2zxjZzq','Bw91C2uTCg9PBNrLCI0Y','mtfXChjyB1K','Cg9PBNrLCMrVD24','i2zKzty4yq','0jlqVDc40lC','yMqTChjVChm','BwLU','BgfZDa','z2v0q29HBgvZy2vKrxzLBNrZ','y2vUDgvY','Cg5N','iZiYyZu1zq','0j3qSnc30llqSnc90lJqTsdqTnc+0yhqUTc4','0jtqVTgb0lRqScdqV9gd0yhrGTcW','mJi0nZm5mg9eBMnxBG','AgLKzgvU','yxjJ','C3rPy2T5lw5VDgu','C2nHBgu','C2HHCgu','mtmZmZG1CNrPD0Ti','y3vYC29Y','C29YDa','ywjZ','BgvMDa','0klqVTc70yNqUnc90laG','A2v5zg93BG','DgHLBwu','C2LNBG','iZe0yJHHnG','C3rYB2TLuMvJDa','zwXSAxbZzq','C2HPzNq','C3bSAxq','yMvMB3jL','y29UDgv4Dg1LBNu','BgLUzunHCa','odrQvwLHDhq','yMqTDg9VBa','iZDJnwnMzG','mJu4mLPfv1L4qq','y29WEq','mJeZntC3nxbUAgfqDa','Dgv4DenVBNrLBNq','0jZqSnga0lRqTDgaicHnkq','AgfUza','CgfZDgu','y2XVC2vZDa','zM9UDa','DMfSDwu','CMDIysGYntuSmJu1ldi1nsWWlJa3kq','DhjHC2GTmG','0j/rGngp0lZqVTgd0lpqVTc70yZqVDc40lOGkfiP','Bw92zq','y2XPzw50wa','yMqTD2LKDgG','ChrZ','i2u2ztHLzG','EM9VBs1PBG','zMLSBfn0EwXL','l3n0B3jLl2jVyxjKCY8','zMLSBfrLEhq','C3rYB2TL','Dg9eyxrHvvjm','Cg9PBNrLCKLK','yMqTy2fUDMfZ','y2XPzw50sgvPz2H0','zMLSDgvY','0j3qVTcY0ldrJYdqTnc+0yhqUTcW','ywn0AxzL','CxvHzhjHDgLJq3vYDMvuBW','y2f0y2G','AhLWB3q','z2v0q29UDgv4Da','DgfYz2v0','0j/rGnc40lZqTDc90lJrGTgmingc0lxqUTgd0yNqUnc5ingg0llqTDgc','i2zIzMjMza','y2vPBa','A2v5Dxa','C2HPzNrlzxK','0khqV9c40yhqVTc6inc00l7rGDc+0lO','ndHWEa','zxjHC2vY','Aw52B2TL','0k3qU9c70lJqV9gbicHpkq','0klqTDc60yhrGIaOvcK','y2XLyxi','C3rPy2T5','DhjHBNnSyxrL','D2LKDgG','z3jVDW','C2f2zq','CMvTB3zLrxzLBNrmAxn0zw5LCG','0klqTDc60yhrGG','mZy5nZKXmtzrBgLwB2C','C3rYB2TLu3r5Bgu','Dgv4DejHC2vSAw5L','CgfSzxr0zq','y2XPzw50v2LKDgG','zxjHC2u','Cg9PBNrLCM1VDMu','Dg9VBgjHCG','y2XHC3nmAxn0','CM91BMq','zgL2','C2vUzc10BY1IywnR','BwvHC3vYzvrLEhq','Bw92zvrV','iZfImwuYnW','Chv0','ChGGiLnLz29LifvjiIWGC2fUCY1ZzxjPzG','Aw5WDxqSihrLEhrHCMvHlcaUBw9KywW','yNv0Dg9U','DxbKyxrLzef0','zMLUza','zgjSy2XPy2S','CgfUzwWTBgvMDa','yMfJA3nWywnL','C2v0tgLUzurHC2G','CgvU','Dgv4Da','Cg9W','i2vJndG5oq','C3rVCMu','BM93','CMDIysGWldaSmcWWlJa5kq','C2L6zq','C2nHBG','C2v0ug9PBNrLCKnHChr1CMu','BwfW','C3bHBG','zwXSAxbZAxm','Bw92zwq','0jtqVTgb0lRqSa','y3rYBeTLEq','yM9HCMqTBgfZDa','BgvUz3rO','0j/qTDga0lxqUnc80lxqVDc+0llqSngc0yW','0j/qVTcY0ylqVTga0lJrGTgmicHdDhjSk1KP','l3n0B3jLl2jVyxjKzgf0ys8','CgvUy2LS','CMvJDa','0yhqVTgf0ydqSnc90lxqVDc+','0l7rInc40lhqUTcWingb0l7rHDga0ldqVDc10l3qUngp','zg9JDw1LBNrfBgvTzw50','y2fUDMfZ','CMvKDwnL','mta5n25fAvvTDa','BgLUzq','CgfU','z2v0qM91BMrPBMDdBgLLBNrszwn0','Aw5WDxq','yMqTDg9VBhm','zgvSDgfnB2rL','ue5h','zgvSzxrL','Dw5ZAgLMDa','DhLWzq','C3r5Bgu','0j7rGTc00ldqU9c40ylrJa','ue5hingb0l7rHDga0ldqVDgr0l0G0lGG0yhqUTc+0l/qUnga0l7qSTcW0l0G0liG0lhrG9ge0lxrGa','DgLUEsbTDxrLza','zMLSztPZyxzLrgf0yvvYBa','yMvNAw5qyxrO','ngXkEfnNyq','ChvZAa','CgvUlwXPBMu','zgvSDgfz','0jtqVTgb0lRqSca','zMLSBfjLy3q','C2HHzg93qMX1CG','ywrKrxzLBNrmAxn0zw5LCG','CMvTB3zLza','BwfYCxvLzq','0jVqSngb0ylqUnc6icHfkq','BMfTzq','Bg9JyxrL','BgLNAhq','yM9HCMrZ','CMvKBY0Y','Aw1Hz2uVCg5N','iZnIodjMnG','B21UAq','0j/qVTc60ldqT9cW0ylrJcdqSTgb0ze','zwXLBwvUDhm','y29UDgfPBNm','CgfYC2u','ingn0lSUimk3ia','zgvS','BwfYA2vY','C21HBgWGBw9UBW','AxrLBq','z3jHyG','0jlqSTc10ltqUngc0luG0ylqTDc60yhrGG','z2XVyMfSqwXWAge','C3rHCNq','y2XPzw50wq','n1HAywncza','yxjYB3C','zMLSBa','BgLZDa','BgLUzvDPzhrO','z3jHyMjPBMC','Dg9W','lNbUzW','DMLLDW','AgfZ','otiYnty4ogfZANreDq','C2vSzwn0','zxnJyxbL','Dg9Nz2XL','C3f1yxjL','zgvSDgfy','BgLUzuPVAw4','D2fYBMLUzW','zhjHDW','C2vWlxy','Dg9VBa','zxHW','zgf0yxnLDa','EM9VBs1VDxq','iZbMmteXnW','yMqTC2LKzq','AgLNAgXPz2H0zxi','ChjLDMvUDerLzMf1Bhq','Bwf4','ywrK','yMqTC3rHz2u','mte1mteXodbQDhbcq0S','Bw9Kzq'];p=function(){return Es;};return p();}export default{async 'mount'(o){const pY=pZ;let l=[],D=null,W={'x':0x0,'y':0x0,'z':0x1},J=pY(0x1a8),z=PALETTE[0x8],P=0x4,n=![],S=new Set(),j=[],g=[],m=null,X=![],F=![];const U=h(pY(0xd8),{'class':pY(0x172)}),f=U['getContext']('2d'),i=h('div',{'class':pY(0x10f)}),s=h(pY(0x199),{'class':pY(0xdf)}),M=h(pY(0x199),{'class':pY(0x136)}),I=h(pY(0x1b3),{'class':pY(0x105),'style':{'minWidth':pY(0x182),'textAlign':pY(0x13a)}}),u=h('b',{'class':pY(0x1b4)}),q=h('span',{'class':'tiny\x20muted'}),H=h(pY(0x199),{'class':pY(0x125)},h('div',{'class':'row\x20between','style':{'padding':'12px'}},h('h3',{'style':{'margin':0x0}},'Доски'),iconBtn('plus',pY(0x175),()=>pz(),'primary')),i);clear(o,h('div',{'class':'bd'},H,h(pY(0x199),{'class':'bd-main'},h(pY(0x199),{'class':pY(0x196)},iconBtn(pY(0x1a5),pY(0x181),()=>H[pY(0x197)][pY(0x119)](pY(0x140))),u,q,h('div',{'class':pY(0x18b)}),iconBtn('undo-2','Отменить\x20(Ctrl+Z)',()=>N()),iconBtn(pY(0xfa),pY(0xd1),()=>k()),h(pY(0x199),{'class':pY(0x11f)}),iconBtn(pY(0x123),pY(0xe6),()=>O(0.8)),I,iconBtn(pY(0x16b),'Приблизить',()=>O(1.25)),iconBtn(pY(0x1b0),pY(0xfe),()=>p1()),iconBtn(pY(0xf7),'В\x20начало\x20координат',()=>{W={'x':0x0,'y':0x0,'z':0x1},A();}),h(pY(0x199),{'class':pY(0x11f)}),iconBtn('image-down','Экспорт\x20PNG',()=>pS())),h(pY(0x199),{'class':pY(0x12a)},U,s,M))));const c=(pg,pm)=>({'x':(pg-U[pY(0x193)]/0x2)/W['z']+W['x'],'y':(pm-U['clientHeight']/0x2)/W['z']+W['y']}),Q=pg=>{const pG=pY;if(pg['bb'])return pg['bb'];let pm;if(pg['type']==='stroke'){let px=Infinity,pX=Infinity,pF=-Infinity,pU=-Infinity;for(let pf=0x0;pf<pg[pG(0x169)]['length'];pf+=0x2){px=Math[pG(0x137)](px,pg['pts'][pf]),pF=Math[pG(0x128)](pF,pg[pG(0x169)][pf]),pX=Math[pG(0x137)](pX,pg[pG(0x169)][pf+0x1]),pU=Math[pG(0x128)](pU,pg[pG(0x169)][pf+0x1]);}pm={'x1':px-pg['w'],'y1':pX-pg['w'],'x2':pF+pg['w'],'y2':pU+pg['w']};}else{if(pg[pG(0xe4)]==='text'){const pi=pg[pG(0x1a9)][pG(0x152)]('\x0a');pm={'x1':pg['x'],'y1':pg['y'],'x2':pg['x']+Math[pG(0x128)](...pi[pG(0x1b2)](ps=>ps[pG(0xcf)]))*pg[pG(0x1af)]*0.6,'y2':pg['y']+pi[pG(0xcf)]*pg['size']*1.25};}else pm={'x1':Math[pG(0x137)](pg['x1'],pg['x2'])-pg['w'],'y1':Math['min'](pg['y1'],pg['y2'])-pg['w'],'x2':Math[pG(0x128)](pg['x1'],pg['x2'])+pg['w'],'y2':Math['max'](pg['y1'],pg['y2'])+pg['w']};}return Object['defineProperty'](pg,'bb',{'value':pm,'writable':!![],'enumerable':![],'configurable':!![]}),pm;},r=pg=>{pg['bb']=null;},K=(pg,pm)=>pg['x1']<=pm['x2']&&pg['x2']>=pm['x1']&&pg['y1']<=pm['y2']&&pg['y2']>=pm['y1'],Z=(pg,pm,pX,pF,pU,pf)=>{const pt=pY,pi=pU-pX,ps=pf-pF,pM=pi||ps?Math[pt(0x128)](0x0,Math['min'](0x1,((pg-pX)*pi+(pm-pF)*ps)/(pi*pi+ps*ps))):0x0;return Math[pt(0x179)](pg-(pX+pM*pi),pm-(pF+pM*ps));};function Y(pg,pm,px){const pA=pY,pX=Q(pg);if(pm['x']<pX['x1']-px||pm['x']>pX['x2']+px||pm['y']<pX['y1']-px||pm['y']>pX['y2']+px)return![];if(pg[pA(0xe4)]===pA(0x16f)){for(let pF=0x2;pF<pg[pA(0x169)]['length'];pF+=0x2)if(Z(pm['x'],pm['y'],pg['pts'][pF-0x2],pg[pA(0x169)][pF-0x1],pg[pA(0x169)][pF],pg[pA(0x169)][pF+0x1])<pg['w']/0x2+px)return!![];return pg[pA(0x169)]['length']===0x2&&Math['hypot'](pm['x']-pg['pts'][0x0],pm['y']-pg[pA(0x169)][0x1])<pg['w']+px;}if(pg['type']===pA(0xdb)||pg[pA(0xe4)]==='arrow')return Z(pm['x'],pm['y'],pg['x1'],pg['y1'],pg['x2'],pg['y2'])<pg['w']/0x2+px;if(pg[pA(0xe4)]===pA(0xd4)&&!pg['fill']&&pg[pA(0xe4)]!==pA(0x188)){const {x1:pU,y1:pf,x2:pi,y2:ps}={'x1':Math[pA(0x137)](pg['x1'],pg['x2']),'y1':Math[pA(0x137)](pg['y1'],pg['y2']),'x2':Math[pA(0x128)](pg['x1'],pg['x2']),'y2':Math[pA(0x128)](pg['y1'],pg['y2'])};return Math[pA(0x137)](Math[pA(0x148)](pm['x']-pU),Math[pA(0x148)](pm['x']-pi),Math[pA(0x148)](pm['y']-pf),Math['abs'](pm['y']-ps))<pg['w']+px||![];}return!![];}function G(){const ph=pY,pg=devicePixelRatio||0x1;U[ph(0x18a)]=U[ph(0x193)]*pg,U['height']=U['clientHeight']*pg,A();}new ResizeObserver(G)['observe'](U);let t=0x0;function A(){if(t)return;t=requestAnimationFrame(()=>{const pv=E;t=0x0,v(f,U[pv(0x193)],U[pv(0x173)],W,!![]),I[pv(0x15c)]=Math[pv(0x198)](W['z']*0x64)+'%';});}function v(pg,pm,px,pX,pF){const pV=pY,pU=pF?devicePixelRatio||0x1:0x1;pg['setTransform'](pU,0x0,0x0,pU,0x0,0x0);const pf=document[pV(0xd7)][pV(0x122)][pV(0x14c)]!==pV(0xf8);pg[pV(0x16c)]=pf?pV(0x124):pV(0x17d),pg[pV(0xf0)](0x0,0x0,pm,px);if(pF)V(pg,pm,px,pX,pf);pg[pV(0x18c)](),pg['translate'](pm/0x2,px/0x2),pg[pV(0x143)](pX['z'],pX['z']),pg[pV(0x189)](-pX['x'],-pX['y']);const pi={'x1':pX['x']-pm/0x2/pX['z'],'y1':pX['y']-px/0x2/pX['z'],'x2':pX['x']+pm/0x2/pX['z'],'y2':pX['y']+px/0x2/pX['z']};for(const ps of D?.['elements']||[])if(K(Q(ps),pi))d(pg,ps,pf);if(m?.['el'])d(pg,m['el'],pf);if(pF){pg[pV(0x110)]=0x1/pX['z'],pg[pV(0x1a7)]([0x5/pX['z'],0x4/pX['z']]),pg[pV(0x190)]='#7c5cff';for(const pM of D?.[pV(0xff)]||[])if(S['has'](pM)){const pI=Q(pM);pg[pV(0x14f)](pI['x1']-0x4/pX['z'],pI['y1']-0x4/pX['z'],pI['x2']-pI['x1']+0x8/pX['z'],pI['y2']-pI['y1']+0x8/pX['z']);}if(m?.[pV(0xf4)]){const pu=m[pV(0xf4)];pg['strokeRect'](pu['x1'],pu['y1'],pu['x2']-pu['x1'],pu['y2']-pu['y1']);}pg[pV(0x1a7)]([]);}pg['restore']();}function V(pg,pm,px,pX,pF){const pa=pY;let pU=0x28*pX['z'];while(pU<0x12)pU*=0x4;const pf=((pm/0x2-pX['x']*pX['z'])%pU+pU)%pU,pi=((px/0x2-pX['y']*pX['z'])%pU+pU)%pU;pg[pa(0x16c)]=pF?pa(0x163):pa(0x1ae);for(let ps=pf;ps<pm;ps+=pU)for(let pM=pi;pM<px;pM+=pU)pg['fillRect'](ps-0x1,pM-0x1,0x2,0x2);}function a(pg,pm){const pd=pY;if(!pm&&pg===pd(0x16a))return pd(0x19d);if(pm&&pg===pd(0x19d))return pd(0x16a);return pg;}function d(pg,pm,px){const pC=pY;pg[pC(0x155)]='round',pg[pC(0x11c)]=pC(0x198);const pX=a(pm['c'],px);pg[pC(0x190)]=pX,pg['fillStyle']=pX,pg[pC(0x110)]=pm['w'],pg[pC(0x109)]=pm['alpha']??0x1;if(pm[pC(0xe4)]===pC(0x16f)){const pF=pm['pts'];pg[pC(0xea)]();if(pF[pC(0xcf)]===0x2)pg[pC(0x141)](pF[0x0],pF[0x1],pm['w']/0x2,0x0,Math['PI']*0x2),pg['fill']();else{pg['moveTo'](pF[0x0],pF[0x1]);for(let pU=0x2;pU<pF['length']-0x2;pU+=0x2)pg[pC(0x177)](pF[pU],pF[pU+0x1],(pF[pU]+pF[pU+0x2])/0x2,(pF[pU+0x1]+pF[pU+0x3])/0x2);pg['lineTo'](pF[pF[pC(0xcf)]-0x2],pF[pF[pC(0xcf)]-0x1]),pg['stroke']();}}else{if(pm['type']===pC(0xdb))pg[pC(0xea)](),pg[pC(0x19c)](pm['x1'],pm['y1']),pg['lineTo'](pm['x2'],pm['y2']),pg[pC(0x16f)]();else{if(pm[pC(0xe4)]===pC(0x10d))drawArrow(pg,pm['x1'],pm['y1'],pm['x2'],pm['y2'],pm['w']);else{if(pm[pC(0xe4)]===pC(0xd4)||pm[pC(0xe4)]===pC(0x188)){const pf=Math[pC(0x137)](pm['x1'],pm['x2']),pi=Math[pC(0x137)](pm['y1'],pm['y2']),ps=Math[pC(0x148)](pm['x2']-pm['x1']),pM=Math[pC(0x148)](pm['y2']-pm['y1']);if(pm['type']===pC(0x188))pg[pC(0x16c)]=pm['c'],pg['globalAlpha']=0.9,pg['shadowColor']='rgba(0,0,0,.25)',pg[pC(0xf1)]=0xc,pg[pC(0xf0)](pf,pi,ps,pM),pg['shadowBlur']=0x0,pg[pC(0x109)]=0x1,pg[pC(0x16c)]=pC(0x19d),pg['font']=(pm[pC(0x1af)]||0x12)+pC(0x19f),C(pg,pm['text']||'',pf+0xc,pi+0xa,ps-0x18,(pm[pC(0x1af)]||0x12)*1.3);else{if(pm[pC(0x10e)])pg['globalAlpha']=0.25,pg['fillRect'](pf,pi,ps,pM),pg['globalAlpha']=0x1,pg['strokeRect'](pf,pi,ps,pM);else pg[pC(0x14f)](pf,pi,ps,pM);}}else{if(pm[pC(0xe4)]===pC(0x150))pg['beginPath'](),pg[pC(0x150)]((pm['x1']+pm['x2'])/0x2,(pm['y1']+pm['y2'])/0x2,Math['abs'](pm['x2']-pm['x1'])/0x2,Math[pC(0x148)](pm['y2']-pm['y1'])/0x2,0x0,0x0,Math['PI']*0x2),pm[pC(0x10e)]&&(pg[pC(0x109)]=0.25,pg[pC(0x10e)](),pg[pC(0x109)]=0x1),pg[pC(0x16f)]();else pm[pC(0xe4)]===pC(0x1a9)&&(pg[pC(0x161)]=pm[pC(0x1af)]+'px\x20\x22Segoe\x20UI\x22,\x20sans-serif',pg[pC(0x191)]=pC(0x112),pm[pC(0x1a9)]['split']('\x0a')['forEach']((pI,pu)=>pg[pC(0x16e)](pI,pm['x'],pm['y']+pu*pm['size']*1.25)));}}}}pg['globalAlpha']=0x1;}function C(pg,pm,px,pX,pF,pU){const pL=pY;pg[pL(0x191)]=pL(0x112);let pf=pX;for(const pi of pm[pL(0x152)]('\x0a')){let ps='';for(const pM of pi['split']('\x20')){const pI=ps?ps+'\x20'+pM:pM;if(pg[pL(0x19b)](pI)[pL(0x18a)]>pF&&ps)pg['fillText'](ps,px,pf),pf+=pU,ps=pM;else ps=pI;}pg[pL(0x16e)](ps,px,pf),pf+=pU;}}const L=()=>JSON['stringify'](D[pY(0xff)]);function w(pg){const pw=pY;j[pw(0xec)](pg);if(j[pw(0xcf)]>0xc8)j[pw(0x151)]();g=[],pE();}function R(pg){const pR=pY;D['elements']=JSON[pR(0x101)](pg),S[pR(0x187)](),pE(),A();}const N=()=>{const pN=pY;j['length']&&(g['push'](L()),R(j[pN(0x1aa)]()));},k=()=>{const pk=pY;g[pk(0xcf)]&&(j['push'](L()),R(g['pop']()));};U['addEventListener'](pY(0x133),pg=>{const pB=pY;if(!D)return;U[pB(0x1b1)](pg[pB(0x171)]);const pm=U[pB(0xdd)](),px=pg[pB(0x167)]-pm[pB(0x149)],pX=pg[pB(0x10b)]-pm[pB(0x112)],pF=c(px,pX),pU=pg[pB(0x1a1)]===0x1||F?pB(0x15e):pg['button']===0x2?null:J;if(!pU)return;if(pU===pB(0x15e)){m={'mode':pB(0xdc),'sx':px,'sy':pX,'vx':W['x'],'vy':W['y']},U[pB(0xe5)]['cursor']=pB(0x111);return;}const pf=L();if(pU==='pen'||pU==='marker')m={'mode':pB(0x11e),'before':pf,'el':{'type':pB(0x16f),'pts':[e(pF['x']),e(pF['y'])],'c':z,'w':pU===pB(0x104)?P*0x4:P,'alpha':pU===pB(0x104)?0.35:0x1}};else{if(['line','arrow',pB(0xd4),'ellipse',pB(0x188)]['includes'](pU))m={'mode':pB(0x144),'before':pf,'el':{'type':pU,'x1':pF['x'],'y1':pF['y'],'x2':pF['x'],'y2':pF['y'],'c':pU===pB(0x188)?pB(0x134):z,'w':P,'fill':n,'text':'','size':0x12}};else{if(pU===pB(0x183))m={'mode':pB(0x194),'before':pf,'removed':![]},T(pF);else{if(pU==='text')p5(pF,px,pX);else{if(pU==='select'){const pi=0x6/W['z'],ps=[...D[pB(0xff)]][pB(0x130)]()[pB(0x1a3)](pM=>Y(pM,pF,pi));if(ps){if(!S['has'](ps)){if(!pg[pB(0x180)])S[pB(0x187)]();S[pB(0x129)](ps);}m={'mode':pB(0x166),'before':pf,'last':pF,'moved':![]};}else{if(!pg[pB(0x180)])S[pB(0x187)]();m={'mode':pB(0xf4),'marquee':{'x1':pF['x'],'y1':pF['y'],'x2':pF['x'],'y2':pF['y']},'start':pF};}A();}}}}}}),U['addEventListener'](pY(0x195),pg=>{const pe=pY;if(!m)return;const pm=U['getBoundingClientRect'](),px=pg['clientX']-pm['left'],pX=pg[pe(0x10b)]-pm[pe(0x112)],pF=c(px,pX);if(m['mode']==='pan'){W['x']=m['vx']-(px-m['sx'])/W['z'],W['y']=m['vy']-(pX-m['sy'])/W['z'],A();return;}if(m['mode']==='draw'){const pU=m['el'][pe(0x169)],pf=pg[pe(0x139)]?.()||[];for(const pi of pf['length']?pf:[pg]){const ps=c(pi[pe(0x167)]-pm[pe(0x149)],pi[pe(0x10b)]-pm['top']),pM=pU[pU[pe(0xcf)]-0x2],pI=pU[pU[pe(0xcf)]-0x1];if(Math['hypot'](ps['x']-pM,ps['y']-pI)*W['z']>=0.75)pU['push'](e(ps['x']),e(ps['y']));}r(m['el']);}else{if(m['mode']==='shape'){let {x:pu,y:pq}=pF;if(pg['shiftKey']&&(m['el'][pe(0xe4)]===pe(0xd4)||m['el']['type']===pe(0x150)||m['el'][pe(0xe4)]===pe(0x188))){const py=Math[pe(0x128)](Math[pe(0x148)](pu-m['el']['x1']),Math[pe(0x148)](pq-m['el']['y1']));pu=m['el']['x1']+Math['sign'](pu-m['el']['x1'])*py,pq=m['el']['y1']+Math[pe(0x14d)](pq-m['el']['y1'])*py;}m['el']['x2']=pu,m['el']['y2']=pq,r(m['el']);}else{if(m[pe(0x12c)]===pe(0x194))T(pF);else{if(m[pe(0x12c)]==='move'){const pH=pF['x']-m[pe(0x138)]['x'],pc=pF['y']-m[pe(0x138)]['y'];for(const pQ of S)b(pQ,pH,pc);m[pe(0x138)]=pF,m[pe(0xcb)]=!![];}else{if(m[pe(0x12c)]===pe(0xf4)){const pr=m[pe(0x10a)];m[pe(0xf4)]={'x1':Math[pe(0x137)](pr['x'],pF['x']),'y1':Math[pe(0x137)](pr['y'],pF['y']),'x2':Math[pe(0x128)](pr['x'],pF['x']),'y2':Math[pe(0x128)](pr['y'],pF['y'])};}}}}}A();});const B=()=>{const pb=pY;if(!m)return;const pg=m;m=null,U['style'][pb(0x146)]='';if(pg[pb(0x12c)]===pb(0x11e)||pg[pb(0x12c)]===pb(0x144)){const pm=pg['el'];if(pg[pb(0x12c)]===pb(0x144)&&Math[pb(0x179)](pm['x2']-pm['x1'],pm['y2']-pm['y1'])<0x3){if(pm[pb(0xe4)]===pb(0x188))pm['x2']=pm['x1']+0xdc,pm['y2']=pm['y1']+0xa0;else{A();return;}}D['elements'][pb(0xec)](pm),w(pg[pb(0x153)]);if(pm[pb(0xe4)]==='sticky')p7(pm);}else{if(pg[pb(0x12c)]===pb(0x194)&&pg[pb(0xf3)])w(pg[pb(0x153)]);else{if(pg[pb(0x12c)]===pb(0x166)&&pg[pb(0xcb)])w(pg['before']);else{if(pg[pb(0x12c)]===pb(0xf4)){for(const px of D[pb(0xff)])if(K(Q(px),pg['marquee']))S[pb(0x129)](px);}}}}A();};U[pY(0xf2)]('pointerup',B),U[pY(0xf2)]('pointercancel',B),U[pY(0xf2)](pY(0x1a4),pg=>{const pT=pY,pm=U[pT(0xdd)](),px=c(pg[pT(0x167)]-pm['left'],pg[pT(0x10b)]-pm['top']),pX=[...D?.[pT(0xff)]||[]][pT(0x130)]()[pT(0x1a3)](pF=>(pF['type']===pT(0x1a9)||pF[pT(0xe4)]===pT(0x188))&&Y(pF,px,0x4));if(pX?.['type']===pT(0x188))p7(pX);else{if(pX?.['type']==='text')p6(pX);}}),U[pY(0xf2)](pY(0x154),pg=>{const pO=pY;if(!S[pO(0x1af)])return;ctxMenu(pg,[{'label':pO(0x12f),'icon':pO(0x164),'danger':!![],'onClick':p2},{'label':'Дублировать','icon':pO(0x15a),'onClick':p3},{'label':'Наверх','icon':'bring-to-front','onClick':()=>p4(0x1)},{'label':pO(0x135),'icon':pO(0x19a),'onClick':()=>p4(-0x1)},{'label':pO(0x17c),'icon':pO(0x192),'onClick':()=>{const pm=L();for(const px of S)px['c']=z;w(pm),A();}}]);}),U['addEventListener'](pY(0x12d),pg=>{const E0=pY;pg[E0(0x127)]();const pm=U[E0(0xdd)]();pg['ctrlKey']||!pg[E0(0x180)]&&Math['abs'](pg['deltaY'])>0x0&&!pg[E0(0x11b)]&&pg[E0(0xe0)]===0x0&&Math[E0(0x148)](pg['deltaY'])>=0x32?O(Math[E0(0x121)](-pg[E0(0xee)]*0.0015),pg[E0(0x167)]-pm['left'],pg[E0(0x10b)]-pm['top']):(W['x']+=(pg['shiftKey']?pg[E0(0xee)]:pg['deltaX'])/W['z'],W['y']+=(pg[E0(0x180)]?0x0:pg[E0(0xee)])/W['z'],A());},{'passive':![]});const e=pg=>Math[pY(0x198)](pg*0xa)/0xa;function b(pg,pm,px){const E1=pY;if(pg[E1(0xe4)]===E1(0x16f))for(let pX=0x0;pX<pg[E1(0x169)][E1(0xcf)];pX+=0x2){pg[E1(0x169)][pX]+=pm,pg[E1(0x169)][pX+0x1]+=px;}else pg['type']===E1(0x1a9)?(pg['x']+=pm,pg['y']+=px):(pg['x1']+=pm,pg['y1']+=px,pg['x2']+=pm,pg['y2']+=px);r(pg);}function T(pg){const E2=pY,pm=Math[E2(0x128)](0x6,P*0x2)/W['z'],px=D[E2(0xff)][E2(0xcf)];D['elements']=D[E2(0xff)]['filter'](pX=>!Y(pX,pg,pm)),D[E2(0xff)]['length']!==px&&(m['removed']=!![],A());}function O(pg,pm=U[pY(0x193)]/0x2,px=U['clientHeight']/0x2){const E3=pY,pX=c(pm,px);W['z']=Math[E3(0x128)](0.02,Math[E3(0x137)](0xc,W['z']*pg));const pF=c(pm,px);W['x']+=pX['x']-pF['x'],W['y']+=pX['y']-pF['y'],A();}function p0(){const E4=pY;if(!D?.['elements'][E4(0xcf)])return null;return D['elements'][E4(0x1b2)](Q)[E4(0xd9)]((pg,pm)=>({'x1':Math['min'](pg['x1'],pm['x1']),'y1':Math[E4(0x137)](pg['y1'],pm['y1']),'x2':Math[E4(0x128)](pg['x2'],pm['x2']),'y2':Math[E4(0x128)](pg['y2'],pm['y2'])}));}function p1(){const E5=pY,pg=p0();if(!pg)return;W['x']=(pg['x1']+pg['x2'])/0x2,W['y']=(pg['y1']+pg['y2'])/0x2,W['z']=Math[E5(0x128)](0.02,Math[E5(0x137)](0x4,Math['min'](U[E5(0x193)]/(pg['x2']-pg['x1']+0x50),U[E5(0x173)]/(pg['y2']-pg['y1']+0x50)))),A();}function p2(){const E6=pY;if(!S[E6(0x1af)])return;const pg=L();D[E6(0xff)]=D[E6(0xff)][E6(0x174)](pm=>!S['has'](pm)),S[E6(0x187)](),w(pg),A();}function p3(){const E7=pY,pg=L(),pm=[...S][E7(0x1b2)](px=>{const E8=E7,pX=JSON[E8(0x101)](JSON['stringify'](px));return b(pX,0x14,0x14),pX;});D[E7(0xff)][E7(0xec)](...pm),S=new Set(pm),w(pg),A();}function p4(pg){const E9=pY,pm=L(),px=D[E9(0xff)]['filter'](pF=>S['has'](pF)),pX=D['elements'][E9(0x174)](pF=>!S[E9(0x115)](pF));D['elements']=pg>0x0?[...pX,...px]:[...px,...pX],w(pm),A();}async function p5(pg){const Ep=pY,pm=await promptDialog(Ep(0x18e),'',Ep(0x108),{'multiline':!![]});if(!pm)return;const px=L();D[Ep(0xff)][Ep(0xec)]({'type':'text','x':pg['x'],'y':pg['y'],'text':pm,'c':z,'size':Math['max'](0xc,P*0x5),'w':0x0}),w(px),A();}async function p6(pg){const EE=pY,pm=await promptDialog('Изменить\x20текст',pg[EE(0x1a9)],'',{'multiline':!![]});if(pm===null)return;const px=L();pg[EE(0x1a9)]=pm,r(pg),w(px),A();}async function p7(pg){const Eo=pY,pm=await promptDialog('Текст\x20стикера',pg[Eo(0x1a9)]||'','',{'multiline':!![]});if(pm===null)return;const px=L();pg[Eo(0x1a9)]=pm,w(px),A();}const p8=pg=>{const El=pY;if(!o[El(0x197)][El(0x100)](El(0x176))||pg[El(0x17b)][El(0x160)](El(0x1a0)))return;if(pg['code']==='Space'){F=pg[El(0xe4)]===El(0x14b),U[El(0xe5)][El(0x146)]=F?El(0x107):'',pg[El(0x127)]();return;}if(pg[El(0xe4)]!=='keydown')return;const pm=keyOf(pg);if(pg[El(0xcd)]&&pm==='z')pg['preventDefault'](),pg[El(0x180)]?k():N();else{if(pg[El(0xcd)]&&pm==='y')pg['preventDefault'](),k();else{if(pg['ctrlKey']&&pm==='d')pg[El(0x127)](),p3();else{if(pg[El(0xcd)]&&pm==='a')pg[El(0x127)](),S=new Set(D[El(0xff)]),A();else{if(pm===El(0xe2)||pm===El(0x1a6))p2();else{if(pm===El(0x118))S[El(0x187)](),A();else{if(!pg['ctrlKey']&&KEYS[pm])p9(KEYS[pm]);else{if(pm==='+'||pm==='=')O(1.25);else{if(pm==='-')O(0.8);}}}}}}}}};document[pY(0xf2)](pY(0x14b),p8),document[pY(0xf2)](pY(0x17f),p8),disposeKeys=()=>{const ED=pY;document[ED(0x18d)](ED(0x14b),p8),document['removeEventListener'](ED(0x17f),p8);},o['addEventListener'](pY(0x15f),pg=>{const EW=pY,pm=pg['clipboardData']?.['getData']('text');if(pm&&D){const px=L();D[EW(0xff)][EW(0xec)]({'type':EW(0x1a9),'x':W['x'],'y':W['y'],'text':pm,'c':z,'size':0x14,'w':0x0}),w(px),A();}});function p9(pg){const EJ=pY;J=pg,S[EJ(0x187)](),pp(),U['dataset'][EJ(0x120)]=pg,A();}function pp(){const Ez=pY;clear(s,TOOLS[Ez(0x1b2)](([pg,pm,px])=>h(Ez(0x1a1),{'class':[Ez(0x157),J===pg&&Ez(0x176)],'title':px,'onClick':()=>p9(pg)},icon(pm)))),clear(M,PALETTE['map'](pg=>h('span',{'class':['bd-color',z===pg&&Ez(0x176)],'style':{'background':pg},'onClick':()=>{z=pg,pp();}})),h(Ez(0xde),{'type':'color','value':z,'title':'Свой\x20цвет','onInput':pg=>{const EP=Ez;z=pg[EP(0x17b)][EP(0x162)];}}),h(Ez(0x199),{'class':Ez(0x11f)}),[0x2,0x4,0x8,0x10][Ez(0x1b2)](pg=>h(Ez(0x1a1),{'class':[Ez(0x168),P===pg&&Ez(0x176)],'title':Ez(0x14a)+pg,'onClick':()=>{P=pg,pp();}},h('i',{'style':{'width':pg+'px','height':pg+'px'}}))),h(Ez(0x199),{'class':Ez(0x11f)}),h(Ez(0x1a1),{'class':[Ez(0x157),n&&'active'],'title':'Заливка\x20фигур','onClick':()=>{n=!n,pp();}},icon('paint-bucket')));}const pE=()=>{const En=pY;X=!![],q[En(0x15c)]='изменено',po();},po=debounce(pl,0x4b0);async function pl(){const ES=pY;if(!D||!X)return;X=![];const pg=D[ES(0xff)];try{await api[ES(0x19e)]('/store/boarddata/'+D['id'],{'elements':pg,'view':W}),await api['put']('/store/boards/'+D['id'],{'name':D[ES(0xf6)],'count':pg['length']}),q[ES(0x15c)]=ES(0xd5);const pm=l[ES(0x1a3)](px=>px['id']===D['id']);pm&&(pm['count']=pg[ES(0xcf)],pm[ES(0x1a2)]=Date[ES(0x1ad)]()),pW();}catch(px){X=!![],q[ES(0x15c)]=ES(0xd6);}}async function pD(){const Ej=pY;l=(await api[Ej(0x1ac)][Ej(0x10f)]('boards'))[Ej(0x147)]((pg,pm)=>pm[Ej(0x1a2)]-pg['updatedAt']),pW();}function pW(){const Eg=pY;clear(i,l[Eg(0x1b2)](pg=>h(Eg(0x199),{'class':[Eg(0x106),D?.['id']===pg['id']&&Eg(0x176)],'onClick':()=>pJ(pg['id']),'onContextmenu':pm=>ctxMenu(pm,[{'label':Eg(0xd0),'icon':Eg(0xd3),'onClick':async()=>{const Em=Eg,px=await promptDialog(Em(0x13d),pg[Em(0xf6)]);px&&(pg[Em(0xf6)]=px,D?.['id']===pg['id']&&(D['name']=px,u['textContent']=px),await api[Em(0x19e)](Em(0x16d)+pg['id'],{'name':px,'count':pg['count']}),pW());}},{'label':Eg(0x12f),'icon':Eg(0x164),'danger':!![],'onClick':()=>pP(pg)}])},icon('presentation'),h('div',{'class':'grow','style':{'minWidth':0x0}},h(Eg(0x199),{'class':Eg(0x1b4)},pg['name']),h('div',{'class':Eg(0xe8)},(pg['count']||0x0)+Eg(0x102)+relTime(pg['updatedAt']))))));}async function pJ(pg){const Ex=pY;await pl();const pm=l['find'](pX=>pX['id']===pg),px=await api['store']['get'](Ex(0x12e),pg)[Ex(0x178)](()=>({'elements':[]}));D={'id':pg,'name':pm?.['name']||Ex(0xcc),'elements':px[Ex(0xff)]||[]},W=px[Ex(0x114)]||{'x':0x0,'y':0x0,'z':0x1},j=[],g=[],S[Ex(0x187)](),u['textContent']=D[Ex(0xf6)],q[Ex(0x15c)]='',localStorage['setItem'](Ex(0xce),pg),pW(),A();}async function pz(){const EX=pY,pg=await promptDialog(EX(0x175),EX(0xef)+(l[EX(0xcf)]+0x1));if(!pg)return;const pm=await guard(()=>api[EX(0x1ac)][EX(0x19e)]('boards',{'name':pg,'count':0x0}));if(!pm)return;await api[EX(0x19e)]('/store/boarddata/'+pm['id'],{'elements':[],'view':{'x':0x0,'y':0x0,'z':0x1}}),l[EX(0xe3)](pm),pJ(pm['id']);}async function pP(pg){const EF=pY;if(!await confirmDialog('Удалить\x20доску\x20«'+pg[EF(0xf6)]+'»?\x20Это\x20нельзя\x20отменить.',{'danger':!![],'ok':'Удалить'}))return;await api[EF(0x1ac)][EF(0x103)]('boards',pg['id']),await api[EF(0x1ac)]['del']('boarddata',pg['id'])[EF(0x178)](()=>{}),l=l[EF(0x174)](pm=>pm['id']!==pg['id']),D?.['id']===pg['id']&&(D=null,l[0x0]?pJ(l[0x0]['id']):pn()),pW();}async function pn(){const EU=pY,pg=await api[EU(0x1ac)][EU(0x19e)](EU(0xf9),{'name':'Моя\x20доска','count':0x0});await api['put'](EU(0xd2)+pg['id'],{'elements':[],'view':{'x':0x0,'y':0x0,'z':0x1}}),l[EU(0xe3)](pg),await pJ(pg['id']);}async function pS(){const Ef=pY,pg=p0();if(!pg)return toast(Ef(0x13e),'',Ef(0x11d));const pm=0x28,px=Math[Ef(0x137)](0x2,0x1f40/Math['max'](pg['x2']-pg['x1'],pg['y2']-pg['y1'])),pX=Math['ceil']((pg['x2']-pg['x1']+pm*0x2)*px),pF=Math[Ef(0x17e)]((pg['y2']-pg['y1']+pm*0x2)*px),pU=h(Ef(0xd8),{'width':pX,'height':pF});v(pU[Ef(0x17a)]('2d'),pX,pF,{'x':(pg['x1']+pg['x2'])/0x2,'y':(pg['y1']+pg['y2'])/0x2,'z':px},![]);const pf=await window[Ef(0xfd)][Ef(0x184)]('dialog:save',{'defaultPath':D[Ef(0xf6)]+Ef(0x113),'filters':[{'name':Ef(0xe1),'extensions':[Ef(0x13b)]}]});if(!pf)return;const pi=pU[Ef(0x170)](Ef(0xfb));await window[Ef(0xfd)][Ef(0x184)]('clipboard:image',pi),await guard(()=>window[Ef(0xfd)]['invoke'](Ef(0xe9),pf,pi),Ef(0xe7));}pp(),U[pY(0x122)]['tool']=J,await pD();const pj=localStorage['getItem'](pY(0xce));if(l[pY(0x1a3)](pg=>pg['id']===pj))await pJ(pj);else{if(l[0x0])await pJ(l[0x0]['id']);else await pn();}this[pY(0x18c)]=pl;},'hide'(){const Ei=pZ;this[Ei(0x18c)]?.();}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  debounce,
+  promptDialog,
+  confirmDialog,
+  guard,
+  toast,
+  relTime,
+  ctxMenu,
+  keyOf,
+  drawArrow,
+} from '../ui.js';
+const TOOLS = [
+    ['select', 'mouse-pointer-2', 'Выделение и перемещение (V)'],
+    ['hand', 'hand', 'Рука — панорама (H / пробел)'],
+    ['pen', 'pen-line', 'Перо (P)'],
+    ['marker', 'highlighter', 'Маркер (M)'],
+    ['eraser', 'eraser', 'Ластик (E)'],
+    ['line', 'minus', 'Линия (L)'],
+    ['arrow', 'move-up-right', 'Стрелка (A)'],
+    ['rect', 'square', 'Прямоугольник (R)'],
+    ['ellipse', 'circle', 'Эллипс (O)'],
+    ['text', 'type', 'Текст (T)'],
+    ['sticky', 'sticky-note', 'Стикер (S)'],
+  ],
+  KEYS = {
+    v: 'select',
+    h: 'hand',
+    p: 'pen',
+    m: 'marker',
+    e: 'eraser',
+    l: 'line',
+    a: 'arrow',
+    r: 'rect',
+    o: 'ellipse',
+    t: 'text',
+    s: 'sticky',
+  },
+  PALETTE = [
+    '#e6e8ef',
+    '#1b1e27',
+    '#ef4444',
+    '#f59e0b',
+    '#eab308',
+    '#22c55e',
+    '#14b8a6',
+    '#3b82f6',
+    '#7c5cff',
+    '#ec4899',
+  ];
+let disposeKeys = null;
+export default {
+  async mount(root) {
+    let l = [],
+      D = null,
+      W = {
+        x: 0,
+        y: 0,
+        z: 1,
+      },
+      J = 'pen',
+      z = PALETTE[8],
+      P = 4,
+      n = false,
+      S = new Set(),
+      j = [],
+      g = [],
+      m = null,
+      X = false,
+      F = false;
+    const bdCanvasElement = h('canvas', {
+        class: 'bd-canvas',
+      }),
+      f = bdCanvasElement.getContext('2d'),
+      i = h('div', {
+        class: 'list',
+      }),
+      bdToolsElement = h('div', {
+        class: 'bd-tools',
+      }),
+      bdPropsElement = h('div', {
+        class: 'bd-props',
+      }),
+      I = h('span', {
+        class: 'small mono',
+        style: {
+          minWidth: '48px',
+          textAlign: 'center',
+        },
+      }),
+      u = h('b', {
+        class: 'ellipsis',
+      }),
+      q = h('span', {
+        class: 'tiny muted',
+      }),
+      bdSideElement = h(
+        'div',
+        {
+          class: 'bd-side',
+        },
+        h(
+          'div',
+          {
+            class: 'row between',
+            style: {
+              padding: '12px',
+            },
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Доски'
+          ),
+          iconBtn('plus', 'Новая доска', () => pz(), 'primary')
+        ),
+        i
+      );
+    clear(
+      root,
+      h(
+        'div',
+        {
+          class: 'bd',
+        },
+        bdSideElement,
+        h(
+          'div',
+          {
+            class: 'bd-main',
+          },
+          h(
+            'div',
+            {
+              class: 'toolbar',
+            },
+            iconBtn('panel-left', 'Список досок', () => bdSideElement.classList.toggle('hidden')),
+            u,
+            q,
+            h('div', {
+              class: 'grow',
+            }),
+            iconBtn('undo-2', 'Отменить (Ctrl+Z)', () => N()),
+            iconBtn('redo-2', 'Повторить (Ctrl+Y)', () => k()),
+            h('div', {
+              class: 'sep-v',
+            }),
+            iconBtn('zoom-out', 'Отдалить', () => O(0.8)),
+            I,
+            iconBtn('zoom-in', 'Приблизить', () => O(1.25)),
+            iconBtn('scan', 'Показать всё', () => p1()),
+            iconBtn('locate', 'В начало координат', () => {
+              W = {
+                x: 0,
+                y: 0,
+                z: 1,
+              };
+              A();
+            }),
+            h('div', {
+              class: 'sep-v',
+            }),
+            iconBtn('image-down', 'Экспорт PNG', () => pS())
+          ),
+          h(
+            'div',
+            {
+              class: 'bd-stage',
+            },
+            bdCanvasElement,
+            bdToolsElement,
+            bdPropsElement
+          )
+        )
+      )
+    );
+    const c = (pg, pm) => ({
+        x: (pg - bdCanvasElement.clientWidth / 2) / W.z + W.x,
+        y: (pm - bdCanvasElement.clientHeight / 2) / W.z + W.y,
+      }),
+      Q = (pg) => {
+        if (pg.bb) return pg.bb;
+        let pm;
+        if (pg.type === 'stroke') {
+          let px = Infinity,
+            pX = Infinity,
+            pF = -Infinity,
+            pU = -Infinity;
+          for (let pf = 0; pf < pg.pts.length; pf += 2) {
+            px = Math.min(px, pg.pts[pf]);
+            pF = Math.max(pF, pg.pts[pf]);
+            pX = Math.min(pX, pg.pts[pf + 1]);
+            pU = Math.max(pU, pg.pts[pf + 1]);
+          }
+          pm = {
+            x1: px - pg.w,
+            y1: pX - pg.w,
+            x2: pF + pg.w,
+            y2: pU + pg.w,
+          };
+        } else {
+          if (pg.type === 'text') {
+            const pi = pg.text.split('\n');
+            pm = {
+              x1: pg.x,
+              y1: pg.y,
+              x2: pg.x + Math.max(...pi.map((ps) => ps.length)) * pg.size * 0.6,
+              y2: pg.y + pi.length * pg.size * 1.25,
+            };
+          } else
+            pm = {
+              x1: Math.min(pg.x1, pg.x2) - pg.w,
+              y1: Math.min(pg.y1, pg.y2) - pg.w,
+              x2: Math.max(pg.x1, pg.x2) + pg.w,
+              y2: Math.max(pg.y1, pg.y2) + pg.w,
+            };
+        }
+        Object.defineProperty(pg, 'bb', {
+          value: pm,
+          writable: true,
+          enumerable: false,
+          configurable: true,
+        });
+        return pm;
+      },
+      r = (pg) => {
+        pg.bb = null;
+      },
+      K = (pg, pm) => pg.x1 <= pm.x2 && pg.x2 >= pm.x1 && pg.y1 <= pm.y2 && pg.y2 >= pm.y1,
+      Z = (pg, pm, pX, pF, pU, pf) => {
+        const pi = pU - pX,
+          ps = pf - pF,
+          pM =
+            pi || ps
+              ? Math.max(0, Math.min(1, ((pg - pX) * pi + (pm - pF) * ps) / (pi * pi + ps * ps)))
+              : 0;
+        return Math.hypot(pg - (pX + pM * pi), pm - (pF + pM * ps));
+      };
+    function Y(pg, pm, px) {
+      const pX = Q(pg);
+      if (pm.x < pX.x1 - px || pm.x > pX.x2 + px || pm.y < pX.y1 - px || pm.y > pX.y2 + px) return false;
+      if (pg.type === 'stroke') {
+        for (let pF = 2; pF < pg.pts.length; pF += 2)
+          if (Z(pm.x, pm.y, pg.pts[pF - 2], pg.pts[pF - 1], pg.pts[pF], pg.pts[pF + 1]) < pg.w / 2 + px)
+            return true;
+        return pg.pts.length === 2 && Math.hypot(pm.x - pg.pts[0], pm.y - pg.pts[1]) < pg.w + px;
+      }
+      if (pg.type === 'line' || pg.type === 'arrow')
+        return Z(pm.x, pm.y, pg.x1, pg.y1, pg.x2, pg.y2) < pg.w / 2 + px;
+      if (pg.type === 'rect' && !pg.fill && pg.type !== 'sticky') {
+        const {
+          x1: pU,
+          y1: pf,
+          x2: pi,
+          y2: ps,
+        } = {
+          x1: Math.min(pg.x1, pg.x2),
+          y1: Math.min(pg.y1, pg.y2),
+          x2: Math.max(pg.x1, pg.x2),
+          y2: Math.max(pg.y1, pg.y2),
+        };
+        return (
+          Math.min(Math.abs(pm.x - pU), Math.abs(pm.x - pi), Math.abs(pm.y - pf), Math.abs(pm.y - ps)) <
+            pg.w + px || false
+        );
+      }
+      return true;
+    }
+    function G() {
+      const pg = devicePixelRatio || 1;
+      bdCanvasElement.width = bdCanvasElement.clientWidth * pg;
+      bdCanvasElement.height = bdCanvasElement.clientHeight * pg;
+      A();
+    }
+    new ResizeObserver(G).observe(bdCanvasElement);
+    let t = 0;
+    function A() {
+      if (t) return;
+      t = requestAnimationFrame(() => {
+        t = 0;
+        v(f, bdCanvasElement.clientWidth, bdCanvasElement.clientHeight, W, true);
+        I.textContent = Math.round(W.z * 100) + '%';
+      });
+    }
+    function v(pg, pm, px, pX, pF) {
+      const pU = pF ? devicePixelRatio || 1 : 1;
+      pg.setTransform(pU, 0, 0, pU, 0, 0);
+      const pf = document.documentElement.dataset.theme !== 'light';
+      pg.fillStyle = pf ? '#0f1117' : '#fbfbfd';
+      pg.fillRect(0, 0, pm, px);
+      if (pF) V(pg, pm, px, pX, pf);
+      pg.save();
+      pg.translate(pm / 2, px / 2);
+      pg.scale(pX.z, pX.z);
+      pg.translate(-pX.x, -pX.y);
+      const pi = {
+        x1: pX.x - pm / 2 / pX.z,
+        y1: pX.y - px / 2 / pX.z,
+        x2: pX.x + pm / 2 / pX.z,
+        y2: pX.y + px / 2 / pX.z,
+      };
+      for (const ps of D?.elements || []) if (K(Q(ps), pi)) d(pg, ps, pf);
+      if (m?.el) d(pg, m.el, pf);
+      if (pF) {
+        pg.lineWidth = 1 / pX.z;
+        pg.setLineDash([5 / pX.z, 4 / pX.z]);
+        pg.strokeStyle = '#7c5cff';
+        for (const pM of D?.elements || [])
+          if (S.has(pM)) {
+            const pI = Q(pM);
+            pg.strokeRect(
+              pI.x1 - 4 / pX.z,
+              pI.y1 - 4 / pX.z,
+              pI.x2 - pI.x1 + 8 / pX.z,
+              pI.y2 - pI.y1 + 8 / pX.z
+            );
+          }
+        if (m?.marquee) {
+          const pu = m.marquee;
+          pg.strokeRect(pu.x1, pu.y1, pu.x2 - pu.x1, pu.y2 - pu.y1);
+        }
+        pg.setLineDash([]);
+      }
+      pg.restore();
+    }
+    function V(pg, pm, px, pX, pF) {
+      let pU = 40 * pX.z;
+      while (pU < 18) pU *= 4;
+      const pf = (((pm / 2 - pX.x * pX.z) % pU) + pU) % pU,
+        pi = (((px / 2 - pX.y * pX.z) % pU) + pU) % pU;
+      pg.fillStyle = pF ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.09)';
+      for (let ps = pf; ps < pm; ps += pU)
+        for (let pM = pi; pM < px; pM += pU) pg.fillRect(ps - 1, pM - 1, 2, 2);
+    }
+    function a(pg, pm) {
+      if (!pm && pg === '#e6e8ef') return '#1b1e27';
+      if (pm && pg === '#1b1e27') return '#e6e8ef';
+      return pg;
+    }
+    function d(pg, pm, px) {
+      pg.lineCap = 'round';
+      pg.lineJoin = 'round';
+      const pX = a(pm.c, px);
+      pg.strokeStyle = pX;
+      pg.fillStyle = pX;
+      pg.lineWidth = pm.w;
+      pg.globalAlpha = pm.alpha ?? 1;
+      if (pm.type === 'stroke') {
+        const pts = pm.pts;
+        pg.beginPath();
+        if (pts.length === 2) (pg.arc(pts[0], pts[1], pm.w / 2, 0, Math.PI * 2), pg.fill());
+        else {
+          pg.moveTo(pts[0], pts[1]);
+          for (let pU = 2; pU < pts.length - 2; pU += 2)
+            pg.quadraticCurveTo(
+              pts[pU],
+              pts[pU + 1],
+              (pts[pU] + pts[pU + 2]) / 2,
+              (pts[pU + 1] + pts[pU + 3]) / 2
+            );
+          pg.lineTo(pts[pts.length - 2], pts[pts.length - 1]);
+          pg.stroke();
+        }
+      } else {
+        if (pm.type === 'line')
+          (pg.beginPath(), pg.moveTo(pm.x1, pm.y1), pg.lineTo(pm.x2, pm.y2), pg.stroke());
+        else {
+          if (pm.type === 'arrow') drawArrow(pg, pm.x1, pm.y1, pm.x2, pm.y2, pm.w);
+          else {
+            if (pm.type === 'rect' || pm.type === 'sticky') {
+              const pf = Math.min(pm.x1, pm.x2),
+                pi = Math.min(pm.y1, pm.y2),
+                ps = Math.abs(pm.x2 - pm.x1),
+                pM = Math.abs(pm.y2 - pm.y1);
+              if (pm.type === 'sticky')
+                ((pg.fillStyle = pm.c),
+                  (pg.globalAlpha = 0.9),
+                  (pg.shadowColor = 'rgba(0,0,0,.25)'),
+                  (pg.shadowBlur = 12),
+                  pg.fillRect(pf, pi, ps, pM),
+                  (pg.shadowBlur = 0),
+                  (pg.globalAlpha = 1),
+                  (pg.fillStyle = '#1b1e27'),
+                  (pg.font = (pm.size || 18) + 'px "Segoe UI", sans-serif'),
+                  C(pg, pm.text || '', pf + 12, pi + 10, ps - 24, (pm.size || 18) * 1.3));
+              else {
+                if (pm.fill)
+                  ((pg.globalAlpha = 0.25),
+                    pg.fillRect(pf, pi, ps, pM),
+                    (pg.globalAlpha = 1),
+                    pg.strokeRect(pf, pi, ps, pM));
+                else pg.strokeRect(pf, pi, ps, pM);
+              }
+            } else {
+              if (pm.type === 'ellipse')
+                (pg.beginPath(),
+                  pg.ellipse(
+                    (pm.x1 + pm.x2) / 2,
+                    (pm.y1 + pm.y2) / 2,
+                    Math.abs(pm.x2 - pm.x1) / 2,
+                    Math.abs(pm.y2 - pm.y1) / 2,
+                    0,
+                    0,
+                    Math.PI * 2
+                  ),
+                  pm.fill && ((pg.globalAlpha = 0.25), pg.fill(), (pg.globalAlpha = 1)),
+                  pg.stroke());
+              else
+                pm.type === 'text' &&
+                  ((pg.font = pm.size + 'px "Segoe UI", sans-serif'),
+                  (pg.textBaseline = 'top'),
+                  pm.text
+                    .split('\n')
+                    .forEach((pI, pu) => pg.fillText(pI, pm.x, pm.y + pu * pm.size * 1.25)));
+            }
+          }
+        }
+      }
+      pg.globalAlpha = 1;
+    }
+    function C(pg, pm, px, pX, pF, pU) {
+      pg.textBaseline = 'top';
+      let pf = pX;
+      for (const pi of pm.split('\n')) {
+        let ps = '';
+        for (const pM of pi.split(' ')) {
+          const pI = ps ? ps + ' ' + pM : pM;
+          if (pg.measureText(pI).width > pF && ps) (pg.fillText(ps, px, pf), (pf += pU), (ps = pM));
+          else ps = pI;
+        }
+        pg.fillText(ps, px, pf);
+        pf += pU;
+      }
+    }
+    const L = () => JSON.stringify(D.elements);
+    function w(pg) {
+      j.push(pg);
+      if (j.length > 200) j.shift();
+      g = [];
+      pE();
+    }
+    function R(pg) {
+      D.elements = JSON.parse(pg);
+      S.clear();
+      pE();
+      A();
+    }
+    const N = () => {
+        j.length && (g.push(L()), R(j.pop()));
+      },
+      k = () => {
+        g.length && (j.push(L()), R(g.pop()));
+      };
+    bdCanvasElement.addEventListener('pointerdown', (pg) => {
+      if (!D) return;
+      bdCanvasElement.setPointerCapture(pg.pointerId);
+      const pm = bdCanvasElement.getBoundingClientRect(),
+        px = pg.clientX - pm.left,
+        pX = pg.clientY - pm.top,
+        pF = c(px, pX),
+        pU = pg.button === 1 || F ? 'hand' : pg.button === 2 ? null : J;
+      if (!pU) return;
+      if (pU === 'hand') {
+        m = {
+          mode: 'pan',
+          sx: px,
+          sy: pX,
+          vx: W.x,
+          vy: W.y,
+        };
+        bdCanvasElement.style.cursor = 'grabbing';
+        return;
+      }
+      const pf = L();
+      if (pU === 'pen' || pU === 'marker')
+        m = {
+          mode: 'draw',
+          before: pf,
+          el: {
+            type: 'stroke',
+            pts: [e(pF.x), e(pF.y)],
+            c: z,
+            w: pU === 'marker' ? P * 4 : P,
+            alpha: pU === 'marker' ? 0.35 : 1,
+          },
+        };
+      else {
+        if (['line', 'arrow', 'rect', 'ellipse', 'sticky'].includes(pU))
+          m = {
+            mode: 'shape',
+            before: pf,
+            el: {
+              type: pU,
+              x1: pF.x,
+              y1: pF.y,
+              x2: pF.x,
+              y2: pF.y,
+              c: pU === 'sticky' ? '#fde68a' : z,
+              w: P,
+              fill: n,
+              text: '',
+              size: 18,
+            },
+          };
+        else {
+          if (pU === 'eraser')
+            ((m = {
+              mode: 'erase',
+              before: pf,
+              removed: false,
+            }),
+              T(pF));
+          else {
+            if (pU === 'text') p5(pF, px, pX);
+            else {
+              if (pU === 'select') {
+                const pi = 6 / W.z,
+                  ps = [...D.elements].reverse().find((pM) => Y(pM, pF, pi));
+                if (ps) {
+                  if (!S.has(ps)) {
+                    if (!pg.shiftKey) S.clear();
+                    S.add(ps);
+                  }
+                  m = {
+                    mode: 'move',
+                    before: pf,
+                    last: pF,
+                    moved: false,
+                  };
+                } else {
+                  if (!pg.shiftKey) S.clear();
+                  m = {
+                    mode: 'marquee',
+                    marquee: {
+                      x1: pF.x,
+                      y1: pF.y,
+                      x2: pF.x,
+                      y2: pF.y,
+                    },
+                    start: pF,
+                  };
+                }
+                A();
+              }
+            }
+          }
+        }
+      }
+    });
+    bdCanvasElement.addEventListener('pointermove', (pg) => {
+      if (!m) return;
+      const pm = bdCanvasElement.getBoundingClientRect(),
+        px = pg.clientX - pm.left,
+        pX = pg.clientY - pm.top,
+        pF = c(px, pX);
+      if (m.mode === 'pan') {
+        W.x = m.vx - (px - m.sx) / W.z;
+        W.y = m.vy - (pX - m.sy) / W.z;
+        A();
+        return;
+      }
+      if (m.mode === 'draw') {
+        const pts = m.el.pts,
+          pf = pg.getCoalescedEvents?.() || [];
+        for (const pi of pf.length ? pf : [pg]) {
+          const ps = c(pi.clientX - pm.left, pi.clientY - pm.top),
+            pM = pts[pts.length - 2],
+            pI = pts[pts.length - 1];
+          if (Math.hypot(ps.x - pM, ps.y - pI) * W.z >= 0.75) pts.push(e(ps.x), e(ps.y));
+        }
+        r(m.el);
+      } else {
+        if (m.mode === 'shape') {
+          let { x: pu, y: pq } = pF;
+          if (
+            pg.shiftKey &&
+            (m.el.type === 'rect' || m.el.type === 'ellipse' || m.el.type === 'sticky')
+          ) {
+            const py = Math.max(Math.abs(pu - m.el.x1), Math.abs(pq - m.el.y1));
+            pu = m.el.x1 + Math.sign(pu - m.el.x1) * py;
+            pq = m.el.y1 + Math.sign(pq - m.el.y1) * py;
+          }
+          m.el.x2 = pu;
+          m.el.y2 = pq;
+          r(m.el);
+        } else {
+          if (m.mode === 'erase') T(pF);
+          else {
+            if (m.mode === 'move') {
+              const pH = pF.x - m.last.x,
+                pc = pF.y - m.last.y;
+              for (const pQ of S) b(pQ, pH, pc);
+              m.last = pF;
+              m.moved = true;
+            } else {
+              if (m.mode === 'marquee') {
+                const pr = m.start;
+                m.marquee = {
+                  x1: Math.min(pr.x, pF.x),
+                  y1: Math.min(pr.y, pF.y),
+                  x2: Math.max(pr.x, pF.x),
+                  y2: Math.max(pr.y, pF.y),
+                };
+              }
+            }
+          }
+        }
+      }
+      A();
+    });
+    const B = () => {
+      if (!m) return;
+      const pg = m;
+      m = null;
+      bdCanvasElement.style.cursor = '';
+      if (pg.mode === 'draw' || pg.mode === 'shape') {
+        const pm = pg.el;
+        if (pg.mode === 'shape' && Math.hypot(pm.x2 - pm.x1, pm.y2 - pm.y1) < 3) {
+          if (pm.type === 'sticky') ((pm.x2 = pm.x1 + 220), (pm.y2 = pm.y1 + 160));
+          else {
+            A();
+            return;
+          }
+        }
+        D.elements.push(pm);
+        w(pg.before);
+        if (pm.type === 'sticky') p7(pm);
+      } else {
+        if (pg.mode === 'erase' && pg.removed) w(pg.before);
+        else {
+          if (pg.mode === 'move' && pg.moved) w(pg.before);
+          else {
+            if (pg.mode === 'marquee') {
+              for (const px of D.elements) if (K(Q(px), pg.marquee)) S.add(px);
+            }
+          }
+        }
+      }
+      A();
+    };
+    bdCanvasElement.addEventListener('pointerup', B);
+    bdCanvasElement.addEventListener('pointercancel', B);
+    bdCanvasElement.addEventListener('dblclick', (pg) => {
+      const pm = bdCanvasElement.getBoundingClientRect(),
+        px = c(pg.clientX - pm.left, pg.clientY - pm.top),
+        pX = [...(D?.elements || [])]
+          .reverse()
+          .find((pF) => (pF.type === 'text' || pF.type === 'sticky') && Y(pF, px, 4));
+      if (pX?.type === 'sticky') p7(pX);
+      else {
+        if (pX?.type === 'text') p6(pX);
+      }
+    });
+    bdCanvasElement.addEventListener('contextmenu', (pg) => {
+      if (!S.size) return;
+      ctxMenu(pg, [
+        {
+          label: 'Удалить',
+          icon: 'trash-2',
+          danger: true,
+          onClick: p2,
+        },
+        {
+          label: 'Дублировать',
+          icon: 'copy',
+          onClick: p3,
+        },
+        {
+          label: 'Наверх',
+          icon: 'bring-to-front',
+          onClick: () => p4(1),
+        },
+        {
+          label: 'Вниз',
+          icon: 'send-to-back',
+          onClick: () => p4(-1),
+        },
+        {
+          label: 'Применить текущий цвет',
+          icon: 'palette',
+          onClick: () => {
+            const pm = L();
+            for (const px of S) px.c = z;
+            w(pm);
+            A();
+          },
+        },
+      ]);
+    });
+    bdCanvasElement.addEventListener(
+      'wheel',
+      (pg) => {
+        pg.preventDefault();
+        const pm = bdCanvasElement.getBoundingClientRect();
+        pg.ctrlKey ||
+        (!pg.shiftKey &&
+          Math.abs(pg.deltaY) > 0 &&
+          !pg.deltaX &&
+          pg.deltaMode === 0 &&
+          Math.abs(pg.deltaY) >= 50)
+          ? O(Math.exp(-pg.deltaY * 0.0015), pg.clientX - pm.left, pg.clientY - pm.top)
+          : ((W.x += (pg.shiftKey ? pg.deltaY : pg.deltaX) / W.z),
+            (W.y += (pg.shiftKey ? 0 : pg.deltaY) / W.z),
+            A());
+      },
+      {
+        passive: false,
+      }
+    );
+    const e = (pg) => Math.round(pg * 10) / 10;
+    function b(pg, pm, px) {
+      if (pg.type === 'stroke')
+        for (let pX = 0; pX < pg.pts.length; pX += 2) {
+          pg.pts[pX] += pm;
+          pg.pts[pX + 1] += px;
+        }
+      else
+        pg.type === 'text'
+          ? ((pg.x += pm), (pg.y += px))
+          : ((pg.x1 += pm), (pg.y1 += px), (pg.x2 += pm), (pg.y2 += px));
+      r(pg);
+    }
+    function T(pg) {
+      const pm = Math.max(6, P * 2) / W.z,
+        px = D.elements.length;
+      D.elements = D.elements.filter((pX) => !Y(pX, pg, pm));
+      D.elements.length !== px && ((m.removed = true), A());
+    }
+    function O(pg, pm = bdCanvasElement.clientWidth / 2, px = bdCanvasElement.clientHeight / 2) {
+      const pX = c(pm, px);
+      W.z = Math.max(0.02, Math.min(12, W.z * pg));
+      const pF = c(pm, px);
+      W.x += pX.x - pF.x;
+      W.y += pX.y - pF.y;
+      A();
+    }
+    function p0() {
+      if (!D?.elements.length) return null;
+      return D.elements.map(Q).reduce((pg, pm) => ({
+        x1: Math.min(pg.x1, pm.x1),
+        y1: Math.min(pg.y1, pm.y1),
+        x2: Math.max(pg.x2, pm.x2),
+        y2: Math.max(pg.y2, pm.y2),
+      }));
+    }
+    function p1() {
+      const pg = p0();
+      if (!pg) return;
+      W.x = (pg.x1 + pg.x2) / 2;
+      W.y = (pg.y1 + pg.y2) / 2;
+      W.z = Math.max(
+        0.02,
+        Math.min(
+          4,
+          Math.min(
+            bdCanvasElement.clientWidth / (pg.x2 - pg.x1 + 80),
+            bdCanvasElement.clientHeight / (pg.y2 - pg.y1 + 80)
+          )
+        )
+      );
+      A();
+    }
+    function p2() {
+      if (!S.size) return;
+      const pg = L();
+      D.elements = D.elements.filter((pm) => !S.has(pm));
+      S.clear();
+      w(pg);
+      A();
+    }
+    function p3() {
+      const pg = L(),
+        pm = [...S].map((px) => {
+          const parsed = JSON.parse(JSON.stringify(px));
+          b(parsed, 20, 20);
+          return parsed;
+        });
+      D.elements.push(...pm);
+      S = new Set(pm);
+      w(pg);
+      A();
+    }
+    function p4(pg) {
+      const pm = L(),
+        px = D.elements.filter((pF) => S.has(pF)),
+        pX = D.elements.filter((pF) => !S.has(pF));
+      D.elements = pg > 0 ? [...pX, ...px] : [...px, ...pX];
+      w(pm);
+      A();
+    }
+    async function p5(pg) {
+      const pm = await promptDialog('Текст', '', 'Введите текст', {
+        multiline: true,
+      });
+      if (!pm) return;
+      const px = L();
+      D.elements.push({
+        type: 'text',
+        x: pg.x,
+        y: pg.y,
+        text: pm,
+        c: z,
+        size: Math.max(12, P * 5),
+        w: 0,
+      });
+      w(px);
+      A();
+    }
+    async function p6(pg) {
+      const pm = await promptDialog('Изменить текст', pg.text, '', {
+        multiline: true,
+      });
+      if (pm === null) return;
+      const px = L();
+      pg.text = pm;
+      r(pg);
+      w(px);
+      A();
+    }
+    async function p7(pg) {
+      const pm = await promptDialog('Текст стикера', pg.text || '', '', {
+        multiline: true,
+      });
+      if (pm === null) return;
+      const px = L();
+      pg.text = pm;
+      w(px);
+      A();
+    }
+    const p8 = (pg) => {
+      if (!root.classList.contains('active') || pg.target.closest('input, textarea, .modal')) return;
+      if (pg.code === 'Space') {
+        F = pg.type === 'keydown';
+        bdCanvasElement.style.cursor = F ? 'grab' : '';
+        pg.preventDefault();
+        return;
+      }
+      if (pg.type !== 'keydown') return;
+      const pm = keyOf(pg);
+      if (pg.ctrlKey && pm === 'z') (pg.preventDefault(), pg.shiftKey ? k() : N());
+      else {
+        if (pg.ctrlKey && pm === 'y') (pg.preventDefault(), k());
+        else {
+          if (pg.ctrlKey && pm === 'd') (pg.preventDefault(), p3());
+          else {
+            if (pg.ctrlKey && pm === 'a') (pg.preventDefault(), (S = new Set(D.elements)), A());
+            else {
+              if (pm === 'delete' || pm === 'backspace') p2();
+              else {
+                if (pm === 'escape') (S.clear(), A());
+                else {
+                  if (!pg.ctrlKey && KEYS[pm]) p9(KEYS[pm]);
+                  else {
+                    if (pm === '+' || pm === '=') O(1.25);
+                    else {
+                      if (pm === '-') O(0.8);
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    };
+    document.addEventListener('keydown', p8);
+    document.addEventListener('keyup', p8);
+    disposeKeys = () => {
+      document.removeEventListener('keydown', p8);
+      document.removeEventListener('keyup', p8);
+    };
+    root.addEventListener('paste', (pg) => {
+      const pm = pg.clipboardData?.getData('text');
+      if (pm && D) {
+        const px = L();
+        D.elements.push({
+          type: 'text',
+          x: W.x,
+          y: W.y,
+          text: pm,
+          c: z,
+          size: 20,
+          w: 0,
+        });
+        w(px);
+        A();
+      }
+    });
+    function p9(pg) {
+      J = pg;
+      S.clear();
+      pp();
+      bdCanvasElement.dataset.tool = pg;
+      A();
+    }
+    function pp() {
+      clear(
+        bdToolsElement,
+        TOOLS.map(([pg, pm, px]) =>
+          h(
+            'button',
+            {
+              class: ['bd-tool', J === pg && 'active'],
+              title: px,
+              onClick: () => p9(pg),
+            },
+            icon(pm)
+          )
+        )
+      );
+      clear(
+        bdPropsElement,
+        PALETTE.map((pg) =>
+          h('span', {
+            class: ['bd-color', z === pg && 'active'],
+            style: {
+              background: pg,
+            },
+            onClick: () => {
+              z = pg;
+              pp();
+            },
+          })
+        ),
+        h('input', {
+          type: 'color',
+          value: z,
+          title: 'Свой цвет',
+          onInput: (pg) => {
+            z = pg.target.value;
+          },
+        }),
+        h('div', {
+          class: 'sep-v',
+        }),
+        [2, 4, 8, 16].map((pg) =>
+          h(
+            'button',
+            {
+              class: ['bd-width', P === pg && 'active'],
+              title: 'Толщина ' + pg,
+              onClick: () => {
+                P = pg;
+                pp();
+              },
+            },
+            h('i', {
+              style: {
+                width: pg + 'px',
+                height: pg + 'px',
+              },
+            })
+          )
+        ),
+        h('div', {
+          class: 'sep-v',
+        }),
+        h(
+          'button',
+          {
+            class: ['bd-tool', n && 'active'],
+            title: 'Заливка фигур',
+            onClick: () => {
+              n = !n;
+              pp();
+            },
+          },
+          icon('paint-bucket')
+        )
+      );
+    }
+    const pE = () => {
+        X = true;
+        q.textContent = 'изменено';
+        po();
+      },
+      po = debounce(pl, 1200);
+    async function pl() {
+      if (!D || !X) return;
+      X = false;
+      const pg = D.elements;
+      try {
+        await api.put('/store/boarddata/' + D.id, {
+          elements: pg,
+          view: W,
+        });
+        await api.put('/store/boards/' + D.id, {
+          name: D.name,
+          count: pg.length,
+        });
+        q.textContent = 'сохранено';
+        const pm = l.find((px) => px.id === D.id);
+        pm && ((pm.count = pg.length), (pm.updatedAt = Date.now()));
+        pW();
+      } catch (px) {
+        X = true;
+        q.textContent = 'ошибка сохранения';
+      }
+    }
+    async function pD() {
+      l = (await api.store.list('boards')).sort((pg, pm) => pm.updatedAt - pg.updatedAt);
+      pW();
+    }
+    function pW() {
+      clear(
+        i,
+        l.map((pg) =>
+          h(
+            'div',
+            {
+              class: ['item', D?.id === pg.id && 'active'],
+              onClick: () => pJ(pg.id),
+              onContextmenu: (pm) =>
+                ctxMenu(pm, [
+                  {
+                    label: 'Переименовать',
+                    icon: 'pencil',
+                    onClick: async () => {
+                      const px = await promptDialog('Название доски', pg.name);
+                      px &&
+                        ((pg.name = px),
+                        D?.id === pg.id && ((D.name = px), (u.textContent = px)),
+                        await api.put('/store/boards/' + pg.id, {
+                          name: px,
+                          count: pg.count,
+                        }),
+                        pW());
+                    },
+                  },
+                  {
+                    label: 'Удалить',
+                    icon: 'trash-2',
+                    danger: true,
+                    onClick: () => pP(pg),
+                  },
+                ]),
+            },
+            icon('presentation'),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'ellipsis',
+                },
+                pg.name
+              ),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                (pg.count || 0) + ' эл. · ' + relTime(pg.updatedAt)
+              )
+            )
+          )
+        )
+      );
+    }
+    async function pJ(pg) {
+      await pl();
+      const pm = l.find((pX) => pX.id === pg),
+        px = await api.store.get('boarddata', pg).catch(() => ({
+          elements: [],
+        }));
+      D = {
+        id: pg,
+        name: pm?.name || 'Доска',
+        elements: px.elements || [],
+      };
+      W = px.view || {
+        x: 0,
+        y: 0,
+        z: 1,
+      };
+      j = [];
+      g = [];
+      S.clear();
+      u.textContent = D.name;
+      q.textContent = '';
+      localStorage.setItem('board-last', pg);
+      pW();
+      A();
+    }
+    async function pz() {
+      const pg = await promptDialog('Новая доска', 'Доска ' + (l.length + 1));
+      if (!pg) return;
+      const pm = await guard(() =>
+        api.store.put('boards', {
+          name: pg,
+          count: 0,
+        })
+      );
+      if (!pm) return;
+      await api.put('/store/boarddata/' + pm.id, {
+        elements: [],
+        view: {
+          x: 0,
+          y: 0,
+          z: 1,
+        },
+      });
+      l.unshift(pm);
+      pJ(pm.id);
+    }
+    async function pP(pg) {
+      if (
+        !(await confirmDialog('Удалить доску «' + pg.name + '»? Это нельзя отменить.', {
+          danger: true,
+          ok: 'Удалить',
+        }))
+      )
+        return;
+      await api.store.del('boards', pg.id);
+      await api.store.del('boarddata', pg.id).catch(() => {});
+      l = l.filter((pm) => pm.id !== pg.id);
+      D?.id === pg.id && ((D = null), l[0] ? pJ(l[0].id) : pn());
+      pW();
+    }
+    async function pn() {
+      const pg = await api.store.put('boards', {
+        name: 'Моя доска',
+        count: 0,
+      });
+      await api.put('/store/boarddata/' + pg.id, {
+        elements: [],
+        view: {
+          x: 0,
+          y: 0,
+          z: 1,
+        },
+      });
+      l.unshift(pg);
+      await pJ(pg.id);
+    }
+    async function pS() {
+      const pg = p0();
+      if (!pg) return toast('Доска пуста', '', 'warning');
+      const pm = 40,
+        px = Math.min(2, 8000 / Math.max(pg.x2 - pg.x1, pg.y2 - pg.y1)),
+        pX = Math.ceil((pg.x2 - pg.x1 + pm * 2) * px),
+        pF = Math.ceil((pg.y2 - pg.y1 + pm * 2) * px),
+        canvas = h('canvas', {
+          width: pX,
+          height: pF,
+        });
+      v(
+        canvas.getContext('2d'),
+        pX,
+        pF,
+        {
+          x: (pg.x1 + pg.x2) / 2,
+          y: (pg.y1 + pg.y2) / 2,
+          z: px,
+        },
+        false
+      );
+      const pf = await window.omni.invoke('dialog:save', {
+        defaultPath: D.name + '.png',
+        filters: [
+          {
+            name: 'PNG',
+            extensions: ['png'],
+          },
+        ],
+      });
+      if (!pf) return;
+      const pi = canvas.toDataURL('image/png');
+      await window.omni.invoke('clipboard:image', pi);
+      await guard(
+        () => window.omni.invoke('file:saveDataUrl', pf, pi),
+        'PNG сохранён и скопирован в буфер'
+      );
+    }
+    pp();
+    bdCanvasElement.dataset.tool = J;
+    await pD();
+    const pj = localStorage.getItem('board-last');
+    if (l.find((pg) => pg.id === pj)) await pJ(pj);
+    else {
+      if (l[0]) await pJ(l[0].id);
+      else await pn();
+    }
+    this.save = pl;
+  },
+  hide() {
+    this.save?.();
+  },
+};

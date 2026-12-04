@@ -1,1 +1,994 @@
-(function(o,l){const k=E,D=o();while(!![]){try{const W=parseInt(k(0xd9))/0x1*(parseInt(k(0xfb))/0x2)+-parseInt(k(0x129))/0x3*(parseInt(k(0x1a8))/0x4)+parseInt(k(0xec))/0x5*(-parseInt(k(0xcd))/0x6)+-parseInt(k(0xef))/0x7*(parseInt(k(0x18b))/0x8)+-parseInt(k(0x10c))/0x9*(-parseInt(k(0xcc))/0xa)+parseInt(k(0xf7))/0xb+-parseInt(k(0x188))/0xc*(-parseInt(k(0x11b))/0xd);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xec261));function E(o,l){const D=p();return E=function(W,J){W=W-0xcc;let z=D[W];if(E['lmTkCb']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['HRHYzp']=P,o=arguments,E['lmTkCb']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['HRHYzp'](z),o[S]=z):z=j,z;},E(o,l);}import{api}from'../api.js';import{h,clear,icon,btn,iconBtn,pageHead,guard,toast,select,toggle,seg,copy,input,debounce}from'../ui.js';function p(){const pz=['icJqSTc40ydrGTgd0ldqU9gm0l3rI9c5kq','0jlrI9c60lVrJTgh0lxqVDc+','y2fYzcbJB2W','zNbZ','l3bOB25Ly2fTl3nUyxbZAg90lMPWzW','zg90lwXPDMu','y2iTzg90lw9MzG','y2HVC2vUsxa','y29WEq','C21HCNrWAg9Uzq','zgvZDhjVEq','CgmTBgf5B3v0','BwvZC2fNzq','Aw5WDxq','0kFrGTc+0lhrIYdrGDc/0ydqSngi0lJqSTcW0ylrJcdqV9c10ydqTDgb0ylqSnc7oIdqVDcWingb0ylrGncW0l3qUngg0luG0ylqTDc70lxrHnc+0l3qScdqVTgc0lRrGnc+0lNrGTc1imkR0kFrGTc+0lhrIYdqV9ga0lxqTngd0l/rGnc10lBqTnc10l3qUnc1incX0l7qU9gm0yJqTsdqVDc1inc/0l7rJ9cY0lVrJ9c70l7rGDgmWRSG0lGG0yprGDgc0ldqVDc+0llqUngc0luG0yhqTDga0ylqUnge0lJqUTcW0yiUincE0ylqV9c10yFqSngc0l7qUIdqTnc70y8G0yhqSTc10ydqUTc4oG','0jRqVTc80l/rJngo0ylqTDgainc90luG0l/qVTc00lRqU9go0yFrKDc9inc6inc70l7qUTcW0lVrJnc90l7qUsdrGDc10ylqUc4','0khrGDgl0lVqUTcWinc+0lhqVDc+0llqU9c10l3qSa','yMXVyG','CgHVBMvJyw0UC3rHDgu','0jlrI9c60lVrJTgh0lJrGTgm','D3jPDgu','y2XHC3noyw1L','ngXPBg5KBG','Bgf0zw5JEu1Z','ohb4','C21HBgWGBxv0zwq','zgL2','0kBqTDc70lJqUTc+0lW','BMfTzq','Dg9Nz2XL','CgmTAw1N','0ylqSnc6inc10zeG0l/qVTc60ldqTTgd0yiG0ltrGngd0lpqUnc1inc/0ydqVTcZ0ydqSnc80lZrIW','DMLZAwjPBgL0EwnOyw5Nzq','mZC3mJbPzM5AAeG','mtK4yMvLCMjx','0jRqSnc00ydqVTcYincYingb0lxqUTgd0l3qTngd','DhjHC2GTmG','0lZqTDc90yZrInc1iokaLcdqV9c70ldqSTc90lxqTsdqV9c+ingb0lVqSncX0l7qVngdifDPluzP','D2vIy2fT','D2LMAs1VzMy','DMLKzw8','0khqVDc40lZqVTc6','C3rHDhm','0ytrGnc+0l3rGTcW0lVrJnc90ldrJW','0jFqSnc/0yprGDc64OcM','0jlrI9cX0ydqSnc9incY0lJrGngc0ypqSnc70yZqVDgl0lKG0ldqTncW0l/rGTc10yaGWQS','murcCg1guW','0jlrI9cX0lxrGnc40ylqTsdcQW','incC0lhqUngcl9gb','ywrKCMvZC2vZ','imk3inc/0ldrG9c30la','C3rYAw5NAwz5','0jRqSnc00yaG0yeG0ylqTDc70lxrHnc+0l3qScdIGjqG0liG0lhrG9ge0lxrGnc1inc+0lhqVnc10l3qSa','C3vJy2vZCW','l3bOB25Ly2fTl2zPCMv3ywXS','CxvHBgL0Eq','C3bHBG','mta4mha','Bwf4','C2nHBI1XCI1JB2rL','l3bOB25Ly2fTl3bOB25L','zM9YrwfJAa','BM9KBgW','0jRqSnc80lxrGncWingc0lxqU9c10ytqVTc90laG4OAsinc90ldqSTc10ltqUngc0luG0l3qScdqUTc+0lqG4OAsinc+0ylqUTga0l7qUDgc0luG0yhrGDgl0lVqUTgdlIdqOTc10lVqTDge0l7qVsdqUcdqUTc+0lZqV9gm0y7rGTc10yaG0ltqVTc70lBqVDglincX0yVrGTgmincYinc+0ltqVDc+0lKG0yhqTDgc0lGGv2KTrMKU','y29S','mty2nteWuwXNEury','0khqTTcW0ylqUnc1iePqruC','C2HVD0HVB2S','ndLezgz1q0u','0kprGDgc0ldqVDc+0llqUTcWinc60ldqVnc10ydrIW','zw52AxjVBM1LBNq','CxiTyM94igjPzW','0khqTDgc0yW','yMfUBMvYihDHCM4','0j3qSnc30llqSnc90lJqTsdqUTcW0lZqTDga0yS','0j3rG9c20l3rIYdqV9ga0ldqSTcWincW0ltqVnc40l3qUngb0ylrGncW0ylqVTga0laGknc+0ltqVDc+inc+0lRqVDc+ifDPBMrVD3mPlG','nte4mZG5m3rUBMXrDa','z2f1z2u','C2v0DgLUz3m','0klqTDc70lxrHnc+0l0G0ltqVTc70lBqTDc9incX0yVrGTgmincYingc0l7qUsdqTTc1ingb0lxrGTc4','mJKXmdGYoenmtgT3yW','z2v0','0jlqTDcX0lRqScdqSTgl0lRqU9go0yFqTDc90la','l3bOB25Ly2fTl3bYzxzPzxC/Dd0','0jlqUTc70y7rH9c40ylrJa','0jBqTngr0lWG0ylqTDc70lxrHnc+0l0','0jRqVTc/0lJrGnc+0llqSngc0yWG0ldqTnga0lxrGq','0j3qVTcY0ldrJYdrGDgb0yVqU9c60laGkngb0ylqSnga0ldrJYdqV9c10ydqTDgb0ylqSnc90lxrGIdrGncW0lhqVTgc0ldrGTgmkq','WRSG4Ocuingc0lxqU9c10ytqVTc9lcdrGDc60l7rGnc10luG0llrGDc10lpqVIWG0lxqS9c+inc90luG0ypqSTc40ltqUngclG','CgmTyMfKz2u','zgf0yxnLDa','y2HHCMDPBMC','DxnLCG','DMLYDhvHBa','0ktqVTc90ldrGnc40lO','WRSG0liGt0jticJqMngb0ylqVTgh0l3qUnc6iokgKIdqO9gb0ylrGnc+0lNrGDgc0llqVIdqT9cW0yxqSTcW0ylqScdqSTc40ltqTDc+ksWGrgLZy29YzcWGwM9VBsWGvgvSzwDYyw0G0lJqU9c4incYincX0ydqSngd0lFqTDga0luUincF0l7qUTcWingc0lxqU9c10ytqVTc9inc90luG0l/qVTc00lRqU9go0yFrKDc9lcdrGTcW0lWG0l/qVTc60ldqT9gl0llqSnc10ylrGDgpinc30ldrGDgc0ldqSTc60laU','0j/qVTgp0llqUngc0yhrJYbruI3qUTc+0lq6ingc0lxqU9c10ytqVTc9inc+0ylqUTga0l7qTDgcinc10lpqVIdqSIdqVTcX0yVrH9c90l7qVcdqSDga0ldrG9c30lxrGnc1iokaLcdqVDc40yFqTDcZ0l4G0yprGDgc0ldqVDcW0llqU9c40llqSngc0yWG0l3qTsdqVDgd0lBqVDc+lG','mZmZsMftr05u','nZiWCa','l3bOB25Ly2fT','C2v0lxjVDW','0j/rGnc40lZqTDga0l3qSngpinc30ldqTnc10ydqTTc60la6ingb0lBqSngc0lJqTsdqVDcWingc0lxqU9c10ytqVTc90luGkYdrGDc10ylrJcaRinc+0lhrGncW0lhqVTgc0lRqScdqVDcWincF0jO','inc6l9gbkq','C3rHDhvZ','D2LKDgG','0kpqTncW0lVqUngc0yWG0lRqVTc80l/qVTc90lxqVDgc','BwLZC2LUzW','0j3qTsdqVDcW0lNqTnc10l0G0lRqVTc80l/qVTc90lxqVDgcinc60ldqVnc10ydrIYbpBw5PrgvZA1zdyw0UzgXSiokaLcdqV9c10ydqTDgd0yhrGTcW0l3qVTcY0lJrGTc1ie9TBMLezxnRlG','Cg93zxiTB2zM','AgLKzq','CgmTCMfUz2u','CMvMCMvZAc1JDW','mJziuePAq3y','Bw9UBYbLBgXPChnPCYbNCM93','zwXSAxbZAxm','BwLYCM9Y','yMf0DgvYEs1JAgfYz2LUzW','0jRqSngh0lxrGDgc0llqVIdqSTc40ltqTDc+','zML0','0jlrI9c60lVrJTgh0lxqVDcWiokaLcdqTnga0ypqS9c40luG0l/rGnc+0lprGncW0lZqVnglinc60ldqVnc10ydrGYdqVDc1incY0lJqTngp0yiU','CgmTy2HPCa','0j/qVTgc0l7qUIdqV9c+ifDPluzP','ywn0AxzL','DMfSDwu','CgmTDg9W','0kdqSnc30lZqTDgainc60ldqTnga0laG0yeG0ylqTDc70lxrHnc+0l3qSa','ntyYmtyXovbwsMTAzW','CgHVBMvJyw0UC3rHDhm','BgfZDenOAwXK','Dg9Yy2HtDxbWB3j0zwq','BwfW','0jRqSnc80lxrGncWinc00l7rGDgc0ypqV9c90laSinc/0l7qUTcWinc90lGG0l7qTnc90l4G0l/rGnc40lVqVTc20lxqVDc40luG0lxrKsdqVDc1inc+0ylqUTga0yVqU9c+','Bw9Kzq','yMf0DgvYEs1SB3C','nNb4','l3bOB25Ly2fTl3jLC2v0lwXPBMS','DgLTzxi','y2fTzxjH','BM93','0llqTDga0ylqUnc60ldqU9gm0l3qVTc1incY0lJqTnc10l4G0yeG0ylqTDc70lxrHnc+0l3qSdOG0yeG0l/qVTc70y/qVnc4inc/0l4G0lhqVTc60ldqVcdqUnc70lGG0l7qSDga0lxqT9cW0ylrJcdqTnc+ide2oJK','C3zN','y2fTzxjHCW','0jFrG9c8','AgfZlxzPzgvV','0kdqSnc30ydqTDgi0lJrGTgm','CMfKAw8','y29UC3vTzxi','Bgv2zwW','A2jWCW','zMLUza','y29UDgfPBG','C2HHCMuTAgvYBW','v2LUzg93CYaXmdOG0lRqSnc80lxrGncWingb0ltqTDc70ldqVDcWingh0lxrGnc10lCGrgLYzwn0u2HVDYdIGjqG0lxrKsdqSTc40ltrJ9gcie9cuYWGrgLZy29YzcWGwM9VBsWGu2T5CguSifrLBgvNCMfTinc4incX0ydqSngd0lFqTDga0ySUincs0yhrGTga0l7qTDc90l3qVTc1inc/0ydqUnc70l7qTTc10l3qUnc1imkR0jRqSnc80lxrGncWWRSG0lGG0l/rGnc+0lprGncW0lZqVnglinc40lCGtwLJCM9ZB2z0ifn0B3jLinc10zeG0l3qTsdqSTc40ltrJ9gciokaLcdrJDgc0l4G0l7qS9ga0ldqVDc40yFqTDc90lJqTsbxAw5KB3DZideWlIdqLDgb0lVqUcdqV9ga0l7qS9ga0ldqVnc80laG0lhrI9c70laG0l7rGTc60ydrI9gc0laG0ltqVIdqSTc60lVrJTgh0lxqVDc40y8G0lRqSnc80lxrGngliokaLcdqV9c10ydqTDc30ldqV9gd0yhrGTc40ylqTsdqTDgrlG','0jxrGDc70lGG0ylqTDc70lxrHnc+0l0G0l3qTsdqVTgc0lRrGngl0llqSnc10yiG0yhrGTga0ldqVDc40yBrGYdIGjqG0lhrGncW0l3qTnc80ldrG9gn0yaGv2LUzg93CYdqSDc70l7qUTc40ydrG9c10yiG0llrHDc+0ltrJ9gj0lJqTsdqV9c+0ltqUTc70y7rH9c10l3qUngplG','iokaLca','Dg9cBg9I','0j/qVTc00ylqSTc10ydqTnc40ylqTsdqT9cW0l/rGnc+0yeGv2LUzg93CYaO0l/rGncW0llqScdqSnc00lZqUnc90lJrGDgc0ydqSngc0l7rGncWkq','CgHVBMu','AgLKzgvU','CMvTB3zLrxzLBNrmAxn0zw5LCG','zMLUz2vYChjPBNq','ndGWCa','0jlqTDcX0lRqScdqSTc60lVrJTgh0lxqVDcW','C3rHDgu','AgvPz2H0','CM93','y2XPCgjVyxjK','C20GzgfUz2vY','y2HHBMDL','inc6l9gb','B3v0zgf0zwq','BgvUz3rO','zxjYB3i','ChjPBwfYEsbSzW','CMvZ','CgmTC3rHz2u','EM9VBq','0kFrGTc+0lhrIYbpqLmSierPC2nVCMqSifPVB20G0lGG0lhrGncW0ypqT9c10ydrIYdqSTc40ltqTDc70lGG0ylqTDc70lxrHnc+0l0G0lRqSnc6inc+0lhrI9gh0l3rG9goincY0lxqSs3qUTcW0lZqTDga0ymSifDPBMrVD3mGmteG0l3rG9c20l3qVIdqVTc00lJqVsdrGncW0lCG0lFqSnga0lxqS9c40yhrGTga0lJrGnc+0llqSngc0yWG0lRqVTc80l/qVTc90lxqVDgcinc60ldqVnc10ydrIYbpBw5PrgvZAY4G0khrGTc+0ydqVTc90l3qUnc1inc00ydqSnc50llqTDga0ySG0l3qTsdrGDgc0ldqSTgp0ylrGDgpiokaLcdrJDgc0l4G0llrGDgc0ydqVTc10l3qVDcW0y8G0liGv2LUzg93CYaXmsdcQ9cY0lJrGngc0ypqSnc70yZqVDcW0y8G0lRqSnc80lxrGncWWRSU','l3fY','ywXLCNqTDhjPyw5NBgu','Cg9ZDa','y2fUDMfZ','z3jVDW','C3jJ','0jRqSnc00yaG0liG0llqUnga0ylrG9cW0lVrJnc90l7qUsdqUTcW0lZqTDga0lu','0jlqTDcX0lRqScdrGsdrGTc10lVqTDge0l7qVDcW','ywrHChrLCG','zMLYzxDHBgW','Dw5ZDxbWB3j0zwq','C20Gz2HVC3q','Aw1N','0jJrGDgc0l7rH9c90lJqUJOG','zw5HyMXLza','CgmTyMfKz2uGBgL2zq','y2f0y2G','0jFqSnc/0l7qU9c90lJrGTgm','CM93ihDYyxa','BgfIzwW','l3bOB25Ly2fTl3zJyw0VDw5PBNn0ywXS','y292zxi','imk3ia','0j7rGTgb0lRqSnc90lJrGngd0lNrGTc1inc90l7qSTgl0lKGuviT0lRqVTc0','0jRqSnc80lxrGncWincYincX0ydqSngd0lFqTDga0luG0ydqSncX0l7rGTcW0lxrGIdrGTc+0lVrJnc60l4G0l/qVIbODhrWCY4Gt21UAurLC2SG0yhqVTc30ltqSnc7inc00lVrJYdrJDgc0l7qS9c+ingb0l7qSDgb0ylqSTc10l3qVDgl0lKG0yhqTDga0ylqUnge0lJqUTcW0yiG0llqSngi0lxqS9c+inc60l7qVnc/0yZrJTgc0lxrGncWiokaLcdqSDga0ldrG9c30lxrGcdqTDc80ymG0l/qVTc60laG0l3qTsdqTnc+0llqTDga0y/qTDgcinc4ingb0l/rGncW0yJqUncY0ldqTDgcinc+0ltqUnc9inga0ldqTY4','CMfUz2u','0j3qSncY0lxqTnc40ylqTsdqUTcW0lZqTDga0ymG0ylqTDc70lxrHnc+0l3qScdqVDcWinc60l7qTcdqUcdqVTgc0lRrGnc+0lNrGTc1ingb0yhrI9c70lRrGY4G0jhrGncW0ypqT9c10yaG0l7qTnc40l0G0ydqSnc3inc/0ydqTDc00ypqV9ga0lxqTnc40yiG0l4G0yhqTDga0ylqUnge0lJqUTcW0ylqTsdqUTc+0lZqV9gm0y7rGTc10ydqScdIGjqG0l3qScdrGDgc0ydqSnc90lJrHTc1inc10yhrGTgminc/0l7qTngb0lRqSnc30lRqScWG0yFrGTc+inc90ldqTTcW0ylrJc4','mZyWCa','zgv2AwnL','0l7rGTga0ldqT9c40ylrJcdqUTcW0ydrGTc40l3qUTgdinc/0l4G0lpqVTga0lJqT9c+0l3rGTcW0lVqUa','zgLZywjSzwq','0j/qTDga0lxrG9gb0ylqSnc90l7qSTc40ylrJa','ywrKrxzLBNrmAxn0zw5LCG','inc80ye','CNvUBMLUzW','0jRqSnc80lxrGngdingb0lZqVTgc0ydqUngcinc/0ydqUnc70l7qTTc10l3qUnc1imk3ia','yMf0DgvYEq','DgLUEsbTDxrLza','CgmTzgv0ywLSCW','0jlqUnga0ylrG9cW0lVrJnc90ldrJYdqUTcW0lZqTDga0laG0ydqSncX0l7rGTcW0lxrGIdqSIbxAw5KB3DZideWinc4ideXlIdqN9ga0lxqSTgm0y4G0ydqSncX0l7rGTcW0lxrGIWG0l3qVIdqTnga0ypqS9c40luG0l/rGnc+0lprGncW0lZqVnglinc60ldqVnc10ydrGYdqVDc1ingd0llqUnc00y/rGI4','0l7rGDc90l7qSTc90ldrJW','0jFqTDga0lRqSnc70yZqVDc+','DxjS','mJiWotu0mZjfyKv5vwC','0jtqVTgb0ylrG9c/inc00lVrJYbpBw5PrgvZAYdrGncW0lFrGnc10yJrKDc9','zhjHD0LTywDL','mJa2nZa5nK1pDfHOsG','Aw1Hz2uVCg5N','0j7rGTgb0lRqSnc90lJrGngd0lNrGTc1iffslDc60l7qTcdrGTc10lVqTDge0l7qVDc+0lW','DhjPBq','DMnHBq','Aw5MBW','zMfJAw5N'];p=function(){return pz;};return p();}export default{async 'mount'(o){const B=E;let l=await api[B(0xfc)]('/phonecam'),D=null,W=!![];const J=h(B(0x1ac),{'class':B(0xf2)}),z=h(B(0x1ac),{'class':B(0xeb)}),P=h(B(0x1ac),{'class':B(0xeb)});clear(o,pageHead(B(0xd1),B(0x164),'Телефон\x20—\x20веб-камера\x20для\x20стримов\x20и\x20созвонов:\x20по\x20QR-коду,\x20без\x20приложений,\x20обе\x20камеры'),h(B(0x1ac),{'class':B(0x19d)},P,z));const n=h(B(0x169),{'class':B(0x1b0),'alt':''}),S=h(B(0x1ac),{'class':'pc-empty'}),j=h('span',{'class':B(0x198)}),g=h(B(0xe3),{'class':B(0x11d)}),m=h('span',{'class':B(0x16c),'hidden':!![]},icon(B(0x13c),0xe),h(B(0xe3))),x=h(B(0x1ac),{'class':'pc-stats'}),X=h('div',{'class':B(0x15a)},n,S,h(B(0x1ac),{'class':B(0x127)},h(B(0xe3),{'class':B(0x104)},j,g),h(B(0x1ac),{'class':B(0x161)}),m),x);n['addEventListener'](B(0x157),()=>setTimeout(U,0x5dc));const F=h(B(0x1ac),{'class':B(0xeb)});clear(P,h('div',{'class':'card\x20col'},X,F));function U(){const e=B,t=W&&!document[e(0x149)]&&!!l[e(0x148)];if(t&&!n[e(0x105)]['on'])n[e(0x105)]['on']='1',n[e(0x162)]=api[e(0x187)](e(0xfe)+Date[e(0x135)]());else!t&&n[e(0x105)]['on']&&(delete n[e(0x105)]['on'],n['removeAttribute'](e(0x162)));}document[B(0x17d)](B(0x1b2),U);function f(){const b=B,t=l['phone'];X['classList'][b(0x1af)](b(0x13a),!!t),j[b(0x1a7)]=t?b(0x197):'cb-dot-off',g['textContent']=t?''+t[b(0x179)]+(t[b(0x190)]?.['label']?b(0x173)+i(t['info']):'')+(t[b(0x190)]?.['paused']?b(0xdd):''):l[b(0x17f)]?b(0x100):b(0x193);const A=l[b(0x18f)];m[b(0x149)]=!A[b(0x13d)],m[b(0x12b)]['textContent']=A[b(0x13d)]?b(0x180)+A['width']+'×'+A[b(0x14f)]:'',clear(S,t?null:h(b(0x1ac),{'class':'col','style':{'alignItems':'center','gap':'8px'}},icon(l[b(0x17f)]?b(0xe6):b(0x19b),0x28),h('b',l[b(0x17f)]?b(0x18d):'Включите\x20вебку\x20справа'),h(b(0x1ac),{'class':b(0x1ab),'style':{'maxWidth':'380px','textAlign':'center'}},l['running']?b(0xea):b(0x10b)))),U(),s();}function i(t){const T=B,A=t[T(0x191)]===T(0x107)?T(0xd6):t['facing']==='environment'?T(0x185):'';return A||t['label']||'';}function s(){const O=B,t=l[O(0xd5)]||{},A=l[O(0x148)]?.[O(0x190)]||{};if(!l['phone'])return clear(x);const v=(V,a,d)=>h(O(0xe3),{'class':O(0x123),'title':d},icon(V,0xd),a);clear(x,v(O(0xf8),(t[O(0x195)]??0x0)+O(0x154),'Кадров\x20в\x20секунду\x20приходит\x20с\x20телефона'),v(O(0x133),(t[O(0x1a9)]??0x0)+O(0x17e),O(0x110)),v('wifi',((t[O(0x13f)]||0x0)/0x3e8)['toFixed'](0x1)+O(0xdb),O(0x124)),t[O(0x113)]?v('scan',t['width']+'×'+t[O(0x14f)],O(0x128)):null,A['battery']?v(A[O(0x181)][O(0x106)]?O(0x11f):A[O(0x181)]['level']<0x14?O(0x130):'battery-medium',A[O(0x181)][O(0x13e)]+'%','Батарея\x20телефона'):null);}const M=t=>guard(async()=>{const p0=B;l=await api[p0(0x15f)](p0(0xe7),t),q();}),I=t=>guard(async()=>{l=await api['post']('/phonecam/config',t),Y();});let u='';function q(){const p1=B,t=l[p1(0xf9)],A=l['phone']?.['info']||{},v=JSON[p1(0xde)]([t,A[p1(0x138)],A['torchSupported'],A[p1(0x15b)]&&[A['zoom']['min'],A[p1(0x15b)][p1(0xe5)]],A['deviceId'],l[p1(0x121)],!!l[p1(0x148)]]);if(v===u)return;u=v;const V=A[p1(0x138)]||[],a=A['facing']||t['facing'],d=(w,R,N)=>h(p1(0x1ac),{'class':p1(0x10f)},h(p1(0x1ac),{'class':p1(0x161)},h(p1(0x1ac),w),R?h(p1(0x1ac),{'class':'tiny\x20muted'},R):null),N),C=h(p1(0x19f),{'type':p1(0x176),'min':0.4,'max':0.95,'step':0.05,'value':t[p1(0xe2)],'class':p1(0x119)});C['addEventListener'](p1(0x153),()=>M({'quality':+C['value']}));const L=A[p1(0x15b)]?h(p1(0x19f),{'type':p1(0x176),'min':A['zoom']['min'],'max':A[p1(0x15b)]['max'],'step':A[p1(0x15b)]['step']||0.1,'value':t[p1(0x15b)]||A[p1(0x15b)][p1(0x126)]||A['zoom']['min'],'class':p1(0x119)}):null;L?.['addEventListener'](p1(0x19f),debounce(()=>M({'zoom':+L[p1(0x126)]}),0x78)),clear(F,h(p1(0x1ac),{'class':p1(0x16f),'style':{'gap':p1(0x1aa)}},seg([['environment','Основная\x20камера'],[p1(0x107),'Фронтальная']],a===p1(0x107)?'user':p1(0xf1),w=>M({'facing':w})),V['length']>0x2?select([['','Объектив…'],...V[p1(0x12d)](w=>[w['id'],w[p1(0x170)]])],A['deviceId']||'',w=>w&&M({'deviceId':w})):null,h(p1(0x1ac),{'class':p1(0x161)}),btn(p1(0xd4),{'icon':p1(0x134),'cls':'sm','disabled':!l[p1(0x148)],'onClick':y})),d(p1(0x120),'выше\x20—\x20чётче,\x20но\x20нужен\x20хороший\x20Wi-Fi',seg([[0x168,p1(0x178)],[0x1e0,p1(0x14c)],[0x2d0,p1(0x10d)],[0x438,p1(0xe4)]],t[p1(0x159)],w=>M({'res':+w}))),d(p1(0xce),null,seg([[0xf,'15'],[0x18,'24'],[0x1e,'30']],t['fps'],w=>M({'fps':+w}))),d(p1(0xed),p1(0xd0),C),L?d(p1(0x139),null,L):null,d(p1(0x186),p1(0x17a),toggle(t[p1(0x11e)],w=>M({'mirror':w}))),d(p1(0x109),A[p1(0x12c)]?null:l['phone']?'у\x20этой\x20камеры\x20нет\x20фонарика\x20(обычно\x20он\x20есть\x20только\x20у\x20основной)':null,((()=>{const p2=p1,w=toggle(!!t['torch'],R=>M({'torch':R}));return w[p2(0x19f)][p2(0x17b)]=!A[p2(0x12c)],w;})())),d(p1(0x163),p1(0x136),seg([[p1(0x141),p1(0x1ad)],[p1(0x172),p1(0x16e)]],l[p1(0x121)],w=>I({'fit':w}))));}async function y(){const p3=B;try{const t=await fetch(api[p3(0x187)](p3(0x196)));if(!t['ok'])throw new Error('Нет\x20кадра');const A=await t[p3(0x1a3)]();await navigator[p3(0x151)][p3(0x1a6)]([new ClipboardItem({'image/png':await H(A)})]),toast('Снимок\x20скопирован',p3(0xdf),'success');}catch(v){toast(p3(0xd4),v[p3(0x19e)],p3(0x157));}}async function H(t){const p4=B,A=await createImageBitmap(t),v=h(p4(0x160),{'width':A[p4(0x113)],'height':A['height']});return v['getContext']('2d')[p4(0x18a)](A,0x0,0x0),new Promise(V=>v[p4(0x146)](V,p4(0x18c)));}const c=h(B(0x1ac),{'class':B(0x194)}),Q=h('div',{'class':B(0x194)});clear(z,Q,c);async function r(){const p5=B,t=select(l['addresses'][p5(0x12d)](v=>[v['ip'],v['ip']+p5(0x145)+v[p5(0x165)]+(v[p5(0x108)]?p5(0x192):'')]),l['ip']||l[p5(0x199)]||l[p5(0xdc)][0x0]?.['ip'],V=>I({'ip':V}));if(!l['enabled'])return D=null,clear(Q,h(p5(0x1ac),{'class':p5(0x142)},icon('smartphone',0x2a),h(p5(0x1ac),h('h2',p5(0xfd)),h(p5(0x1ac),{'class':p5(0x1ab)},'Включите\x20—\x20появится\x20QR-код\x20для\x20телефона.\x20Видео\x20идёт\x20только\x20по\x20вашей\x20сети\x20и\x20никуда\x20не\x20отправляется.'))),l[p5(0xdc)][p5(0x156)]?btn(p5(0xff),{'icon':'power','cls':p5(0x158),'onClick':()=>I({'enabled':!![]})}):h(p5(0x1ac),{'class':p5(0xf4)},icon(p5(0xd2)),p5(0x1a1)));if(l[p5(0x187)]&&D!==l[p5(0x187)]){D=l[p5(0x187)];const v=await api[p5(0x15f)](p5(0x15d),{'text':l[p5(0x187)]})[p5(0x16d)](()=>null);J['innerHTML']=v?.[p5(0x137)]||'';}const A=l['addresses'][p5(0x140)](V=>V['ip']===l['ip']);clear(Q,h(p5(0x1ac),{'class':'row'},h(p5(0xe3),{'class':l[p5(0x17f)]?'dot-live':p5(0x198)}),h('b',l[p5(0x17f)]?p5(0x14d):p5(0xd7)),h('div',{'class':p5(0x161)}),iconBtn('refresh-cw',p5(0x102),()=>guard(async()=>{const p6=p5;l=await api['post'](p6(0x132)),Y(),toast(p6(0x1a2),p6(0x174),p6(0x190));})),btn(p5(0x1a5),{'icon':p5(0x117),'cls':p5(0x152),'onClick':()=>I({'enabled':![]})})),l[p5(0x157)]?h('div',{'class':p5(0xf4)},icon(p5(0x15e)),l[p5(0x157)]):null,l[p5(0x187)]?J:null,l[p5(0x187)]?h('div',{'class':'row\x20share-url'},h(p5(0xe3),{'class':p5(0x11c)},l['url']),iconBtn(p5(0x19a),p5(0x101),()=>copy(l[p5(0x187)]))):null,h('div',{'class':'small\x20muted'},p5(0x177)),h('details',{'class':p5(0x183)},h('summary','Как\x20убрать\x20предупреждение\x20браузера'),h('div',{'class':'small\x20muted\x20col','style':{'gap':p5(0x131),'marginTop':'6px'}},h('div',p5(0x175)),h(p5(0x1ac),p5(0x1a0)),h(p5(0x1ac),{'class':'mono\x20pc-fp'},l[p5(0x14b)]||'—'))),A?.[p5(0x108)]?h(p5(0x1ac),{'class':p5(0xf4)},icon('alert-triangle'),p5(0xd8)+A[p5(0x165)]+p5(0x103)):null,l[p5(0x166)]===![]?h(p5(0x1ac),{'class':p5(0xf4)},icon('shield-alert'),h(p5(0x1ac),{'class':'grow'},p5(0x144)),btn(p5(0x13b),{'cls':'sm','icon':'shield-check','onClick':()=>guard(async()=>{const p7=p5;l=await api[p7(0x15f)](p7(0xe1)),Y(),toast('Брандмауэр',p7(0x189),p7(0xe0));})})):null,l['addresses'][p5(0x156)]>0x1?h(p5(0x1ac),{'class':p5(0x10f)},h('div',{'class':p5(0x161)},h(p5(0x1ac),p5(0xf3)),h('div',{'class':p5(0x182)},p5(0xfa))),t):null);}let K=null;function Z(){const p8=B,t=l[p8(0x18f)],A=d=>btn(d,{'icon':'shield-check','cls':'primary','onClick':()=>guard(async()=>{const p9=p8;toast(p9(0xf0),p9(0x147),'info'),l=await api['post']('/phonecam/vcam/install'),Y();if(l[p9(0x18f)][p9(0x125)])toast('Камера\x20готова','«'+l['vcam'][p9(0x1ae)]+'»\x20появилась\x20в\x20списке\x20камер','success');})}),V=h('div',{'class':p8(0x150)},icon(p8(0xd3),0x12),h('h3',{'style':{'margin':0x0}},'Виртуальная\x20камера'),h(p8(0x1ac),{'class':'grow'}),t[p8(0x14e)]==='ready'?toggle(t[p8(0x16b)],d=>I({'vcam':d})):null);let a;if(t[p8(0x14e)]===p8(0x167))a=h('div',{'class':'banner\x20warn'},icon(p8(0x15e)),p8(0x184));else{if(t['state']===p8(0xe9))a=h(p8(0x1ac),{'class':p8(0xf4)},icon('alert-triangle'),p8(0x116));else{if(t[p8(0x14e)]===p8(0x115))a=h(p8(0x1ac),{'class':p8(0xeb)},h(p8(0x1ac),{'class':'small\x20muted'},p8(0x15c)),A('Установить\x20камеру'),h(p8(0x1ac),{'class':p8(0x182)},p8(0xf6)));else{if(t['state']===p8(0x155))a=h(p8(0x1ac),{'class':p8(0xeb)},h(p8(0x1ac),{'class':p8(0xf4)},icon(p8(0x11a)),'Компонент\x20камеры\x20устарел\x20после\x20обновления\x20OmniDesk.'),A('Обновить\x20компонент'));else{const d=input({'value':K??t[p8(0x1ae)],'placeholder':'Имя\x20камеры','maxlength':0x3c});d[p8(0x17d)](p8(0x19f),()=>{const pp=p8;K=d[pp(0x126)];}),d[p8(0x17d)](p8(0x153),()=>{const pE=p8,C=d[pE(0x126)][pE(0x18e)]();K=null;if(C&&C!==t[pE(0x1ae)])I({'name':C});}),a=h(p8(0x1ac),{'class':'col'},!t[p8(0x16b)]?h('div',{'class':p8(0x1ab)},p8(0x122)):!l[p8(0x16b)]?h(p8(0x1ac),{'class':p8(0x1ab)},'Появится,\x20когда\x20вы\x20включите\x20вебку.'):t[p8(0x157)]?h(p8(0x1ac),{'class':'banner\x20warn'},icon(p8(0x15e)),h('div',{'class':'grow'},t[p8(0x157)]),A(p8(0x17c))):t[p8(0x125)]?h(p8(0x1ac),{'class':p8(0xeb),'style':{'gap':'6px'}},h('div',{'class':'row'},h('span',{'class':t['consumer']?p8(0x197):p8(0x198)}),h('b',t[p8(0x13d)]?'Камеру\x20использует\x20приложение\x20('+t[p8(0x113)]+'×'+t[p8(0x14f)]+',\x20'+t[p8(0x195)]+p8(0x111):p8(0x12e))),h('div',{'class':p8(0x1ab)},p8(0xda)+t['name']+p8(0x10a)),t[p8(0x12f)]==='ds'?h('div',{'class':'tiny\x20muted'},p8(0x143)):null):h('div',{'class':p8(0x1ab)},'Запуск\x20камеры…'),t[p8(0x112)]?h(p8(0x1ac),{'class':p8(0x182)},p8(0x16a)+t[p8(0x112)]):null,h('div',{'class':'set-row'},h('div',{'class':p8(0x161)},h('div',p8(0xf5)),h(p8(0x1ac),{'class':p8(0x182)},p8(0x1b1))),d),h(p8(0x1ac),{'class':p8(0x150)},h('div',{'class':p8(0x161)}),btn(p8(0x114),{'cls':p8(0x168),'icon':p8(0xcf),'onClick':()=>guard(async()=>{const po=p8;l=await api['post'](po(0x171)),Y();})})));}}}}clear(c,V,a);}function Y(){f(),q(),r(),Z();}const G=[api['on'](B(0x1a4),t=>{const pl=B,A=l;l=t,f(),q();if(A[pl(0x187)]!==t[pl(0x187)]||A[pl(0x16b)]!==t[pl(0x16b)]||A[pl(0x17f)]!==t[pl(0x17f)]||A['firewall']!==t[pl(0x166)]||A[pl(0x157)]!==t[pl(0x157)]||A[pl(0xdc)]['length']!==t['addresses']['length'])r();if(JSON['stringify'](A[pl(0x18f)])!==JSON[pl(0xde)](t[pl(0x18f)])||A[pl(0x16b)]!==t[pl(0x16b)])Z();}),api['on'](B(0x12a),t=>{const pD=B;l[pD(0xd5)]=t,l[pD(0x18f)][pD(0x13d)]!==t['consumer']&&(l['vcam']['consumer']=t['consumer'],f()),s();}),api['on']('$connected',async()=>{const pW=B;l=await api[pW(0xfc)](pW(0x10e))[pW(0x16d)](()=>l),Y();})];Y(),this[B(0x118)]=()=>{W=![],U();},this[B(0xee)]=()=>{W=!![],U();},this[B(0x19c)]=()=>{const pJ=B;G[pJ(0xe8)](t=>t()),document[pJ(0x14a)](pJ(0x1b2),U);};},'show'(){this['showHook']?.();}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  guard,
+  toast,
+  select,
+  toggle,
+  seg,
+  copy,
+  input,
+  debounce,
+} from '../ui.js';
+export default {
+  async mount(root) {
+    let phonecamData = await api.get('/phonecam'),
+      D = null,
+      W = true;
+    const qrBoxElement = h('div', {
+        class: 'qr-box big',
+      }),
+      z = h('div', {
+        class: 'col',
+      }),
+      P = h('div', {
+        class: 'col',
+      });
+    clear(
+      root,
+      pageHead(
+        'webcam',
+        'Вебка с телефона',
+        'Телефон — веб-камера для стримов и созвонов: по QR-коду, без приложений, обе камеры'
+      ),
+      h(
+        'div',
+        {
+          class: 'pc-layout',
+        },
+        P,
+        z
+      )
+    );
+    const pcImgElement = h('img', {
+        class: 'pc-img',
+        alt: '',
+      }),
+      pcEmptyElement = h('div', {
+        class: 'pc-empty',
+      }),
+      cbDotOffElement = h('span', {
+        class: 'cb-dot-off',
+      }),
+      g = h('span', {
+        class: 'ellipsis',
+      }),
+      pcBadgeElement = h(
+        'span',
+        {
+          class: 'pc-badge live',
+          hidden: true,
+        },
+        icon('radio', 14),
+        h('span')
+      ),
+      pcStatsElement = h('div', {
+        class: 'pc-stats',
+      }),
+      pcStageElement = h(
+        'div',
+        {
+          class: 'pc-stage',
+        },
+        pcImgElement,
+        pcEmptyElement,
+        h(
+          'div',
+          {
+            class: 'pc-top',
+          },
+          h(
+            'span',
+            {
+              class: 'pc-badge',
+            },
+            cbDotOffElement,
+            g
+          ),
+          h('div', {
+            class: 'grow',
+          }),
+          pcBadgeElement
+        ),
+        pcStatsElement
+      );
+    pcImgElement.addEventListener('error', () => setTimeout(U, 1500));
+    const F = h('div', {
+      class: 'col',
+    });
+    clear(
+      P,
+      h(
+        'div',
+        {
+          class: 'card col',
+        },
+        pcStageElement,
+        F
+      )
+    );
+    function U() {
+      const t = W && !document.hidden && !!phonecamData.phone;
+      if (t && !pcImgElement.dataset.on)
+        ((pcImgElement.dataset.on = '1'),
+          (pcImgElement.src = api.url('/phonecam/preview?t=' + Date.now())));
+      else
+        !t &&
+          pcImgElement.dataset.on &&
+          (delete pcImgElement.dataset.on, pcImgElement.removeAttribute('src'));
+    }
+    document.addEventListener('visibilitychange', U);
+    function f() {
+      const phone = phonecamData.phone;
+      pcStageElement.classList.toggle('has-video', !!phone);
+      cbDotOffElement.className = phone ? 'dot-live' : 'cb-dot-off';
+      g.textContent = phone
+        ? '' +
+          phone.device +
+          (phone.info?.label ? ' · ' + i(phone.info) : '') +
+          (phone.info?.paused ? ' · пауза' : '')
+        : phonecamData.running
+          ? 'Ждём телефон'
+          : 'Выключено';
+      const vcam = phonecamData.vcam;
+      pcBadgeElement.hidden = !vcam.consumer;
+      pcBadgeElement.lastChild.textContent = vcam.consumer
+        ? 'Камеру смотрит приложение · ' + vcam.width + '×' + vcam.height
+        : '';
+      clear(
+        pcEmptyElement,
+        phone
+          ? null
+          : h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  alignItems: 'center',
+                  gap: '8px',
+                },
+              },
+              icon(phonecamData.running ? 'scan-qr-code' : 'smartphone', 40),
+              h('b', phonecamData.running ? 'Отсканируйте QR-код телефоном' : 'Включите вебку справа'),
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                  style: {
+                    maxWidth: '380px',
+                    textAlign: 'center',
+                  },
+                },
+                phonecamData.running
+                  ? 'Камера телефона → наведите на код → откройте ссылку. Телефон и компьютер должны быть в одной сети Wi-Fi.'
+                  : 'Появится QR-код: телефон откроет его в обычном браузере — ничего устанавливать не нужно.'
+              )
+            )
+      );
+      U();
+      s();
+    }
+    function i(t) {
+      const A = t.facing === 'user' ? 'фронтальная' : t.facing === 'environment' ? 'основная' : '';
+      return A || t.label || '';
+    }
+    function s() {
+      const t = phonecamData.stats || {},
+        A = phonecamData.phone?.info || {};
+      if (!phonecamData.phone) return clear(pcStatsElement);
+      const v = (V, a, d) =>
+        h(
+          'span',
+          {
+            class: 'pc-chip',
+            title: d,
+          },
+          icon(V, 13),
+          a
+        );
+      clear(
+        pcStatsElement,
+        v('gauge', (t.fps ?? 0) + ' к/с', 'Кадров в секунду приходит с телефона'),
+        v(
+          'timer',
+          (t.latencyMs ?? 0) + ' мс',
+          'Примерная задержка: сжатие на телефоне + сеть + обработка на ПК'
+        ),
+        v('wifi', ((t.kbps || 0) / 1000).toFixed(1) + ' Мбит/с', 'Поток по Wi-Fi'),
+        t.width ? v('scan', t.width + '×' + t.height, 'Размер кадра с телефона') : null,
+        A.battery
+          ? v(
+              A.battery.charging
+                ? 'battery-charging'
+                : A.battery.level < 20
+                  ? 'battery-low'
+                  : 'battery-medium',
+              A.battery.level + '%',
+              'Батарея телефона'
+            )
+          : null
+      );
+    }
+    const M = (t) =>
+        guard(async () => {
+          phonecamData = await api.post('/phonecam/phone', t);
+          q();
+        }),
+      I = (t) =>
+        guard(async () => {
+          phonecamData = await api.post('/phonecam/config', t);
+          Y();
+        });
+    let u = '';
+    function q() {
+      const settings = phonecamData.settings,
+        A = phonecamData.phone?.info || {},
+        json = JSON.stringify([
+          settings,
+          A.cameras,
+          A.torchSupported,
+          A.zoom && [A.zoom.min, A.zoom.max],
+          A.deviceId,
+          phonecamData.fit,
+          !!phonecamData.phone,
+        ]);
+      if (json === u) return;
+      u = json;
+      const V = A.cameras || [],
+        a = A.facing || settings.facing,
+        d = (w, R, N) =>
+          h(
+            'div',
+            {
+              class: 'set-row',
+            },
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              h('div', w),
+              R
+                ? h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    R
+                  )
+                : null
+            ),
+            N
+          ),
+        pcRangeElement = h('input', {
+          type: 'range',
+          min: 0.4,
+          max: 0.95,
+          step: 0.05,
+          value: settings.quality,
+          class: 'pc-range',
+        });
+      pcRangeElement.addEventListener('change', () =>
+        M({
+          quality: +pcRangeElement.value,
+        })
+      );
+      const L = A.zoom
+        ? h('input', {
+            type: 'range',
+            min: A.zoom.min,
+            max: A.zoom.max,
+            step: A.zoom.step || 0.1,
+            value: settings.zoom || A.zoom.value || A.zoom.min,
+            class: 'pc-range',
+          })
+        : null;
+      L?.addEventListener(
+        'input',
+        debounce(
+          () =>
+            M({
+              zoom: +L.value,
+            }),
+          120
+        )
+      );
+      clear(
+        F,
+        h(
+          'div',
+          {
+            class: 'row wrap',
+            style: {
+              gap: '8px',
+            },
+          },
+          seg(
+            [
+              ['environment', 'Основная камера'],
+              ['user', 'Фронтальная'],
+            ],
+            a === 'user' ? 'user' : 'environment',
+            (w) =>
+              M({
+                facing: w,
+              })
+          ),
+          V.length > 2
+            ? select(
+                [['', 'Объектив…'], ...V.map((w) => [w.id, w.label])],
+                A.deviceId || '',
+                (w) =>
+                  w &&
+                  M({
+                    deviceId: w,
+                  })
+              )
+            : null,
+          h('div', {
+            class: 'grow',
+          }),
+          btn('Снимок', {
+            icon: 'camera',
+            cls: 'sm',
+            disabled: !phonecamData.phone,
+            onClick: y,
+          })
+        ),
+        d(
+          'Качество видео',
+          'выше — чётче, но нужен хороший Wi-Fi',
+          seg(
+            [
+              [360, '360p'],
+              [480, '480p'],
+              [720, '720p'],
+              [1080, '1080p'],
+            ],
+            settings.res,
+            (w) =>
+              M({
+                res: +w,
+              })
+          )
+        ),
+        d(
+          'Кадров в секунду',
+          null,
+          seg(
+            [
+              [15, '15'],
+              [24, '24'],
+              [30, '30'],
+            ],
+            settings.fps,
+            (w) =>
+              M({
+                fps: +w,
+              })
+          )
+        ),
+        d('Сжатие JPEG', 'меньше — плавнее по слабому Wi-Fi', pcRangeElement),
+        L ? d('Зум', null, L) : null,
+        d(
+          'Зеркально',
+          'отразить картинку по горизонтали',
+          toggle(settings.mirror, (w) =>
+            M({
+              mirror: w,
+            })
+          )
+        ),
+        d(
+          'Фонарик',
+          A.torchSupported
+            ? null
+            : phonecamData.phone
+              ? 'у этой камеры нет фонарика (обычно он есть только у основной)'
+              : null,
+          (() => {
+            const w = toggle(!!settings.torch, (R) =>
+              M({
+                torch: R,
+              })
+            );
+            w.input.disabled = !A.torchSupported;
+            return w;
+          })()
+        ),
+        d(
+          'Кадр в виртуальной камере',
+          'вертикальное видео с телефона: с полями по бокам или обрезать до 16:9',
+          seg(
+            [
+              ['contain', 'Целиком'],
+              ['cover', 'Заполнить'],
+            ],
+            phonecamData.fit,
+            (w) =>
+              I({
+                fit: w,
+              })
+          )
+        )
+      );
+    }
+    async function y() {
+      try {
+        const response = await fetch(api.url('/phonecam/snapshot.jpg'));
+        if (!response.ok) throw new Error('Нет кадра');
+        const A = await response.blob();
+        await navigator.clipboard.write([
+          new ClipboardItem({
+            'image/png': await H(A),
+          }),
+        ]);
+        toast('Снимок скопирован', 'Кадр с телефона — в буфере обмена', 'success');
+      } catch (error) {
+        toast('Снимок', error.message, 'error');
+      }
+    }
+    async function H(t) {
+      const A = await createImageBitmap(t),
+        canvas = h('canvas', {
+          width: A.width,
+          height: A.height,
+        });
+      canvas.getContext('2d').drawImage(A, 0, 0);
+      return new Promise((V) => canvas.toBlob(V, 'image/png'));
+    }
+    const c = h('div', {
+        class: 'card col',
+      }),
+      Q = h('div', {
+        class: 'card col',
+      });
+    clear(z, Q, c);
+    async function r() {
+      const t = select(
+        phonecamData.addresses.map((v) => [
+          v.ip,
+          v.ip + ' — ' + v.adapter + (v.virtual ? ' (виртуальный)' : ''),
+        ]),
+        phonecamData.ip || phonecamData.chosenIp || phonecamData.addresses[0]?.ip,
+        (V) =>
+          I({
+            ip: V,
+          })
+      );
+      if (!phonecamData.enabled)
+        return (
+          (D = null),
+          clear(
+            Q,
+            h(
+              'div',
+              {
+                class: 'share-hero',
+              },
+              icon('smartphone', 42),
+              h(
+                'div',
+                h('h2', 'Вебка выключена'),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  'Включите — появится QR-код для телефона. Видео идёт только по вашей сети и никуда не отправляется.'
+                )
+              )
+            ),
+            phonecamData.addresses.length
+              ? btn('Включить', {
+                  icon: 'power',
+                  cls: 'primary lg',
+                  onClick: () =>
+                    I({
+                      enabled: true,
+                    }),
+                })
+              : h(
+                  'div',
+                  {
+                    class: 'banner warn',
+                  },
+                  icon('wifi-off'),
+                  'Компьютер не подключён к локальной сети.'
+                )
+          )
+        );
+      if (phonecamData.url && D !== phonecamData.url) {
+        D = phonecamData.url;
+        const v = await api
+          .post('/qr', {
+            text: phonecamData.url,
+          })
+          .catch(() => null);
+        qrBoxElement.innerHTML = v?.svg || '';
+      }
+      const A = phonecamData.addresses.find((V) => V.ip === phonecamData.ip);
+      clear(
+        Q,
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          h('span', {
+            class: phonecamData.running ? 'dot-live' : 'cb-dot-off',
+          }),
+          h('b', phonecamData.running ? 'Вебка включена' : 'Запуск…'),
+          h('div', {
+            class: 'grow',
+          }),
+          iconBtn('refresh-cw', 'Новая ссылка (старая перестанет работать)', () =>
+            guard(async () => {
+              phonecamData = await api.post('/phonecam/reset-link');
+              Y();
+              toast('Ссылка обновлена', 'Отсканируйте новый QR-код', 'info');
+            })
+          ),
+          btn('Выключить', {
+            icon: 'power-off',
+            cls: 'sm danger',
+            onClick: () =>
+              I({
+                enabled: false,
+              }),
+          })
+        ),
+        phonecamData.error
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              phonecamData.error
+            )
+          : null,
+        phonecamData.url ? qrBoxElement : null,
+        phonecamData.url
+          ? h(
+              'div',
+              {
+                class: 'row share-url',
+              },
+              h(
+                'span',
+                {
+                  class: 'mono ellipsis grow',
+                },
+                phonecamData.url
+              ),
+              iconBtn('copy', 'Копировать адрес', () => copy(phonecamData.url))
+            )
+          : null,
+        h(
+          'div',
+          {
+            class: 'small muted',
+          },
+          'Наведите камеру телефона на код и откройте ссылку. Браузер один раз предупредит о сертификате компьютера — на странице есть подсказка, что нажать.'
+        ),
+        h(
+          'details',
+          {
+            class: 'pc-details',
+          },
+          h('summary', 'Как убрать предупреждение браузера'),
+          h(
+            'div',
+            {
+              class: 'small muted col',
+              style: {
+                gap: '6px',
+                marginTop: '6px',
+              },
+            },
+            h(
+              'div',
+              'Камера в браузере работает только по https. OmniDesk создал для этого собственный сертификат вашего компьютера — браузер ему пока не доверяет и спрашивает один раз.'
+            ),
+            h(
+              'div',
+              'Чтобы спрашивать перестал: на странице телефона откройте «Чтобы предупреждение больше не появлялось» и установите сертификат. Отпечаток для сверки:'
+            ),
+            h(
+              'div',
+              {
+                class: 'mono pc-fp',
+              },
+              phonecamData.fingerprint || '—'
+            )
+          )
+        ),
+        A?.virtual
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('alert-triangle'),
+              'Выбран виртуальный адаптер «' + A.adapter + '» — телефон, скорее всего, его не увидит.'
+            )
+          : null,
+        phonecamData.firewall === false
+          ? h(
+              'div',
+              {
+                class: 'banner warn',
+              },
+              icon('shield-alert'),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                'Если телефон не открывает страницу — брандмауэр Windows блокирует входящие подключения.'
+              ),
+              btn('Разрешить', {
+                cls: 'sm',
+                icon: 'shield-check',
+                onClick: () =>
+                  guard(async () => {
+                    phonecamData = await api.post('/phonecam/firewall');
+                    Y();
+                    toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                  }),
+              })
+            )
+          : null,
+        phonecamData.addresses.length > 1
+          ? h(
+              'div',
+              {
+                class: 'set-row',
+              },
+              h(
+                'div',
+                {
+                  class: 'grow',
+                },
+                h('div', 'Сеть'),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'Телефон должен быть в той же сети'
+                )
+              ),
+              t
+            )
+          : null
+      );
+    }
+    let K = null;
+    function Z() {
+      const vcam = phonecamData.vcam,
+        A = (d) =>
+          btn(d, {
+            icon: 'shield-check',
+            cls: 'primary',
+            onClick: () =>
+              guard(async () => {
+                toast('Установка камеры', 'Подтвердите запрос Windows (права администратора)', 'info');
+                phonecamData = await api.post('/phonecam/vcam/install');
+                Y();
+                if (phonecamData.vcam.active)
+                  toast(
+                    'Камера готова',
+                    '«' + phonecamData.vcam.name + '» появилась в списке камер',
+                    'success'
+                  );
+              }),
+          }),
+        V = h(
+          'div',
+          {
+            class: 'row',
+          },
+          icon('video', 18),
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Виртуальная камера'
+          ),
+          h('div', {
+            class: 'grow',
+          }),
+          vcam.state === 'ready'
+            ? toggle(vcam.enabled, (d) =>
+                I({
+                  vcam: d,
+                })
+              )
+            : null
+        );
+      let a;
+      if (vcam.state === 'unsupported')
+        a = h(
+          'div',
+          {
+            class: 'banner warn',
+          },
+          icon('alert-triangle'),
+          'Виртуальная камера работает в Windows 10 и 11. Превью работает, но другие программы камеру не увидят.'
+        );
+      else {
+        if (vcam.state === 'nodll')
+          a = h(
+            'div',
+            {
+              class: 'banner warn',
+            },
+            icon('alert-triangle'),
+            'Не найден компонент камеры OmniDeskVCam.dll — переустановите OmniDesk.'
+          );
+        else {
+          if (vcam.state === 'missing')
+            a = h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Чтобы OBS, Discord, Zoom и браузеры видели телефон как обычную веб-камеру, Windows 11 нужно один раз зарегистрировать компонент камеры OmniDesk. Сторонние драйверы не ставятся — это встроенная в Windows 11 «виртуальная камера».'
+              ),
+              A('Установить камеру'),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Нужны права администратора (одно окно Windows).'
+              )
+            );
+          else {
+            if (vcam.state === 'outdated')
+              a = h(
+                'div',
+                {
+                  class: 'col',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'banner warn',
+                  },
+                  icon('refresh-cw'),
+                  'Компонент камеры устарел после обновления OmniDesk.'
+                ),
+                A('Обновить компонент')
+              );
+            else {
+              const d = input({
+                value: K ?? vcam.name,
+                placeholder: 'Имя камеры',
+                maxlength: 60,
+              });
+              d.addEventListener('input', () => {
+                K = d.value;
+              });
+              d.addEventListener('change', () => {
+                const C = d.value.trim();
+                K = null;
+                if (C && C !== vcam.name)
+                  I({
+                    name: C,
+                  });
+              });
+              a = h(
+                'div',
+                {
+                  class: 'col',
+                },
+                !vcam.enabled
+                  ? h(
+                      'div',
+                      {
+                        class: 'small muted',
+                      },
+                      'Выключена — другие программы камеру не видят.'
+                    )
+                  : !phonecamData.enabled
+                    ? h(
+                        'div',
+                        {
+                          class: 'small muted',
+                        },
+                        'Появится, когда вы включите вебку.'
+                      )
+                    : vcam.error
+                      ? h(
+                          'div',
+                          {
+                            class: 'banner warn',
+                          },
+                          icon('alert-triangle'),
+                          h(
+                            'div',
+                            {
+                              class: 'grow',
+                            },
+                            vcam.error
+                          ),
+                          A('Переустановить')
+                        )
+                      : vcam.active
+                        ? h(
+                            'div',
+                            {
+                              class: 'col',
+                              style: {
+                                gap: '6px',
+                              },
+                            },
+                            h(
+                              'div',
+                              {
+                                class: 'row',
+                              },
+                              h('span', {
+                                class: vcam.consumer ? 'dot-live' : 'cb-dot-off',
+                              }),
+                              h(
+                                'b',
+                                vcam.consumer
+                                  ? 'Камеру использует приложение (' +
+                                      vcam.width +
+                                      '×' +
+                                      vcam.height +
+                                      ', ' +
+                                      vcam.fps +
+                                      ' к/с)'
+                                  : 'Камера доступна, пока ни одно приложение её не открыло'
+                              )
+                            ),
+                            h(
+                              'div',
+                              {
+                                class: 'small muted',
+                              },
+                              'Выберите «' +
+                                vcam.name +
+                                '» в OBS (Источник → Устройство захвата видео), Discord, Zoom, Telegram или в браузере. Пока телефон не подключён, там показывается заставка.'
+                            ),
+                            vcam.mode === 'ds'
+                              ? h(
+                                  'div',
+                                  {
+                                    class: 'tiny muted',
+                                  },
+                                  'Windows 10: камера сделана через DirectShow — её видят OBS, Discord, Zoom, Skype, Telegram и браузеры. Встроенное приложение «Камера» и программы из Microsoft Store её не видят — это ограничение Windows 10. Если программа была открыта до включения камеры — перезапустите её.'
+                                )
+                              : null
+                          )
+                        : h(
+                            'div',
+                            {
+                              class: 'small muted',
+                            },
+                            'Запуск камеры…'
+                          ),
+                vcam.status
+                  ? h(
+                      'div',
+                      {
+                        class: 'tiny muted',
+                      },
+                      'Источник: ' + vcam.status
+                    )
+                  : null,
+                h(
+                  'div',
+                  {
+                    class: 'set-row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                    },
+                    h('div', 'Название камеры'),
+                    h(
+                      'div',
+                      {
+                        class: 'tiny muted',
+                      },
+                      'так её покажут другие программы'
+                    )
+                  ),
+                  d
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  h('div', {
+                    class: 'grow',
+                  }),
+                  btn('Удалить компонент', {
+                    cls: 'sm ghost',
+                    icon: 'trash-2',
+                    onClick: () =>
+                      guard(async () => {
+                        phonecamData = await api.post('/phonecam/vcam/uninstall');
+                        Y();
+                      }),
+                  })
+                )
+              );
+            }
+          }
+        }
+      }
+      clear(c, V, a);
+    }
+    function Y() {
+      f();
+      q();
+      r();
+      Z();
+    }
+    const G = [
+      api.on('phonecam.state', (t) => {
+        const A = phonecamData;
+        phonecamData = t;
+        f();
+        q();
+        if (
+          A.url !== t.url ||
+          A.enabled !== t.enabled ||
+          A.running !== t.running ||
+          A.firewall !== t.firewall ||
+          A.error !== t.error ||
+          A.addresses.length !== t.addresses.length
+        )
+          r();
+        if (JSON.stringify(A.vcam) !== JSON.stringify(t.vcam) || A.enabled !== t.enabled) Z();
+      }),
+      api.on('phonecam.stats', (t) => {
+        phonecamData.stats = t;
+        phonecamData.vcam.consumer !== t.consumer && ((phonecamData.vcam.consumer = t.consumer), f());
+        s();
+      }),
+      api.on('$connected', async () => {
+        phonecamData = await api.get('/phonecam').catch(() => phonecamData);
+        Y();
+      }),
+    ];
+    Y();
+    this.hide = () => {
+      W = false;
+      U();
+    };
+    this.showHook = () => {
+      W = true;
+      U();
+    };
+    this.destroy = () => {
+      G.forEach((t) => t());
+      document.removeEventListener('visibilitychange', U);
+    };
+  },
+  show() {
+    this.showHook?.();
+  },
+};

@@ -1,1 +1,852 @@
-function E(o,l){const D=p();return E=function(W,J){W=W-0x80;let z=D[W];if(E['CHzUts']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['bnRDeG']=P,o=arguments,E['CHzUts']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['bnRDeG'](z),o[S]=z):z=j,z;},E(o,l);}const K=E;(function(o,l){const r=E,D=o();while(!![]){try{const W=parseInt(r(0x9d))/0x1+-parseInt(r(0xf2))/0x2*(parseInt(r(0xc8))/0x3)+-parseInt(r(0x82))/0x4+-parseInt(r(0xa8))/0x5+parseInt(r(0xae))/0x6*(parseInt(r(0xc6))/0x7)+-parseInt(r(0x109))/0x8*(parseInt(r(0x83))/0x9)+-parseInt(r(0x89))/0xa*(-parseInt(r(0xa4))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xc780f));import{api}from'../api.js';import{h,clear,icon,btn,pageHead,guard,toast,toggle,input,select,empty}from'../ui.js';function p(){const p9=['0khqVnc10l3qUngc0yWGueLo','C2f0','C3vU','D2vLA2vUze1PBNv0zxm','p3rVA2vUpq','inc40lCG','CgX1CW','yMfUBMvY','nNb4','Aw5MBW','Cg9ZDa','CgmTyMXVy2TLza','yxv0BW','CM93ihDYyxa','nte1ntuZCxHrwwnv','Chv0','zNjVBq','D2vK','ChjPBwfYEq','DMfSDwu','yMXVy2TLzefWChm','mJy2mZKXnZnZEwLuANa','inc80lJqVq','0jtqVTcX0ldqSTc40ylrJcdqVnc40l3rG9gcinc6ingb0lxqS9c+0ltqVDgp0yJqVDc10lZrGYdqU9c40lZqUngc0ymG0lJqU9c4inc/0l7rGDgc0ldqSTc40ylrJcdqUTc+0l3rGTga0l7qU9gminc90laG0l/qSngd0lFrGY4','0jtqVTcX0ldqSTc40ylrJcdqUIdqU9c40lZqUngc0ym','mJKZmtG1mfDQtK11yW','0kdqVTc00lJrGTc10lVrJngb0lRqUnc5inc60l7qVDgc0ydqVTc70yW','mYdrH9cW0yhqSa','nsdrH9cW0yhqVTcY','ChjVz3jLC3m','0jFqSnc60ydrI9cY0ldrJTgc0yhrJYdrGDga0ldqT9gdinc/0ydqUcdqT9cW0l/rG9gb0lRqTs4','mJuYntuYrvHfwujy','CgmTEa','Aw5JBhvKzxm','C3bHBG','0j7rGIa0inc00l4GocdrHTc40ytrGc4G0jhqTDc3inc90lxqS9c+inc90lxqU9gm0lFrJYdqSDgd0ltqTDgcinc/0l7qVnc10l3rJ9gc0yWG0l3qSngb0ylrGnc+0lNqUTc4lcdqVTgc0lRqU9go0yFqUngc0yWG0lRqVTc90ylrGnc+0lVrJcdqUnc70lGG0ltqSngc0yWGWQVqTDgj0zeG0llrGnc10lZrJ8k7lIdqOnc10lhrKDc90lRrGYbqsu4G0l3qTsdrGDc+0l7qSDgj0ldqUDgc0luU','0jFqSnc60ydrI9gc0yW','CM93','Bg9JAY1VCgvU','msdrH9cW0ye','C2HPzwXKlw9MzG','yMfIEq','CgfYzw50ywWUC3rHDgu','Cgf1C2vKvw50AwW','zMLSDgvY','DhjPBq','z3jPzcbJmG','DgH1','0j/rGnc40ltrG9c80ldqUDgc0luGueLolDc60l7qTa','D2fYBMLUzW','ueLo','C3rHCNq','Dg9Rzw4','0jRqVTc90ylrGnc+0lVrJcdrGncW0lhqVTgc0ldqTDgclcdqV9c+0lRqScdqT9cW0l/rG9gj0lxqVsbpBw5PrgvZAY4G0kFrGTc+0lhrIYdrGnc10lhrKDc90l7qUIdqVDc1inc80l7qSYdqTDcZ0l4G0l/rGnc+0yhrGTc+inc30ldqUTga0yVrGTgminc40lVqUcdrG9c00ldqU9c40ylrJcWG0lFqSncY0lxqTnc40ylqTsdqTDc80ymG','Bg9JAW','odrOv1PMsvy','y29S','mJKZnZnssfDQr2K','nhb4','msW1ingh0ldrGDcW','C21HBgW','zgvZDhjVEq','0lhqTDc3inc70lJqVnc40ylqSa','l3bHCMvUDgfSl2v4DgvUza','l3bHCMvUDgfSl3vUBg9JAW','0jRqVTcZ0ltqScdqVnc+0lBqVDc+','0khqSnc50yiSinc90ldqV9ga0lJqVnc10yaGEw91DhvIzs5JB20','mZaG0lZqUnc9','0khqSnc50ylrIYdqT9cW0lhqU9c+0lRqUnga0l7qSTcW0l3rIW','CMvWBgfJzq','0khqVnc10l3qUngc0yW','C2f2zq','BwfW','0l3qTsdqV9ga0lxqTngd0l/rGnc10lBqTncW0ylrJa','mtuG0lZqUnc90yprGG','mZjWEa','BwLU','C2HPzwXKlwnOzwnR','mI1KAwDPDa','mZaG0lZqUnc90yprGG','BNvTzxjPyW','l3bHCMvUDgfS','DgLUEsbTDxrLza','yMXVy2TLzfnPDgvZ','0jtqVTcX0ldqSTc40ylrJa','z2v0','0jFqScdqUTc+0lZqV9gm0y7rGTc10ydqVTc8ingb0lxqS9c+0ltqVDgpoIa','y2f0y2G','0j3qSngb0ylrGnc+0lNqUTc4','ywrKrxzLBNrmAxn0zw5LCG','0llqTDgb0yWG0ltqTDc90yWG0l3qTDc70yZqT9gp','l3bHCMvUDgfSl2nVBMzPzW','0l7rGTc00lxqU9gm0l3rG9goingd0yFrKDgc0l3rG9goinc30ldqV9c40yhrJcbxAw5KB3DZincX0lxqTYdqV9ga0ldqSIdqSnc00lZqUnc90lJrGDgc0ydqSngc0l7rGncW','C2nOzwr1BgvpBG','ueLoinc40lFqVnc10l3rKDc9','0kdqVTc00lJrGTc10lVrJngb0lRqUnc5inc60l7qVDgc0ydqVTc70yWG0llqUTc70y7rH9gr0l0','C2HPzwXK','0jFqSnc/0ydqTDgj0zhqVDc90yVqTsdqV9ga0l7qS9ga0ldqVnc80yS','ncdrH9cW0yhqSa','odzKtvPJDfm','mtyWChG','BwLUDxrLC0XLzNq','CgfZC3DVCMq','0jxrIDgringa0ldqTW','C3vJy2vZCW','0jRqVTc90ylrGnc+0lVrJcdqSTgl0lRqU9go0yFqTDc9','y29UzMLN','y291BNq','l3bHCMvUDgfSl3nPDgvZl2fWCgX5','DxnLzfrVzgf5','yMXVy2TLze5VDW','Dg9mB3DLCKnHC2u','ChvZAa','0jlrI9gf0l7qTnc90yVqTq','BgvUz3rO','y2HPCa','0khqVTgf0ydqSnc90lJrGTgm','mtaG0lZqUnc90yprGG','CNuTuLu','zgfPBhLnAw51DgvZ','BgLTAxruB2rHEq','0jFqSnc/0ydqTDgj0zhqVDc90yVqTsdrGDcW0lNrGTgl','mtuXnZK3nMfqsgXnyW','0j3qVTcY0yVqUsbqsu4','y2fYzcbJB2W','C2v0lxjVDW','zw5HyMXLza','zw50CMLLCW','Dw5SB2nRzwq','nJiWChG','zgL2','mJy3nJq2mfb3v0PuzG','ndv6DfLwB2G','nIdrH9cW0yhqVTcY','DhvL','C20GChjPBwfYEq','0jhqU9c+0lRqUnga0yprJTgc0yhrJYdqSTc+incY0yhqTDgfincX0ydqSngd0lFqTDga0ldrHsdrH9c10ydqTDc3ingb0lJrGDgc0lxqVnc90yVqUsdrHncW0lNqUYbOB3n0CYdIGjqG0l/qVTgb0lVqTsdrGDc+0yxrGncW0l3qTDc90lJrJYdqVDcW0lBqVnc40ylqTsdcQ9cF0ydqUnc80lxqVDc40ylrJmk7icJqVTc60l3qVIbxAw5KB3DZks4','0jlqSTc10ltqUngc0luGueLolcdrH9gc0l7qSDglinc40lFqVnc10l3qUngc0yWG0ydqSngb0l/qUngb0ldqVDc40luSinc70lJqVnc40ylrIYdqUcdqT9cW0l/rGnc10ylrIY4','mtbewgf1ELO','mIdrH9cW0yhqSa','z3jVDW','D2fYBK1PBNv0zxm','0j/rGnc10ltrG9c/0ydqTDc20ltqSngc0yWG0lFqSa','C21HBgWGBxv0zwq'];p=function(){return p9;};return p();}const DAYS=[['mon','Пн'],[K(0x85),'Вт'],[K(0xa0),'Ср'],[K(0xbe),'Чт'],['fri','Пт'],[K(0x90),'Сб'],[K(0x91),'Вс']],MINUTES=[[0x0,K(0xcd)],[0x1e,K(0xd2)],[0x3c,K(0xb6)],[0x5a,K(0xca)],[0x78,'2\x20часа'],[0xb4,K(0xaa)],[0xf0,K(0xf1)],[0x12c,K(0xab)],[0x168,K(0x84)]];export default{async 'mount'(o){const Z=K;let l=null,D=await api['get'](Z(0xe0))[Z(0xe6)](()=>({}));const W=h('div',{'class':Z(0xc7)});clear(o,pageHead(Z(0xb8),Z(0xa9),'Сколько\x20и\x20когда\x20можно\x20сидеть\x20за\x20компьютером,\x20какие\x20программы\x20и\x20сайты\x20запрещены\x20—\x20под\x20PIN-кодом'),W);const J=(F=Z(0xc1))=>input({'type':Z(0xf5),'inputmode':Z(0xdf),'maxlength':0x8,'placeholder':F,'style':{'width':Z(0xf3),'letterSpacing':Z(0xc9)}});function z(){const Y=Z;if(!D['hasPin'])return P();if(!D[Y(0x10f)])return j();g();}function P(){const G=Z,F=J(G(0x10a)),U=J(G(0xf6));clear(W,h(G(0x81),{'class':G(0x10b),'style':{'maxWidth':G(0x80)}},h('h3',{'style':{'margin':0x0}},G(0xbf)),h(G(0x81),{'class':G(0x8e)},G(0xb2)),h(G(0x81),{'class':G(0xb4)},F,U,btn(G(0x103),{'icon':'key-round','cls':G(0xa1),'onClick':()=>guard(async()=>{const t=G;if(F[t(0xa2)]!==U[t(0xa2)])return toast('PIN\x20не\x20совпадают','',t(0xc0));D=await api[t(0x99)]('/parental/pin',{'pin':F[t(0xa2)]}),l=D[t(0xc3)],z();})})),n()));}function n(){const A=Z;return h(A(0x81),{'class':A(0x96)},icon(A(0x98)),h('div',{'class':A(0xcb)},A(0xc4),h('b',A(0xeb)),'\x20(Параметры\x20→\x20Учётные\x20записи\x20→\x20Семья)\x20и\x20установите\x20OmniDesk\x20там.'));}function S(){const v=Z,F=D[v(0xfc)]||0x0;return h(v(0x81),{'class':['card\x20col',D[v(0xfd)]&&v(0x9a)]},h(v(0x81),{'class':v(0xb4)},icon(!D[v(0x10d)]?v(0xb7):D[v(0xfd)]?v(0xc5):v(0xdc),0x16),h(v(0x81),{'class':v(0x8b)},h('b',!D['enabled']?v(0xf8):D['blockedNow']?'Сейчас\x20компьютер\x20недоступен':'Контроль\x20включён'),h(v(0x81),{'class':v(0x8e)},D['blockedNow']||(D[v(0xba)]?'Пауза\x20до\x20'+new Date(D[v(0xba)])['toLocaleTimeString'](v(0x105),{'hour':v(0xdd),'minute':v(0xdd)}):D[v(0xf4)]!=null?'Осталось\x20сегодня:\x20'+D['minutesLeft']+v(0xa5):'')))),D[v(0x107)]?h('div',{'class':'col','style':{'gap':'4px'}},h(v(0x81),{'class':v(0xe1)},'За\x20компьютером\x20сегодня:\x20'+F+v(0x94)+D[v(0x107)]+v(0xa5)),h('div',{'class':v(0xac)},h('i',{'style':{'width':Math[v(0xdb)](0x64,F/D['limitToday']*0x64)+'%'}}))):h(v(0x81),{'class':v(0xe1)},v(0xe5)+F+v(0xa5)));}function j(){const V=Z,F=J(),U=select([[0xf,'15\x20минут'],[0x1e,V(0xde)],[0x3c,V(0xb6)],[0x78,V(0x8a)]],0x1e);clear(W,S(),h(V(0x81),{'class':V(0xbd),'style':{'alignItems':V(0xc2)}},h(V(0x81),{'class':V(0x10b)},h('h3',{'style':{'margin':0x0}},V(0xe7)),h(V(0x81),{'class':V(0x8e)},V(0x88)),h(V(0x81),{'class':V(0xb4)},F,btn('Открыть',{'icon':V(0xb5),'cls':V(0xa1),'onClick':()=>guard(async()=>{const a=V;D=await api[a(0x99)](a(0xcf),{'pin':F['value']}),l=D[a(0xc3)],z();})}))),h(V(0x81),{'class':V(0x10b)},h('h3',{'style':{'margin':0x0}},'Дать\x20ещё\x20времени'),h(V(0x81),{'class':V(0x8e)},V(0xa6)),((()=>{const d=V,f=J();return h(d(0x81),{'class':d(0xc7)},h('div',{'class':'row'},U,f),h(d(0x81),{'class':d(0xb4)},btn(d(0xa7),{'icon':'plus','cls':d(0x86),'onClick':()=>guard(async()=>{const C=d;await api['post']('/parental/extend',{'pin':f[C(0xa2)],'minutes':+U[C(0xa2)]}),m(),toast('Время\x20добавлено','',C(0xf7));})}),btn('Пауза\x20контроля',{'icon':'pause','cls':'sm','onClick':()=>guard(async()=>{const L=d;await api['post'](L(0xce),{'pin':f[L(0xa2)],'minutes':+U['value'],'pause':!![]}),m();})})));})()))),n());}function g(){const w=Z,F=structuredClone(D[w(0xf9)]),U=()=>guard(async()=>{const R=w;D=await api[R(0x9e)](R(0xea),{'token':l,'config':F}),l=D[R(0xc3)]||l,z(),toast('Сохранено','',R(0xf7));}),f=(q,y)=>{const N=w,H=input({'type':'time','value':q,'style':{'width':'104px'}});return H[N(0xe8)]('change',()=>y(H[N(0xa2)])),H;},i=input({'placeholder':'Имя\x20программы,\x20например\x20roblox\x20или\x20steam','onEnter':q=>s(q)}),s=q=>{const k=w;q=(q||'')[k(0xbc)]()[k(0xd4)](/\.exe$/i,''),q&&!F['blockedApps'][k(0xb0)](q)&&(F[k(0xa3)][k(0xff)](q),i[k(0xa2)]='',u());},M=input({'placeholder':w(0xd1),'onEnter':q=>I(q)}),I=q=>{const B=w;q=(q||'')['trim']()[B(0xfe)]()['replace'](/^https?:\/\//,'')['split']('/')[0x0],q&&!F[B(0xe2)][B(0xb0)](q)&&(F[B(0xe2)][B(0xff)](q),M[B(0xa2)]='',u());};function u(){const e=w;clear(W,h('div',{'class':e(0x10b)},h('div',{'class':e(0xb4)},toggle(F[e(0x10d)],q=>{F['enabled']=q;}),h('b',{'class':e(0x8b)},e(0xee)),btn('Сохранить',{'icon':e(0xd6),'cls':e(0xa1),'onClick':U}),btn(e(0xb3),{'icon':e(0xc5),'cls':'sm','onClick':()=>{l=null,m();}}))),h(e(0x81),{'class':e(0xbd),'style':{'alignItems':e(0xc2)}},h('div',{'class':e(0xc7)},h(e(0x81),{'class':'card\x20col'},h(e(0x81),{'class':e(0xb4)},h('h3',{'class':'grow','style':{'margin':0x0}},e(0xd0)),toggle(F[e(0xec)],q=>{const b=e;F[b(0xec)]=q,u();})),F[e(0xec)]?DAYS[e(0xd7)](([q,y])=>{const T=e,H=F['schedule'][q];return h(T(0x81),{'class':'set-row'},h('b',{'style':{'width':T(0xda)}},y),toggle(H['on'],Q=>{H['on']=Q,u();}),H['on']?[h('span',{'class':'small\x20muted'},'с'),f(H[T(0x9f)],Q=>H[T(0x9f)]=Q),h(T(0xb1),{'class':'small\x20muted'},'до'),f(H['to'],Q=>H['to']=Q)]:h(T(0xb1),{'class':'small\x20muted\x20grow'},T(0xe9)));}):h(e(0x81),{'class':e(0x8e)},'Без\x20расписания\x20—\x20в\x20любое\x20время\x20(с\x20учётом\x20дневного\x20лимита).')),h(e(0x81),{'class':e(0x10b)},h('h3',{'style':{'margin':0x0}},'Сколько\x20можно\x20в\x20день'),h(e(0x81),{'class':e(0x10c)},h('div',{'class':e(0x8b)},'Будни'),select(MINUTES,F['dailyMinutes'],q=>{const O=e;F[O(0x106)]=+q;})),h(e(0x81),{'class':e(0x10c)},h(e(0x81),{'class':e(0x8b)},e(0x100),h('div',{'class':'tiny\x20muted'},'«без\x20лимита»\x20—\x20как\x20в\x20будни')),select(MINUTES,F['weekendMinutes'],q=>{const p0=e;F[p0(0x92)]=+q;})),h(e(0x81),{'class':e(0x10c)},h('div',{'class':'grow'},e(0x8d)),select([[0x0,e(0xd8)],[0x5,'5\x20минут'],[0xa,e(0x104)],[0xf,e(0xd9)]],F[e(0x8c)],q=>{const p1=e;F[p1(0x8c)]=+q;})))),h('div',{'class':e(0xc7)},h(e(0x81),{'class':e(0x10b)},h('h3',{'style':{'margin':0x0}},e(0xf0)),h('div',{'class':e(0x8e)},e(0xad)),h(e(0x81),{'class':e(0xb4)},h('div',{'class':e(0x8b)},i),btn(e(0xe3),{'cls':'sm','icon':e(0x95),'onClick':()=>s(i[e(0xa2)])})),F[e(0xa3)][e(0x101)]?h(e(0x81),{'class':e(0x9c),'style':{'gap':'6px'}},F[e(0xa3)][e(0xd7)](q=>h('span',{'class':e(0x102)},q,h(e(0xb1),{'class':'pc-x','onClick':()=>{const p2=e;F['blockedApps']=F['blockedApps'][p2(0xbb)](y=>y!==q),u();}},'×')))):null),h('div',{'class':'card\x20col'},h('h3',{'style':{'margin':0x0}},e(0x108)),h(e(0x81),{'class':e(0x8e)},e(0x87)),h('div',{'class':e(0x9c),'style':{'gap':e(0x97)}},Object[e(0x10e)](D['presets']||{})[e(0xd7)](([q,y])=>h(e(0xb1),{'class':e(0x102),'onClick':()=>{const p3=e;for(const H of y)if(!F[p3(0xe2)][p3(0xb0)](H))F[p3(0xe2)][p3(0xff)](H);u();}},'+\x20',q))),h(e(0x81),{'class':e(0xb4)},h(e(0x81),{'class':e(0x8b)},M),btn('Добавить',{'cls':'sm','icon':'plus','onClick':()=>I(M[e(0xa2)])})),F['blockedSites'][e(0x101)]?h(e(0x81),{'class':e(0x9c),'style':{'gap':e(0x97),'maxHeight':'160px','overflow':e(0x9b)}},F[e(0xe2)][e(0xd7)](q=>h('span',{'class':'chip'},q,h(e(0xb1),{'class':e(0xaf),'onClick':()=>{const p4=e;F['blockedSites']=F[p4(0xe2)][p4(0xbb)](y=>y!==q),u();}},'×')))):null,btn('Применить\x20блокировку\x20сайтов',{'icon':e(0xef),'cls':'sm','onClick':()=>guard(async()=>{const p5=e;await api['put'](p5(0xea),{'token':l,'config':F});const q=await api[p5(0x99)](p5(0xfb),{'token':l});toast(p5(0xd3),'Записей\x20в\x20hosts:\x20'+q[p5(0xfa)],p5(0xf7));})})),h('div',{'class':e(0x10b)},h('h3',{'style':{'margin':0x0}},e(0x8f)),((()=>{const p6=e,q=J('Старый'),y=J('Новый');return h(p6(0x81),{'class':'row'},q,y,btn(p6(0xd5),{'cls':'sm','onClick':()=>guard(async()=>{const p7=p6;D=await api[p7(0x99)]('/parental/pin',{'oldPin':q[p7(0xa2)],'pin':y['value']}),l=D[p7(0xc3)],toast(p7(0xed),'',p7(0xf7));})}));})())))),n());}u();}async function m(){const p8=Z;D=await api[p8(0xe4)](p8(0xe0)+(l?p8(0x93)+l:''))['catch'](()=>D);if(!D[p8(0x10f)])l=null;z();}const x=api['on'](Z(0xb9),()=>{if(!l)m();}),X=setInterval(()=>{if(!l)m();},0xea60);z(),this[Z(0xcc)]=()=>{x(),clearInterval(X);};}};
+import { api } from '../api.js';
+import { h, clear, icon, btn, pageHead, guard, toast, toggle, input, select, empty } from '../ui.js';
+const DAYS = [
+    ['mon', 'Пн'],
+    ['tue', 'Вт'],
+    ['wed', 'Ср'],
+    ['thu', 'Чт'],
+    ['fri', 'Пт'],
+    ['sat', 'Сб'],
+    ['sun', 'Вс'],
+  ],
+  MINUTES = [
+    [0, 'без лимита'],
+    [30, '30 мин'],
+    [60, '1 час'],
+    [90, '1,5 часа'],
+    [120, '2 часа'],
+    [180, '3 часа'],
+    [240, '4 часа'],
+    [300, '5 часов'],
+    [360, '6 часов'],
+  ];
+export default {
+  async mount(root) {
+    let l = null,
+      D = await api.get('/parental').catch(() => ({}));
+    const W = h('div', {
+      class: 'col',
+    });
+    clear(
+      root,
+      pageHead(
+        'baby',
+        'Родительский контроль',
+        'Сколько и когда можно сидеть за компьютером, какие программы и сайты запрещены — под PIN-кодом'
+      ),
+      W
+    );
+    const J = (F = 'PIN') =>
+      input({
+        type: 'password',
+        inputmode: 'numeric',
+        maxlength: 8,
+        placeholder: F,
+        style: {
+          width: '160px',
+          letterSpacing: '4px',
+        },
+      });
+    function z() {
+      if (!D.hasPin) return P();
+      if (!D.unlocked) return j();
+      g();
+    }
+    function P() {
+      const F = J('Новый PIN'),
+        U = J('Ещё раз');
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'card col',
+            style: {
+              maxWidth: '620px',
+            },
+          },
+          h(
+            'h3',
+            {
+              style: {
+                margin: 0,
+              },
+            },
+            'Придумайте PIN-код'
+          ),
+          h(
+            'div',
+            {
+              class: 'small muted',
+            },
+            'От 4 до 8 цифр. Без него нельзя будет поменять настройки, отключить контроль или дать «ещё время». Ребёнку PIN не сообщайте.'
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            F,
+            U,
+            btn('Сохранить', {
+              icon: 'key-round',
+              cls: 'primary',
+              onClick: () =>
+                guard(async () => {
+                  if (F.value !== U.value) return toast('PIN не совпадают', '', 'warning');
+                  D = await api.post('/parental/pin', {
+                    pin: F.value,
+                  });
+                  l = D.token;
+                  z();
+                }),
+            })
+          ),
+          n()
+        )
+      );
+    }
+    function n() {
+      return h(
+        'div',
+        {
+          class: 'banner',
+        },
+        icon('info'),
+        h(
+          'div',
+          {
+            class: 'small',
+          },
+          'Контроль работает, пока запущен OmniDesk. Чтобы ребёнок не мог его просто закрыть или удалить, заведите ему ',
+          h('b', 'отдельную учётную запись Windows без прав администратора'),
+          ' (Параметры → Учётные записи → Семья) и установите OmniDesk там.'
+        )
+      );
+    }
+    function S() {
+      const F = D.usedToday || 0;
+      return h(
+        'div',
+        {
+          class: ['card col', D.blockedNow && 'pc-blocked'],
+        },
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          icon(!D.enabled ? 'shield-off' : D.blockedNow ? 'lock' : 'shield-check', 22),
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            h(
+              'b',
+              !D.enabled
+                ? 'Контроль выключен'
+                : D.blockedNow
+                  ? 'Сейчас компьютер недоступен'
+                  : 'Контроль включён'
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              D.blockedNow ||
+                (D.pausedUntil
+                  ? 'Пауза до ' +
+                    new Date(D.pausedUntil).toLocaleTimeString('ru-RU', {
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    })
+                  : D.minutesLeft != null
+                    ? 'Осталось сегодня: ' + D.minutesLeft + ' мин'
+                    : '')
+            )
+          )
+        ),
+        D.limitToday
+          ? h(
+              'div',
+              {
+                class: 'col',
+                style: {
+                  gap: '4px',
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'За компьютером сегодня: ' + F + ' из ' + D.limitToday + ' мин'
+              ),
+              h(
+                'div',
+                {
+                  class: 'progress',
+                },
+                h('i', {
+                  style: {
+                    width: Math.min(100, (F / D.limitToday) * 100) + '%',
+                  },
+                })
+              )
+            )
+          : h(
+              'div',
+              {
+                class: 'tiny muted',
+              },
+              'За компьютером сегодня: ' + F + ' мин'
+            )
+      );
+    }
+    function j() {
+      const F = J(),
+        U = select(
+          [
+            [15, '15 минут'],
+            [30, '30 минут'],
+            [60, '1 час'],
+            [120, '2 часа'],
+          ],
+          30
+        );
+      clear(
+        W,
+        S(),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+            style: {
+              alignItems: 'start',
+            },
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'h3',
+              {
+                style: {
+                  margin: 0,
+                },
+              },
+              'Настройки'
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Введите PIN, чтобы изменить расписание, лимиты и запреты.'
+            ),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              F,
+              btn('Открыть', {
+                icon: 'lock-open',
+                cls: 'primary',
+                onClick: () =>
+                  guard(async () => {
+                    D = await api.post('/parental/unlock', {
+                      pin: F.value,
+                    });
+                    l = D.token;
+                    z();
+                  }),
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'h3',
+              {
+                style: {
+                  margin: 0,
+                },
+              },
+              'Дать ещё времени'
+            ),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Добавить минут к сегодняшнему лимиту или поставить контроль на паузу.'
+            ),
+            (() => {
+              const f = J();
+              return h(
+                'div',
+                {
+                  class: 'col',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  U,
+                  f
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  btn('Добавить к лимиту', {
+                    icon: 'plus',
+                    cls: 'sm primary',
+                    onClick: () =>
+                      guard(async () => {
+                        await api.post('/parental/extend', {
+                          pin: f.value,
+                          minutes: +U.value,
+                        });
+                        m();
+                        toast('Время добавлено', '', 'success');
+                      }),
+                  }),
+                  btn('Пауза контроля', {
+                    icon: 'pause',
+                    cls: 'sm',
+                    onClick: () =>
+                      guard(async () => {
+                        await api.post('/parental/extend', {
+                          pin: f.value,
+                          minutes: +U.value,
+                          pause: true,
+                        });
+                        m();
+                      }),
+                  })
+                )
+              );
+            })()
+          )
+        ),
+        n()
+      );
+    }
+    function g() {
+      const F = structuredClone(D.config),
+        U = () =>
+          guard(async () => {
+            D = await api.put('/parental/config', {
+              token: l,
+              config: F,
+            });
+            l = D.token || l;
+            z();
+            toast('Сохранено', '', 'success');
+          }),
+        f = (q, y) => {
+          const H = input({
+            type: 'time',
+            value: q,
+            style: {
+              width: '104px',
+            },
+          });
+          H.addEventListener('change', () => y(H.value));
+          return H;
+        },
+        i = input({
+          placeholder: 'Имя программы, например roblox или steam',
+          onEnter: (q) => s(q),
+        }),
+        s = (q) => {
+          q = (q || '').trim().replace(/\.exe$/i, '');
+          q && !F.blockedApps.includes(q) && (F.blockedApps.push(q), (i.value = ''), u());
+        },
+        M = input({
+          placeholder: 'Сайт, например youtube.com',
+          onEnter: (q) => I(q),
+        }),
+        I = (q) => {
+          q = (q || '')
+            .trim()
+            .toLowerCase()
+            .replace(/^https?:\/\//, '')
+            .split('/')[0];
+          q && !F.blockedSites.includes(q) && (F.blockedSites.push(q), (M.value = ''), u());
+        };
+      function u() {
+        clear(
+          W,
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              toggle(F.enabled, (q) => {
+                F.enabled = q;
+              }),
+              h(
+                'b',
+                {
+                  class: 'grow',
+                },
+                'Родительский контроль включён'
+              ),
+              btn('Сохранить', {
+                icon: 'save',
+                cls: 'primary',
+                onClick: U,
+              }),
+              btn('Закрыть', {
+                icon: 'lock',
+                cls: 'sm',
+                onClick: () => {
+                  l = null;
+                  m();
+                },
+              })
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'grid c2',
+              style: {
+                alignItems: 'start',
+              },
+            },
+            h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  h(
+                    'h3',
+                    {
+                      class: 'grow',
+                      style: {
+                        margin: 0,
+                      },
+                    },
+                    'Когда можно'
+                  ),
+                  toggle(F.scheduleOn, (q) => {
+                    F.scheduleOn = q;
+                    u();
+                  })
+                ),
+                F.scheduleOn
+                  ? DAYS.map(([q, y]) => {
+                      const H = F.schedule[q];
+                      return h(
+                        'div',
+                        {
+                          class: 'set-row',
+                        },
+                        h(
+                          'b',
+                          {
+                            style: {
+                              width: '32px',
+                            },
+                          },
+                          y
+                        ),
+                        toggle(H.on, (Q) => {
+                          H.on = Q;
+                          u();
+                        }),
+                        H.on
+                          ? [
+                              h(
+                                'span',
+                                {
+                                  class: 'small muted',
+                                },
+                                'с'
+                              ),
+                              f(H.from, (Q) => (H.from = Q)),
+                              h(
+                                'span',
+                                {
+                                  class: 'small muted',
+                                },
+                                'до'
+                              ),
+                              f(H.to, (Q) => (H.to = Q)),
+                            ]
+                          : h(
+                              'span',
+                              {
+                                class: 'small muted grow',
+                              },
+                              'весь день нельзя'
+                            )
+                      );
+                    })
+                  : h(
+                      'div',
+                      {
+                        class: 'small muted',
+                      },
+                      'Без расписания — в любое время (с учётом дневного лимита).'
+                    )
+              ),
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h(
+                  'h3',
+                  {
+                    style: {
+                      margin: 0,
+                    },
+                  },
+                  'Сколько можно в день'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'set-row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                    },
+                    'Будни'
+                  ),
+                  select(MINUTES, F.dailyMinutes, (q) => {
+                    F.dailyMinutes = +q;
+                  })
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'set-row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                    },
+                    'Выходные',
+                    h(
+                      'div',
+                      {
+                        class: 'tiny muted',
+                      },
+                      '«без лимита» — как в будни'
+                    )
+                  ),
+                  select(MINUTES, F.weekendMinutes, (q) => {
+                    F.weekendMinutes = +q;
+                  })
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'set-row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                    },
+                    'Предупреждать за'
+                  ),
+                  select(
+                    [
+                      [0, 'не предупреждать'],
+                      [5, '5 минут'],
+                      [10, '10 минут'],
+                      [15, '15 минут'],
+                    ],
+                    F.warnMinutes,
+                    (q) => {
+                      F.warnMinutes = +q;
+                    }
+                  )
+                )
+              )
+            ),
+            h(
+              'div',
+              {
+                class: 'col',
+              },
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h(
+                  'h3',
+                  {
+                    style: {
+                      margin: 0,
+                    },
+                  },
+                  'Запрещённые программы'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  'Закрываются сразу при запуске.'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                    },
+                    i
+                  ),
+                  btn('Добавить', {
+                    cls: 'sm',
+                    icon: 'plus',
+                    onClick: () => s(i.value),
+                  })
+                ),
+                F.blockedApps.length
+                  ? h(
+                      'div',
+                      {
+                        class: 'row wrap',
+                        style: {
+                          gap: '6px',
+                        },
+                      },
+                      F.blockedApps.map((q) =>
+                        h(
+                          'span',
+                          {
+                            class: 'chip',
+                          },
+                          q,
+                          h(
+                            'span',
+                            {
+                              class: 'pc-x',
+                              onClick: () => {
+                                F.blockedApps = F.blockedApps.filter((y) => y !== q);
+                                u();
+                              },
+                            },
+                            '×'
+                          )
+                        )
+                      )
+                    )
+                  : null
+              ),
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h(
+                  'h3',
+                  {
+                    style: {
+                      margin: 0,
+                    },
+                  },
+                  'Запрещённые сайты'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'small muted',
+                  },
+                  'Блокируются во всех браузерах через системный файл hosts — после сохранения нажмите «Применить» (окно Windows).'
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row wrap',
+                    style: {
+                      gap: '6px',
+                    },
+                  },
+                  Object.entries(D.presets || {}).map(([q, y]) =>
+                    h(
+                      'span',
+                      {
+                        class: 'chip',
+                        onClick: () => {
+                          for (const H of y) if (!F.blockedSites.includes(H)) F.blockedSites.push(H);
+                          u();
+                        },
+                      },
+                      '+ ',
+                      q
+                    )
+                  )
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                    },
+                    M
+                  ),
+                  btn('Добавить', {
+                    cls: 'sm',
+                    icon: 'plus',
+                    onClick: () => I(M.value),
+                  })
+                ),
+                F.blockedSites.length
+                  ? h(
+                      'div',
+                      {
+                        class: 'row wrap',
+                        style: {
+                          gap: '6px',
+                          maxHeight: '160px',
+                          overflow: 'auto',
+                        },
+                      },
+                      F.blockedSites.map((q) =>
+                        h(
+                          'span',
+                          {
+                            class: 'chip',
+                          },
+                          q,
+                          h(
+                            'span',
+                            {
+                              class: 'pc-x',
+                              onClick: () => {
+                                F.blockedSites = F.blockedSites.filter((y) => y !== q);
+                                u();
+                              },
+                            },
+                            '×'
+                          )
+                        )
+                      )
+                    )
+                  : null,
+                btn('Применить блокировку сайтов', {
+                  icon: 'shield',
+                  cls: 'sm',
+                  onClick: () =>
+                    guard(async () => {
+                      await api.put('/parental/config', {
+                        token: l,
+                        config: F,
+                      });
+                      const q = await api.post('/parental/sites/apply', {
+                        token: l,
+                      });
+                      toast('Сайты заблокированы', 'Записей в hosts: ' + q.count, 'success');
+                    }),
+                })
+              ),
+              h(
+                'div',
+                {
+                  class: 'card col',
+                },
+                h(
+                  'h3',
+                  {
+                    style: {
+                      margin: 0,
+                    },
+                  },
+                  'Сменить PIN'
+                ),
+                (() => {
+                  const q = J('Старый'),
+                    y = J('Новый');
+                  return h(
+                    'div',
+                    {
+                      class: 'row',
+                    },
+                    q,
+                    y,
+                    btn('Сменить', {
+                      cls: 'sm',
+                      onClick: () =>
+                        guard(async () => {
+                          D = await api.post('/parental/pin', {
+                            oldPin: q.value,
+                            pin: y.value,
+                          });
+                          l = D.token;
+                          toast('PIN изменён', '', 'success');
+                        }),
+                    })
+                  );
+                })()
+              )
+            )
+          ),
+          n()
+        );
+      }
+      u();
+    }
+    async function m() {
+      D = await api.get('/parental' + (l ? '?token=' + l : '')).catch(() => D);
+      if (!D.unlocked) l = null;
+      z();
+    }
+    const x = api.on('parental.state', () => {
+        if (!l) m();
+      }),
+      interval = setInterval(() => {
+        if (!l) m();
+      }, 60000);
+    z();
+    this.destroy = () => {
+      x();
+      clearInterval(interval);
+    };
+  },
+};

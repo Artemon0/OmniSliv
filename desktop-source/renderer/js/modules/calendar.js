@@ -1,1 +1,945 @@
-const p0=E;(function(o,l){const O=E,D=o();while(!![]){try{const W=-parseInt(O(0x223))/0x1*(-parseInt(O(0x28f))/0x2)+parseInt(O(0x1f9))/0x3+-parseInt(O(0x298))/0x4+-parseInt(O(0x20d))/0x5*(parseInt(O(0x22a))/0x6)+parseInt(O(0x1f5))/0x7+-parseInt(O(0x269))/0x8*(parseInt(O(0x248))/0x9)+parseInt(O(0x24c))/0xa*(-parseInt(O(0x283))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xd3290));import{api}from'../api.js';import{h,clear,icon,btn,pageHead,seg,tabs,modal,field,input,toggle,confirmDialog,guard,toast}from'../ui.js';import{actionsEditor}from'../actions.js';function p(){const pI=['0j3qSngh0ldqU9c+','zgLZCgXHEq','yxbWzw5Kq2HPBgq','ywrK','y2fS','yxbWlxDPBMrVDW','0jRqSnc20ltrI9c5incZ0l7qTa','0jprGncW0ytqUnc60lG','0jFqSnc80lxrGTc60lG','mZaG0lZqUnc9','z3jVDW','mNb4','zgf0zq','zgv0ywLSCW','0khqVTcX0yVrGTc40lu','i2vJndG5oq','y2fSlwXHEw91Da','0kBqSTc10yi','C3vJy2vZCW','mu15zvr0BW','Dw5ZAgLMDa','AwnVBG','Bw9UDgHSEq','y2HLDNjVBI1YAwDODa','iokaLca','Cgf5','mti0otG2sg1LDMTk','0jZqSnga0yi','mYdrH9cW0yhqSa','Dg9mB2nHBgvtDhjPBMC','CM93ignHBc1HzW','D2STy29S','DgLUEsbTDxrLzcbTDc1Z','Dgv4DenVBNrLBNq','Bw9UDgG','C29YDa','BwfW','DMfSDwu','D2LKz2v0oM9Wzw4','y2HPCa','CM93ig1I','zxzLBNrZ','CM93','yxnZAwDU','0jiG0lZqVTc80lxqVDgcinc90ldrH9cW0lVqSa','z2v0qM91BMrPBMDdBgLLBNrszwn0','C3rHCNq','C2v0rNvSBfLLyxi','D2STzgf5','B3b0Aw9U','z2v0twLUDxrLCW','zNjVBq','D2vLA2X5','0j/qVIdqSDgd0ltqVDgp0lW','z2v0vgLTzq','D2STAg91CNm','nde4mZy1zujHwML1','BxqTCW','y29SB3i','BgvUz3rO','mtbrELDjBhi','BgLZDa','imk3ia','zxH0CMe','z2v0rgf5','0jZqSnc5','0k/qVDcY0ldrGngm','CgfKu3rHCNq','yw1VDw50','DhjPBq','D29YAW','BNvTzxjPyW','0jlqSTc10ltqUngc0luG0l3qSnc30llqSnc90lJqTq','D2STzxy','zgfPBhK','ChvZAa','y3vYCMvUDfrHCMDLDa','ywn0AxzL','zw5K','y2fSlwDYAwq','Dgv4DgfYzwe','0jZqTDgb0y/rHG','0j/qVTcY0ylqVTga','D2STC2HPzNq','Bwf4','0j3qVTcY0l7qTsdrGDc+0lhrI9gc0lJqTq','Dg9KyxK','B21UAq','0jRqSnc20ltrI9c5inc00lxqVDgm','ndbZwLHHCKW','zM9YrwfJAa','iZe0yJHHnG','CMvTAw5KzxjZ','0khqTDcZ0l7qTnc90y8','C2vSzwn0','y3jLyxrLzef0','z3jPzcbJmG','CM93ihDYyxa','y2f0y2G','DgL0Bgu','nsdqVnc40l0','C3bSAwnL','DgLUEsbTDxrLza','z2v0rgf0zq','y2fSzw5KyxiTCgX1CW','Bwf0y2G','zgf0zxrPBwuTBg9JywW','AM9ICW','0kpqTncW0lVqUngc0yWG0yhqVTcX0yVrGTc40lu/','zMLSDgvY','zMXVB3i','C3vTBwfYEq','C3rVCfbYB3bHz2f0Aw9U','y2fSlxbHEq','ywXS','nZm0mJG0mwLyB1bXvW','y2fSlxrVCa','D2vLA2vUza','y2fSlwnLBgW','BgfIzwW','0jRqVTc90lxrHG','AM9I','BM9Uzq','y3vYCMvUy3K','D2STzgf5CW','C3bSAxq','CMvWBgfJzq','mtq3odKXnKHdsez2yq','0jtqSTc+0lNqVDc+0lKG0lRqU9c40lOG0l/qVIdqTnc90y4G4Ocuinc90l7qSTc+0luG0yhqVTcX0yVrGTc40lu','0j7rGTc80lxqVDcW','y2XPzw50wq','0ktqTDcY0ydqSnc70yW','0j3qSnc30llqSnc90lJqTsdrGDc+0lhrI9gc0lJrJW','C21HBgWGzgLT','Bg9UzW','y2fSlwrHEq','ndK3otCYAKfPwLnv','C3r5Bgu','z2v0tw9UDgG','y2fSzw5KyxiTCMfUz2u','Dg9mB3DLCKnHC2u','ywXSrgf5','A2v5CW','y2fSzw5KyxiTzgf5CW','ChjPBwfYEq','D2vLA2rHExm','0khqVTcX0yVrGTc40y8G0yeG0l/qVTcY0ylqVTga0ldqVnc4inc4inc90ldqV9c+0lZqUnc90ldqVDc40y/qVnc4lcdrGncW0lhqVTgh0lJqTsdrGDc80lxqVDglinc4inc00l3qUcdqT9cW0ydqV9c70ldrGTgllIdqNDcW0l/qVTc80lJqVDcW0l3qUngpinc/0ydqUngf0l7qTngp0yiSinc00ldqTTc1inc10yhqU9c4inc+0lRqVDc+ingb0llrKDga0l3rG9gc0l4G0liG0ylrGnc10lKU','icJqU9c40yJqVDgp0y8P','z2v0','zgL2','mJiWChG','D2STDgL0Bgu','0j3qSnc/0l7qVnc90lJrGTgminc30la','Dg9mB2nHBgveyxrLu3rYAw5N','D2STywXSzgf5','zMLUza','oJaW','msdqTnc10l3rJa','zMXHDe1HCa','0jhqU9c40lBqSnc50yJqUnc1ide0inc00l3qTDc5','Bg9Hza','C3rVCMu','Aw52B2TL','y2fSyYG','C2v0sg91CNm','0jtqTDc50yhrGTcY0lJrJYdqV9ga0lGG0l3qSngb0ylrG9c/0lVqTDc90lJqUcdrGDc+0lhrI9gc0lJrJYaO0lFqSnc/0yprGDc6inc/0ydqVTcZ0ydqSnc80lWSinga0ldqSDc+0yFqTDc1inc/0ydqVTgb0ylrGncW0l3rGDgc0llqVUkaPIK','BMfTzq','i2vMndq0na','C2XPy2u','jsaTidrWEcK','msdqVDc10ltqTDc70y8','C2v0rgf0zq','C2v0','CgX1CW','0jRqSnc20ltrG9goinc90lxqTnc10lVrJG','y2fSlwfNlxbHEq','z3jVDYbLBgXPChnPCW','y29S','nZi3otCZnfHtsw9KqG','0l3qTDc00lxqUW','y2HLy2TLza','y2fYza','mty0mJe3nMfKAwHJCG','0kpqTncW0lVqUngc0yW','C3bHBG','0jRqSnc70lxqVDc00ldrGngm','BwvKAxvT','Chv0','z2v0rNvSBfLLyxi','EwvHCMX5','0j3qTDc00lxqU9gp','y2fSlwHLywq','0khqVTcX0yVrGTc40lKG0l3qTDgc','z2v0sg91CNm','0jRqSnc20ltrI9c5inc80lxrGDgp0yy','iZDJnwnMzG','C2HVCNq','0j7qUTgc0y/qSDga0yW','AgfZ','Aw5WDxq','0j3qVTgp0lhrGngm','C21HBgWGBxv0zwq','mta1BLfNsgDH','CMvWzwf0','CNuTuLu'];p=function(){return pI;};return p();}import{money,timesOn}from'../work.js';function E(o,l){const D=p();return E=function(W,J){W=W-0x1eb;let z=D[W];if(E['UntGQK']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['OHlKTr']=P,o=arguments,E['UntGQK']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['OHlKTr'](z),o[S]=z):z=j,z;},E(o,l);}import{mountWork,dayWork,shiftTitle,payTitle,payoutsIn,selectJob}from'./calendar-work.js';const MONTHS=[p0(0x252),p0(0x293),p0(0x22b),'Апрель',p0(0x251),'Июнь','Июль','Август','Сентябрь',p0(0x208),p0(0x20b),'Декабрь'],WD=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'],COLORS=[p0(0x206),'#3b82f6','#22c55e','#f59e0b',p0(0x2b7),p0(0x21f),p0(0x26b),'#64748b'],REMINDERS=[[0x0,p0(0x23c)],[0x5,p0(0x274)],[0xf,'15\x20мин'],[0x1e,p0(0x219)],[0x3c,'1\x20час'],[0xb4,p0(0x22c)],[0x5a0,p0(0x2ad)],[0x2760,p0(0x1ed)]],REPEAT=[['none','Не\x20повторять'],['daily',p0(0x268)],['weekdays',p0(0x245)],[p0(0x244),p0(0x1f1)],['monthly',p0(0x205)],['yearly',p0(0x216)]],pad=o=>String(o)[p0(0x253)](0x2,'0'),isoDate=o=>o[p0(0x1ff)]()+'-'+pad(o[p0(0x29a)]()+0x1)+'-'+pad(o[p0(0x277)]()),sameDay=(o,l)=>o['getFullYear']()===l['getFullYear']()&&o[p0(0x29a)]()===l[p0(0x29a)]()&&o['getDate']()===l[p0(0x277)](),startOfWeek=o=>{const p1=p0,l=new Date(o);return l[p1(0x2b4)](0x0,0x0,0x0,0x0),l['setDate'](l[p1(0x277)]()-(l[p1(0x250)]()+0x6)%0x7),l;};function occurrences(o,l,D){const p2=p0,W=new Date(o[p2(0x23e)]),J=o[p2(0x25e)]?new Date(o[p2(0x25e)])-W:0x36ee80,z=[];if(!o[p2(0x20e)]||o[p2(0x20e)]==='none'){if(W<=D&&W['getTime']()+J>=l[p2(0x246)]())z[p2(0x25b)]({'ev':o,'start':W,'end':new Date(W[p2(0x246)]()+J)});return z;}for(let P=new Date(l);P<=D;P[p2(0x1ee)](P[p2(0x277)]()+0x1)){if(P<new Date(W[p2(0x1ff)](),W['getMonth'](),W[p2(0x277)]()))continue;const n=P[p2(0x250)](),S=o[p2(0x20e)]===p2(0x25a)||o[p2(0x20e)]===p2(0x2a1)&&n>0x0&&n<0x6||o['repeat']===p2(0x244)&&n===W[p2(0x250)]()||o[p2(0x20e)]===p2(0x226)&&P[p2(0x277)]()===W['getDate']()||o['repeat']===p2(0x200)&&P['getDate']()===W[p2(0x277)]()&&P[p2(0x29a)]()===W['getMonth']();if(S){const j=new Date(P['getFullYear'](),P[p2(0x29a)](),P['getDate'](),W['getHours'](),W[p2(0x242)]());z[p2(0x25b)]({'ev':o,'start':j,'end':new Date(j[p2(0x246)]()+J)});}}return z;}function parseQuick(o){const p4=p0,l=new Date();let D=new Date(l['getFullYear'](),l['getMonth'](),l['getDate']()),W=null,J='\x20'+o+'\x20';const z=(S,j)=>{const p3=E,g=J[p3(0x279)](S);g&&(j(g),J=J[p3(0x28e)](g[0x0],'\x20'));};z(/\s(послезавтра)\s/i,()=>D[p4(0x1ee)](D['getDate']()+0x2)),z(/\s(завтра)\s/i,()=>D[p4(0x1ee)](D[p4(0x277)]()+0x1)),z(/\s(сегодня)\s/i,()=>{});const P={'понедельник':0x1,'вторник':0x2,'сред':0x3,'четверг':0x4,'пятниц':0x5,'суббот':0x6,'воскресень':0x0};z(/\s(?:в|во)?\s*(понедельник|вторник|среду|сред[ау]|четверг|пятницу|пятниц[ау]|субботу|суббот[ау]|воскресенье)\s/i,S=>{const p5=p4,j=Object[p5(0x29e)](P)[p5(0x2ab)](x=>S[0x1][p5(0x29c)]()['startsWith'](x)),g=(P[j]-D[p5(0x250)]()+0x7)%0x7||0x7;D['setDate'](D['getDate']()+g);}),z(/\s(\d{1,2})\.(\d{1,2})(?:\.(\d{2,4}))?\s/,S=>{const p6=p4,j=S[0x3]?S[0x3][p6(0x24b)]===0x2?0x7d0+ +S[0x3]:+S[0x3]:l['getFullYear']();D=new Date(j,+S[0x2]-0x1,+S[0x1]);if(!S[0x3]&&D<new Date(l['getFullYear'](),l[p6(0x29a)](),l[p6(0x277)]()))D[p6(0x23f)](j+0x1);}),z(/\s(?:через)\s+(\d+)\s*(дн|день|дня|дней|недел)/i,S=>D['setDate'](D[p4(0x277)]()+ +S[0x1]*(S[0x2]['startsWith'](p4(0x1f6))?0x7:0x1))),z(/\s(?:в\s*)?(\d{1,2})[:.](\d{2})\s/,S=>W=[+S[0x1],+S[0x2]]),z(/\sв\s(\d{1,2})\s?(?:час|ч)?\s/,S=>W=[+S[0x1],0x0]);const n=J[p4(0x28e)](/\s+/g,'\x20')[p4(0x255)]()||'Событие';if(W)D[p4(0x2b4)](W[0x0],W[0x1]);return{'title':n,'start':D,'allDay':!W};}let view=p0(0x232),cursor=new Date(),tab='cal';export default{async 'mount'(o){const p7=p0;let l=[];const D=[],W=h(p7(0x2a5)),J=h('h2',{'style':{'margin':0x0,'minWidth':p7(0x2a6)}}),z=h(p7(0x2a5),{'class':p7(0x1f4)}),P=input({'placeholder':'Быстро:\x20«Созвон\x20завтра\x20в\x2015:30»,\x20«ДР\x20мамы\x2012.05»,\x20«Спортзал\x20в\x20пятницу\x2019:00»','cls':p7(0x21a),'onEnter':async y=>{const p8=p7;if(!y[p8(0x255)]())return;const H=parseQuick(y),c={'title':H[p8(0x273)],'start':x(H[p8(0x23e)]),'end':x(new Date(H[p8(0x23e)]['getTime']()+0x36ee80)),'allDay':H['allDay'],'color':COLORS[0x0],'repeat':'none','reminders':H[p8(0x29d)]?[0x5a0]:[0xf],'notes':''};await guard(async()=>{const p9=p8;await api['store'][p9(0x1fe)](p9(0x239),c),P[p9(0x235)]='',await F(),toast('Событие\x20добавлено',c[p9(0x273)]+p9(0x228)+H[p9(0x23e)][p9(0x22d)](p9(0x20f),{'dateStyle':p9(0x1fd),'timeStyle':H[p9(0x29d)]?undefined:p9(0x207)}),p9(0x222));});}}),n=h(p7(0x2a5)),S=h(p7(0x2a5)),j=tabs([['cal',p7(0x1fc),p7(0x29f)],[p7(0x256),p7(0x217),p7(0x29b)]],tab,y=>m(y)),g=y=>{const pp=p7;if(y)selectJob(y);j[pp(0x1ef)](pp(0x256)),m(pp(0x256));};function m(y){const pE=p7;tab=y,n['style'][pE(0x211)]=y==='cal'?'':pE(0x28a),S[pE(0x299)][pE(0x211)]=y==='work'?'':pE(0x28a);if(y===pE(0x256))mountWork(S,{'jobs':D,'onChanged':()=>q()});}clear(o,pageHead(p7(0x29f),'Календарь',p7(0x2a2),[btn('Виджет\x20на\x20рабочий\x20стол',{'icon':p7(0x215),'onClick':()=>window[p7(0x267)][p7(0x2b2)](p7(0x236),'calendar')}),btn(p7(0x265),{'icon':p7(0x1f0),'cls':p7(0x2a0),'onClick':()=>{const po=p7;tab!==po(0x214)&&(j[po(0x1ef)](po(0x214)),m(po(0x214))),i();}})]),h(p7(0x2a5),{'class':'mb'},j),n,S),n[p7(0x299)][p7(0x211)]=tab===p7(0x214)?'':p7(0x28a),S['style'][p7(0x211)]=tab==='work'?'':p7(0x28a),clear(n,h(p7(0x2a5),{'class':p7(0x238)},icon('sparkles'),P),h(p7(0x2a5),{'class':p7(0x220)},h(p7(0x2a5),{'class':p7(0x1f8)},h(p7(0x2a5),{'class':p7(0x238)},btn('',{'icon':'chevron-left','cls':p7(0x225),'onClick':()=>X(-0x1)}),btn(p7(0x26d),{'onClick':()=>{cursor=new Date(),q();}}),btn('',{'icon':p7(0x227),'cls':p7(0x225),'onClick':()=>X(0x1)}),J,h('div',{'class':'grow'}),seg([[p7(0x232),p7(0x261)],['week',p7(0x201)]],view,y=>{view=y,q();})),W),h('div',{'class':p7(0x1f8)},h('h3',p7(0x2af)),z)));const x=y=>isoDate(y)+'T'+pad(y[p7(0x204)]())+':'+pad(y['getMinutes']()),X=y=>{const pl=p7;if(view===pl(0x232))cursor=new Date(cursor[pl(0x1ff)](),cursor[pl(0x29a)]()+y,0x1);else cursor=new Date(cursor['getTime']()+y*0x7*0x5265c00);q();};async function F(){const pD=p7,[y,H]=await Promise[pD(0x282)]([api['store'][pD(0x24d)](pD(0x239))[pD(0x272)](()=>[]),api[pD(0x2b1)]['list'](pD(0x27b))[pD(0x272)](()=>[])]);l=y,D[pD(0x275)](0x0,D['length'],...H[pD(0x233)]((c,Q)=>(c['createdAt']||0x0)-(Q[pD(0x26f)]||0x0))),q(),m(tab);}const U=y=>{const pW=p7,H=dayWork(D,y);return H[pW(0x24b)]?h(pW(0x2a5),{'class':'cal-shifts'},H[pW(0x234)](c=>h('span',{'class':['cal-shift',c['extra']&&pW(0x24f)],'style':{'--c':c[pW(0x289)][pW(0x24a)]},'title':shiftTitle(c['job'],y)+(c['extra']?pW(0x2a3):''),'onClick':Q=>{const pJ=pW;Q[pJ(0x280)](),g(c[pJ(0x289)]['id']);}}))):null;},f=y=>h(p7(0x2a5),{'class':p7(0x281),'style':{'--c':y[p7(0x289)][p7(0x24a)]},'title':payTitle(y),'onClick':H=>{const pz=p7;H[pz(0x280)](),g(y['job']['id']);}},icon('banknote',0xb),h(p7(0x1fb),'+'+money(y[p7(0x254)],y['job']['pay']?.['currency'])));function i(y,H){const pP=p7,c=!y,Q=H||new Date();if(!y){const N=new Date(Q);if(!H)N['setHours'](N['getHours']()+0x1,0x0,0x0,0x0);else N[pP(0x2b4)](0x9,0x0,0x0,0x0);y={'title':'','start':x(N),'end':x(new Date(N[pP(0x246)]()+0x36ee80)),'allDay':![],'color':COLORS[0x0],'repeat':pP(0x28a),'reminders':[0xf],'notes':'','actions':[]};}y=structuredClone(y);const r=input({'value':y['title'],'placeholder':pP(0x294)}),K=input({'type':pP(0x27a),'value':y['start']['slice'](0x0,0x10)}),Z=input({'type':pP(0x27a),'value':(y[pP(0x25e)]||y[pP(0x23e)])[pP(0x1eb)](0x0,0x10)}),Y=toggle(y[pP(0x29d)]),G=h('select',{'class':pP(0x26e)},REPEAT[pP(0x234)](([k,B])=>h(pP(0x241),{'value':k,'selected':k===y[pP(0x20e)]},B))),t=new Set(y[pP(0x26c)]||[]),A=h(pP(0x2a5),{'class':pP(0x271)}),v=()=>clear(A,REMINDERS[pP(0x234)](([k,B])=>h(pP(0x1fb),{'class':[pP(0x237),t['has'](k)&&pP(0x25d)],'onClick':()=>{const pn=pP;t[pn(0x209)](k)?t['delete'](k):t[pn(0x213)](k),v();}},B)));v();let V=y[pP(0x24a)]||COLORS[0x0];const a=h('div',{'class':pP(0x23a)}),d=()=>clear(a,COLORS[pP(0x234)](k=>h('span',{'class':'swatch','style':{'background':k,'outline':k===V?'2px\x20solid\x20var(--text)':'none','outlineOffset':pP(0x21b)},'onClick':()=>{V=k,d();}})));d();const C=h(pP(0x260),{'class':pP(0x20a),'rows':0x3,'placeholder':pP(0x218),'value':y['notes']||''}),L=actionsEditor(y['actions']||[],{'compact':!![]}),w=h(pP(0x21d),h(pP(0x27f),{'class':pP(0x295),'style':{'cursor':'pointer'}},pP(0x2b5)),h(pP(0x2a5),{'class':pP(0x249)},L)),R=[{'label':pP(0x291)}];if(!c)R[pP(0x224)]({'label':pP(0x1fa),'danger':!![],'onClick':async()=>{const pS=pP;if(!await confirmDialog(pS(0x27c),{'danger':!![]}))return![];await api[pS(0x2b1)]['del']('events',y['id']),await F();}});R[pP(0x25b)]({'label':'Сохранить','primary':!![],'onClick':async()=>{const pj=pP;if(!r[pj(0x235)]['trim']())throw new Error(pj(0x258));Object['assign'](y,{'title':r[pj(0x235)][pj(0x255)](),'start':K[pj(0x235)],'end':Z[pj(0x235)]||K[pj(0x235)],'allDay':Y['input'][pj(0x1f7)],'repeat':G['value'],'reminders':[...t],'color':V,'notes':C['value'],'actions':L[pj(0x2a4)]()}),await api[pj(0x2b1)][pj(0x1fe)]('events',y),await F();}}),modal({'title':c?'Новое\x20событие':pP(0x21e),'icon':pP(0x278),'wide':!![],'actions':R,'body':[r,h(pP(0x2a5),{'class':pP(0x270)},field(pP(0x210),K),field(pP(0x288),Z)),h(pP(0x2a5),{'class':'row'},h(pP(0x287),{'class':pP(0x23a)},Y,'Весь\x20день'),h('div',{'class':pP(0x21a)}),field(pP(0x262),G)),field(pP(0x2a8),A),field(pP(0x221),a),C,w]});}function s(y){const pg=p7;return h(pg(0x2a5),{'class':'cal-ev','style':{'--c':y['ev'][pg(0x24a)]||COLORS[0x0]},'title':y['ev']['title'],'onClick':H=>{const pm=pg;H[pm(0x280)](),i(y['ev']);}},y['ev'][pg(0x29d)]?'':h('b',pad(y['start'][pg(0x204)]())+':'+pad(y[pg(0x23e)]['getMinutes']())+'\x20'),y['ev'][pg(0x273)],y['ev']['repeat']&&y['ev'][pg(0x20e)]!==pg(0x28a)?icon(pg(0x20e),0xa):null);}function M(){const px=p7,y=new Date(cursor[px(0x1ff)](),cursor[px(0x29a)](),0x1),H=startOfWeek(y),c=new Date(H[px(0x246)]()+0x2a*0x5265c00-0x1),Q=l[px(0x2ae)](Y=>occurrences(Y,H,c)),r=payoutsIn(D,H,c);J[px(0x231)]=MONTHS[cursor[px(0x29a)]()]+'\x20'+cursor[px(0x1ff)]();const K=new Date(),Z=[];for(let Y=0x0;Y<0x2a;Y++){const G=new Date(H[px(0x1ff)](),H['getMonth'](),H['getDate']()+Y),t=Q[px(0x27d)](V=>sameDay(V[px(0x23e)],G))[px(0x233)]((V,C)=>V[px(0x23e)]-C['start']),A=r['filter'](V=>sameDay(V[px(0x21c)],G)),v=Math[px(0x264)](0x1,0x4-A[px(0x24b)]);Z[px(0x25b)](h('div',{'class':[px(0x286),G[px(0x29a)]()!==cursor[px(0x29a)]()&&'other',sameDay(G,K)&&px(0x266),(G['getDay']()===0x0||G['getDay']()===0x6)&&px(0x285)],'onDblclick':()=>i(null,G)},h(px(0x2a5),{'class':px(0x284)},h(px(0x2a5),{'class':px(0x297)},G['getDate']()),U(G)),A[px(0x234)](f),t[px(0x1eb)](0x0,v)[px(0x234)](s),t['length']>v?h('div',{'class':px(0x276)},'ещё\x20'+(t[px(0x24b)]-v)):null));}clear(W,h('div',{'class':px(0x202)},WD[px(0x234)](V=>h(px(0x2a5),V))),h(px(0x2a5),{'class':px(0x25f)},Z),h('div',{'class':px(0x230)},px(0x290)));}function I(){const pX=p7,y=startOfWeek(cursor),H=new Date(y[pX(0x246)]()+0x7*0x5265c00-0x1);J[pX(0x231)]=y[pX(0x2a9)](pX(0x20f),{'day':'numeric','month':pX(0x207)})+'\x20—\x20'+H[pX(0x2a9)]('ru-RU',{'day':pX(0x257),'month':pX(0x207),'year':'numeric'});const c=l[pX(0x2ae)](K=>occurrences(K,y,H)),Q=payoutsIn(D,y,H),r=[];for(let K=0x0;K<0x7;K++){const Z=new Date(y[pX(0x1ff)](),y[pX(0x29a)](),y['getDate']()+K),Y=c['filter'](A=>sameDay(A['start'],Z)),G=h('div',{'class':pX(0x22f),'onDblclick':A=>{const pF=pX,v=A[pF(0x25c)][pF(0x23d)](),V=Math[pF(0x27e)]((A[pF(0x292)]-v['top'])/v['height']*0x18),a=new Date(Z);a[pF(0x2b4)](V,0x0,0x0,0x0),i(null,a);}}),t=dayWork(D,Z)[pX(0x234)](A=>({...A,'t':timesOn(A[pX(0x289)],Z)}))['filter'](A=>A['t'][pX(0x243)]&&A['t']['to']);t[pX(0x26a)]((A,v)=>{const pU=pX,{from:V,to:C}=A['t'],[L,w]=[V,C][pU(0x234)](B=>{const pf=pU,[e,T]=B[pf(0x28d)](':')[pf(0x234)](Number);return e*0x3c+(T||0x0);}),R=L/0x5a0*0x64,N=(w>L?w:0x5a0)/0x5a0*0x64,k=t[pU(0x24b)];G['appendChild'](h(pU(0x2a5),{'class':[pU(0x263),A[pU(0x24f)]&&'extra'],'style':{'--c':A[pU(0x289)]['color'],'top':R+'%','height':N-R+'%','left':pU(0x2b3)+v*0x64/k+'%\x20+\x202px)','width':pU(0x2b3)+0x64/k+pU(0x1ec)},'title':shiftTitle(A[pU(0x289)],Z),'onDblclick':B=>B['stopPropagation'](),'onClick':()=>g(A[pU(0x289)]['id'])},h(pU(0x1fb),A[pU(0x289)][pU(0x2b6)]+'\x20'+V+'–'+C)));});for(const A of Y){if(A['ev']['allDay'])continue;const v=(A[pX(0x23e)][pX(0x204)]()*0x3c+A[pX(0x23e)][pX(0x242)]())/0x5a0*0x64,V=Math[pX(0x264)](2.2,(A['end']-A[pX(0x23e)])/0x5265c00*0x64),a=s(A);a['classList']['add'](pX(0x259)),Object[pX(0x23b)](a[pX(0x299)],{'top':v+'%','height':V+'%'}),G[pX(0x212)](a);}r['push'](h('div',{'class':[pX(0x240),sameDay(Z,new Date())&&pX(0x266)]},h(pX(0x2a5),{'class':pX(0x2a7)},WD[K]+'\x20'+Z[pX(0x277)](),U(Z)),h(pX(0x2a5),{'class':pX(0x2aa)},Q[pX(0x27d)](C=>sameDay(C[pX(0x21c)],Z))['map'](f),Y['filter'](C=>C['ev']['allDay'])[pX(0x234)](s)),G));}clear(W,h(pX(0x2a5),{'class':'wk'},h(pX(0x2a5),{'class':pX(0x247)},Array[pX(0x243)]({'length':0x18},(C,L)=>h(pX(0x2a5),pad(L)+pX(0x2ac)))),h(pX(0x2a5),{'class':pX(0x28c)},r)));}function u(){const pi=p7,y=new Date();y[pi(0x2b4)](0x0,0x0,0x0,0x0);const H=new Date(y[pi(0x246)]()+0xe*0x5265c00),c=l[pi(0x2ae)](K=>occurrences(K,y,H)),Q=[...c,...payoutsIn(D,y,H)['map'](K=>({'pay':K,'start':K['date']}))]['sort']((K,Z)=>K['start']-Z[pi(0x23e)]||(K[pi(0x229)]?-0x1:0x1));if(!Q[pi(0x24b)])return clear(z,h('div',{'class':'muted\x20small'},pi(0x203)));let r='';clear(z,Q[pi(0x234)](K=>{const ps=pi,Z=K[ps(0x23e)]['toDateString'](),Y=Z!==r?h(ps(0x2a5),{'class':'small\x20dim\x20mt-s'},sameDay(K[ps(0x23e)],new Date())?'Сегодня':K[ps(0x23e)][ps(0x2a9)](ps(0x20f),{'weekday':ps(0x296),'day':ps(0x257),'month':ps(0x296)})):null;r=Z;if(K[ps(0x229)])return[Y,h(ps(0x2a5),{'class':'row\x20cal-ag','title':payTitle(K['pay']),'onClick':()=>g(K[ps(0x229)][ps(0x289)]['id'])},h(ps(0x1fb),{'class':ps(0x1f2),'style':{'color':K[ps(0x229)][ps(0x289)][ps(0x24a)]}},icon('banknote',0xe)),h(ps(0x1fb),{'class':ps(0x1f3)},K[ps(0x229)][ps(0x287)]+ps(0x24e)+K[ps(0x229)][ps(0x289)][ps(0x2b6)]),h('b',{'class':'small\x20cal-ag-sum'},'+'+money(K['pay'][ps(0x254)],K['pay'][ps(0x289)][ps(0x229)]?.[ps(0x28b)])))];return[Y,h('div',{'class':ps(0x22e),'onClick':()=>i(K['ev'])},h(ps(0x1fb),{'class':'color-dot','style':{'background':K['ev']['color']}}),h(ps(0x1fb),{'class':ps(0x1f3)},K['ev']['title']),h('span',{'class':ps(0x20c)},K['ev']['allDay']?'весь\x20день':pad(K['start'][ps(0x204)]())+':'+pad(K[ps(0x23e)]['getMinutes']())))];}));}function q(){view==='month'?M():I(),u();}this[p7(0x2b0)]=F,await F();},'show'(){const pM=p0;this[pM(0x2b0)]?.();}};
+import { api } from '../api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  pageHead,
+  seg,
+  tabs,
+  modal,
+  field,
+  input,
+  toggle,
+  confirmDialog,
+  guard,
+  toast,
+} from '../ui.js';
+import { actionsEditor } from '../actions.js';
+import { money, timesOn } from '../work.js';
+import { mountWork, dayWork, shiftTitle, payTitle, payoutsIn, selectJob } from './calendar-work.js';
+const MONTHS = [
+    'Январь',
+    'Февраль',
+    'Март',
+    'Апрель',
+    'Май',
+    'Июнь',
+    'Июль',
+    'Август',
+    'Сентябрь',
+    'Октябрь',
+    'Ноябрь',
+    'Декабрь',
+  ],
+  WD = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'],
+  COLORS = ['#7c5cff', '#3b82f6', '#22c55e', '#f59e0b', '#ef4444', '#ec4899', '#14b8a6', '#64748b'],
+  REMINDERS = [
+    [0, 'В момент начала'],
+    [5, '5 мин'],
+    [15, '15 мин'],
+    [30, '30 мин'],
+    [60, '1 час'],
+    [180, '3 часа'],
+    [1440, '1 день'],
+    [10080, '1 неделя'],
+  ],
+  REPEAT = [
+    ['none', 'Не повторять'],
+    ['daily', 'Каждый день'],
+    ['weekdays', 'По будням'],
+    ['weekly', 'Каждую неделю'],
+    ['monthly', 'Каждый месяц'],
+    ['yearly', 'Каждый год'],
+  ],
+  pad = (o) => String(o).padStart(2, '0'),
+  isoDate = (o) => o.getFullYear() + '-' + pad(o.getMonth() + 1) + '-' + pad(o.getDate()),
+  sameDay = (o, l) =>
+    o.getFullYear() === l.getFullYear() && o.getMonth() === l.getMonth() && o.getDate() === l.getDate(),
+  startOfWeek = (o) => {
+    const date = new Date(o);
+    date.setHours(0, 0, 0, 0);
+    date.setDate(date.getDate() - ((date.getDay() + 6) % 7));
+    return date;
+  };
+function occurrences(o, l, D) {
+  const date = new Date(o.start),
+    J = o.end ? new Date(o.end) - date : 3600000,
+    z = [];
+  if (!o.repeat || o.repeat === 'none') {
+    if (date <= D && date.getTime() + J >= l.getTime())
+      z.push({
+        ev: o,
+        start: date,
+        end: new Date(date.getTime() + J),
+      });
+    return z;
+  }
+  for (let date2 = new Date(l); date2 <= D; date2.setDate(date2.getDate() + 1)) {
+    if (date2 < new Date(date.getFullYear(), date.getMonth(), date.getDate())) continue;
+    const n = date2.getDay(),
+      S =
+        o.repeat === 'daily' ||
+        (o.repeat === 'weekdays' && n > 0 && n < 6) ||
+        (o.repeat === 'weekly' && n === date.getDay()) ||
+        (o.repeat === 'monthly' && date2.getDate() === date.getDate()) ||
+        (o.repeat === 'yearly' &&
+          date2.getDate() === date.getDate() &&
+          date2.getMonth() === date.getMonth());
+    if (S) {
+      const date3 = new Date(
+        date2.getFullYear(),
+        date2.getMonth(),
+        date2.getDate(),
+        date.getHours(),
+        date.getMinutes()
+      );
+      z.push({
+        ev: o,
+        start: date3,
+        end: new Date(date3.getTime() + J),
+      });
+    }
+  }
+  return z;
+}
+function parseQuick(o) {
+  const date = new Date();
+  let date2 = new Date(date.getFullYear(), date.getMonth(), date.getDate()),
+    W = null,
+    J = ' ' + o + ' ';
+  const z = (S, j) => {
+    const g = J.match(S);
+    g && (j(g), (J = J.replace(g[0], ' ')));
+  };
+  z(/\s(послезавтра)\s/i, () => date2.setDate(date2.getDate() + 2));
+  z(/\s(завтра)\s/i, () => date2.setDate(date2.getDate() + 1));
+  z(/\s(сегодня)\s/i, () => {});
+  const P = {
+    понедельник: 1,
+    вторник: 2,
+    сред: 3,
+    четверг: 4,
+    пятниц: 5,
+    суббот: 6,
+    воскресень: 0,
+  };
+  z(
+    /\s(?:в|во)?\s*(понедельник|вторник|среду|сред[ау]|четверг|пятницу|пятниц[ау]|субботу|суббот[ау]|воскресенье)\s/i,
+    (S) => {
+      const j = Object.keys(P).find((x) => S[1].toLowerCase().startsWith(x)),
+        g = (P[j] - date2.getDay() + 7) % 7 || 7;
+      date2.setDate(date2.getDate() + g);
+    }
+  );
+  z(/\s(\d{1,2})\.(\d{1,2})(?:\.(\d{2,4}))?\s/, (S) => {
+    const j = S[3] ? (S[3].length === 2 ? 2000 + +S[3] : +S[3]) : date.getFullYear();
+    date2 = new Date(j, +S[2] - 1, +S[1]);
+    if (!S[3] && date2 < new Date(date.getFullYear(), date.getMonth(), date.getDate()))
+      date2.setFullYear(j + 1);
+  });
+  z(/\s(?:через)\s+(\d+)\s*(дн|день|дня|дней|недел)/i, (S) =>
+    date2.setDate(date2.getDate() + +S[1] * (S[2].startsWith('недел') ? 7 : 1))
+  );
+  z(/\s(?:в\s*)?(\d{1,2})[:.](\d{2})\s/, (S) => (W = [+S[1], +S[2]]));
+  z(/\sв\s(\d{1,2})\s?(?:час|ч)?\s/, (S) => (W = [+S[1], 0]));
+  const n = J.replace(/\s+/g, ' ').trim() || 'Событие';
+  if (W) date2.setHours(W[0], W[1]);
+  return {
+    title: n,
+    start: date2,
+    allDay: !W,
+  };
+}
+let view = 'month',
+  cursor = new Date(),
+  tab = 'cal';
+export default {
+  async mount(root) {
+    let l = [];
+    const D = [],
+      W = h('div'),
+      J = h('h2', {
+        style: {
+          margin: 0,
+          minWidth: '220px',
+        },
+      }),
+      z = h('div', {
+        class: 'col',
+      }),
+      P = input({
+        placeholder: 'Быстро: «Созвон завтра в 15:30», «ДР мамы 12.05», «Спортзал в пятницу 19:00»',
+        cls: 'grow',
+        onEnter: async (y) => {
+          if (!y.trim()) return;
+          const H = parseQuick(y),
+            c = {
+              title: H.title,
+              start: x(H.start),
+              end: x(new Date(H.start.getTime() + 3600000)),
+              allDay: H.allDay,
+              color: COLORS[0],
+              repeat: 'none',
+              reminders: H.allDay ? [1440] : [15],
+              notes: '',
+            };
+          await guard(async () => {
+            await api.store.put('events', c);
+            P.value = '';
+            await F();
+            toast(
+              'Событие добавлено',
+              c.title +
+                ' — ' +
+                H.start.toLocaleString('ru-RU', {
+                  dateStyle: 'medium',
+                  timeStyle: H.allDay ? undefined : 'short',
+                }),
+              'success'
+            );
+          });
+        },
+      }),
+      n = h('div'),
+      S = h('div'),
+      j = tabs(
+        [
+          ['cal', 'Календарь', 'calendar-days'],
+          ['work', 'Графики', 'calendar-range'],
+        ],
+        tab,
+        (y) => m(y)
+      ),
+      g = (y) => {
+        if (y) selectJob(y);
+        j.set('work');
+        m('work');
+      };
+    function m(y) {
+      tab = y;
+      n.style.display = y === 'cal' ? '' : 'none';
+      S.style.display = y === 'work' ? '' : 'none';
+      if (y === 'work')
+        mountWork(S, {
+          jobs: D,
+          onChanged: () => q(),
+        });
+    }
+    clear(
+      root,
+      pageHead(
+        'calendar-days',
+        'Календарь',
+        'События с повторами и напоминаниями, рабочие смены и дни зарплаты. Напоминания приходят, даже если окно свёрнуто в трей.',
+        [
+          btn('Виджет на рабочий стол', {
+            icon: 'app-window',
+            onClick: () => window.omni.invoke('widget:open', 'calendar'),
+          }),
+          btn('Новое событие', {
+            icon: 'plus',
+            cls: 'primary',
+            onClick: () => {
+              tab !== 'cal' && (j.set('cal'), m('cal'));
+              i();
+            },
+          }),
+        ]
+      ),
+      h(
+        'div',
+        {
+          class: 'mb',
+        },
+        j
+      ),
+      n,
+      S
+    );
+    n.style.display = tab === 'cal' ? '' : 'none';
+    S.style.display = tab === 'work' ? '' : 'none';
+    clear(
+      n,
+      h(
+        'div',
+        {
+          class: 'row mb',
+        },
+        icon('sparkles'),
+        P
+      ),
+      h(
+        'div',
+        {
+          class: 'cal-layout',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h(
+            'div',
+            {
+              class: 'row mb',
+            },
+            btn('', {
+              icon: 'chevron-left',
+              cls: 'icon',
+              onClick: () => X(-1),
+            }),
+            btn('Сегодня', {
+              onClick: () => {
+                cursor = new Date();
+                q();
+              },
+            }),
+            btn('', {
+              icon: 'chevron-right',
+              cls: 'icon',
+              onClick: () => X(1),
+            }),
+            J,
+            h('div', {
+              class: 'grow',
+            }),
+            seg(
+              [
+                ['month', 'Месяц'],
+                ['week', 'Неделя'],
+              ],
+              view,
+              (y) => {
+                view = y;
+                q();
+              }
+            )
+          ),
+          W
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h('h3', 'Ближайшие 14 дней'),
+          z
+        )
+      )
+    );
+    const x = (y) => isoDate(y) + 'T' + pad(y.getHours()) + ':' + pad(y.getMinutes()),
+      X = (y) => {
+        if (view === 'month') cursor = new Date(cursor.getFullYear(), cursor.getMonth() + y, 1);
+        else cursor = new Date(cursor.getTime() + y * 7 * 86400000);
+        q();
+      };
+    async function F() {
+      const [y, H] = await Promise.all([
+        api.store.list('events').catch(() => []),
+        api.store.list('jobs').catch(() => []),
+      ]);
+      l = y;
+      D.splice(0, D.length, ...H.sort((left, right) => (left.createdAt || 0) - (right.createdAt || 0)));
+      q();
+      m(tab);
+    }
+    const U = (y) => {
+        const H = dayWork(D, y);
+        return H.length
+          ? h(
+              'div',
+              {
+                class: 'cal-shifts',
+              },
+              H.map((c) =>
+                h('span', {
+                  class: ['cal-shift', c.extra && 'extra'],
+                  style: {
+                    '--c': c.job.color,
+                  },
+                  title: shiftTitle(c.job, y) + (c.extra ? ' (лишняя)' : ''),
+                  onClick: (event) => {
+                    event.stopPropagation();
+                    g(c.job.id);
+                  },
+                })
+              )
+            )
+          : null;
+      },
+      f = (y) =>
+        h(
+          'div',
+          {
+            class: 'cal-pay',
+            style: {
+              '--c': y.job.color,
+            },
+            title: payTitle(y),
+            onClick: (event) => {
+              event.stopPropagation();
+              g(y.job.id);
+            },
+          },
+          icon('banknote', 11),
+          h('span', '+' + money(y.amount, y.job.pay?.currency))
+        );
+    function i(y, H) {
+      const c = !y,
+        Q = H || new Date();
+      if (!y) {
+        const date = new Date(Q);
+        if (!H) date.setHours(date.getHours() + 1, 0, 0, 0);
+        else date.setHours(9, 0, 0, 0);
+        y = {
+          title: '',
+          start: x(date),
+          end: x(new Date(date.getTime() + 3600000)),
+          allDay: false,
+          color: COLORS[0],
+          repeat: 'none',
+          reminders: [15],
+          notes: '',
+          actions: [],
+        };
+      }
+      y = structuredClone(y);
+      const r = input({
+          value: y.title,
+          placeholder: 'Название события',
+        }),
+        K = input({
+          type: 'datetime-local',
+          value: y.start.slice(0, 16),
+        }),
+        Z = input({
+          type: 'datetime-local',
+          value: (y.end || y.start).slice(0, 16),
+        }),
+        Y = toggle(y.allDay),
+        G = h(
+          'select',
+          {
+            class: 'select',
+          },
+          REPEAT.map(([k, B]) =>
+            h(
+              'option',
+              {
+                value: k,
+                selected: k === y.repeat,
+              },
+              B
+            )
+          )
+        ),
+        t = new Set(y.reminders || []),
+        A = h('div', {
+          class: 'row wrap',
+        }),
+        v = () =>
+          clear(
+            A,
+            REMINDERS.map(([k, B]) =>
+              h(
+                'span',
+                {
+                  class: ['chip', t.has(k) && 'active'],
+                  onClick: () => {
+                    t.has(k) ? t.delete(k) : t.add(k);
+                    v();
+                  },
+                },
+                B
+              )
+            )
+          );
+      v();
+      let V = y.color || COLORS[0];
+      const a = h('div', {
+          class: 'row',
+        }),
+        d = () =>
+          clear(
+            a,
+            COLORS.map((k) =>
+              h('span', {
+                class: 'swatch',
+                style: {
+                  background: k,
+                  outline: k === V ? '2px solid var(--text)' : 'none',
+                  outlineOffset: '2px',
+                },
+                onClick: () => {
+                  V = k;
+                  d();
+                },
+              })
+            )
+          );
+      d();
+      const C = h('textarea', {
+          class: 'input',
+          rows: 3,
+          placeholder: 'Заметки',
+          value: y.notes || '',
+        }),
+        L = actionsEditor(y.actions || [], {
+          compact: true,
+        }),
+        w = h(
+          'details',
+          h(
+            'summary',
+            {
+              class: 'small dim',
+              style: {
+                cursor: 'pointer',
+              },
+            },
+            'Действия при наступлении события (запуск программ, рабочее пространство…)'
+          ),
+          h(
+            'div',
+            {
+              class: 'mt-s',
+            },
+            L
+          )
+        ),
+        R = [
+          {
+            label: 'Отмена',
+          },
+        ];
+      if (!c)
+        R.unshift({
+          label: 'Удалить',
+          danger: true,
+          onClick: async () => {
+            if (
+              !(await confirmDialog('Удалить событие?', {
+                danger: true,
+              }))
+            )
+              return false;
+            await api.store.del('events', y.id);
+            await F();
+          },
+        });
+      R.push({
+        label: 'Сохранить',
+        primary: true,
+        onClick: async () => {
+          if (!r.value.trim()) throw new Error('Введите название');
+          Object.assign(y, {
+            title: r.value.trim(),
+            start: K.value,
+            end: Z.value || K.value,
+            allDay: Y.input.checked,
+            repeat: G.value,
+            reminders: [...t],
+            color: V,
+            notes: C.value,
+            actions: L.get(),
+          });
+          await api.store.put('events', y);
+          await F();
+        },
+      });
+      modal({
+        title: c ? 'Новое событие' : 'Событие',
+        icon: 'calendar-plus',
+        wide: true,
+        actions: R,
+        body: [
+          r,
+          h(
+            'div',
+            {
+              class: 'grid c2',
+            },
+            field('Начало', K),
+            field('Конец', Z)
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            h(
+              'label',
+              {
+                class: 'row',
+              },
+              Y,
+              'Весь день'
+            ),
+            h('div', {
+              class: 'grow',
+            }),
+            field('Повтор', G)
+          ),
+          field('Напомнить за', A),
+          field('Цвет', a),
+          C,
+          w,
+        ],
+      });
+    }
+    function s(y) {
+      return h(
+        'div',
+        {
+          class: 'cal-ev',
+          style: {
+            '--c': y.ev.color || COLORS[0],
+          },
+          title: y.ev.title,
+          onClick: (event) => {
+            event.stopPropagation();
+            i(y.ev);
+          },
+        },
+        y.ev.allDay ? '' : h('b', pad(y.start.getHours()) + ':' + pad(y.start.getMinutes()) + ' '),
+        y.ev.title,
+        y.ev.repeat && y.ev.repeat !== 'none' ? icon('repeat', 10) : null
+      );
+    }
+    function M() {
+      const date = new Date(cursor.getFullYear(), cursor.getMonth(), 1),
+        H = startOfWeek(date),
+        date2 = new Date(H.getTime() + 42 * 86400000 - 1),
+        Q = l.flatMap((Y) => occurrences(Y, H, date2)),
+        r = payoutsIn(D, H, date2);
+      J.textContent = MONTHS[cursor.getMonth()] + ' ' + cursor.getFullYear();
+      const date3 = new Date(),
+        Z = [];
+      for (let Y = 0; Y < 42; Y++) {
+        const date4 = new Date(H.getFullYear(), H.getMonth(), H.getDate() + Y),
+          t = Q.filter((V) => sameDay(V.start, date4)).sort((left, right) => left.start - right.start),
+          A = r.filter((V) => sameDay(V.date, date4)),
+          v = Math.max(1, 4 - A.length);
+        Z.push(
+          h(
+            'div',
+            {
+              class: [
+                'cal-cell',
+                date4.getMonth() !== cursor.getMonth() && 'other',
+                sameDay(date4, date3) && 'today',
+                (date4.getDay() === 0 || date4.getDay() === 6) && 'weekend',
+              ],
+              onDblclick: () => i(null, date4),
+            },
+            h(
+              'div',
+              {
+                class: 'cal-top',
+              },
+              h(
+                'div',
+                {
+                  class: 'cal-day',
+                },
+                date4.getDate()
+              ),
+              U(date4)
+            ),
+            A.map(f),
+            t.slice(0, v).map(s),
+            t.length > v
+              ? h(
+                  'div',
+                  {
+                    class: 'tiny muted',
+                  },
+                  'ещё ' + (t.length - v)
+                )
+              : null
+          )
+        );
+      }
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'cal-head',
+          },
+          WD.map((V) => h('div', V))
+        ),
+        h(
+          'div',
+          {
+            class: 'cal-grid',
+          },
+          Z
+        ),
+        h(
+          'div',
+          {
+            class: 'tiny muted mt-s',
+          },
+          'Двойной клик по дню — новое событие'
+        )
+      );
+    }
+    function I() {
+      const y = startOfWeek(cursor),
+        date = new Date(y.getTime() + 7 * 86400000 - 1);
+      J.textContent =
+        y.toLocaleDateString('ru-RU', {
+          day: 'numeric',
+          month: 'short',
+        }) +
+        ' — ' +
+        date.toLocaleDateString('ru-RU', {
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric',
+        });
+      const c = l.flatMap((K) => occurrences(K, y, date)),
+        Q = payoutsIn(D, y, date),
+        r = [];
+      for (let K = 0; K < 7; K++) {
+        const date2 = new Date(y.getFullYear(), y.getMonth(), y.getDate() + K),
+          Y = c.filter((A) => sameDay(A.start, date2)),
+          wkColElement = h('div', {
+            class: 'wk-col',
+            onDblclick: (event) => {
+              const v = event.currentTarget.getBoundingClientRect(),
+                V = Math.floor(((event.clientY - v.top) / v.height) * 24),
+                date3 = new Date(date2);
+              date3.setHours(V, 0, 0, 0);
+              i(null, date3);
+            },
+          }),
+          t = dayWork(D, date2)
+            .map((A) => ({
+              ...A,
+              t: timesOn(A.job, date2),
+            }))
+            .filter((A) => A.t.from && A.t.to);
+        t.forEach((A, v) => {
+          const { from: from, to: C } = A.t,
+            [L, w] = [from, C].map((B) => {
+              const [e, T] = B.split(':').map(Number);
+              return e * 60 + (T || 0);
+            }),
+            R = (L / 1440) * 100,
+            N = ((w > L ? w : 1440) / 1440) * 100,
+            length = t.length;
+          wkColElement.appendChild(
+            h(
+              'div',
+              {
+                class: ['wk-shift', A.extra && 'extra'],
+                style: {
+                  '--c': A.job.color,
+                  top: R + '%',
+                  height: N - R + '%',
+                  left: 'calc(' + (v * 100) / length + '% + 2px)',
+                  width: 'calc(' + 100 / length + '% - 4px)',
+                },
+                title: shiftTitle(A.job, date2),
+                onDblclick: (event) => event.stopPropagation(),
+                onClick: () => g(A.job.id),
+              },
+              h('span', A.job.name + ' ' + from + '–' + C)
+            )
+          );
+        });
+        for (const A of Y) {
+          if (A.ev.allDay) continue;
+          const v = ((A.start.getHours() * 60 + A.start.getMinutes()) / 1440) * 100,
+            V = Math.max(2.2, ((A.end - A.start) / 86400000) * 100),
+            element = s(A);
+          element.classList.add('wk-ev');
+          Object.assign(element.style, {
+            top: v + '%',
+            height: V + '%',
+          });
+          wkColElement.appendChild(element);
+        }
+        r.push(
+          h(
+            'div',
+            {
+              class: ['wk-day', sameDay(date2, new Date()) && 'today'],
+            },
+            h(
+              'div',
+              {
+                class: 'wk-title',
+              },
+              WD[K] + ' ' + date2.getDate(),
+              U(date2)
+            ),
+            h(
+              'div',
+              {
+                class: 'wk-allday',
+              },
+              Q.filter((C) => sameDay(C.date, date2)).map(f),
+              Y.filter((C) => C.ev.allDay).map(s)
+            ),
+            wkColElement
+          )
+        );
+      }
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'wk',
+          },
+          h(
+            'div',
+            {
+              class: 'wk-hours',
+            },
+            Array.from(
+              {
+                length: 24,
+              },
+              (C, L) => h('div', pad(L) + ':00')
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'wk-days',
+            },
+            r
+          )
+        )
+      );
+    }
+    function u() {
+      const date = new Date();
+      date.setHours(0, 0, 0, 0);
+      const date2 = new Date(date.getTime() + 14 * 86400000),
+        c = l.flatMap((K) => occurrences(K, date, date2)),
+        Q = [
+          ...c,
+          ...payoutsIn(D, date, date2).map((K) => ({
+            pay: K,
+            start: K.date,
+          })),
+        ].sort((left, right) => left.start - right.start || (left.pay ? -1 : 1));
+      if (!Q.length)
+        return clear(
+          z,
+          h(
+            'div',
+            {
+              class: 'muted small',
+            },
+            'Событий нет'
+          )
+        );
+      let r = '';
+      clear(
+        z,
+        Q.map((K) => {
+          const Z = K.start.toDateString(),
+            Y =
+              Z !== r
+                ? h(
+                    'div',
+                    {
+                      class: 'small dim mt-s',
+                    },
+                    sameDay(K.start, new Date())
+                      ? 'Сегодня'
+                      : K.start.toLocaleDateString('ru-RU', {
+                          weekday: 'long',
+                          day: 'numeric',
+                          month: 'long',
+                        })
+                  )
+                : null;
+          r = Z;
+          if (K.pay)
+            return [
+              Y,
+              h(
+                'div',
+                {
+                  class: 'row cal-ag',
+                  title: payTitle(K.pay),
+                  onClick: () => g(K.pay.job.id),
+                },
+                h(
+                  'span',
+                  {
+                    class: 'cal-ag-pay',
+                    style: {
+                      color: K.pay.job.color,
+                    },
+                  },
+                  icon('banknote', 14)
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'grow ellipsis',
+                  },
+                  K.pay.label + ' · ' + K.pay.job.name
+                ),
+                h(
+                  'b',
+                  {
+                    class: 'small cal-ag-sum',
+                  },
+                  '+' + money(K.pay.amount, K.pay.job.pay?.currency)
+                )
+              ),
+            ];
+          return [
+            Y,
+            h(
+              'div',
+              {
+                class: 'row cal-ag',
+                onClick: () => i(K.ev),
+              },
+              h('span', {
+                class: 'color-dot',
+                style: {
+                  background: K.ev.color,
+                },
+              }),
+              h(
+                'span',
+                {
+                  class: 'grow ellipsis',
+                },
+                K.ev.title
+              ),
+              h(
+                'span',
+                {
+                  class: 'small muted',
+                },
+                K.ev.allDay ? 'весь день' : pad(K.start.getHours()) + ':' + pad(K.start.getMinutes())
+              )
+            ),
+          ];
+        })
+      );
+    }
+    function q() {
+      view === 'month' ? M() : I();
+      u();
+    }
+    this.load = F;
+    await F();
+  },
+  show() {
+    this.load?.();
+  },
+};

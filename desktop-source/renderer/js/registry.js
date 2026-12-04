@@ -1,1 +1,567 @@
-const P=E;(function(o,l){const z=E,D=o();while(!![]){try{const W=-parseInt(z(0xb8))/0x1+parseInt(z(0x121))/0x2+-parseInt(z(0x10c))/0x3*(parseInt(z(0x16d))/0x4)+-parseInt(z(0xc5))/0x5*(-parseInt(z(0x120))/0x6)+parseInt(z(0x131))/0x7*(parseInt(z(0xeb))/0x8)+parseInt(z(0x127))/0x9+parseInt(z(0x11c))/0xa*(parseInt(z(0xc2))/0xb);if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0xaf85f));export const MODULES=[{'id':P(0xd1),'title':P(0xcb),'icon':P(0xd8),'group':null,'keywords':'главная\x20домой\x20dashboard'},{'id':P(0xf7),'title':P(0xe8),'icon':'folder-open','group':P(0x167),'keywords':P(0x13e),'full':!![]},{'id':'viewer','title':P(0x15e),'icon':'file-code-2','group':P(0x167),'keywords':P(0x135),'full':!![]},{'id':P(0xe1),'title':P(0x142),'icon':P(0x188),'group':P(0x167),'keywords':P(0x122)},{'id':P(0xba),'title':P(0x156),'icon':'cloud','group':'Файлы','keywords':P(0xd4)},{'id':P(0x11e),'title':P(0x180),'icon':P(0x162),'group':P(0x167),'keywords':'deep\x20scanner\x20дубликаты\x20мусор\x20очистка'},{'id':P(0xdf),'title':P(0x140),'icon':P(0x16b),'group':P(0x167),'keywords':'space\x20mapper\x20место\x20диск\x20treemap'},{'id':P(0x169),'title':P(0xbc),'icon':'sparkles','group':'Файлы','keywords':P(0x157)},{'id':P(0x12e),'title':P(0x177),'icon':P(0x12e),'group':P(0x167),'keywords':P(0x114)},{'id':'crypt','title':P(0x185),'icon':P(0x124),'group':P(0x167),'keywords':'шифрование\x20зашифровать\x20расшифровать\x20пароль\x20на\x20файл\x20папку\x20защитить\x20файлы\x20aes\x20encrypt\x20decrypt\x20veracrypt\x20архив\x20с\x20паролем\x20секретные\x20файлы'},{'id':P(0xb1),'title':P(0xf3),'icon':'qr-code','group':P(0x167),'phone':!![],'keywords':'qr\x20телефон\x20передать\x20файлы\x20отправить\x20на\x20телефон\x20wifi\x20share\x20android\x20iphone'},{'id':P(0x137),'title':P(0xe5),'icon':P(0x137),'group':'Продуктивность','keywords':P(0x151)},{'id':P(0xfa),'title':P(0xea),'icon':P(0x102),'group':P(0x174),'keywords':P(0xde)},{'id':'notes','title':P(0xf5),'icon':P(0x111),'group':P(0x174),'keywords':P(0xe0),'full':!![]},{'id':P(0x170),'title':'Буфер\x20обмена','icon':'clipboard-list','group':P(0x174),'keywords':P(0x13d)},{'id':P(0xbf),'title':P(0x175),'icon':P(0xbf),'group':P(0x174),'keywords':P(0x148)},{'id':P(0xe2),'title':'Доска','icon':P(0x101),'group':P(0x174),'keywords':'рисование\x20whiteboard\x20доска\x20холст','full':!![]},{'id':'player','title':P(0x15a),'icon':P(0x134),'group':P(0x174),'keywords':P(0x173),'full':!![]},{'id':P(0x161),'title':'Аудиокниги','icon':'book-headphones','group':P(0x174),'keywords':P(0x116),'full':!![]},{'id':P(0xd3),'title':P(0x146),'icon':'hourglass','group':P(0x174),'keywords':P(0x15d)},{'id':P(0x15c),'title':P(0x15b),'icon':'layout-grid','group':'Продуктивность','keywords':'режимы\x20workspace\x20мастерская\x20студия'},{'id':P(0x18a),'title':P(0xd0),'icon':P(0x12c),'group':P(0xfe),'keywords':P(0xd2),'full':!![]},{'id':'bots','title':P(0x132),'icon':P(0x176),'group':P(0xfe),'keywords':P(0x118),'full':!![]},{'id':'servers','title':P(0x147),'icon':'server','group':'Разработка','keywords':'сервер\x20серверы\x20ssh\x20sftp\x20терминал\x20консоль\x20vds\x20vps\x20выделенный\x20хостинг\x20putty\x20winscp\x20filezilla\x20termius\x20mobaxterm\x20linux\x20ubuntu\x20debian\x20root\x20удалённый\x20доступ\x20файлы\x20на\x20сервере\x20chmod','full':!![]},{'id':'ai','title':P(0x130),'icon':'bot','group':P(0x14e),'keywords':'ai\x20chat\x20gpt\x20claude\x20ollama\x20нейросеть','full':!![]},{'id':P(0x186),'title':P(0x164),'icon':P(0xdd),'group':P(0x14e),'keywords':'ollama\x20локальные\x20модели\x20нейросеть\x20llm\x20llama\x20qwen\x20gemma\x20deepseek\x20скачать\x20модель\x20офлайн\x20без\x20интернета\x20видеокарта'},{'id':P(0x126),'title':P(0xc3),'unavailable':'Пока недоступно','icon':'message-circle-more','group':'Интернет','keywords':P(0x12a),'full':!![]},{'id':P(0xff),'title':P(0x100),'icon':'languages','group':'Интернет','keywords':P(0x165)},{'id':P(0xee),'title':P(0x17a),'icon':P(0xf0),'group':'Интернет','keywords':P(0x10f)},{'id':P(0x143),'title':'Календарь\x20игр','icon':'calendar-range','group':P(0x14e),'keywords':P(0x125)},{'id':P(0xf6),'title':'Конструктор\x20ПК','icon':P(0xdd),'group':P(0xb9),'keywords':P(0xc7)},{'id':P(0xc0),'title':P(0x115),'icon':P(0x11b),'group':P(0x14e),'keywords':P(0x10b)},{'id':P(0x183),'title':'Мои\x20аккаунты','icon':P(0xda),'group':P(0x14e),'keywords':P(0xaf)},{'id':P(0x128),'title':'Просмотр\x20по\x20ссылке','icon':P(0x105),'group':'Интернет','keywords':P(0x149),'full':!![]},{'id':P(0xb6),'title':'Загрузчик\x20медиа','icon':P(0xe9),'group':P(0x14e),'keywords':P(0x171)},{'id':'browserbackup','title':'Бэкап\x20браузеров','icon':P(0x179),'group':P(0x14e),'keywords':P(0xe6)},{'id':P(0x13a),'title':'Временная\x20почта','icon':P(0x13a),'group':P(0x14e),'keywords':'disposable\x20email\x20почта\x20одноразовая'},{'id':P(0xfc),'title':P(0xdb),'icon':'cloud-sun','group':'Интернет','keywords':'погода\x20прогноз\x20weather\x20температура\x20дождь\x20снег\x20ветер\x20осадки\x20влажность\x20качество\x20воздуха\x20восход\x20закат'},{'id':'system','title':P(0x110),'icon':P(0xdd),'group':'Система','keywords':P(0x163)},{'id':'audio','title':P(0x178),'icon':P(0xfd),'group':'Система','keywords':'звук\x20микшер\x20громкость\x20приложений\x20eartrumpet\x20войсченджер\x20voice\x20changer\x20войсмод\x20изменить\x20голос\x20discord\x20микрофон\x20vb-cable\x20саундпад\x20soundpad\x20звуки\x20мемы\x20наушники\x20колонки\x20устройство\x20вывода\x20живой\x20перевод\x20разговора\x20переводчик\x20голоса\x20синхронный\x20перевод\x20whisper'},{'id':'network','title':P(0x117),'icon':P(0x10a),'group':'Система','keywords':P(0xd5)},{'id':P(0xbd),'title':P(0xf2),'icon':'rocket','group':P(0xcf),'keywords':'игры\x20ускорение\x20booster','os':[P(0x160)],'osNote':P(0x10d)},{'id':P(0xf4),'title':P(0xce),'icon':P(0xf9),'group':'Система','keywords':P(0xc4)},{'id':P(0x12d),'title':P(0x144),'icon':P(0xb2),'group':P(0xcf),'keywords':P(0x141)},{'id':'notifications','title':P(0x184),'icon':'bell-ring','group':'Система','keywords':P(0xd7)},{'id':'awake','title':P(0x154),'icon':'coffee','group':P(0xcf),'keywords':P(0xc9)},{'id':P(0x129),'title':P(0x14f),'icon':P(0xfb),'group':P(0xb9),'keywords':P(0x133)},{'id':P(0xbe),'title':P(0x150),'icon':P(0x119),'group':P(0xb9),'keywords':'цвет\x20color\x20picker\x20ruler\x20линейка'},{'id':'marker','title':P(0x10e),'icon':P(0x13b),'group':'Утилиты','keywords':P(0x16f)},{'id':P(0xb5),'title':'Запись\x20экрана','icon':P(0xec),'group':'Утилиты','keywords':'запись\x20экрана\x20screen\x20recorder\x20obs\x20видео\x20захват\x20микрофон\x20звук\x20запись\x20рабочего\x20стола\x20window'},{'id':'phonelink','title':P(0x16e),'icon':'smartphone','group':P(0xb9),'keywords':P(0x153)},{'id':'remote','title':P(0x17c),'icon':P(0xd9),'group':P(0xb9),'phone':!![],'keywords':P(0x189)},{'id':'phonecam','title':P(0x15f),'icon':P(0xae),'group':'Утилиты','phone':!![],'keywords':'вебка\x20веб-камера\x20вебкамера\x20камера\x20телефона\x20телефон\x20как\x20веб-камера\x20телефон\x20как\x20вебка\x20webcam\x20web\x20camera\x20phone\x20camera\x20droidcam\x20iriun\x20epoccam\x20camo\x20ivcam\x20виртуальная\x20камера\x20virtual\x20camera\x20obs\x20discord\x20zoom\x20стрим\x20трансляция\x20созвон\x20фронтальная\x20задняя\x20камера\x20qr'},{'id':P(0x181),'title':P(0x182),'icon':P(0x101),'group':P(0xb9),'phone':!![],'keywords':P(0x113),'os':[P(0x160)],'osNote':P(0xb7)},{'id':P(0xe3),'title':P(0x158),'icon':P(0x17e),'group':P(0xb9),'keywords':'rufus\x20руфус\x20загрузочная\x20флешка\x20bootable\x20usb\x20записать\x20iso\x20на\x20флешку\x20установщик\x20windows\x20linux\x20ventoy\x20etcher\x20dd\x20img\x20создать\x20iso\x20образ\x20диска\x20imgburn\x20ultraiso'},{'id':P(0x123),'title':P(0x112),'icon':'keyboard','group':P(0xb9),'keywords':P(0xc1)},{'id':P(0x16c),'title':P(0xc8),'icon':'crosshair','group':'Утилиты','keywords':P(0x16a)},{'id':'mouse','title':P(0xc6),'icon':'mouse','group':P(0xb9),'keywords':P(0x106)},{'id':P(0x12f),'title':P(0x152),'icon':P(0x17b),'group':P(0xb9),'keywords':P(0x17d),'window':!![]},{'id':P(0x17f),'title':P(0x166),'icon':P(0x155),'group':P(0xbb),'keywords':P(0xcc)},{'id':'docs','title':P(0xb3),'icon':P(0x139),'group':P(0xbb),'full':!![],'keywords':'справка\x20помощь\x20документация\x20инструкция\x20как\x20пользоваться\x20руководство\x20help\x20docs\x20faq\x20вопросы'},{'id':P(0xb4),'title':P(0x11d),'icon':'palette','group':P(0xbb),'keywords':P(0x172)},{'id':P(0xf8),'title':P(0xe7),'icon':P(0xf8),'group':P(0xbb),'keywords':P(0xf1)}];export const byId=Object[P(0x13c)](MODULES['map'](o=>[o['id'],o]));export const phoneModulesShown=o=>o?.[P(0x14b)]?.[P(0x104)]===!![];const PLATFORM=globalThis['omni']?.[P(0x14c)]||'win32';export const OS=PLATFORM===P(0x138)?P(0x160):PLATFORM===P(0x108)?'mac':P(0x187);export const supported=o=>!o?.['os']||o['os'][P(0xed)](OS);function p(){const n=['0kdqVTc00lJrGTc10lVrJngb0lRqUnc5inc60l7qVDgc0ydqVTc70yW','0ypqTncW0lVqUngc0yWG0l/rGnc+0lprGncW0lZqVngdinc00lxqUnc90yhrGTcW0lVqU9gp0ylqVTgaihvUAw5ZDgfSBgvYihjLDM8G0l7rGDgc0ldrGTc60lGG0yprGDgc0ldqVDc+0llqUTcWinc4ingd0ltqSnc70lxqVDc40luG0l/rGnc+0lprGncW0lZqVa','0k3qUTga0ldqVDc90l7qTsdqSTga0lxqVngp','0khqTDga0llqTDga0ySGkfntscaVifngvfaP','0ylqSnc50lZqTDgaincX0ypqTnc40lVrJnc90lJqUIdrGDc10lRrG9c90ltqVTc80lxrGcdrH9cW0yhrIYdqVnc40ydqVTcY0l7qTsdqSTga0lxqVngpingh0ldrGDc+0llqVTc5inc/0l7rJ9gbinc60ldrGngc0laG0lZqUnga0laG0llqUnc00lBqTDgc','0yhrGDgl0lVqUTcWihvYBcbSAw5Rinc+0ylqUTga0yVrGTgminc60ldrGngc0lJqVDc60laG0llqUnc00lxqVIb5B3v0DwjLihzPBwvVihr3AxrJAcb2AYbYDxr1yMuGDgLRDg9Rig0ZDtGGAgXZigrHC2GG0l/qVTgc0l7qUIbWzgyG0l/rGnc10llrJngoig9NincX0ydqSngd0lFqTDgaincZ0ldqU9c10ydqTDgp','AgfYzc1KCML2zq','CgHVBMu','CgXHDgzVCM0','0j7rH9c40yhrGTc60laG0lRrJDgi0laG0l/rGnc40lVqVTc20lxqVDc40lK','0jJqVDgc0lxrGnc90lxrGG','0j/qSnga0l7qU9c4','0j/qUnc/0lxrGTc60laG0lGG0lVqUnc90lxqUDc60la','y2fSyYdqSTgl0yFqUngb0lVqTDc90lJrJYdqUTc+0l3qSTc10ydrGTc10ya','0jdqSTgc0l7qUTc70lJqUTc10ya','0ylqTDc70lxrHnc+0l0G0llqUTc70y7rH9c40ylrJcdqUTc+0lZqV9gm0y7rGTc10yaG0yeG0ylqTDc70lxrHnc+0l3qScb3ywTLig9UigXHBIb3B2WG0ydqSnc30lhrG9c00lJrGTgminc/0lOG0ypqTncW0lVrKDc90l3qVIdqSTc90luG0ltqVTc80laG0yFqTDga0lxqTYdqUnc90ylqTDga0l3qTDgcinc/0ydqUnc70l7qTTc10l3qUnc1igfUzhjVAwqG0ldqVDc00ydqVTc40lqGyxbRinc80l7qSDc40lVrJnc90l7qTsdqV9ga0lJqU9c+0lBqTDc90lJqTsdrGDc80ldrGngc0ytqVTc9ingb0llrJ9c30ldrGTgmingc0lxqU9c10ytqVTc9inc/0l7qTnc60lVrJTgh0lJrGTgmingc0lxqU9c10ytqVTc9ig9TBMLKzxnRinc90laG0ylqTDc70lxrHnc+0l3qTsdrG9c/0ydqSncY0lVqTDc90lJqTsdqV9c6ingbingc0lxqU9c10ytqVTc90la','0j3qTsdrGDc/0ldrGTgm','BgLMzs1IDw95','0j7qSDc70ldqUTcW','zg93BMXVywrZigPHBML0B3iG0lFqSncZ0ydrG9c30lRqUcdrG9cX0l7rGnc60la','0j7qSDga0ldqT9glinc4inge0lVqTDgi0lRqUa','0klqVTgh0lRqUcdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUngp','0j/qU9c10lxrGa','0kdqSncX0l7rH9c40luG0l/rGnc+0yhrGTga0ldqVDgb0ylqSTcW','D29YA3nWywnLCW','0y3qUTga0ldqVDc90l7qTsdqSTga0lxqVngpihnJCMvLBIb0Aw1Lingb0lRqVTc70yZqUTc+ingb0lJqTTgdinc30laG0lRqVTc80l/rJngo0ylqTDga0l7qVcdrGDgc0ldrGTc40yhrGTc40lRqScdqV9ga0l7qS9ga0ldqVnc8inc/0ydqUnc70l7qTTc10l3qUnc5incY0ydqTDc80y8G0liG0lJqS9ga0ldrHsdqU9c40lZqUngcinga0l7qTnc40ylqTDc70yZrGDc60lJqUsdqUTc+0l3rGTga0l7qU9gmingc0ydqTDc60lxrGcdqSTga0lxqVnc10l3qUcdqV9ga0l7qTngd0lRrGTc40llqVDc+0yhrGTgmihjLC2n1zxrPBwu','0j7rGTc60ydrI9gc0lJqTsdrHncW0lNqU9c+0li','0jlqTDcX0lRqScdrGsdrGTc10lVqTDge0l7qVDcW','D2LU','yxvKAw9IB29RCW','C2nHBI1ZzwfYy2G','0lBqTDc70lxqT9c+ignWDsbNChuGCMfTinc80l7qVDc40ylqVTga0lJqVDcZingd0yhrGTga0l7qUDgb0ylqSTcW','0jVqVTc60ldqU9gm0l3rI9c1inc90lxqUDga0l7rGDc10ylqUa','0l/qTDga0lxqSTc+0lqG0l/qTDga0lxqSTc10yhrGTc4inc/0lxrGnc10llqVTc00yFqUnc6ihrYyw5ZBgf0zsb0CMfUC2XHDg9YigDVB2DSzsdrJ9c30yVqUIdrJ9c30yVqUTc4','0j/qVTc00ltqTDga0lBqUTcW','0ktqSnc50lVrIW','CM9JA2v0','AMfUAxrVCG','0l/rGnc40yBqTDc7ignYB3nZAgfPCIdqV9c10ydqTDc60ydqTDgb0ylqUnc1inc40lprGngligzWCYdrIngd0ylqTDgaingc0l7rH9c60laG0l/qVTcY0lxrGngfingn0lRrGncW0l3qScdqVTcY0lxrGnc70lxqUsbVDMvYBgf5','y2HHCNqTCgLL','y3jVC3nOywLY','nda3otq4EfzZzuvj','0klqTDc70lxrHnc+0l0','0ydqUngb0l7qSTcW0l3qUnc1inc/0l7qSTc10ydrHsdrJDc60ydqSnc90laGC2nYzwvUig1HCMTLCG','y2XPCgjVyxjK','0yhqUTcW0yFqSngc0yWG0llqUnc00lxqVIdrGTc40lRrGTc+0lOG0y7rGTgd0leG0ytqVTgc0l4G0lhqTDc3incY0l7qTngp0l3qVTcZ0l4G0lFqVDcW0lRqScbKB3DUBg9Hzcb5Dc1KBhaGDgLRDg9RihLVDxr1yMuGCMvLBa','0ylqTDc80laG0ylqTDc80ySG0l7rHnc+0ydqVnc70lxqVDc40y8G0yBqSTc10yiG0yBqSTc10ylqScdrInga0lJrHngc0ySG0ldqUTga0lJqUYbTAwnHinc00lJqT9cW0lNqVsdqSTc40lqG0llqUnc00lBqTDgc0ySG0lRqSngb0ylqVTc80lJqT9cW0yBqUngpinc+0lhqVTc4inge0l7qVsb3ywXSCgfWzxiG0lBqUncY0yVqTsdqS9ga0ldqTnc40lxqVDgcinc60ldrGngc0lJqVDc60laG0l/rGnc+0lFrGncW0yFqVDc+0yhrGTgmingb0ylqTDc60lVqVIdqUnc90yhrGTga0ypqVnc10l3rGTglingb0lRrGngl0ylrJcdqVnc+0ltrG9c70lG','0lZrG9c30yVqUTcWincY0lJqTnc10l4G0l/qU9c10lxrGcbWBgf5zxiG0lRqSnga0ldqVTc60luGA2fYyw9RzsdrGTc10lRrGDgcinc/0lxrGDc90lGGBhLYAwnZingb0lxqUDgh0ldrGsdqUncZ0ydqSnc10yiGBM93ihbSyxLPBMCGC3bVDgLMEsdrJ9c90ltqTDc60yeG0lZrG9c30yVqUTcWihLVDxr1yMuGDMSG0lZqTDc00lJqScdrGTga0lxqUTc4','0j/rGnc+0ltrG9c60ylqUncY0l3qVTgb0ylrJa','0kpqVnc90yVqTsdrH9cW0yhrIW','D29YA2zSB3C','vvnclDgd0yhrGTga0l7qUDgb0ylqSTcW','0jdrG9c00lJqVI3rGDgc0ypqTnc40y8','yxjJAgL2zq','0jlqSnc70y7rGTgl','Bw91C2uTCg9PBNrLCI1JBgLJAW','0j/rG9c70yZrGIdrGsdrGTc10lVqTDge0l7qVDcW','yxv0B2nSAwnRzxiG0lRqU9c40lRqTDgainc80ldqUTga0l7rGsbTywnYBYdqSncY0ylqVTc90ldqTTcW0ylqUnc1inc30ldqV9c40yhrJcdqVngl0yJqUcdqUTc70ldqSTc40ldrGTgd0ydrIW','zgLZyY0Z','C3vWCg9YDa','0jtrG9cX0lVqUnc60ldrGTglinc4inc80yprGDc+0ya','DgfIBgv0','0jprGncW0ytqUngh0lxrGDc60lJqUsdqV9c70ldqVDgi0lxrGG','ywnJB3vUDhm','0kBqTDc90ylrGcdrG9cY0lxqTnc+0lZqU9c10l3qUnc5','0kJqUnge0ydqVTcY0ldqVDc40luG0ytqSnc50lVqVTcY','Bg9JywXHAq','BgLUDxG','D3jLBMnO','0l/rG9c70yZrGIdrGTc10lVqTDge0l7qVsdqUTcW0lOG0l/rG9c70yZrGIdrG9c/0ydqSncY0lVqTDc90lJqTsdqV9c6ingbingc0lxqU9c10ytqVTc90laGCMvTB3rLignVBNrYB2WG0ylqSngh0l/qSnc0inc80yVrIngmingbingc0lxqU9c10ytqVTc90laG0lRqU9cW0llqUncW0ylrG9ga0laG0yeG0ylqTDc70lxrHnc+0l3qScdqS9ga0l7qVnc60l7rGDgc0yWG0l/qU9c10lxrGcdqVngd0lFrI9c60laG0yhqU9cW0lNqTnglinc/0ydqTDc30lxqVDgc0ldrHTc40y8GCg93zxjWB2LUDcdqU9c40yhrGTcW0ylrJcdrG9c60ldqT9c60laG0llrI9c60lVrJTgh0lJrGTgminc60l7qVnc/0yZrJTgc0lxrGcdrGsdrGTc10lVqTDge0l7qVDcWingb0l7qVsdqSDc70l7qUTc40ydqVTcY0lRqScdqVTc60l3qScdrJDc60ydqSnc9ihvUAwzPzwqGCMvTB3rLihjLBw90zsbTB3vZzsbRzguGy29UBMvJDcbXCG','ChjVAMvJDhm','D2vIy2fT','0ldqUTc60ldrG9c90ylrIYdrG9gh0zhrGTc90yVqTsdqT9cW0l/qUngb0lGG0ydqTDcZ0lJrGDgc0ydqSngg0lJqUcdqS9c00luG0lFqSnga0lxqS9c40yhrGTga0lJrGnc+0llqSnc9ingb0ldqUDgc0ySG0yhqTDga0llqUngb0ySG0ypqTncW0lVqUngc0yWG0ldqUTc60ldrG9c90yiG0l/qVTgh0ylqScbNBwfPBcdrJ9c90ltqTDc60yeGBwfPBc5YDsbPBwfWinc70l7qS9c40l3rIYdqT9cW0lhrI9gc0yVqTsdqV9c+0ltqV9c40yhqUTc4inc+0ylqV9c40yhqSngc0yZrGDgpincY0l7qUDgc0lGG0yFqTDga0lxqTYbNB29NBguGDMSGChjPDMfJEq','zgLZA3m','C2HHCMu','yMfIEq','0khqV9ga0ldqSTc60la','y3vZDg9TAxPL','CMvJB3jKzxi','zg93BMXVywrLCG','0j/qTDga0l4G0l/qTDga0lxqTncW0zhrGTgb0y8G0liGv2LUzg93CYbjBMS7incY0lxrGngb0lJrJYdqTnc70y8GtgLUDxGGkhvPBNb1DcKG4OcuincYinc/0lVqSnc90ldrHs4','mZmXnJqYALDQAxP1','0kprGTc40lVqUngc0yS','y2XVDwq','jgjVDhrVBq','0khqSnc90lJrGTcW0yaG0lFqSncZ0ydrG9c30l7qUG','yM9VC3rLCG','CgLJA2vY','y2XVy2S','z2L2zwf3yxLZ','0lRqU9cW0llqUncW0ylrG9ga0laG0yhrH9c10ylrH9c40lOG0lRqVDc+0l/qVTc6inc60lVqUnc60lGGA3bTigTLExnVDw5Kinc30llrG9c6inc60lVqSncY0lJrIcbTzwnODMLIzxmG0yhrGTcW0ylqUngb0ylqUnc60laG0l3qSnc20ldrGTc40lK','mty0nJyXmNzXteTpta','0jZqTDgb0yhqTDc90ltqTTc10ya','0l7qSDgb0lVrG9c20lJqSTcW0l3qUnc1inc+0l/rGTc40lZqUnc30ldrHTc40y8G0yprGDc60l7rGnc10l3qUnc1incW0llrGTc+0lFqSncZ0ydrG9c30lRqScdqSncY0ylqVTc30ldqV9gd0yhqUIdrG9c00ldqU9c10l3qUnc1inc/0ydqVTcZ0ydqSnc80lWG0ltqTDc40l3rGDgc0ldqU9c70y/rGTc+0yaGDw5PBNn0ywXSzxiGCMv2BYdqVTgb0ylqSngc0lRqUcdqUTgn0yGG0l7rH9c40yhrGTc60laG0ydqTDc10yhrGTgaihjLz2vKAxqGy2nSzwfUzxiG0ltqTDge0ydqSncZ0lZqTDc90ylqSngg0lJrJYbKzwzYywCGDhjPBsbZC2qGAgrKingc0l7rH9c60laG0llqVTgb0yhrGTcW0l3qVTcY0lVqTDc90lJrJYdqVTgc0lRqSngcihnMyYbKAxnTingg0lxqU9c+0yhrGTc90l7rGDgc0yWG0yhqUngb0ylqTDc80l3rI9gfinge0ldqUDc70l7qSG','mJC4nJaWnvDrqKvUBq','0jZrI9gi0yWG0lGG0yhqTDc90yhqSa','0lRqVTc90yhrGTga0ypqUTgc0l7rGcdqV9c6ingb0lhqVTga0lRqScdqUTc+0lZqV9gm0y7rGTc10ydqScdrGDc+0lhrGncW0ylrJcdqV9c6inc60l7qVDge0lJqS9gd0ydqSngc0l7rGcdqUTc+0lZqV9c70lxqUTgc0yprJTgj0lJqTsdrGDc+0llqVnc10yhrGTc40lZqVTgb0ylrJcdqV9ga0l7rHTc10yhrGDc+0yaG0llqUnc00lxqVTc60ldrGngc0laG0lZqSngc0lxrGnc40l3rGDc60ldrJYdqV9c70ldrGTcWincX0lVqVTc6inc/0lJrGTcW0l3qUngpinc60l7rGnc/0yprGsbKBNmGCgmGyNvPBgrLCIbJB25MAwD1CMf0B3i','0j/rGnc40yBqTDc7','y2fMzMvPBMuGA2vLCcbHD2fRzsdrGDc+0l0','CgfJA2fNzs14','0j7qSDc30l7rGa','0l/qVTc00ltqTDga0lBqUTcWinc/0ydqVTcY0lxrGnc60laG0l/qUIdqTnc40ldqS9c90l7rGDgc0lJqUTcWingb0l7qVTcX0yNqUngc0yWG0l4G0l/rGnc+0lhqU9c10lZqTsdqVTgi0lJqSDc60laG0lhqSncZincX0ldqS9ga0lxqV9c+0ydrGIdqTTcW0lVqVTcX0laG0l/rGnc10ltqU9c+0lBqTDc90lJqTsdqUnc00lxrJYdrGDcY0y/qT9cW0ylrJngb0y8G0yeG0ydqSnc30ydqSncX0l7rGTgh0lJqUTc+0lWG0l7qSDga0ldrIDc10l3qUnc1ingc0l7rGnc80l7qT9c40yiG0l3qTsdrGncW0lhqVTgc0ldqTDgc','0ldqSTgc0l7qT9cW0lprGngd0lFqUTcWincW0llrGTc+0lFqSnc/0yprGDc6ihn0yxj0DxaG0ytqVTc90l7qSTgl0luG0l/rGnc+0lprGncW0lZqVnglingd0yhqUTc+0ydqUngc0yWG0lFqSnc/0yprGDc6incY0lRqU9go0yFqTDc90lJqTsb3Aw5KB3DZ','0j7qSDgb0lVrG9c20lJqSTcW0l3qUnc1incF0jO','0khqUngb0ylqTDc80la','0j/rGnc+0lxqUTgc0yS','zgfZAgjVyxjK','AwrLinga0ldqT9ga0ldqSDc+0ylqUTcWinc30ldqV9gd0yhqUIbWCM9Qzwn0CW','C2nYzwvUDgLTzq','0y/qVDc00lxqUTgbigDVB2DSzsbKCML2zsbKCM9WyM94ig9UzwrYAxzLinc+0lhqU9cW0lRqVG','0lJqVDgc0lxrGnc90lxrGIdrGDc60l7rGnc+0yhrGTgmihnWzwvKDgvZDcdqV9c40l3qSYbWAw5NihrYywnLCM91DguG0ylrGncW0yhrGDc40ydqVTcY0lRqScbKBNmGD2LMAsdqV9cW0ydqVTc70yWG0llqSnc50ytqSnc5ingd0yhrGTga0l7qUDgb0ylqSTcWinc70l7qUTcW0lVrJnc90ldrJYdrGDc10ylrJcbSyw4','C2HPzwXKlwnOzwnR','0ypqSTc10ltqVTc80lVqTDc90lJrJYdqVDcW0yhrGTga0l7qUDc60laG0ypqSTc10ltqVTc80lVqTDc90lJqUsdqVTc/0l7qSTc10yNqTDc90lJrJYdqVDc1incX0lxrGDc/0l7qUTc+0lJrGTgmigrUzcdrGTc40yxqUnc5inga0lxqTTc40lWG0lJrGDgc0l7rGnc40y8G0ypqSTc10ltqVTc80lVqTDc90lJqUsbUB3rPzMLJyxrPB25Zinc30llrG9c6','Bgf5B3v0lwrHC2HIB2fYza','Bw9UAxrVCI1ZBwfYDhbOB25L','DxnLCI1ZzwfYy2G','0j/qVTcZ0l7qTncW','0kpqTncW0lVqTDc90lJqTsdqV9ga0l7qS9ga0ldqVnc8','y3b1','0yhqVTcX0yVrGTc40y8G0l3qSnc/0l7qVnc40l3qSnc90lJrJYbJywXLBMrHCG','C3bHy2u','BM90zxmGBwfYA2rVD24G0lFqSnc/0lJrGDc4','zMLSzxrVB2XZ','yM9HCMq','Aw1Hz2LUzW','0jdqSTgc0l7qT9cW0lprGngd0lFqUTcW','0jRqSnc70yZqUTgd0lVrJ9gc0l7rGa','0lhrJDc60ldqVYdrGnc10lFqTDga0llqVDcW0y8G0lRqVTc/0lJrJYdqSDga0ldrG9c30lxrGcdqT9cW0lRqU9cW0ltqUTc4incY0lRqU9cW0ltqUTc4inc40yhrGTc+0ydqUngpinga0ldrGDgi0lJrGnc10l3qUngpinc/0ldrGnc+0lVqUcbJB29RAwvZincY0l7rGDgb0ylqSnc90l7qSTc40ylrJcdqV9c10ydqTDc90l7rGsbJAhjVBwuGzwrNzsdrJ9c90ltqTDc60yeGB3bLCMeGzMLYzwzVEcbICMf2zsb2AxzHBgrPigjHy2T1CcbYzxn0B3jL','0j3qSngb0ylrGnc+0lNqUTc4','0j/rGnc+0llqVTc00l3qUnc6','zg93BMXVywq','0jRqSnc70lxqVDc00ldrGngm','mty4mdaXnMHlBhfUBG','DMLKzw8','Aw5JBhvKzxm','y3vYCMvUy3K','yxbWCW','y29PBNm','0l/qSnga0ldqVnc10ylrGnglihnLDhrPBMDZincZ0l7rGngp0yFqUnc1inc60lVqSncY0lJrInc4inga0lxqTTc40lWG0yhrGTga0lJqVnc10yaG0yhrGTga0lJqVnc10ydqScdrGTga0ldqVDgb0lVrJ9gg0lJrJYbZDhjLyw1LCIdqSDc10lRqSnc/incX0y3qUTcW0l8GyMfJA3vWinga0lxqT9c10ydqSTc90ldrJYdqUTc+0l/qUngpincY0l7rGDgb0ylqSnc90l7qSTc40ylrJcdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUnc1inc60lVrJTghinc70lJrHTc10l3qT9c40y8G0ldqUTgc0lJqSTcW0yBqUngpinc+0lhqVDc+0llqU9c10l3qUngpincY0lxrGngb0lJrJYdqSncY0ylqVTc30ldqV9gd0yhqUIdrGTga0lxqUq','r2fTzsbcB29ZDgvY','0j/qTDga0lxqTncW0yFqScdqV9c+iffs','BwfPBNrLBMfUy2u','0jFqSnc80lxrGTc60lG','CgnIDwLSzgvY','zxHWBg9Yzxi','C2v0DgLUz3m','AgfTBwvY','y2fSzw5Kyxi','A2v5lxjVDw5K','D2vHDgHLCG','yxvKAw8TD2f2zwzVCM0','0kdqSnc30ydqSncX0l7rGTc60la','DhjHBNnSyxrVCG','0j/qTDga0lxqSTc+0ltrH9c40lO','CgvUlxrVB2W','y2fSzw5KyxiTzgf5CW','0lRrJDgiignHy2HLinc+0yFqUngb0ylqUTcWigrPC2nVCMqGDgvSzwDYyw0GC3rLyw0G0yJqTDc50ltqTDga0ySGBNzPzgLHihrLBxaG0l7rGDcY0l7qSDc+0ltqUngc0yWG0lZqTDgb0ylqVG','Bw9KDwXLCW','BgLUAW','0lZrI9gi0yWGBw91C2uG0yhqTDc90yhqScdrH9gd0llrGDgc0llqUngc0lxqU9gm0l3qVTgb0ylrJcdqUTgd0ydrGDc+0yaG0yhqUTc+0ydqVTgb0ylrJcbKCgKG0yprGDc60l7rGnc10l3qUnc1inc/0l7qU9c30ypqVDc+0lOGAhvKigH1zc3qV9c+0lVqT9gd0l3qVTc6','BgLZDc10CMvL','zgfYD2LU','CM90yxrLlwnJDY1JBg9JAW','BMv0D29YAW','0ydqSnc30ltqSngh0lGG0yxqSnc70y/qSTcWincX0lxrGDc/0lVqSngc0l3qVIbLCgLJigDHBwvZihn0zwfTigDVzYbWCMLTzsbNyw1PBMCGz2L2zwf3yxKGzNjLzsdqUncZ0ydrIYbKBgm','mZLODK5uwvq','0kprGDc60l7rGnc40ylqTDc70yWG0ydqSncX0l7rGTcW0lxrGIdrH9c10ydqTDc3ingb0lVrG9c20lhrGYbxAw5KB3DZinc4inc00ydqSnc50llqTDgaifrvtI4G0jlqTDga0yhqUngpinc00lVrJYbmAw51EcdIGjqG0liG0l/qU9cW0l3qSngflG','0jZqSnga0lRqTDgaingn0lRrGncW0l3qSa','0lRrG9ga0yeG0llqSnc70y7rGIdqUTc+0l3qSTc10ydrGTc10yaGy3vYCMvUy3K','0jRqVTc80l/rJngo0ylqTDga','BM90zwjVB2STCgvU','0jRqU9cW0llqUncW0ylrG9ga0la','0lprGncW0ytqUngh0lxrGDc60lJqUsdqV9c70ldqVDgi0lxrGIdrGTc10lVqTDge0l7qVsdqUTcW0lOG0l/qU9cW0l3rInc10yiG0yhrGTc40lVrG9gbinc/0lxrGnc+inga0lJrGDc+0llqSngc0yWG0l3qScdrGTc10lVqTDge0l7qVDc1ihmGCgvUigfWCgXLihbLBMnPBcbWAg90B3nOB3aGA3jPDgeG0llrGTc+0ydqVTc5ingn0lRrGncW0l0G0llrGTc+0ydqVTc5inc80l7qVDc40ylqVTgaingc0lxqU9c10ytqVTc9inc60ldqUIdqVnc+0l3qUngc0l7rGcdqTnc+0l/qVTc70l3qUngc0lxqU9gm0l3rI9c5ingn0lRrGncW0l0','DxnIingc0lxqU9c10ytqVTc9inc/0lVqSnc90yJqTDgcigfUzhjVAwqGBxrWinge0lVqTDgi0lRqScdqUTcW0ydrGTcWinc/0ldqVngp0ylqUcbXDwvZDcb2CIdrInc70lxqVcdqUTcW0lZqTDga0laG0ylqTDc70lxqSTc40lFqVTgainc/0lxrGnc10ltqSngc0yWG0ytqSnc50lVrIYdqUnc80l/qVTga0yiG0ytqVTgc0l4GB3rNinc/0lxrGnc10yxqVTc00l3qUnc6','0jhqTDgb0l/qU9cW0ylqVDgl0luG0lJqS9ga0yS','0ldrG9c00lJqVTc60l3qUncZ0lGG0ldrG9c00lJqVTc60l3qUncZ0laG0lRqVDc40lpqUcdrGDc70yprIncW0ylrJcdqUTc90lJqS9gdigf1zgLVyM9VAYbHDwrPB2jVB2TZig00yIbTCdmG0lpqU9cW0llrIYdqT9cW0lRqU9cW0ltqUTc4ingc0ldqUDc80lxrGcdrGDc90laG0yhqUTc+0ydqVTgb0ylrJcdrH9gc0lxqVDc40y8G0lVqUngc0ydqTDgbihn0B3j5DgvSigf1zgLIBguG0lhrG9c60lZqTDc50yi','0khqTDgc0yW','0lRqVTc90yhrGTga0ypqUTgc0l7rGcdqSDc+0ylqVTcYincW0llrGTc+0lZqSngc0lJqT9cW0yBqUngpinga0yprGTc40l3qScdqUTc70lJqUTc10yaGDgvSzwDYyw0GzgLZy29YzcdqSDc+0yiG0yhrHTc10l3qSnga0lJqUcbMBg93CW','CgLWzxr0zq','0ydqTDc10yhrGTgaihjLz2LZDhj5inc+0yJqUncX0lRqUcdrGnc10lxrGDgc0ydqScbJy2XLyw5LCIdrH9c40yhrGTc60la','z2LMDa','mtbkBM9YDfu','0j7rHnc+0ydqVnc70lxqVDc40lu','C2nHBM5LCG','yNj1C2GTy2XLyw5PBMC','nMDzALfcsG','mtC2mJCXmefWtxnksq','0yxrJDgiinc/0lxrGnc10lJqVnc10l3qVTcY0ldqVDc40luG0ldrGngf0lJqSIb6AxaGC3bSAxqG0lRqVTc90llqTDga0ylqTDgainc80lxqTnc40laG0llqUnc00lxqVIdqSngd0ltqUnc+ig1WncbTCdmGD2f2igzSywmGz2LMihDLyM0G0lJqTYdqSTc40ltqTDc+incYincW0ypqTnc40l4GBtrH','A2v5CW','zMLSzs1SB2nR','0lRqSnc70lxqVDc00ldrGngminc40lprGcdrGnc10lVqUnc30ySG0lJqS9gaingb0lRqVTga0l4G0llrI9c50ltrG9gcinc00ldrGTcWincY0yVrHDc+0ltqScdqVDc+0llrI9c1inc40lprGnglinc+0lBqUnc00ldqTDc80yVqTsdqUncZ0ydrIYdrGTga0lxqUDc70lxrGnglihn0zwfTigDVzYbLCgLJihbSyxLZDgf0Aw9UihbZnsdqV9c70l7qUDc60laGEgjVEcdqUnc60yhqSDc+0lRrGsbUAw50zw5KBYbZD2L0y2GG0lRqVTc90yhqVTc70lGGDxbJB21PBMCGz2fTzxmGCMvSzwfZzsbKyxrLCW','BwvZC2vUz2vY','mZmXmZq3nMrUD2zUuW','BgLUA3zPzxC','CgfZC3DVCMrZ','0lZqTDgb0yhqTDc90ltqTTc10yaG0yFqSngcinc/0lxrGnc10l/qUngb0lRqScdrGDc+0l7qSDgj0lxqVDc40y8G0ltrGngd0lFrJngpinc60l7qVDgc0ldqUTgc0ySG0lprGngd0l/qV9glingi0lJrHnga0l7qSTcW0l3qUnc1iguYzsdqV9ga0lJqSTcW0ylqVDgl0lKG0ldqVDc+0l3qUnc80l3rI9c5ingb0lxqUTga0lxrGTc90yVqUsbZAwDUywWGDgvSzwDYyw0GBwvZC2vUz2vYignOyxq','y2fJAgu','zM9SzgvYlwDPDc0Y','CgfYzw50ywW','DxnI','y2XPy2TLCG','0jJqMcdqSngb0yhqUngb0ylqTDc90yi','mtrMAKfXyNq','0jRqVTc90yhrGTga0ypqUTgc0l7rGcdqSDc+0ylqVTcY','0lpqTDc90lxrGncW0ylqVTgainc/0ldrGnc+0lVqTDc5ihbHC3n3B3jK','y2LYy2XLlxbSyxK','0ydqTDc00ldqUTgc0l7rGcdqV9ga0l7rGDc80l7rGTgaihzPzxDLCIbLzgL0B3iG0lRqVTc0','C3rHCNr1Ca','y2fSy3vSyxrVCG','D2LUmZi','yM9VAY1VCgvU','BwfPBa','AgLNAgXPz2H0zxi','zNjVBuvUDhjPzxm','y2XPCgjVyxjKincX0yprHnc10yaG0l7qSDc80lxqVDcWinc40yhrGTc+0ydqUngpinc60l7qV9c40ydqVTcY0ldqVDc40y8G0llrGDgc0ldqSTc60laGy3rYBcTJingb0lRqVTc/0lJrGnc+0llqSnc90l3qVTc1','0ytqSnc50lVrIYdqV9cW0l/qUTc4igv4CgXVCMvY','CMvNAxn0CNK','0kdqTDc90ylqS9c10l0G0ltqUngb0lRqVTcY','0ydqVTc00lJrGTc10lVrJngb0lRqUnc5inc60l7qVDgc0ydqVTc70yWG0ltqTDgc0lGG0ydqTDcX0zhqVDc+0lOG0l7qS9ga0ldqVDc40yFqTDc90lJqTsdqSTga0lxqVnc10l3qUcdqU9c40lZqUngcinga0ldrGDc/0lJrGDcW0l3qUnc1incX0lVqVTc60lJrGnc+0llqUTcWinc/0ydqVTcZ0ydqSnc80lWG0yhqSnc50ylqVTcYihbHCMvUDgfSignVBNrYB2WGA2LKCYbWAw4','0jJqVDgb0ylrGngd0lZqTDc90ylrIYdrHncW0lNqU9c+0li','CMvSzwfZzxm'];p=function(){return n;};return p();}function E(o,l){const D=p();return E=function(W,J){W=W-0xae;let z=D[W];if(E['BXaCYW']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['xLQBhU']=P,o=arguments,E['BXaCYW']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['xLQBhU'](z),o[S]=z):z=j,z;},E(o,l);}export const SHORTCUTS=[{'module':'maintenance','params':{'tab':P(0x136)},'title':P(0xe4),'icon':P(0x168),'keywords':P(0xcd)},{'module':P(0xf4),'params':{'tab':P(0xef)},'title':P(0xdc),'icon':P(0xca),'keywords':P(0x145)},{'module':P(0xf4),'params':{'tab':P(0x12b)},'title':P(0x14d),'icon':P(0x11f),'keywords':P(0x103)},{'module':P(0xf4),'params':{'tab':P(0x13f)},'title':'Оптимизация\x20реестра','icon':P(0x107),'keywords':P(0x11a)},{'module':P(0xf4),'params':{'tab':P(0xb0)},'title':'Дефрагментация\x20дисков','icon':P(0x14a),'keywords':'дефрагментация\x20defrag\x20оптимизация\x20дисков\x20trim\x20ssd\x20hdd'},{'module':P(0xf4),'params':{'tab':'restore'},'title':P(0x159),'icon':P(0x109),'keywords':'восстановление\x20системы\x20точка\x20восстановления\x20откат\x20system\x20restore\x20rstrui'},{'module':P(0xf4),'params':{'tab':'check'},'title':'Проверка\x20системных\x20файлов','icon':P(0xd6),'keywords':'sfc\x20scannow\x20dism\x20целостность\x20системных\x20файлов\x20проверка\x20windows'}];
+export const MODULES = [
+  {
+    id: 'dashboard',
+    title: 'Обзор',
+    icon: 'layout-dashboard',
+    group: null,
+    keywords: 'главная домой dashboard',
+  },
+  {
+    id: 'explorer',
+    title: 'Проводник',
+    icon: 'folder-open',
+    group: 'Файлы',
+    keywords: 'файлы папки explorer',
+    full: true,
+  },
+  {
+    id: 'viewer',
+    title: 'Открытие файлов',
+    icon: 'file-code-2',
+    group: 'Файлы',
+    keywords: 'редактор просмотр viewer editor код',
+    full: true,
+  },
+  {
+    id: 'filetools',
+    title: 'Инструменты файлов',
+    icon: 'wrench',
+    group: 'Файлы',
+    keywords:
+      'хэш переименование архив zip split конвертер медиа видео аудио mp4 mp3 wav flac gif webm из видео в аудио m4a',
+  },
+  {
+    id: 'cloud',
+    title: 'Облака',
+    icon: 'cloud',
+    group: 'Файлы',
+    keywords: 'яндекс google drive dropbox onedrive облако',
+  },
+  {
+    id: 'scanner',
+    title: 'Дубликаты и мусор',
+    icon: 'scan-search',
+    group: 'Файлы',
+    keywords: 'deep scanner дубликаты мусор очистка',
+  },
+  {
+    id: 'space',
+    title: 'Рентген дисков',
+    icon: 'chart-pie',
+    group: 'Файлы',
+    keywords: 'space mapper место диск treemap',
+  },
+  {
+    id: 'janitor',
+    title: 'Санитар загрузок',
+    icon: 'sparkles',
+    group: 'Файлы',
+    keywords: 'downloads janitor загрузки уборка',
+  },
+  {
+    id: 'usb',
+    title: 'USB-устройства',
+    icon: 'usb',
+    group: 'Файлы',
+    keywords:
+      'usb телефон планшет android mtp флешка карта памяти quest vr шлем камера телевизор передать файлы импорт фото otg переходник',
+  },
+  {
+    id: 'crypt',
+    title: 'Шифрование файлов',
+    icon: 'file-lock',
+    group: 'Файлы',
+    keywords:
+      'шифрование зашифровать расшифровать пароль на файл папку защитить файлы aes encrypt decrypt veracrypt архив с паролем секретные файлы',
+  },
+  {
+    id: 'share',
+    title: 'Передача по QR',
+    icon: 'qr-code',
+    group: 'Файлы',
+    phone: true,
+    keywords: 'qr телефон передать файлы отправить на телефон wifi share android iphone',
+  },
+  {
+    id: 'calculator',
+    title: 'Калькулятор',
+    icon: 'calculator',
+    group: 'Продуктивность',
+    keywords: 'calc вычисления конвертер',
+  },
+  {
+    id: 'calendar',
+    title: 'Календарь',
+    icon: 'calendar-days',
+    group: 'Продуктивность',
+    keywords: 'события напоминания calendar',
+  },
+  {
+    id: 'notes',
+    title: 'Заметки',
+    icon: 'notebook-pen',
+    group: 'Продуктивность',
+    keywords: 'notes markdown записи',
+    full: true,
+  },
+  {
+    id: 'clipboard',
+    title: 'Буфер обмена',
+    icon: 'clipboard-list',
+    group: 'Продуктивность',
+    keywords: 'clipboard буфер обмена история копирования вставка ctrl+c скопированное',
+  },
+  {
+    id: 'clock',
+    title: 'Умные часы',
+    icon: 'clock',
+    group: 'Продуктивность',
+    keywords: 'таймер будильник секундомер часы мировое время часовой пояс карта мира виджет',
+  },
+  {
+    id: 'board',
+    title: 'Доска',
+    icon: 'pen-tool',
+    group: 'Продуктивность',
+    keywords: 'рисование whiteboard доска холст',
+    full: true,
+  },
+  {
+    id: 'player',
+    title: 'Плеер',
+    icon: 'circle-play',
+    group: 'Продуктивность',
+    keywords:
+      'музыка видео плеер player караоке karaoke текст песни lyrics сейчас играет now playing spotify яндекс музыка youtube vk медиа треки',
+    full: true,
+  },
+  {
+    id: 'audiobooks',
+    title: 'Аудиокниги',
+    icon: 'book-headphones',
+    group: 'Продуктивность',
+    keywords:
+      'аудиокниги аудиокнига книги слушать книгу audiobook audiobooks m4b mp3 главы закладки таймер сна скорость чтения литрес storytel audible букмейт',
+    full: true,
+  },
+  {
+    id: 'screentime',
+    title: 'Экранное время',
+    icon: 'hourglass',
+    group: 'Продуктивность',
+    keywords:
+      'экранное время screen time сколько сижу за компьютером статистика программ приложений время в играх лимит родительский контроль трекер времени продуктивность rescuetime',
+  },
+  {
+    id: 'workspaces',
+    title: 'Рабочие пространства',
+    icon: 'layout-grid',
+    group: 'Продуктивность',
+    keywords: 'режимы workspace мастерская студия',
+  },
+  {
+    id: 'projects',
+    title: 'Проекты',
+    icon: 'folder-git-2',
+    group: 'Разработка',
+    keywords: 'ide разработка запуск projects',
+    full: true,
+  },
+  {
+    id: 'bots',
+    title: 'Конструктор ботов',
+    icon: 'workflow',
+    group: 'Разработка',
+    keywords: 'конструктор ботов автоматизация рутина кликер telegram discord бот сценарии flows',
+    full: true,
+  },
+  {
+    id: 'servers',
+    title: 'Серверы (SSH / SFTP)',
+    icon: 'server',
+    group: 'Разработка',
+    keywords:
+      'сервер серверы ssh sftp терминал консоль vds vps выделенный хостинг putty winscp filezilla termius mobaxterm linux ubuntu debian root удалённый доступ файлы на сервере chmod',
+    full: true,
+  },
+  {
+    id: 'ai',
+    title: 'ИИ ассистент',
+    icon: 'bot',
+    group: 'Интернет',
+    keywords: 'ai chat gpt claude ollama нейросеть',
+    full: true,
+  },
+  {
+    id: 'localai',
+    title: 'Локальные нейросети',
+    icon: 'cpu',
+    group: 'Интернет',
+    keywords:
+      'ollama локальные модели нейросеть llm llama qwen gemma deepseek скачать модель офлайн без интернета видеокарта',
+  },
+  {
+    id: 'messenger',
+    title: 'Мессенджер',
+    unavailable: 'Пока недоступно',
+    icon: 'message-circle-more',
+    group: 'Интернет',
+    keywords:
+      'мессенджер чат переписка сообщения друзья контакты группы шифрование e2e приватный анонимный секретный signal telegram messenger chat',
+    full: true,
+  },
+  {
+    id: 'translator',
+    title: 'Переводчик',
+    icon: 'languages',
+    group: 'Интернет',
+    keywords: 'перевод перевести переводчик translate translator google язык языки',
+  },
+  {
+    id: 'currency',
+    title: 'Валюты',
+    icon: 'coins',
+    group: 'Интернет',
+    keywords: 'курс валют конвертер currency',
+  },
+  {
+    id: 'releases',
+    title: 'Календарь игр',
+    icon: 'calendar-range',
+    group: 'Интернет',
+    keywords:
+      'календарь игр релизы игр скоро выйдут дата выхода новые игры ожидаемые игры трейлеры steam gog epic playstation ps5 плойка xbox иксбокс nintendo switch консоли upcoming games release dates',
+  },
+  {
+    id: 'pcbuilder',
+    title: 'Конструктор ПК',
+    icon: 'cpu',
+    group: 'Утилиты',
+    keywords:
+      'конструктор пк сборка компьютера собрать пк конфигуратор комплектующие совместимость процессор видеокарта материнская плата блок питания корпус dns pc builder configurator',
+  },
+  {
+    id: 'giveaways',
+    title: 'Бесплатные игры',
+    icon: 'gift',
+    group: 'Интернет',
+    keywords: 'раздачи халява бесплатно epic games steam gog prime gaming giveaway free игры dlc',
+  },
+  {
+    id: 'accounts',
+    title: 'Мои аккаунты',
+    icon: 'user-search',
+    group: 'Интернет',
+    keywords:
+      'аккаунты учётные записи регистрации где зарегистрирован сайты сервисы удалить аккаунт почта gmail яндекс mail.ru imap логины забытые подписки отписаться войти через google vk privacy',
+  },
+  {
+    id: 'linkview',
+    title: 'Просмотр по ссылке',
+    icon: 'link',
+    group: 'Интернет',
+    keywords:
+      'ссылка url link открыть картинка видео youtube vimeo twitch vk rutube tiktok m3u8 hls dash поток pdf превью og браузер галерея',
+    full: true,
+  },
+  {
+    id: 'downloader',
+    title: 'Загрузчик медиа',
+    icon: 'download',
+    group: 'Интернет',
+    keywords: 'скачать видео тикток ютуб фото без водяного знака download yt-dlp tiktok youtube reel',
+  },
+  {
+    id: 'browserbackup',
+    title: 'Бэкап браузеров',
+    icon: 'archive',
+    group: 'Интернет',
+    keywords:
+      'бэкап резервная копия браузер закладки вкладки история расширения пароли cookies восстановить перенос chrome edge яндекс opera firefox brave vivaldi backup restore',
+  },
+  {
+    id: 'mail',
+    title: 'Временная почта',
+    icon: 'mail',
+    group: 'Интернет',
+    keywords: 'disposable email почта одноразовая',
+  },
+  {
+    id: 'weather',
+    title: 'Погода',
+    icon: 'cloud-sun',
+    group: 'Интернет',
+    keywords:
+      'погода прогноз weather температура дождь снег ветер осадки влажность качество воздуха восход закат',
+  },
+  {
+    id: 'system',
+    title: 'Компьютер',
+    icon: 'cpu',
+    group: 'Система',
+    keywords: 'железо cpu gpu ram мониторинг устройства',
+  },
+  {
+    id: 'audio',
+    title: 'Аудио-студия',
+    icon: 'audio-waveform',
+    group: 'Система',
+    keywords:
+      'звук микшер громкость приложений eartrumpet войсченджер voice changer войсмод изменить голос discord микрофон vb-cable саундпад soundpad звуки мемы наушники колонки устройство вывода живой перевод разговора переводчик голоса синхронный перевод whisper',
+  },
+  {
+    id: 'network',
+    title: 'Сеть',
+    icon: 'network',
+    group: 'Система',
+    keywords:
+      'интернет скорость speedtest пинг ping traceroute трассировка dns wifi пароль вайфай устройства локальная сеть lan',
+  },
+  {
+    id: 'booster',
+    title: 'Game Booster',
+    icon: 'rocket',
+    group: 'Система',
+    keywords: 'игры ускорение booster',
+    os: ['win'],
+    osNote: 'Ускоритель работает через службу Windows и драйвер TUN. Версия для Linux — в планах.',
+  },
+  {
+    id: 'maintenance',
+    title: 'Обслуживание ПК',
+    icon: 'hammer',
+    group: 'Система',
+    keywords:
+      'обслуживание оптимизация ускорение автозагрузка автозапуск удаление программ деинсталлятор uninstaller revo остатки кэш очистка реестр regedit ccleaner дефрагментация defrag trim ssd hdd точка восстановления откат sfc dism целостность системных файлов',
+  },
+  {
+    id: 'parental',
+    title: 'Родительский контроль',
+    icon: 'baby',
+    group: 'Система',
+    keywords:
+      'родительский контроль дети ребёнок ограничение времени лимит расписание блокировка программ сайтов parental control kids pin',
+  },
+  {
+    id: 'notifications',
+    title: 'Центр уведомлений',
+    icon: 'bell-ring',
+    group: 'Система',
+    keywords:
+      'уведомления настройка уведомлений оповещения не беспокоить dnd тихий режим история уведомлений notifications звук',
+  },
+  {
+    id: 'awake',
+    title: 'Не спать',
+    icon: 'coffee',
+    group: 'Система',
+    keywords: 'caffeine keep awake сон',
+  },
+  {
+    id: 'passwords',
+    title: 'Пароли',
+    icon: 'key-round',
+    group: 'Утилиты',
+    keywords: 'генератор паролей password',
+  },
+  {
+    id: 'picker',
+    title: 'Пипетка и линейка',
+    icon: 'pipette',
+    group: 'Утилиты',
+    keywords: 'цвет color picker ruler линейка',
+  },
+  {
+    id: 'marker',
+    title: 'Маркер экрана',
+    icon: 'highlighter',
+    group: 'Утилиты',
+    keywords: 'рисование поверх экрана screen marker',
+  },
+  {
+    id: 'recorder',
+    title: 'Запись экрана',
+    icon: 'video',
+    group: 'Утилиты',
+    keywords:
+      'запись экрана screen recorder obs видео захват микрофон звук запись рабочего стола window',
+  },
+  {
+    id: 'phonelink',
+    title: 'Телефон',
+    icon: 'smartphone',
+    group: 'Утилиты',
+    keywords:
+      'телефон включить компьютер с телефона wake on lan wol разбудить пк удалённо вне дома через интернет приложение android андроид apk мобильное приложение смартфон связать телефон подключить телефон omnidesk на телефоне управление пк с телефона',
+  },
+  {
+    id: 'remote',
+    title: 'Пульт с телефона',
+    icon: 'monitor-smartphone',
+    group: 'Утилиты',
+    phone: true,
+    keywords:
+      'пульт телефон как пульт управление пк с телефона remote control тачпад мышь с телефона клавиатура с телефона громкость плеер музыка слайды презентация powerpoint листать указка выключить компьютер с телефона сон блокировка окна экран unified remote remote mouse kde connect qr',
+  },
+  {
+    id: 'phonecam',
+    title: 'Вебка с телефона',
+    icon: 'webcam',
+    group: 'Утилиты',
+    phone: true,
+    keywords:
+      'вебка веб-камера вебкамера камера телефона телефон как веб-камера телефон как вебка webcam web camera phone camera droidcam iriun epoccam camo ivcam виртуальная камера virtual camera obs discord zoom стрим трансляция созвон фронтальная задняя камера qr',
+  },
+  {
+    id: 'tablet',
+    title: 'Графический планшет',
+    icon: 'pen-tool',
+    group: 'Утилиты',
+    phone: true,
+    keywords:
+      'графический планшет телефон как планшет стилус перо рисовать на телефоне s pen apple pencil photoshop krita второй экран второй монитор телефон как монитор дополнительный экран',
+    os: ['win'],
+    osNote: 'Перо передаётся в Windows Ink; версия для Linux (uinput) — в планах.',
+  },
+  {
+    id: 'imaging',
+    title: 'Образы и флешки',
+    icon: 'disc-3',
+    group: 'Утилиты',
+    keywords:
+      'rufus руфус загрузочная флешка bootable usb записать iso на флешку установщик windows linux ventoy etcher dd img создать iso образ диска imgburn ultraiso',
+  },
+  {
+    id: 'keys',
+    title: 'Клавиатура',
+    icon: 'keyboard',
+    group: 'Утилиты',
+    keywords: 'клавиатура счетчик кнопок клики kpm keysound звук клавиш mechvibes статистика нажатий',
+  },
+  {
+    id: 'crosshair',
+    title: 'Прицел',
+    icon: 'crosshair',
+    group: 'Утилиты',
+    keywords: 'прицел crosshair перекрестие игры fps шутер точка поверх экрана оверлей overlay',
+  },
+  {
+    id: 'mouse',
+    title: 'Мышь и сенса',
+    icon: 'mouse',
+    group: 'Утилиты',
+    keywords:
+      'мышь mouse сенса чувствительность курсор скорость dpi ускорение ползунок hud hud-ползунок',
+  },
+  {
+    id: 'clicker',
+    title: 'Автокликер',
+    icon: 'mouse-pointer-click',
+    group: 'Утилиты',
+    keywords: 'autoclicker кликер макрос macro автонажатие запись мыши клавиатуры',
+    window: true,
+  },
+  {
+    id: 'support',
+    title: 'Поддержка',
+    icon: 'life-buoy',
+    group: '$bottom',
+    keywords:
+      'поддержка проверка пк диагностика сообщить о проблеме ошибка баг багрепорт жалоба предложение идея связаться с разработчиком обращение тормозит не работает',
+  },
+  {
+    id: 'docs',
+    title: 'Справка',
+    icon: 'book-open',
+    group: '$bottom',
+    full: true,
+    keywords:
+      'справка помощь документация инструкция как пользоваться руководство help docs faq вопросы',
+  },
+  {
+    id: 'customize',
+    title: 'Оформление',
+    icon: 'palette',
+    group: '$bottom',
+    keywords:
+      'тема темы оформления цвет цвета шрифты акрил mica дизайн вид виджеты кастомизация обои фон wallpaper живые градиент картинка прозрачность стекло инструменты скрыть модули',
+  },
+  {
+    id: 'settings',
+    title: 'Настройки',
+    icon: 'settings',
+    group: '$bottom',
+    keywords:
+      'параметры settings горячие клавиши режим стример стримера трансляция streamer бекап бэкап backup резервная копия восстановить восстановление ключ лицензия активация обновления версия автозапуск трей',
+  },
+];
+export const byId = Object.fromEntries(MODULES.map((o) => [o.id, o]));
+export const phoneModulesShown = (settings) => settings?.phone?.modules === true;
+const PLATFORM = globalThis.omni?.platform || 'win32';
+export const OS = PLATFORM === 'win32' ? 'win' : PLATFORM === 'darwin' ? 'mac' : 'linux';
+export const supported = (module) => !module?.os || module.os.includes(OS);
+export const SHORTCUTS = [
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'startup',
+    },
+    title: 'Автозагрузка',
+    icon: 'rocket',
+    keywords: 'автозагрузка автозапуск startup фоновые программы ускорить запуск включение windows',
+  },
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'apps',
+    },
+    title: 'Удаление программ',
+    icon: 'package-x',
+    keywords: 'удалить программу деинсталлятор uninstaller revo остатки установка и удаление программ',
+  },
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'cache',
+    },
+    title: 'Очистка кэша приложений',
+    icon: 'brush-cleaning',
+    keywords: 'кэш cache очистка discord telegram steam шейдеры nvidia temp освободить место',
+  },
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'registry',
+    },
+    title: 'Оптимизация реестра',
+    icon: 'list-tree',
+    keywords: 'реестр registry ошибки реестра ccleaner чистка',
+  },
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'disks',
+    },
+    title: 'Дефрагментация дисков',
+    icon: 'hard-drive',
+    keywords: 'дефрагментация defrag оптимизация дисков trim ssd hdd',
+  },
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'restore',
+    },
+    title: 'Точки восстановления',
+    icon: 'rotate-ccw-clock',
+    keywords: 'восстановление системы точка восстановления откат system restore rstrui',
+  },
+  {
+    module: 'maintenance',
+    params: {
+      tab: 'check',
+    },
+    title: 'Проверка системных файлов',
+    icon: 'shield-check',
+    keywords: 'sfc scannow dism целостность системных файлов проверка windows',
+  },
+];

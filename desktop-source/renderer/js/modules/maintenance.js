@@ -1,1 +1,1695 @@
-function p(){const pZ=['C2v0vgfI','0jFqSnc/0lJrGDc10lKSincY0lxqTngd0yNqUngfinc6ingd0ltqSnc70zhqVDc90yVqVcdqV9ga0l7qS9ga0ldqVnc80ldqVcWG0l3qTsdqVDcW0lNqTnc10l3qVI4','zgvMCMfN','DgfI','Aw5JBhvKzxm','0j/rGnc+0lprGncW0lZqVncWinc+0yhrGTcW0lVqSngb0yWG0liG0yhqV9c40yhqUTc1','zgvZDhjVEq','C3bHBG','Bw9KzwW','y2fSzw5KyxiTy2XVy2S','0j/qVTcY0ydqTDc20ltqTDc90lJqUsdqVDc1inc90ldqUDc00lxqVDc+iokaLcdqSTgb0zeG0liG0l/qVTga0y/qTnc60luU','0jxrIDgr','C2vYDMLJzq','l21HAw50l3nMyW','0j7rGDgc0ldrGTc60lGGWQS','0jFqSncY0lxrGngi0lJqU9c+0yhrJcdrGsdqVTgi0lJqSDc60l7qUsdIGjqG0yhqVnc+0ylrGnc40ylqTsdqV9c+0ltrGnc+0lhqVDc+0yhrGTc4lG','AxndB25Uzwn0zwq','C2TPChbLza','CMvZDg9Yzq','D2LU','0j/qVTgb0lVqTsdrG9c00ldqU9c10l3qUngpie9TBMLezxnRinc90ldqUDc00zhrGIdqVTgb0ylqSncY0yJqUnc10yhrJYdqV9cW0l/qUTc4inc4inc30ldqV9c40yhqUcdrGnc10lxrGDgc0ydqSa','0jFqSngj0lJrGTcWingb0lJrGDgc0lxqVnglincY0lRqU9go0yFqTDc90la','l21HAw50l2fWChmVC2L6zxm','CMvHC29U','0j/rGnc+0llqTDga0lRqScdrGDc40yhrGTc10lZrIW','0jhrI9gb0ylrGncW0y8G0l/rGnc+0llqTDga0lRqSa','0kpqSDga0ldqVDc+inc40lCG0ldqSTgc0l7qT9cW0lprGngd0lFqUTc4','C2vHCMnO','DgvZDa','0jlrI9cX0ydqSnc90l46ia','C3vJy2vZCW','0ytqSnc50lSG0l3qTsdqVDcW0lNqTnc10l0','zML4zwrdB3vUDa','AxrLBxm','l21HAw50l3n0yxj0DxaVDg9Nz2XL','0l3qTsdqSDgd0ltqTDgc','0j/qVTc00ydqVTcX0l3qVTgb0ylqUa','nhb4','EMfW','l21HAw50l3jLC3rVCMuVBgLZDa','l21HAw50l2fWChmVDw5PBNn0ywXS','zxjY','0j7qVDc4inc/0l7rJ9cY0y/rGTgb0y8G0l/qVTgb0lVqTsdqV9c10ydqSTc+0lpqVIdqUngb0l/rGncW0llqU9c10l3qUngplG','0kFqTDgb0ylqVDc+oIdcQ9gh0lJrGDgc0lRqScdrGnc10lxrGDgc0ydqSmk7inc/0l7rH9gc0lGG0l3qTsdrG9gb0lRqVTga0y/qTDgcifDPBMrVD3mUincx0ltqTDgb0yWG0ylqVTc70yZqUTc+ingd0lhqVTga0lRqScdIGjqG0lFqSnc/0lJrGDc4lcdqUTc+0ylqVTga0yVqTsdqSTc10ltrG9gcinc6ingd0lBqTsdrG9c00ldqU9gr0l3qVDgl0lWG0l/rGnc+0lprGncW0lZqVncW0lWG0lGG0ytqSnc50lVqSnc8lIdqN9c10ydqTDc0inc60ldqTTc00yVqVcdqUngb0l/rGncW0llqU9c10l3qUnc10lWGt21UAurLC2SG0yhqVTgf0ydqSnc90y/qTDgcinc60l7qV9c40y4Sinc+0ylqUTcW0ylqUngc0yWG0lZqVTc20l3qVIdqVTc00l3qVTc5inc60l3qVTc/0lRqVTc5lG','Bg9JyxrPB24','0j/qVIdqUnc80lxqVDc4','C2L6zxm','mZa0mdmXmePmz25jvG','BxqTCM93','D3jLBMnO','AM9PBG','D2fYBMLUzW','yMfUBMvYihDHCM4','z3jVDW','0kxrGncW0l3qUnc70lJrIDc1inc60l7qVnc/0l7qVDc10l3rGTc+0liG0l/qVTcY0ydqTDc20ltqTDc90l4Sinc90l4G0llqVTgb0yhrGTcW0l3qVTcY0lJqVnc+iokaLcdqT9cW0l/rG9gb0ylqUngc0luGWQVqKTc+0yhrGDgc0ldqVDc+0llqUngc0yZcUYaOreLttsbszxn0B3jLsgvHBhrOks4','zNjHz21LBNrLza','C29Tzq','0j/qSnc/0l7qUJOG','C2vN','BgfIzwW','CMvWBgfJzvDPDgG','Dg9mB2nHBgveyxrLu3rYAw5N','0j3qUcdqVTc00l3qScdqV9ga0l7qS9ga0ldqVnc80laG0l3qTsdqT9cW0l/rG9gb0lRqSnc10ylrGDgpincY0lZqTDgb0ylqTsdrGsbxAw5KB3DZlG','C3rHCNrLza','BwvTB3j5lxn0AwnR','0kpqSDga0ldrGTgminc40lCG0ldqSTgc0l7qT9cW0lprGngd0lFqUTc4','l21HAw50l3jLz2LZDhj5l2zPEa','0j/rGnc+0llqTDga0lJrGTgminga0lxqTDgb0ylrGa','mtq0zgXduLLH','BxvPy2fJAgu','zg9Uzq','n05OwhbOCq','zxzLCNK','zgf0zq','y2fYzcbJB2W','BxqTBg9N','yMfKz2u','ywXLCNqTDhjPyw5NBgu','0j/rGnc+0llqTDga0lJrGTgminc30ldqVDc+0llqVG','zNjLzq','l21HAw50l2fWChmVzM9Yz2v0','l21HAw50l3jLC3rVCMuVC3rHDhvZ','0jlqVTgb0yhrGTcW0l3qVTcY0lVqTDc90l4','C3bPBM5LCG','0j/rGnc+0llqTDga0y/rJUkaPG','0jFqSngj0lJrGTcWingb0lJrGDgc0lxqVnglincY0lRqU9go0yFqTDc90la6ifDPBMrVD3mG0yxrGncW0l3qUngcingc0l7rH9c60lGG0llqVTgb0yhrGTcW0l3qVTcY0lVqTDc90lJrJYdqUcdrGDcW0lZqScdrGDc+0lFqTncW0zhrGIdqUngfinc/0lxrGnc10lqG0l7qSDc90l7qSTc70lxqVDc40y/qVnc4lG','DMfSDwvZ','y2f0y2G','DgLTzq','y2XLyxi','BwfPBNqUC2L6zxm','0j7rGIdcQW','0j/rGnc+0llqTDga0lRqScdrGDc40yhrGTc10lZqVDgl0yuG0ytqSnc50lVqVTcYicHtrKmP','y2LYy2XLlxG','Aw5MBW','0jFqSnc60ydqVTc50ylqTsdqV9ga0l7qS9ga0ldqVnc80ymSingh0ylqVTcX0ySG0ypqTncW0lVqUngc0yWG0llrGDgriokaLcdqT9cW0l3rJ9gc0yVqTsdrHncW0lNqU9glincX0ypqTngd0yiG0l/rGnc+0l/rG9gj0lxqVDgl','DgLUEsbTDxrLzcbLBgXPChnPCYbTB25V','yw1K','C20GChjPBwfYEq','0yprGDgc0ldqVDc+0llqU9c10l3qSca','C2nVCgu','0l/qU9cW0l3qUnga0l7qSTgj0lJqUG','iokgKIa','y2fYzcbYB3C','C3rHDhvZ','mZa3mZCZnhvqt1zdtG','C2HLBgW6C2HVDW','0jdqSTgc0l7qT9cW0lprGngd0lFqUTcWinc/0yprGDgc0la','0j7rGTc60ydrI9gc0yWG0l/qSnc/0lRrGYdqV9ga0l7qS9ga0ldqVnc80yS','0jFqSnc/0yprGDc60ldrJTgc0yhrJYdrGsbxAw5KB3DZoIa','0kdqTDc30lxrGncY0l3rI9c1inc60l7qV9c40lGG0ydqTDc10yhrGTga0la','B21UAq','y291BNq','mte2n09ns0HzyW','sereicJqTTgr0yhrGTc60lJqUsdqTnc40yhqUIK','zw50CMLLCW','Bg5R','y29TBwfUza','y2HLy2TIB3G','C2vX','0jtqTDge0ydqSncZ0lZqTDc90ylqUnga0l7qSTcW0ylrJa','0j3qSnc50ltqTDc90ySG0l/qVTcY0ydqTDc20ltqTDc90lJrJYWG0lRqVTgc0l7rGngl0luGu0zdinc90luG0yhqVnc+0lmG0lJrGDc/0ydqSncY0lJrGTgmlIdqL9cW0l/rG9gb0ylqUngc0luGreLttsdcQ9cs0l7rGDgb0ylqSnc90l7qSTc40ylrJmk7lcdqT9cW0ylqTDc8ifngqYdqTDgj0zeG0ydqSnc3lG','0klqVTgh0lxqUIdqV9c+0lRqScdqVDc10yiU','0jdqSTgc0l7qT9cW0lprGngd0lFqUTcWicHyreCPinc4inc+0yFqUngb0ylqUTcWinc60y3rIncWinc/0ydqVTcZ0ydqSnc80lWUincG0lxqTDgb0ylrGcWG0ylqVTgh0lRqUcdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUngpinc4inc/0ydqVTcY0lxrGnc60laG0yhqUngb0ylqTDc80l3rI9gfinge0ldqUDc70l7qSIdqTDgb0ylrJcdrGTc+0lVrJnc60l4G0liGv2LUzg93CW','Aw5WDxq','BgLZDa','l21HAw50l3jLz2LZDhj5l3jLC3rVCMu','l21HAw50l2nHy2HLl2nSzwfU','0jJqTngr0yiG0ypqTncW0lVqTDc90lJqTsdIGjqG0yhqU9c10ltrG9c50ylqTsdqVTc60l3rGYdqV9ga0l7qS9ga0ldqVnc80ySGknc+0l3qVIdqVnc+0lBqTDgcincX0yVrGTgminc30laG0y3rGTc40lWG0l7qUTc90l7qVcNIGky','ywrK','zdnK','y2HLy2TLza','CMvKDwnL','mJeXmti2ne9vDvzPAa','C2L6zq','zxjYB3i','y29Sig10lwXLzNq','l21HAw50l2rPC20','yMfKz2uGD2fYBG','CM90yxrLlwnJDY1JBg9JAW','C3bPBM5LCIbZBq','ChjPBwfYEq','zgvSzxrL','AwnVBG','y2f0zwDVCNK','0llrGDc1inc/0l7qU9gm0lFqVTcY0ldrGTc10lVqUa','y29S','0klqVTgh0lRqScdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUngpingb0l7qT9c00ldqVDcWlG','mZaWChG','DMfSDwu','C20Gz2HVC3q','0j7rGDcY0l7qSDc+0lBqTnc10l3qVIa','BwfW','zM9SzgvYlw9Wzw4','lIdqMTc+0l/qUngpiokaLcdqSTc+incY0lRqU9cW0ltqUTc1imkR0kdqTDc30lxrGncY0l3rI9c1inc60l7qV9c40lJcUY4','l21HAw50l2fWChm','Bg9N','zgvZyW','C21HBgWGBxv0zwq','0jtqVTcX0ldqSTc40ylrJcdqV9ga0l7qS9ga0ldqVnc80ym','BNzPzgLH','0jhrG9c00lxrGIdqVTgb0llqVTcX0l7qTTc00lxqVDc+inc+0lRqVTc70l4G','BM90zq','BwfPBNqUAM9I','0kpqTncW0lVqTDc90lJqTtOG','0kpqTncW0lVqUngc0yWGWQS','BgLZDc10CMvL','z2v0sxrLBq','0kpqSDga0ldrGTgmimkR','y2LYy2XLlwnOzwnR','y21K','zMLSzs1HCMnOAxzL','C3rHCNr1Ca','AgfYzc1KCML2zq','BgvUz3rO','zgvZy3jPChrPB24','y2vUDgvY','inc/0ydqVTcZ0ydqSnc80lW','z3jPza','DgfYz2v0','0j7rH9c40yhrGTc40ylrJcdqSTgl0lhrGncW0l3qVDc+0lu','0j7qV9ga0lxqTnc10lVrJ9goinc00lJrGDc60lJIGky','0jlrGDgringh0lJrGDgc0l4','DhjHC2GTmG','0jFqSnc/0lJrGDgminc00lVrJYdqSTgb0lxrHsdqV9c+0lVrJnc30l7qSTcW0ylqTDc70lxqUsdIGjqG0lJqT9c80lxqVDc10l3qUnc1ingb0l/rGnc+0yhqUngcinc/0ydqSncY0laG0ldqTnc80lJqVDc40yhrGTga0ldrGTc+0ydqSa','mJe4nLPzvfDQra','yMf0','0jpqVTgc0l7qSTc+','0j7rGTc80lxrH9c10l3qVIdrGTc+lcdrH9gc0l4G0l/qVTgh0ylqUcdqVDcW0llqTDga0l3rJ9c60laG0l/rGnc40l3qSnc00lVqTDc20lJrGIdqV9ga0l7qS9ga0ldqVnc80luUincK0ldqUDc70ySG0ypqUDc00yprGIdqSIdqUTc+0ydqT9c40l3rGYWG0llqTDgc0lRqUcdrGnc10lxrGDgc0ydqScdrGDc+0yxrGncW0l3rJ9go0ylrGDgpincYic5YzwCG0l/qTDga0lxqTcdrG9c00ldqU9c10l3qUnc10lWU','CMvN','0j3qUngh0lxqS9c+inc90luG0l3qSnc50ltqTDc90l4','y2fJAgu','CgX1CW','0yhqU9gd0lBqSDcW','0j/qVTc60ldqT9cW0ylrJcdrGTc+0yFqUTc4','0jtqUngb0lRqUa','0jdqSTgc0l7qT9cW0lprGngd0lFqUTcWlcdrH9c40yhrGTc+0luG0ypqTncW0lVqTDc90lJqTsdqV9ga0l7qS9ga0ldqVnc8lcdqUTgn0yGSinga0lxqTDgb0ylrGcWG0ltqUngb0lRqUcdqUcdqV9ga0l7qSTc10ydqUTcWifDPBMrVD3mG4OcuincY0yhrGTga0l7qTDc90l3rI9c80lGG0yhrGnc10ltrGDgc0llqSnc80lGG0yhqUngb0ylqTDc80yS','0jJrGDc/0ydqSncY0lVqTDc90l46ia','BwfPBNqTDgfI','AgfZ','zgv0ywLSCW','BxqTAwnV','0j7rGTc60ldrGTc40ylrJa','DMfYkc0TzgfUz2vYkq','zw5HyMXLza','C2zJ','mJq0nda0BwvUruru','0jJrGDgc0l7rH9c90lJqUIWG0lJqTYdqUTc+0ylqVTga0l7qS9c+ifngqYdqSDc10ydrKDgcinc40yhqV9ga0ldqSTc90yVqTsdrHncW0lNqU9gllIdqLDgb0lVqUcbtrKmG0l3qTsdrGDc80l7qSYdqV9c+0yFqUnc90lJrGTgmiokaLcdrGDc90ldrH9cW0lVqScdcQ9cs0l7rGDgb0ylqSnc90l7qSTc40ylrJmk7inc30ltqTDgb0yWGknc90ypqTTc10l0G0lJqVDgc0lxrGnc90lxrGIKSinc/0l7rGTc+0lWG0yhqVDc+0llqScbtrKmU','0jRrJDgiinc/0ydqUnc70l7qTTc10l3qUnc5','Dw5KBY0Y','yxbWlxDPBMrVDW','C21HBgWGBxv0zwqGzwXSAxbZAxm','0jlrI9c60lVrJTgh0lxqVDc+','0jdqVDcW0lVqUnc3','0jpqVTgc0l7qSTc+lG','u1ne','zw5KC1DPDgG','0khqSTc10ydrJ9c10yiG0yhqUngb0ylqTDc80l3rI9c1inge0ldqUDc70ySGv2LUzg93CYdrGsdrJDgc0ldqU9c+0l3qVTc8inc4inc30ldqVnc10l3rJ9c10yiG0l/qVTcY0ydqTDc20ltrKDc90l3rI9c1lIdqL9cW0l3qUnc80ldqTDgcidxIGjmXnsdqVnc40l3rG9gclIdqN9ga0lJqS9c+0ltqUngc0yhrJYWG0lxrGDc70lGGv2LUzg93CYdqSTc10ltrKDgcingb0lxqSDgpingb0ylrGncW0l3qVDc+oIdqV9cW0ltqSngo0yiG0llrGDgc0ydqVTc10l3qVDgl0luG0l/rGnc+0lprGncW0lZqVngllcdqVDc1inc+0ylqUTga0yVqSTcW0y7rGTgb0y8G0l/qSnga0ldqVnc10ylrGngllG','Dg9mB2nHBgvtDhjPBMC','0j7rGDgc0ldqSTc40ylrJa','0khqSTc+0lhqVTc00l3qVIa','CM93ihDYyxa','zgL2','0jlqVTgb0yhrGTcW0l3qVTcY0lVqTDc90lJqTq','0kxrGncW0l3qUnc70lJrIDc1inc60l7qVnc/0l7qVDc10l3rGTc+0liGkerju00P','DMvYC2LVBG','C2HPzwXKlwnOzwnR','zwXSAxbZAxm','BMfTzq','y29N','CgvYy2vUDa','0j7rH9c40yhrGTc40ylrJcdrGDgc0ldrGngl0luG0lRqVTc80l/qVTc90lxqVDgc0yS','mJaZoty3sfr1rKfN','0jFqSnc/0lJrGDgmingd0lhrGncW0l3qSa','ChvIBgLZAgvY','Aw52B2TL','0kpqSDga0ldrGTgminc40lCG0yhqV9c40yhqUTcW','z2v0','inc30ldqV9gd0yhqUTcW0ylrJngb0y8G0yeGv2LUzg93CW','C2v0sxrLBq','C2L6zunHBgm','z3jPzcbJmG','Bw9Yzs12zxj0AwnHBa','BwvKAwe','l21HAw50l2PVyNm','y2XVC2u','inc40lCG','C2HPzwXK','y2XLyw51Ca','zM9SzgvYlxnLyxjJAa','0j/rGnc+0lprGncW0lZqVncWinc00lVrJYdqSncY0ylqVTc30ldqS9ga0ypqT9c60lG','C2vZC2LVBG','l21HAw50l3zVBhvTzxm','y2fYza','y2XPy2S','DgfZAW','BwfJAgLUzq','lcdqSTc10ylqVTc6inga0lxqTDgb0ylrGncWoIa','mte5oty3mZbvCvbYz3O','0jFqSnc60ydrI9gc0yW','DgLUEsbTDxrLza','0jFqSnc/0yprGDgc0lJrGTgmifngqW','C2XPy2u','C29YDa','0kpqTncW0lVqUngc0yW','0jJrGDc/0ydqSncY0lVqTDc90lJqTsdrGDc/0ydqVTgb0lJrGIdqV9ga0ldqSTcWincW0ltqVnc40l3qUngb0ylrGncW0ylqVTga0la','C21HBgW','Cg9PBNrZ','ChjVz3jLC3m','y2HHBMDL','0jVqVTc60ldqU9gm0l3rI9c5inc00lJrGDc6','0khqU9gd0lBqSDcWifDPBMrVD3mUincs0yVqUTc70y7rH9c10l3qUnc1ingb0ylqSncY0lJrGIdqT9cW0l/rG9gb0lOGWQVqKTga0yprH9c90yprJSk7oIdrGDc70ypqTTcX0laG0l3qTsdrGDgc0ldrGngc0ypqTDgcingb0ldqVncWlcdqVDc+inc/0ydqVTcZ0ydqSnc80lZqScdrGDc80l7qTTc10yiG0lFqSnc/0yprGDgc0lJrGTgminc10zeSinc60l7qS9c00laG0l/qVTc90ldqTnc+0lhqUngc0yhrJY4G0khqV9ga0l7rGDc40yiG0l/rGncW0llqScdqSnc00lZqUnc90lJrGDgc0ydqSngc0l7rGncWlG','CMvZDwX0','imk3ia','y2fYzcbJB2WGBxqTAM9I','CMvMCMvZAc1JDW','C2nHBG','nNb4','Cgf0Aa','lMv4zq','zxHL','C2nHBI1ZzwfYy2G','C3rVCMu','Dgv4Da','0j/qTDga0lxrGDgh0lJrGTcW0ylrJa','0j/rGnc+0lprGncW0lZqVngl','DgL0Bgu','l21HAw50l3n0yxj0DxaVywrK','Cg9ZDa','yNv0Dg9U','0jlqUTc70y7rH9c40ylrJcdqT9cW0yNqUngc0ym','y2f0zwDVCMLLCW','CgfJA2fNzs14','CM93','B2zM','0jdqSTgc0l7qT9cW0lprGngd0lFqUTcW','zMLSzxm','C3vTBwfYEq','0kpqTncW0lVqUngc0yWG0llrI9cX0ydqSnc90l3qVTc1','CM9JA2v0','l21HAw50l3jLC3rVCMuVy3jLyxrL','0kpqTncW0lVqTDc90lJqTsdqV9ga0l7qS9ga0ldqVnc8','Dgv4DenVBNrLBNq','CMvJB21Tzw5Kzwq','0kpqTncW0lVrJ9c10ylrGDgpingc0l7qU9gm0lRqVIdqUTgn0yGG4Ocuingc0l4Singh0ylqVIdqV9ga0l7qS9ga0ldqVnc80laG0yhqSnc80laG0yhqUTcW0yFqSnc10yiG0lJqU9c4ingb0l7qT9c00ldrGDgcinc30ldqVDc+0llqVI4G0jVqVTcZ0lJqVDgllcdqVDcW0yhrGTga0l7qUDc60lGSinc/0lxrGnc10l/qUngb0lRqScdqUcdrGDc+0yxrGncW0l3qTDc90lJrJYdqVDc1ingc0ydqVTcZ0ldrJTgc0yhrJY4G0jRrJDgiingi0lxqUDc00lxrGnc+0liG0llqUnc00lxqVTc60ldrGngc0ySG0l7rGTc60lVrJTgh0zhqVsdqV9c+ingd0lZqVTc70yFqSnc90lJrJJOG0l/qVTgb0lVqTsdqVTgh0lJrGDgc0lRqUcdqUncZ0ydrIYdqV9c10ydqSTgl0luG0lZqUnc90yprGTglinc80l7qS9gd0yiG0l/qVTc00ylqVTga0lZqSnc20lJqSTcW0ylrJc4','D2HLBG','A2LUza','C2v0','0klqUnc/inc90luG0l7qV9ga0lxqTnc10lVrKDc9','0jpqVTgc0l7qSTc+lIdqPnga0ldqS9c80lxqVDgc0lJrGnc+0llqSnc90l46ia','CMvTB3zHyMXL','0j7qV9c40yhqSnc90lJqTsdrGTc+0yFqUTc4','yMfUBMvY','mZjWEa','ywrKrxzLBNrmAxn0zw5LCG','yM9VA21HCMS','BM93CMfW','Bgv0DgvY','Aw5ZDgfSBerHDgu','zMLSDgvY','CMvTB3zLza','AgrK','DgLUEsbTDxrLzcbLBgXPChnPCW','Bg9JywXLq29TCgfYzq','l21HAw50l3jLC3rVCMuVD2L6yxjK','yNj1C2GTy2XLyw5PBMC','yxbWCW','0khrH9c40ylqSngoinc60y3rIcdqV9ga0l7qS9ga0ldqVnc8iokaLcdrJDgc0l4G0lZqVTc20lxrGIdqT9cW0l3rJ9gc0yWG0ltqVIdqVnc40l3rG9gc0yVIGky','0jFqSngj0lJrGTcWingb0lJrGDgc0lxqVnglincY0yVqUTc70y7rH9c10l3qScdIGjqG0ylqVTgh0lRqUcdqSTc+0yhrGDgc0ldqVDc+0llqU9c10l3qUngpinc90luG0yhqVTc30ltqSngo0ylrGDgplIdqKTc60lVrJTgh0lJrGTc1lcdrH9gc0l7qSDglinc80l7qTTc90l4G0lhrI9c70l4G0l7rGTc60ldrGTc40ylrJcbxAw5KB3DZinc/0l7rGDc70luG0l3qTDgd0ltqSngh0l3qVTc5ingd0yhrGTcW0l3qVTcY0lRqUcdqTnga0ldqUDcY0lxrGncWinc40lVqUcdqV9ga0l7qS9ga0ldqVnc80ySU','CNuTuLu','0jJrGDc/0ydqSncY0lJrGTgmincY0yVqSDga0ldqVDc90l7qTq','0j/qVTgb0yFqUngc0ldqVDc+inc/0l4G0l/qSnc/0lRqTsdqV9ga0l7qS9ga0ldqVnc80ySGkngdinc40lprGcdrGncW0lFqVnc10ydqScdqSIdrGDc/0lJrGDc60luGv2LUzg93CYdqVDc10yiP','D2fYBG','ChjVDgvJDgLVBG','0jFqSnc00ldqVDc40luG0j/qU9cW0l3qUnga0l7qSTgj0lJqUTcWifDPBMrVD3m6inc30ldqV9gd0yhqUTcW0lxrGTgb0y8G0l/rGnc4incY0yxqVTc00luG0lJqU9c4inc/0ydqUcdrGDgc0ldrGngc0luG0yhqUngb0ylqTDc80yS','B3jWAgfU','y2HLy2S','0j7rGDgc0ldrGTc60lGG0ypqTncW0lVqTDc90yS','lIdqKTgl0lRqU9go0yFqTDc90l3rI9c1inc/0ydqVTcZ0ydqSnc80lZrIYdqVDc1ingb0ylqSnga0ylrG9go0yiG0llqVnc10yhrGTc1ingbingb0lJrGDgc0lxqVnc+0lKG4Ocuinc60l7qVnc/0yZrJTgc0lxrGcdqT9cW0lprGngd0lBqSnc10ylrGDgpincX0yVrGDgc0ydqTDc1lIdqNDc40yFqTDcZ0l4G0l3qTsdrG9c00ldqU9gp0lxrGTgb0y86incY0lRqU9go0yFqUngc0yWG0lZqVTc20l3qVIdqSIdqU9go0lhqVTc5inc80l7qVnc10l3rGI4G0jRrGnc+0lZqTsdqT9cW0l/qUngb0lxqUsdqUnc3incu0lJrGDc/0lxrGTgh0lxrGncWinc30ldqTncW0yCG0lFqTnc10yhrJcdqTTc1iokaLcdqT9cW0ltqSnc90lJrJYdqN9c70ldqVDc40ydqVTcY0yNqUnc60laSingb0lVrG9c20lhrIYdqUcdqV9ga0lJqU9c+0lBqTDc90lJrJYbtDg9Yzs4'];p=function(){return pZ;};return p();}const N=E;(function(o,l){const R=E,D=o();while(!![]){try{const W=parseInt(R(0x186))/0x1+-parseInt(R(0x171))/0x2*(-parseInt(R(0x129))/0x3)+parseInt(R(0x13d))/0x4+-parseInt(R(0x23a))/0x5+parseInt(R(0x121))/0x6*(parseInt(R(0xff))/0x7)+-parseInt(R(0xfc))/0x8*(-parseInt(R(0x1a0))/0x9)+-parseInt(R(0x1ba))/0xa;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x4ba7d));import{api}from'../api.js';import{OS}from'../registry.js';import{h,clear,icon,btn,iconBtn,pageHead,tabs,guard,toast,toggle,input,empty,modal,confirmDialog,ctxMenu,bytes,pickFiles,fileIconUrl,debounce}from'../ui.js';const ALL_TABS=[['startup',N(0x1df),'rocket'],[N(0x1fe),N(0x1e5),N(0x1dc)],[N(0x177),N(0x188),N(0x1fd)],['registry','Реестр',N(0x15e)],['disks',N(0x17b),N(0x165)],[N(0x21d),N(0x197),N(0x143)],['check',N(0x223),'shield-check']],LINUX_TABS=[N(0x164),N(0x177)],TABS=OS===N(0x21e)?ALL_TABS:ALL_TABS[N(0x1f7)](o=>LINUX_TABS[N(0x20f)](o[0x0])),exeIcon=o=>o?h('img',{'class':N(0x181),'src':fileIconUrl({'path':o,'ext':N(0x1cf)},0x18),'alt':'','onError':l=>l['target'][N(0xf4)](icon(N(0x18a),0x16))}):icon(N(0x18a),0x16),dateRu=o=>o?new Date(o)[N(0xf5)](N(0x201)):'';function E(o,l){const D=p();return E=function(W,J){W=W-0xf3;let z=D[W];if(E['qMbjTy']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['ARKqrb']=P,o=arguments,E['qMbjTy']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['ARKqrb'](z),o[S]=z):z=j,z;},E(o,l);}export default{async 'mount'(o,{params:l}){const k=N;let D=l?.[k(0x20e)]&&TABS[k(0x243)](c=>c[0x0]===l[k(0x20e)])?l[k(0x20e)]:localStorage[k(0x15f)](k(0x17e))||k(0x164);if(!TABS[k(0x243)](c=>c[0x0]===D))D=k(0x164);const W=h('div',{'class':'col'}),J=tabs(TABS,D,c=>{const B=k;D=c;try{localStorage[B(0x1a7)]('maint-tab',c);}catch{}x();});clear(o,pageHead(k(0x23c),'Обслуживание\x20ПК',OS===k(0x21e)?k(0x17c):k(0x133)),J,W),this[k(0x20b)]=c=>{const e=k;TABS[e(0x243)](Q=>Q[0x0]===c)&&(D=c,J[e(0x1eb)]?.(c),x());};const z=new Map();for(const c of await api['get'](k(0x1ac))[k(0x10f)](()=>[]))z['set'](c['id'],c);const P=new Set(),n=api['on'](k(0x15b),Q=>{const b=k;z[b(0x1eb)](Q['id'],Q),P['forEach'](r=>r(Q));}),S=Q=>{const T=k,r=h(T(0x196),{'class':[T(0x1ca),Q['done']&&(Q[T(0x13f)]?T(0x234):'ok')]}),K=Y=>clear(r,h('div',{'class':T(0x1dd)},Y[T(0xfe)]?icon(Y['error']?T(0x115):T(0x161),0x12):h('span',{'class':T(0x144)}),h('b',{'class':T(0x240)},Y['title']),Y['percent']!=null&&!Y['done']?h(T(0x212),{'class':'mono\x20small'},Math['round'](Y['percent'])+'%'):null),!Y[T(0xfe)]?h(T(0x196),{'class':'progress'},h('i',{'style':{'width':(Y[T(0x19e)]??0x3)+'%'}})):null,Y[T(0x13f)]?h('div',{'class':T(0x1c2),'style':{'color':T(0x183)}},Y['error']):Y['done']?g(Y):h(T(0x196),{'class':T(0x18b)},Y[T(0x1d3)]||''),Y[T(0x154)]?.['length']?h(T(0x180),h(T(0x1e1),{'class':T(0x1bc)},T(0x22f)),h('pre',{'class':T(0x103)},Y[T(0x154)]['join']('\x0a'))):null);K(Q);const Z=Y=>{if(Y['id']===Q['id'])K(Y);};return P[T(0x139)](Z),r;};function g(Q){const O=k,K=Q[O(0x1c8)]||{},Z={'ok':[O(0x161),O(0x215)],'repaired':['wrench','Найдены\x20и\x20исправлены\x20повреждённые\x20файлы.\x20Перезагрузите\x20компьютер.'],'repairable':[O(0x105),O(0x241)],'broken':['alert-triangle',O(0x131)],'reboot':[O(0x1cb),'Нужна\x20перезагрузка,\x20чтобы\x20завершить\x20исправление.'],'done':[O(0x161),'Готово.'],'error':[O(0x115),O(0x21a)]};if(Q[O(0x1ea)]===O(0x20d))return h(O(0x196),{'class':O(0x1c2)},K[O(0x242)]!=null?O(0x1ed)+K[O(0x242)]+'%':O(0x18e));if(Q[O(0x1ea)]===O(0x21d))return h(O(0x196),{'class':'small'},O(0x14b));const [Y,G]=Z[K[O(0x120)]]||Z['done'];return h('div',{'class':'row\x20small'},icon(Y,0xf),G);}const m=Q=>[...z[k(0x10e)]()][k(0x1f7)](r=>r[k(0x1ea)]===Q)[k(0x1bf)]((r,K)=>K[k(0xf7)]-r[k(0xf7)])[k(0x1be)](0x0,0x3);function x(){const p0=k;P[p0(0x111)](),{'startup':X,'apps':i,'cache':I,'registry':u,'disks':q,'restore':y,'check':H}[D]();}async function X(){const p1=k;clear(W,h('div',{'class':p1(0x1b5)},h('span',{'class':'spinner'})));const Q=await guard(()=>api[p1(0x1a5)]('/maint/startup'));if(!Q)return;const r=Q[p1(0x1f7)](Z=>Z['enabled'])[p1(0x166)],K=Z=>h(p1(0x196),{'class':['mt-row',!Z[p1(0x184)]&&p1(0x1de)]},Z[p1(0x1ea)]===p1(0x1d2)?h(p1(0x196),{'class':p1(0x181),'style':{'display':p1(0x16a),'placeItems':p1(0x168),'width':p1(0x1f1)}},icon(p1(0x1d2),0x14)):exeIcon(Z['path']),h(p1(0x196),{'class':p1(0x240),'style':{'minWidth':0x0}},h(p1(0x196),{'class':p1(0x1dd),'style':{'gap':'6px'}},h('b',{'class':p1(0x19b)},Z[p1(0x19c)]),!Z['exists']?h('span',{'class':p1(0x142),'title':Z['path']||Z[p1(0x12d)]},p1(0x22a)):null,Z['kind']===p1(0x217)?h('span',{'class':p1(0x104),'title':p1(0x1c7)},icon(p1(0x19d),0xb),p1(0x179)):Z[p1(0x1ea)]===p1(0x1b7)?h('span',{'class':'badge','title':p1(0x206)},icon(p1(0x214),0xb),p1(0x11d)):Z[p1(0x1ea)]===p1(0x1d2)?h(p1(0x212),{'class':p1(0x104),'title':'Приложение\x20из\x20Microsoft\x20Store'},icon(p1(0x1d2),0xb),'Store'):Z[p1(0x11c)]==='machine'?h(p1(0x212),{'class':p1(0x104),'title':p1(0x170)},icon('shield',0xb),p1(0x149)):null),h(p1(0x196),{'class':p1(0x1fa),'title':Z[p1(0x12d)]},[Z[p1(0x1a2)],Z[p1(0x167)]&&Z[p1(0x167)]!==Z[p1(0x19c)]?Z['description']:null,Z[p1(0x237)]][p1(0x1f7)](Boolean)['join']('\x20·\x20'))),toggle(Z[p1(0x184)],Y=>guard(async()=>{const p2=p1;await api[p2(0x1d8)](p2(0x22d),{'id':Z['id'],'enabled':Y}),toast(Y?'Включено':p2(0x18c),Z['name']+'\x20'+(Y?'будет':p2(0x22e))+p2(0x1a6),'success'),X();})),iconBtn('more-vertical',p1(0x216),Y=>ctxMenu(Y,[Z['path']&&Z[p1(0x1ea)]!==p1(0x1d2)?{'label':'Показать\x20файл','icon':p1(0x1b1),'onClick':()=>window['omni'][p1(0x1a3)](p1(0x122),Z[p1(0x1ce)])}:null,Z[p1(0x1ee)]===![]?null:{'label':p1(0xf9),'icon':'trash-2','danger':!![],'onClick':async()=>{const p3=p1;if(!await confirmDialog(p3(0x160)+Z[p3(0x19c)]+'»\x20из\x20автозагрузки\x20совсем?\x20Программа\x20останется\x20на\x20компьютере.\x20Обычно\x20достаточно\x20просто\x20выключить\x20переключатель.',{'danger':!![],'ok':'Убрать'}))return;await guard(()=>api[p3(0x1d8)]('/maint/startup/remove',{'id':Z['id']}),p3(0x225)),X();}}][p1(0x1f7)](Boolean)),p1(0x14e)));clear(W,h(p1(0x196),{'class':p1(0x1f0)},icon(p1(0x116)),h('div',{'class':p1(0x240)},p1(0x125)+r+p1(0x1ae)+Q[p1(0x166)]+p1(0x20a)),btn(p1(0x157),{'icon':p1(0x178),'cls':'sm','onClick':async()=>{const p4=p1,Z=await pickFiles({'title':p4(0x1b2),'filters':[{'name':p4(0x1d5),'extensions':[p4(0x1d0),p4(0x172),p4(0x162),p4(0x12c)]}]});if(Z?.[0x0]&&await guard(()=>api['post'](p4(0x1d7),{'path':Z[0x0]}),'Добавлено\x20в\x20автозагрузку'))X();}})),h('div',{'class':p1(0x102),'style':{'padding':p1(0x230)}},Q[p1(0x166)]?Q['map'](K):empty(p1(0x1e3),p1(0x123),p1(0xf6))));}let F='',U=k(0x19c),f=null;async function i(){const p5=k;clear(W,h(p5(0x196),{'class':'card'},h(p5(0x212),{'class':p5(0x10b)})));const Q=await guard(()=>api['get'](p5(0x153)));if(!Q)return;const r=Y=>{const p6=p5;let G=0x0;for(const A of Q)Y[A['id']]&&!A[p6(0x13e)]&&(A[p6(0x13e)]=Y[A['id']],A['sizeCalc']=!![],G++);return G;};api['get'](p5(0x221))['then'](Y=>{const p7=p5;if(Y&&r(Y[p7(0x239)]))Z();})[p5(0x10f)](()=>{}),f?.(),f=api['on'](p5(0x112),Y=>{const p8=p5;if(W[p8(0x21b)]&&r(Y['sizes']||{}))Z();});const K=h(p5(0x196),{'class':p5(0x102),'style':{'padding':'4px'}}),Z=()=>{const p9=p5,Y=F['trim']()['toLowerCase'](),G=Q['filter'](A=>!Y||(A[p9(0x19c)]+'\x20'+(A[p9(0x1a2)]||''))['toLowerCase']()[p9(0x20f)](Y))[p9(0x1bf)]((A,v)=>U==='size'?v['size']-A[p9(0x13e)]:U===p9(0x101)?String(v[p9(0x1f6)]||'')[p9(0x1fb)](String(A['installDate']||'')):A[p9(0x19c)][p9(0x1fb)](v[p9(0x19c)],'ru'));clear(K,G[p9(0x166)]?G[p9(0x150)](A=>h(p9(0x196),{'class':p9(0x23b)},exeIcon(A['icon']&&/\.(exe|ico)$/i[p9(0x227)](A[p9(0x147)])?A[p9(0x147)]:null),h(p9(0x196),{'class':'grow','style':{'minWidth':0x0}},h(p9(0x196),{'class':p9(0x1dd),'style':{'gap':'6px'}},h('b',{'class':p9(0x19b)},A[p9(0x19c)]),A['orphan']?h(p9(0x212),{'class':p9(0x142),'title':'Файлов\x20программы\x20уже\x20нет\x20—\x20осталась\x20только\x20запись\x20в\x20списке'},'файлов\x20уже\x20нет'):null),h('div',{'class':p9(0x1fa)},[A['publisher'],A[p9(0x199)],A[p9(0x1f6)]?p9(0x11b)+dateRu(A[p9(0x1f6)]):null][p9(0x1f7)](Boolean)['join'](p9(0x1c9)))),A[p9(0x13e)]?h(p9(0x212),{'class':'small\x20muted\x20mono','style':{'whiteSpace':p9(0x1f4)},'title':A[p9(0x1a8)]?p9(0x203):'Размер\x20по\x20данным\x20Windows'},bytes(A[p9(0x13e)])):null,A[p9(0x207)]?btn(p9(0x1a4),{'cls':'sm','icon':'eraser','onClick':()=>guard(async()=>{const pp=p9;await api[pp(0x1d8)](pp(0x108),{'id':A['id']}),toast(pp(0x1a1),A['name'],pp(0x229)),await M(A),i();})}):btn(p9(0x1c0),{'cls':'sm\x20danger','icon':p9(0x16f),'onClick':()=>s(A)}),iconBtn(p9(0x1aa),'Ещё',v=>ctxMenu(v,[A[p9(0x237)]?{'label':p9(0x124),'icon':p9(0x151),'onClick':()=>window[p9(0x127)]['invoke']('shell:open',A[p9(0x237)])}:null,{'label':'Найти\x20остатки','icon':'search','onClick':()=>M(A)}][p9(0x1f7)](Boolean)),'sm\x20ghost'))):empty(p9(0x226),p9(0x176),''));};clear(W,h('div',{'class':p5(0x195)},h(p5(0x196),{'class':'search-box','style':{'width':p5(0x14c)}},icon('search'),input({'value':F,'placeholder':'Поиск\x20среди\x20'+Q[p5(0x166)]+p5(0x169),'onInput':debounce(Y=>{F=Y,Z();},0x78)})),h(p5(0x196),{'class':p5(0x245)},[[p5(0x19c),p5(0x238)],[p5(0x13e),'По\x20размеру'],[p5(0x101),'Новые']][p5(0x150)](([Y,G])=>h(p5(0x1d9),{'class':U===Y?'active':'','onClick':()=>{U=Y,i();}},G))),h(p5(0x196),{'class':p5(0x240)}),h(p5(0x212),{'class':p5(0x156)},p5(0x21f))),K),Z();}async function s(Q){const pE=k;if(!await confirmDialog(pE(0x15d)+Q[pE(0x19c)]+'»?\x20Запустится\x20деинсталлятор\x20программы\x20—\x20следуйте\x20его\x20окну.\x20Потом\x20OmniDesk\x20покажет,\x20что\x20от\x20неё\x20осталось.',{'danger':!![],'ok':pE(0x1c0)}))return;const K=modal({'title':pE(0x15c)+Q['name'],'icon':pE(0x16f),'body':h(pE(0x196),{'class':'row'},h(pE(0x212),{'class':pE(0x10b)}),h('div',pE(0x138)))}),Z=await guard(()=>api[pE(0x1d8)](pE(0x233),{'id':Q['id']}));K[pE(0x1ad)]();if(!Z)return;if(!Z[pE(0x1f8)])toast(pE(0x210),'Удаление\x20отменено\x20или\x20ещё\x20идёт',pE(0x23e));await M(Q,Z[pE(0x1f8)]),i();}async function M(Q,K){const po=k,Z=await guard(()=>api[po(0x1d8)]('/maint/apps/leftovers',{'name':Q[po(0x19c)],'publisher':Q['publisher'],'location':Q['location']}));if(!Z)return;if(!Z[po(0x22c)][po(0x166)]){if(K)toast('Чисто',po(0x113)+Q[po(0x19c)]+'»\x20ничего\x20не\x20осталось',po(0x229));else toast('Остатков\x20не\x20найдено',Q[po(0x19c)],po(0x116));return;}const Y=new Set(Z[po(0x22c)][po(0x1f7)](V=>V[po(0x1e7)])[po(0x150)](V=>V['id'])),G=()=>Z['items'][po(0x1f7)](V=>Y[po(0x17f)](V['id']))[po(0x13c)]((V,d)=>V+d[po(0x13e)],0x0),A=h(po(0x196),{'class':'small\x20muted'}),v=()=>{const pl=po;A[pl(0x1e6)]='Выбрано:\x20'+Y[pl(0x13e)]+(G()?pl(0x1c9)+bytes(G()):'');};v(),modal({'title':po(0x219)+Q[po(0x19c)]+'»','icon':po(0x226),'wide':!![],'body':h(po(0x196),{'class':po(0x14a)},Z['stillInstalled']?h(po(0x196),{'class':po(0x23f)},icon(po(0x105)),'Программа\x20ещё\x20установлена\x20—\x20это\x20её\x20рабочие\x20папки.\x20Ничего\x20не\x20отмечено:\x20удаляйте,\x20только\x20если\x20уверены.'):h(po(0x196),{'class':'small\x20muted'},po(0x174)),h(po(0x196),{'class':po(0x140)},Z[po(0x22c)][po(0x150)](V=>h(po(0xf3),{'class':po(0x23b)},((()=>{const pD=po,d=h(pD(0x134),{'type':pD(0x12e),'checked':Y['has'](V['id'])});return d['addEventListener']('change',()=>{const pW=pD;d['checked']?Y[pW(0x139)](V['id']):Y[pW(0x146)](V['id']),v();}),d;})()),icon(V['kind']===po(0x175)?'list-tree':'folder',0x10),h('div',{'class':po(0x240),'style':{'minWidth':0x0}},h(po(0x196),{'class':'small\x20ellipsis\x20mono','title':V[po(0x1ce)]},V[po(0x1ce)]),h('div',{'class':po(0x1bc)},V[po(0x222)])),V['size']?h('span',{'class':po(0x1bc)},bytes(V[po(0x13e)])):null))),A),'actions':[{'label':po(0x193)},{'label':po(0x1e2),'primary':!![],'onClick':async()=>{const pJ=po,V=await guard(()=>api[pJ(0x1d8)]('/maint/apps/leftovers/remove',{'token':Z['token'],'ids':[...Y]}));if(V)toast(pJ(0x209),pJ(0x244)+V[pJ(0x1e0)]+pJ(0x1b9)+V['keys'],'success');}}]});}async function I(){const pz=k;clear(W,h(pz(0x196),{'class':pz(0x11f)},h('span',{'class':pz(0x10b)}),pz(0x1ff)));const Q=await guard(()=>api['get']('/maint/cache'));if(!Q)return;const r=[pz(0x158),pz(0x119),pz(0x13a)],K=new Set(Q['filter'](G=>!r['includes'](G['id'])&&G[pz(0x13e)]>0x0)['map'](G=>G['id'])),Z=h('b'),Y=()=>{const pP=pz;Z[pP(0x1e6)]=bytes(Q[pP(0x1f7)](G=>K[pP(0x17f)](G['id']))[pP(0x13c)]((G,A)=>G+A[pP(0x13e)],0x0));};Y(),clear(W,h(pz(0x196),{'class':'banner'},icon(pz(0x116)),pz(0x1e8)),h(pz(0x196),{'class':pz(0x102),'style':{'padding':pz(0x230)}},Q[pz(0x150)](G=>h('label',{'class':'mt-row'},((()=>{const pn=pz,A=h(pn(0x134),{'type':pn(0x12e),'checked':K[pn(0x17f)](G['id'])});return A[pn(0x1f2)](pn(0x1c5),()=>{const pS=pn;A[pS(0x13b)]?K['add'](G['id']):K[pS(0x146)](G['id']),Y();}),A;})()),icon(G[pz(0x147)],0x14),h(pz(0x196),{'class':pz(0x240),'style':{'minWidth':0x0}},h(pz(0x196),{'class':pz(0x1dd),'style':{'gap':pz(0x1cd)}},h('b',G['app']),G['running']?h(pz(0x212),{'class':'badge\x20warn','title':pz(0x117)},'запущена'):null),h(pz(0x196),{'class':pz(0x1fa)},G[pz(0x15a)])),h(pz(0x212),{'class':'mono\x20small','style':{'whiteSpace':'nowrap'}},bytes(G[pz(0x13e)]))))),h(pz(0x196),{'class':'row'},h(pz(0x212),pz(0x159)),Z,h(pz(0x196),{'class':'grow'}),btn(pz(0x1d4),{'icon':'refresh-cw','cls':'sm','onClick':I}),btn(pz(0x16c),{'icon':pz(0x1fd),'cls':'primary','onClick':async()=>{const pj=pz;if(!K[pj(0x13e)])return;const G=await guard(()=>api[pj(0x1d8)](pj(0x137),{'ids':[...K]}));G&&(toast('Кэш\x20очищен',pj(0x14f)+bytes(G['freed'])+(G[pj(0x21c)]?'\x20·\x20пропущено\x20занятых\x20файлов:\x20'+G['skipped']:''),pj(0x229)),I());}})));}async function u(){const pg=k;clear(W,h('div',{'class':'col'},h(pg(0x196),{'class':'banner'},icon(pg(0x116)),h(pg(0x196),{'class':pg(0x240)},pg(0x236))),h(pg(0x196),{'class':pg(0x1dd)},btn(pg(0xfb),{'icon':pg(0x226),'cls':pg(0x145),'onClick':Q}),btn('Резервные\x20копии',{'icon':pg(0x143),'onClick':r}))));async function Q(){const pm=pg;clear(W,h(pm(0x196),{'class':pm(0x11f)},h(pm(0x212),{'class':pm(0x10b)}),pm(0x10c)));const K=await guard(()=>api['post']('/maint/registry/scan'));if(!K)return u();const Z=new Set(K[pm(0x22c)][pm(0x1f7)](v=>v[pm(0x148)]!==pm(0xfd))[pm(0x150)](v=>v['id'])),Y=Object[pm(0x12b)](K[pm(0x1db)])['map'](([v,V])=>({'cat':v,'title':V,'items':K['items']['filter'](a=>a[pm(0x148)]===v)}))['filter'](v=>v[pm(0x22c)][pm(0x166)]),G=h('b'),A=()=>{const px=pm;G[px(0x1e6)]=Z[px(0x13e)];};A(),clear(W,Y[pm(0x166)]?null:h(pm(0x196),{'class':pm(0x1b5)},empty(pm(0x161),pm(0x16e),pm(0x20c))),Y[pm(0x150)](v=>{const pX=pm,V=h(pX(0x134),{'type':pX(0x12e),'checked':v[pX(0x22c)][pX(0x100)](C=>Z['has'](C['id']))});V['addEventListener'](pX(0x1b6),C=>C['stopPropagation']());const a=[];V[pX(0x1f2)](pX(0x1c5),()=>{const pF=pX;for(const C of v['items'])V[pF(0x13b)]?Z[pF(0x139)](C['id']):Z[pF(0x146)](C['id']);for(const L of a)L[pF(0x13b)]=V[pF(0x13b)];A();});const d=h(pX(0x196),{'class':pX(0x140)},v[pX(0x22c)]['slice'](0x0,0x12c)['map'](C=>h(pX(0xf3),{'class':pX(0x23b)},((()=>{const pU=pX,L=h(pU(0x134),{'type':pU(0x12e),'checked':Z[pU(0x17f)](C['id'])});return a['push'](L),L[pU(0x1f2)](pU(0x1c5),()=>{const pf=pU;L[pf(0x13b)]?Z[pf(0x139)](C['id']):Z[pf(0x146)](C['id']),V[pf(0x13b)]=v[pf(0x22c)][pf(0x100)](w=>Z[pf(0x17f)](w['id'])),A();}),L;})()),h(pX(0x196),{'class':'grow','style':{'minWidth':0x0}},h('div',{'class':'small\x20ellipsis'},C[pX(0x1d6)]),h('div',{'class':pX(0x118),'title':''+C['key']+(C[pX(0x14d)]?pX(0x11e)+C['value']:'')},C[pX(0x16b)])),C[pX(0x1b8)]?h('span',{'class':pX(0x104),'title':pX(0x1c1)},icon('shield',0xb)):null)));return h(pX(0x180),{'class':'card\x20mt-cat','open':v['items']['length']<=0xc},h('summary',{'class':'row'},V,h('b',{'class':pX(0x240)},v['title']),h(pX(0x212),{'class':pX(0x104)},v[pX(0x22c)][pX(0x166)])),d);}),Y[pm(0x166)]?h(pm(0x196),{'class':pm(0x1dd)},h(pm(0x212),pm(0x228)),G,h(pm(0x196),{'class':pm(0x240)}),btn(pm(0x106),{'icon':'refresh-cw','cls':'sm','onClick':Q}),btn(pm(0x202),{'icon':'wand-sparkles','cls':pm(0x145),'onClick':async()=>{const pi=pm;if(!Z[pi(0x13e)])return;const v=await guard(()=>api['post'](pi(0xfa),{'ids':[...Z]}));v&&(toast(pi(0x173),pi(0x17d)+v[pi(0x22b)]+pi(0x152),pi(0x229)),Q());}})):null);}async function r(){const ps=pg,K=await guard(()=>api[ps(0x1a5)]('/maint/registry/backups'));if(!K)return;modal({'title':ps(0x126),'icon':ps(0x143),'wide':!![],'body':K[ps(0x166)]?h(ps(0x196),{'class':ps(0x14a)},K[ps(0x150)](Z=>h('div',{'class':ps(0x23b)},icon(ps(0x163),0x12),h('div',{'class':ps(0x240)},h('b',new Date(Z[ps(0x1e9)])[ps(0x192)]('ru-RU')),h('div',{'class':'tiny\x20muted'},'Записей:\x20'+Z[ps(0x128)])),btn(ps(0x182),{'cls':'sm','icon':ps(0x189),'onClick':async()=>{const pM=ps;if(await guard(()=>api[pM(0x1d8)](pM(0x136),{'session':Z[pM(0x1b3)]})))toast(pM(0x10a),'Записи\x20реестра\x20возвращены',pM(0x229));}})))):empty(ps(0x143),'Копий\x20пока\x20нет',ps(0x235)),'actions':[{'label':ps(0x1bb),'primary':!![]}]});}}async function q(){const pI=k;clear(W,h('div',{'class':'card\x20row'},h(pI(0x212),{'class':'spinner'}),pI(0x16d)));const Q=await guard(()=>api[pI(0x1a5)](pI(0x1b4)));if(!Q)return;const r=(K,Z)=>guard(async()=>{const pu=pI;await api[pu(0x1d8)]('/maint/defrag',{'drive':K[pu(0x1f5)],'mode':Z}),q();});clear(W,h(pI(0x196),{'class':'banner'},icon(pI(0x116)),'OmniDesk\x20использует\x20встроенную\x20«Оптимизацию\x20дисков»\x20Windows:\x20жёсткие\x20диски\x20(HDD)\x20дефрагментируются,\x20а\x20для\x20SSD\x20выполняется\x20TRIM\x20—\x20дефрагментация\x20им\x20не\x20нужна\x20и\x20вредна,\x20Windows\x20её\x20и\x20не\x20сделает.\x20Потребуются\x20права\x20администратора.'),h(pI(0x196),{'class':'grid\x20c2'},Q['map'](K=>{const pq=pI,Z=K[pq(0x13e)]?(K[pq(0x13e)]-K[pq(0x107)])/K[pq(0x13e)]:0x0,Y=K[pq(0x1ab)]==='ssd';return h(pq(0x196),{'class':pq(0x102)},h(pq(0x196),{'class':'row'},icon(Y?pq(0xf8):'hard-drive',0x16),h('div',{'class':pq(0x240)},h('b',(K['label']||pq(0x1c6))+'\x20('+K[pq(0x1f5)]+':)'),h('div',{'class':pq(0x1bc)},[Y?pq(0x18f):K[pq(0x1ab)]===pq(0x1f9)?pq(0x12a):pq(0x1ec),K['fs'],K[pq(0x213)]][pq(0x1f7)](Boolean)[pq(0x23d)]('\x20·\x20')))),h('div',{'class':pq(0x1c4)},h('i',{'style':{'width':Z*0x64+'%'}})),h(pq(0x196),{'class':'tiny\x20muted'},pq(0x194)+bytes(K[pq(0x107)])+pq(0x1ae)+bytes(K['size'])),h('div',{'class':pq(0x1dd)},Y?null:btn(pq(0x18d),{'icon':pq(0x1d1),'cls':'sm','onClick':()=>r(K,'analyze')}),btn(Y?'Оптимизировать\x20(TRIM)':pq(0x130),{'icon':pq(0x231),'cls':pq(0x11a),'onClick':()=>r(K,'optimize')})),m(pq(0x20d))['filter'](G=>G[pq(0x1d6)][pq(0x190)](K[pq(0x1f5)]+':'))['map'](S));})));}async function y(){const py=k,Q=await api['get'](py(0x109))[py(0x10f)](()=>({'protection':![]})),r=input({'value':'Перед\x20изменениями\x20(OmniDesk)','placeholder':py(0x1ef)}),K=h('div',{'class':py(0x14a)});clear(W,h('div',{'class':[py(0x1f0),!Q[py(0x205)]&&py(0x204)]},icon(Q[py(0x205)]?'shield-check':'shield-alert'),h('div',{'class':py(0x240)},Q[py(0x205)]?py(0x10d):py(0x200)),Q['protection']?null:btn(py(0x1da),{'cls':py(0x11a),'icon':py(0x1af),'onClick':()=>guard(async()=>{await api['post']('/maint/restore/enable'),y();},py(0x220))})),h(py(0x196),{'class':py(0x1a9)},h(py(0x196),{'class':'card\x20col'},h('h3','Создать\x20точку\x20восстановления'),h(py(0x196),{'class':py(0x156)},'Снимок\x20системных\x20файлов,\x20драйверов\x20и\x20реестра.\x20Личные\x20файлы\x20не\x20затрагиваются.'),r,btn('Создать',{'icon':py(0x178),'cls':py(0x145),'onClick':()=>guard(async()=>{const pH=py;await api[pH(0x1d8)](pH(0x1e4),{'description':r[pH(0x14d)]}),y();})}),m('restore')[py(0x150)](S)),h(py(0x196),{'class':py(0x102)},h('h3','Откатить\x20систему'),h('div',{'class':py(0x156)},'Откроется\x20мастер\x20восстановления\x20Windows:\x20выберите\x20точку,\x20Windows\x20перезагрузится\x20и\x20вернёт\x20систему\x20к\x20тому\x20состоянию.\x20Документы\x20и\x20фото\x20не\x20пострадают,\x20программы,\x20установленные\x20после\x20точки,\x20придётся\x20поставить\x20заново.'),h(py(0x196),{'class':'row'},btn('Открыть\x20мастер\x20восстановления',{'icon':py(0x143),'onClick':()=>api['post'](py(0x1fc))}),btn(py(0x17a),{'icon':py(0x135),'onClick':async()=>{const pc=py;clear(K,h(pc(0x212),{'class':pc(0x10b)}));const Z=await guard(()=>api[pc(0x1d8)](pc(0x232))),Y=(Z?.[pc(0x1c3)]||[])[pc(0x1bf)]((G,A)=>A[pc(0x12f)]-G[pc(0x12f)]);clear(K,Y['length']?Y[pc(0x150)](G=>h('div',{'class':pc(0x23b)},icon(pc(0x1f3),0x10),h('div',{'class':pc(0x240)},h(pc(0x196),{'class':pc(0x1c2)},G[pc(0x155)]),h('div',{'class':pc(0x1bc)},new Date(G[pc(0x110)])[pc(0x192)]('ru-RU'))))):h(pc(0x196),{'class':pc(0x156)},Z?pc(0x132):''));}})),K)));}function H(){const pr=k,Q=(r,K)=>guard(async()=>{const pQ=E;await api[pQ(0x1d8)](r,K||{}),H();});clear(W,h('div',{'class':pr(0x1a9)},h(pr(0x196),{'class':'card\x20col'},h('h3',pr(0x114)),h(pr(0x196),{'class':pr(0x156)},pr(0x191)),btn(pr(0x1bd),{'icon':pr(0x19a),'cls':pr(0x145),'onClick':()=>Q(pr(0x218))}),m(pr(0x185))['map'](S)),h(pr(0x196),{'class':'card\x20col'},h('h3',pr(0x198)),h('div',{'class':pr(0x156)},pr(0x187)),h(pr(0x196),{'class':pr(0x195)},btn(pr(0x224),{'cls':'sm','icon':pr(0x1cc),'onClick':()=>Q(pr(0x141),{'mode':pr(0x208)})}),btn('Глубокая\x20проверка',{'cls':'sm','icon':pr(0x1d1),'onClick':()=>Q(pr(0x141),{'mode':pr(0x1cc)})}),btn('Восстановить',{'cls':pr(0x11a),'icon':pr(0x23c),'onClick':()=>Q('/maint/dism',{'mode':pr(0x21d)})}),btn(pr(0x19f),{'cls':'sm','icon':'brush-cleaning','onClick':()=>Q(pr(0x141),{'mode':pr(0x1b0)})})),m('dism')['map'](S))));}x(),this[k(0x211)]=()=>n();},'show'(o){const pK=N;if(o?.[pK(0x20e)])this[pK(0x20b)]?.(o[pK(0x20e)]);}};
+import { api } from '../api.js';
+import { OS } from '../registry.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  pageHead,
+  tabs,
+  guard,
+  toast,
+  toggle,
+  input,
+  empty,
+  modal,
+  confirmDialog,
+  ctxMenu,
+  bytes,
+  pickFiles,
+  fileIconUrl,
+  debounce,
+} from '../ui.js';
+const ALL_TABS = [
+    ['startup', 'Автозагрузка', 'rocket'],
+    ['apps', 'Удаление программ', 'package-x'],
+    ['cache', 'Кэш приложений', 'brush-cleaning'],
+    ['registry', 'Реестр', 'list-tree'],
+    ['disks', 'Диски', 'hard-drive'],
+    ['restore', 'Восстановление', 'rotate-ccw-clock'],
+    ['check', 'Проверка системы', 'shield-check'],
+  ],
+  LINUX_TABS = ['startup', 'cache'],
+  TABS = OS === 'win' ? ALL_TABS : ALL_TABS.filter((o) => LINUX_TABS.includes(o[0])),
+  exeIcon = (o) =>
+    o
+      ? h('img', {
+          class: 'mt-ico',
+          src: fileIconUrl(
+            {
+              path: o,
+              ext: '.exe',
+            },
+            24
+          ),
+          alt: '',
+          onError: (l) => l.target.replaceWith(icon('app-window', 22)),
+        })
+      : icon('app-window', 22),
+  dateRu = (o) => (o ? new Date(o).toLocaleDateString('ru-RU') : '');
+export default {
+  async mount(root, { params: params }) {
+    let D =
+      params?.tab && TABS.some((c) => c[0] === params.tab)
+        ? params.tab
+        : localStorage.getItem('maint-tab') || 'startup';
+    if (!TABS.some((c) => c[0] === D)) D = 'startup';
+    const W = h('div', {
+        class: 'col',
+      }),
+      J = tabs(TABS, D, (c) => {
+        D = c;
+        try {
+          localStorage.setItem('maint-tab', c);
+        } catch {}
+        x();
+      });
+    clear(
+      root,
+      pageHead(
+        'wrench',
+        'Обслуживание ПК',
+        OS === 'win'
+          ? 'Автозагрузка, чистое удаление программ, кэш, реестр, диски и проверка Windows — встроенными средствами системы'
+          : 'Автозагрузка (XDG) и очистка кэша программ. Реестр, точки восстановления и проверка системных файлов есть только в Windows'
+      ),
+      J,
+      W
+    );
+    this.setTab = (c) => {
+      TABS.some((Q) => Q[0] === c) && ((D = c), J.set?.(c), x());
+    };
+    const z = new Map();
+    for (const c of await api.get('/maint/jobs').catch(() => [])) z.set(c.id, c);
+    const P = new Set(),
+      n = api.on('maint.job', (Q) => {
+        z.set(Q.id, Q);
+        P.forEach((r) => r(Q));
+      }),
+      S = (Q) => {
+        const r = h('div', {
+            class: ['card col mt-job', Q.done && (Q.error ? 'err' : 'ok')],
+          }),
+          K = (Y) =>
+            clear(
+              r,
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                Y.done
+                  ? icon(Y.error ? 'circle-x' : 'circle-check', 18)
+                  : h('span', {
+                      class: 'spinner sm',
+                    }),
+                h(
+                  'b',
+                  {
+                    class: 'grow',
+                  },
+                  Y.title
+                ),
+                Y.percent != null && !Y.done
+                  ? h(
+                      'span',
+                      {
+                        class: 'mono small',
+                      },
+                      Math.round(Y.percent) + '%'
+                    )
+                  : null
+              ),
+              !Y.done
+                ? h(
+                    'div',
+                    {
+                      class: 'progress',
+                    },
+                    h('i', {
+                      style: {
+                        width: (Y.percent ?? 3) + '%',
+                      },
+                    })
+                  )
+                : null,
+              Y.error
+                ? h(
+                    'div',
+                    {
+                      class: 'small',
+                      style: {
+                        color: 'var(--danger)',
+                      },
+                    },
+                    Y.error
+                  )
+                : Y.done
+                  ? g(Y)
+                  : h(
+                      'div',
+                      {
+                        class: 'small muted ellipsis',
+                      },
+                      Y.text || ''
+                    ),
+              Y.log?.length
+                ? h(
+                    'details',
+                    h(
+                      'summary',
+                      {
+                        class: 'tiny muted',
+                      },
+                      'Подробности'
+                    ),
+                    h(
+                      'pre',
+                      {
+                        class: 'mt-log',
+                      },
+                      Y.log.join('\n')
+                    )
+                  )
+                : null
+            );
+        K(Q);
+        const Z = (Y) => {
+          if (Y.id === Q.id) K(Y);
+        };
+        P.add(Z);
+        return r;
+      };
+    function g(Q) {
+      const K = Q.result || {},
+        Z = {
+          ok: ['circle-check', 'Повреждений не найдено — всё в порядке.'],
+          repaired: ['wrench', 'Найдены и исправлены повреждённые файлы. Перезагрузите компьютер.'],
+          repairable: [
+            'alert-triangle',
+            'Хранилище компонентов повреждено, но восстановимо — запустите «Восстановить» (DISM RestoreHealth).',
+          ],
+          broken: [
+            'alert-triangle',
+            'Найдены повреждения, которые SFC не смог исправить. Запустите DISM «Восстановить», затем SFC ещё раз.',
+          ],
+          reboot: ['refresh-cw', 'Нужна перезагрузка, чтобы завершить исправление.'],
+          done: ['circle-check', 'Готово.'],
+          error: ['circle-x', 'Завершилось с ошибкой — смотрите подробности.'],
+        };
+      if (Q.kind === 'defrag')
+        return h(
+          'div',
+          {
+            class: 'small',
+          },
+          K.fragmented != null ? 'Готово. Фрагментировано: ' + K.fragmented + '%' : 'Готово.'
+        );
+      if (Q.kind === 'restore')
+        return h(
+          'div',
+          {
+            class: 'small',
+          },
+          'Точка восстановления создана.'
+        );
+      const [Y, G] = Z[K.status] || Z.done;
+      return h(
+        'div',
+        {
+          class: 'row small',
+        },
+        icon(Y, 15),
+        G
+      );
+    }
+    const m = (Q) =>
+      [...z.values()]
+        .filter((r) => r.kind === Q)
+        .sort((left, right) => right.started - left.started)
+        .slice(0, 3);
+    function x() {
+      P.clear();
+      ({
+        startup: X,
+        apps: i,
+        cache: I,
+        registry: u,
+        disks: q,
+        restore: y,
+        check: H,
+      })[D]();
+    }
+    async function X() {
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h('span', {
+            class: 'spinner',
+          })
+        )
+      );
+      const Q = await guard(() => api.get('/maint/startup'));
+      if (!Q) return;
+      const length = Q.filter((Z) => Z.enabled).length,
+        K = (Z) =>
+          h(
+            'div',
+            {
+              class: ['mt-row', !Z.enabled && 'off'],
+            },
+            Z.kind === 'store'
+              ? h(
+                  'div',
+                  {
+                    class: 'mt-ico',
+                    style: {
+                      display: 'grid',
+                      placeItems: 'center',
+                      width: '32px',
+                    },
+                  },
+                  icon('store', 20)
+                )
+              : exeIcon(Z.path),
+            h(
+              'div',
+              {
+                class: 'grow',
+                style: {
+                  minWidth: 0,
+                },
+              },
+              h(
+                'div',
+                {
+                  class: 'row',
+                  style: {
+                    gap: '6px',
+                  },
+                },
+                h(
+                  'b',
+                  {
+                    class: 'ellipsis',
+                  },
+                  Z.name
+                ),
+                !Z.exists
+                  ? h(
+                      'span',
+                      {
+                        class: 'badge warn',
+                        title: Z.path || Z.command,
+                      },
+                      'файл не найден'
+                    )
+                  : null,
+                Z.kind === 'service'
+                  ? h(
+                      'span',
+                      {
+                        class: 'badge',
+                        title:
+                          'Служба Windows. Выключение ставит запуск «Вручную»: служба не стартует сама, но программа сможет запустить её, когда понадобится. Спросит права администратора.',
+                      },
+                      icon('cog', 11),
+                      'служба'
+                    )
+                  : Z.kind === 'task'
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge',
+                          title:
+                            'Задание Планировщика Windows: запускается при входе или при старте системы',
+                        },
+                        icon('calendar-clock', 11),
+                        'планировщик'
+                      )
+                    : Z.kind === 'store'
+                      ? h(
+                          'span',
+                          {
+                            class: 'badge',
+                            title: 'Приложение из Microsoft Store',
+                          },
+                          icon('store', 11),
+                          'Store'
+                        )
+                      : Z.scope === 'machine'
+                        ? h(
+                            'span',
+                            {
+                              class: 'badge',
+                              title:
+                                'Запись для всех пользователей — изменение спросит права администратора',
+                            },
+                            icon('shield', 11),
+                            'все пользователи'
+                          )
+                        : null
+              ),
+              h(
+                'div',
+                {
+                  class: 'tiny muted ellipsis',
+                  title: Z.command,
+                },
+                [
+                  Z.publisher,
+                  Z.description && Z.description !== Z.name ? Z.description : null,
+                  Z.location,
+                ]
+                  .filter(Boolean)
+                  .join(' · ')
+              )
+            ),
+            toggle(Z.enabled, (Y) =>
+              guard(async () => {
+                await api.post('/maint/startup/toggle', {
+                  id: Z.id,
+                  enabled: Y,
+                });
+                toast(
+                  Y ? 'Включено' : 'Выключено',
+                  Z.name + ' ' + (Y ? 'будет' : 'не будет') + ' запускаться с Windows',
+                  'success'
+                );
+                X();
+              })
+            ),
+            iconBtn(
+              'more-vertical',
+              'Ещё',
+              (Y) =>
+                ctxMenu(
+                  Y,
+                  [
+                    Z.path && Z.kind !== 'store'
+                      ? {
+                          label: 'Показать файл',
+                          icon: 'folder-search',
+                          onClick: () => window.omni.invoke('shell:show', Z.path),
+                        }
+                      : null,
+                    Z.removable === false
+                      ? null
+                      : {
+                          label: 'Убрать из автозагрузки',
+                          icon: 'trash-2',
+                          danger: true,
+                          onClick: async () => {
+                            if (
+                              !(await confirmDialog(
+                                'Убрать «' +
+                                  Z.name +
+                                  '» из автозагрузки совсем? Программа останется на компьютере. Обычно достаточно просто выключить переключатель.',
+                                {
+                                  danger: true,
+                                  ok: 'Убрать',
+                                }
+                              ))
+                            )
+                              return;
+                            await guard(
+                              () =>
+                                api.post('/maint/startup/remove', {
+                                  id: Z.id,
+                                }),
+                              'Убрано из автозагрузки'
+                            );
+                            X();
+                          },
+                        },
+                  ].filter(Boolean)
+                ),
+              'sm ghost'
+            )
+          );
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'banner',
+          },
+          icon('info'),
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            'Запускаются с Windows: ' +
+              length +
+              ' из ' +
+              Q.length +
+              '. Выключенные программы не стартуют вместе с системой — компьютер загружается быстрее. Ничего не удаляется: включить можно в любой момент. Кроме записей из Диспетчера задач здесь же — задания Планировщика, службы и приложения Store.'
+          ),
+          btn('Добавить программу', {
+            icon: 'plus',
+            cls: 'sm',
+            onClick: async () => {
+              const Z = await pickFiles({
+                title: 'Программа для автозагрузки',
+                filters: [
+                  {
+                    name: 'Программы',
+                    extensions: ['exe', 'bat', 'cmd', 'lnk'],
+                  },
+                ],
+              });
+              if (
+                Z?.[0] &&
+                (await guard(
+                  () =>
+                    api.post('/maint/startup/add', {
+                      path: Z[0],
+                    }),
+                  'Добавлено в автозагрузку'
+                ))
+              )
+                X();
+            },
+          })
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+            style: {
+              padding: '4px',
+            },
+          },
+          Q.length
+            ? Q.map(K)
+            : empty('rocket', 'Автозагрузка пуста', 'Ни одна программа не запускается вместе с Windows.')
+        )
+      );
+    }
+    let F = '',
+      U = 'name',
+      f = null;
+    async function i() {
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          h('span', {
+            class: 'spinner',
+          })
+        )
+      );
+      const Q = await guard(() => api.get('/maint/apps'));
+      if (!Q) return;
+      const r = (Y) => {
+        let G = 0;
+        for (const A of Q) Y[A.id] && !A.size && ((A.size = Y[A.id]), (A.sizeCalc = true), G++);
+        return G;
+      };
+      api
+        .get('/maint/apps/sizes')
+        .then((Y) => {
+          if (Y && r(Y.sizes)) Z();
+        })
+        .catch(() => {});
+      f?.();
+      f = api.on('maint.sizes', (Y) => {
+        if (W.isConnected && r(Y.sizes || {})) Z();
+      });
+      const K = h('div', {
+          class: 'card col',
+          style: {
+            padding: '4px',
+          },
+        }),
+        Z = () => {
+          const Y = F.trim().toLowerCase(),
+            G = Q.filter(
+              (A) => !Y || (A.name + ' ' + (A.publisher || '')).toLowerCase().includes(Y)
+            ).sort((left, right) =>
+              U === 'size'
+                ? right.size - left.size
+                : U === 'date'
+                  ? String(right.installDate || '').localeCompare(String(left.installDate || ''))
+                  : left.name.localeCompare(right.name, 'ru')
+            );
+          clear(
+            K,
+            G.length
+              ? G.map((A) =>
+                  h(
+                    'div',
+                    {
+                      class: 'mt-row',
+                    },
+                    exeIcon(A.icon && /\.(exe|ico)$/i.test(A.icon) ? A.icon : null),
+                    h(
+                      'div',
+                      {
+                        class: 'grow',
+                        style: {
+                          minWidth: 0,
+                        },
+                      },
+                      h(
+                        'div',
+                        {
+                          class: 'row',
+                          style: {
+                            gap: '6px',
+                          },
+                        },
+                        h(
+                          'b',
+                          {
+                            class: 'ellipsis',
+                          },
+                          A.name
+                        ),
+                        A.orphan
+                          ? h(
+                              'span',
+                              {
+                                class: 'badge warn',
+                                title: 'Файлов программы уже нет — осталась только запись в списке',
+                              },
+                              'файлов уже нет'
+                            )
+                          : null
+                      ),
+                      h(
+                        'div',
+                        {
+                          class: 'tiny muted ellipsis',
+                        },
+                        [
+                          A.publisher,
+                          A.version,
+                          A.installDate ? 'установлена ' + dateRu(A.installDate) : null,
+                        ]
+                          .filter(Boolean)
+                          .join(' · ')
+                      )
+                    ),
+                    A.size
+                      ? h(
+                          'span',
+                          {
+                            class: 'small muted mono',
+                            style: {
+                              whiteSpace: 'nowrap',
+                            },
+                            title: A.sizeCalc
+                              ? 'Посчитано по папке программы (у игр размера в списке Windows нет)'
+                              : 'Размер по данным Windows',
+                          },
+                          bytes(A.size)
+                        )
+                      : null,
+                    A.orphan
+                      ? btn('Убрать из списка', {
+                          cls: 'sm',
+                          icon: 'eraser',
+                          onClick: () =>
+                            guard(async () => {
+                              await api.post('/maint/apps/forget', {
+                                id: A.id,
+                              });
+                              toast('Запись убрана', A.name, 'success');
+                              await M(A);
+                              i();
+                            }),
+                        })
+                      : btn('Удалить', {
+                          cls: 'sm danger',
+                          icon: 'trash-2',
+                          onClick: () => s(A),
+                        }),
+                    iconBtn(
+                      'more-vertical',
+                      'Ещё',
+                      (v) =>
+                        ctxMenu(
+                          v,
+                          [
+                            A.location
+                              ? {
+                                  label: 'Открыть папку программы',
+                                  icon: 'folder-open',
+                                  onClick: () => window.omni.invoke('shell:open', A.location),
+                                }
+                              : null,
+                            {
+                              label: 'Найти остатки',
+                              icon: 'search',
+                              onClick: () => M(A),
+                            },
+                          ].filter(Boolean)
+                        ),
+                      'sm ghost'
+                    )
+                  )
+                )
+              : empty('search', 'Ничего не найдено', '')
+          );
+        };
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'row wrap',
+          },
+          h(
+            'div',
+            {
+              class: 'search-box',
+              style: {
+                width: '300px',
+              },
+            },
+            icon('search'),
+            input({
+              value: F,
+              placeholder: 'Поиск среди ' + Q.length + ' программ',
+              onInput: debounce((Y) => {
+                F = Y;
+                Z();
+              }, 120),
+            })
+          ),
+          h(
+            'div',
+            {
+              class: 'seg',
+            },
+            [
+              ['name', 'По имени'],
+              ['size', 'По размеру'],
+              ['date', 'Новые'],
+            ].map(([Y, G]) =>
+              h(
+                'button',
+                {
+                  class: U === Y ? 'active' : '',
+                  onClick: () => {
+                    U = Y;
+                    i();
+                  },
+                },
+                G
+              )
+            )
+          ),
+          h('div', {
+            class: 'grow',
+          }),
+          h(
+            'span',
+            {
+              class: 'small muted',
+            },
+            'После удаления OmniDesk найдёт оставшиеся папки и записи реестра'
+          )
+        ),
+        K
+      );
+      Z();
+    }
+    async function s(Q) {
+      if (
+        !(await confirmDialog(
+          'Удалить «' +
+            Q.name +
+            '»? Запустится деинсталлятор программы — следуйте его окну. Потом OmniDesk покажет, что от неё осталось.',
+          {
+            danger: true,
+            ok: 'Удалить',
+          }
+        ))
+      )
+        return;
+      const K = modal({
+          title: 'Удаление: ' + Q.name,
+          icon: 'trash-2',
+          body: h(
+            'div',
+            {
+              class: 'row',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            h('div', 'Идёт удаление — следуйте окну программы (оно может быть за этим окном)…')
+          ),
+        }),
+        Z = await guard(() =>
+          api.post('/maint/apps/uninstall', {
+            id: Q.id,
+          })
+        );
+      K.close();
+      if (!Z) return;
+      if (!Z.removed) toast('Программа осталась в списке', 'Удаление отменено или ещё идёт', 'warning');
+      await M(Q, Z.removed);
+      i();
+    }
+    async function M(Q, K) {
+      const Z = await guard(() =>
+        api.post('/maint/apps/leftovers', {
+          name: Q.name,
+          publisher: Q.publisher,
+          location: Q.location,
+        })
+      );
+      if (!Z) return;
+      if (!Z.items.length) {
+        if (K) toast('Чисто', 'От «' + Q.name + '» ничего не осталось', 'success');
+        else toast('Остатков не найдено', Q.name, 'info');
+        return;
+      }
+      const Y = new Set(Z.items.filter((V) => V.recommended).map((V) => V.id)),
+        G = () => Z.items.filter((V) => Y.has(V.id)).reduce((V, d) => V + d.size, 0),
+        A = h('div', {
+          class: 'small muted',
+        }),
+        v = () => {
+          A.textContent = 'Выбрано: ' + Y.size + (G() ? ' · ' + bytes(G()) : '');
+        };
+      v();
+      modal({
+        title: 'Остатки «' + Q.name + '»',
+        icon: 'search',
+        wide: true,
+        body: h(
+          'div',
+          {
+            class: 'col',
+          },
+          Z.stillInstalled
+            ? h(
+                'div',
+                {
+                  class: 'banner warn',
+                },
+                icon('alert-triangle'),
+                'Программа ещё установлена — это её рабочие папки. Ничего не отмечено: удаляйте, только если уверены.'
+              )
+            : h(
+                'div',
+                {
+                  class: 'small muted',
+                },
+                'Отмечено то, что почти наверняка принадлежит программе. Файлы уйдут в корзину, ветки реестра сохраняются в .reg перед удалением.'
+              ),
+          h(
+            'div',
+            {
+              class: 'col mt-left',
+            },
+            Z.items.map((V) =>
+              h(
+                'label',
+                {
+                  class: 'mt-row',
+                },
+                (() => {
+                  const d = h('input', {
+                    type: 'checkbox',
+                    checked: Y.has(V.id),
+                  });
+                  d.addEventListener('change', () => {
+                    d.checked ? Y.add(V.id) : Y.delete(V.id);
+                    v();
+                  });
+                  return d;
+                })(),
+                icon(V.kind === 'reg' ? 'list-tree' : 'folder', 16),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                    style: {
+                      minWidth: 0,
+                    },
+                  },
+                  h(
+                    'div',
+                    {
+                      class: 'small ellipsis mono',
+                      title: V.path,
+                    },
+                    V.path
+                  ),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    V.reason
+                  )
+                ),
+                V.size
+                  ? h(
+                      'span',
+                      {
+                        class: 'tiny muted',
+                      },
+                      bytes(V.size)
+                    )
+                  : null
+              )
+            )
+          ),
+          A
+        ),
+        actions: [
+          {
+            label: 'Оставить',
+          },
+          {
+            label: 'Удалить выбранное',
+            primary: true,
+            onClick: async () => {
+              const V = await guard(() =>
+                api.post('/maint/apps/leftovers/remove', {
+                  token: Z.token,
+                  ids: [...Y],
+                })
+              );
+              if (V)
+                toast('Остатки удалены', 'Папок: ' + V.files + ', веток реестра: ' + V.keys, 'success');
+            },
+          },
+        ],
+      });
+    }
+    async function I() {
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'card row',
+          },
+          h('span', {
+            class: 'spinner',
+          }),
+          'Считаю кэш программ — это может занять до минуты…'
+        )
+      );
+      const Q = await guard(() => api.get('/maint/cache'));
+      if (!Q) return;
+      const r = ['nvidia', 'amd', 'd3d'],
+        K = new Set(Q.filter((G) => !r.includes(G.id) && G.size > 0).map((G) => G.id)),
+        Z = h('b'),
+        Y = () => {
+          Z.textContent = bytes(Q.filter((G) => K.has(G.id)).reduce((G, A) => G + A.size, 0));
+        };
+      Y();
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'banner',
+          },
+          icon('info'),
+          'Удаляется только кэш — то, что программа сама скачает или создаст заново. Логины, настройки, переписка и сохранения не трогаются. Кэш шейдеров видеокарты отключён по умолчанию: после очистки игры первые минуты могут подтормаживать.'
+        ),
+        h(
+          'div',
+          {
+            class: 'card col',
+            style: {
+              padding: '4px',
+            },
+          },
+          Q.map((G) =>
+            h(
+              'label',
+              {
+                class: 'mt-row',
+              },
+              (() => {
+                const A = h('input', {
+                  type: 'checkbox',
+                  checked: K.has(G.id),
+                });
+                A.addEventListener('change', () => {
+                  A.checked ? K.add(G.id) : K.delete(G.id);
+                  Y();
+                });
+                return A;
+              })(),
+              icon(G.icon, 20),
+              h(
+                'div',
+                {
+                  class: 'grow',
+                  style: {
+                    minWidth: 0,
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    class: 'row',
+                    style: {
+                      gap: '6px',
+                    },
+                  },
+                  h('b', G.app),
+                  G.running
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge warn',
+                          title: 'Закройте программу, чтобы удалить всё — занятые файлы будут пропущены',
+                        },
+                        'запущена'
+                      )
+                    : null
+                ),
+                h(
+                  'div',
+                  {
+                    class: 'tiny muted ellipsis',
+                  },
+                  G.note
+                )
+              ),
+              h(
+                'span',
+                {
+                  class: 'mono small',
+                  style: {
+                    whiteSpace: 'nowrap',
+                  },
+                },
+                bytes(G.size)
+              )
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          h('span', 'Будет освобождено около '),
+          Z,
+          h('div', {
+            class: 'grow',
+          }),
+          btn('Пересчитать', {
+            icon: 'refresh-cw',
+            cls: 'sm',
+            onClick: I,
+          }),
+          btn('Очистить выбранное', {
+            icon: 'brush-cleaning',
+            cls: 'primary',
+            onClick: async () => {
+              if (!K.size) return;
+              const G = await guard(() =>
+                api.post('/maint/cache/clean', {
+                  ids: [...K],
+                })
+              );
+              G &&
+                (toast(
+                  'Кэш очищен',
+                  'Освобождено ' +
+                    bytes(G.freed) +
+                    (G.skipped ? ' · пропущено занятых файлов: ' + G.skipped : ''),
+                  'success'
+                ),
+                I());
+            },
+          })
+        )
+      );
+    }
+    async function u() {
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'col',
+          },
+          h(
+            'div',
+            {
+              class: 'banner',
+            },
+            icon('info'),
+            h(
+              'div',
+              {
+                class: 'grow',
+              },
+              'Честно: «чистка реестра» почти не ускоряет Windows. Здесь только уборка — записи, которые ведут к уже удалённым программам и файлам. Перед каждым исправлением OmniDesk сохраняет копию, откатить можно одной кнопкой.'
+            )
+          ),
+          h(
+            'div',
+            {
+              class: 'row',
+            },
+            btn('Проверить реестр', {
+              icon: 'search',
+              cls: 'primary',
+              onClick: Q,
+            }),
+            btn('Резервные копии', {
+              icon: 'rotate-ccw-clock',
+              onClick: r,
+            })
+          )
+        )
+      );
+      async function Q() {
+        clear(
+          W,
+          h(
+            'div',
+            {
+              class: 'card row',
+            },
+            h('span', {
+              class: 'spinner',
+            }),
+            'Проверяю…'
+          )
+        );
+        const K = await guard(() => api.post('/maint/registry/scan'));
+        if (!K) return u();
+        const Z = new Set(K.items.filter((v) => v.category !== 'muicache').map((v) => v.id)),
+          Y = Object.entries(K.categories)
+            .map(([v, V]) => ({
+              cat: v,
+              title: V,
+              items: K.items.filter((a) => a.category === v),
+            }))
+            .filter((v) => v.items.length),
+          G = h('b'),
+          A = () => {
+            G.textContent = Z.size;
+          };
+        A();
+        clear(
+          W,
+          Y.length
+            ? null
+            : h(
+                'div',
+                {
+                  class: 'card',
+                },
+                empty(
+                  'circle-check',
+                  'Всё чисто',
+                  'Записей, ведущих к удалённым программам, не найдено.'
+                )
+              ),
+          Y.map((v) => {
+            const V = h('input', {
+              type: 'checkbox',
+              checked: v.items.every((C) => Z.has(C.id)),
+            });
+            V.addEventListener('click', (event) => event.stopPropagation());
+            const a = [];
+            V.addEventListener('change', () => {
+              for (const C of v.items) V.checked ? Z.add(C.id) : Z.delete(C.id);
+              for (const L of a) L.checked = V.checked;
+              A();
+            });
+            const mtLeftElement = h(
+              'div',
+              {
+                class: 'col mt-left',
+              },
+              v.items.slice(0, 300).map((event) =>
+                h(
+                  'label',
+                  {
+                    class: 'mt-row',
+                  },
+                  (() => {
+                    const L = h('input', {
+                      type: 'checkbox',
+                      checked: Z.has(event.id),
+                    });
+                    a.push(L);
+                    L.addEventListener('change', () => {
+                      L.checked ? Z.add(event.id) : Z.delete(event.id);
+                      V.checked = v.items.every((w) => Z.has(w.id));
+                      A();
+                    });
+                    return L;
+                  })(),
+                  h(
+                    'div',
+                    {
+                      class: 'grow',
+                      style: {
+                        minWidth: 0,
+                      },
+                    },
+                    h(
+                      'div',
+                      {
+                        class: 'small ellipsis',
+                      },
+                      event.title
+                    ),
+                    h(
+                      'div',
+                      {
+                        class: 'tiny muted ellipsis mono',
+                        title: '' + event.key + (event.value ? ' → ' + event.value : ''),
+                      },
+                      event.target
+                    )
+                  ),
+                  event.machine
+                    ? h(
+                        'span',
+                        {
+                          class: 'badge',
+                          title: 'Исправление спросит права администратора',
+                        },
+                        icon('shield', 11)
+                      )
+                    : null
+                )
+              )
+            );
+            return h(
+              'details',
+              {
+                class: 'card mt-cat',
+                open: v.items.length <= 12,
+              },
+              h(
+                'summary',
+                {
+                  class: 'row',
+                },
+                V,
+                h(
+                  'b',
+                  {
+                    class: 'grow',
+                  },
+                  v.title
+                ),
+                h(
+                  'span',
+                  {
+                    class: 'badge',
+                  },
+                  v.items.length
+                )
+              ),
+              mtLeftElement
+            );
+          }),
+          Y.length
+            ? h(
+                'div',
+                {
+                  class: 'row',
+                },
+                h('span', 'Выбрано: '),
+                G,
+                h('div', {
+                  class: 'grow',
+                }),
+                btn('Проверить заново', {
+                  icon: 'refresh-cw',
+                  cls: 'sm',
+                  onClick: Q,
+                }),
+                btn('Исправить выбранное', {
+                  icon: 'wand-sparkles',
+                  cls: 'primary',
+                  onClick: async () => {
+                    if (!Z.size) return;
+                    const v = await guard(() =>
+                      api.post('/maint/registry/fix', {
+                        ids: [...Z],
+                      })
+                    );
+                    v &&
+                      (toast(
+                        'Готово',
+                        'Исправлено: ' + v.fixedCount + '. Копия — во вкладке «Резервные копии».',
+                        'success'
+                      ),
+                      Q());
+                  },
+                })
+              )
+            : null
+        );
+      }
+      async function r() {
+        const K = await guard(() => api.get('/maint/registry/backups'));
+        if (!K) return;
+        modal({
+          title: 'Резервные копии реестра',
+          icon: 'rotate-ccw-clock',
+          wide: true,
+          body: K.length
+            ? h(
+                'div',
+                {
+                  class: 'col',
+                },
+                K.map((Z) =>
+                  h(
+                    'div',
+                    {
+                      class: 'mt-row',
+                    },
+                    icon('file-archive', 18),
+                    h(
+                      'div',
+                      {
+                        class: 'grow',
+                      },
+                      h('b', new Date(Z.when).toLocaleString('ru-RU')),
+                      h(
+                        'div',
+                        {
+                          class: 'tiny muted',
+                        },
+                        'Записей: ' + Z.count
+                      )
+                    ),
+                    btn('Откатить', {
+                      cls: 'sm',
+                      icon: 'undo-2',
+                      onClick: async () => {
+                        if (
+                          await guard(() =>
+                            api.post('/maint/registry/restore', {
+                              session: Z.session,
+                            })
+                          )
+                        )
+                          toast('Восстановлено', 'Записи реестра возвращены', 'success');
+                      },
+                    })
+                  )
+                )
+              )
+            : empty('rotate-ccw-clock', 'Копий пока нет', 'Они появятся после первого исправления.'),
+          actions: [
+            {
+              label: 'Закрыть',
+              primary: true,
+            },
+          ],
+        });
+      }
+    }
+    async function q() {
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'card row',
+          },
+          h('span', {
+            class: 'spinner',
+          }),
+          'Определяю диски…'
+        )
+      );
+      const Q = await guard(() => api.get('/maint/volumes'));
+      if (!Q) return;
+      const r = (K, Z) =>
+        guard(async () => {
+          await api.post('/maint/defrag', {
+            drive: K.letter,
+            mode: Z,
+          });
+          q();
+        });
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'banner',
+          },
+          icon('info'),
+          'OmniDesk использует встроенную «Оптимизацию дисков» Windows: жёсткие диски (HDD) дефрагментируются, а для SSD выполняется TRIM — дефрагментация им не нужна и вредна, Windows её и не сделает. Потребуются права администратора.'
+        ),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          Q.map((K) => {
+            const Z = K.size ? (K.size - K.free) / K.size : 0,
+              Y = K.media === 'ssd';
+            return h(
+              'div',
+              {
+                class: 'card col',
+              },
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                icon(Y ? 'memory-stick' : 'hard-drive', 22),
+                h(
+                  'div',
+                  {
+                    class: 'grow',
+                  },
+                  h('b', (K.label || 'Локальный диск') + ' (' + K.letter + ':)'),
+                  h(
+                    'div',
+                    {
+                      class: 'tiny muted',
+                    },
+                    [
+                      Y ? 'SSD' : K.media === 'hdd' ? 'HDD (жёсткий диск)' : 'Тип не определён',
+                      K.fs,
+                      K.model,
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')
+                  )
+                )
+              ),
+              h(
+                'div',
+                {
+                  class: 'progress',
+                },
+                h('i', {
+                  style: {
+                    width: Z * 100 + '%',
+                  },
+                })
+              ),
+              h(
+                'div',
+                {
+                  class: 'tiny muted',
+                },
+                'Свободно ' + bytes(K.free) + ' из ' + bytes(K.size)
+              ),
+              h(
+                'div',
+                {
+                  class: 'row',
+                },
+                Y
+                  ? null
+                  : btn('Анализ', {
+                      icon: 'scan-search',
+                      cls: 'sm',
+                      onClick: () => r(K, 'analyze'),
+                    }),
+                btn(Y ? 'Оптимизировать (TRIM)' : 'Дефрагментировать', {
+                  icon: 'zap',
+                  cls: 'sm primary',
+                  onClick: () => r(K, 'optimize'),
+                })
+              ),
+              m('defrag')
+                .filter((G) => G.title.endsWith(K.letter + ':'))
+                .map(S)
+            );
+          })
+        )
+      );
+    }
+    async function y() {
+      const Q = await api.get('/maint/restore/status').catch(() => ({
+          protection: false,
+        })),
+        r = input({
+          value: 'Перед изменениями (OmniDesk)',
+          placeholder: 'Описание точки',
+        }),
+        K = h('div', {
+          class: 'col',
+        });
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: ['banner', !Q.protection && 'warn'],
+          },
+          icon(Q.protection ? 'shield-check' : 'shield-alert'),
+          h(
+            'div',
+            {
+              class: 'grow',
+            },
+            Q.protection
+              ? 'Защита системы включена: Windows хранит точки восстановления и сама создаёт их перед обновлениями.'
+              : 'Защита системы выключена — точки восстановления не создаются. Включите, чтобы можно было откатить Windows после неудачной установки драйвера или программы.'
+          ),
+          Q.protection
+            ? null
+            : btn('Включить защиту', {
+                cls: 'sm primary',
+                icon: 'shield',
+                onClick: () =>
+                  guard(async () => {
+                    await api.post('/maint/restore/enable');
+                    y();
+                  }, 'Защита системы включена'),
+              })
+        ),
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Создать точку восстановления'),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Снимок системных файлов, драйверов и реестра. Личные файлы не затрагиваются.'
+            ),
+            r,
+            btn('Создать', {
+              icon: 'plus',
+              cls: 'primary',
+              onClick: () =>
+                guard(async () => {
+                  await api.post('/maint/restore/create', {
+                    description: r.value,
+                  });
+                  y();
+                }),
+            }),
+            m('restore').map(S)
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Откатить систему'),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Откроется мастер восстановления Windows: выберите точку, Windows перезагрузится и вернёт систему к тому состоянию. Документы и фото не пострадают, программы, установленные после точки, придётся поставить заново.'
+            ),
+            h(
+              'div',
+              {
+                class: 'row',
+              },
+              btn('Открыть мастер восстановления', {
+                icon: 'rotate-ccw-clock',
+                onClick: () => api.post('/maint/restore/wizard'),
+              }),
+              btn('Показать точки', {
+                icon: 'list',
+                onClick: async () => {
+                  clear(
+                    K,
+                    h('span', {
+                      class: 'spinner',
+                    })
+                  );
+                  const Z = await guard(() => api.post('/maint/restore/list')),
+                    Y = (Z?.points || []).sort((left, right) => right.seq - left.seq);
+                  clear(
+                    K,
+                    Y.length
+                      ? Y.map((G) =>
+                          h(
+                            'div',
+                            {
+                              class: 'mt-row',
+                            },
+                            icon('bookmark', 16),
+                            h(
+                              'div',
+                              {
+                                class: 'grow',
+                              },
+                              h(
+                                'div',
+                                {
+                                  class: 'small',
+                                },
+                                G.desc
+                              ),
+                              h(
+                                'div',
+                                {
+                                  class: 'tiny muted',
+                                },
+                                new Date(G.time).toLocaleString('ru-RU')
+                              )
+                            )
+                          )
+                        )
+                      : h(
+                          'div',
+                          {
+                            class: 'small muted',
+                          },
+                          Z ? 'Точек пока нет.' : ''
+                        )
+                  );
+                },
+              })
+            ),
+            K
+          )
+        )
+      );
+    }
+    function H() {
+      const Q = (r, K) =>
+        guard(async () => {
+          await api.post(r, K || {});
+          H();
+        });
+      clear(
+        W,
+        h(
+          'div',
+          {
+            class: 'grid c2',
+          },
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Проверка системных файлов (SFC)'),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Сверяет системные файлы Windows с эталоном и заменяет повреждённые. Занимает 5–15 минут. Пригодится, если Windows ведёт себя странно: падают встроенные программы, не открываются параметры.'
+            ),
+            btn('Запустить SFC', {
+              icon: 'shield-check',
+              cls: 'primary',
+              onClick: () => Q('/maint/sfc'),
+            }),
+            m('sfc').map(S)
+          ),
+          h(
+            'div',
+            {
+              class: 'card col',
+            },
+            h('h3', 'Хранилище компонентов (DISM)'),
+            h(
+              'div',
+              {
+                class: 'small muted',
+              },
+              'Источник, из которого SFC берёт исправные файлы. Если SFC не смог починить — сначала «Восстановить» здесь (нужен интернет), потом снова SFC.'
+            ),
+            h(
+              'div',
+              {
+                class: 'row wrap',
+              },
+              btn('Быстрая проверка', {
+                cls: 'sm',
+                icon: 'scan',
+                onClick: () =>
+                  Q('/maint/dism', {
+                    mode: 'check',
+                  }),
+              }),
+              btn('Глубокая проверка', {
+                cls: 'sm',
+                icon: 'scan-search',
+                onClick: () =>
+                  Q('/maint/dism', {
+                    mode: 'scan',
+                  }),
+              }),
+              btn('Восстановить', {
+                cls: 'sm primary',
+                icon: 'wrench',
+                onClick: () =>
+                  Q('/maint/dism', {
+                    mode: 'restore',
+                  }),
+              }),
+              btn('Очистить старые компоненты', {
+                cls: 'sm',
+                icon: 'brush-cleaning',
+                onClick: () =>
+                  Q('/maint/dism', {
+                    mode: 'cleanup',
+                  }),
+              })
+            ),
+            m('dism').map(S)
+          )
+        )
+      );
+    }
+    x();
+    this.destroy = () => n();
+  },
+  show(params) {
+    if (params?.tab) this.setTab?.(params.tab);
+  },
+};

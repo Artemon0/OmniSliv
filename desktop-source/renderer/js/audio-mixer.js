@@ -1,1 +1,783 @@
-const p1=E;function E(o,l){const D=p();return E=function(W,J){W=W-0xe5;let z=D[W];if(E['nSKwfN']===undefined){var P=function(g){const m='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let x='',X='';for(let F=0x0,U,f,i=0x0;f=g['charAt'](i++);~f&&(U=F%0x4?U*0x40+f:f,F++%0x4)?x+=String['fromCharCode'](0xff&U>>(-0x2*F&0x6)):0x0){f=m['indexOf'](f);}for(let s=0x0,M=x['length'];s<M;s++){X+='%'+('00'+x['charCodeAt'](s)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(X);};E['KSKoYl']=P,o=arguments,E['nSKwfN']=!![];}const n=D[0x0],S=W+n,j=o[S];return!j?(z=E['KSKoYl'](z),o[S]=z):z=j,z;},E(o,l);}(function(o,l){const p0=E,D=o();while(!![]){try{const W=parseInt(p0(0x14a))/0x1+-parseInt(p0(0xe6))/0x2*(-parseInt(p0(0xf1))/0x3)+parseInt(p0(0xf5))/0x4+parseInt(p0(0x13f))/0x5*(-parseInt(p0(0x123))/0x6)+parseInt(p0(0x13a))/0x7+parseInt(p0(0x11c))/0x8+-parseInt(p0(0x182))/0x9;if(W===l)break;else D['push'](D['shift']());}catch(J){D['push'](D['shift']());}}}(p,0x69b02));import{api,settings}from'./api.js';import{h,clear,icon,btn,iconBtn,select,toggle,guard,toast,promptDialog,confirmDialog,empty}from'./ui.js';const ROUTE_HINT=p1(0x10d);export function meter(o=''){const p2=p1,l=h('i'),D=h('div',{'class':[p2(0x151),o]},l);let W=0x0;return D[p2(0x181)]=J=>{const p3=p2;J=Math['min'](0x1,Math[p3(0x170)](0x0,J||0x0)),W=J>W?J:W*0.82+J*0.18;const z=W>0.001?0x14*Math[p3(0x165)](W):-0x3c,P=Math[p3(0x170)](0x0,Math['min'](0x64,(z+0x3c)/0x3c*0x64));l[p3(0xe8)]['width']=P[p3(0x13d)](0x1)+'%',D[p3(0x169)]['toggle']('hot',W>0.89);},D;}export function slider({value:value=0x0,min:min=0x0,max:max=0x64,step:step=0x1,onInput:o,fmt:fmt=n=>Math['round'](n)+'%',cls:cls=''}){const p4=p1,l=h(p4(0x146),{'type':p4(0xf4),'min':min,'max':max,'step':step,'value':value,'class':p4(0x113)}),D=h(p4(0x114),{'class':p4(0xee)},fmt(Number(value)));let W=0x0,J=null;const z=()=>{W=0x0;if(J!==null){const n=J;J=null,o?.(n);}};l[p4(0xf6)]('input',()=>{const p5=p4,n=Number(l[p5(0x147)]);D['textContent']=fmt(n),J=n;if(!W)W=setTimeout(z,0x3c);}),l['addEventListener']('pointerdown',()=>{const p6=p4;P[p6(0x160)]=!![];}),l[p4(0xf6)](p4(0x10e),()=>{const p7=p4;P[p7(0x160)]=![];}),l[p4(0xf6)](p4(0x16f),()=>l[p4(0x11b)](),{'passive':!![]});const P=h(p4(0x144),{'class':[p4(0x110),cls]},l,D);return P['set']=n=>{const p8=p4;if(P[p8(0x160)]||document[p8(0x10f)]===l)return;l[p8(0x147)]=n,D['textContent']=fmt(Number(n));},P[p4(0x146)]=l,P;}function p(){const pM=['0kpqTncW0lVqUngc0yW','0khqU9gl0yJqSngc0yWG0yhqTDcX0y8','yxvKAw8UBwv0zxjZ','BMfTzq','0j/rGnc+0ytqUnc70lxqUsdqV9c+0lRqScdqVDc10yi','y29UDgfPBNm','zgvSzxrL','CMvUzgvY','ntqZntu5mxfQD1PLuG','yxbWlxDPBMrVDW','yxuTC2vJ','Dg9gAxHLza','l2zZl2LJB24/Cgf0Ad0','mZeWvenhyu5V','0j/rGnc40lZqTDc90lxqVDc+oIdrG9gb0ylrGnc+0lNrGDgc0liG','AgfZ','Bgf0zw5JEu1Z','Cgf0Aa','zgL2','0khqU9gl0yJqVDc+ingb0lxqSDgp','Aw5WDxq','DMfSDwu','Cgf0y2G','DgL0Bgu','nti3mJr4AwzIzgW','yxvKAw8Uzgv2AwnLCW','C3vJy2vZCW','l2f1zgLVl2rLDMLJzq','C3LZDgvT','y29Sigf1lwv4DhjH','DxbKyxrL','yxuTBwv0zxi','0khqVTgf0ydqSnc90lJrGTgmingc0lxqUTgd0yNqTDc1','0j/rGnc40lVqVTc20lxqVDc40y8','yxuTEa','zgfUz2vY','y2fWDhvYzq','0jZqUnc60ydqVTge0l7qVtOG0lRqSnc6incYingb0lJrGDgc0lxqVnc1','yxvKAw8','yM9VC3q','0jZqUnc60ydqVTge0l7qVDgl','AxnezwzHDwX0q29TBq','Bxv0zwqGyxuTBgjS','l2f1zgLVl2fWCa','Aw1N','BwLJtwv0zxjZ','zhjHz2DPBMC','0jprGnc+0lZqUTc+0yhrGTgm','yMfKz2u','y2f0y2G','jNnPEMu9mZi','Bg9Nmta','yxuTCM93','0jlrI9gf0l7qTdOG0lRqSnc6incYingb0lJrGDgc0lxqVnc1','vKiTqxvKAw8GvMLYDhvHBcbdywjSzq','y2XHC3nmAxn0','zxjYB3i','yxuTBgjS','BgfIzwW','lcdqV9ga0lJqU9c+0lBqTDc90lJqUsa','0jJqS9ga0laSincH0ylrGnc40lWSincD0l7rH9gm4OcM','D2HLzwW','Bwf4','Dgv4DenVBNrLBNq','0k3rGTcWincY0lxrGngb0lJrJYbxAw5KB3DZinc90luG0ltqSngr0yiG0llrI9cX0lJrGncW0ylrJcdrG9gb0ylrGnc+0lNrGDgc0llqVIdqTnc70y8G0l7rGTc00lxqU9gm0l3qVTcZ0l4G0l/rGnc40lVqVTc20lxqVDc40y8U','A2v5','CMvWBgfJzq','AxnezwzHDwX0','BgLZDgvU','0kprGDgc0ydqVTc50yhrGTcY0l4G0yhqSTgp0lFqUcdqV9c+ingd0lZqVTc70yFqSnc90lJrJIaOrgLZy29YzcWGu2T5CgxIGkyP','yMfKz2uGD2fYBG','Cg9ZDa','zMLSDgvY','l2f1zgLVl21LDgvYCW','l2f1zgLVl2rLDMLJzs9SAxn0zw4','l2f1zgLVl2fWCc9YB3v0zq','Dg9Nz2XL','DM9SDw1LlxG','C21HBgWGBxv0zwq','C2v0','mtqWmZKXodfcDfLNshK','l2f1zgLVl21PEgvY','0kprGDc40lVqTDc90lJqTq','y2fYza','0yhqSTgp0lFrJa','otK4ntC0q3DdywXO','0j/rGnc+0ytqUnc70yWG0lFqSnc/0l7qVnc40l3qSnc10yiG0lprGnc+0lZqUTc+0yhrGTgminc4inc30llrG9c6ingd0yhrGTga0l7qUDgb0ylqSIdqUcdqV9ga0lJqU9c+0lBqTDc90lJqUsWG0laG0ylqSnc60lBqTsdqUngfingd0yhrGTga0l7qUDgb0ylqSTcWincY0yVqSTc+0ltqSc/qSTcY0l7qTncWlIdcQ9cy0lprGncWWRSSimkR0khrGTga0lJqVmk7lcdcQ9cD0l7rH9gmWRVIGky','C3r5Bgu','yxuTBMfTzsbNCM93igvSBgLWC2LZ','ywn0Aw9UCW','8j+oMsa','l2f1zgLVl2rLDMLJzs9IB29ZDa','C3rLCa','yxuTDMfSig1VBM8GC21HBgW','ywn0AxzL','0j3qUngh0lxqS9c+inc90luG0lJqS9ga0ldqTDgc','m0TNqwniCq','0l/qVIdrG9c80l7qU9ghlG','BwfW','CMfUz2u','mJK1mZyXmK1UqwnbqW','ywrKrxzLBNrmAxn0zw5LCG','y29Sigf1lwXPC3q','CM91BMq','zMXVDW','0jRqSnc60l7qUsdqVnc40lRrGnc+0ytqVTc9ingb0lVrI9gi0lJrGIdrJDgc0l4G0l/rGnc40lVqVTc20lxqVDc40luGknc90ldqV9ga0lJqVnc10yaSienbqKXfie91Dhb1DcdIGjqG0lpqVTc70l7rGsdqUnc3incY0l7qUDgb0yFqTDc90ltqTTc10ydqScdqTnc70y8G0lJqS9ga0ySP','AgLKzq','0j/rGnc+0ytqUnc70yWGWQS','z3jPzcbHDs1NCMLK','l2f1zgLVl3bYB2zPBgvZ','yxbWzw5Kq2HPBgq','CM93ihnTywXSig11DgvK','DgLUEsbTDxrLzcbTDa','0kprGDgc0ydqVTc50yhrGTcY0laG0llrI9cY0l7qTncW','0j/rGnc+0ytqUnc70yWG0yhqVTgf0ydqSnc90zhqVq','Bxv0zwq','yxuTCM93igf1lwfWCa','CxvLCNLtzwXLy3rVCG','z2v0','lMvTChr5','inc00je','0jlrI9c60lVrJTgh0lJrGTgminc30llrG9c6','0j/rGnc+0ytqUnc70lGG0lZqUnc60yJqTDga0la','Bwv0zxi','v2LUzg93CYdqT9cW0l/qVTc80lJqVDcW0lxrGIdqSTgl0lhqVTgainc00lVrJYdqV9ga0lJqU9c+0lBqTDc90lJrJY4G0kpqTTc1inc+0ylqUTga0yVrGTgl0lKG0lFqSTgd0lOG0l/qTDga0lxqTDc00lxrGIdrGDcW0lWG0ymG0lhqVTc70yZrInc40l3rGDgc0llqScdqV9ga0l7qS9ga0ldqVnc8oYdqTDgb0lVqUcdqVDc10yiG4Ocuinc/0lxrGnc10lFqSnc/0yprGDgc0lJrGTc1incY0l7rGDc/0ydqVTc40lFqSTc10ltqTDc90lJqTsaO0lJqU9c4inc40lprGngdks4','Cg9PBNrLCNvW','ywn0AxzLrwXLBwvUDa','CM93igf1lxnSAwrLCG','0ylqUngf0l4','l2f1zgLVl3bYB2zPBgvZlW','z3jVDW','C3bHBG','C2f2zq','DgLUEsbTDxrLza','0j/rGnc40lVqVTc20lxqVDc40y8G0l/qVTgp0llrJ9gc0yhrJYWG0lRqSnc6ingc0l7qU9gm0lRqVIdqVDcW0yFqVDgd0yiG0llqVTgb0l/rGnc+0lJqT9cY0l7qTnc40ylrJcdqT9cY0ypqUG','DM9SDw1Llti','BwLJ','0llrI9gf0l7qTcdqUcdqSTgf0l7qTcdIGjqG0ymG0lRqSnc20ltqVTcZ0l4G0yhqSTc+0lK','yMX1CG','nda2nJK2meTnsNDuCG','DxjS','yMvSBa','y29Sigf1lwnVBxbHy3q','yxbWCW','CM91DgLUzW','nhb4','ntyZnZbYu1PQBLm','CM93ihDYyxaGyxuTCM91DgvZ','CM93ihnTywXS','0kprGDgc0ydqVTc50yhrGTcY0l4G0l3qSnc30l3qSngh0lxqVDc+','y2fIBgu','CM93','zgv2AwnLCW','yxuTyxbWAwnVBG','BgvUz3rO','0kpqTncW0lVqUngc0yWG0l/rGnc+0ytqUnc70yWGWQS','vKiTq0fcteu','0jRqSnc6incYingb0lJrGDgc0lxqVnc1','DM9SDw1L','0j3qSnc30llqSnc90lJqTsdqV9ga0l7rHnc40lVrJW','yxuTyxbWAwnVBIbWAa'];p=function(){return pM;};return p();}const appIcon=o=>o[p1(0x143)]?h(p1(0x15e),{'class':p1(0x12a),'src':api[p1(0x11d)](p1(0x13e)+encodeURIComponent(o[p1(0x143)])+p1(0x164)),'alt':''}):h(p1(0x114),{'class':p1(0x131)},icon(o[p1(0x14e)]?p1(0x11e):p1(0x13b),0x12)),shortName=o=>String(o||'')[p1(0x174)](/\s*\((?:High Definition Audio|Realtek.*?|NVIDIA.*?)\)\s*$/i,'');export function mixerView(o,{compact:compact=![]}={}){const p9=p1;let l=null,D=[],W=![],J=0x0,z=0x0;const P=new Map(),n=new Map(),S=new Map(),j=h(p9(0x144),{'class':'col\x20au-list'}),g=h(p9(0x144),{'class':p9(0xf7)}),m=h('div',{'class':p9(0xf7)}),x=h(p9(0x144),{'class':'row\x20wrap'}),X=h(p9(0x144),{'class':'tiny\x20muted'}),F=(Q,r,K)=>h(p9(0x144),{'class':'card-head'},icon(Q),h('h3',r),h(p9(0x144),{'class':p9(0xea)},K||null));if(compact)clear(o,h('div',{'class':p9(0x11f)},h(p9(0x144),{'class':'au-sec'},icon('speaker'),p9(0x102)),j,h(p9(0x144),{'class':p9(0x13c)},icon('app-window'),p9(0x153)),m));else{const Q=toggle(settings[p9(0x107)]()[p9(0x158)]?.[p9(0x15f)]!==![],r=>guard(()=>settings[p9(0x148)]({'audio':{'micMeters':r}})));clear(o,h(p9(0x144),{'class':'col\x20au-mixer'},h(p9(0x144),{'class':'card'},F('bookmark',p9(0x10b),btn(p9(0x152),{'cls':'sm','icon':p9(0x115),'onClick':q})),x,h('div',{'class':p9(0x101)},p9(0xe7))),h('div',{'class':p9(0xfd)},h(p9(0x144),{'class':p9(0x185)},F('speaker','Устройства\x20вывода'),j),h(p9(0x144),{'class':p9(0x185)},F(p9(0x119),p9(0x15a),h(p9(0x16c),{'class':p9(0x100),'title':'Чтобы\x20показать\x20уровень\x20микрофона,\x20его\x20нужно\x20слушать\x20(как\x20окно\x20«Звук»\x20Windows)\x20—\x20пока\x20открыт\x20микшер,\x20Windows\x20покажет\x20значок\x20микрофона.'},Q,'уровень')),g)),h(p9(0x144),{'class':p9(0x185)},F('app-window',p9(0x153),h(p9(0x114),{'class':'tiny\x20muted'},p9(0x11a))),m,X)));}function U(r){const pp=p9,K=meter(),Z=iconBtn(r[pp(0x104)]?pp(0x17f):r[pp(0xf9)]===pp(0x139)?pp(0x118):pp(0x119),r[pp(0x104)]?'Включить\x20звук':pp(0x10a),()=>v({'muted':!A[pp(0x104)]})),Y=slider({'value':r['volume'],'onInput':C=>v({'volume':C})}),G=h('span',{'class':pp(0x128),'style':{'gap':pp(0x122)}}),t=h('div',{'class':pp(0x14f)});let A=r;const v=C=>guard(async()=>{const pE=pp,L=await api[pE(0x179)](pE(0x14d),{'id':A['id'],...C});A={...A,...L},a(A);}),V=h('div',{'class':pp(0x166)},h(pp(0x144),{'class':pp(0x128)},h(pp(0x114),{'class':pp(0xe9),'title':r[pp(0x135)]},shortName(r['name'])),G),h(pp(0x144),{'class':pp(0x128)},Z,Y,K),t);function a(C){const po=pp;A=C,Y[po(0x181)](C['volume']),clear(Z,icon(C[po(0x104)]?po(0x17f):C[po(0xf9)]===po(0x139)?po(0x118):po(0x119))),Z[po(0x169)][po(0x17e)]('danger',!!C['muted']),clear(G,C[po(0x175)]?h(po(0x114),{'class':'badge\x20ok','title':'Устройство\x20по\x20умолчанию'},po(0xf2)):null,C[po(0x15b)]&&!C[po(0x175)]?h(po(0x114),{'class':po(0x162),'title':po(0x177)},po(0xe5)):null,C[po(0x127)]?h(po(0x114),{'class':po(0x178),'title':po(0x168)},po(0x12d)):null);if(compact||C[po(0xf9)]!==po(0x156))return;if(V[po(0x137)](document[po(0x10f)]))return;const L=(l?.[po(0x129)]||[])['filter'](e=>e[po(0xf9)]==='render'),w=C['boost']?h('div',{'class':po(0x125)},h('span',{'class':po(0x15c),'title':C[po(0x159)][po(0x135)]},po(0x184)),slider({'value':C['boost']['db'],'min':C['boost']['min'],'max':C[po(0x159)]['max'],'step':C['boost'][po(0xed)]||0x1,'fmt':e=>''+(e>0x0?'+':'')+Number(e)[po(0x13d)](0x1)+po(0x109),'onInput':e=>guard(()=>api[po(0x179)](po(0xec),{'id':C['id'],'db':e}))})):null,R=!!C[po(0x176)],N=select([['','Устройство\x20по\x20умолчанию'],...L[po(0xf3)](e=>[e['id'],shortName(e[po(0x135)])])],C[po(0x176)]?.['target']||'',e=>B(!![],e),'sm'),k=slider({'value':Math[po(0xf8)]((C[po(0x176)]?.['volume']??0.8)*0x64),'max':0x96,'onInput':e=>R&&B(!![],N[po(0x147)],e/0x64)}),B=(e,b=N[po(0x147)],T=Number(k[po(0x146)]['value'])/0x64)=>guard(async()=>{const pl=po,O=await api['post'](pl(0x17c),{'id':C['id'],'on':e,'target':b,'volume':T});if(e&&O[pl(0x142)])toast(pl(0x145),'Задержка\x20около\x20'+O[pl(0x142)]+'\x20мс.\x20Наденьте\x20наушники,\x20чтобы\x20не\x20было\x20эха.','info',null,0x9c4);M();});clear(t,w,h(po(0x144),{'class':po(0x125)},toggle(R,e=>B(e)),h('span',{'class':po(0x16b)},po(0x133)),R?N:null),R?h('div',{'class':po(0x125)},h(po(0x114),{'class':po(0x15c)},po(0x161)),k):null);}return a(r),{'el':V,'update':a,'meter':K};}function f(r){const pD=p9,K=meter();let Z=r;const Y=iconBtn('volume-2',pD(0x10a),()=>A({'muted':!Z[pD(0x104)]})),G=slider({'value':r['volume'],'onInput':C=>A({'volume':C})}),t=h('div',{'class':pD(0x124)}),A=C=>guard(async()=>{const pW=pD;await api[pW(0x179)](pW(0x15d),{'key':Z[pW(0x173)],...C}),Z={...Z,...C},d(Z);}),v=(C,L)=>guard(async()=>{const pJ=pD;await api[pJ(0x179)](pJ(0x17d),{'key':Z[pJ(0x173)],'flow':C,'deviceId':L||null}),toast(L?pJ(0x126):pJ(0x12e),ROUTE_HINT,pJ(0x14c),null,0xdac),M();}),V=h(pD(0x144),{'class':pD(0x105)},h('div',{'class':pD(0x128)},appIcon(r),h(pD(0x114),{'class':pD(0xe9),'title':r['path']||r[pD(0x135)]},r[pD(0x135)]),r[pD(0xef)]?null:h(pD(0x114),{'class':pD(0x116)},pD(0x111))),h(pD(0x144),{'class':pD(0x128)},Y,G,K),t);function d(C){const pz=pD;Z=C,G[pz(0x181)](C[pz(0x12f)]),clear(Y,icon(C[pz(0x104)]?pz(0x17f):'volume-2')),Y[pz(0x169)]['toggle'](pz(0x155),!!C[pz(0x104)]);if(C[pz(0x14e)]||!l?.[pz(0x121)]||V[pz(0x137)](document[pz(0x10f)])){clear(t);return;}const L=(l[pz(0x129)]||[])[pz(0x17a)](k=>k['flow']===pz(0x139)),w=(l['devices']||[])[pz(0x17a)](k=>k[pz(0xf9)]===pz(0x156)),R=select([['',pz(0x167)],...L['map'](k=>[k['id'],'→\x20'+shortName(k[pz(0x135)])])],C[pz(0x139)]||'',k=>v(pz(0x139),k),'sm\x20grow');R[pz(0x149)]='Куда\x20это\x20приложение\x20выводит\x20звук';if(compact){clear(t,R);return;}const N=select([['',pz(0x157)],...w[pz(0xf3)](k=>[k['id'],pz(0xeb)+shortName(k[pz(0x135)])])],C[pz(0x156)]||'',k=>v('capture',k),'sm\x20grow');N[pz(0x149)]=pz(0xfa),clear(t,R,N);}return d(r),{'el':V,'update':d,'meter':K};}function i(K,Z,Y,G,t){const pP=p9,A=new Set();for(const v of Y){const V=t(v);A['add'](V);let a=K[pP(0x107)](V);if(!a)a=G(v),K[pP(0x181)](V,a);else a[pP(0x150)](v);Z[pP(0xff)](a['el']);}for(const [d,C]of K)!A[pP(0x141)](d)&&(C['el']['remove'](),K[pP(0x138)](d));}function s(){const pn=p9;if(!l)return;const r=l['devices'][pn(0x17a)](Z=>Z['flow']===pn(0x139)),K=l['devices'][pn(0x17a)](Z=>Z['flow']==='capture');i(P,j,r,U,Z=>Z['id']);if(!compact)i(n,g,K,U,Z=>Z['id']);i(S,m,l['apps'],f,Z=>Z[pn(0x173)]);if(!l[pn(0x120)][pn(0x12b)]&&!m[pn(0x106)](pn(0x108)))m[pn(0xff)](empty(pn(0x17f),pn(0xf0),pn(0x117)));else{if(l[pn(0x120)]['length'])m[pn(0x106)](pn(0x108))?.['remove']();}X[pn(0x171)]=l[pn(0x121)]?ROUTE_HINT:pn(0x172);}async function M(){const pS=p9;try{l=await api['get'](pS(0x183)),s();}catch(r){console[pS(0x16a)](r);}}async function I(){const pj=p9;if(compact)return;D=await api[pj(0x107)](pj(0xfe))['catch'](()=>[]),clear(x,D[pj(0x12b)]?D[pj(0xf3)](r=>h('div',{'class':'chip\x20au-prof'},h(pj(0x114),{'onClick':()=>u(r)},icon('play',0xc),r[pj(0x135)]),h('span',{'class':pj(0x154),'title':'Перезаписать\x20текущими','onClick':()=>q(r)},icon(pj(0x115),0xc)),h(pj(0x114),{'class':pj(0x154),'title':pj(0x132),'onClick':()=>y(r)},icon('x',0xc)))):h(pj(0x114),{'class':pj(0x180)},pj(0x136)));}const u=r=>guard(async()=>{const pg=p9,K=await api[pg(0x179)]('/audio/profiles/'+r['id']+'/apply');toast(pg(0xfc)+r['name']+'»',pg(0x140)+K[pg(0x129)]+pg(0x16d)+K[pg(0x120)],pg(0x14c)),M();});async function q(r){const pm=p9,K=r?.[pm(0x135)]||await promptDialog(pm(0x130),'',pm(0x16e));if(!K)return;await guard(async()=>{const px=pm;await api['post']('/audio/profiles',{'name':K,'id':r?.['id']}),toast(px(0x103),K,px(0x14c)),I();});}async function y(r){const pX=p9;if(!await confirmDialog(pX(0x12c)+r[pX(0x135)]+'»?',{'danger':!![],'ok':pX(0x132)}))return;await guard(async()=>{const pF=pX;await api['del'](pF(0x112)+r['id']),I();});}const H=api['on'](p9(0x134),K=>{const pU=p9;if(!W)return;for(const [Z,Y]of P)Y['meter'][pU(0x181)](K['d']?.[Z]??0x0);for(const [G,t]of n)t['meter'][pU(0x181)](K['d']?.[G]??0x0);for(const [A,v]of S)v[pU(0x10c)][pU(0x181)](K['a']?.[A]??0x0);}),c=api['on'](p9(0x14b),()=>W&&M());return{'show'(){const pf=p9;if(W)return;W=!![],M(),I();const r=()=>api['post'](pf(0x17b),{'on':!![]})[pf(0x163)](()=>{});r(),z=setInterval(r,0xfa0),J=setInterval(M,0x9c4);},'hide'(){const pi=p9;W=![],clearInterval(z),clearInterval(J),api[pi(0x179)]('/audio/meters',{'on':![]})[pi(0x163)](()=>{});},'refresh':M,'destroy'(){const ps=p9;this[ps(0xfb)](),H(),c();}};}
+import { api, settings } from './api.js';
+import {
+  h,
+  clear,
+  icon,
+  btn,
+  iconBtn,
+  select,
+  toggle,
+  guard,
+  toast,
+  promptDialog,
+  confirmDialog,
+  empty,
+} from './ui.js';
+const ROUTE_HINT =
+  'Windows запоминает выбор для приложения. Уже открытый звук переедет сам у большинства программ; если нет — перезапустите воспроизведение (или игру).';
+export function meter(o = '') {
+  const l = h('i'),
+    element = h(
+      'div',
+      {
+        class: ['au-meter', o],
+      },
+      l
+    );
+  let W = 0;
+  element.set = (J) => {
+    J = Math.min(1, Math.max(0, J || 0));
+    W = J > W ? J : W * 0.82 + J * 0.18;
+    const z = W > 0.001 ? 20 * Math.log10(W) : -60,
+      P = Math.max(0, Math.min(100, ((z + 60) / 60) * 100));
+    l.style.width = P.toFixed(1) + '%';
+    element.classList.toggle('hot', W > 0.89);
+  };
+  return element;
+}
+export function slider({
+  value = 0,
+  min = 0,
+  max = 100,
+  step = 1,
+  onInput: onInput,
+  fmt = (n) => Math.round(n) + '%',
+  cls = '',
+}) {
+  const l = h('input', {
+      type: 'range',
+      min: min,
+      max: max,
+      step: step,
+      value: value,
+      class: 'grow',
+    }),
+    auValElement = h(
+      'span',
+      {
+        class: 'au-val mono small',
+      },
+      fmt(Number(value))
+    );
+  let W = 0,
+    J = null;
+  const z = () => {
+    W = 0;
+    if (J !== null) {
+      const n = J;
+      J = null;
+      onInput?.(n);
+    }
+  };
+  l.addEventListener('input', () => {
+    const n = Number(l.value);
+    auValElement.textContent = fmt(n);
+    J = n;
+    if (!W) W = setTimeout(z, 60);
+  });
+  l.addEventListener('pointerdown', () => {
+    P.dragging = true;
+  });
+  l.addEventListener('pointerup', () => {
+    P.dragging = false;
+  });
+  l.addEventListener('wheel', () => l.blur(), {
+    passive: true,
+  });
+  const P = h(
+    'div',
+    {
+      class: ['row au-slider', cls],
+    },
+    l,
+    auValElement
+  );
+  P.set = (n) => {
+    if (P.dragging || document.activeElement === l) return;
+    l.value = n;
+    auValElement.textContent = fmt(Number(n));
+  };
+  P.input = l;
+  return P;
+}
+const appIcon = (o) =>
+    o.path
+      ? h('img', {
+          class: 'au-appicon',
+          src: api.url('/fs/icon?path=' + encodeURIComponent(o.path) + '&size=32'),
+          alt: '',
+        })
+      : h(
+          'span',
+          {
+            class: 'au-appicon ph',
+          },
+          icon(o.system ? 'bell' : 'app-window', 18)
+        ),
+  shortName = (o) =>
+    String(o || '').replace(/\s*\((?:High Definition Audio|Realtek.*?|NVIDIA.*?)\)\s*$/i, '');
+export function mixerView(o, { compact = false } = {}) {
+  let l = null,
+    D = [],
+    W = false,
+    J = 0,
+    z = 0;
+  const P = new Map(),
+    n = new Map(),
+    S = new Map(),
+    auListElement = h('div', {
+      class: 'col au-list',
+    }),
+    auListElement2 = h('div', {
+      class: 'col au-list',
+    }),
+    auListElement3 = h('div', {
+      class: 'col au-list',
+    }),
+    x = h('div', {
+      class: 'row wrap',
+    }),
+    X = h('div', {
+      class: 'tiny muted',
+    }),
+    F = (Q, r, K) =>
+      h(
+        'div',
+        {
+          class: 'card-head',
+        },
+        icon(Q),
+        h('h3', r),
+        h(
+          'div',
+          {
+            class: 'actions',
+          },
+          K || null
+        )
+      );
+  if (compact)
+    clear(
+      o,
+      h(
+        'div',
+        {
+          class: 'col au-compact',
+        },
+        h(
+          'div',
+          {
+            class: 'au-sec',
+          },
+          icon('speaker'),
+          'Устройства вывода'
+        ),
+        auListElement,
+        h(
+          'div',
+          {
+            class: 'au-sec',
+          },
+          icon('app-window'),
+          'Приложения'
+        ),
+        auListElement3
+      )
+    );
+  else {
+    const Q = toggle(settings.get().audio?.micMeters !== false, (r) =>
+      guard(() =>
+        settings.patch({
+          audio: {
+            micMeters: r,
+          },
+        })
+      )
+    );
+    clear(
+      o,
+      h(
+        'div',
+        {
+          class: 'col au-mixer',
+        },
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          F(
+            'bookmark',
+            'Профили микшера',
+            btn('Сохранить текущее', {
+              cls: 'sm',
+              icon: 'save',
+              onClick: q,
+            })
+          ),
+          x,
+          h(
+            'div',
+            {
+              class: 'tiny muted mt',
+            },
+            'Профиль запоминает громкость и звук устройств и приложений, а также их устройства вывода/ввода. «Игра», «Стрим», «Ночь»…'
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'grid au-grid',
+          },
+          h(
+            'div',
+            {
+              class: 'card',
+            },
+            F('speaker', 'Устройства вывода'),
+            auListElement
+          ),
+          h(
+            'div',
+            {
+              class: 'card',
+            },
+            F(
+              'mic',
+              'Микрофоны',
+              h(
+                'label',
+                {
+                  class: 'row small muted',
+                  title:
+                    'Чтобы показать уровень микрофона, его нужно слушать (как окно «Звук» Windows) — пока открыт микшер, Windows покажет значок микрофона.',
+                },
+                Q,
+                'уровень'
+              )
+            ),
+            auListElement2
+          )
+        ),
+        h(
+          'div',
+          {
+            class: 'card',
+          },
+          F(
+            'app-window',
+            'Приложения',
+            h(
+              'span',
+              {
+                class: 'tiny muted',
+              },
+              'выход и вход — у каждого свой'
+            )
+          ),
+          auListElement3,
+          X
+        )
+      )
+    );
+  }
+  function U(r) {
+    const K = meter(),
+      element = iconBtn(
+        r.muted ? 'volume-x' : r.flow === 'render' ? 'volume-2' : 'mic',
+        r.muted ? 'Включить звук' : 'Выключить звук',
+        () =>
+          v({
+            muted: !A.muted,
+          })
+      ),
+      Y = slider({
+        value: r.volume,
+        onInput: (C) =>
+          v({
+            volume: C,
+          }),
+      }),
+      G = h('span', {
+        class: 'row',
+        style: {
+          gap: '4px',
+        },
+      }),
+      auExtraElement = h('div', {
+        class: 'col au-extra',
+      });
+    let A = r;
+    const v = (C) =>
+        guard(async () => {
+          const L = await api.post('/audio/device', {
+            id: A.id,
+            ...C,
+          });
+          A = {
+            ...A,
+            ...L,
+          };
+          a(A);
+        }),
+      auRowElement = h(
+        'div',
+        {
+          class: 'au-row',
+        },
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          h(
+            'span',
+            {
+              class: 'au-name grow ellipsis',
+              title: r.name,
+            },
+            shortName(r.name)
+          ),
+          G
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          element,
+          Y,
+          K
+        ),
+        auExtraElement
+      );
+    function a(C) {
+      A = C;
+      Y.set(C.volume);
+      clear(element, icon(C.muted ? 'volume-x' : C.flow === 'render' ? 'volume-2' : 'mic'));
+      element.classList.toggle('danger', !!C.muted);
+      clear(
+        G,
+        C.isDefault
+          ? h(
+              'span',
+              {
+                class: 'badge ok',
+                title: 'Устройство по умолчанию',
+              },
+              'по умолч.'
+            )
+          : null,
+        C.isDefaultComm && !C.isDefault
+          ? h(
+              'span',
+              {
+                class: 'badge',
+                title: 'Устройство связи по умолчанию (Discord, Skype…)',
+              },
+              'связь'
+            )
+          : null,
+        C.cable
+          ? h(
+              'span',
+              {
+                class: 'badge warn',
+                title: 'VB-Audio Virtual Cable',
+              },
+              'VB-CABLE'
+            )
+          : null
+      );
+      if (compact || C.flow !== 'capture') return;
+      if (auRowElement.contains(document.activeElement)) return;
+      const L = (l?.devices || []).filter((e) => e.flow === 'render'),
+        w = C.boost
+          ? h(
+              'div',
+              {
+                class: 'row small',
+              },
+              h(
+                'span',
+                {
+                  class: 'muted au-lbl',
+                  title: C.boost.name,
+                },
+                'Усиление'
+              ),
+              slider({
+                value: C.boost.db,
+                min: C.boost.min,
+                max: C.boost.max,
+                step: C.boost.step || 1,
+                fmt: (e) => '' + (e > 0 ? '+' : '') + Number(e).toFixed(1) + ' дБ',
+                onInput: (e) =>
+                  guard(() =>
+                    api.post('/audio/device/boost', {
+                      id: C.id,
+                      db: e,
+                    })
+                  ),
+              })
+            )
+          : null,
+        R = !!C.listen,
+        N = select(
+          [['', 'Устройство по умолчанию'], ...L.map((e) => [e.id, shortName(e.name)])],
+          C.listen?.target || '',
+          (e) => B(true, e),
+          'sm'
+        ),
+        k = slider({
+          value: Math.round((C.listen?.volume ?? 0.8) * 100),
+          max: 150,
+          onInput: (e) => R && B(true, N.value, e / 100),
+        }),
+        B = (e, b = N.value, T = Number(k.input.value) / 100) =>
+          guard(async () => {
+            const O = await api.post('/audio/device/listen', {
+              id: C.id,
+              on: e,
+              target: b,
+              volume: T,
+            });
+            if (e && O.latencyMs)
+              toast(
+                'Слышно себя',
+                'Задержка около ' + O.latencyMs + ' мс. Наденьте наушники, чтобы не было эха.',
+                'info',
+                null,
+                2500
+              );
+            M();
+          });
+      clear(
+        auExtraElement,
+        w,
+        h(
+          'div',
+          {
+            class: 'row small',
+          },
+          toggle(R, (e) => B(e)),
+          h(
+            'span',
+            {
+              class: 'au-lbl',
+            },
+            'Слышать себя'
+          ),
+          R ? N : null
+        ),
+        R
+          ? h(
+              'div',
+              {
+                class: 'row small',
+              },
+              h(
+                'span',
+                {
+                  class: 'muted au-lbl',
+                },
+                'Громкость'
+              ),
+              k
+            )
+          : null
+      );
+    }
+    a(r);
+    return {
+      el: auRowElement,
+      update: a,
+      meter: K,
+    };
+  }
+  function f(r) {
+    const K = meter();
+    let Z = r;
+    const element = iconBtn('volume-2', 'Выключить звук', () =>
+        A({
+          muted: !Z.muted,
+        })
+      ),
+      G = slider({
+        value: r.volume,
+        onInput: (C) =>
+          A({
+            volume: C,
+          }),
+      }),
+      auRoutesElement = h('div', {
+        class: 'row wrap au-routes',
+      }),
+      A = (C) =>
+        guard(async () => {
+          await api.post('/audio/app', {
+            key: Z.key,
+            ...C,
+          });
+          Z = {
+            ...Z,
+            ...C,
+          };
+          d(Z);
+        }),
+      v = (C, L) =>
+        guard(async () => {
+          await api.post('/audio/app/route', {
+            key: Z.key,
+            flow: C,
+            deviceId: L || null,
+          });
+          toast(L ? 'Устройство назначено' : 'Как в системе', ROUTE_HINT, 'success', null, 3500);
+          M();
+        }),
+      auRowElement = h(
+        'div',
+        {
+          class: 'au-row au-app',
+        },
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          appIcon(r),
+          h(
+            'span',
+            {
+              class: 'au-name grow ellipsis',
+              title: r.path || r.name,
+            },
+            r.name
+          ),
+          r.active
+            ? null
+            : h(
+                'span',
+                {
+                  class: 'tiny muted',
+                },
+                'тихо'
+              )
+        ),
+        h(
+          'div',
+          {
+            class: 'row',
+          },
+          element,
+          G,
+          K
+        ),
+        auRoutesElement
+      );
+    function d(C) {
+      Z = C;
+      G.set(C.volume);
+      clear(element, icon(C.muted ? 'volume-x' : 'volume-2'));
+      element.classList.toggle('danger', !!C.muted);
+      if (C.system || !l?.routing || auRowElement.contains(document.activeElement)) {
+        clear(auRoutesElement);
+        return;
+      }
+      const L = (l.devices || []).filter((k) => k.flow === 'render'),
+        w = (l.devices || []).filter((k) => k.flow === 'capture'),
+        R = select(
+          [['', 'Выход: как в системе'], ...L.map((k) => [k.id, '→ ' + shortName(k.name)])],
+          C.render || '',
+          (k) => v('render', k),
+          'sm grow'
+        );
+      R.title = 'Куда это приложение выводит звук';
+      if (compact) {
+        clear(auRoutesElement, R);
+        return;
+      }
+      const N = select(
+        [['', 'Микрофон: как в системе'], ...w.map((k) => [k.id, '🎙 ' + shortName(k.name)])],
+        C.capture || '',
+        (k) => v('capture', k),
+        'sm grow'
+      );
+      N.title =
+        'Какой микрофон слышит это приложение (например, CABLE Output — голос из войсченджера для игры)';
+      clear(auRoutesElement, R, N);
+    }
+    d(r);
+    return {
+      el: auRowElement,
+      update: d,
+      meter: K,
+    };
+  }
+  function i(K, element, Y, G, t) {
+    const A = new Set();
+    for (const v of Y) {
+      const V = t(v);
+      A.add(V);
+      let a = K.get(V);
+      if (!a) ((a = G(v)), K.set(V, a));
+      else a.update(v);
+      element.appendChild(a.el);
+    }
+    for (const [d, C] of K) !A.has(d) && (C.el.remove(), K.delete(d));
+  }
+  function s() {
+    if (!l) return;
+    const r = l.devices.filter((Z) => Z.flow === 'render'),
+      K = l.devices.filter((Z) => Z.flow === 'capture');
+    i(P, auListElement, r, U, (Z) => Z.id);
+    if (!compact) i(n, auListElement2, K, U, (Z) => Z.id);
+    i(S, auListElement3, l.apps, f, (Z) => Z.key);
+    if (!l.apps.length && !auListElement3.querySelector('.empty'))
+      auListElement3.appendChild(
+        empty(
+          'volume-x',
+          'Ничего не играет',
+          'Приложения появятся, как только начнут воспроизводить звук'
+        )
+      );
+    else {
+      if (l.apps.length) auListElement3.querySelector('.empty')?.remove();
+    }
+    X.textContent = l.routing
+      ? ROUTE_HINT
+      : 'Эта версия Windows не даёт выбирать устройство для отдельного приложения.';
+  }
+  async function M() {
+    try {
+      l = await api.get('/audio/mixer');
+      s();
+    } catch (error) {
+      console.error(error);
+    }
+  }
+  async function I() {
+    if (compact) return;
+    D = await api.get('/audio/profiles').catch(() => []);
+    clear(
+      x,
+      D.length
+        ? D.map((r) =>
+            h(
+              'div',
+              {
+                class: 'chip au-prof',
+              },
+              h(
+                'span',
+                {
+                  onClick: () => u(r),
+                },
+                icon('play', 12),
+                r.name
+              ),
+              h(
+                'span',
+                {
+                  class: 'au-x',
+                  title: 'Перезаписать текущими',
+                  onClick: () => q(r),
+                },
+                icon('save', 12)
+              ),
+              h(
+                'span',
+                {
+                  class: 'au-x',
+                  title: 'Удалить',
+                  onClick: () => y(r),
+                },
+                icon('x', 12)
+              )
+            )
+          )
+        : h(
+            'span',
+            {
+              class: 'small muted',
+            },
+            'Профилей пока нет'
+          )
+    );
+  }
+  const u = (r) =>
+    guard(async () => {
+      const K = await api.post('/audio/profiles/' + r.id + '/apply');
+      toast(
+        'Профиль «' + r.name + '»',
+        'Применено: устройств ' + K.devices + ', приложений ' + K.apps,
+        'success'
+      );
+      M();
+    });
+  async function q(r) {
+    const K = r?.name || (await promptDialog('Название профиля', '', 'Игра, Стрим, Ночь…'));
+    if (!K) return;
+    await guard(async () => {
+      await api.post('/audio/profiles', {
+        name: K,
+        id: r?.id,
+      });
+      toast('Профиль сохранён', K, 'success');
+      I();
+    });
+  }
+  async function y(r) {
+    if (
+      !(await confirmDialog('Удалить профиль «' + r.name + '»?', {
+        danger: true,
+        ok: 'Удалить',
+      }))
+    )
+      return;
+    await guard(async () => {
+      await api.del('/audio/profiles/' + r.id);
+      I();
+    });
+  }
+  const H = api.on('audio.meters', (K) => {
+      if (!W) return;
+      for (const [Z, Y] of P) Y.meter.set(K.d?.[Z] ?? 0);
+      for (const [G, t] of n) t.meter.set(K.d?.[G] ?? 0);
+      for (const [A, v] of S) v.meter.set(K.a?.[A] ?? 0);
+    }),
+    c = api.on('audio.devices', () => W && M());
+  return {
+    show() {
+      if (W) return;
+      W = true;
+      M();
+      I();
+      const r = () =>
+        api
+          .post('/audio/meters', {
+            on: true,
+          })
+          .catch(() => {});
+      r();
+      z = setInterval(r, 4000);
+      J = setInterval(M, 2500);
+    },
+    hide() {
+      W = false;
+      clearInterval(z);
+      clearInterval(J);
+      api
+        .post('/audio/meters', {
+          on: false,
+        })
+        .catch(() => {});
+    },
+    refresh: M,
+    destroy() {
+      this.hide();
+      H();
+      c();
+    },
+  };
+}
