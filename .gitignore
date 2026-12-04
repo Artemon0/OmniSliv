@@ -16,7 +16,6 @@ node_modules/
 !.env.example
 *.local.json
 *.log
-/portable/
 
 # Credentials, signing materials and local settings
 *.pfx
