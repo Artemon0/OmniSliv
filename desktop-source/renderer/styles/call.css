@@ -1,0 +1,108 @@
+/* Окно звонка мессенджера (renderer/call.html). Тёмное всегда: видео и аватар лучше смотрятся на тёмном. */
+html, body { height: 100%; margin: 0; overflow: hidden; background: #0d0f15; color: #f1f3f9; font-family: var(--font, 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif); user-select: none; }
+* { box-sizing: border-box; }
+.cl { --acc: var(--accent, #7c5cff); --ok: #22c55e; --bad: #ef4444; display: grid; grid-template-rows: 40px 1fr auto; height: 100vh;
+  background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--acc) 22%, #0d0f15) 0%, #0d0f15 62%); }
+
+/* шапка: имя, таймер, качество, код проверки, кнопки окна */
+.cl-top { -webkit-app-region: drag; display: flex; align-items: center; gap: 10px; padding: 0 6px 0 14px; min-width: 0; }
+.cl-title { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1; }
+.cl-title b { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cl.compact .cl-title b { display: none; }
+.cl-time { font-size: 12px; color: #aab0c0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cl-lock { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; color: #8b92a5; }
+.cl-sas { -webkit-app-region: no-drag; display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 99px; border: 1px solid #ffffff1f;
+  background: #ffffff10; color: #e8eaf2; font-size: 14px; cursor: pointer; letter-spacing: 1px; }
+.cl-sas:hover { background: #ffffff1c; }
+.cl-sas svg { color: var(--ok); }
+.cl-q { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; -webkit-app-region: no-drag; }
+.cl-q i { width: 4px; border-radius: 1px; background: #ffffff30; }
+.cl-q i:nth-child(1) { height: 5px; } .cl-q i:nth-child(2) { height: 9px; } .cl-q i:nth-child(3) { height: 13px; }
+.cl-q.good i { background: var(--ok); }
+.cl-q.fair i:nth-child(-n+2) { background: #f59e0b; }
+.cl-q.poor i:nth-child(1) { background: var(--bad); }
+.cl-win { -webkit-app-region: no-drag; display: flex; gap: 2px; }
+.cl-win button { width: 32px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: #c5cad6; display: grid; place-items: center; cursor: pointer; }
+.cl-win button:hover { background: #ffffff18; }
+.cl-win button.x:hover { background: var(--bad); color: #fff; }
+
+/* сцена: видео собеседника или аватар */
+.cl-stage { position: relative; min-height: 0; margin: 0 10px; border-radius: 16px; overflow: hidden; display: grid; place-items: center; }
+.cl.full .cl-stage.has-video { background: #000; }
+.cl-who { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 16px; }
+.cl-who b { font-size: 20px; font-weight: 600; max-width: 90vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cl-sub { font-size: 13px; color: #aab0c0; font-variant-numeric: tabular-nums; }
+.cl-ava { border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 600; object-fit: cover; flex: none; box-shadow: 0 0 0 0 transparent; transition: box-shadow .15s; }
+.cl-stage.speaking .cl-ava { box-shadow: 0 0 0 4px color-mix(in srgb, var(--ok) 75%, transparent), 0 0 32px color-mix(in srgb, var(--ok) 40%, transparent); }
+.cl-pulse { border-radius: 50%; animation: cl-pulse 1.6s ease-out infinite; }
+@keyframes cl-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--acc) 60%, transparent); } 100% { box-shadow: 0 0 0 28px transparent; } }
+.cl-badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 99px; background: #00000066; font-size: 12px; color: #e3e6ee; }
+.cl-badge.ok svg { color: var(--ok); }
+.cl-badge.corner { position: absolute; left: 12px; top: 12px; }
+.cl-v-main { width: 100%; height: 100%; object-fit: contain; background: #000; }
+.cl-v-rpip { position: absolute; left: 12px; bottom: 12px; width: 22%; min-width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #000; box-shadow: 0 4px 18px #0008; }
+.cl-selfbox { position: absolute; right: 12px; bottom: 12px; width: 24%; min-width: 120px; max-width: 280px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 4px 18px #0008; }
+.cl.compact .cl-selfbox { width: 38%; }
+.cl-selfbox video { width: 100%; height: 100%; object-fit: cover; }
+.cl-selfbox video.mirror { transform: scaleX(-1); }
+.cl-selfbox span { position: absolute; left: 6px; bottom: 5px; font-size: 10.5px; padding: 1px 6px; border-radius: 6px; background: #000a; }
+
+/* кнопки */
+.cl-bar { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 14px 10px 18px; flex-wrap: wrap; }
+.cl-btn { width: 50px; height: 50px; border-radius: 50%; border: 0; background: #ffffff1a; color: #fff; display: grid; place-items: center; cursor: pointer; transition: background .15s, transform .1s; }
+.cl-btn:hover { background: #ffffff2c; }
+.cl-btn:active { transform: scale(.94); }
+.cl-btn.off { background: #f1f3f9; color: #12141b; }
+.cl-btn.on { background: var(--acc); }
+.cl-btn.hang { background: var(--bad); }
+.cl-btn.hang:hover { background: #dc2626; }
+.cl-btn.ok { background: var(--ok); }
+.cl-btn.ok:hover { background: #16a34a; }
+.cl-btn.big { width: 62px; height: 62px; }
+.cl-bar.answer { gap: 26px; padding-bottom: 26px; }
+.cl-ans { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 12px; color: #c5cad6; }
+.cl-btn.ok.big { animation: cl-shake 1.6s ease-in-out infinite; }
+@keyframes cl-shake { 0%, 60%, 100% { transform: rotate(0); } 65% { transform: rotate(-12deg); } 75% { transform: rotate(12deg); } 85% { transform: rotate(-8deg); } }
+
+/* конец звонка */
+.cl-end { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 20px; }
+.cl-end .cl-ava { width: 110px !important; height: 110px !important; font-size: 40px !important; opacity: .75; }
+.cl-end b { font-size: 18px; }
+
+/* диалоги */
+.cl-modal { position: fixed; inset: 0; background: #0009; display: grid; place-items: center; z-index: 10; padding: 14px; }
+.cl-card { width: min(560px, 100%); max-height: calc(100vh - 28px); overflow: auto; background: #171a23; border: 1px solid #ffffff14; border-radius: 14px; padding: 14px 16px 16px; box-shadow: 0 14px 50px #000a; color: #f1f3f9; }
+.cl-card-h { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.cl-card-h button { border: 0; background: transparent; color: #aab0c0; cursor: pointer; border-radius: 6px; width: 28px; height: 28px; display: grid; place-items: center; }
+.cl-card-h button:hover { background: #ffffff14; }
+.cl-sasbox p { font-size: 13px; line-height: 1.45; margin: 10px 0 0; color: #d6d9e2; }
+.cl-sasbox p.muted { color: #8b92a5; font-size: 12px; }
+.cl-sasrow { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.cl-sasrow div { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 62px; }
+.cl-sasrow span { font-size: 34px; }
+.cl-sasrow small { font-size: 12px; color: #c5cad6; }
+.cl-devs { display: grid; gap: 6px; }
+.cl-devs label { font-size: 12px; color: #aab0c0; margin-top: 6px; }
+.cl-devs select { width: 100%; }
+.cl-src-h { font-size: 12px; color: #aab0c0; margin: 8px 0 6px; }
+.cl-src-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.cl-src-it { border: 1px solid #ffffff14; background: #ffffff08; border-radius: 10px; padding: 6px; cursor: pointer; color: #e3e6ee; text-align: left; min-width: 0; }
+.cl-src-it:hover { border-color: var(--acc); background: #ffffff12; }
+.cl-src-it > img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; border-radius: 6px; display: block; }
+.cl-src-it span { display: flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cl-src-it span img { width: 14px; height: 14px; flex: none; }
+.toasts { z-index: 20; }
+
+/* окно выбора микрофона (renderer/js/mic-pick.js, общий modal из ui.js) — и в узкой плашке звонка */
+.modal-back .modal { color: var(--text, #f1f3f9); }
+.modal-back .modal .col { min-width: 0 !important; max-width: 100% !important; }
+.mic-row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; cursor: pointer; border: 1px solid transparent; }
+.mic-row:hover { background: var(--hover, rgba(127,127,127,.1)); }
+.mic-row.active { border-color: var(--accent); }
+.mic-lvl { width: 90px; height: 6px; border-radius: 3px; background: var(--border-2, #ffffff22); overflow: hidden; flex: none; }
+.mic-lvl-fill { height: 100%; width: 0; background: var(--ok, #22c55e); transition: width .08s linear; }
+.cl-devs .btn { justify-content: flex-start; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Тема ставит анимации на паузу, пока окно без фокуса (app.css, html.win-blur). Окно звонка часто без фокуса:
+   входящий показывается, не отнимая фокус, — пульс, «звонящая» кнопка и появление диалогов должны идти всё равно. */
+html.win-blur *, html.win-blur *::before, html.win-blur *::after { animation-play-state: running !important; }

@@ -1,0 +1,29 @@
+{
+  "name": "omnisliv",
+  "productName": "OmniSliv",
+  "version": "0.2.15",
+  "description": "OmniSliv — инструменты Windows",
+  "main": "electron/main.js",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "city-timezones": "^1.3.4",
+    "i18n-iso-countries": "^7.14.0",
+    "koffi": "^2.14.1",
+    "lucide": "^1.66.0",
+    "marked": "^18.1.2",
+    "monaco-editor": "0.58.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "scripts": {
+    "package:win": "node pack-windows.mjs"
+  },
+  "devDependencies": {
+    "@electron/fuses": "2.1.3",
+    "@electron/packager": "20.3.1"
+  },
+  "private": true,
+  "overrides": {
+    "dompurify": "3.5.1"
+  }
+}

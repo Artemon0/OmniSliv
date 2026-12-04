@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src * data: blob:; connect-src http://127.0.0.1:* ws://127.0.0.1:*;" />
+  <title>OmniDesk Overlay</title>
+  <link rel="stylesheet" href="styles/app.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <style>
+    html, body { background: transparent !important; overflow: hidden; }
+    body { cursor: crosshair; }
+    #bg, #fg { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+    #lens { position: fixed; pointer-events: none; display: none; flex-direction: column; align-items: center; gap: 6px; z-index: 5; }
+    #lens canvas { border-radius: 50%; border: 3px solid #fff; box-shadow: 0 6px 24px rgba(0,0,0,.5); image-rendering: pixelated; }
+    #lens .lbl { background: rgba(15,17,23,.92); color: #fff; font: 600 13px var(--mono); padding: 5px 10px; border-radius: 8px; display: flex; gap: 8px; align-items: center; white-space: nowrap; }
+    #lens .sw { width: 16px; height: 16px; border-radius: 4px; border: 1px solid rgba(255,255,255,.6); }
+    .hint { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: rgba(15,17,23,.88); color: #e6e8ef; padding: 8px 14px; border-radius: 10px; font-size: 13px; pointer-events: none; z-index: 6; }
+    .mk-bar { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); display: flex; gap: 4px; align-items: center; padding: 6px 8px; border-radius: 14px; background: rgba(23,26,34,.95); border: 1px solid #323849; box-shadow: 0 10px 30px rgba(0,0,0,.4); z-index: 10; color: #e6e8ef; cursor: default; }
+    .mk-bar button { width: 34px; height: 34px; border-radius: 9px; border: 0; background: transparent; color: #a3a9b8; cursor: pointer; display: grid; place-items: center; }
+    .mk-bar button:hover { background: #242936; color: #fff; }
+    .mk-bar button.active { background: #7c5cff; color: #fff; }
+    .mk-bar svg { width: 18px; height: 18px; }
+    .mk-bar .c { width: 20px; height: 20px; border-radius: 50%; cursor: pointer; border: 2px solid rgba(255,255,255,.25); }
+    .mk-bar .c.active { outline: 2px solid #fff; outline-offset: 2px; }
+    .mk-bar .sep { width: 1px; height: 22px; background: #323849; margin: 0 4px; }
+    .frame { position: fixed; inset: 0; border: 3px solid #7c5cff; pointer-events: none; z-index: 4; box-shadow: inset 0 0 0 1px rgba(0,0,0,.3); }
+    .txt-in { position: fixed; z-index: 11; background: rgba(0,0,0,.35); border: 1px dashed #fff; color: #fff; outline: none; font: 600 22px 'Segoe UI', sans-serif; padding: 2px 6px; min-width: 120px; }
+  </style>
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <canvas id="fg"></canvas>
+  <div id="lens"><canvas width="165" height="165"></canvas><div class="lbl"><span class="sw"></span><span class="txt"></span></div></div>
+  <script type="module" src="js/overlay.js"></script>
+</body>
+</html>

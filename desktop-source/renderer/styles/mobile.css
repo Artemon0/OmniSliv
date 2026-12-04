@@ -1,0 +1,310 @@
+/* OmniDesk на телефоне: оболочка (фон, верхняя панель, плавающее нижнее меню), главная, плеер и подгонка модулей ПК
+   под узкий экран. Цвета — переменные темы (theme.js + mobile-look.js): акцент, второй акцент, тёмная/светлая. */
+html, body.mobile { height: 100%; overflow: hidden; -webkit-tap-highlight-color: transparent; }
+body.mobile { font-size: 15px; background: var(--bg); overscroll-behavior: none; font-family: system-ui, 'Roboto', var(--font); --m-nav-h: 68px; }
+body.mobile button { -webkit-user-select: none; user-select: none; }
+
+/* ---------- фон: «сияние» из цветов акцента, градиент или обои ПК ---------- */
+.m-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; background: var(--bg); --b1: var(--accent); --b2: var(--accent-2); }
+.m-bg i { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .42; will-change: transform; }
+.m-bg .b1 { width: 80vw; height: 80vw; left: -25vw; top: -20vw; background: var(--b1); animation: m-drift1 22s ease-in-out infinite alternate; }
+.m-bg .b2 { width: 75vw; height: 75vw; right: -30vw; top: 35vh; background: var(--b2); animation: m-drift2 26s ease-in-out infinite alternate; }
+.m-bg .b3 { width: 60vw; height: 60vw; left: 5vw; bottom: -25vw; background: color-mix(in srgb, var(--b1) 50%, var(--b2)); opacity: .28; animation: m-drift1 30s ease-in-out infinite alternate-reverse; }
+:root[data-theme='light'] .m-bg i { opacity: .26; }
+:root[data-theme='light'] .m-bg .b3 { opacity: .18; }
+:root[data-mbg='gradient'] .m-bg { background: radial-gradient(120% 70% at 0% 0%, color-mix(in srgb, var(--b1) 38%, var(--bg)) 0%, transparent 60%), radial-gradient(110% 70% at 100% 100%, color-mix(in srgb, var(--b2) 34%, var(--bg)) 0%, transparent 60%), var(--bg); }
+:root[data-theme='light'][data-mbg='gradient'] .m-bg { background: radial-gradient(120% 70% at 0% 0%, color-mix(in srgb, var(--b1) 22%, var(--bg)) 0%, transparent 60%), radial-gradient(110% 70% at 100% 100%, color-mix(in srgb, var(--b2) 20%, var(--bg)) 0%, transparent 60%), var(--bg); }
+.m-bg-img { position: absolute; inset: -20px; background-size: cover; background-position: center; filter: blur(6px) saturate(1.1); }
+:root[data-mbg='image'] .m-bg::after { content: ''; position: absolute; inset: 0; background: color-mix(in srgb, var(--bg) 62%, transparent); }
+@keyframes m-drift1 { to { transform: translate(18vw, 12vh) scale(1.15); } }
+@keyframes m-drift2 { to { transform: translate(-16vw, -10vh) scale(.9); } }
+:root[data-hidden] .m-bg i { animation-play-state: paused; }
+
+/* ---------- каркас ---------- */
+.m-app { position: relative; z-index: 1; display: grid; grid-template-rows: auto 1fr; height: 100dvh; padding-top: env(safe-area-inset-top); }
+.m-top { position: relative; z-index: 5; display: flex; align-items: center; gap: 6px; height: 56px; padding: 0 12px 0 6px; transition: background .25s, box-shadow .25s; }
+.m-top.scrolled { background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: blur(18px) saturate(1.4); box-shadow: 0 1px 0 color-mix(in srgb, var(--border) 70%, transparent); }
+.m-back { width: 0; height: 42px; border: 0; border-radius: 14px; background: transparent; color: var(--text); display: flex; align-items: center; justify-content: center; overflow: hidden; opacity: 0; transition: width .22s ease, opacity .22s ease; flex: none; padding: 0; }
+.m-back.on { width: 42px; opacity: 1; }
+.m-back:active { background: color-mix(in srgb, var(--text) 10%, transparent); }
+.m-title { flex: 1; font-weight: 700; font-size: 20px; letter-spacing: -.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 8px; }
+body[data-tab='home'] .m-title { opacity: 0; } /* на главной — приветствие вместо заголовка */
+body[data-tab='home'] .m-top:not(.scrolled) { height: 14px; }
+.m-content { scrollbar-width: none; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; position: relative; padding-bottom: calc(var(--m-nav-h) + 22px + env(safe-area-inset-bottom)); }
+
+/* плавающее нижнее меню с «пилюлей» под активной вкладкой */
+.m-nav { position: fixed; z-index: 20; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); height: var(--m-nav-h); display: grid; grid-template-columns: repeat(5, 1fr);
+  border-radius: 24px; background: color-mix(in srgb, var(--bg-2) 80%, transparent); backdrop-filter: blur(22px) saturate(1.5);
+  border: 1px solid color-mix(in srgb, var(--border-2) 70%, transparent); box-shadow: 0 12px 36px rgba(0, 0, 0, .28); padding: 6px; --i: 0; }
+:root[data-theme='light'] .m-nav { box-shadow: 0 10px 30px rgba(30, 35, 60, .14); }
+.m-nav-pill { position: absolute; top: 6px; bottom: 6px; left: 6px; width: calc((100% - 12px) / 5); border-radius: 18px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 26%, transparent), color-mix(in srgb, var(--accent-2) 20%, transparent));
+  transform: translateX(calc(var(--i) * 100%)); transition: transform .32s cubic-bezier(.3, 1.3, .5, 1); }
+.m-nav button { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border: 0; background: transparent; color: var(--text-3); font: inherit; font-size: 11px; font-weight: 500; transition: color .2s; }
+.m-nav-ic { display: flex; transition: transform .25s cubic-bezier(.3, 1.4, .5, 1); }
+.m-nav button.active { color: var(--accent); }
+:root[data-theme='dark'] .m-nav button.active { color: color-mix(in srgb, var(--accent) 70%, #fff); }
+.m-nav button.active .m-nav-ic { transform: translateY(-1px) scale(1.12); }
+.m-nav button:active .m-nav-ic { transform: scale(.88); }
+
+/* ---------- общие элементы ---------- */
+.m-page { padding: 6px 16px 18px; display: flex; flex-direction: column; gap: 16px; }
+.m-block { display: flex; flex-direction: column; }
+.m-sec { font-size: 13px; font-weight: 650; color: var(--text-2); margin: 4px 4px 10px; line-height: 1.3; letter-spacing: .1px; }
+body.mobile .card { background: color-mix(in srgb, var(--panel) 84%, transparent); border-color: color-mix(in srgb, var(--border) 80%, transparent); border-radius: 20px; }
+:root[data-theme='light'] body.mobile .card { background: color-mix(in srgb, var(--panel) 92%, transparent); box-shadow: 0 2px 10px rgba(30, 35, 60, .05); }
+.m-ic { width: 46px; height: 46px; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex: none; color: #fff;
+  background: linear-gradient(140deg, var(--c1, var(--accent)), var(--c2, var(--accent-2))); box-shadow: 0 6px 16px -6px var(--c1, var(--accent)), inset 0 1px 0 rgba(255, 255, 255, .25); }
+.m-ic svg { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .18)); }
+.m-card .m-ic, .m-act .m-ic { width: 36px; height: 36px; border-radius: 12px; }
+.m-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+@media (max-width: 340px) { .m-grid { grid-template-columns: repeat(3, 1fr); } }
+.m-tile { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 7px; padding: 10px 2px 8px; border: 0; border-radius: 18px; background: transparent; color: var(--text);
+  font: inherit; font-size: 11.5px; text-align: center; animation: m-pop .38s cubic-bezier(.2, 1.2, .4, 1) both; animation-delay: var(--d, 0ms); transition: transform .12s, background .15s; }
+.m-tile:active { transform: scale(.93); background: color-mix(in srgb, var(--text) 7%, transparent); }
+.m-tile .m-ic { width: 52px; height: 52px; border-radius: 17px; }
+.m-tile-t { line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
+@keyframes m-pop { from { opacity: 0; transform: translateY(10px) scale(.9); } }
+@keyframes m-in { from { opacity: 0; transform: translateY(12px); } }
+.m-card { display: flex; flex-direction: column; gap: 10px; padding: 14px !important; }
+.m-card-h { display: flex; align-items: center; gap: 10px; font-size: 15.5px; }
+.m-inrow { display: flex; gap: 8px; align-items: center; }
+.m-inrow .input { flex: 1; min-width: 0; }
+.m-link { display: flex; align-items: center; gap: 8px; border: 0; background: transparent; color: var(--accent); font: inherit; font-size: 13.5px; padding: 2px 0; }
+.m-link svg:last-child { margin-left: auto; }
+body.mobile .input, body.mobile .select { border-radius: 14px; }
+body.mobile .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); border-color: transparent; }
+.m-search { display: flex; align-items: center; gap: 8px; padding: 0 14px; height: 48px; border-radius: 16px; background: color-mix(in srgb, var(--panel) 88%, transparent); border: 1px solid var(--border); color: var(--text-3); }
+.m-search .input { border: 0 !important; background: transparent !important; height: 100%; padding: 0; flex: 1; box-shadow: none !important; }
+.m-chips, .m-segs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
+.m-segs { margin: 0; padding: 0; flex-wrap: wrap; overflow: visible; }
+.m-chips::-webkit-scrollbar { display: none; }
+.m-chip { flex: none; height: 36px; padding: 0 15px; border-radius: 18px; border: 1px solid var(--border-2); background: color-mix(in srgb, var(--panel) 80%, transparent); color: var(--text-2); font: inherit; font-size: 13.5px; transition: all .2s; }
+.m-chip.active { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; border-color: transparent; box-shadow: 0 6px 16px -8px var(--accent); }
+.m-swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+.m-sw { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--c); display: flex; align-items: center; justify-content: center; color: #fff; box-shadow: 0 0 0 2px var(--bg), 0 0 0 2px transparent; transition: box-shadow .2s, transform .15s; }
+.m-sw.active { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--c); transform: scale(1.04); }
+.m-sw.pc { background: linear-gradient(135deg, var(--c), var(--accent-2)); }
+.m-optrow { display: flex; align-items: center; gap: 10px; }
+
+/* ---------- главная ---------- */
+.m-hello { padding: 0 4px; animation: m-in .4s ease both; }
+.m-hello-t { font-size: 28px; font-weight: 750; letter-spacing: -.5px; line-height: 1.15; }
+.m-hello-s { color: var(--text-2); font-size: 14px; margin-top: 2px; }
+.m-hero { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 16px; padding: 18px; border: 0; border-radius: 26px; color: #fff; text-align: left; font: inherit;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 18px 40px -18px var(--accent); animation: m-in .45s .05s ease both; }
+.m-hero::before { content: ''; position: absolute; width: 220px; height: 220px; right: -70px; top: -90px; border-radius: 50%; background: rgba(255, 255, 255, .14); }
+.m-hero::after { content: ''; position: absolute; width: 160px; height: 160px; left: -50px; bottom: -100px; border-radius: 50%; background: rgba(255, 255, 255, .08); }
+.m-hero:active { transform: scale(.985); }
+.m-hero > * { position: relative; z-index: 1; }
+.m-hero-top { display: flex; align-items: center; gap: 12px; }
+.m-hero-top b { font-size: 17px; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.m-hero-top .small { opacity: .85; }
+.m-hero-ic { width: 46px; height: 46px; border-radius: 15px; background: rgba(255, 255, 255, .2); display: flex; align-items: center; justify-content: center; flex: none; }
+.m-live { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 4px 10px; border-radius: 12px; background: rgba(0, 0, 0, .18); flex: none; }
+.m-live i { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0 rgba(74, 222, 128, .7); animation: m-ping 1.8s infinite; }
+@keyframes m-ping { 70% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0); } 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); } }
+.m-hero-bot { display: flex; align-items: center; gap: 14px; }
+.m-ring { position: relative; width: 62px; height: 62px; flex: none; }
+.m-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.m-ring circle { fill: none; stroke-width: 4.5; }
+.m-ring .rbg { stroke: rgba(255, 255, 255, .22); }
+.m-ring .rfg { stroke: #fff; stroke-linecap: round; stroke-dasharray: 113.1; stroke-dashoffset: 113.1; transition: stroke-dashoffset .8s ease; }
+.m-ring-v { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; }
+.m-ring-v b { font-size: 14px; }
+.m-ring-v small { font-size: 10px; opacity: .8; }
+.m-hero-up { margin-left: auto; text-align: right; display: flex; flex-direction: column; font-weight: 600; }
+.m-hero-up small { font-weight: 400; opacity: .8; font-size: 12px; }
+.m-upd { display: flex; align-items: center; gap: 12px; border-color: color-mix(in srgb, #22c55e 50%, var(--border)) !important; }
+.m-acts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.m-act { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 12px 6px 10px; border-radius: 18px; border: 1px solid color-mix(in srgb, var(--border) 80%, transparent); background: color-mix(in srgb, var(--panel) 84%, transparent);
+  color: var(--text); font: inherit; font-size: 12.5px; min-width: 0; transition: transform .12s; }
+.m-act span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.m-act:active { transform: scale(.95); }
+@media (max-width: 330px) { .m-acts { grid-template-columns: repeat(2, 1fr); } }
+
+/* мини-плеер на главной */
+.mm { position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 10px 12px !important; text-align: left; color: var(--text); font: inherit; overflow: hidden; width: 100%; animation: m-in .45s .1s ease both; }
+.mm.hidden { display: none; }
+.mm-cover { width: 52px; height: 52px; border-radius: 14px; overflow: hidden; flex: none; background: var(--panel-2); }
+.mm-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mm-cover .mp-ph { width: 100%; height: 100%; }
+.mm-t { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.mm-btn { width: 44px; height: 44px; border-radius: 50%; border: 0; background: transparent; color: var(--text); display: flex; align-items: center; justify-content: center; flex: none; }
+.mm-btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; box-shadow: 0 6px 16px -6px var(--accent); }
+.mm-btn:active { transform: scale(.9); }
+.mm-btn:disabled { opacity: .35; }
+.mm-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: color-mix(in srgb, var(--text) 8%, transparent); }
+.mm-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width 1s linear; }
+
+/* вкладка «Телефон» */
+.m-feats { display: flex; flex-direction: column; gap: 10px; }
+.m-feat { display: flex; align-items: center; gap: 14px; padding: 14px !important; color: var(--text); font: inherit; width: 100%; transition: transform .12s; }
+.m-feat:active { transform: scale(.98); }
+.m-clip { display: flex; flex-direction: column; gap: 6px; text-align: left; color: var(--text); font: inherit; padding: 12px 14px !important; width: 100%; }
+.m-clip:active { transform: scale(.98); }
+.m-clip-t { white-space: pre-wrap; word-break: break-word; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.m-clip-mine { padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--text) 5%, transparent); white-space: pre-wrap; word-break: break-word; }
+
+/* ---------- плеер ---------- */
+.mp { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 0 20px 20px; --mp-tint: var(--accent); }
+/* размытая обложка за всем экраном (слой между фоном и страницей), видна только на вкладке «Плеер» */
+.mp-backdrop { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .4s; }
+.mp-backdrop i { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(48px) saturate(1.5); }
+.mp-backdrop::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 35%, transparent), var(--bg) 80%); }
+body[data-tab='player'] .mp-backdrop.on { opacity: .6; }
+:root[data-theme='light'] body[data-tab='player'] .mp-backdrop.on { opacity: .4; }
+.mp-top { display: flex; justify-content: center; }
+.mp-src { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; height: 34px; padding: 0 14px; border-radius: 17px; border: 1px solid color-mix(in srgb, var(--border-2) 70%, transparent);
+  background: color-mix(in srgb, var(--panel) 70%, transparent); color: var(--text); font: inherit; font-size: 13px; backdrop-filter: blur(10px); }
+.mp-src img { width: 16px; height: 16px; border-radius: 4px; }
+.mp-src span { color: var(--text-3); }
+.mp-stage { position: relative; }
+.mp-art { width: min(78vw, 340px); aspect-ratio: 1; margin: 6px auto 0; border-radius: 26px; overflow: hidden; background: var(--panel-2);
+  box-shadow: 0 26px 60px -22px color-mix(in srgb, var(--mp-tint) 80%, #000), 0 0 0 1px color-mix(in srgb, var(--text) 6%, transparent);
+  transform: scale(.9); transition: transform .5s cubic-bezier(.3, 1.3, .5, 1), box-shadow .5s; }
+.mp-art.playing { transform: none; }
+.mp-art img { width: 100%; height: 100%; object-fit: cover; display: block; animation: m-in .4s ease both; }
+.mp-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #fff; background: linear-gradient(140deg, var(--accent), var(--accent-2)); }
+.mp-ph svg { opacity: .9; }
+.mp-kar { display: none; position: relative; height: 54vh; min-height: 300px; border-radius: 24px; overflow: hidden; background: #07080d; box-shadow: 0 20px 50px -20px #000; }
+.mp.kar-on .mp-art { display: none; }
+.mp.kar-on .mp-kar { display: block; animation: m-in .3s ease both; }
+.mp-kar .kar-bar { flex-wrap: wrap; row-gap: 4px; padding: 6px 8px; }
+.mp-kar .kar-status { flex: 1 1 100%; order: -1; font-size: 12px; }
+.mp-kar .kar-line { font-size: 23px !important; }
+.mp-kar .kar-bar .btn[title='Во весь экран'], .mp-kar .kar-bar > svg:first-child, .mp-kar .kar-bar > .grow { display: none; }
+.mp-kar .kar-bar { justify-content: space-between; }
+.mp-kar .kar-sync .btn { padding: 0 7px; }
+.mp-info { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+.mp-title { font-size: 21px; font-weight: 750; letter-spacing: -.3px; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mp-artist { color: var(--text-2); font-size: 15px; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mp.empty-src .mp-artist { white-space: normal; }
+.mp-round { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--border-2); background: color-mix(in srgb, var(--panel) 70%, transparent); color: var(--text); display: flex; align-items: center; justify-content: center; flex: none; transition: all .2s; }
+.mp-round.active { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; border-color: transparent; box-shadow: 0 8px 20px -8px var(--accent); }
+.mp.empty-src .mp-round, .mp.empty-src .mp-seek, .mp.empty-src .mp-vol, .mp.empty-src .mp-volhint { display: none; }
+/* ползунки: толстая дорожка с заливкой до значения (--p ставит paintRange) */
+.mp-range { -webkit-appearance: none; appearance: none; width: 100%; height: 30px; background: transparent; margin: 0; --p: 0%; }
+.mp-range::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--accent) 0, var(--accent-2) var(--p), color-mix(in srgb, var(--text) 14%, transparent) var(--p)); }
+.mp-range::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, .35); transition: transform .15s; }
+.mp-range:active::-webkit-slider-thumb { transform: scale(1.3); }
+.mp-range:disabled { opacity: .4; }
+.mp-times { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-3); font-variant-numeric: tabular-nums; margin-top: -4px; }
+.mp-ctl { display: flex; align-items: center; justify-content: space-between; padding: 0 4px; }
+.mp-b { width: 52px; height: 52px; border-radius: 50%; border: 0; background: transparent; color: var(--text); display: flex; align-items: center; justify-content: center; transition: transform .12s, background .15s; }
+.mp-b:active { transform: scale(.86); background: color-mix(in srgb, var(--text) 8%, transparent); }
+.mp-b:disabled { opacity: .3; }
+.mp-b.main { width: 76px; height: 76px; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 14px 30px -10px var(--accent); }
+.mp-b.main:active { background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+.mp-vol { display: flex; align-items: center; gap: 10px; }
+.mp-ic { width: 40px; height: 40px; border-radius: 50%; border: 0; background: transparent; color: var(--text-2); display: flex; align-items: center; justify-content: center; flex: none; }
+.mp-ic:active { background: color-mix(in srgb, var(--text) 10%, transparent); }
+.mp-pct { width: 44px; text-align: right; font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; flex: none; }
+.mp-volhint { text-align: center; margin-top: -10px; }
+.mp-list { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.mp-list:empty { display: none; }
+.mp-row { display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 8px; border-radius: 18px; background: color-mix(in srgb, var(--panel) 75%, transparent); border: 1px solid transparent; transition: transform .12s; }
+.mp-row:active { transform: scale(.98); }
+.mp-row.active { border-color: color-mix(in srgb, var(--accent) 60%, transparent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); }
+.mp-row-cover { width: 46px; height: 46px; border-radius: 12px; overflow: hidden; flex: none; }
+.mp-row-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mp-row b { display: block; font-size: 14px; }
+
+/* ---------- выбор файлов на ПК (окно снизу) ---------- */
+body.mobile .modal.m-sheet { max-height: 86dvh; }
+.m-pick { display: flex; flex-direction: column; gap: 8px; height: min(64dvh, 560px); }
+.m-pick-path { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); min-height: 32px; }
+.m-pick-list { flex: 1; overflow-y: auto; margin: 0 -6px; padding: 0 6px; }
+.m-pick-list .m-sec { margin-top: 10px; }
+.m-pick-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 8px; border: 0; border-radius: 12px; background: transparent; color: var(--text); font: inherit; text-align: left; }
+.m-pick-row:active { background: color-mix(in srgb, var(--text) 8%, transparent); }
+.m-pick-row.sel { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--text); }
+.m-pick-row.sel > svg { color: var(--accent); }
+.m-pick-ic { width: 38px; height: 38px; border-radius: 11px; display: flex; align-items: center; justify-content: center; flex: none; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+.m-pick-t { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.m-pick-t b { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.m-pick-t small { color: var(--text-3); font-size: 12px; }
+.m-pick-foot { display: flex; align-items: center; gap: 10px; }
+.m-pick-foot:empty { display: none; }
+
+/* ---------- анимации переходов ---------- */
+body.mobile .module.active { animation: m-in .28s cubic-bezier(.2, .9, .3, 1) both !important; opacity: 1 !important; }
+body.mobile .modal-back { animation: m-fade .2s ease both; }
+body.mobile .modal { border-radius: 26px 26px 0 0 !important; animation: m-up .3s cubic-bezier(.2, .9, .3, 1) both; margin-bottom: 0; padding-bottom: env(safe-area-inset-bottom); }
+@keyframes m-fade { from { opacity: 0; } }
+@keyframes m-up { from { transform: translateY(40%); opacity: .4; } }
+/* на ПК анимации стоят, пока окно без фокуса (app.css, html.win-blur); у WebView фокус бывает «не у страницы» —
+   тогда анимации появления застыли бы на прозрачности. На телефоне пауза — только когда приложение свёрнуто. */
+html.win-blur:not([data-hidden]) body.mobile *, html.win-blur:not([data-hidden]) body.mobile *::before, html.win-blur:not([data-hidden]) body.mobile *::after { animation-play-state: running !important; }
+@media (prefers-reduced-motion: reduce) { body.mobile *, .m-bg i { animation: none !important; transition: none !important; } }
+
+/* ---------- модули ПК на узком экране ---------- */
+body.mobile .module { display: none; }
+body.mobile .module.active { display: block; }
+body.mobile .module .page, body.mobile .module > div { max-width: 100%; }
+body.mobile .page { padding: 12px !important; }
+body.mobile .page-head { flex-wrap: wrap; gap: 8px; }
+body.mobile .page-head h1 { font-size: 19px; }
+body.mobile .page-head .actions { width: 100%; overflow-x: auto; flex-wrap: nowrap; }
+body.mobile .grid, body.mobile .grid.c2, body.mobile .grid.c3, body.mobile .grid.c4, body.mobile .grid2 { grid-template-columns: 1fr !important; }
+body.mobile [style*="grid-column: span 2"], body.mobile [style*="gridColumn"] { grid-column: auto !important; }
+body.mobile .card { padding: 12px; }
+body.mobile .row { flex-wrap: wrap; }
+body.mobile .set-row { flex-wrap: wrap; gap: 8px; }
+body.mobile .tabs { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+body.mobile .tabs .tab { white-space: nowrap; flex: none; }
+body.mobile table { display: block; overflow-x: auto; max-width: 100%; }
+body.mobile .btn { min-height: 38px; }
+body.mobile .btn.sm { min-height: 34px; }
+body.mobile .input, body.mobile select, body.mobile textarea { font-size: 16px; } /* иначе браузер увеличивает страницу при вводе */
+body.mobile .modal { width: calc(100vw - 20px) !important; max-width: none !important; max-height: calc(100dvh - 40px); }
+body.mobile .modal-back { align-items: flex-end; }
+body.mobile .toasts { left: 10px; right: 10px; bottom: calc(var(--m-nav-h) + 22px + env(safe-area-inset-bottom)); }
+body.mobile .toast { max-width: none; }
+body.mobile .ctxmenu { max-width: calc(100vw - 20px); }
+/* модули на весь экран (проводник и т.п.): столбцы — друг под другом */
+body.mobile .module.full { height: auto; }
+body.mobile .dc { grid-template-columns: 1fr !important; }
+body.mobile .dc-side { max-height: 40vh; overflow: auto; border-right: 0; border-bottom: 1px solid var(--border); }
+body.mobile .module { padding: 0; }
+body.mobile .module:not(.m-tab) { padding: 4px 12px 24px; }
+body.mobile .module.full { padding: 0 !important; }
+/* сетки «колонка + область» из модулей ПК — в столбик (mobile.js → adaptLayout) */
+body.mobile .m-stack { display: flex !important; flex-direction: column; gap: 10px; min-height: 0; }
+body.mobile .m-stack > * { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
+body.mobile .m-stack > .m-side { max-height: 42vh; overflow: auto; flex: none; border-right: 0 !important; border-bottom: 1px solid var(--border); }
+/* полноэкранные модули (мессенджер, ИИ, проводник): ровно экран, список сверху, чат/файлы — под ним со своей прокруткой.
+   Раньше раскладка вырастала выше экрана, а прокрутка у модуля выключена — страница «замирала». */
+body.mobile .module.full.active { display: flex !important; flex-direction: column; overflow: hidden; height: 100%; }
+body.mobile .module.full > * { flex: 1; min-height: 0; }
+body.mobile .module.full .m-stack { gap: 0; height: 100%; }
+body.mobile .module.full .m-stack > .m-side { max-height: 32%; }
+body.mobile .module.full .m-stack > :not(.m-side) { flex: 1 1 auto; min-height: 0; }
+/* строки фиксированной ширины, вылезающие за экран (mobile.js → m-wrap) */
+body.mobile .m-wrap { flex-wrap: wrap !important; }
+body.mobile .m-wrap > * { min-width: 0 !important; max-width: 100% !important; }
+body.mobile .module:not(.full) { overflow-x: hidden; }
+/* графики: касание показывает значение, палец вдоль графика двигает отметку, вертикально — прокрутка */
+body.mobile svg.spark.has-hover { touch-action: pan-y; }
+
+/* ---------- галерея и файлы телефона ---------- */
+.m-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 3px; margin: 0 -10px; }
+.m-gcell { position: relative; aspect-ratio: 1; background: var(--panel); overflow: hidden; -webkit-user-select: none; user-select: none; }
+.m-gcell img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.m-gcell.sel { outline: 3px solid var(--accent); outline-offset: -3px; }
+.m-gcell.sel img { opacity: .75; }
+.m-gdur { position: absolute; right: 4px; bottom: 4px; font-size: 11px; padding: 1px 5px; border-radius: 6px; background: rgba(0,0,0,.6); color: #fff; }
+.m-gcheck { position: absolute; top: 4px; right: 4px; color: #fff; filter: drop-shadow(0 0 2px rgba(0,0,0,.8)); }
+.m-viewer { position: fixed; inset: 0; z-index: 8000; background: #000; display: flex; flex-direction: column; }
+.m-viewer img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+.m-viewer-bar { display: flex; gap: 6px; align-items: center; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(20,22,30,.95); color: #fff; }
+.m-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.m-crumbs button { border: 0; background: var(--panel); color: var(--text); padding: 6px 10px; border-radius: 8px; font: inherit; font-size: 13px; display: flex; gap: 6px; align-items: center; }
+.m-flist { padding: 4px 0; }
+.m-frow { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-bottom: 1px solid var(--border); -webkit-user-select: none; user-select: none; }
+.m-frow:last-child { border-bottom: 0; }
+.m-frow:active { background: var(--panel-2); }
+.m-frow.sel { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+.m-fic { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--panel-2); color: var(--accent); flex: none; }
+.m-fthumb { width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex: none; }
+.m-sendbox { position: fixed; left: 10px; right: 10px; bottom: calc(var(--m-nav-h) + 22px + env(safe-area-inset-bottom)); z-index: 7000; box-shadow: 0 8px 28px rgba(0,0,0,.45); }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src * data: file:; connect-src http://127.0.0.1:* ws://127.0.0.1:*;" />
+  <title>Буфер обмена — OmniDesk</title>
+  <link rel="stylesheet" href="styles/app.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <style>
+    /* Под окном — размытие Windows (Acrylic): фон страницы полупрозрачный, чтобы его было видно. */
+    html, body { height: 100%; margin: 0; overflow: hidden; background: transparent !important; }
+    .cp { height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; color: var(--text);
+      background: color-mix(in srgb, var(--bg, #12141b) 62%, transparent); border: 1px solid color-mix(in srgb, var(--border-2, #333a4d) 70%, transparent); border-radius: 12px; overflow: hidden; }
+    .cp-head { display: flex; align-items: center; gap: 8px; padding: 12px 12px 6px; }
+    .cp-head svg { width: 16px; height: 16px; color: var(--accent); flex: none; }
+    .cp-search { flex: 1; min-width: 0; background: color-mix(in srgb, var(--input) 80%, transparent); border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 7px 10px; font: inherit; font-size: 13px; outline: none; }
+    .cp-search:focus { border-color: var(--accent); }
+    .cp-filters { display: flex; align-items: center; gap: 6px; padding: 2px 12px 4px; }
+    .cp-chips { display: flex; gap: 4px; flex-wrap: wrap; flex: 1; min-width: 0; }
+    .cp-chip, .cp-kind { border: 1px solid var(--border); background: color-mix(in srgb, var(--panel) 70%, transparent); color: var(--text-2); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 12px; cursor: pointer; white-space: nowrap; }
+    .cp-chip:hover, .cp-kind:hover { color: var(--text); border-color: var(--border-2); }
+    .cp-chip.on, .cp-kind.on { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, transparent); }
+    .cp-date { background: color-mix(in srgb, var(--input) 80%, transparent); border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 3px 6px; font: inherit; font-size: 12px; color-scheme: dark; }
+    [data-theme="light"] .cp-date { color-scheme: light; }
+    .cp-kinds { display: flex; gap: 4px; padding: 2px 12px 6px; flex-wrap: wrap; }
+    .cp-kind { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; }
+    .cp-kind svg { width: 12px; height: 12px; }
+    .cp-list { flex: 1; overflow-y: auto; padding: 2px 8px 8px; display: flex; flex-direction: column; gap: 4px; }
+    .cp-day { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--text-3); padding: 8px 4px 2px; }
+    .cp-item { display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px; border-radius: 9px; background: color-mix(in srgb, var(--panel) 72%, transparent); border: 1px solid transparent; cursor: pointer; }
+    .cp-item.sel { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--panel)); }
+    .cp-num { font-size: 11px; color: var(--text-3); width: 12px; flex: none; padding-top: 2px; }
+    .cp-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+    .cp-text { font-size: 13px; line-height: 1.35; white-space: pre-wrap; word-break: break-word; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .cp-meta { font-size: 11px; color: var(--text-3); }
+    /* картинка: превью во всю ширину (верх скриншота — обычно там видно, что это), размер и текст с неё */
+    .cp-imgbox { display: flex; flex-direction: column; gap: 4px; }
+    .cp-thumb { position: relative; display: inline-block; max-width: 100%; vertical-align: top; }
+    /* свои пропорции: без растяжения и обрезки; маленькая — в натуральную величину, большая — уменьшена под ширину */
+    .cp-thumb img { display: block; width: auto; height: auto; max-width: 100%; max-height: 240px; border-radius: 6px; image-rendering: auto; }
+    .cp-zoom { position: absolute; right: 6px; top: 6px; width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--border-2); background: color-mix(in srgb, var(--bg) 80%, transparent); color: var(--text); display: grid; place-items: center; cursor: pointer; opacity: 0; transition: opacity .12s; }
+    .cp-zoom svg { width: 15px; height: 15px; }
+    .cp-item:hover .cp-zoom, .cp-item.sel .cp-zoom { opacity: 1; }
+    .cp-ocr { font-size: 12px; line-height: 1.35; color: var(--text-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
+    .cp-ocr.none { color: var(--text-3); font-style: italic; }
+    .cp { position: relative; }
+    .cp-view { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; gap: 8px; padding: 10px; background: color-mix(in srgb, var(--bg, #12141b) 92%, transparent); }
+    .cp-view[hidden] { display: none; }
+    .cp-view-bar { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
+    .cp-view-bar .grow { flex: 1; }
+    .cp-view-img { flex: 1; min-height: 0; overflow: auto; border-radius: 8px; background: #0008; display: grid; place-items: center; }
+    .cp-view-img img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; display: block; }
+    .cp-view-img.full { place-items: start; }
+    .cp-view-img.full img { max-width: none; max-height: none; cursor: zoom-out; }
+    .cp-view-text { max-height: 30%; overflow: auto; font-size: 12px; line-height: 1.4; white-space: pre-wrap; color: var(--text-2); background: color-mix(in srgb, var(--panel) 70%, transparent); border-radius: 8px; padding: 8px 10px; user-select: text; }
+    .cp-view-text.none { color: var(--text-3); font-style: italic; }
+    .cp-pin { color: var(--accent); flex: none; }
+    .cp-pin svg { width: 13px; height: 13px; }
+    .cp-foot { font-size: 11px; color: var(--text-3); padding: 6px 12px 9px; border-top: 1px solid var(--border); display: flex; gap: 10px; flex-wrap: wrap; }
+    .cp-empty { padding: 24px; text-align: center; color: var(--text-3); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="cp" id="cp"></div>
+  <script type="module" src="js/clip-popup.js"></script>
+</body>
+</html>

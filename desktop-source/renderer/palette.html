@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src * data:; connect-src http://127.0.0.1:* ws://127.0.0.1:*;" />
+  <title>OmniDesk — команды</title>
+  <link rel="stylesheet" href="styles/app.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <script src="../node_modules/marked/lib/marked.umd.js"></script>
+  <style>
+    html, body { background: transparent !important; }
+    body { padding: 8px; }
+    .pal { background: var(--panel); border: 1px solid var(--border-2); border-radius: 16px; box-shadow: 0 16px 50px rgba(0,0,0,.45); overflow: hidden; }
+    .pal-input { display: flex; align-items: center; gap: 10px; padding: 0 16px; height: 58px; }
+    .pal-input svg { width: 20px; height: 20px; color: var(--accent); flex: none; }
+    .pal-input input { flex: 1; border: 0; outline: none; background: transparent; font-size: 19px; color: var(--text); }
+    .pal-list { border-top: 1px solid var(--border); max-height: 360px; overflow: auto; padding: 6px; }
+    .pal-item { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+    .pal-item.active { background: var(--accent-soft); }
+    .pal-item svg { width: 18px; height: 18px; color: var(--text-2); flex: none; }
+    .pal-item .t { font-size: 14px; } .pal-item .s { font-size: 12px; color: var(--text-3); }
+    .pal-item .k { margin-left: auto; font-size: 11px; color: var(--text-3); white-space: nowrap; }
+    .pal-answer { border-top: 1px solid var(--border); padding: 12px 18px; max-height: 380px; overflow: auto; font-size: 14px; }
+    .pal-foot { display: flex; gap: 14px; padding: 6px 14px; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-3); }
+    .pal-foot:empty { display: none; }
+  </style>
+</head>
+<body>
+  <div class="pal" id="pal"></div>
+  <script type="module" src="js/palette.js"></script>
+</body>
+</html>

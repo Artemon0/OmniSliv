@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src * data: file:; connect-src http://127.0.0.1:* ws://127.0.0.1:*;" />
+  <title>Перевод с экрана — OmniDesk</title>
+  <link rel="stylesheet" href="styles/app.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: var(--bg, #0e1017); color: var(--text, #f1f3f9); }
+    .oc { display: grid; grid-template-rows: auto 1fr auto; height: 100vh; border: 1px solid var(--border); border-radius: 10px; box-sizing: border-box; overflow: hidden; }
+    .oc-head { -webkit-app-region: drag; display: flex; align-items: center; gap: 6px; padding: 6px 6px 6px 10px; background: var(--bg-2, #12141b); border-bottom: 1px solid var(--border); font-size: 12.5px; font-weight: 600; }
+    .oc-head svg { width: 15px; height: 15px; color: var(--accent); flex: none; }
+    .oc-head .grow { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .oc-head select, .oc-head button { -webkit-app-region: no-drag; }
+    .oc-head select { background: var(--input); color: var(--text); border: 1px solid var(--border); border-radius: 6px; font-size: 12px; padding: 2px 4px; max-width: 120px; }
+    .oc-btn { width: 26px; height: 26px; border-radius: 6px; border: 0; background: transparent; color: var(--text-2); display: grid; place-items: center; cursor: pointer; }
+    .oc-btn:hover { background: var(--hover); color: var(--text); }
+    .oc-btn.on { color: var(--accent); }
+    .oc-btn svg { width: 15px; height: 15px; color: inherit; }
+    .oc-body { overflow: auto; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; user-select: text; }
+    .oc-tr { font-size: 15px; line-height: 1.45; white-space: pre-wrap; }
+    .oc-src { font-size: 12.5px; color: var(--text-3); white-space: pre-wrap; border-top: 1px dashed var(--border); padding-top: 8px; }
+    .oc-foot { font-size: 11px; color: var(--text-3); padding: 4px 10px 6px; display: flex; gap: 8px; align-items: center; }
+    .oc-foot .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-3); }
+    .oc-foot .dot.live { background: #3fb950; animation: oc-pulse 1.6s infinite; }
+    @keyframes oc-pulse { 50% { opacity: .35; } }
+  </style>
+</head>
+<body>
+  <div class="oc" id="oc"></div>
+  <script type="module" src="js/ocr.js"></script>
+</body>
+</html>

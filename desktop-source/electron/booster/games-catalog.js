@@ -1,0 +1,41 @@
+// Каталог онлайн-игр: какие процессы пускать через сервер и как игру найти/запустить.
+// exe     — имена процессов, у которых sing-box перехватывает трафик (регистр важен);
+// steam   — appid в Steam; epic — AppName в Epic; riot — продукт Riot Client;
+// program — регулярка по названию в «Установка и удаление программ» (для остальных лаунчеров).
+// genre: shooter | moba | br | survival | action | sport | mmo
+module.exports = [
+  { id: 'cs2', name: 'Counter-Strike 2', dev: 'Valve', genre: 'shooter', exe: ['cs2.exe'], steam: 730 },
+  { id: 'dota2', name: 'Dota 2', dev: 'Valve', genre: 'moba', exe: ['dota2.exe'], steam: 570 },
+  { id: 'valorant', name: 'VALORANT', dev: 'Riot Games', genre: 'shooter', exe: ['VALORANT-Win64-Shipping.exe', 'VALORANT.exe'], riot: 'valorant', program: '^VALORANT$' },
+  { id: 'lol', name: 'League of Legends', dev: 'Riot Games', genre: 'moba', exe: ['League of Legends.exe', 'LeagueClient.exe', 'LeagueClientUx.exe'], riot: 'league_of_legends', program: '^League of Legends$' },
+  { id: 'apex', name: 'Apex Legends', dev: 'Respawn', genre: 'br', exe: ['r5apex.exe', 'r5apex_dx12.exe'], steam: 1172470 },
+  { id: 'pubg', name: 'PUBG: BATTLEGROUNDS', dev: 'KRAFTON', genre: 'br', exe: ['TslGame.exe'], steam: 578080 },
+  { id: 'fortnite', name: 'Fortnite', dev: 'Epic Games', genre: 'br', exe: ['FortniteClient-Win64-Shipping.exe'], epic: 'Fortnite' },
+  { id: 'deadlock', name: 'Deadlock', dev: 'Valve', genre: 'moba', exe: ['deadlock.exe'], steam: 1422450 },
+  { id: 'r6', name: 'Rainbow Six Siege', dev: 'Ubisoft', genre: 'shooter', exe: ['RainbowSix.exe', 'RainbowSix_Vulkan.exe', 'RainbowSix_BE.exe'], steam: 359550, program: 'Rainbow Six Siege' },
+  { id: 'rust', name: 'Rust', dev: 'Facepunch', genre: 'survival', exe: ['RustClient.exe'], steam: 252490 },
+  { id: 'tarkov', name: 'Escape from Tarkov', dev: 'Battlestate Games', genre: 'shooter', exe: ['EscapeFromTarkov.exe'], program: 'Escape From Tarkov' },
+  { id: 'naraka', name: 'NARAKA: BLADEPOINT', dev: '24 Entertainment', genre: 'action', exe: ['NarakaBladepoint.exe'], steam: 1203220 },
+  { id: 'marvel', name: 'Marvel Rivals', dev: 'NetEase', genre: 'shooter', exe: ['Marvel-Win64-Shipping.exe'], steam: 2767030 },
+  { id: 'ow2', name: 'Overwatch 2', dev: 'Blizzard', genre: 'shooter', exe: ['Overwatch.exe'], steam: 2357570, program: '^Overwatch' },
+  { id: 'thefinals', name: 'THE FINALS', dev: 'Embark Studios', genre: 'shooter', exe: ['Discovery.exe'], steam: 2073850 },
+  { id: 'dbd', name: 'Dead by Daylight', dev: 'Behaviour', genre: 'action', exe: ['DeadByDaylight-Win64-Shipping.exe'], steam: 381210 },
+  { id: 'destiny2', name: 'Destiny 2', dev: 'Bungie', genre: 'shooter', exe: ['destiny2.exe'], steam: 1085660 },
+  { id: 'warframe', name: 'Warframe', dev: 'Digital Extremes', genre: 'action', exe: ['Warframe.x64.exe'], steam: 230410, program: '^Warframe$' },
+  { id: 'gta5', name: 'GTA V Online', dev: 'Rockstar Games', genre: 'action', exe: ['GTA5.exe', 'GTA5_Enhanced.exe'], steam: 271590, program: 'Grand Theft Auto V' },
+  { id: 'rocket', name: 'Rocket League', dev: 'Psyonix', genre: 'sport', exe: ['RocketLeague.exe'], steam: 252950, epic: 'Sugar' },
+  { id: 'tf2', name: 'Team Fortress 2', dev: 'Valve', genre: 'shooter', exe: ['tf_win64.exe', 'tf.exe'], steam: 440 },
+  { id: 'cod', name: 'Call of Duty', dev: 'Activision', genre: 'shooter', exe: ['cod.exe'], steam: 1938090, program: '^Call of Duty' },
+  { id: 'bf2042', name: 'Battlefield 2042', dev: 'DICE', genre: 'shooter', exe: ['BF2042.exe'], steam: 1517290 },
+  { id: 'halo', name: 'Halo Infinite', dev: 'Halo Studios', genre: 'shooter', exe: ['HaloInfinite.exe'], steam: 1240440 },
+  { id: 'helldivers2', name: 'HELLDIVERS 2', dev: 'Arrowhead', genre: 'shooter', exe: ['helldivers2.exe'], steam: 553850 },
+  { id: 'hunt', name: 'Hunt: Showdown 1896', dev: 'Crytek', genre: 'shooter', exe: ['HuntGame.exe'], steam: 594650 },
+  { id: 'warthunder', name: 'War Thunder', dev: 'Gaijin', genre: 'action', exe: ['aces.exe'], steam: 236390, program: '^War Thunder' },
+  { id: 'wot', name: 'Мир танков', dev: 'Lesta Games', genre: 'action', exe: ['WorldOfTanks.exe'], program: 'Мир танков|World of Tanks' },
+  { id: 'poe', name: 'Path of Exile', dev: 'Grinding Gear', genre: 'mmo', exe: ['PathOfExileSteam.exe', 'PathOfExile_x64Steam.exe', 'PathOfExile.exe', 'PathOfExile_x64.exe'], steam: 238960, program: '^Path of Exile$' },
+  { id: 'lostark', name: 'Lost Ark', dev: 'Smilegate', genre: 'mmo', exe: ['LOSTARK.exe'], steam: 1599340 },
+  { id: 'albion', name: 'Albion Online', dev: 'Sandbox Interactive', genre: 'mmo', exe: ['Albion-Online.exe'], steam: 761890, program: 'Albion Online' },
+  { id: 'genshin', name: 'Genshin Impact', dev: 'HoYoverse', genre: 'action', exe: ['GenshinImpact.exe', 'YuanShen.exe'], program: '^Genshin Impact' },
+  { id: 'roblox', name: 'Roblox', dev: 'Roblox', genre: 'action', exe: ['RobloxPlayerBeta.exe'], program: '^Roblox Player' },
+  { id: 'brawlhalla', name: 'Brawlhalla', dev: 'Blue Mammoth', genre: 'action', exe: ['Brawlhalla.exe'], steam: 291550 },
+];

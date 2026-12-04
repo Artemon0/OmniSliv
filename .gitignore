@@ -1,0 +1,28 @@
+# IDE and local build outputs
+.vs/
+.idea/
+*.user
+*.suo
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+node_modules/
+
+# Local configuration and generated distributions
+.env
+.env.*
+!.env.example
+*.local.json
+*.log
+/portable/
+
+# Credentials, signing materials and local settings
+*.pfx
+*.p12
+*.key
+*.pem
+*.keystore
+*.jks
+/server.local.json

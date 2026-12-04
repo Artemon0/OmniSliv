@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src * data: file:; connect-src http://127.0.0.1:* ws://127.0.0.1:*;" />
+  <title>OmniDesk</title>
+  <link rel="stylesheet" href="styles/app.css" />
+  <link rel="stylesheet" href="styles/modules.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: var(--bg, #0e1017);
+      color: var(--text, #f1f3f9);
+      font-family: var(--font, 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif);
+    }
+    .st-app {
+      display: grid;
+      grid-template-rows: 40px 1fr;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+    }
+    .titlebar {
+      -webkit-app-region: drag;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      /* Резервируем 150px справа под системные кнопки Windows (—, ▢, ✕) */
+      padding: 0 150px 0 14px;
+      background: var(--bg-2, #12141b);
+      border-bottom: 1px solid var(--border);
+      height: 40px;
+      user-select: none;
+      box-sizing: border-box;
+      width: 100%;
+      overflow: hidden;
+    }
+    .titlebar .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: .2px;
+      min-width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex-shrink: 1;
+    }
+    .titlebar .brand svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent);
+      flex: none;
+    }
+    .titlebar .brand span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .titlebar .status {
+      -webkit-app-region: no-drag;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+    .btn-pin {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 7px;
+      font-size: 11.5px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text-2);
+      cursor: pointer;
+      transition: all var(--t);
+      -webkit-app-region: no-drag;
+      flex-shrink: 0;
+    }
+    .btn-pin:hover {
+      background: var(--hover);
+      color: var(--text);
+      border-color: var(--border-2);
+    }
+    .btn-pin.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* В отдельных окнах скрываем индикатор стримера из заголовка (он занимает 160px и накладывается на кнопки) */
+    .st-app .sx-badge {
+      display: none !important;
+    }
+
+    .st-body {
+      min-height: 0;
+      min-width: 0;
+      position: relative;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 12px 14px 18px;
+      box-sizing: border-box;
+    }
+    /* Для полноэкранных модулей (full: true: проводник, заметки, плеер, просмотр) */
+    .st-app.is-full .st-body {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .st-app.is-full .st-body > * {
+      flex: 1;
+      min-height: 0;
+      height: 100%;
+    }
+
+    /* Скрываем дублирующийся большой заголовок h1/sub (название уже в шапке окна),
+       но сохраняем действия (кнопки, вкладки, переключатели) */
+    .st-body .page-head {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .st-body .page-head > h1,
+    .st-body .page-head > .sub {
+      display: none !important;
+    }
+    .st-body .page-head .actions {
+      margin: 0;
+      display: flex;
+      gap: 6px;
+    }
+    .st-body .page-head .seg {
+      max-width: 100%;
+    }
+    .st-body .page-head .seg button {
+      padding: 3px 8px;
+      font-size: 11.5px;
+    }
+    .st-body .page-head:empty {
+      display: none !important;
+    }
+
+    /* Специфика калькулятора в отдельном окне: идеальное заполнение без обрезания кнопок */
+    .st-app[data-module="calculator"] .st-body {
+      padding: 8px 12px 16px !important;
+      overflow-x: hidden !important;
+      overflow-y: auto !important;
+    }
+    .st-app[data-module="calculator"] .calc-layout {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 8px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .st-app[data-module="calculator"] .col {
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+      gap: 8px !important;
+    }
+    .st-app[data-module="calculator"] .card {
+      padding: 10px 12px !important;
+      border-radius: 12px !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .st-app[data-module="calculator"] .calc-display {
+      padding: 10px 12px !important;
+      gap: 4px !important;
+    }
+    .st-app[data-module="calculator"] .calc-input {
+      height: 42px !important;
+      font-size: 19px !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .st-app[data-module="calculator"] .calc-result {
+      font-size: 32px !important;
+      line-height: 1.1 !important;
+      padding: 2px 0 0 !important;
+    }
+    .st-app[data-module="calculator"] .calc-keys {
+      display: grid !important;
+      grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+      gap: 5px !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .st-app[data-module="calculator"] .calc-key {
+      min-width: 0 !important;
+      width: 100% !important;
+      height: 42px !important;
+      font-size: 15px !important;
+      border-radius: 8px !important;
+      box-sizing: border-box !important;
+      padding: 0 !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      overflow: hidden !important;
+    }
+    .st-app[data-module="calculator"] .calc-key.fn {
+      font-size: 13px !important;
+    }
+    .st-app[data-module="calculator"] .calc-key.tall {
+      grid-row: span 2 !important;
+      height: 100% !important;
+      min-height: 89px !important;
+    }
+    .st-app[data-module="calculator"] .calc-key.wide {
+      grid-column: span 2 !important;
+    }
+    .st-app[data-module="calculator"] .calc-history {
+      max-height: 220px !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="st-app" id="stApp">
+    <header class="titlebar">
+      <div class="brand" id="stBrand">
+        <i data-lucide="layout-grid" id="stIcon"></i>
+        <span id="stTitleText">OmniDesk</span>
+      </div>
+      <div class="status">
+        <button class="btn-pin" id="btnPin" title="Закрепить поверх всех окон" aria-label="Закрепить поверх всех окон">
+          <i data-lucide="pin" style="width: 13px; height: 13px;"></i>
+          <span id="pinText">Закрепить</span>
+        </button>
+      </div>
+    </header>
+    <main class="st-body" id="stBody"></main>
+  </div>
+  <div class="toasts" id="toasts"></div>
+  <script type="module" src="js/standalone.js"></script>
+</body>
+</html>

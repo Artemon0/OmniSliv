@@ -1,0 +1,182 @@
+/* Виджеты «Умных часов»: часы, таймер, секундомер. Подключается в окне виджета и в главном окне (предпросмотр). */
+
+/* Оформление виджета (переменные задаёт applyLook) */
+.wlook { --w-font: 'Segoe UI', sans-serif; --w-scale: 1; --w-color: #f2f4fa; --w-accent: #7c5cff; --w-bg: rgba(18, 20, 27, .82); --w-radius: 16px;
+  font-family: var(--w-font); color: var(--w-color); background: var(--w-bg); border-radius: var(--w-radius); font-size: calc(14px * var(--w-scale)); }
+.wlook.w-border { border: 1px solid color-mix(in srgb, var(--w-color) 16%, transparent); }
+.wlook.w-shadow { box-shadow: 0 8px 26px rgba(0, 0, 0, .35); }
+.wlook.w-glass { backdrop-filter: blur(14px) saturate(1.2); }
+.wlook.w-clear { backdrop-filter: none; text-shadow: 0 1px 2px rgba(0, 0, 0, .85), 0 0 10px rgba(0, 0, 0, .45); }
+.wlook.w-clear .cf-analog { filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .8)); }
+
+/* Циферблат */
+.cf { display: inline-flex; gap: 1.4em; padding: .9em 1.3em; align-items: stretch; }
+.cf-column { flex-direction: column; gap: .8em; }
+.cf-cell { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15em; min-width: 0; }
+.cf-label { font-size: .78em; letter-spacing: .08em; text-transform: uppercase; opacity: .7; white-space: nowrap; }
+.cf-time { font-size: 3.1em; font-weight: 650; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cf-date { font-size: .9em; opacity: .72; white-space: nowrap; }
+.cf-date::first-letter { text-transform: uppercase; }
+.cf-multi .cf-time { font-size: 2.3em; }
+.cf-minimal .cf-time { font-weight: 300; font-size: 3.6em; letter-spacing: 0; }
+.cf-minimal .cf-label { opacity: .55; }
+.cf-bold .cf-time { font-size: 4.4em; font-weight: 800; letter-spacing: -.04em; color: var(--w-color); }
+.cf-bold .cf-date { font-size: 1em; color: var(--w-accent); opacity: 1; font-weight: 600; }
+.cf-bold .cf-cell { align-items: flex-start; }
+.cf-analog .cf-cell { gap: .4em; }
+.cf-analog svg { width: calc(9em); height: calc(9em); overflow: visible; }
+.cf-multi.cf-analog svg { width: 7em; height: 7em; }
+.cf-rim { fill: color-mix(in srgb, var(--w-color) 5%, transparent); stroke: color-mix(in srgb, var(--w-color) 25%, transparent); stroke-width: 1.2; }
+.cf-tick { stroke: var(--w-color); stroke-width: .7; opacity: .35; }
+.cf-tick-l { stroke: var(--w-color); stroke-width: 1.8; stroke-linecap: round; opacity: .85; }
+.cf-num { fill: var(--w-color); font-size: 8px; text-anchor: middle; font-weight: 600; opacity: .85; font-family: var(--w-font); }
+.cf-h { stroke: var(--w-color); stroke-width: 3.6; stroke-linecap: round; }
+.cf-m { stroke: var(--w-color); stroke-width: 2.4; stroke-linecap: round; }
+.cf-s { stroke: var(--w-accent); stroke-width: 1; stroke-linecap: round; }
+.cf-pin { fill: var(--w-accent); }
+
+/* Таймер и секундомер (по одному на виджет) */
+.wt { display: inline-flex; align-items: center; gap: 1em; padding: .9em 1.2em; position: relative; }
+.wt-ring { --p: 0; width: 4.6em; height: 4.6em; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: conic-gradient(var(--w-accent) calc(var(--p) * 1%), color-mix(in srgb, var(--w-color) 12%, transparent) 0); }
+.wt-ring::before { content: ''; width: 3.7em; height: 3.7em; border-radius: 50%; background: var(--w-bg); grid-area: 1 / 1; }
+.wt-ring svg { grid-area: 1 / 1; z-index: 1; width: 1.5em; height: 1.5em; color: var(--w-accent); }
+.wt-main { display: flex; flex-direction: column; gap: .1em; min-width: 0; }
+.wt-label { font-size: .85em; opacity: .7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 14em; }
+.wt-time { font-size: 2.6em; font-weight: 650; line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -.02em; white-space: nowrap; }
+.wt-time.done { color: var(--w-accent); animation: wt-blink 1s steps(2) infinite; }
+@keyframes wt-blink { 50% { opacity: .35; } }
+.wt-sub { font-size: .8em; opacity: .6; white-space: nowrap; }
+.wt-ctl { display: flex; gap: .3em; }
+.wt-ctl button { width: 2.2em; height: 2.2em; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; -webkit-app-region: no-drag;
+  background: color-mix(in srgb, var(--w-color) 12%, transparent); color: var(--w-color); }
+.wt-ctl button:hover { background: color-mix(in srgb, var(--w-color) 22%, transparent); }
+.wt-ctl button.pri { background: var(--w-accent); color: #fff; }
+.wt-ctl svg { width: 1em; height: 1em; }
+.wt.compact .wt-ring { display: none; }
+.wt.hide-ctl .wt-ctl { display: none; }
+.wt.hide-ctl:hover .wt-ctl { display: flex; }
+
+/* «Сейчас играет»: виджет на рабочем столе и предпросмотр в Плеер → Виджеты (размеры — в em, масштаб из оформления) */
+.np { position: relative; display: inline-flex; align-items: center; gap: 1em; padding: .9em 1.1em; overflow: hidden; width: 25em; max-width: 100%; }
+.np-bg { position: absolute; inset: -25%; background-size: cover; background-position: center; filter: blur(30px) saturate(1.5); opacity: 0; transition: opacity .5s; z-index: 0; pointer-events: none; }
+.np.blur .np-bg { opacity: .5; }
+.np > :not(.np-bg) { position: relative; z-index: 1; }
+.np-cover { width: 5.4em; height: 5.4em; border-radius: calc(var(--w-radius) * .6); overflow: hidden; flex: none; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--w-color) 10%, transparent); box-shadow: 0 4px 14px rgba(0, 0, 0, .3); }
+.np-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.np-ph { display: grid; place-items: center; }
+.np-ph svg { width: 2em; height: 2em; color: var(--w-accent); opacity: .85; }
+.np-main { display: flex; flex-direction: column; gap: .12em; min-width: 0; flex: 1; }
+.np-app { display: flex; align-items: center; gap: .4em; font-size: .72em; opacity: .7; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; -webkit-app-region: no-drag; width: max-content; max-width: 100%; white-space: nowrap; }
+.np-app:hover { opacity: 1; }
+.np-appicon { width: 1.3em; height: 1.3em; object-fit: contain; flex: none; }
+.np-title { font-size: 1.15em; font-weight: 650; white-space: nowrap; overflow: hidden; line-height: 1.25; }
+.np-title > span { display: inline-block; }
+.np-title:not(.run) { text-overflow: ellipsis; }
+.np-title.run > span { animation: np-marquee 14s ease-in-out infinite alternate; }
+@keyframes np-marquee { 0%, 18% { transform: translateX(0); } 82%, 100% { transform: translateX(var(--np-shift, 0)); } }
+.np-artist { font-size: .9em; opacity: .78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.np-album { font-size: .78em; opacity: .55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.np-prog { display: flex; flex-direction: column; gap: .2em; margin-top: .35em; }
+.np-prog.unknown { display: none; }
+.np-bar { height: .32em; border-radius: 1em; background: color-mix(in srgb, var(--w-color) 18%, transparent); overflow: hidden; -webkit-app-region: no-drag; transition: height .15s; }
+.np.can-seek .np-bar { cursor: pointer; }
+.np.can-seek .np-bar:hover { height: .5em; }
+.np-bar i { display: block; height: 100%; background: var(--w-accent); border-radius: inherit; transition: width .5s linear; }
+.np-times { display: flex; justify-content: space-between; font-size: .72em; opacity: .6; font-variant-numeric: tabular-nums; }
+.np-ctl { display: flex; align-items: center; gap: .35em; margin-top: .35em; transition: opacity .2s; }
+.np-b { width: 2.2em; height: 2.2em; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; padding: 0;
+  background: color-mix(in srgb, var(--w-color) 12%, transparent); color: var(--w-color); -webkit-app-region: no-drag; }
+.np-b:hover:not(:disabled) { background: color-mix(in srgb, var(--w-color) 24%, transparent); }
+.np-b.pri { background: var(--w-accent); color: #fff; width: 2.5em; height: 2.5em; }
+.np-b:disabled { opacity: .35; cursor: default; }
+.np-b svg { width: 1em; height: 1em; }
+.np.no-cover .np-cover, .np.no-progress .np-bar, .np.no-time .np-times, .np.no-progress.no-time .np-prog,
+.np.no-ctl .np-ctl, .np.no-app .np-app, .np.no-album .np-album, .np.idle .np-ctl, .np.idle .np-prog, .np.hidden-idle { display: none; }
+.np.hover-ctl .np-ctl { opacity: 0; }
+.np.hover-ctl:hover .np-ctl { opacity: 1; }
+.np.idle .np-title { opacity: .75; }
+/* Обложка: большая картинка сверху */
+.np.npl-cover { flex-direction: column; align-items: stretch; width: 15em; padding: .8em; gap: .7em; }
+.np.npl-cover .np-cover { width: 100%; height: auto; aspect-ratio: 1; }
+.np.npl-cover .np-ph svg { width: 3.4em; height: 3.4em; }
+.np.npl-cover .np-ctl { justify-content: center; }
+/* Полоска: одна строка */
+.np.npl-mini { width: 22em; padding: .45em .7em; gap: .6em; }
+.np.npl-mini .np-cover { width: 2.7em; height: 2.7em; border-radius: calc(var(--w-radius) * .4); }
+.np.npl-mini .np-main { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title ctl" "artist ctl" "prog prog"; column-gap: .6em; row-gap: 0; }
+.np.npl-mini .np-app, .np.npl-mini .np-album, .np.npl-mini .np-times { display: none; }
+.np.npl-mini .np-title { grid-area: title; font-size: 1em; }
+.np.npl-mini .np-artist { grid-area: artist; font-size: .82em; }
+.np.npl-mini .np-ctl { grid-area: ctl; margin: 0; align-self: center; }
+.np.npl-mini .np-prog { grid-area: prog; margin-top: .3em; }
+.np.npl-mini .np-b { width: 1.9em; height: 1.9em; }
+.np.npl-mini .np-b.pri { width: 2.15em; height: 2.15em; }
+/* Только текст: как надпись на обоях */
+.np.npl-text { background: none !important; box-shadow: none !important; border: 0 !important; backdrop-filter: none !important; padding: .4em .5em; width: 26em; text-shadow: 0 1px 3px rgba(0, 0, 0, .75), 0 0 12px rgba(0, 0, 0, .35); }
+.np.npl-text .np-cover, .np.npl-text .np-bg { display: none; }
+.np.npl-text .np-title { font-size: 1.9em; font-weight: 700; letter-spacing: -.01em; }
+.np.npl-text .np-artist { font-size: 1.1em; }
+.np.npl-text .np-b { text-shadow: none; }
+.np.npl-text .np-ctl { opacity: 0; }
+.np.npl-text:hover .np-ctl { opacity: 1; }
+
+/* Подсказка на экране (горячие клавиши «Сейчас играет») */
+.osd { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; background: rgba(18, 20, 27, .88); color: #f2f4fa;
+  backdrop-filter: blur(18px) saturate(1.3); box-shadow: 0 10px 30px rgba(0, 0, 0, .45); border: 1px solid rgba(255, 255, 255, .08);
+  font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif; opacity: 0; transform: translateY(10px); }
+.osd.in { animation: osd-in .22s ease forwards; }
+@keyframes osd-in { to { opacity: 1; transform: none; } }
+.osd-cover { width: 78px; height: 78px; border-radius: 12px; overflow: hidden; flex: none; display: grid; place-items: center; background: rgba(255, 255, 255, .08); }
+.osd-cover img { width: 100%; height: 100%; object-fit: cover; }
+.osd-cover svg { width: 30px; height: 30px; color: var(--accent); }
+.osd-main { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.osd-app { display: flex; align-items: center; gap: 6px; font-size: 12px; opacity: .75; text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; overflow: hidden; }
+.osd-app svg { width: 14px; height: 14px; color: var(--accent); flex: none; }
+.osd-title { font-size: 17px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.osd-artist { font-size: 13.5px; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.osd-prog { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 11px; opacity: .8; font-variant-numeric: tabular-nums; }
+.osd-track { flex: 1; height: 4px; border-radius: 4px; background: rgba(255, 255, 255, .16); overflow: hidden; }
+.osd-track i { display: block; height: 100%; background: var(--accent); }
+
+/* Громкость «Сейчас играет»: регулятор в карточке, на странице плеера и в списке источников */
+.np-ctlrow { display: flex; align-items: center; gap: .6em; margin-top: .35em; min-width: 0; }
+.np-ctlrow .np-ctl { margin-top: 0; }
+.np-vol { display: flex; align-items: center; gap: .25em; flex: 1 1 7em; min-width: 5.5em; max-width: 11em; margin-left: auto; -webkit-app-region: no-drag; transition: opacity .2s; }
+.np-vol .np-vb { width: 1.9em; height: 1.9em; background: transparent; flex: none; }
+.np-vol .np-vb:hover:not(:disabled) { background: color-mix(in srgb, var(--w-color) 18%, transparent); }
+.np-vtrack { flex: 1; min-width: 2.5em; padding: .5em 0; cursor: pointer; -webkit-app-region: no-drag; }
+.np-vbar { position: relative; height: .32em; border-radius: 1em; background: color-mix(in srgb, var(--w-color) 18%, transparent); transition: height .15s; }
+.np-vtrack:hover .np-vbar, .np-vol.drag .np-vbar { height: .45em; }
+.np-vbar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--w-accent); border-radius: inherit; transition: width .12s; }
+.np-vol.drag .np-vbar i, .np-vol.drag .np-vbar b { transition: none; }
+.np-vbar b { position: absolute; top: 50%; width: .8em; height: .8em; border-radius: 50%; background: var(--w-color); box-shadow: 0 1px 4px rgba(0, 0, 0, .4);
+  transform: translate(-50%, -50%) scale(0); transition: transform .15s, left .12s; }
+.np-vol:hover .np-vbar b, .np-vol.drag .np-vbar b { transform: translate(-50%, -50%) scale(1); }
+.np-vpct { font-size: .72em; opacity: .7; min-width: 2.9em; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.np-vol.muted .np-vbar i { opacity: .35; }
+.np-vol.master .np-vpct { text-decoration: underline dotted; text-underline-offset: 2px; }
+.np-vol.none { opacity: .4; }
+.np-vol.none .np-vtrack { cursor: default; }
+.np.idle .np-vol, .np.no-vol .np-vol { display: none; }
+.np.hover-vol .np-vol { opacity: 0; }
+.np.hover-vol:hover .np-vol, .np.hover-vol.vol-flash .np-vol { opacity: 1; }
+.np > .np-vpill { position: absolute; z-index: 3; top: .6em; left: .6em; display: flex; align-items: center; gap: .35em; padding: .25em .65em; border-radius: 1em;
+  background: rgba(0, 0, 0, .6); color: #fff; font-size: .8em; font-variant-numeric: tabular-nums; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.np-vpill svg { width: 1.1em; height: 1.1em; }
+.np.vol-flash.no-vol > .np-vpill, .np.npl-text.vol-flash:not(:hover) > .np-vpill { opacity: 1; }
+.np.npl-cover .np-ctlrow { flex-direction: column; align-items: stretch; gap: .3em; }
+.np.npl-cover .np-vol { margin-left: 0; max-width: none; flex: none; }
+.np.npl-mini .np-ctlrow { display: contents; }
+.np.npl-mini .np-main { grid-template-areas: "title ctl" "artist ctl" "prog vol"; }
+.np.npl-mini .np-vol { grid-area: vol; margin: .15em 0 0; min-width: 0; max-width: none; font-size: .9em; }
+.np.npl-mini .np-vol .np-vb { width: 1.6em; height: 1.6em; }
+.np.npl-text .np-vol { opacity: 0; }
+.np.npl-text:hover .np-vol { opacity: 1; }
+.nph-vol, .np-vol-sm { --w-color: var(--text); --w-accent: var(--accent); }
+.nph-vol { font-size: 15px; margin: 2px 0 0; max-width: 300px; }
+.np-vol-sm { font-size: 13px; flex: none; width: 150px; min-width: 0; margin-left: 0; }
+.osd-vol.muted .osd-track i { opacity: .35; }
+.np-volhint { display: flex; align-items: center; gap: 8px; color: var(--text-2); }
+.np-volhint:empty { display: none; }

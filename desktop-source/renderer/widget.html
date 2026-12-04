@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src * data: file:; media-src * data: blob: file:; connect-src http://127.0.0.1:* ws://127.0.0.1:*;" />
+  <title>OmniDesk Widget</title>
+  <link rel="stylesheet" href="styles/app.css" />
+  <link rel="stylesheet" href="styles/widgets.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <script src="../node_modules/marked/lib/marked.umd.js"></script>
+  <style>
+    html, body { background: transparent !important; height: 100%; }
+    body { padding: 6px; }
+    .wg { height: 100%; border-radius: 16px; background: color-mix(in srgb, var(--panel) 90%, transparent); border: 1px solid var(--border-2); box-shadow: 0 1px 4px rgba(0,0,0,.3); display: flex; flex-direction: column; overflow: hidden; backdrop-filter: blur(10px); position: relative; }
+    .wg-head { -webkit-app-region: drag; display: flex; align-items: center; gap: 6px; padding: 6px 8px 0 12px; height: 28px; font-size: 11px; text-transform: uppercase; letter-spacing: .7px; color: var(--text-3); flex: none; }
+    .wg-body { flex: 1; padding: 4px 14px 12px; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 6px; }
+    .wg-body button, .wg-body input, .wg-body textarea { -webkit-app-region: no-drag; }
+    .big { font-size: 46px; font-weight: 700; letter-spacing: -1.5px; line-height: 1; font-variant-numeric: tabular-nums; }
+    .mid { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
+    .mini-bar { display: grid; grid-template-columns: 44px 1fr 46px; align-items: center; gap: 8px; font-size: 12px; }
+    .note-ta { flex: 1; border: 0; outline: none; resize: none; background: transparent; color: #1b1e27; font: 14px/1.5 'Segoe UI', sans-serif; }
+    .wg.note { background: #fde68a; border-color: #f5c84b; }
+    .wg.note .wg-head { color: #8a6d1c; }
+    .wg.ring { border-color: var(--accent); animation: pulse 1.2s infinite; }
+    @keyframes pulse { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 30%, transparent), 0 6px 22px rgba(0,0,0,.35); } }
+    .drag { -webkit-app-region: drag; }
+    /* «Голые» виджеты (часы, таймер, секундомер): окно по размеру содержимого, вид — из настроек виджета */
+    body.bare { padding: 8px; display: inline-block; height: auto; }
+    .wg.bare { display: inline-flex; height: auto; background: none; border: 0; box-shadow: none; backdrop-filter: none; overflow: visible; -webkit-app-region: drag; }
+    .wg.bare .wg-head { display: none; }
+    .wg.bare .wg-body { padding: 0; overflow: visible; }
+    /* Окно виджета прозрачное и ровно по размеру: длинная тень обрезалась бы краем окна тёмной рамкой — только короткая */
+    .wg .wlook.w-shadow { box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+    /* Панель кнопок самого виджета — при наведении, в правом верхнем углу */
+    .wtb { position: absolute; top: 6px; right: 6px; z-index: 20; display: flex; gap: 2px; padding: 3px; border-radius: 11px;
+      background: rgba(12,14,20,.82); border: 1px solid rgba(255,255,255,.08); box-shadow: 0 1px 4px rgba(0,0,0,.3);
+      opacity: 0; transform: translateY(-3px); pointer-events: none; transition: opacity .15s, transform .15s; -webkit-app-region: no-drag; }
+    .wg:hover .wtb { opacity: 1; transform: none; pointer-events: auto; }
+    body.no-bar .wtb { display: none; }
+    .wtb button { width: 24px; height: 24px; border: 0; border-radius: 8px; background: none; color: #dfe3ee; display: grid; place-items: center; cursor: pointer; padding: 0; -webkit-app-region: no-drag; }
+    .wtb button:hover { background: rgba(255,255,255,.14); color: #fff; }
+    .wtb button.on { color: var(--accent); }
+    .wtb button.danger:hover { background: #e5484d; color: #fff; }
+    .wtb svg { width: 14px; height: 14px; }
+    /* Закреплён — окно не тянется */
+    body.locked, body.locked * { -webkit-app-region: no-drag !important; }
+  </style>
+</head>
+<body>
+  <div class="wg" id="wg"></div>
+  <script type="module" src="js/widget.js"></script>
+</body>
+</html>

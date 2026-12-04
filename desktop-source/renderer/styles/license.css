@@ -1,0 +1,24 @@
+/* Экран активации (renderer/license.html) */
+body.lic { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box;
+  background: radial-gradient(900px 500px at 50% -15%, color-mix(in srgb, var(--accent) 28%, transparent), transparent), var(--bg); color: var(--text); overflow: auto; }
+.lic-drag { position: fixed; inset: 0 0 auto 0; height: 34px; -webkit-app-region: drag; }
+.lic-card { width: min(560px, 100%); background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 28px 30px 20px; display: flex; flex-direction: column; gap: 14px; box-shadow: var(--shadow); }
+.lic-logo { width: 56px; height: 56px; border-radius: 14px; }
+.lic-card h1 { margin: 0; font-size: 24px; font-weight: 650; }
+.lic-lead { margin: 0; color: var(--text-2); line-height: 1.5; }
+.lic-form { display: flex; gap: 8px; }
+.lic-form .input { flex: 1; min-width: 0; letter-spacing: .04em; text-transform: uppercase; }
+.lic-form .btn.lg { height: 44px; padding: 0 18px; border-radius: 10px; }
+.lic-error { min-height: 18px; color: var(--danger); font-size: 13px; line-height: 1.45; }
+.lic-reason { padding: 10px 12px; border-radius: 10px; font-size: 13px; line-height: 1.45; border: 1px solid color-mix(in srgb, var(--warn) 45%, var(--border)); background: color-mix(in srgb, var(--warn) 9%, var(--panel-2)); }
+.lic-buy { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px; border-radius: 12px; background: var(--panel-2); border: 1px solid var(--border); color: var(--text-2); line-height: 1.45; white-space: pre-line; }
+.lic-buy b { color: var(--text); }
+.lic-foot { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--border); padding-top: 12px; }
+.lic-ok { color: var(--ok); font-weight: 600; }
+.lic-restore { color: var(--text-2); text-align: center; }
+.lic-restore a { color: var(--accent); cursor: pointer; }
+.lic-pwback { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55); display: flex; align-items: center; justify-content: center; z-index: 50; -webkit-app-region: no-drag; }
+.lic-pwbox { width: min(360px, 90vw); background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
+.lic-pwbox h2 { margin: 0; font-size: 17px; }
+.lic-pwrow { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
+.hidden { display: none !important; }

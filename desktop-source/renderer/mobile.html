@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <title>OmniDesk</title>
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="stylesheet" href="styles/app.css" />
+  <link rel="stylesheet" href="styles/modules.css" />
+  <link rel="stylesheet" href="styles/mobile.css" />
+  <script src="../node_modules/lucide/dist/umd/lucide.min.js"></script>
+  <script src="../node_modules/marked/lib/marked.umd.js"></script>
+</head>
+<body class="mobile">
+  <div class="m-app">
+    <header class="m-top">
+      <button class="m-back" id="m-back" aria-label="Назад"></button>
+      <div class="m-title" id="m-title">OmniDesk</div>
+      <div class="m-pc" id="m-pc"></div>
+    </header>
+    <main class="m-content" id="content"></main>
+    <nav class="m-nav" id="m-nav"></nav>
+  </div>
+  <div id="toasts" class="toasts"></div>
+  <script type="module" src="js/mobile.js"></script>
+</body>
+</html>
