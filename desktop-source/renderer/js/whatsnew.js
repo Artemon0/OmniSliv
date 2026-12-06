@@ -65,7 +65,7 @@ async function offerCloudRestore() {
         },
         h(
           'div',
-          'По вашему ключу OmniDesk есть копия настроек и данных от ' +
+          'По вашему ключу OmniSliv есть копия настроек и данных от ' +
             D +
             ' (' +
             (l.device || 'другой компьютер') +
@@ -76,7 +76,7 @@ async function offerCloudRestore() {
           {
             class: 'small muted',
           },
-          'Восстановить её здесь? Настройки, заметки и данные модулей станут как там, OmniDesk перезапустится. Позже это можно сделать в «Настройки → Облачная копия».'
+          'Восстановить её здесь? Настройки, заметки и данные модулей станут как там, OmniSliv перезапустится. Позже это можно сделать в «Настройки → Облачная копия».'
         )
       ),
       actions: [
@@ -279,14 +279,14 @@ export async function showWhatsNew({ navigate: navigate, since = null, all = fal
       )
     );
   S = modal({
-    title: all ? 'История изменений OmniDesk' : 'Что нового в OmniDesk ' + l,
+    title: all ? 'История изменений OmniSliv' : 'Что нового в OmniSliv ' + l,
     icon: 'sparkles',
     body: g,
     wide: true,
     key: 'whatsnew',
     actions: [
       {
-        label: 'Тур по OmniDesk',
+        label: 'Тур по OmniSliv',
         icon: 'map',
         onClick: () => {
           j();

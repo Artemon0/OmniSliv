@@ -503,12 +503,12 @@ export default {
           iconBtn('ellipsis-vertical', 'Ещё', (pV) =>
             ctxMenu(pV, [
               {
-                label: W.autostart ? 'Не запускать с OmniDesk' : 'Запускать вместе с OmniDesk',
+                label: W.autostart ? 'Не запускать с OmniSliv' : 'Запускать вместе с OmniSliv',
                 icon: 'rocket',
                 onClick: () => {
                   W.autostart = !W.autostart;
                   L(0);
-                  toast(W.autostart ? 'Бот будет запускаться с OmniDesk' : 'Автозапуск выключен');
+                  toast(W.autostart ? 'Бот будет запускаться с OmniSliv' : 'Автозапуск выключен');
                 },
               },
               {
@@ -2561,7 +2561,7 @@ export default {
           title: 'Импорт бота',
           filters: [
             {
-              name: 'Бот OmniDesk',
+              name: 'Бот OmniSliv',
               extensions: ['json'],
             },
           ],

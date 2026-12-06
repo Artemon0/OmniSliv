@@ -92,7 +92,7 @@ const BUTTONS = [
     ruler: 'Линейка',
     marker: 'Маркер на экране',
     awake: '«Не спать»',
-    showMain: 'Показать OmniDesk',
+    showMain: 'Показать OmniSliv',
     gbToggle: 'Game Booster',
     newNote: 'Новая заметка',
     voiceNote: 'Голосовая заметка',
@@ -2395,7 +2395,7 @@ async function renderHotkeys() {
           icon(o.active ? 'keyboard' : 'alert-triangle'),
           o.active
             ? 'Сочетания работают во всех программах, в том числе в играх; левый и правый Ctrl / Alt / Shift различаются.'
-            : 'Перехват клавиатуры не запущен — сочетания автокликера не работают. Перезапустите OmniDesk.'
+            : 'Перехват клавиатуры не запущен — сочетания автокликера не работают. Перезапустите OmniSliv.'
         ),
         CLICKER_HOTKEYS.map(([P, n, S]) =>
           J(

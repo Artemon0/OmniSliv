@@ -188,7 +188,7 @@ export default {
                 {
                   class: 'tiny muted',
                 },
-                'Лёгкий сервер работает, пока запущен OmniDesk (в том числе свёрнутым в трей).'
+                'Лёгкий сервер работает, пока запущен OmniSliv (в том числе свёрнутым в трей).'
               ),
               I
             )
@@ -414,7 +414,7 @@ export default {
                     guard(async () => {
                       remoteData = await api.post('/remote/firewall');
                       F();
-                      toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                      toast('Брандмауэр', 'Доступ для OmniSliv разрешён', 'success');
                     }),
                 })
               )

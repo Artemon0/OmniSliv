@@ -41,7 +41,7 @@ const newId = () => Math.random().toString(36).slice(2, 10),
     paintnet:
       'Paint.NET понимает перо Windows сам; нажим влияет на ширину кистей с включённой чувствительностью.',
     board:
-      '«Доска» OmniDesk, браузеры и современные приложения Windows понимают перо с нажимом без настройки.',
+      '«Доска» OmniSliv, браузеры и современные приложения Windows понимают перо с нажимом без настройки.',
   };
 export default {
   async mount(root) {
@@ -151,7 +151,7 @@ export default {
                 {
                   class: 'tiny muted',
                 },
-                'Лёгкий сервер работает, пока запущен OmniDesk (в том числе свёрнутым в трей). Только ваша локальная сеть.'
+                'Лёгкий сервер работает, пока запущен OmniSliv (в том числе свёрнутым в трей). Только ваша локальная сеть.'
               )
             )
           )
@@ -393,7 +393,7 @@ export default {
                     guard(async () => {
                       tabletData = await api.post('/tablet/firewall');
                       f();
-                      toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                      toast('Брандмауэр', 'Доступ для OmniSliv разрешён', 'success');
                     }),
                 })
               )
@@ -550,7 +550,7 @@ export default {
           {
             class: 'tiny muted',
           },
-          'Выберите на телефоне «Активное окно» или монитор с OmniDesk и порисуйте тут: толщина линии зависит от нажима. Если пишет «мышь» — на телефоне включён режим мыши или перо Windows недоступно.'
+          'Выберите на телефоне «Активное окно» или монитор с OmniSliv и порисуйте тут: толщина линии зависит от нажима. Если пишет «мышь» — на телефоне включён режим мыши или перо Windows недоступно.'
         ),
         tabTestElement,
         I
@@ -666,7 +666,7 @@ export default {
               placeholder: 'Ctrl+Shift+N, Tab, F5, BracketLeft…',
               onInput: (u) => (I.keys = u),
             }),
-            'Как в горячих клавишах OmniDesk: Ctrl, Alt, Shift, Win, буквы, F1–F12, Space, Tab, Esc'
+            'Как в горячих клавишах OmniSliv: Ctrl, Alt, Shift, Win, буквы, F1–F12, Space, Tab, Esc'
           ),
           h(
             'label',

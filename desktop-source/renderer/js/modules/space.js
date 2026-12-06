@@ -492,7 +492,7 @@ export default {
           onClick: () => f(c.path),
         },
         {
-          label: 'Открыть в проводнике OmniDesk',
+          label: 'Открыть в проводнике OmniSliv',
           icon: 'folder-open',
           onClick: () =>
             navigate('explorer', {

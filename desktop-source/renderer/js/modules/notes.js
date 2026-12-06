@@ -566,7 +566,7 @@ function voiceNotes({ onDone: onDone }) {
                   class: 'banner warn',
                 },
                 icon('alert-triangle'),
-                'Модель распознавания не скачана — OmniDesk предложит скачать её при первой записи.'
+                'Модель распознавания не скачана — OmniSliv предложит скачать её при первой записи.'
               ),
           h(
             'div',
@@ -769,7 +769,7 @@ export default {
           },
           seg(
             [
-              ['omni', 'OmniDesk'],
+              ['omni', 'OmniSliv'],
               ['obsidian', 'Obsidian'],
             ],
             n,
@@ -847,7 +847,7 @@ export default {
                 ? iconBtn('more-vertical', 'Ещё', (a) =>
                     ctxMenu(a, [
                       {
-                        label: 'Экспортировать заметки OmniDesk сюда',
+                        label: 'Экспортировать заметки OmniSliv сюда',
                         icon: 'upload',
                         onClick: () =>
                           guard(async () => {
@@ -937,14 +937,14 @@ export default {
             },
             h(
               'div',
-              'Чтобы смотреть заметки в самом Obsidian, его нужно установить. OmniDesk скачает последнюю версию с официального GitHub разработчиков (~340 МБ), проверит подпись и запустит установку — права администратора не нужны.'
+              'Чтобы смотреть заметки в самом Obsidian, его нужно установить. OmniSliv скачает последнюю версию с официального GitHub разработчиков (~340 МБ), проверит подпись и запустит установку — права администратора не нужны.'
             ),
             h(
               'div',
               {
                 class: 'small muted',
               },
-              'Заметки уже лежат в папке хранилища: после установки OmniDesk сам добавит её в Obsidian и откроет.'
+              'Заметки уже лежат в папке хранилища: после установки OmniSliv сам добавит её в Obsidian и откроет.'
             ),
             d
           ),
@@ -1080,7 +1080,7 @@ export default {
                               onClick: () => I(d),
                             },
                             {
-                              label: 'Скопировать в заметки OmniDesk',
+                              label: 'Скопировать в заметки OmniSliv',
                               icon: 'copy',
                               onClick: () =>
                                 guard(async () => {
@@ -1088,7 +1088,7 @@ export default {
                                     vault: S,
                                     rels: [d.id],
                                   });
-                                  toast('Скопировано в OmniDesk', d.title, 'success');
+                                  toast('Скопировано в OmniSliv', d.title, 'success');
                                 }),
                             },
                             '-',

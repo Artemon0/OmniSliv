@@ -1,7 +1,7 @@
 {
   "name": "omnisliv",
   "productName": "OmniSliv",
-  "version": "0.2.15",
+  "version": "0.2.16",
   "description": "OmniSliv — инструменты Windows",
   "main": "electron/main.js",
   "license": "UNLICENSED",

@@ -84,7 +84,7 @@ function applyState() {
     tbBtn('settings-2', 'Настройки виджета', () => window.omni.invoke('widget:menu')),
     tbBtn(
       'eye-off',
-      'Спрятать эту панель (вернуть — правой кнопкой по виджету или в его настройках в OmniDesk)',
+      'Спрятать эту панель (вернуть — правой кнопкой по виджету или в его настройках в OmniSliv)',
       () =>
         window.omni.invoke('widget:self', {
           bar: false,

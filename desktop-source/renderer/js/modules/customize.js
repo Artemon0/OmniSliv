@@ -583,7 +583,7 @@ export default {
                   onClick: async () => {
                     const [I] =
                       (await pickFiles({
-                        title: 'Обои OmniDesk',
+                        title: 'Обои OmniSliv',
                         filters:
                           f === 'image'
                             ? [
@@ -985,7 +985,7 @@ export default {
           onClick: async () => {
             if (
               !(await confirmDialog(
-                'Вернуть оформление OmniDesk по умолчанию? Скрытые инструменты снова появятся.',
+                'Вернуть оформление OmniSliv по умолчанию? Скрытые инструменты снова появятся.',
                 {
                   title: 'Сбросить оформление',
                   ok: 'Сбросить',

@@ -61,7 +61,7 @@ export const BASE = {
 export const PRESETS = [
   {
     id: 'default',
-    name: 'OmniDesk',
+    name: 'OmniSliv',
     mode: 'dark',
     accent: '#7c5cff',
     accent2: '#3b82f6',
@@ -671,10 +671,10 @@ export function parseTheme(l) {
       D = JSON.parse(decodeURIComponent(escape(atob(n + '==='.slice((n.length + 3) % 4)))));
     } else D = JSON.parse(W);
   } catch {
-    throw new Error('Это не код и не JSON темы OmniDesk');
+    throw new Error('Это не код и не JSON темы OmniSliv');
   }
   if (!D || typeof D !== 'object' || (D.omnidesk && D.omnidesk !== 'theme'))
-    throw new Error('В файле нет темы OmniDesk');
+    throw new Error('В файле нет темы OmniSliv');
   const J = Object.fromEntries(TOKENS.map(([S]) => [S, null])),
     z = {
       preset: null,

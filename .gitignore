@@ -9,6 +9,7 @@ publish/
 artifacts/
 TestResults/
 node_modules/
+/portable/
 
 # Local configuration and generated distributions
 .env

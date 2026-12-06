@@ -723,7 +723,7 @@ export default {
           navigator.mediaSession.metadata = new MediaMetadata({
             title: pp.title,
             artist: pp.artist,
-            album: 'OmniDesk',
+            album: 'OmniSliv',
           });
       }
     }

@@ -19,6 +19,7 @@ using Microsoft.AspNetCore.Http.Features;
 using Microsoft.AspNetCore.Http.Generated;
 using Microsoft.AspNetCore.Http.Json;
 using Microsoft.AspNetCore.Server.Kestrel.Core;
+using BadHttpRequestException = Microsoft.AspNetCore.Http.BadHttpRequestException;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
@@ -225,76 +226,36 @@ public class Program
 			catch (OperationCanceledException) when (ctx.RequestAborted.IsCancellationRequested)
 			{
 			}
-			catch (Exception ex3) when (!ctx.Response.HasStarted)
+			catch (Exception error) when (!ctx.Response.HasStarted)
 			{
-				int num;
-				if (!(ex3 is ApiException a))
+				int status = error switch
 				{
-					if (!(ex3 is Microsoft.AspNetCore.Http.BadHttpRequestException))
-					{
-						if (!(ex3 is FileNotFoundException) && !(ex3 is DirectoryNotFoundException))
-						{
-							if (!(ex3 is UnauthorizedAccessException))
-							{
-								if (!(ex3 is DllNotFoundException) && !(ex3 is EntryPointNotFoundException) && !(ex3 is PlatformNotSupportedException))
-								{
-									if (ex3 is TypeInitializationException)
-									{
-										Exception innerException = ex3.InnerException;
-										if ((innerException is DllNotFoundException || innerException is PlatformNotSupportedException) && !Os.IsWindows)
-										{
-											num = 501;
-											goto IL_01bc;
-										}
-									}
-								}
-								else if (!Os.IsWindows)
-								{
-									num = 501;
-									goto IL_01bc;
-								}
-								num = 500;
-							}
-							else
-							{
-								num = 403;
-							}
-						}
-						else
-						{
-							num = 404;
-						}
-					}
-					else
-					{
-						num = 400;
-					}
-				}
-				else
+					ApiException apiError => apiError.Status,
+					BadHttpRequestException => StatusCodes.Status400BadRequest,
+					FileNotFoundException or DirectoryNotFoundException => StatusCodes.Status404NotFound,
+					UnauthorizedAccessException => StatusCodes.Status403Forbidden,
+					DllNotFoundException or EntryPointNotFoundException or PlatformNotSupportedException
+						when !Os.IsWindows => StatusCodes.Status501NotImplemented,
+					TypeInitializationException { InnerException: DllNotFoundException or PlatformNotSupportedException }
+						when !Os.IsWindows => StatusCodes.Status501NotImplemented,
+					_ => StatusCodes.Status500InternalServerError
+				};
+				if (status == StatusCodes.Status500InternalServerError)
 				{
-					num = a.Status;
+					Log.Error($"{ctx.Request.Method} {ctx.Request.Path}", error);
 				}
-				goto IL_01bc;
-				IL_01bc:
-				int status = num;
-				switch (status)
+				else if (status == StatusCodes.Status501NotImplemented && error is not ApiException)
 				{
-				case 500:
-					Log.Error($"{ctx.Request.Method} {ctx.Request.Path}", ex3);
-					break;
-				case 501:
-					if (!(ex3 is ApiException))
-					{
-						Log.Error($"{ctx.Request.Method} {ctx.Request.Path}: WinAPI в Linux", ex3);
-					}
-					break;
+					Log.Error($"{ctx.Request.Method} {ctx.Request.Path}: WinAPI в Linux", error);
 				}
-				string message = ((ex3 is Microsoft.AspNetCore.Http.BadHttpRequestException && ex3.InnerException is JsonException je) ? ("Неверный JSON: " + je.Message) : ((status == 501 && !(ex3 is ApiException)) ? "Эта функция пока работает только в Windows" : ex3.Message));
+				string message = error switch
+				{
+					BadHttpRequestException { InnerException: JsonException jsonError } => "Неверный JSON: " + jsonError.Message,
+					not ApiException when status == StatusCodes.Status501NotImplemented => "Эта функция пока работает только в Windows",
+					_ => error.Message
+				};
 				ctx.Response.StatusCode = status;
-				await ctx.Response.WriteAsJsonAsync(new
-				{
-					error = message
-				});
+				await ctx.Response.WriteAsJsonAsync(new { error = message });
 			}
 		});
 		app.Use(localSession.Authenticate);
@@ -315,7 +276,7 @@ public class Program
 		if (int.TryParse(Environment.GetEnvironmentVariable("OMNI_PARENT_PID"), out var parentPid))
 		{
 			IHostApplicationLifetime lifetime = app.Services.GetRequiredService<IHostApplicationLifetime>();
-			Task.Run(async () =>
+			_ = Task.Run(async () =>
 			{
 				while (true)
 				{

@@ -5,6 +5,7 @@
 const { app, ipcMain, dialog, shell, clipboard, BrowserWindow } = require('electron');
 const { isPackaged: IS_PACKAGED } = require('../packaged');
 const { execFile } = require('child_process');
+const { Worker } = require('node:worker_threads');
 const crypto = require('crypto');
 const fs = require('fs');
 const net = require('net');
@@ -567,19 +568,37 @@ function checkAdmin() {
 const SCAN_EVERY_MS = 15 * 60000;
 let lastScan = 0;
 let scanning = null;
+let scanWorker = null;
+
+function scanInstalledGames() {
+  return new Promise((resolve, reject) => {
+    const worker = new Worker(path.join(__dirname, 'scan-worker.js'));
+    scanWorker = worker;
+    worker.once('message', resolve);
+    worker.once('error', reject);
+    worker.once('exit', (code) => {
+      if (scanWorker === worker) scanWorker = null;
+      reject(new Error(`Поиск игр завершился без результата (код ${code})`));
+    });
+  });
+}
+
 function refreshInstalled() {
   lastScan = Date.now();
   scanning ||= (async () => {
-    const { found, programs, steamRoot } = await games.scanAll();
+    const { installedGames, lastPlayed, steamRoot } = await scanInstalledGames();
+    if (!started) return;
     covers.setSteamRoot(steamRoot);
-    steamPlayed = games.steamLastPlayed(steamRoot);
-    scanned = games.matchCatalog(catalog, found, programs);
+    steamPlayed = lastPlayed;
+    scanned = installedGames;
     rebuildInstalled();
     gamesReady = true;
     send('state', publicState());
     covers.update(scanned);
     host.onTray();
-  })().finally(() => { scanning = null; });
+  })().catch((error) => {
+    if (started) console.error('[booster] поиск игр:', error.message);
+  }).finally(() => { scanning = null; });
   return scanning;
 }
 
@@ -1123,6 +1142,7 @@ async function shutdown() {
   if (!started) return;
   started = false;
   timers.forEach((t) => clearTimeout(t));
+  if (scanWorker) await scanWorker.terminate();
   stats.save();
   await Promise.race([stopAll(), new Promise((r) => setTimeout(r, 4000))]);
   logFile.write('--- выход');

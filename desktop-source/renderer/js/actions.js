@@ -113,7 +113,7 @@ export const ACTION_TYPES = {
     icon: 'image',
   },
   ui: {
-    label: 'Открыть в OmniDesk',
+    label: 'Открыть в OmniSliv',
     options: [
       ['gb:connect', 'Game Booster: подключить'],
       ['gb:disconnect', 'Game Booster: отключить'],

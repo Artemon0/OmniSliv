@@ -314,7 +314,7 @@ export default {
                   maxWidth: '520px',
                 },
               },
-              'Добавьте папку — OmniDesk определит стек (Node, Rust, .NET, Java, Go, Python, Docker…), предложит команды запуска, покажет git-статус и откроет проект в установленной IDE: IntelliJ IDEA, RustRover, WebStorm, VS Code и других.'
+              'Добавьте папку — OmniSliv определит стек (Node, Rust, .NET, Java, Go, Python, Docker…), предложит команды запуска, покажет git-статус и откроет проект в установленной IDE: IntelliJ IDEA, RustRover, WebStorm, VS Code и других.'
             ),
             btn('Добавить проект', {
               icon: 'folder-plus',

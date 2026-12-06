@@ -268,7 +268,7 @@ export const NODES = {
     group: 'trigger',
     icon: 'power',
     trigger: true,
-    help: 'Срабатывает один раз, когда бот включается (в том числе при старте OmniDesk с автозапуском).',
+    help: 'Срабатывает один раз, когда бот включается (в том числе при старте OmniSliv с автозапуском).',
     vars: EV.common,
   },
   'pc.idle': {

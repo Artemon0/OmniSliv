@@ -556,7 +556,7 @@ export default {
       const B = await promptDialog('Код прицела', '', 'OMNIXH1:…');
       if (!B) return;
       const e = decodeStyle(B);
-      if (!e) return toast('Это не код прицела OmniDesk', 'Код начинается с OMNIXH1:', 'warning');
+      if (!e) return toast('Это не код прицела OmniSliv', 'Код начинается с OMNIXH1:', 'warning');
       K(e.name || 'Прицел из кода', e.style);
       toast('Прицел добавлен', e.name || '', 'success', null, 1500);
     }

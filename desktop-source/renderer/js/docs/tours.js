@@ -7,11 +7,11 @@ const hk = (o, l) => {
   nav = (o) => '.sidebar .nav[data-id="' + o + '"]';
 export const TOURS = {
   intro: {
-    title: 'Тур по OmniDesk',
+    title: 'Тур по OmniSliv',
     steps: [
       {
         icon: 'sparkles',
-        title: 'Добро пожаловать в OmniDesk',
+        title: 'Добро пожаловать в OmniSliv',
         text: 'Здесь десятки инструментов в одном окне: файлы, заметки, звук, запись экрана, ИИ, игры, обслуживание ПК.\nТур займёт пару минут — его можно прервать (Esc) и пройти снова кнопкой «?» в заголовке окна.',
       },
       {
@@ -62,12 +62,12 @@ export const TOURS = {
         target: '#set-remaps',
         icon: 'repeat',
         title: 'Особые клавиши клавиатуры',
-        text: 'Калькулятор, почта, Print Screen, Win+E — можно открыть ими окна OmniDesk вместо программ Windows. OmniDesk сам определяет, какие клавиши есть у вашей клавиатуры.',
+        text: 'Калькулятор, почта, Print Screen, Win+E — можно открыть ими окна OmniSliv вместо программ Windows. OmniSliv сам определяет, какие клавиши есть у вашей клавиатуры.',
       },
       {
         icon: 'panel-bottom',
-        title: 'OmniDesk живёт в трее',
-        text: 'Если закрыть окно, OmniDesk остаётся в трее (у часов): таймеры, будильники, горячие клавиши и Game Booster продолжают работать. Полностью выйти — правой кнопкой по значку в трее → «Выход».',
+        title: 'OmniSliv живёт в трее',
+        text: 'Если закрыть окно, OmniSliv остаётся в трее (у часов): таймеры, будильники, горячие клавиши и Game Booster продолжают работать. Полностью выйти — правой кнопкой по значку в трее → «Выход».',
       },
       {
         target: nav('support'),
@@ -105,7 +105,7 @@ export const TOURS = {
     ],
   },
   games: {
-    title: 'OmniDesk для игр',
+    title: 'OmniSliv для игр',
     steps: [
       {
         target: nav('booster'),
@@ -136,7 +136,7 @@ export const TOURS = {
         module: 'giveaways',
         icon: 'gift',
         title: 'Бесплатные игры',
-        text: 'Раздачи Epic, Steam, GOG — с ценами для вашей страны. OmniDesk напомнит о новых.',
+        text: 'Раздачи Epic, Steam, GOG — с ценами для вашей страны. OmniSliv напомнит о новых.',
       },
       {
         target: nav('audio'),
@@ -151,7 +151,7 @@ export const TOURS = {
     ],
   },
   work: {
-    title: 'OmniDesk для работы',
+    title: 'OmniSliv для работы',
     steps: [
       {
         target: nav('notes'),
@@ -179,7 +179,7 @@ export const TOURS = {
         module: 'ai',
         icon: 'bot',
         title: 'ИИ-ассистент',
-        text: 'Ответит, переведёт, напишет текст — и сам откроет программу, сайт или раздел OmniDesk по просьбе. Работает и без интернета через «Локальные нейросети».',
+        text: 'Ответит, переведёт, напишет текст — и сам откроет программу, сайт или раздел OmniSliv по просьбе. Работает и без интернета через «Локальные нейросети».',
       },
       {
         target: nav('translator'),
@@ -258,7 +258,7 @@ export const TOURS = {
         module: 'support',
         icon: 'stethoscope',
         title: 'Проверка ПК',
-        text: 'Быстрая проверка всего, от чего зависит OmniDesk: Windows, процессор, память, место, интернет, звук.',
+        text: 'Быстрая проверка всего, от чего зависит OmniSliv: Windows, процессор, память, место, интернет, звук.',
       },
     ],
   },
@@ -284,7 +284,7 @@ export const TOURS = {
         target: '[data-module="support"] .tabs',
         icon: 'life-buoy',
         title: 'Поддержка',
-        text: '«Проверка ПК» — что может мешать OmniDesk. «Сообщить о проблеме» — письмо разработчику со снимками и журналами. «Мои обращения» — ответы.',
+        text: '«Проверка ПК» — что может мешать OmniSliv. «Сообщить о проблеме» — письмо разработчику со снимками и журналами. «Мои обращения» — ответы.',
       },
       {
         module: 'support',
@@ -331,7 +331,7 @@ export const TOURS = {
         target: '#set-remaps',
         icon: 'repeat',
         title: 'Особые клавиши',
-        text: 'Калькулятор, почта, Print Screen, Win+E — на окна OmniDesk.',
+        text: 'Калькулятор, почта, Print Screen, Win+E — на окна OmniSliv.',
       },
       {
         module: 'settings',
@@ -341,7 +341,7 @@ export const TOURS = {
         target: '#set-cloud',
         icon: 'cloud',
         title: 'Облачная копия',
-        text: 'Копия всех настроек по ключу OmniDesk.',
+        text: 'Копия всех настроек по ключу OmniSliv.',
       },
       {
         module: 'settings',

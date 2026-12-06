@@ -19,7 +19,7 @@ const meta = byId[moduleId] || {
   full: false,
 };
 meta.full && stApp && stApp.classList.add('is-full');
-document.title = meta.title + ' — OmniDesk';
+document.title = meta.title + ' — OmniSliv';
 if (stTitleText) stTitleText.textContent = meta.title;
 if (stIcon) stIcon.setAttribute('data-lucide', meta.icon || 'layout-grid');
 btnPin?.addEventListener('click', async () => {

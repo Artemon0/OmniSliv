@@ -499,7 +499,7 @@ export default {
                     guard(async () => {
                       shareData = await api.post('/share/firewall');
                       U();
-                      toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                      toast('Брандмауэр', 'Доступ для OmniSliv разрешён', 'success');
                     }),
                 })
               )

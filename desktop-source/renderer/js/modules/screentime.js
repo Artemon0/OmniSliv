@@ -750,7 +750,7 @@ export default {
               )
             )
           ),
-          i.app === 'OmniDesk' || i.app === 'Windows'
+          i.app === 'OmniSliv' || i.app === 'Windows'
             ? h(
                 'div',
                 {
@@ -810,7 +810,7 @@ export default {
                 Y.push({
                   app: i.app,
                   minutes: H,
-                  block: Q && i.app !== 'OmniDesk' && i.app !== 'Windows',
+                  block: Q && i.app !== 'OmniSliv' && i.app !== 'Windows',
                 });
               await saveCfg({
                 limits: Y,
@@ -1053,7 +1053,7 @@ export default {
             class: 'banner',
           },
           icon('shield-check'),
-          'Записываются только названия программ и секунды — без заголовков окон и адресов сайтов. Данные лежат на этом компьютере и попадают в бекап OmniDesk.'
+          'Записываются только названия программ и секунды — без заголовков окон и адресов сайтов. Данные лежат на этом компьютере и попадают в бекап OmniSliv.'
         ),
         h(
           'div',

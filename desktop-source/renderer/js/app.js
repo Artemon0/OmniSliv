@@ -177,7 +177,7 @@ async function helpMenu(event) {
       : null,
     {
       icon: 'map',
-      label: 'Тур по OmniDesk',
+      label: 'Тур по OmniSliv',
       onClick: () =>
         startTour('intro', {
           navigate: navigate,

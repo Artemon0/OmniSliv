@@ -1,4 +1,5 @@
 #define AppExe "{app}\OmniSliv-win32-x64\OmniSliv.exe"
+#define AppUserModelId "OmniSliv.Desktop"
 
 [Setup]
 AppId=Artemon0.OmniSliv
@@ -12,7 +13,7 @@ PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=..\artifacts\installer
-OutputBaseFilename=OmniSliv-Setup
+OutputBaseFilename=OmniSliv-Setup-{#AppVersion}-{#SetupMode}
 SetupIconFile=..\desktop-source\assets\icon.ico
 UninstallDisplayIcon={#AppExe}
 RestartApplications=no
@@ -32,8 +33,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 #include PortableFiles
 
 [Icons]
-Name: "{userprograms}\OmniSliv\OmniSliv"; Filename: "{#AppExe}"; WorkingDir: "{app}\OmniSliv-win32-x64"
-Name: "{userdesktop}\OmniSliv"; Filename: "{#AppExe}"; WorkingDir: "{app}\OmniSliv-win32-x64"; Tasks: desktopicon
+Name: "{userprograms}\OmniSliv\OmniSliv"; Filename: "{#AppExe}"; WorkingDir: "{app}\OmniSliv-win32-x64"; IconFilename: "{#AppExe}"; AppUserModelID: "{#AppUserModelId}"
+Name: "{userdesktop}\OmniSliv"; Filename: "{#AppExe}"; WorkingDir: "{app}\OmniSliv-win32-x64"; IconFilename: "{#AppExe}"; AppUserModelID: "{#AppUserModelId}"; Tasks: desktopicon
 
 [Run]
 Filename: "{#AppExe}"; WorkingDir: "{app}\OmniSliv-win32-x64"; Description: "{cm:LaunchOmniSliv}"; Flags: nowait postinstall skipifsilent

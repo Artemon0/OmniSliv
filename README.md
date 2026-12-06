@@ -2,11 +2,21 @@
 
 OmniSliv — набор инструментов для Windows с интерфейсом на Electron и бэкендом C#. В основной сборке доступны файловые инструменты, передача по QR, калькулятор, заметки и системные модули. Мессенджер временно отключён.
 
-## Онлайн-установщик для Windows
+## Где что лежит
 
-Запустите `OmniSliv-Setup.exe`. Мастер скачает файлы сборки из [папки `portable/` в репозитории](https://github.com/Artemon0/OmniSliv/tree/main/portable) и проверит SHA-256 каждого файла. По умолчанию установка идёт в `%LOCALAPPDATA%\Programs\OmniSliv` без прав администратора. OmniSliv появится в меню «Пуск» и в списке установленных приложений Windows. Для установки нужен интернет. Текущая сборка с камерой и Game Booster скачивает около 751 МиБ.
+- В `artifacts/installer/` находятся онлайн- и офлайн-установщики.
+- Ветка [`portable`](https://github.com/Artemon0/OmniSliv/tree/portable/portable) содержит актуальную сборку установщика в Git LFS.
+- `desktop-source/` — интерфейс и приложение Electron. `backend-source/` — бэкенд C#.
+- `installer/` и `Build-Installer.ps1` — сценарий и сборка установщика.
+- `Build-Windows.ps1` — полная сборка приложения. Готовый ZIP появится в `artifacts/releases/`.
 
-Для сборки установщика запустите `./Build-Installer.ps1 -Compiler 'C:\путь\к\ISCC.exe'` с [Inno Setup 7.1 или новее](https://jrsoftware.org/inno-setup/downloads). Готовый `OmniSliv-Setup.exe` появится в `artifacts/installer/`. Скрипт берёт размеры и SHA-256 из указателей Git LFS и закрепляет ссылки на коммит с содержимым `portable/`. Для новой версии замените файлы в `portable/`, закоммитьте и отправьте их в GitHub через Git LFS, затем пересоберите EXE. Загрузки из `portable/` расходуют квоту Git LFS владельца репозитория.
+## Установщики для Windows
+
+Запустите `OmniSliv-Setup-<версия>-Offline.exe` для установки без интернета или `OmniSliv-Setup-<версия>-Online.exe` для скачивания файлов с GitHub. По умолчанию приложение устанавливается в `%LOCALAPPDATA%\Programs\OmniSliv` без прав администратора.
+
+Сборка требует Inno Setup 7.1 или новее. Для офлайн-сборки запустите `./Build-Installer.ps1 -Offline -PortablePath 'C:\путь\к\OmniSliv-win32-x64' -Compiler 'C:\путь\к\ISCC.exe'`. Без `-PortablePath` скрипт использует локальную папку `portable/`.
+
+Для онлайн-сборки запустите `./Build-Installer.ps1 -Compiler 'C:\путь\к\ISCC.exe'`. Скрипт читает метаданные Git LFS из текущего коммита ветки `portable` и закрепляет ссылки на этот коммит. Параметр `-PayloadCommit` позволяет пересобрать установщик для конкретного коммита. Установщик сверяет SHA-256 скачанных файлов. Оба EXE по умолчанию сохраняются в `artifacts/installer/`.
 
 ## Сборка на Windows
 
@@ -18,9 +28,7 @@ OmniSliv — набор инструментов для Windows с интерф�
 
 Готовые файлы находятся в `artifacts/releases/`: ZIP для Windows x64 и его контрольная сумма SHA-256. Распакуйте весь ZIP, затем откройте `OmniSliv.exe`. Сборка создаёт отдельный профиль OmniSliv.
 
-- `backend-source/` содержит бэкенд .NET 10.
-- `desktop-source/` содержит Electron и интерфейс.
-- `.github/workflows/windows.yml` собирает ZIP и сохраняет его как артефакт GitHub Actions. Публикация релиза выполняется отдельно.
+Сценарий `.github/workflows/windows.yml` сохраняет ZIP как артефакт GitHub Actions. Релиз публикуется отдельно.
 
 ## Дополнительные компоненты
 

@@ -59,7 +59,7 @@ const media = () => settings.get().media || {},
 function knownApps(o) {
   const l = new Map(Object.entries(media().seen || {}));
   for (const D of o?.sources || []) if (!D.internal) l.set(D.app, D.name);
-  if (media().includeOmni !== false) l.set('OmniDesk', 'OmniDesk (встроенный плеер)');
+  if (media().includeOmni !== false) l.set('OmniSliv', 'OmniSliv (встроенный плеер)');
   return [...l.entries()].map(([W, J]) => ({
     app: W,
     name: media().names?.[W] || J,
@@ -106,7 +106,7 @@ export function nowPane(element, { localKaraoke: localKaraoke } = {}) {
         {
           class: 'tiny muted',
         },
-        'Источники — то, что Windows показывает в своём медиа-окне: плееры, браузеры (одна вкладка с музыкой на браузер), Telegram и т. д. Плеер OmniDesk тоже здесь.'
+        'Источники — то, что Windows показывает в своём медиа-окне: плееры, браузеры (одна вкладка с музыкой на браузер), Telegram и т. д. Плеер OmniSliv тоже здесь.'
       )
     )
   );
@@ -183,7 +183,7 @@ export function nowPane(element, { localKaraoke: localKaraoke } = {}) {
   }
   async function j() {
     const r = await confirmDialog(
-      'OmniDesk перезапустит Яндекс Музыку с отладочным портом (только для этого компьютера, 127.0.0.1). Музыка остановится — включите её снова после перезапуска. Дальше, если Яндекс Музыка запустится сама (автозапуск, обновление), OmniDesk подключит её сразу, пока она ещё ничего не играет.',
+      'OmniSliv перезапустит Яндекс Музыку с отладочным портом (только для этого компьютера, 127.0.0.1). Музыка остановится — включите её снова после перезапуска. Дальше, если Яндекс Музыка запустится сама (автозапуск, обновление), OmniSliv подключит её сразу, пока она ещё ничего не играет.',
       {
         title: 'Громкость внутри Яндекс Музыки',
         ok: 'Перезапустить',
@@ -864,7 +864,7 @@ export function bindPane(o) {
       i = () => {
         const q = settings.get(),
           y = {};
-        for (const [H, c] of Object.entries(q.hotkeys || {})) if (c) y[c] = 'OmniDesk: ' + H;
+        for (const [H, c] of Object.entries(q.hotkeys || {})) if (c) y[c] = 'OmniSliv: ' + H;
         for (const [Q, r] of HK) if (f[Q]) y[f[Q]] = r;
         return y;
       },
@@ -958,7 +958,7 @@ export function bindPane(o) {
           class: 'ws-checks',
         },
         n
-          .filter((q) => q.app !== 'OmniDesk')
+          .filter((q) => q.app !== 'OmniSliv')
           .map((q) =>
             h(
               'label',
@@ -985,7 +985,7 @@ export function bindPane(o) {
           },
         },
         n
-          .filter((q) => q.app !== 'OmniDesk')
+          .filter((q) => q.app !== 'OmniSliv')
           .map((q) =>
             h(
               'div',
@@ -1202,13 +1202,13 @@ export function bindPane(o) {
           M(
             'Меню «Сейчас играет» в трее',
             'tray',
-            'Управление и выбор приложения из значка OmniDesk.',
+            'Управление и выбор приложения из значка OmniSliv.',
             true
           ),
           M(
-            'Встроенный плеер OmniDesk — тоже источник',
+            'Встроенный плеер OmniSliv — тоже источник',
             'includeOmni',
-            'Плеер OmniDesk участвует в выборе наравне с другими.',
+            'Плеер OmniSliv участвует в выборе наравне с другими.',
             true
           ),
           M(
@@ -1220,7 +1220,7 @@ export function bindPane(o) {
           M(
             'Подключать Яндекс Музыку автоматически',
             'yandexAuto',
-            'Запустилась без порта (автозапуск Windows, обновление) и ещё ничего не играет — OmniDesk сразу тихо перезапустит её с ним. Играющую не трогает.',
+            'Запустилась без порта (автозапуск Windows, обновление) и ещё ничего не играет — OmniSliv сразу тихо перезапустит её с ним. Играющую не трогает.',
             true
           ),
           M(
@@ -1247,7 +1247,7 @@ export function bindPane(o) {
             {
               class: 'small muted',
             },
-            'Этими приложениями OmniDesk никогда не управляет (например, Discord или браузер).'
+            'Этими приложениями OmniSliv никогда не управляет (например, Discord или браузер).'
           ),
           n.length > 1
             ? wsChecksElement

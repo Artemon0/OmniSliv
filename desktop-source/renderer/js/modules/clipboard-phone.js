@@ -271,7 +271,7 @@ export async function mountPhone(o) {
               {
                 class: 'tiny muted',
               },
-              'Лёгкий сервер работает всё время, пока запущен OmniDesk (в том числе свёрнутым в трей).'
+              'Лёгкий сервер работает всё время, пока запущен OmniSliv (в том числе свёрнутым в трей).'
             ),
             I
           )
@@ -445,7 +445,7 @@ export async function mountPhone(o) {
                   guard(async () => {
                     phoneclipData = await api.post('/phoneclip/firewall');
                     X();
-                    toast('Брандмауэр', 'Доступ для OmniDesk разрешён', 'success');
+                    toast('Брандмауэр', 'Доступ для OmniSliv разрешён', 'success');
                   }),
               })
             )

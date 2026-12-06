@@ -282,12 +282,13 @@ inp.addEventListener('keydown', (event) => {
 });
 window.omni.on('palette:show', async () => {
   lastH = 0;
-  await settings.load().catch(() => {});
-  applyTheme();
+  clearTimeout(timer);
   inp.value = '';
   answer.classList.add('hidden');
   delete answer.dataset.text;
   inp.focus();
   update();
+  await settings.load().catch(() => {});
+  applyTheme();
 });
-update();
+await window.omni.invoke('palette:ready');

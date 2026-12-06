@@ -1006,7 +1006,7 @@ export default {
           onClick: () => t(p0),
         },
         !p0.isDir && {
-          label: 'Открыть в OmniDesk',
+          label: 'Открыть в OmniSliv',
           icon: 'file-code-2',
           onClick: () =>
             navigate('viewer', {

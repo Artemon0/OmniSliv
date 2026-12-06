@@ -16,7 +16,7 @@ const { pathToFileURL } = require('url');
 const booster = require('./booster');
 
 // AppUserModelID: по нему Windows группирует окна на панели задач и ищет ярлык со значком.
-// Должен совпадать с build.appId в package.json (его ставит в ярлыки установщик).
+// Должен совпадать с AppUserModelID ярлыков в installer/OmniSliv.iss.
 const APP_ID = 'OmniSliv.Desktop';
 
 // Нигде не «Electron»: в разработке запуск идёт через runtime/OmniDesk.exe (tools/make-runtime.js) — тот же движок,
@@ -150,7 +150,7 @@ function applyKeySound() {
   const on = !!settings.keysound?.enabled;
   if (on && (!ksWin || ksWin.isDestroyed())) {
     ksWin = new BrowserWindow({
-      show: false, width: 120, height: 80, skipTaskbar: true, focusable: false, title: 'OmniDesk: звук клавиатуры',
+      show: false, width: 120, height: 80, skipTaskbar: true, focusable: false, title: 'OmniSliv: звук клавиатуры',
       webPreferences: { ...prefs(), backgroundThrottling: false, autoplayPolicy: 'no-user-gesture-required' },
     });
     ksWin.loadFile(path.join(RENDERER, 'keysound.html'));
@@ -269,7 +269,7 @@ function openClicker(tab) {
     minWidth: 820,
     minHeight: 580,
     show: false,
-    title: 'Автокликер и макросы — OmniDesk',
+    title: 'Автокликер и макросы — OmniSliv',
     icon: ICON,
     backgroundColor: isDark() ? '#0e1016' : '#f4f5f9',
     titleBarStyle: 'hidden',
@@ -299,7 +299,7 @@ async function openClipPopup() {
     clipPopWin = new BrowserWindow({
       width: W, height: H, x, y, frame: false, resizable: false, minimizable: false, maximizable: false,
       ...(acrylic ? { backgroundMaterial: 'acrylic', backgroundColor: '#00000000' } : { transparent: true }),
-      skipTaskbar: true, alwaysOnTop: true, show: false, title: 'Буфер обмена — OmniDesk', icon: ICON, webPreferences: prefs(),
+      skipTaskbar: true, alwaysOnTop: true, show: false, title: 'Буфер обмена — OmniSliv', icon: ICON, webPreferences: prefs(),
     });
     clipPopWin.setAlwaysOnTop(true, 'pop-up-menu');
     clipPopWin.loadFile(path.join(RENDERER, 'clip-popup.html'), { query: { hwnd: String(at?.hwnd || 0) } });
@@ -334,7 +334,7 @@ function openOcrWindow(r) {
   const win = new BrowserWindow({
     x, y, width, height, minWidth: 300, minHeight: 140,
     frame: false, alwaysOnTop: true, skipTaskbar: false, show: false, resizable: true,
-    title: r.live ? 'Живой перевод — OmniDesk' : 'Перевод с экрана — OmniDesk',
+    title: r.live ? 'Живой перевод — OmniSliv' : 'Перевод с экрана — OmniSliv',
     icon: ICON, backgroundColor: isDark() ? '#12141b' : '#f4f5f9', webPreferences: prefs(),
   });
   win.setAlwaysOnTop(true, 'screen-saver');
@@ -415,7 +415,7 @@ function openStandalone(module = 'calculator') {
   const win = new BrowserWindow({
     ...bounds,
     show: false,
-    title: `${modTitle} — OmniDesk`,
+    title: `${modTitle} — OmniSliv`,
     icon: ICON,
     backgroundColor: isDark() ? '#0e1016' : '#f4f5f9',
     titleBarStyle: 'hidden',
@@ -508,7 +508,7 @@ function handleEvent({ type, data }) {
       notify(data);
       break;
     case 'ring':
-      openRing(data?.title || 'OmniDesk', data?.body || '');
+      openRing(data?.title || 'OmniSliv', data?.body || '');
       break;
     case 'msg.call':
       if (data?.ev === 'open') openCallWindow(!!data.call?.outgoing);
@@ -596,14 +596,14 @@ function notify(data) {
   if (data?.extra?.giveaway && process.platform === 'win32') return giveawayToast(data);
   // Режим стримера: коды, адреса и пути не показываем во всплывающем уведомлении — его видно в трансляции.
   if (streamerState.active && settings.streamer?.maskNotify !== false && (data?.extra?.code || looksSecret(`${data?.title || ''} ${data?.body || ''}`))) {
-    data = { ...data, title: looksSecret(data?.title || '') ? 'OmniDesk' : data.title, body: 'Содержимое скрыто — включён режим стримера' };
+    data = { ...data, title: looksSecret(data?.title || '') ? 'OmniSliv' : data.title, body: 'Содержимое скрыто — включён режим стримера' };
   }
   // Сообщение в мессенджере — в значке уведомления аватарка отправителя (png/jpeg; webp Windows не покажет — тогда значок OmniDesk)
   let nIcon = ICON_PNG;
   if (data?.extra?.im && typeof data.extra.avatar === 'string' && /^data:image\/(png|jpeg);base64,/.test(data.extra.avatar)) {
     try { const img = nativeImage.createFromDataURL(data.extra.avatar); if (!img.isEmpty()) nIcon = img.resize({ width: 96, height: 96, quality: 'best' }); } catch { }
   }
-  const n = new Notification({ title: data.title || 'OmniDesk', body: data.body || '', icon: nIcon, silent: settings.notify?.sound === false });
+  const n = new Notification({ title: data.title || 'OmniSliv', body: data.body || '', icon: nIcon, silent: settings.notify?.sound === false });
   n.on('click', () => (data.extra?.call && callWin && !callWin.isDestroyed() ? focusCallWindow() : data.extra?.sharePath ? shell.showItemInFolder(data.extra.sharePath) : data.module === 'clicker' ? openClicker() : showMain(data.module, data.extra?.chat ? { chat: data.extra.chat } : undefined)));
   n.show();
 }
@@ -797,7 +797,7 @@ function createCrosshair() {
   xhReady = false;
   xhWin = new BrowserWindow({
     width: 64, height: 64, frame: false, transparent: true, resizable: false, movable: false, focusable: false, skipTaskbar: true,
-    alwaysOnTop: true, show: false, hasShadow: false, minimizable: false, maximizable: false, fullscreenable: false, title: 'OmniDesk Crosshair',
+    alwaysOnTop: true, show: false, hasShadow: false, minimizable: false, maximizable: false, fullscreenable: false, title: 'OmniSliv Crosshair',
     webPreferences: { ...prefs(), backgroundThrottling: false },
   });
   xhWin.setAlwaysOnTop(true, 'screen-saver');
@@ -916,7 +916,7 @@ function openCallWindow(outgoing) {
   callWin = new BrowserWindow({
     x: wa.x + wa.width - w - 20, y: wa.y + wa.height - h - 20, width: w, height: h, minWidth: 320, minHeight: 440,
     frame: false, resizable: true, maximizable: true, show: false, alwaysOnTop: true,
-    title: 'Звонок — OmniDesk', icon: ICON, backgroundColor: '#0d0f15',
+    title: 'Звонок — OmniSliv', icon: ICON, backgroundColor: '#0d0f15',
     webPreferences: { ...prefs(), backgroundThrottling: false, autoplayPolicy: 'no-user-gesture-required' },
   });
   callWin.setAlwaysOnTop(true, 'pop-up-menu');
@@ -1371,7 +1371,7 @@ function widgetMenu(win) {
         click: () => updateWidget(id, { opacity: o }),
       })),
     },
-    { label: 'Открыть в OmniDesk', click: () => showMain(widgetModule(entry.type)) },
+    { label: 'Открыть в OmniSliv', click: () => showMain(widgetModule(entry.type)) },
     { type: 'separator' },
     { label: 'Убрать виджет', click: () => win.close() },
   ]).popup({ window: win });
@@ -1432,7 +1432,7 @@ async function loadAudioTray() {
 
 function audioTrayMenu() {
   const v = audioTray.voice;
-  const post = (p, body) => backend.request(p, { method: 'POST', body: body ?? {} }).then(() => loadAudioTray()).catch((e) => dialog.showErrorBox('OmniDesk', e.message));
+  const post = (p, body) => backend.request(p, { method: 'POST', body: body ?? {} }).then(() => loadAudioTray()).catch((e) => dialog.showErrorBox('OmniSliv', e.message));
   const fav = audioTray.presets.filter((p) => p.favorite);
   const list = (fav.length ? fav : audioTray.presets).slice(0, 14);
   const cur = v?.config?.preset;
@@ -1511,8 +1511,11 @@ function toggleMouseHud() {
 }
 
 // ---------------------------------------------------------------- палитра команд
+let paletteReady = false;
+let paletteOpenPending = false;
+
 function createPalette() {
-  paletteWin = new BrowserWindow({
+  const win = new BrowserWindow({
     width: 720,
     height: 76,
     frame: false,
@@ -1524,20 +1527,41 @@ function createPalette() {
     hasShadow: false,
     webPreferences: prefs(),
   });
-  paletteWin.setAlwaysOnTop(true, 'pop-up-menu');
-  toolWin(paletteWin); // палитра — служебное окно: без своей кнопки (с атомом Electron) на панели задач и в Alt+Tab
-  paletteWin.loadFile(path.join(RENDERER, 'palette.html'));
-  paletteWin.on('blur', () => {
-    if (!paletteWin.webContents.isDevToolsOpened()) paletteWin.hide();
+  paletteWin = win;
+  win.setAlwaysOnTop(true, 'pop-up-menu');
+  toolWin(win); // палитра — служебное окно: без своей кнопки (с атомом Electron) на панели задач и в Alt+Tab
+  win.on('blur', () => {
+    if (!win.webContents.isDevToolsOpened()) win.hide();
+  });
+  win.on('closed', () => {
+    paletteWin = null;
+    paletteReady = false;
+    paletteOpenPending = false;
+  });
+  win.webContents.once('render-process-gone', () => {
+    if (!win.isDestroyed()) win.destroy();
+  });
+  win.loadFile(path.join(RENDERER, 'palette.html')).catch((error) => {
+    if (win.isDestroyed()) return;
+    console.error('palette load', error.message);
+    win.destroy();
   });
 }
 
 function togglePalette() {
-  if (!paletteWin || paletteWin.isDestroyed()) createPalette();
-  if (paletteWin.isVisible()) {
+  if (paletteWin?.isVisible()) {
     paletteWin.hide();
     return;
   }
+  if (!paletteWin) createPalette();
+  if (!paletteReady) {
+    paletteOpenPending = !paletteOpenPending;
+    return;
+  }
+  showPalette();
+}
+
+function showPalette() {
   const d = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
   const [w] = paletteWin.getSize();
   paletteWin.setPosition(Math.round(d.workArea.x + (d.workArea.width - w) / 2), Math.round(d.workArea.y + d.workArea.height * 0.18));
@@ -1548,7 +1572,7 @@ function togglePalette() {
 
 // ---------------------------------------------------------------- оверлеи: пипетка, линейка, маркер
 // По окну на каждый монитор: пипетка, линейка и маркер работают на любом экране.
-// Окна создаются заранее и переиспользуются (после закрытия — скрываются и перезагружаются),
+// Окна создаются заранее и переиспользуются со сбросом состояния между открытиями,
 // снимки экранов делает C# бэкенд (GDI, точные пиксели). Окно показывается, когда кадр уже нарисован.
 const overlays = new Map(); // display.id -> { win, display, active, waiting, pending, used, t0 }
 let overlaySession = 0;
@@ -1586,7 +1610,15 @@ function createOverlayWindow(d) {
       if (e.level === 'error' || e.level === 'warning') console.log(`[overlay:${e.level}] ${e.message} (${e.sourceId}:${e.lineNumber})`);
     });
   }
-  win.loadFile(path.join(RENDERER, 'overlay.html'));
+  win.loadFile(path.join(RENDERER, 'overlay.html')).catch((error) => {
+    if (!win.isDestroyed()) {
+      console.error('overlay load', error.message);
+      win.destroy();
+    }
+  });
+  win.webContents.once('render-process-gone', () => {
+    if (!win.isDestroyed()) win.destroy();
+  });
   return o;
 }
 
@@ -1606,15 +1638,14 @@ function ensureOverlays() {
 function closeOverlays() {
   if (!overlayOpen) return;
   overlayOpen = false;
-  overlaySession++;
+  const session = overlaySession++;
   for (const o of overlays.values()) {
     o.pending = null;
     o.active = false;
     if (o.win.isDestroyed() || !o.used) continue;
     o.used = false;
-    o.waiting = null;
     o.win.hide();
-    o.win.webContents.reload(); // чистое состояние к следующему открытию
+    o.win.webContents.send('overlay:reset', session);
   }
 }
 
@@ -1693,6 +1724,7 @@ async function openOverlay(mode) {
     const d = o.display;
     deliver(o, {
       mode,
+      session,
       active: o.active,
       scale: d.scaleFactor,
       bounds: d.bounds,
@@ -1715,9 +1747,9 @@ function rebuildTray() {
   if (!tray) return;
   const hk = settings.hotkeys || {};
   const active = workspaces.state?.active;
-  const post = (p, body) => backend.request(p, { method: 'POST', body: body ?? {} }).catch((e) => dialog.showErrorBox('OmniDesk', e.message));
+  const post = (p, body) => backend.request(p, { method: 'POST', body: body ?? {} }).catch((e) => dialog.showErrorBox('OmniSliv', e.message));
   const menu = Menu.buildFromTemplate([
-    { label: 'Открыть OmniDesk', click: () => showMain(), accelerator: toElectron(hk.showMain), registerAccelerator: false },
+    { label: 'Открыть OmniSliv', click: () => showMain(), accelerator: toElectron(hk.showMain), registerAccelerator: false },
     { label: 'Палитра команд', click: togglePalette, accelerator: toElectron(hk.palette), registerAccelerator: false },
     { type: 'separator' },
     { label: 'Не спать', type: 'checkbox', checked: !!awakeState.enabled, accelerator: toElectron(hk.awake), registerAccelerator: false, click: () => post('/api/awake/toggle') },
@@ -1779,7 +1811,7 @@ function rebuildTray() {
   const playing = mediaState?.sources?.find((s) => s.id === mediaState.target && s.playing);
   const track = playing && settings.media?.tray !== false ? `\n♪ ${[playing.title, playing.artist].filter(Boolean).join(' — ')}` : '';
   // подсказка значка в трее — не длиннее 127 символов
-  tray.setToolTip(`OmniDesk${status.length ? ` — ${status.join(', ')}` : ''}${track}`.slice(0, 127));
+  tray.setToolTip(`OmniSliv${status.length ? ` — ${status.join(', ')}` : ''}${track}`.slice(0, 127));
 }
 const rebuildTraySoon = debounce(() => rebuildTray(), 300);
 
@@ -1874,8 +1906,8 @@ function linuxAutostart(on) {
     if (!on) { fs.rmSync(file, { force: true }); return; }
     const exe = process.env.APPIMAGE || process.execPath;
     const q = (s) => (/[\s"'\\$`]/.test(s) ? `"${s.replace(/(["\\$`])/g, '\\$1')}"` : s);
-    const text = ['[Desktop Entry]', 'Type=Application', 'Name=OmniDesk', `Exec=${q(exe)} --hidden`, 'Icon=omnidesk',
-      'X-GNOME-Autostart-enabled=true', 'NoDisplay=false', 'Comment=OmniDesk — всё в одном', ''].join('\n');
+    const text = ['[Desktop Entry]', 'Type=Application', 'Name=OmniSliv', `Exec=${q(exe)} --hidden`, 'Icon=omnidesk',
+      'X-GNOME-Autostart-enabled=true', 'NoDisplay=false', 'Comment=OmniSliv — всё в одном', ''].join('\n');
     if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === text) return;
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(file, text);
@@ -1908,10 +1940,10 @@ function applySettings(next) {
 
 function findFfmpeg() {
   const candidates = [
-    path.join(process.env.APPDATA || '', 'OmniDesk', 'tools', 'ffmpeg', 'ffmpeg.exe'),
-    path.join(process.env.APPDATA || '', 'OmniDesk', 'tools', 'ffmpeg', 'bin', 'ffmpeg.exe'),
-    path.join(process.env.LOCALAPPDATA || '', 'OmniDesk', 'tools', 'ffmpeg', 'ffmpeg.exe'),
-    path.join(process.env.LOCALAPPDATA || '', 'OmniDesk', 'tools', 'ffmpeg', 'bin', 'ffmpeg.exe'),
+    path.join(process.env.APPDATA || '', 'OmniSliv', 'tools', 'ffmpeg', 'ffmpeg.exe'),
+    path.join(process.env.APPDATA || '', 'OmniSliv', 'tools', 'ffmpeg', 'bin', 'ffmpeg.exe'),
+    path.join(process.env.LOCALAPPDATA || '', 'OmniSliv', 'tools', 'ffmpeg', 'ffmpeg.exe'),
+    path.join(process.env.LOCALAPPDATA || '', 'OmniSliv', 'tools', 'ffmpeg', 'bin', 'ffmpeg.exe'),
   ];
   for (const c of candidates) {
     try { if (fs.existsSync(c)) return c; } catch {}
@@ -2031,9 +2063,9 @@ const handlers = {
     const d = new Date();
     const stamp = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     const r = await dialog.showSaveDialog(win, {
-      title: 'Сохранить бекап OmniDesk',
-      defaultPath: `OmniDesk-${stamp}.omnibackup`,
-      filters: [{ name: 'Бекап OmniDesk', extensions: ['omnibackup'] }],
+      title: 'Сохранить бекап OmniSliv',
+      defaultPath: `OmniSliv-${stamp}.omnibackup`,
+      filters: [{ name: 'Бекап OmniSliv', extensions: ['omnibackup'] }],
     });
     if (r.canceled || !r.filePath) return { canceled: true };
     const res = await fetch(backend.url + '/api/backup/create', {
@@ -2049,9 +2081,9 @@ const handlers = {
   'backup:pick': async (e) => {
     const win = BrowserWindow.fromWebContents(e.sender);
     const r = await dialog.showOpenDialog(win, {
-      title: 'Выбрать бекап OmniDesk',
+      title: 'Выбрать бекап OmniSliv',
       properties: ['openFile'],
-      filters: [{ name: 'Бекап OmniDesk', extensions: ['omnibackup'] }, { name: 'Все файлы', extensions: ['*'] }],
+      filters: [{ name: 'Бекап OmniSliv', extensions: ['omnibackup'] }, { name: 'Все файлы', extensions: ['*'] }],
     });
     return r.canceled || !r.filePaths[0] ? null : r.filePaths[0];
   },
@@ -2077,7 +2109,7 @@ const handlers = {
     }
   },
   'app:tempDir': async () => {
-    const dir = path.join(app.getPath('temp'), 'OmniDesk');
+    const dir = path.join(app.getPath('temp'), 'OmniSliv');
     await fs.promises.mkdir(dir, { recursive: true });
     return dir;
   },
@@ -2283,9 +2315,9 @@ const handlers = {
     } else o.waiting = resolve;
   }),
   // Окно нарисовало кадр — показываем. На разных DPI Windows может выставить размер неточно, поэтому bounds ещё раз.
-  'overlay:ready': (e) => {
+  'overlay:ready': (e, session) => {
     const o = overlayOf(e.sender);
-    if (!o || !o.used) return;
+    if (!o?.used || session !== overlaySession) return;
     o.win.setBounds(o.display.bounds);
     if (!IS_PACKAGED) console.log(`[overlay] экран ${o.display.id} готов за ${Date.now() - o.t0} мс`);
     // Показываем прозрачным: до первого свежего кадра Windows может вывести картинку прошлого открытия.
@@ -2294,24 +2326,33 @@ const handlers = {
       o.win.show();
       o.win.focus();
     } else o.win.showInactive();
-    o.win.webContents.send('overlay:shown');
-    setTimeout(() => o.used && !o.win.isDestroyed() && o.win.setOpacity(1), 150); // на случай, если кадр не отчитался
+    o.win.webContents.send('overlay:shown', session);
+    setTimeout(() => {
+      if (session === overlaySession && o.used && !o.win.isDestroyed()) o.win.setOpacity(1);
+    }, 150); // на случай, если кадр не отчитался
   },
-  'overlay:painted': (e) => {
+  'overlay:painted': (e, session) => {
     const o = overlayOf(e.sender);
-    if (o && o.used) o.win.setOpacity(1);
+    if (o?.used && session === overlaySession) o.win.setOpacity(1);
   },
   // Курсор перешёл на другой экран: клавиши (стрелки, Esc, Ctrl+Z) должны идти туда.
-  'overlay:focus': (e) => {
+  'overlay:focus': (e, session) => {
     const o = overlayOf(e.sender);
-    if (o && o.used && !o.win.isFocused()) o.win.focus();
+    if (o?.used && session === overlaySession && !o.win.isFocused()) o.win.focus();
   },
   // Маркер: инструмент, цвет и толщина общие для всех экранов.
-  'overlay:sync': (e, state) => {
-    for (const o of overlays.values()) if (o.used && !o.win.isDestroyed() && o.win.webContents.id !== e.sender.id) o.win.webContents.send('overlay:sync', state);
+  'overlay:sync': (e, session, state) => {
+    if (session !== overlaySession || !overlayOf(e.sender)?.used) return;
+    for (const o of overlays.values()) if (o.used && !o.win.isDestroyed() && o.win.webContents.id !== e.sender.id) o.win.webContents.send('overlay:sync', session, state);
   },
-  'overlay:close': () => closeOverlays(),
-  'overlay:region': (_e, r) => { closeOverlays(); openOcrWindow(r); },
+  'overlay:close': (e, session) => {
+    if (session === overlaySession && overlayOf(e.sender)?.used) closeOverlays();
+  },
+  'overlay:region': (e, session, region) => {
+    if (session !== overlaySession || !overlayOf(e.sender)?.used) return;
+    closeOverlays();
+    openOcrWindow(region);
+  },
   'ocr:open': (_e, mode) => openOverlay(mode === 'live' ? 'ocrlive' : 'ocr'),
   'clippop:hide': () => { if (clipPopWin && !clipPopWin.isDestroyed()) clipPopWin.hide(); },
   'clippop:open': () => openClipPopup(),
@@ -2325,7 +2366,7 @@ const handlers = {
   'overlay:save': async (_e, dataUrl) => {
     const img = nativeImage.createFromDataURL(dataUrl);
     await copyImage(img);
-    const dir = path.join(app.getPath('pictures'), 'OmniDesk');
+    const dir = path.join(app.getPath('pictures'), 'OmniSliv');
     await fs.promises.mkdir(dir, { recursive: true });
     const stamp = new Date().toISOString().replace(/[:T]/g, '-').slice(0, 19);
     const file = path.join(dir, `screen-${stamp}.png`);
@@ -2333,6 +2374,13 @@ const handlers = {
     new Notification({ title: 'Снимок сохранён', body: `${file}
 Картинка скопирована в буфер обмена`, icon: ICON_PNG }).show();
     return file;
+  },
+  'palette:ready': (e) => {
+    if (paletteWin?.webContents !== e.sender) return;
+    paletteReady = true;
+    if (!paletteOpenPending) return;
+    paletteOpenPending = false;
+    showPalette();
   },
   'palette:hide': () => paletteWin?.hide(),
   'palette:resize': (_e, h) => {
@@ -2398,7 +2446,7 @@ const handlers = {
     const o = shortcutOptions();
     const r = await backend.request('/api/shell/desktop-shortcut', {
       method: 'POST',
-      body: { name: 'OmniDesk', target: o.target, args: o.args || null, workDir: o.cwd, icon: o.icon, monitor },
+      body: { name: 'OmniSliv', target: o.target, args: o.args || null, workDir: o.cwd, icon: o.icon, monitor },
     });
     tagShortcut(r.path); // AppUserModelID — чтобы закреплённый ярлык и окно были одной кнопкой
     return r;
@@ -2413,30 +2461,41 @@ for (const [ch, fn] of Object.entries(handlers)) ipcMain.handle(ch, fn);
 ipcMain.on('player:cmd', (_e, cmd) => mainWin?.webContents.send('player:cmd', cmd));
 
 // ---------------------------------------------------------------- ярлыки Windows
-// Значок кнопки на панели задач Windows берёт из ярлыка с тем же AppUserModelID, что у приложения;
-// без такого ярлыка — из exe (в разработке это атом electron.exe). Установщик создаёт ярлык сам,
-// в разработке — создаём его в меню «Пуск» здесь. Ярлыку на рабочем столе тоже нужен этот ID.
+// Windows использует значок ярлыка с тем же AppUserModelID, что у приложения.
 function shortcutOptions() {
   return {
     target: process.execPath,
     args: IS_PACKAGED ? '' : `"${app.getAppPath()}"`,
     cwd: IS_PACKAGED ? path.dirname(process.execPath) : app.getAppPath(),
-    icon: IS_PACKAGED ? process.execPath : path.join(__dirname, '..', 'assets', 'icon.ico'),
+    icon: IS_PACKAGED ? process.execPath : ICON,
     iconIndex: 0,
     appUserModelId: APP_ID,
-    description: 'OmniDesk — всё в одном',
+    description: 'OmniSliv — всё в одном',
   };
 }
-function tagShortcut(file) {
+function tagShortcut(file, repairMissingTarget = false) {
   try {
     const link = shell.readShortcutLink(file);
-    if (link.target.toLowerCase() === process.execPath.toLowerCase() && link.appUserModelId !== APP_ID) shell.writeShortcutLink(file, 'update', { appUserModelId: APP_ID });
+    const { target, cwd, icon, iconIndex, appUserModelId } = shortcutOptions();
+    if (link.target.toLowerCase() !== target.toLowerCase()) {
+      // Старый ярлык с этим ID может скрыть значок даже при запуске нового exe напрямую.
+      if (repairMissingTarget && link.appUserModelId === APP_ID &&
+          path.basename(link.target).toLowerCase() === 'omnisliv.exe' && !fs.existsSync(link.target)) {
+        shell.writeShortcutLink(file, 'update', { target, cwd, icon, iconIndex });
+      }
+      return;
+    }
+    if (link.appUserModelId !== appUserModelId || (link.icon || '').toLowerCase() !== icon.toLowerCase() || link.iconIndex !== iconIndex) {
+      shell.writeShortcutLink(file, 'update', { appUserModelId, icon, iconIndex });
+    }
   } catch {}
 }
 function ensureWindowsShortcuts() {
   if (process.platform !== 'win32') return;
+  const roaming = app.getPath('appData');
+  const programs = path.join(roaming, 'Microsoft', 'Windows', 'Start Menu', 'Programs');
   if (!IS_PACKAGED) {
-    const start = path.join(app.getPath('appData'), 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'OmniDesk (разработка).lnk');
+    const start = path.join(programs, 'OmniDesk (разработка).lnk');
     try {
       // Переписываем, только если ярлык другой: перезапись при каждом старте совпадала с появлением кнопки на панели
       // задач — Windows не находила ярлык в этот миг и ставила значок electron.exe (атом).
@@ -2452,8 +2511,11 @@ function ensureWindowsShortcuts() {
     }
   }
   if (!IS_PACKAGED) migrateElectronShortcuts();
-  const desk = path.join(app.getPath('desktop'), 'OmniSliv.lnk');
-  if (fs.existsSync(desk)) tagShortcut(desk);
+  tagShortcut(path.join(programs, 'OmniSliv', 'OmniSliv.lnk'));
+  tagShortcut(path.join(programs, 'OmniSliv.lnk'), IS_PACKAGED);
+  tagShortcut(path.join(app.getPath('desktop'), 'OmniSliv.lnk'), IS_PACKAGED);
+  const taskbar = path.join(roaming, 'Microsoft', 'Internet Explorer', 'Quick Launch', 'User Pinned', 'TaskBar');
+  tagShortcut(path.join(taskbar, 'OmniSliv.lnk'), IS_PACKAGED);
   fixForeignShortcuts();
 }
 
@@ -2499,17 +2561,18 @@ function migrateElectronShortcuts() {
 
 // Electron в разработке сама кладёт в «Пуск» ярлык «Electron.lnk» с нашим AppUserModelID (нужен для уведомлений Windows),
 // но без значка — и панель задач берёт значок оттуда: атом вместо OmniDesk. Ставим в такие ярлыки наш значок.
-function fixForeignShortcuts() {
+async function fixForeignShortcuts() {
   if (process.platform !== 'win32') return;
   const want = shortcutOptions();
   const dir = path.join(app.getPath('appData'), 'Microsoft', 'Windows', 'Start Menu', 'Programs');
   let files = [];
   try {
-    files = fs.readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.lnk'));
+    files = (await fs.promises.readdir(dir)).filter((f) => f.toLowerCase().endsWith('.lnk'));
   } catch {
     return;
   }
   for (const f of files) {
+    await new Promise(setImmediate);
     const file = path.join(dir, f);
     try {
       const link = shell.readShortcutLink(file);
@@ -2570,21 +2633,23 @@ function prepareMobileUi() {
   const dest = path.join(app.getPath('appData'), '..', 'Local', 'OmniSliv', `ui-${app.getVersion()}`);
   process.env.OMNI_UI_DIR = dest;
   if (fs.existsSync(path.join(dest, '.ready'))) return;
-  setTimeout(() => {
+  setTimeout(async () => {
     try {
-      const copy = (src, dst) => {
-        fs.mkdirSync(dst, { recursive: true });
-        for (const e of fs.readdirSync(src, { withFileTypes: true })) {
-          const s = path.join(src, e.name), d = path.join(dst, e.name);
-          if (e.isDirectory()) copy(s, d); else fs.writeFileSync(d, fs.readFileSync(s));
+      const base = app.getAppPath();
+      const copy = async (src, dst) => {
+        await fs.promises.mkdir(dst, { recursive: true });
+        for (const entry of await fs.promises.readdir(src, { withFileTypes: true })) {
+          const from = path.join(src, entry.name);
+          const to = path.join(dst, entry.name);
+          if (entry.isDirectory()) await copy(from, to);
+          else await fs.promises.writeFile(to, await fs.promises.readFile(from));
         }
       };
-      const base = app.getAppPath();
       for (const rel of ['renderer', 'assets', 'node_modules/lucide/dist/umd', 'node_modules/marked/lib']) {
         const src = path.join(base, rel);
-        if (fs.existsSync(src)) copy(src, path.join(dest, rel));
+        if (fs.existsSync(src)) await copy(src, path.join(dest, rel));
       }
-      fs.writeFileSync(path.join(dest, '.ready'), app.getVersion());
+      await fs.promises.writeFile(path.join(dest, '.ready'), app.getVersion());
     } catch (e) { console.error('[телефон] интерфейс не скопирован:', e.message); }
   }, 4000);
 }
@@ -2595,31 +2660,35 @@ app.whenReady().then(async () => {
   // запуск затянулся — пишем в журнал, на каком этапе стоим (иначе при «вечном» запуске журнал пустой)
   for (const s of [30, 120]) setTimeout(() => { if (!startShown) { mark(`ждём уже ${s} с`); writeStartLog(); startLog.pop(); } }, s * 1000);
   settings = readSettingsFile();
+  pendingFile = fileFromArgv(process.argv);
   backendReady = backend.start();
   backendReady.catch(() => {});
-  // окно готовим сразу (скрытым): интерфейс загрузится, пока стартует бэкенд
+  ensureWindowsShortcuts();
+  createMainWindow(false);
   try {
     await backendReady;
     mark('бэкенд готов');
   } catch (e) {
-    dialog.showErrorBox('OmniDesk', `Не удалось запустить C# бэкенд:\n${e.message}\n\nСоберите его командой: npm run backend:build`);
+    dialog.showErrorBox('OmniSliv', `Не удалось запустить C# бэкенд:\n${e.message}\n\nСоберите его командой: npm run backend:build`);
     app.exit(1);
     return;
   }
   backend.on('restarted', () => mainWin?.webContents.send('backend:changed'));
-  backend.on('fatal', (e) => dialog.showErrorBox('OmniDesk', `Бэкенд остановлен: ${e.message}`));
+  backend.on('fatal', (e) => dialog.showErrorBox('OmniSliv', `Бэкенд остановлен: ${e.message}`));
 
   startupDone = true;
 
+  // Готовим окна и прогреваем захват, пока загружаются параметры и меню.
+  ensureOverlays();
+  backend.requestBuffer('/api/screen/capture?x=0&y=0&w=1&h=1').catch(() => {});
   // четыре запроса — параллельно (раньше по очереди)
   const [s1, a1, st1, hk1] = await Promise.all(['/api/settings', '/api/awake', '/api/streamer', '/api/hotkeys'].map((u) => backend.request(u).catch(() => null)));
   if (s1) settings = s1;
   if (a1) awakeState = a1;
   if (st1) streamerState = st1;
   if (hk1) hookActive = hk1.active;
+  connectEvents();
   mark('настройки получены');
-  pendingFile = fileFromArgv(process.argv);
-  ensureWindowsShortcuts();
   setTimeout(fixForeignShortcuts, 8000); // Electron может создать свой ярлык позже — при первом уведомлении
   const hidden = (process.argv.includes('--hidden') || settings.startMinimized) && !showAfterStart;
   if (hidden) { startShown = true; mark('запуск в трей'); writeStartLog(); }
@@ -2633,15 +2702,13 @@ app.whenReady().then(async () => {
     if (mainWinReady) { mainWin.show(); mainWin.focus(); } else mainWin.once('ready-to-show', () => { mainWin?.show(); mainWin?.focus(); });
   }
   createTray();
-  createPalette();
   const failedHotkeys = applySettings(settings);
   // Сочетание занято другой программой — иначе оно просто молча «не работает».
   if (failedHotkeys.length && Notification.isSupported()) {
-    const n = new Notification({ title: 'OmniDesk: горячие клавиши', body: `Заняты другой программой: ${failedHotkeys.join(', ')}. Назначьте другие в настройках.`, icon: ICON_PNG });
+    const n = new Notification({ title: 'OmniSliv: горячие клавиши', body: `Заняты другой программой: ${failedHotkeys.join(', ')}. Назначьте другие в настройках.`, icon: ICON_PNG });
     n.on('click', () => showMain('settings'));
     n.show();
   }
-  connectEvents();
   linuxClipboard.start(backend); // Linux: история буфера через Electron (в Windows буфер слушает бэкенд)
   if (process.platform === 'linux') backend.request('/api/hotkeys/extra').then((x) => { hotkeyExtras = Array.isArray(x) ? x : []; registerHotkeys(); }).catch(() => {});
   loadWorkspaces();
@@ -2649,12 +2716,6 @@ app.whenReady().then(async () => {
   backend.request('/api/media/volume').then((v) => { mediaVolume = v; rebuildTraySoon(); }).catch(() => {});
   loadAudioTray();
   for (const w of settings.widgets || []) openWidget(w.type, w.opts, w);
-  // Окна оверлеев — заранее, чтобы пипетка открывалась сразу; при смене мониторов — заново.
-  // Пробный снимок 1×1 прогревает код захвата в бэкенде (первый вызов .NET дольше).
-  setTimeout(() => {
-    ensureOverlays();
-    backend.requestBuffer('/api/screen/capture?x=0&y=0&w=1&h=1').catch(() => {});
-  }, 3000);
   for (const ev of ['display-added', 'display-removed', 'display-metrics-changed']) screen.on(ev, debounce(() => {
     if (!overlayOpen) ensureOverlays();
     for (const w of widgets.values()) applyDock(w);

@@ -1026,7 +1026,7 @@ function topBar(o) {
         }[level] +
         (quality.rtt != null ? ' · задержка ' + quality.rtt + ' мс' : '') +
         (quality.loss != null ? ' · потери ' + quality.loss.toFixed(1) + ' %' : '') +
-        (quality.relay ? ' · через сервер OmniDesk' : '')
+        (quality.relay ? ' · через сервер OmniSliv' : '')
       : 'Качество связи измеряется…';
   return h(
     'div',

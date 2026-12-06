@@ -171,7 +171,7 @@ export function reportForm(o, { preset = {}, onSent: onSent, compact = false } =
       )
     );
   });
-  if (preset.shot) X('окно OmniDesk.png', preset.shot);
+  if (preset.shot) X('окно OmniSliv.png', preset.shot);
   const f = btn('Отправить', {
     cls: 'primary',
     icon: 'send',
@@ -283,14 +283,14 @@ export function reportForm(o, { preset = {}, onSent: onSent, compact = false } =
         btn('Снимок окна', {
           cls: 'sm',
           icon: 'app-window',
-          title: 'Снимок этого окна OmniDesk',
+          title: 'Снимок этого окна OmniSliv',
           onClick: () =>
             guard(async () => X('окно-' + Date.now() + '.png', await window.omni.invoke('app:capture'))),
         }),
         btn('Снимок экрана', {
           cls: 'sm',
           icon: 'monitor',
-          title: 'Снимок всего экрана (окно OmniDesk на мгновение скроется)',
+          title: 'Снимок всего экрана (окно OmniSliv на мгновение скроется)',
           onClick: () =>
             guard(async () =>
               X('экран-' + Date.now() + '.png', await window.omni.invoke('app:captureScreen'))
@@ -320,7 +320,7 @@ export function reportForm(o, { preset = {}, onSent: onSent, compact = false } =
           {
             class: 'small',
           },
-          'Приложить журналы OmniDesk и результат «Проверки ПК» — без паролей, ключей и ваших файлов. Сильно помогает найти причину.'
+          'Приложить журналы OmniSliv и результат «Проверки ПК» — без паролей, ключей и ваших файлов. Сильно помогает найти причину.'
         )
       ),
       h(

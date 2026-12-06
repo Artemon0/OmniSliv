@@ -197,48 +197,28 @@ export default {
       ),
       S
     );
-    const F = () => {
-        const date = new Date(),
-          q = date.getHours(),
-          y = q < 6 ? 'Доброй ночи' : q < 12 ? 'Доброе утро' : q < 18 ? 'Добрый день' : 'Добрый вечер';
-        clear(
-          dashHelloElement,
-          h(
-            'div',
-            h(
-              'div',
-              {
-                class: 'dash-time',
-              },
-              date.toLocaleTimeString('ru-RU', {
-                hour: '2-digit',
-                minute: '2-digit',
-              })
-            ),
-            h(
-              'div',
-              {
-                class: 'dim',
-              },
-              date.toLocaleDateString('ru-RU', {
-                weekday: 'long',
-                day: 'numeric',
-                month: 'long',
-                year: 'numeric',
-              })
-            )
-          ),
-          W,
-          h(
-            'div',
-            {
-              class: 'dash-greet',
-            },
-            y
-          )
-        );
-      },
-      U = (u, q, y, H, c, Q, r, K = []) =>
+    const timeLabel = h('div', { class: 'dash-time' });
+    const dateLabel = h('div', { class: 'dim' });
+    const greeting = h('div', { class: 'dash-greet' });
+    dashHelloElement.append(h('div', timeLabel, dateLabel), W, greeting);
+    let displayedMinute;
+    const updateClock = (date) => {
+      const localMinute = Math.floor(date.getTime() / 60000) - date.getTimezoneOffset();
+      if (localMinute === displayedMinute) return;
+      displayedMinute = localMinute;
+      timeLabel.textContent = date.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+      const dateText = date.toLocaleDateString('ru-RU', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+      });
+      if (dateLabel.textContent !== dateText) dateLabel.textContent = dateText;
+      const hour = date.getHours();
+      const greetingText = hour < 6 ? 'Доброй ночи' : hour < 12 ? 'Доброе утро' : hour < 18 ? 'Добрый день' : 'Добрый вечер';
+      if (greeting.textContent !== greetingText) greeting.textContent = greetingText;
+    };
+    const U = (u, q, y, H, c, Q, r, K = []) =>
         h(
           'div',
           {
@@ -542,11 +522,15 @@ export default {
               })
         );
       };
-    F();
+    updateClock(new Date());
     tick = setInterval(() => {
-      F();
-      for (const u of z.querySelectorAll('[data-ends]'))
-        if (u.dataset.ends) u.textContent = duration(Number(u.dataset.ends) - Date.now());
+      const now = new Date();
+      updateClock(now);
+      for (const label of z.querySelectorAll('[data-ends]')) {
+        if (!label.dataset.ends) continue;
+        const text = duration(Number(label.dataset.ends) - now.getTime());
+        if (label.textContent !== text) label.textContent = text;
+      }
     }, 1000);
     unsub.push(api.on('sys.stats', f));
     unsub.push(api.on('timers.changed', i));

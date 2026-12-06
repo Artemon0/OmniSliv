@@ -176,7 +176,7 @@ export function createTerminal(o) {
     socket.onclose = () => {
       if (socket !== z || g || r) return;
       X('off');
-      M('Связь с OmniDesk прервалась');
+      M('Связь с OmniSliv прервалась');
     };
   }
   function M(c) {
