@@ -26,3 +26,5 @@ node_modules/
 *.keystore
 *.jks
 /server.local.json
+
+AGENTS.md
