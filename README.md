@@ -32,11 +32,19 @@ OmniSliv — набор инструментов для Windows и Linux x64 с 
 
 Распакуйте архив `OmniSliv-<версия>-linux-x64.tar.gz` и запустите `./OmniSliv-linux-x64/OmniSliv` в графическом сеансе. Отдельная установка .NET не требуется. Модули, зависящие от Windows API, в том числе виртуальная камера Windows, недоступны.
 
-Для сборки на Linux нужны .NET 10 SDK, Node.js 22.12 или новее, npm, tar и sha256sum. Выполните `bash Build-Linux.sh`. Архив и SHA-256 появятся в `artifacts/releases/`.
+Готовые файлы из этого же архива доступны в [ветке portable-linux](https://github.com/Artemon0/OmniSliv/tree/portable-linux/portable). Для запуска из Git установите Git LFS и выполните следующие команды.
+
+```bash
+git lfs install
+git clone --single-branch --branch portable-linux https://github.com/Artemon0/OmniSliv.git OmniSliv-linux
+./OmniSliv-linux/portable/OmniSliv
+```
+
+Для сборки на Linux нужны .NET 10 SDK, Node.js 22.12 или новее, npm, tar, file и sha256sum. Выполните `bash Build-Linux.sh`. Архив и SHA-256 появятся в `artifacts/releases/`. Нативные библиотеки SQLite и ONNX Runtime находятся в `resources/backend/` рядом с исполняемым файлом.
 
 ## Публикация
 
-При пуше любого нового тега [GitHub Actions](.github/workflows/release.yml) собирает обе платформы. После проверки сборок сценарий обновляет ветку `portable` через Git LFS и создаёт GitHub Release с ZIP для Windows, двумя установщиками, архивом для Linux и контрольными суммами SHA-256. Для записи в репозиторий используется встроенный `GITHUB_TOKEN`.
+При пуше любого нового тега [GitHub Actions](.github/workflows/release.yml) собирает обе платформы. После проверки сборок сценарий обновляет ветки `portable` (Windows) и `portable-linux` (Linux) через Git LFS и создаёт GitHub Release с ZIP для Windows, двумя установщиками, архивом для Linux и контрольными суммами SHA-256. Для записи в репозиторий используется встроенный `GITHUB_TOKEN`.
 
 Пуш в `main`, pull request и ручной запуск только проверяют сборки и сохраняют артефакты. Версия в имёнах файлов берётся из `desktop-source/package.json`, название релиза — из тега.
 

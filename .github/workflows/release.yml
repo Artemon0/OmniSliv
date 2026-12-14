@@ -54,9 +54,27 @@ jobs:
             artifacts/releases/*.sha256
           if-no-files-found: error
 
-  release:
+  portable-linux:
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/') && !github.event.deleted
     needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          lfs: true
+      - uses: actions/download-artifact@v6
+        with:
+          name: OmniSliv-linux-x64
+          path: artifacts/releases
+      - name: Push tested Linux files to Git LFS
+        run: bash .github/publish-linux.sh
+
+  release:
+    needs: [build, portable-linux]
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/') && !github.event.deleted
     runs-on: windows-latest
     timeout-minutes: 30
     permissions:

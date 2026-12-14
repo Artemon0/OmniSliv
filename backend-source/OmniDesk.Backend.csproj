@@ -25,7 +25,10 @@
     <PackageReference Include="MediaDevices" Version="2.0.0" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
     <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.3" />
-    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.31.1" />
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.31.1">
+      <!-- The package's MSBuild props also copy Windows DLLs for PlatformTarget=x64. -->
+      <ExcludeAssets Condition="'$(RuntimeIdentifier)' == 'linux-x64'">build;buildTransitive</ExcludeAssets>
+    </PackageReference>
     <PackageReference Include="NAudio.Vorbis" Version="1.5.0" />
     <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
     <PackageReference Include="QRCoder" Version="1.8.1" />

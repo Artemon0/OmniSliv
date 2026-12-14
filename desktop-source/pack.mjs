@@ -73,7 +73,13 @@ try {
   const backend = path.join(resources, 'backend');
   await mkdir(backend);
   await cp(packedBackend, path.join(backend, binary));
-  if (!linux) await copyCameraComponents(backend);
+  if (linux) {
+    for (const lib of ['libe_sqlite3.so', 'libonnxruntime.so', 'libonnxruntime_providers_shared.so']) {
+      await cp(path.join(path.dirname(packedBackend), lib), path.join(backend, lib));
+    }
+  } else {
+    await copyCameraComponents(backend);
+  }
   const extra = linux ? [] : await copyOptionalResources(backend);
 
   const [output] = await packager({
@@ -89,6 +95,7 @@ try {
     ignore: [
       /^\/pack\.mjs$/,
       /^\/vendor\//,
+      new RegExp('^/node_modules/koffi/build/koffi/(?!' + platform + '_x64(?:/|$))'),
       /^\/electron\/(?:updater|server-config)\.js$/,
       /^\/renderer\/(?:js\/)?license\.(?:js|html)$/,
     ],
