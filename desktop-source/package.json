@@ -16,7 +16,8 @@
     "world-atlas": "^2.0.2"
   },
   "scripts": {
-    "package:win": "node pack-windows.mjs"
+    "package:win": "node pack.mjs win32",
+    "package:linux": "node pack.mjs linux"
   },
   "devDependencies": {
     "@electron/fuses": "2.1.3",

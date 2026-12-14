@@ -1,8 +1,9 @@
-name: Windows build
+name: Desktop builds and release
 
 on:
   push:
     branches: [main]
+    tags: ['**']
   pull_request:
   workflow_dispatch:
 
@@ -10,8 +11,16 @@ permissions:
   contents: read
 
 jobs:
-  windows:
-    runs-on: windows-latest
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: windows
+          - os: ubuntu-latest
+            platform: linux
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
@@ -25,14 +34,22 @@ jobs:
           node-version: '22'
           cache: npm
           cache-dependency-path: desktop-source/package-lock.json
-      - name: Build and archive OmniSliv
+      - name: Build Linux
+        if: runner.os == 'Linux'
+        run: bash Build-Linux.sh
+      - name: Test packaged Linux backend
+        if: runner.os == 'Linux'
+        run: bash .github/test-linux.sh
+      - name: Build Windows
+        if: runner.os == 'Windows'
         shell: pwsh
         run: ./Build-Windows.ps1
       - name: Upload build artifact
         uses: actions/upload-artifact@v6
         with:
-          name: OmniSliv-windows-x64
+          name: OmniSliv-${{ matrix.platform }}-x64
           path: |
             artifacts/releases/*.zip
+            artifacts/releases/*.tar.gz
             artifacts/releases/*.sha256
           if-no-files-found: error

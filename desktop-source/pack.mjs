@@ -9,9 +9,13 @@ const desktop = path.dirname(fileURLToPath(import.meta.url));
 const project = path.dirname(desktop);
 const { version } = JSON.parse(await readFile(path.join(desktop, 'package.json'), 'utf8'));
 const artifacts = path.join(project, 'artifacts');
-const packedBackend = path.join(artifacts, 'backend-win-x64', 'OmniDesk.Backend.exe');
+const platform = process.argv[2];
+if (!['linux', 'win32'].includes(platform)) throw new Error('Expected linux or win32');
+const linux = platform === 'linux';
+const binary = linux ? 'OmniDesk.Backend' : 'OmniDesk.Backend.exe';
+const packedBackend = path.join(artifacts, linux ? 'backend-linux-x64' : 'backend-win-x64', binary);
 const extraResources = process.env.OMNISLIV_EXTRA_RESOURCES ? path.resolve(process.env.OMNISLIV_EXTRA_RESOURCES) : null;
-const boosterSource = process.env.OMNISLIV_BOOSTER_CORE;
+const boosterSource = !linux && process.env.OMNISLIV_BOOSTER_CORE;
 const outputDirectory = path.join(artifacts, 'desktop', version, ...(boosterSource ? ['camera-booster'] : []));
 await stat(packedBackend);
 await mkdir(artifacts, { recursive: true });
@@ -68,22 +72,22 @@ async function copyOptionalResources(backend) {
 try {
   const backend = path.join(resources, 'backend');
   await mkdir(backend);
-  await cp(packedBackend, path.join(backend, 'OmniDesk.Backend.exe'));
-  await copyCameraComponents(backend);
-  const extra = await copyOptionalResources(backend);
+  await cp(packedBackend, path.join(backend, binary));
+  if (!linux) await copyCameraComponents(backend);
+  const extra = linux ? [] : await copyOptionalResources(backend);
 
   const [output] = await packager({
     name: 'OmniSliv',
     appBundleId: 'OmniSliv.Desktop',
     dir: desktop,
     out: outputDirectory,
-    platform: 'win32',
+    platform,
     arch: 'x64',
     electronVersion: '45.6.1',
-    icon: path.join(desktop, 'assets', 'icon.ico'),
+    icon: linux ? undefined : path.join(desktop, 'assets', 'icon.ico'),
     asar: { unpack: '**/*.{node,dll,exe}' },
     ignore: [
-      /^\/pack-windows\.mjs$/,
+      /^\/pack\.mjs$/,
       /^\/vendor\//,
       /^\/electron\/(?:updater|server-config)\.js$/,
       /^\/renderer\/(?:js\/)?license\.(?:js|html)$/,
@@ -92,8 +96,8 @@ try {
     overwrite: true,
   });
 
-  const executable = path.join(output, 'OmniSliv.exe');
-  for (const file of CAMERA_DLLS) {
+  const executable = path.join(output, linux ? 'OmniSliv' : 'OmniSliv.exe');
+  for (const file of linux ? [] : CAMERA_DLLS) {
     const bundled = path.join(output, 'resources', 'backend', file);
     if (!existsSync(bundled)) {
       console.warn(`[pack] в сборке нет ${file}: виртуальная камера будет показывать «не найден компонент»`);
@@ -104,7 +108,7 @@ try {
     [FuseV1Options.RunAsNode]: false,
     [FuseV1Options.EnableNodeOptionsEnvironmentVariable]: false,
     [FuseV1Options.EnableNodeCliInspectArguments]: false,
-    [FuseV1Options.EnableEmbeddedAsarIntegrityValidation]: true,
+    ...(!linux && { [FuseV1Options.EnableEmbeddedAsarIntegrityValidation]: true }),
     [FuseV1Options.OnlyLoadAppFromAsar]: true,
   });
   console.log(executable);
