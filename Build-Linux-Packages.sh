@@ -83,7 +83,7 @@ e8c1169c4af66c3184d7ee110713d4be04befe671fa358e2c1591ee840553b03  tool
 617aa77314d57c8b8e4fae9c3f0b35af7b30d5529cb69e98f64f92510ed98a46  runtime
 EOF
 chmod +x tool
-ARCH=x86_64 ./tool --appimage-extract-and-run --runtime-file "$work/runtime" --comp gzip "$app" "$out/$base.AppImage"
+ARCH=x86_64 ./tool --appimage-extract-and-run --runtime-file "$work/runtime" --comp zstd "$app" "$out/$base.AppImage"
 chmod +x "$out/$base.AppImage"
 
 # Verify every application file after extraction, including execution permissions.

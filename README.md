@@ -30,6 +30,8 @@ OmniSliv — набор инструментов для Windows и Linux x64 с 
 
 ## Linux x64
 
+В [инструкции для Linux](LINUX.md) описаны установка DEB и RPM, запуск AppImage и ограничения отдельных функций. Для сборки всех трёх форматов после `bash Build-Linux.sh` выполните `bash Build-Linux-Packages.sh` в Ubuntu с rpm, cpio, desktop-file-utils, curl, Xvfb и xauth.
+
 Распакуйте архив `OmniSliv-<версия>-linux-x64.tar.gz` и запустите `./OmniSliv-linux-x64/OmniSliv` в графическом сеансе. Отдельная установка .NET не требуется. Модули, зависящие от Windows API, в том числе виртуальная камера Windows, недоступны.
 
 Готовые файлы из этого же архива доступны в [ветке portable-linux](https://github.com/Artemon0/OmniSliv/tree/portable-linux/portable). Для запуска из Git установите Git LFS и выполните следующие команды.
@@ -46,7 +48,7 @@ git clone --single-branch --branch portable-linux https://github.com/Artemon0/Om
 
 При пуше любого нового тега [GitHub Actions](.github/workflows/release.yml) собирает обе платформы. После проверки сборок сценарий обновляет ветки `portable` (Windows) и `portable-linux` (Linux) через Git LFS и создаёт GitHub Release с ZIP для Windows, двумя установщиками, архивом для Linux и контрольными суммами SHA-256. Для записи в репозиторий используется встроенный `GITHUB_TOKEN`.
 
-Пуш в `main`, pull request и ручной запуск только проверяют сборки и сохраняют артефакты. Версия в имёнах файлов берётся из `desktop-source/package.json`, название релиза — из тега.
+Пуш в `main`, pull request и ручной запуск без параметров проверяют сборки и сохраняют артефакты. При выпуске по тегу в релиз также включаются DEB, RPM и AppImage. Ручной запуск из `main` с параметром `existing_release` добавляет Linux-пакеты в указанный релиз из его проверенного TAR.GZ без замены существующих файлов. Версия в имёнах файлов берётся из `desktop-source/package.json`, название релиза — из тега.
 
 ## Дополнительные компоненты
 
