@@ -98,19 +98,18 @@ for dir in deb/opt/omnisliv rpm-check/opt/omnisliv squashfs-root/omnisliv-app; d
 done
 test -x squashfs-root/AppRun
 for launch in deb/usr/bin/omnisliv rpm-check/usr/bin/omnisliv squashfs-root/AppRun; do
-  log="$work/launch.log"
   profile=$(mktemp -d)
-  HOME="$profile" OMNI_DATA="$profile/data" xvfb-run -a timeout 50 "./$launch" --no-sandbox --disable-gpu >"$log" 2>&1 &
-  pid=$!
-  for i in {1..45}; do
-    if grep -q 'окно показано' "$log"; then break; fi
-    kill -0 "$pid" || break
-    sleep 1
-  done
-  if ! grep -q 'окно показано' "$log" || ! kill -0 "$pid"; then cat "$log"; exit 1; fi
+  log="$profile/launch.log"
+  status=0
+  # Keep each Electron instance and its X server in a separate timeout group.
+  HOME="$profile" XDG_CONFIG_HOME="$profile/config" OMNI_DATA="$profile/data" \
+    timeout -k 5 16 xvfb-run -a "./$launch" --user-data-dir="$profile/user" \
+      --no-sandbox --disable-gpu >"$log" 2>&1 || status=$?
+  if [[ "$status" != 124 ]] || ! grep -q 'окно показано' "$log"; then
+    cat "$log"
+    exit 1
+  fi
   echo "Verified $launch"
-  kill "$pid" || true
-  wait "$pid" || true
 done
 cd "$out"
 for pkg in "$base".{deb,rpm,AppImage}; do
