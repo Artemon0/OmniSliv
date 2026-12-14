@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 tmp=$(mktemp -d)
+tests="$PWD/.github"
+mkdir -p "$tmp/home" "$tmp/bin"
+export HOME="$tmp/home" PATH="$tmp/bin:$PATH" XDG_DATA_HOME="$tmp/home/.local/share"
+printf '#!/bin/sh\nprintf "%%s" "$1" > "$HOME/editor-path"\n' > "$tmp/bin/code"
+chmod +x "$tmp/bin/code"
 tar -xzf artifacts/releases/*-linux-x64.tar.gz -C "$tmp"
 cd "$tmp/OmniSliv-linux-x64"
 export OMNI_DATA="$tmp/profile"
@@ -13,6 +18,7 @@ for i in {1..60}; do
   port=$(awk '/OMNI_READY/ {print $2; exit}' ../backend.log)
   if [[ -n "$port" ]]; then
     curl -fsS --max-time 10 -H "X-Omni-Token: $OMNI_TOKEN" "http://127.0.0.1:$port/api/settings" -o /dev/null
+    /usr/bin/python3 "$tests/test-linux.py" "$port" || { tail -60 ../backend.log; exit 1; }
     kill "$pid"
     wait "$pid" || true
     trap - EXIT

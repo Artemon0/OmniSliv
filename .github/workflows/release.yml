@@ -43,13 +43,15 @@ jobs:
       - name: Build Linux
         if: runner.os == 'Linux'
         run: bash Build-Linux.sh
-      - name: Test packaged Linux backend
-        if: runner.os == 'Linux'
-        run: bash .github/test-linux.sh
-      - name: Package Linux distributions
+      - name: Test Linux integrations and desktop
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update -qq
+          sudo apt-get install -y libglib2.0-bin tesseract-ocr tesseract-ocr-eng python3-dbus python3-gi python3-pil dbus-daemon
+          dbus-run-session -- bash .github/test-linux.sh
+      - name: Package Linux distributions
+        if: runner.os == 'Linux'
+        run: |
           sudo apt-get install -y rpm cpio desktop-file-utils
           bash Build-Linux-Packages.sh
       - name: Build Windows

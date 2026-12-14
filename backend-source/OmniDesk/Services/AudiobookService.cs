@@ -71,7 +71,10 @@ public sealed class AudiobookService(DocStore store, IconService icons)
 
 	private static int Natural(string a, string b)
 	{
-		return StrCmpLogicalW(a, b);
+		return Os.IsLinux
+			? System.Globalization.CultureInfo.InvariantCulture.CompareInfo.Compare(a, b,
+				System.Globalization.CompareOptions.NumericOrdering | System.Globalization.CompareOptions.IgnoreCase)
+			: StrCmpLogicalW(a, b);
 	}
 
 	public async Task<List<JsonObject>> Add(List<string> paths, CancellationToken ct)
@@ -367,7 +370,7 @@ public sealed class AudiobookService(DocStore store, IconService icons)
 		{
 			Log.Error("Аудиокниги: теги " + file, ex);
 		}
-		if (t.Duration <= 0.0 || (t.Title == null && t.Album == null))
+		if (Os.IsWindows && (t.Duration <= 0.0 || (t.Title == null && t.Album == null)))
 		{
 			try
 			{

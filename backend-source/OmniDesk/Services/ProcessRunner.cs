@@ -46,7 +46,7 @@ public sealed class ProcessRunner : IDisposable
 			Cmdline = cmdline,
 			Cwd = cwd
 		};
-		ProcessStartInfo psi = new ProcessStartInfo("cmd.exe", "/d /s /c \"chcp 65001>nul & " + cmdline + "\"")
+		ProcessStartInfo psi = new ProcessStartInfo(Os.IsLinux ? "/bin/sh" : "cmd.exe", Os.IsLinux ? "" : "/d /s /c \"chcp 65001>nul & " + cmdline + "\"")
 		{
 			WorkingDirectory = cwd,
 			UseShellExecute = false,
@@ -57,6 +57,11 @@ public sealed class ProcessRunner : IDisposable
 			StandardOutputEncoding = Encoding.UTF8,
 			StandardErrorEncoding = Encoding.UTF8
 		};
+		if (Os.IsLinux)
+		{
+			psi.ArgumentList.Add("-c");
+			psi.ArgumentList.Add(cmdline);
+		}
 		psi.Environment["PYTHONIOENCODING"] = "utf-8";
 		psi.Environment["PYTHONUNBUFFERED"] = "1";
 		psi.Environment["DOTNET_CLI_UI_LANGUAGE"] = "en";

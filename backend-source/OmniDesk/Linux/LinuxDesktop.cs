@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics;
+using System.IO;
 using System.Threading;
 using System.Threading.Tasks;
 using OmniDesk.Core;
@@ -8,6 +9,67 @@ namespace OmniDesk.Linux;
 
 public static class LinuxDesktop
 {
+	public static readonly (string Id, string Label, string Program)[] Editors =
+	[
+		("vscode", "VS Code", "code"), ("codium", "VSCodium", "codium"),
+		("cursor", "Cursor", "cursor"), ("windsurf", "Windsurf", "windsurf"),
+		("zed", "Zed", "zed"), ("sublime", "Sublime Text", "subl"),
+		("idea", "IntelliJ IDEA", "idea"), ("webstorm", "WebStorm", "webstorm"),
+		("pycharm", "PyCharm", "pycharm"), ("rider", "Rider", "rider"),
+		("clion", "CLion", "clion"), ("goland", "GoLand", "goland"),
+		("phpstorm", "PhpStorm", "phpstorm"), ("androidstudio", "Android Studio", "studio"),
+		("kate", "Kate", "kate"), ("gnome", "GNOME Text Editor", "gnome-text-editor")
+	];
+
+	public static string? FindProgram(string program)
+	{
+		foreach (string dir in (Environment.GetEnvironmentVariable("PATH") ?? "").Split(':'))
+		{
+			if (!Path.IsPathFullyQualified(dir)) continue;
+			var file = Path.Combine(dir, program);
+			try
+			{
+				if (File.Exists(file) && (File.GetUnixFileMode(file) &
+					(UnixFileMode.UserExecute | UnixFileMode.GroupExecute | UnixFileMode.OtherExecute)) != 0)
+					return file;
+			}
+			catch (IOException) { }
+			catch (UnauthorizedAccessException) { }
+		}
+		return null;
+	}
+
+	public static void OpenTerminal(string path)
+	{
+		string cwd = Directory.Exists(path) ? path : Path.GetDirectoryName(path);
+		if (!Directory.Exists(cwd)) throw new ApiException("Папка проекта не найдена");
+		foreach (string name in new[] { "xdg-terminal-exec", "x-terminal-emulator", "gnome-terminal", "konsole", "xfce4-terminal", "kitty", "alacritty", "xterm" })
+		{
+			string exe = FindProgram(name);
+			if (exe == null) continue;
+			var psi = new ProcessStartInfo(exe) { WorkingDirectory = cwd };
+			if (name == "konsole") { psi.ArgumentList.Add("--workdir"); psi.ArgumentList.Add(cwd); }
+			if (name is "gnome-terminal" or "xfce4-terminal") psi.ArgumentList.Add("--working-directory=" + cwd);
+			Process.Start(psi)?.Dispose();
+			return;
+		}
+		throw new ApiException("Не найден терминал в PATH", 501);
+	}
+
+	public static void Reveal(string path)
+	{
+		if (File.Exists(path))
+		{
+			if (Os.Has("busctl") && Os.Run("busctl", ["--user", "call", "org.freedesktop.FileManager1",
+				"/org/freedesktop/FileManager1", "org.freedesktop.FileManager1", "ShowItems",
+				"ass", "1", new Uri(path).AbsoluteUri, ""], 2500).Exit == 0) return;
+			path = Path.GetDirectoryName(path);
+		}
+		if (!Directory.Exists(path)) throw new ApiException("Папка не найдена", 404);
+		if (!Os.Has("xdg-open")) throw new ApiException("Установите xdg-utils для открытия папок", 501);
+		Process.Start(new ProcessStartInfo("xdg-open") { ArgumentList = { path } })?.Dispose();
+	}
+
 	public static void Lock()
 	{
 		if (Os.Run("loginctl", new _003C_003Ez__ReadOnlySingleElementList<string>("lock-session")).Exit != 0 && Os.Has("xdg-screensaver"))

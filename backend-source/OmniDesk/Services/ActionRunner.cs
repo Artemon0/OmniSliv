@@ -47,12 +47,17 @@ public sealed class ActionRunner(EventHub hub, BoosterService booster, KeepAwake
 			return "Открыто: " + v;
 		case "command":
 		{
-			ProcessStartInfo psi = new ProcessStartInfo("cmd.exe", "/c " + v)
+			ProcessStartInfo psi = new ProcessStartInfo(Os.IsLinux ? "/bin/sh" : "cmd.exe", Os.IsLinux ? "" : "/c " + v)
 			{
 				CreateNoWindow = true,
 				UseShellExecute = false
 			};
-			Process.Start(psi);
+			if (Os.IsLinux)
+			{
+				psi.ArgumentList.Add("-c");
+				psi.ArgumentList.Add(v);
+			}
+			Process.Start(psi)?.Dispose();
 			return "Команда: " + v;
 		}
 		case "kill":

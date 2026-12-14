@@ -19,7 +19,9 @@ public sealed class FileSystemService
 		{
 			throw new ApiException("Путь не указан");
 		}
-		return Path.GetFullPath(Shell.Expand(path));
+		if (Os.IsLinux && (path == "~" || path.StartsWith("~/", StringComparison.Ordinal)))
+			path = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile) + path[1..];
+		return Path.GetFullPath(Os.IsLinux ? path : Shell.Expand(path));
 	}
 
 	public object Drives()
@@ -270,18 +272,19 @@ public sealed class FileSystemService
 
 	public List<string> CopyMove(IEnumerable<string> paths, string dest, bool move)
 	{
-		dest = CheckPath(dest);
+		dest = Path.TrimEndingDirectorySeparator(CheckPath(dest));
+		var comparison = Os.IsWindows ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
 		Directory.CreateDirectory(dest);
 		List<string> result = new List<string>();
 		foreach (string src0 in paths)
 		{
-			string src1 = CheckPath(src0);
-			string target = Path.Combine(dest, Path.GetFileName(src1.TrimEnd('\\')));
-			if (string.Equals(Path.GetDirectoryName(src1), dest, StringComparison.OrdinalIgnoreCase) & move)
+			string src1 = Path.TrimEndingDirectorySeparator(CheckPath(src0));
+			string target = Path.Combine(dest, Path.GetFileName(src1));
+			if (string.Equals(Path.GetDirectoryName(src1), dest, comparison) && move)
 			{
 				continue;
 			}
-			if (Directory.Exists(src1) && (dest + "\\").StartsWith(src1.TrimEnd('\\') + "\\", StringComparison.OrdinalIgnoreCase))
+			if (Directory.Exists(src1) && IsInside(src1, dest))
 			{
 				throw new ApiException("Нельзя скопировать папку внутрь самой себя");
 			}
@@ -315,6 +318,21 @@ public sealed class FileSystemService
 			result.Add(target);
 		}
 		return result;
+	}
+
+	private static bool IsInside(string source, string destination)
+	{
+		if (Os.IsLinux)
+		{
+			// Resolve aliases before walking the directory tree.
+			var resolved = Os.Run("realpath", ["-z", "--", source, destination]);
+			if (resolved.Exit != 0) throw new ApiException("Не удалось проверить пути папок");
+			var paths = resolved.Out.Split('\0');
+			source = paths[0];
+			destination = paths[1];
+		}
+		string relative = Path.GetRelativePath(source, destination);
+		return !Path.IsPathRooted(relative) && relative != ".." && !relative.StartsWith(".." + Path.DirectorySeparatorChar, StringComparison.Ordinal);
 	}
 
 	private static void CopyDir(string src, string dst)
@@ -538,6 +556,11 @@ public sealed class FileSystemService
 	public void Reveal(string path)
 	{
 		path = CheckPath(path);
+		if (Os.IsLinux)
+		{
+			OmniDesk.Linux.LinuxDesktop.Reveal(path);
+			return;
+		}
 		Process.Start("explorer.exe", File.Exists(path) ? ("/select,\"" + path + "\"") : ("\"" + path + "\""));
 	}
 }

@@ -35,6 +35,16 @@ public static class Trash
 	public static void Send(IEnumerable<string> paths)
 	{
 		List<string> list = paths.Where((string p) => File.Exists(p) || Directory.Exists(p)).ToList();
+		if (Os.IsLinux)
+		{
+			if (!Os.Has("gio")) throw new ApiException("Для корзины требуется gio (GLib). Файлы сохранены.", 501);
+			foreach (var batch in list.Chunk(64))
+			{
+				if (Os.Run("gio", ["trash", "--", .. batch], 30000).Exit != 0)
+					throw new ApiException("Не все файлы удалось переместить в корзину. Проверьте доступность корзины на этом диске.");
+			}
+			return;
+		}
 		if (list.Count != 0)
 		{
 			ShFileOp op = new ShFileOp

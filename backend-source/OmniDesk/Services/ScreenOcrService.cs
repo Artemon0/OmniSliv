@@ -10,6 +10,7 @@ using System.Text.Json.Nodes;
 using System.Threading;
 using System.Threading.Tasks;
 using OmniDesk.Core;
+using OmniDesk.Linux;
 using Windows.Globalization;
 using Windows.Graphics.Imaging;
 using Windows.Media.Ocr;
@@ -24,6 +25,7 @@ public sealed class ScreenOcrService(TranslateService translator)
 
 	public static object Languages()
 	{
+		if (Os.IsLinux) return LinuxOcr.Languages();
 		return new
 		{
 			available = OcrEngine.AvailableRecognizerLanguages.Select((Language l) => new
@@ -41,12 +43,13 @@ public sealed class ScreenOcrService(TranslateService translator)
 		{
 			throw new ApiException("Слишком маленькая область");
 		}
-		if (w * h > 9216000)
+		if ((long)w * h > 9216000)
 		{
 			throw new ApiException("Слишком большая область — выделите часть экрана");
 		}
 		byte[] bgra = ScreenCapture.Capture(x, y, w, h);
-		string hash = Convert.ToHexString(SHA1.HashData(bgra));
+		string hash = $"{from}|{to}|{w}x{h}|" + Convert.ToHexString(SHA1.HashData(bgra));
+		session = session == null ? null : $"{session}|{from}|{to}";
 		await _gate.WaitAsync(ct);
 		try
 		{
@@ -57,7 +60,9 @@ public sealed class ScreenOcrService(TranslateService translator)
 					same = true
 				};
 			}
-			string text = await Recognize(bgra, w, h, from);
+			string text = Os.IsLinux
+				? await LinuxOcr.Read(LinuxOcr.ToPpm(bgra, w, h), from, ct)
+				: await Recognize(bgra, w, h, from);
 			object result;
 			(string, object) t;
 			if (string.IsNullOrWhiteSpace(text))
@@ -113,13 +118,23 @@ public sealed class ScreenOcrService(TranslateService translator)
 		{
 			throw new ApiException("Картинка пустая или больше 20 МБ");
 		}
+		string text = Os.IsLinux ? await LinuxOcr.Read(image, from, ct) : await ReadWindowsImage(image, from);
+		return await TranslateText(text, from, to, ct);
+	}
+
+	private static async Task<string> ReadWindowsImage(byte[] image, string? from)
+	{
 		using MemoryStream ms = new MemoryStream(image);
 		using SoftwareBitmap sb = await (await BitmapDecoder.CreateAsync(ms.AsRandomAccessStream())).GetSoftwareBitmapAsync(BitmapPixelFormat.Bgra8, BitmapAlphaMode.Premultiplied);
 		int w = sb.PixelWidth;
 		int h = sb.PixelHeight;
 		byte[] bgra = new byte[w * h * 4];
 		sb.CopyToBuffer(bgra.AsBuffer());
-		string text = await Recognize(bgra, w, h, from);
+		return await Recognize(bgra, w, h, from);
+	}
+
+	private async Task<object> TranslateText(string text, string? from, string to, CancellationToken ct)
+	{
 		if (string.IsNullOrWhiteSpace(text))
 		{
 			return new
@@ -145,6 +160,11 @@ public sealed class ScreenOcrService(TranslateService translator)
 		if (image.Length == 0 || image.Length > 40000000)
 		{
 			return "";
+		}
+		if (Os.IsLinux)
+		{
+			try { return await LinuxOcr.Read(image, null, CancellationToken.None); }
+			catch (ApiException) { return ""; }
 		}
 		using MemoryStream ms = new MemoryStream(image);
 		BitmapDecoder decoder = await BitmapDecoder.CreateAsync(ms.AsRandomAccessStream());

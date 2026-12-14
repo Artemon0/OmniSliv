@@ -11,6 +11,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using Microsoft.Extensions.Hosting;
 using OmniDesk.Core;
+using OmniDesk.Linux;
 using Windows.Foundation;
 using Windows.Media;
 using Windows.Media.Control;
@@ -585,6 +586,45 @@ public sealed class MediaSessionService(EventHub hub, SettingsService settings, 
 		}
 	}
 
+	private int _readingPlayers;
+
+	private void PollPlayers()
+	{
+		if (Interlocked.Exchange(ref _readingPlayers, 1) != 0) return;
+		try
+		{
+			var tracks = Mpris.Read();
+			lock (_gate)
+			{
+				foreach (var id in _srcs.Keys.Where(k => k.StartsWith(Mpris.Prefix, StringComparison.Ordinal) && !tracks.Any(t => t.Id == k)).ToArray())
+					_srcs.Remove(id);
+				long now = Now();
+				foreach (var t in tracks)
+				{
+					if (!_srcs.TryGetValue(t.Id, out var s))
+						_srcs[t.Id] = s = new Src { Id = t.Id, App = t.Id[Mpris.Prefix.Length..].Split('.')[0], FirstSeen = now };
+					s.Status = t.State;
+					s.Title = t.Title;
+					s.Artist = t.Artist;
+					s.Album = t.Album;
+					s.Position = t.Position;
+					s.PositionAt = now;
+					s.Duration = t.Duration;
+					s.CanPlay = t.Play;
+					s.CanPause = t.Pause;
+					s.CanNext = t.Next;
+					s.CanPrev = t.Previous;
+					s.CanStop = true;
+					s.CanSeek = t.Seek;
+					UpdatePlayed(s, now);
+				}
+			}
+			Schedule();
+		}
+		catch (Exception ex) { Log.Error("MPRIS", ex); }
+		finally { Volatile.Write(ref _readingPlayers, 0); }
+	}
+
 	private void Tick()
 	{
 		bool changed = false;
@@ -601,6 +641,12 @@ public sealed class MediaSessionService(EventHub hub, SettingsService settings, 
 		if (changed)
 		{
 			Schedule();
+		}
+		if (Os.IsLinux)
+		{
+			if (++_autoTick % 2 == 1 && Os.Has("busctl") && !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("DBUS_SESSION_BUS_ADDRESS")))
+				PollPlayers();
+			return;
 		}
 		if (!_cfg.AppVolume || !_cfg.YandexAuto || ++_autoTick % 3 != 0)
 		{
@@ -782,6 +828,7 @@ public sealed class MediaSessionService(EventHub hub, SettingsService settings, 
 
 	private string? SystemCurrentId()
 	{
+		if (Os.IsLinux) return _srcs.Values.FirstOrDefault(s => s.Playing)?.Id;
 		try
 		{
 			GlobalSystemMediaTransportControlsSession cur = _mgr?.GetCurrentSession();
@@ -981,6 +1028,12 @@ public sealed class MediaSessionService(EventHub hub, SettingsService settings, 
 				owner = s.Owner
 			});
 			return true;
+		}
+		if (Os.IsLinux)
+		{
+			double seconds = value ?? _cfg.SeekStep;
+			if (cmd == "seek") seconds -= Interp(s);
+			return await Task.Run(() => Mpris.Command(s.Id, cmd, seconds));
 		}
 		GlobalSystemMediaTransportControlsSession ses = s.Session;
 		if (ses == null)

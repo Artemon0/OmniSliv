@@ -94,7 +94,7 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 					{
 						item3.Deconstruct(out key, out value);
 						string name2 = key;
-						cmds.Add(new ProjectCommand(name2, pm + " run " + name2));
+						cmds.Add(new ProjectCommand(name2, pm + " run " + (Os.IsLinux ? "'" + name2.Replace("'", "'\\''") + "'" : name2)));
 					}
 				}
 			}
@@ -141,7 +141,7 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 		if (Has("pom.xml"))
 		{
 			types.Add("Java (Maven)");
-			string mvn = (Has("mvnw.cmd") ? "mvnw.cmd" : "mvn");
+			string mvn = Os.IsLinux ? (Has("mvnw") ? "./mvnw" : "mvn") : (Has("mvnw.cmd") ? "mvnw.cmd" : "mvn");
 			cmds.AddRange(new _003C_003Ez__ReadOnlyArray<ProjectCommand>(new ProjectCommand[3]
 			{
 				new ProjectCommand("compile", mvn + " compile"),
@@ -156,7 +156,7 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 		if (Has("build.gradle") || Has("build.gradle.kts"))
 		{
 			types.Add(Has("build.gradle.kts") ? "Kotlin/Java (Gradle)" : "Java (Gradle)");
-			string g = (Has("gradlew.bat") ? "gradlew.bat" : "gradle");
+			string g = Os.IsLinux ? (Has("gradlew") ? "./gradlew" : "gradle") : (Has("gradlew.bat") ? "gradlew.bat" : "gradle");
 			cmds.AddRange(new _003C_003Ez__ReadOnlyArray<ProjectCommand>(new ProjectCommand[3]
 			{
 				new ProjectCommand("build", g + " build"),
@@ -177,7 +177,7 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 		if (Has("pyproject.toml") || Has("requirements.txt") || Any("*.py"))
 		{
 			types.Add("Python");
-			string py = (Directory.Exists(Path.Combine(path, ".venv")) ? ".venv\\Scripts\\python.exe" : "python");
+			string py = Os.IsLinux ? (Has(".venv/bin/python") ? ".venv/bin/python" : "python3") : (Directory.Exists(Path.Combine(path, ".venv")) ? ".venv\\Scripts\\python.exe" : "python");
 			if (Has("manage.py"))
 			{
 				cmds.Add(new ProjectCommand("runserver", py + " manage.py runserver"));
@@ -239,7 +239,7 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 		}
 		return new
 		{
-			name = Path.GetFileName(path.TrimEnd('\\')),
+			name = Path.GetFileName(Path.TrimEndingDirectorySeparator(path)),
 			path = path,
 			type = types[0],
 			types = types,
@@ -263,6 +263,15 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 			return _ides;
 		}
 		List<IdeInfo> list = new List<IdeInfo>();
+		if (Os.IsLinux)
+		{
+			foreach (var (id, label, program) in Linux.LinuxDesktop.Editors)
+			{
+				var exe = Linux.LinuxDesktop.FindProgram(program);
+				if (exe != null) Try(id, label, exe);
+			}
+			return _ides = list;
+		}
 		string local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
 		string pf = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
 		string pf86 = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
@@ -364,6 +373,17 @@ public sealed class ProjectsService(DocStore store, ProcessRunner runner)
 	public void OpenIn(string path, string target)
 	{
 		path = FileSystemService.CheckPath(path);
+		if (Os.IsLinux)
+		{
+			if (target == "explorer") Linux.LinuxDesktop.Reveal(path);
+			else if (target == "terminal") Linux.LinuxDesktop.OpenTerminal(path);
+			else
+			{
+				var editor = Ides().FirstOrDefault(i => i.Id == target || i.Exe == target) ?? throw new ApiException("IDE не найдена");
+				System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(editor.Exe) { ArgumentList = { path } })?.Dispose();
+			}
+			return;
+		}
 		string text = target;
 		if (!(text == "explorer"))
 		{
