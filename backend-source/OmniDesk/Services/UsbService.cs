@@ -203,6 +203,7 @@ public sealed class UsbService(EventHub hub, SettingsService settings, AppPaths 
 
 	private IEnumerable<UsbDevice> MtpDevices()
 	{
+		if (!OperatingSystem.IsWindows()) yield break;
 		HashSet<string> seen = new HashSet<string>();
 		IEnumerable<MediaDevice> devices;
 		try

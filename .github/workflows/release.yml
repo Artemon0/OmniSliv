@@ -53,3 +53,32 @@ jobs:
             artifacts/releases/*.tar.gz
             artifacts/releases/*.sha256
           if-no-files-found: error
+
+  release:
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/') && !github.event.deleted
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          lfs: true
+      - uses: actions/download-artifact@v6
+        with:
+          pattern: OmniSliv-*-x64
+          merge-multiple: true
+          path: artifacts/releases
+      - name: Verify archives and build both installers
+        shell: pwsh
+        run: ./.github/Release-Windows.ps1
+      - name: Publish GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd artifacts/releases
+          gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes \
+            --title "OmniSliv $GITHUB_REF_NAME" ./*.zip ./*.tar.gz ./*.exe ./*.sha256

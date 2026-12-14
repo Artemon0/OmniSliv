@@ -197,6 +197,7 @@ public sealed class MediaSessionService(EventHub hub, SettingsService settings, 
 		{
 			Tick();
 		}, null, 1000, 1000);
+		if (!Os.IsWindows) return Task.CompletedTask;
 		_volTick = new Timer((object? _) =>
 		{
 			PollVolume();
