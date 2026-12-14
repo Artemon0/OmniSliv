@@ -12,6 +12,7 @@ bundle=OmniSliv-linux-x64
 dir="artifacts/desktop/$version"
 test -x "$dir/$bundle/OmniSliv"
 chmod +x "$dir/$bundle/resources/backend/OmniDesk.Backend"
+chmod -R a+rX "$dir/$bundle"
 if find "$dir/$bundle" \( -iname '*.dll' -o -iname '*.exe' \) -print -quit | grep -q .; then
   echo "Windows binaries found in Linux package" >&2
   exit 1

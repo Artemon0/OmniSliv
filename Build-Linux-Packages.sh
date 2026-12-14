@@ -11,7 +11,8 @@ root="$work/root"
 mkdir -p "$root/opt" "$root/usr/share/applications" "$root/usr/share/icons/hicolor/512x512/apps" "$root/usr/bin"
 tar -xzf "$out/$base.tar.gz" -C "$root/opt"
 mv "$root/opt/OmniSliv-linux-x64" "$root/opt/omnisliv"
-ln -s /opt/omnisliv/OmniSliv "$root/usr/bin/omnisliv"
+chmod -R a+rX "$root/opt/omnisliv"
+ln -s ../../opt/omnisliv/OmniSliv "$root/usr/bin/omnisliv"
 icon="$root/usr/share/icons/hicolor/512x512/apps/omnisliv.png"
 install -m644 desktop-source/assets/icon.png "$icon"
 desktop="$root/usr/share/applications/omnisliv.desktop"
@@ -96,6 +97,21 @@ for dir in deb/opt/omnisliv rpm-check/opt/omnisliv squashfs-root/omnisliv-app; d
   test -x "$dir/resources/backend/OmniDesk.Backend"
 done
 test -x squashfs-root/AppRun
+for launch in deb/usr/bin/omnisliv rpm-check/usr/bin/omnisliv squashfs-root/AppRun; do
+  log="$work/launch.log"
+  profile=$(mktemp -d)
+  HOME="$profile" OMNI_DATA="$profile/data" xvfb-run -a timeout 50 "./$launch" --no-sandbox --disable-gpu >"$log" 2>&1 &
+  pid=$!
+  for i in {1..45}; do
+    if grep -q 'окно показано' "$log"; then break; fi
+    kill -0 "$pid" || break
+    sleep 1
+  done
+  if ! grep -q 'окно показано' "$log" || ! kill -0 "$pid"; then cat "$log"; exit 1; fi
+  echo "Verified $launch"
+  kill "$pid" || true
+  wait "$pid" || true
+done
 cd "$out"
 for pkg in "$base".{deb,rpm,AppImage}; do
   sha256sum "$pkg" > "$pkg.sha256"
