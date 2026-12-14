@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Diagnostics;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Runtime.InteropServices.ComTypes;
@@ -29,7 +30,7 @@ public sealed class IsoBuilder(EventHub hub)
 		{
 			output += ".iso";
 		}
-		if (output.StartsWith(folder.TrimEnd('\\') + "\\", StringComparison.OrdinalIgnoreCase))
+		if (FileSystemService.IsInside(folder, Path.GetDirectoryName(output)))
 		{
 			throw new ApiException("Сохраните образ вне этой папки");
 		}
@@ -37,7 +38,7 @@ public sealed class IsoBuilder(EventHub hub)
 		{
 			id = Guid.NewGuid().ToString("N").Substring(0, 8);
 		}
-		string vol = string.Concat(from c in (string.IsNullOrWhiteSpace(label) ? Path.GetFileName(folder.TrimEnd('\\')) : label).ToUpperInvariant()
+		string vol = string.Concat(from c in (string.IsNullOrWhiteSpace(label) ? Path.GetFileName(Path.TrimEndingDirectorySeparator(folder)) : label).ToUpperInvariant()
 			select (!char.IsLetterOrDigit(c) || c >= '\u0080') ? '_' : c).Trim('_');
 		if (vol.Length == 0)
 		{
@@ -47,6 +48,7 @@ public sealed class IsoBuilder(EventHub hub)
 		{
 			vol = vol.Substring(0, 32);
 		}
+		if (Os.IsLinux) return BuildLinux(folder, output, vol, id);
 		TaskCompletionSource<object> tcs = new TaskCompletionSource<object>();
 		Thread t = new Thread(() =>
 		{
@@ -69,6 +71,31 @@ public sealed class IsoBuilder(EventHub hub)
 		t.SetApartmentState(ApartmentState.STA);
 		t.Start();
 		return tcs.Task;
+	}
+
+	private async Task<object> BuildLinux(string folder, string output, string vol, string id)
+	{
+		if (!Os.Has("xorriso")) throw new ApiException("Для создания ISO установите xorriso.", 501);
+		string tmp = output + "." + Guid.NewGuid().ToString("N") + ".part";
+		try
+		{
+			hub.Publish("iso.progress", new { id, stage = "Создаю образ…", percent = 1 });
+			using var process = Process.Start(new ProcessStartInfo("xorriso")
+			{
+				ArgumentList = { "-as", "mkisofs", "-iso-level", "3", "-R", "-J", "-V", vol, "-o", tmp, folder },
+				RedirectStandardError = true,
+				UseShellExecute = false
+			});
+			var errors = process.StandardError.ReadToEndAsync();
+			await process.WaitForExitAsync();
+			string log = (await errors).Trim();
+			if (process.ExitCode != 0 || !File.Exists(tmp))
+				throw new ApiException("xorriso: " + log[Math.Max(0, log.Length - 400)..]);
+			File.Move(tmp, output, overwrite: true);
+			hub.Publish("iso.progress", new { id, stage = "Готово", percent = 100 });
+			return new { output, size = new FileInfo(output).Length, label = vol };
+		}
+		finally { if (File.Exists(tmp)) File.Delete(tmp); }
 	}
 
 	private object BuildSta(string folder, string output, string vol, string id)

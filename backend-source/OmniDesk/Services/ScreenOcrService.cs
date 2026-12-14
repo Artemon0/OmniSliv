@@ -135,6 +135,8 @@ public sealed class ScreenOcrService(TranslateService translator)
 
 	private async Task<object> TranslateText(string text, string? from, string to, CancellationToken ct)
 	{
+		if (Os.IsLinux && !string.IsNullOrWhiteSpace(from) && from != "auto" && from == to)
+			return new { text, translated = text, src = from, empty = string.IsNullOrWhiteSpace(text) };
 		if (string.IsNullOrWhiteSpace(text))
 		{
 			return new

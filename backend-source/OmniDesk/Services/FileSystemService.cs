@@ -320,7 +320,7 @@ public sealed class FileSystemService
 		return result;
 	}
 
-	private static bool IsInside(string source, string destination)
+	internal static bool IsInside(string source, string destination)
 	{
 		if (Os.IsLinux)
 		{
@@ -328,6 +328,7 @@ public sealed class FileSystemService
 			var resolved = Os.Run("realpath", ["-z", "--", source, destination]);
 			if (resolved.Exit != 0) throw new ApiException("Не удалось проверить пути папок");
 			var paths = resolved.Out.Split('\0');
+			if (paths.Length < 2) throw new ApiException("Не удалось проверить пути папок");
 			source = paths[0];
 			destination = paths[1];
 		}

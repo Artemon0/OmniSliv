@@ -4,6 +4,7 @@ import io
 import json
 import os
 from pathlib import Path
+import subprocess
 import sys
 import threading
 import time
@@ -13,7 +14,7 @@ import urllib.request
 import dbus.service
 from dbus.mainloop.glib import DBusGMainLoop
 from gi.repository import GLib
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 
 def api(path, body=None):
@@ -64,17 +65,31 @@ else:
     raise AssertionError("Recursive copy accepted")
 print("Verified GIO trash and recursive copy rejection")
 
+iso = home / "data file.iso"
+result = api("iso/build", {"folder": str(project), "output": str(iso), "label": "PROJECT"})
+assert result["size"] == iso.stat().st_size
+assert iso.read_bytes()[32769:32774] == b"CD001"
+print("Verified ISO creation")
 books = home / "Books"
 books.mkdir()
 for number in (10, 2):
-    (books / f"{number}.mp3").write_bytes(bytes(1024))
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "anullsrc", "-t", "1",
+                    "-metadata", f"title=Part {number}", str(books / f"{number}.mp3")], check=True)
 book = api("audiobooks/add", {"paths": [str(books)]})[0]
 assert [Path(f["path"]).name for f in book["files"]] == ["2.mp3", "10.mp3"]
+assert book["files"][0]["title"] == "Part 2" and book["duration"] >= 2, book
 assert "en" in [lang["tag"] for lang in api("ocr/languages")["available"]]
 image = io.BytesIO()
 Image.new("RGB", (320, 128), "white").save(image, format="PNG")
 assert api("ocr/image", {"image": base64.b64encode(image.getvalue()).decode(), "from": "en"})["empty"]
-print("Verified audiobook ordering and Tesseract image handling")
+sample = Image.new("RGB", (800, 190), "white")
+font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 68)
+ImageDraw.Draw(sample).text((50, 40), "Hello Linux", font=font, fill="black")
+image = io.BytesIO()
+sample.save(image, format="PNG")
+recognized = api("ocr/image", {"image": base64.b64encode(image.getvalue()).decode(), "from": "en", "to": "en"})
+assert "Hello Linux" in recognized["text"], recognized
+print("Verified audiobook ordering, ffprobe metadata and Tesseract text recognition")
 
 DBusGMainLoop(set_as_default=True)
 bus = dbus.SessionBus()

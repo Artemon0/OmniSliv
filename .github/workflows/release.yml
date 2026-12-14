@@ -47,7 +47,7 @@ jobs:
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y libglib2.0-bin tesseract-ocr tesseract-ocr-eng python3-dbus python3-gi python3-pil dbus-daemon
+          sudo apt-get install -y libglib2.0-bin tesseract-ocr tesseract-ocr-eng python3-dbus python3-gi python3-pil fonts-dejavu-core dbus-daemon xorriso ffmpeg
           dbus-run-session -- bash .github/test-linux.sh
       - name: Package Linux distributions
         if: runner.os == 'Linux'

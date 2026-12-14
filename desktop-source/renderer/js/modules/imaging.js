@@ -1,3 +1,4 @@
+import { OS } from '../registry.js';
 import { api } from '../api.js';
 import {
   h,
@@ -783,7 +784,7 @@ export default {
             {
               class: 'small muted',
             },
-            'Образ ISO (ISO9660 + Joliet + UDF) открывается в Windows, Linux и macOS двойным щелчком, его можно записать на диск или флешку.'
+            OS === 'linux' ? 'Для создания ISO с Joliet и Rock Ridge установите xorriso.' : 'Образ ISO (ISO9660 + Joliet + UDF) открывается в Windows, Linux и macOS двойным щелчком, его можно записать на диск или флешку.'
           ),
           h(
             'div',

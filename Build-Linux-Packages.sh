@@ -4,6 +4,11 @@ cd "$(dirname "$0")"
 out="$PWD/artifacts/releases"
 version=$(node -p "require('./desktop-source/package.json').version")
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+revision=1
+tag=${TAG:-${GITHUB_REF_NAME:-}}
+if [[ "$tag" == "v$version"-fix* && "$tag" =~ -fix([0-9]+)$ ]]; then
+  revision=$((10#${BASH_REMATCH[1]} + 1))
+fi
 base="OmniSliv-$version-linux-x64"
 (cd "$out" && sha256sum -c "$base.tar.gz.sha256")
 work=$(mktemp -d)
@@ -33,11 +38,12 @@ cat > "$work/omnisliv.spec" <<EOF
 %global _binary_payload w3.gzdio
 Name: omnisliv
 Version: $version
-Release: 1
+Release: $revision
 Summary: OmniSliv desktop utilities
 License: LicenseRef-Proprietary
 AutoReqProv: no
-Requires: gtk3, nss, alsa-lib, libXScrnSaver, libX11, libXtst, libdrm, mesa-libgbm, libxkbcommon, libnotify, libstdc++
+Requires: glib2, xdg-utils, coreutils, gtk3, nss, alsa-lib, libXScrnSaver, libX11, libXtst, libdrm, mesa-libgbm, libxkbcommon, libnotify, libstdc++
+Recommends: tesseract, tesseract-langpack-eng, xorriso, systemd
 %description
 OmniSliv desktop utilities for Linux x86_64.
 %install
@@ -54,13 +60,14 @@ cp "$work"/rpm/RPMS/x86_64/*.rpm "$out/$base.rpm"
 mkdir "$root/DEBIAN"
 cat > "$root/DEBIAN/control" <<EOF
 Package: omnisliv
-Version: $version-1
+Version: $version-$revision
 Architecture: amd64
 Maintainer: OmniSliv <119106910+Artemon0@users.noreply.github.com>
 Section: utils
 Priority: optional
 Installed-Size: $(du -sk "$root" | cut -f1)
-Depends: libgtk-3-0 | libgtk-3-0t64, libnss3, libasound2 | libasound2t64, libxss1, libx11-6, libxtst6, libdrm2, libgbm1, libxkbcommon0, libnotify4, libstdc++6
+Recommends: tesseract-ocr, tesseract-ocr-eng, xorriso, ffmpeg, systemd
+Depends: libglib2.0-bin, xdg-utils, coreutils, libgtk-3-0 | libgtk-3-0t64, libnss3, libasound2 | libasound2t64, libxss1, libx11-6, libxtst6, libdrm2, libgbm1, libxkbcommon0, libnotify4, libstdc++6
 Description: OmniSliv desktop utilities for Linux x86_64
 EOF
 dpkg-deb --root-owner-group -Zgzip -z3 --build "$root" "$out/$base.deb"
