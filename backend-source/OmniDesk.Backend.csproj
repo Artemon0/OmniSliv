@@ -19,6 +19,7 @@
     <RootNamespace />
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="OmniDesk/Services/PhoneRemote/Web/remote.html" LogicalName="OmniSliv.Remote.html" />
     <PackageReference Include="Anthropic" Version="13.3.0" />
     <PackageReference Include="BouncyCastle.Cryptography" Version="2.7.0" />
     <PackageReference Include="MailKit" Version="4.18.2" />

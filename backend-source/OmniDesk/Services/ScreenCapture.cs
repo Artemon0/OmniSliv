@@ -37,7 +37,12 @@ public static partial class ScreenCapture
 	private static readonly nint PerMonitorAwareV2 = -4;
 
 	public static byte[] Capture(int x, int y, int width, int height)
+		=> CaptureScaled(x, y, width, height, width, height);
+
+	internal static byte[] CaptureScaled(int x, int y, int width, int height, int targetW, int targetH)
 	{
+		if (targetW <= 0 || targetH <= 0 || targetW > width || targetH > height)
+			throw new ArgumentOutOfRangeException(nameof(targetW));
 		if (width <= 0 || height <= 0 || width > 16384 || height > 16384)
 		{
 			throw new ApiException("Неверный размер области");
@@ -52,8 +57,8 @@ public static partial class ScreenCapture
 		BitmapInfoHeader info = new BitmapInfoHeader
 		{
 			Size = Marshal.SizeOf<BitmapInfoHeader>(),
-			Width = width,
-			Height = -height,
+			Width = targetW,
+			Height = -targetH,
 			Planes = 1,
 			BitCount = 32
 		};
@@ -65,13 +70,21 @@ public static partial class ScreenCapture
 				throw new ApiException("Не удалось создать буфер для снимка экрана");
 			}
 			nint old = SelectObject(memDc, bmp);
-			bool ok = BitBlt(memDc, 0, 0, width, height, screenDc, x, y, SrcCopy);
+			bool ok;
+			if (width == targetW && height == targetH)
+				ok = BitBlt(memDc, 0, 0, width, height, screenDc, x, y, SrcCopy);
+			else
+			{
+				SetStretchBltMode(memDc, 3); // COLORONCOLOR
+				ok = StretchBlt(memDc, 0, 0, targetW, targetH, screenDc, x, y, width, height, SrcCopy);
+			}
+			GdiFlush();
 			SelectObject(memDc, old);
 			if (!ok)
 			{
 				throw new ApiException("Не удалось снять экран");
 			}
-			byte[] data = new byte[width * height * 4];
+			byte[] data = new byte[targetW * targetH * 4];
 			Marshal.Copy(bits, data, 0, data.Length);
 			return data;
 		}
@@ -116,4 +129,13 @@ public static partial class ScreenCapture
 	[LibraryImport("gdi32.dll")]
 	[return: MarshalAs(UnmanagedType.Bool)]
 	private static partial bool BitBlt(nint dest, int x, int y, int w, int h, nint src, int sx, int sy, int rop);
+
+	[DllImport("gdi32.dll")]
+	private static extern int SetStretchBltMode(nint dc, int mode);
+
+	[DllImport("gdi32.dll")]
+	private static extern bool StretchBlt(nint dest, int x, int y, int w, int h, nint src, int sx, int sy, int sw, int sh, int rop);
+
+	[DllImport("gdi32.dll")]
+	private static extern bool GdiFlush();
 }

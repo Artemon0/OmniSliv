@@ -139,7 +139,9 @@ public static class InputSim
 		return array2;
 	}
 
-	public static void MouseButton(string button, bool down)
+	public static void MouseButton(string button, bool down) => MouseButton(button, down, false);
+
+	internal static void MouseButton(string button, bool down, bool checkResult)
 	{
 		if (!OperatingSystem.IsWindows())
 		{
@@ -163,7 +165,7 @@ public static class InputSim
 				Data = data,
 				Extra = Tag
 			}
-		});
+		}, checkResult);
 	}
 
 	public static void Wheel(int delta, bool horizontal)
@@ -185,7 +187,9 @@ public static class InputSim
 		});
 	}
 
-	public static void MoveBy(int dx, int dy)
+	public static void MoveBy(int dx, int dy) => MoveBy(dx, dy, false);
+
+	internal static void MoveBy(int dx, int dy, bool checkResult)
 	{
 		if (!OperatingSystem.IsWindows())
 		{
@@ -202,7 +206,7 @@ public static class InputSim
 				Flags = 1u,
 				Extra = Tag
 			}
-		});
+		}, checkResult);
 	}
 
 	public static void Key(int vk, bool down)
@@ -379,9 +383,11 @@ public static class InputSim
 		}
 	}
 
-	private static void Send(Input input)
+	private static void Send(Input input, bool checkResult = false)
 	{
-		SendInput(1u, new Input[1] { input }, Marshal.SizeOf<Input>());
+		uint sent = SendInput(1u, new Input[1] { input }, Marshal.SizeOf<Input>());
+		if (checkResult && sent != 1)
+			throw new ApiException("Windows отклонила ввод. Разблокируйте ПК и проверьте управление в обычном окне.");
 	}
 
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "10.0.13.11305")]

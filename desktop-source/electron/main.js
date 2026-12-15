@@ -2643,7 +2643,7 @@ let startShown = false;
 function prepareMobileUi() {
   if (!IS_PACKAGED) {
     process.env.OMNI_UI_DIR = app.getAppPath();
-    process.env.OMNI_APK = path.join(app.getAppPath(), 'android', 'app', 'build', 'outputs', 'apk', 'release', 'app-release.apk');
+    process.env.OMNI_APK ||= path.join(app.getAppPath(), '..', 'artifacts', 'android', 'OmniSliv-Android.apk');
     return;
   }
   const dest = path.join(app.getPath('appData'), '..', 'Local', 'OmniSliv', `ui-${app.getVersion()}`);

@@ -43,6 +43,13 @@ async function copyCameraComponents(backend) {
 
 async function copyOptionalResources(backend) {
   const extra = [];
+  const apk = process.env.OMNISLIV_ANDROID_APK || path.join(artifacts, 'android', 'OmniSliv-Android.apk');
+  if (process.env.OMNISLIV_ANDROID_APK || existsSync(apk)) {
+    const mobile = path.join(resources, 'mobile');
+    await mkdir(mobile);
+    await cp(apk, path.join(mobile, 'OmniDesk.apk'));
+    extra.push(mobile);
+  }
   if (boosterSource) {
     const target = path.join(resources, 'booster-core');
     await mkdir(target);
@@ -52,7 +59,7 @@ async function copyOptionalResources(backend) {
       if (!info.isFile() || !info.size) throw new Error('Пустой или недопустимый компонент: ' + source);
       await cp(source, path.join(target, file));
     }
-    return [target];
+    return [...extra, target];
   }
   if (!extraResources) return extra;
   const runtimes = path.join(extraResources, 'backend', 'runtimes');
@@ -60,6 +67,7 @@ async function copyOptionalResources(backend) {
     await cp(runtimes, path.join(backend, 'runtimes'), { recursive: true });
   }
   for (const folder of ['booster-core', 'mobile']) {
+    if (folder === 'mobile' && extra.includes(path.join(resources, folder))) continue;
     const original = path.join(extraResources, folder);
     if (!existsSync(original)) continue;
     const target = path.join(resources, folder);

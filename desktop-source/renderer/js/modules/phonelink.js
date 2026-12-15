@@ -40,7 +40,7 @@ export default {
         pageHead(
           'smartphone',
           'Телефон',
-          'Приложение OmniSliv для Android: модули на телефоне, управление ПК, камера как вебка, планшет. Дома — по Wi-Fi, вне дома — через сервер, зашифровано. Включение компьютера с телефона.'
+          'OmniSliv для Android подключается по Wi-Fi для управления компьютером, обмена файлами и работы с камерой.'
         ),
         D
       )
@@ -50,7 +50,8 @@ export default {
       z = null,
       P = null,
       n = false,
-      S = false;
+      S = false,
+      legacyPairing = false;
     const j = async (i) =>
         (
           await api.post('/qr', {
@@ -339,7 +340,7 @@ export default {
                       boxSizing: 'border-box',
                       flex: 'none',
                     },
-                    innerHTML: await j(J.qr).catch(() => ''),
+                    innerHTML: await j(legacyPairing ? J.qr : J.companion || J.qr).catch(() => ''),
                   }),
                   h(
                     'div',
@@ -350,13 +351,13 @@ export default {
                         minWidth: '220px',
                       },
                     },
-                    h('b', 'Откройте OmniSliv на телефоне → «Сканировать QR-код»'),
+                    h('b', legacyPairing ? 'QR-код для прежнего приложения OmniDesk' : 'OmniSliv для Android → Сканировать QR-код'),
                     h(
                       'div',
                       {
                         class: 'small muted',
                       },
-                      'Без камеры: «Ввести код вручную». Связывать нужно дома — телефон и ПК в одной сети Wi-Fi.'
+                      'Телефон и ПК должны быть в одной локальной сети. Подтвердите подключение на телефоне.'
                     ),
                     h(
                       'div',
@@ -411,7 +412,26 @@ export default {
                         cls: 'sm',
                         icon: 'refresh-cw',
                         onClick: () => f(),
-                      })
+                      }),
+                      J.companion
+                        ? btn('Копировать приглашение Android', {
+                            cls: 'sm',
+                            icon: 'copy',
+                            onClick: () => guard(async () => {
+                              await window.omni.invoke('clipboard:write', J.companion);
+                              toast('Приглашение скопировано', 'Вставьте его в OmniSliv на Android', 'success');
+                            }),
+                          })
+                        : null,
+                      J.companion
+                        ? btn(legacyPairing ? 'QR для OmniSliv' : 'QR для прежнего OmniDesk', {
+                            cls: 'sm',
+                            onClick: () => {
+                              legacyPairing = !legacyPairing;
+                              m().catch(console.error);
+                            },
+                          })
+                        : null
                     )
                   )
                 )
@@ -1275,6 +1295,7 @@ export default {
     async function f() {
       await guard(async () => {
         J = await api.post('/phonelink/pair');
+        legacyPairing = false;
         await m();
         clearTimeout(z);
         z = setTimeout(

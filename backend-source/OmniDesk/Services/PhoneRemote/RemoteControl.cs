@@ -69,7 +69,7 @@ internal static class RemoteControl
 		nint prev = SetThreadDpiAwarenessContext(-4);
 		try
 		{
-			SetCursorPos(x, y);
+			if (!SetCursorPos(x, y)) throw new ApiException("Windows не разрешила переместить курсор. Проверьте, разблокирован ли ПК.");
 		}
 		finally
 		{
@@ -258,21 +258,42 @@ internal static class RemoteControl
 		})?.Dispose();
 	}
 
-	public static List<Monitor> Monitors()
+	// Enumerating DXGI adapters for every pointer sample can block the receive loop.
+	private static readonly object DisplayLock = new();
+	private static IReadOnlyList<Monitor> displays = Array.Empty<Monitor>();
+	private static long refreshAt;
+
+	public static List<Monitor> Monitors() => CaptureTargets.Outputs().Select((o, i) =>
+		new Monitor(i, $"Монитор {i + 1}", o.X, o.Y, o.W, o.H, o.X == 0 && o.Y == 0)).ToList();
+
+	public static IReadOnlyList<Monitor> CachedMonitors()
 	{
-		List<DxgiOutput> list = CaptureTargets.Outputs();
-		return list.Select((DxgiOutput o, int i) => new Monitor(i, $"Монитор {i + 1}", o.X, o.Y, o.W, o.H, o.X == 0 && o.Y == 0)).ToList();
+		lock (DisplayLock)
+		{
+			if (Environment.TickCount64 >= refreshAt)
+			{
+				displays = Monitors();
+				refreshAt = Environment.TickCount64 + 1000;
+			}
+			return displays;
+		}
 	}
 
 	public static async Task<byte[]> Frame(Monitor m, int maxW, double quality)
 	{
-		byte[] bgra = ScreenCapture.Capture(m.X, m.Y, m.W, m.H);
-		double scale = Math.Min(1.0, (double)maxW / (double)m.W);
+		double scale = Math.Min(1.0, (double)maxW / m.W);
+		int width = Math.Max(1, (int)Math.Round(m.W * scale));
+		int height = Math.Max(1, (int)Math.Round(m.H * scale));
+		// Resize before copying the display into managed memory on Windows.
+		bool scaled = OperatingSystem.IsWindows();
+		byte[] bgra = scaled
+			? ScreenCapture.CaptureScaled(m.X, m.Y, m.W, m.H, width, height)
+			: ScreenCapture.Capture(m.X, m.Y, m.W, m.H);
 		using InMemoryRandomAccessStream ras = new InMemoryRandomAccessStream();
-		BitmapPropertySet props = new BitmapPropertySet { ["ImageQuality"] = new BitmapTypedValue(Math.Clamp(quality, 0.2, 0.95), PropertyType.Single) };
+		BitmapPropertySet props = new BitmapPropertySet { ["ImageQuality"] = new BitmapTypedValue((float)Math.Clamp(quality, 0.2, 0.95), PropertyType.Single) };
 		BitmapEncoder enc = await BitmapEncoder.CreateAsync(BitmapEncoder.JpegEncoderId, ras, props);
-		enc.SetPixelData(BitmapPixelFormat.Bgra8, BitmapAlphaMode.Ignore, (uint)m.W, (uint)m.H, 96.0, 96.0, bgra);
-		if (scale < 1.0)
+		enc.SetPixelData(BitmapPixelFormat.Bgra8, BitmapAlphaMode.Ignore, (uint)(scaled ? width : m.W), (uint)(scaled ? height : m.H), 96.0, 96.0, bgra);
+		if (!scaled && scale < 1.0)
 		{
 			enc.BitmapTransform.ScaledWidth = (uint)Math.Max(1.0, Math.Round((double)m.W * scale));
 			enc.BitmapTransform.ScaledHeight = (uint)Math.Max(1.0, Math.Round((double)m.H * scale));

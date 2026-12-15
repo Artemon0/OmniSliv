@@ -55,7 +55,7 @@ public sealed class PhoneLinkService(AppPaths paths, SecretStore secrets, DocSto
 
 	public static readonly int ApkPort = TestPort("OMNI_LINK_APK_PORT") ?? 48102;
 
-	private static readonly IPAddress Bind = IPAddress.Any;
+	internal static readonly IPAddress Bind = TestPort("OMNI_LINK_PORT").HasValue ? IPAddress.Loopback : IPAddress.Any;
 
 	private const string Col = "phone-link-devices";
 
@@ -535,7 +535,9 @@ public sealed class PhoneLinkService(AppPaths paths, SecretStore secrets, DocSto
 
 	private static int? TestPort(string name)
 	{
-		return null;
+		if (string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("OMNI_DATA"))) return null;
+		return int.TryParse(Environment.GetEnvironmentVariable(name), out int port)
+			&& port is >= 1024 and <= 65535 ? port : null;
 	}
 
 	private string NewPcId()
@@ -765,11 +767,16 @@ public sealed class PhoneLinkService(AppPaths paths, SecretStore secrets, DocSto
 		string b64 = Convert.ToBase64String(Encoding.UTF8.GetBytes(payload.ToJsonString())).Replace('+', '-').Replace('/', '_')
 			.TrimEnd('=');
 		string qr = "omnidesk://link?d=" + b64;
+		// Share the public trust anchor with the native Android client before it sends the pairing code.
+		payload["a"] = Convert.ToBase64String(_ca.RootDer);
+		string companion = "omnidesk://link?d=" + Convert.ToBase64String(Encoding.UTF8.GetBytes(payload.ToJsonString()))
+			.Replace('+', '-').Replace('/', '_').TrimEnd('=');
 		string text = code.Substring(0, 4);
 		key = code;
 		return new
 		{
 			qr = qr,
+			companion = companion,
 			code = text + "-" + key.Substring(4, key.Length - 4),
 			expires = DateTimeOffset.UtcNow.Add(PairTtl).ToUnixTimeMilliseconds(),
 			hosts = payload["h"],
