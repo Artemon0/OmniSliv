@@ -36,6 +36,11 @@ public static class Endpoints
 	public static void Map(WebApplication app)
 	{
 		RouteGroupBuilder api = app.MapGroup("/api");
+		if (Os.IsLinux)
+		{
+			api.MapPost("/tts/local", async (Linux.LinuxSpeech.Request input, CancellationToken ct) =>
+				Results.File(await Linux.LinuxSpeech.Render(input, ct), "audio/wav"));
+		}
 		AudioEndpoints.Map(api);
 		DownloaderEndpoints.Map(api);
 		LinkEndpoints.Map(api);

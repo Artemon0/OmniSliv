@@ -1,5 +1,15 @@
 export const CHANGES = [
   {
+    version: '0.2.17-fix1',
+    date: '2026-12-15',
+    items: [
+      { type: 'new', module: 'audio', title: 'Озвучка и саундпад для Linux',
+        text: 'Озвучивайте текст локально через eSpeak NG, сохраняйте WAV и собирайте панель звуков для воспроизведения на динамиках.' },
+      { type: 'better', module: 'settings', title: 'Ярлыки и обновления',
+        text: 'На Linux можно создать ярлык на рабочем столе и в меню приложений. В Windows и AppImage доступна проверка обновлений в настройках.' },
+    ],
+  },
+  {
     version: '0.2.13',
     date: '2026-12-01',
     items: [
@@ -304,10 +314,10 @@ export const TYPE = {
 };
 export function cmpVersion(o, l) {
   const D = String(o || '0')
-      .split('.')
+      .split(/\.|-fix/)
       .map(Number),
     W = String(l || '0')
-      .split('.')
+      .split(/\.|-fix/)
       .map(Number);
   for (let J = 0; J < Math.max(D.length, W.length); J++)
     if ((D[J] || 0) !== (W[J] || 0)) return (D[J] || 0) - (W[J] || 0);

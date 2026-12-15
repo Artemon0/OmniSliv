@@ -74,9 +74,15 @@ function startUpdates() {
     cache: path.join(app.getPath('userData'), 'updates'),
     exe: windows ? process.execPath : null, appImage,
   });
-  const check = () => updater.check().then(() => { if (!quitting) rebuildTray(); });
-  setTimeout(check, 10000).unref();
-  setInterval(check, 6 * 60 * 60 * 1000).unref();
+  setTimeout(checkUpdates, 10000).unref();
+  setInterval(checkUpdates, 6 * 60 * 60 * 1000).unref();
+}
+
+async function checkUpdates() {
+  if (!updater) return { status: 'unavailable' };
+  const state = await updater.check();
+  if (!quitting) rebuildTray();
+  return state;
 }
 
 let mainWin = null;
@@ -1913,20 +1919,9 @@ function registerHotkeys() {
 }
 let hotkeyExtras = [];
 
-// Linux: setLoginItemSettings там не работает — автозапуск по стандарту XDG: ~/.config/autostart/omnidesk.desktop.
-// AppImage запускаем по пути самого .AppImage (APPIMAGE), deb — по установленному исполняемому файлу.
 function linuxAutostart(on) {
-  const dir = path.join(process.env.XDG_CONFIG_HOME || path.join(os.homedir(), '.config'), 'autostart');
-  const file = path.join(dir, 'omnidesk.desktop');
   try {
-    if (!on) { fs.rmSync(file, { force: true }); return; }
-    const exe = process.env.APPIMAGE || process.execPath;
-    const q = (s) => (/[\s"'\\$`]/.test(s) ? `"${s.replace(/(["\\$`])/g, '\\$1')}"` : s);
-    const text = ['[Desktop Entry]', 'Type=Application', 'Name=OmniSliv', `Exec=${q(exe)} --hidden`, 'Icon=omnidesk',
-      'X-GNOME-Autostart-enabled=true', 'NoDisplay=false', 'Comment=OmniSliv — всё в одном', ''].join('\n');
-    if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === text) return;
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(file, text);
+    require('./linux-launcher').launcher({ icon: ICON_PNG, autostart: on });
   } catch (e) {
     console.error('autostart', e.message);
   }
@@ -1995,8 +1990,8 @@ const DANGEROUS_EXT = new Set(['.exe', '.bat', '.cmd', '.com', '.scr', '.pif', '
 const handlers = {
   'backend:info': async () => { await backendReady; return { url: backend.url, token: backend.token }; },
   'settings:changed': (_e, s) => applySettings(s),
-  'app:info': () => ({ version: app.getVersion(), electron: process.versions.electron, chrome: process.versions.chrome, node: process.versions.node, packaged: IS_PACKAGED, userData: app.getPath('userData'), update: updater?.state() ?? null }),
-  'app:update-check': () => updater?.check() ?? { status: 'unavailable' },
+  'app:info': () => ({ version: require('../package.json').releaseTag?.replace(/^v/, '') || app.getVersion(), electron: process.versions.electron, chrome: process.versions.chrome, node: process.versions.node, packaged: IS_PACKAGED, userData: app.getPath('userData'), update: updater?.state() ?? null }),
+  'app:update-check': () => checkUpdates(),
   'app:pendingFile': () => {
     const f = pendingFile;
     pendingFile = null;
@@ -2459,6 +2454,11 @@ const handlers = {
   },
   // Ярлык OmniDesk на рабочем столе; monitor — номер монитора Windows, в центр которого поставить значок.
   'app:desktopShortcut': async (_e, monitor) => {
+    if (process.platform === 'linux') {
+      return require('./linux-launcher').launcher({
+        icon: ICON_PNG, desktop: monitor === 'menu' ? null : app.getPath('desktop'),
+      });
+    }
     const o = shortcutOptions();
     const r = await backend.request('/api/shell/desktop-shortcut', {
       method: 'POST',

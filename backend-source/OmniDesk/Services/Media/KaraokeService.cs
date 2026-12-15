@@ -1223,6 +1223,11 @@ public sealed class KaraokeService(AppPaths paths)
 
 	public static (string? artist, string? title) ReadTags(string path)
 	{
+		if (Os.IsLinux)
+		{
+			var tags = Linux.MediaProbe.Read(path)?["tags"];
+			return (tags?["artist"]?.ToString() ?? tags?["album_artist"]?.ToString(), tags?["title"]?.ToString());
+		}
 		try
 		{
 			Guid iid = typeof(IPropertyStore).GUID;

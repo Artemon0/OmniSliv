@@ -115,6 +115,9 @@ public static class DesktopShortcut
 
 	public static List<MonitorInfo> Monitors()
 	{
+		if (Os.IsLinux)
+			return Linux.LinuxScreen.Outputs().Select((m, i) =>
+				new MonitorInfo(i + 1, m.Name, m.Primary, m.X, m.Y, m.W, m.H)).ToList();
 		nint prev = SetThreadDpiAwarenessContext(PerMonitorAwareV2);
 		try
 		{

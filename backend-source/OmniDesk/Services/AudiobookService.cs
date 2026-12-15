@@ -370,27 +370,17 @@ public sealed class AudiobookService(DocStore store, IconService icons)
 		{
 			Log.Error("Аудиокниги: теги " + file, ex);
 		}
-		if (Os.IsLinux && (t.Duration <= 0 || t.Title == null) && Os.Has("ffprobe"))
+		if (Os.IsLinux && (t.Duration <= 0 || t.Title == null))
 		{
-			// Limit local tag reads to files, without following network playlists.
-			var probe = Os.Run("ffprobe", ["-v", "error", "-protocol_whitelist", "file", "-show_entries",
-				"format=duration:format_tags=title,artist,album_artist,album,composer", "-of", "json", file], 8000);
-			if (probe.Exit == 0)
-			{
-				try
-				{
-					var format = JsonNode.Parse(probe.Out)?["format"];
-					var tags = format?["tags"];
-					t.Title ??= tags?["title"]?.ToString();
-					t.Artist ??= tags?["artist"]?.ToString();
-					t.AlbumArtist ??= tags?["album_artist"]?.ToString();
-					t.Album ??= tags?["album"]?.ToString();
-					t.Composer ??= tags?["composer"]?.ToString();
-					if (t.Duration <= 0 && double.TryParse(format?["duration"]?.ToString(), System.Globalization.CultureInfo.InvariantCulture, out var duration)
-						&& double.IsFinite(duration) && duration > 0) t.Duration = duration;
-				}
-				catch (JsonException) { /* Keep the tags already read from the file. */ }
-			}
+			var format = Linux.MediaProbe.Read(file);
+			var tags = format?["tags"];
+			t.Title ??= tags?["title"]?.ToString();
+			t.Artist ??= tags?["artist"]?.ToString();
+			t.AlbumArtist ??= tags?["album_artist"]?.ToString();
+			t.Album ??= tags?["album"]?.ToString();
+			t.Composer ??= tags?["composer"]?.ToString();
+			if (t.Duration <= 0 && double.TryParse(format?["duration"]?.ToString(), System.Globalization.CultureInfo.InvariantCulture, out var duration)
+				&& double.IsFinite(duration) && duration > 0) t.Duration = duration;
 		}
 		if (Os.IsWindows && (t.Duration <= 0.0 || (t.Title == null && t.Album == null)))
 		{

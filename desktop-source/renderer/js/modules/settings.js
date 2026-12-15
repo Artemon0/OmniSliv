@@ -25,7 +25,7 @@ import {
 } from '../ui.js';
 import { GROUPS, GROUP_TITLES } from '../streamer.js';
 import { recordHotkey } from '../hotkey-recorder.js';
-import { MODULES } from '../registry.js';
+import { MODULES, OS } from '../registry.js';
 const HOTKEYS = [
     ['palette', 'Палитра команд', 'command'],
     ['colorPicker', 'Пипетка', 'pipette'],
@@ -207,8 +207,9 @@ export default {
         )
       );
     }
-    const n = await api.get('/shell/monitors').catch(() => []),
-      S = select(
+    const linux = OS === 'linux',
+      n = linux ? [] : await api.get('/shell/monitors').catch(() => []),
+      S = linux ? select([['desktop', 'Рабочий стол'], ['menu', 'Меню приложений']], 'desktop') : select(
         [
           ...n.map((g) => [
             g.number,
@@ -409,7 +410,7 @@ export default {
             )
           ),
           j(
-            'Ярлык на рабочем столе',
+            linux ? 'Ярлык OmniSliv' : 'Ярлык на рабочем столе',
             h(
               'div',
               {
@@ -423,17 +424,18 @@ export default {
                   guard(async () => {
                     const g = await window.omni.invoke(
                       'app:desktopShortcut',
-                      S.value === 'none' ? null : Number(S.value)
+                      linux ? S.value : S.value === 'none' ? null : Number(S.value)
                     );
                     toast(
                       'Ярлык создан',
                       g.placed ? 'Значок стоит в центре монитора ' + S.value : g.note || g.path,
-                      g.placed || S.value === 'none' ? 'success' : 'warning'
+                      linux || g.placed || S.value === 'none' ? 'success' : 'warning'
                     );
                   }),
               })
             ),
-            'Значок OmniSliv ставится в центр выбранного монитора'
+            linux ? 'После перемещения AppImage создайте ярлык заново. Оболочка может попросить разрешить запуск.'
+              : 'Значок OmniSliv ставится в центр выбранного монитора'
           )
         ),
         streamerCard(z, j),
@@ -1839,13 +1841,34 @@ function usageCard() {
   );
 }
 function versionCard(appInfo) {
+  const status = h('span');
+  function updateLabel(state) {
+    status.textContent = ({
+      idle: 'Автоматическая проверка включена',
+      checking: 'Проверяем GitHub…',
+      downloading: 'Загружается ' + state.version,
+      current: 'Установлена актуальная версия',
+      ready: 'Готова ' + state.version + '. Выйдите из приложения через меню в трее для установки.',
+      error: 'Не удалось проверить или загрузить обновление. Повторите позже.',
+    })[state.status] || '';
+  }
+  if (appInfo.update) updateLabel(appInfo.update);
+  const check = btn('Проверить обновления', {
+    icon: 'refresh-cw', cls: 'sm', onClick: () => guard(async () => {
+      check.disabled = true;
+      status.textContent = 'Проверяем версию и загружаем обновление, если оно доступно…';
+      try { updateLabel(await window.omni.invoke('app:update-check')); }
+      finally { check.disabled = false; }
+    }),
+  });
   return h(
     'div',
     {
       class: 'card col',
     },
     h('h3', 'OmniSliv'),
-    kv('Версия приложения', appInfo.version)
+    kv('Версия приложения', appInfo.version),
+    appInfo.update && h('div', { class: 'row wrap' }, check, status)
   );
 }
 function streamerCard(o, l) {

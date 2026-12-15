@@ -18,10 +18,10 @@ public static class LinuxScreen
 			string[] array = Os.Run("xrandr", new _003C_003Ez__ReadOnlySingleElementList<string>("--listmonitors"), 3000).Out.Split('\n');
 			foreach (string l in array)
 			{
-				Match m = Regex.Match(l, "^\\s*\\d+:\\s+\\+?(\\*?)(\\S+)\\s+(\\d+)/\\d+x(\\d+)/\\d+\\+(-?\\d+)\\+(-?\\d+)");
+				Match m = Regex.Match(l, @"^\s*\d+:\s+\+?(\*?)(\S+)\s+(\d+)/\d+x(\d+)/\d+(\+-?\d+|-\d+)(\+-?\d+|-\d+)");
 				if (m.Success)
 				{
-					list.Add(new Output(m.Groups[2].Value, int.Parse(m.Groups[5].Value), int.Parse(m.Groups[6].Value), int.Parse(m.Groups[3].Value), int.Parse(m.Groups[4].Value), m.Groups[1].Value == "*"));
+					list.Add(new Output(m.Groups[2].Value, int.Parse(m.Groups[5].Value.TrimStart('+')), int.Parse(m.Groups[6].Value.TrimStart('+')), int.Parse(m.Groups[3].Value), int.Parse(m.Groups[4].Value), m.Groups[1].Value == "*"));
 				}
 			}
 		}

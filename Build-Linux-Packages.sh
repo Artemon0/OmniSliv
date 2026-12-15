@@ -43,7 +43,7 @@ Summary: OmniSliv desktop utilities
 License: LicenseRef-Proprietary
 AutoReqProv: no
 Requires: glib2, xdg-utils, coreutils, gtk3, nss, alsa-lib, libXScrnSaver, libX11, libXtst, libdrm, mesa-libgbm, libxkbcommon, libnotify, libstdc++
-Recommends: tesseract, tesseract-langpack-eng, xorriso, systemd
+Recommends: tesseract, tesseract-langpack-eng, xorriso, systemd, espeak-ng
 %description
 OmniSliv desktop utilities for Linux x86_64.
 %install
@@ -66,7 +66,7 @@ Maintainer: OmniSliv <119106910+Artemon0@users.noreply.github.com>
 Section: utils
 Priority: optional
 Installed-Size: $(du -sk "$root" | cut -f1)
-Recommends: tesseract-ocr, tesseract-ocr-eng, xorriso, ffmpeg, systemd
+Recommends: tesseract-ocr, tesseract-ocr-eng, xorriso, ffmpeg, systemd, espeak-ng
 Depends: libglib2.0-bin, xdg-utils, coreutils, libgtk-3-0 | libgtk-3-0t64, libnss3, libasound2 | libasound2t64, libxss1, libx11-6, libxtst6, libdrm2, libgbm1, libxkbcommon0, libnotify4, libstdc++6
 Description: OmniSliv desktop utilities for Linux x86_64
 EOF

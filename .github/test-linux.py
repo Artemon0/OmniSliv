@@ -34,6 +34,22 @@ def eventually(check):
 
 
 home = Path.home()
+speech = urllib.request.Request(
+    f"http://127.0.0.1:{sys.argv[1]}/api/tts/local",
+    json.dumps({"text": "Привет, Linux!", "lang": "ru", "rate": 1.2}).encode(),
+    {"X-Omni-Token": os.environ["OMNI_TOKEN"], "Content-Type": "application/json"})
+with urllib.request.urlopen(speech, timeout=20) as response:
+    wav = response.read()
+assert wav.startswith(b"RIFF") and wav[8:12] == b"WAVE" and len(wav) > 1000
+assert int.from_bytes(wav[40:44], "little") == len(wav) - 44
+print("Verified offline Russian speech and WAV length")
+
+monitor_tool = home.parent / "bin" / "xrandr"
+outputs = api("shell/monitors")
+assert outputs[0]["x"] == -1920 and outputs[0]["primary"] and outputs[0]["width"] == 1920, outputs
+monitor_tool.unlink()
+print("Verified Linux monitor coordinates")
+
 project = home / "Проект 'A' 100% #1"
 project.mkdir()
 for name in ("main.py", "pom.xml", "mvnw", "gradlew", "build.gradle", ".venv/bin/python"):
