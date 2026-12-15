@@ -40,6 +40,8 @@ jobs:
           node-version: '22'
           cache: npm
           cache-dependency-path: desktop-source/package-lock.json
+      - name: Test desktop updates
+        run: node --test tests/updater.test.js
       - name: Build Linux
         if: runner.os == 'Linux'
         run: bash Build-Linux.sh

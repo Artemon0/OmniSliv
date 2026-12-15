@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import { cp, mkdir, mkdtemp, readFile, rm, stat } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { packager } from '@electron/packager';
@@ -92,11 +92,17 @@ try {
     electronVersion: '45.6.1',
     icon: linux ? undefined : path.join(desktop, 'assets', 'icon.ico'),
     asar: { unpack: '**/*.{node,dll,exe}' },
+    afterCopy: [async ({ buildPath }) => {
+      const file = path.join(buildPath, 'package.json');
+      const pkg = JSON.parse(await readFile(file, 'utf8'));
+      pkg.releaseTag = process.env.GITHUB_REF_TYPE === 'tag' ? process.env.GITHUB_REF_NAME : 'v' + version;
+      await writeFile(file, JSON.stringify(pkg));
+    }],
     ignore: [
       /^\/pack\.mjs$/,
       /^\/vendor\//,
       new RegExp('^/node_modules/koffi/build/koffi/(?!' + platform + '_x64(?:/|$))'),
-      /^\/electron\/(?:updater|server-config)\.js$/,
+      /^\/electron\/server-config\.js$/,
       /^\/renderer\/(?:js\/)?license\.(?:js|html)$/,
     ],
     extraResource: [backend, ...extra],

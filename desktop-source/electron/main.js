@@ -62,6 +62,22 @@ const RENDERER = path.join(__dirname, '..', 'renderer');
 const ICON = path.join(__dirname, '..', 'assets', process.platform === 'win32' ? 'icon.ico' : 'icon.png');
 const ICON_PNG = path.join(__dirname, '..', 'assets', 'icon.png');
 const backend = new Backend();
+let updater;
+function startUpdates() {
+  if (!IS_PACKAGED || process.arch !== 'x64') return;
+  const windows = process.platform === 'win32';
+  const appImage = process.platform === 'linux' && process.env.APPIMAGE;
+  if (!windows && !(appImage && path.isAbsolute(appImage) && process.env.APPDIR &&
+      process.execPath.startsWith(process.env.APPDIR + '/'))) return;
+  updater = require('./updater').createUpdater({
+    current: require('../package.json').releaseTag || 'v' + app.getVersion(),
+    cache: path.join(app.getPath('userData'), 'updates'),
+    exe: windows ? process.execPath : null, appImage,
+  });
+  const check = () => updater.check().then(() => { if (!quitting) rebuildTray(); });
+  setTimeout(check, 10000).unref();
+  setInterval(check, 6 * 60 * 60 * 1000).unref();
+}
 
 let mainWin = null;
 let paletteWin = null;
@@ -1798,7 +1814,7 @@ function rebuildTray() {
     },
     { type: 'separator' },
     {
-      label: 'Выход',
+      label: updater?.state().status === 'ready' ? 'Выход и установка ' + updater.state().version : 'Выход',
       click: () => {
         quitting = true;
         app.quit();
@@ -1979,8 +1995,8 @@ const DANGEROUS_EXT = new Set(['.exe', '.bat', '.cmd', '.com', '.scr', '.pif', '
 const handlers = {
   'backend:info': async () => { await backendReady; return { url: backend.url, token: backend.token }; },
   'settings:changed': (_e, s) => applySettings(s),
-  'app:info': () => ({ version: app.getVersion(), electron: process.versions.electron, chrome: process.versions.chrome, node: process.versions.node, packaged: IS_PACKAGED, userData: app.getPath('userData'), update: null }),
-  'app:update-check': () => ({ status: 'unavailable' }),
+  'app:info': () => ({ version: app.getVersion(), electron: process.versions.electron, chrome: process.versions.chrome, node: process.versions.node, packaged: IS_PACKAGED, userData: app.getPath('userData'), update: updater?.state() ?? null }),
+  'app:update-check': () => updater?.check() ?? { status: 'unavailable' },
   'app:pendingFile': () => {
     const f = pendingFile;
     pendingFile = null;
@@ -2677,6 +2693,7 @@ app.whenReady().then(async () => {
   backend.on('fatal', (e) => dialog.showErrorBox('OmniSliv', `Бэкенд остановлен: ${e.message}`));
 
   startupDone = true;
+  startUpdates();
 
   // Готовим окна и прогреваем захват, пока загружаются параметры и меню.
   ensureOverlays();
@@ -2844,6 +2861,7 @@ app.on('before-quit', (e) => {
 app.on('will-quit', () => {
   globalShortcut.unregisterAll();
   backend.stop();
+  if (!relaunching) updater?.install();
 });
 app.on('window-all-closed', () => {
   // приложение живёт в трее

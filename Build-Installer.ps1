@@ -24,7 +24,7 @@ if ($Offline) {
     if (!(Test-Path -LiteralPath (Join-Path $portable 'OmniSliv.exe') -PathType Leaf)) {
         throw "В $portable не найден OmniSliv.exe."
     }
-    'Source: "{0}\*"; DestDir: "{{app}}\OmniSliv-win32-x64"; Flags: ignoreversion recursesubdirs createallsubdirs' -f $portable |
+    'Source: "{0}\*"; DestDir: "{{code:InstallFolder}}"; Flags: ignoreversion recursesubdirs createallsubdirs' -f $portable |
         Set-Content -Encoding utf8 -LiteralPath $include
 }
 else {
