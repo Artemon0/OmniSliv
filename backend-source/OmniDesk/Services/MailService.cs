@@ -19,12 +19,19 @@ namespace OmniDesk.Services;
 
 public sealed class MailService(DocStore store, EventHub hub) : BackgroundService
 {
+	private const string GuerrillaApi = "https://api.guerrillamail.com/ajax.php";
+
 	private static readonly string[] Apis = new string[2] { "https://api.mail.tm", "https://api.mail.gw" };
 
 	[GeneratedCode("System.Text.RegularExpressions.Generator", "10.0.13.11305")]
 	private static Regex CodeRx()
 	{
 		return _003CRegexGenerator_g_003EFA4AA25468F9F3D45052547E6FA08E3DD2E2CFC40196E348957F4CF4ADFD3FDF9__CodeRx_11.Instance;
+	}
+
+	private static bool IsGuerrilla(MailBox b)
+	{
+		return b.Api.StartsWith("https://api.guerrillamail.com", StringComparison.OrdinalIgnoreCase);
 	}
 
 	private static async Task<JsonNode> Call(HttpMethod m, string url, string? token, object? body, CancellationToken ct)
@@ -48,23 +55,81 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 		return string.IsNullOrWhiteSpace(text) ? new JsonObject() : JsonNode.Parse(text);
 	}
 
+	private static async Task<JsonNode> Guerrilla(string function, string? token, string? extra, CancellationToken ct)
+	{
+		string url = GuerrillaApi + "?f=" + Uri.EscapeDataString(function) + "&lang=en";
+		if (token != null)
+		{
+			url += "&sid_token=" + Uri.EscapeDataString(token);
+		}
+		if (extra != null)
+		{
+			url += "&" + extra;
+		}
+		using HttpRequestMessage req = new HttpRequestMessage(HttpMethod.Get, url);
+		req.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+		using HttpResponseMessage res = await Http.Client.SendAsync(req, ct);
+		string text = await res.Content.ReadAsStringAsync(ct);
+		if (!res.IsSuccessStatusCode)
+		{
+			throw new ApiException($"Почтовый сервис: HTTP {(int)res.StatusCode} {Http.Trim(text, 160)}", 502);
+		}
+		return string.IsNullOrWhiteSpace(text) ? new JsonObject() : (JsonNode.Parse(text) ?? new JsonObject());
+	}
+
 	private static JsonArray Members(JsonNode n)
 	{
 		return (n as JsonArray) ?? (n["hydra:member"] as JsonArray) ?? new JsonArray();
 	}
 
+	private static string GuerrillaTime(JsonNode m)
+	{
+		long ts = m.Long("mail_timestamp") ?? 0;
+		if (ts <= 0)
+		{
+			ts = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+		}
+		return DateTimeOffset.FromUnixTimeSeconds(ts).UtcDateTime.ToString("o");
+	}
+
+	private static string StripHtml(string html)
+	{
+		string s = Regex.Replace(html, "<[^>]+>", " ");
+		s = System.Net.WebUtility.HtmlDecode(s);
+		return Regex.Replace(s, "\\s+", " ").Trim();
+	}
+
 	public async Task<MailBox> Create(CancellationToken ct)
 	{
-		Exception last = null;
-		string[] apis = Apis;
-		foreach (string api in apis)
+		List<string> errors = new List<string>();
+		try
+		{
+			JsonNode issued = await Guerrilla("get_email_address", null, null, ct);
+			string address = issued.Str("email_addr") ?? throw new ApiException("Не выдан адрес");
+			string token = issued.Str("sid_token") ?? throw new ApiException("Не выдан токен");
+			MailBox box = new MailBox
+			{
+				Api = GuerrillaApi,
+				Address = address,
+				Password = "",
+				Token = token
+			};
+			store.PutAs("mailboxes", box.Id, box);
+			hub.Publish("mail.changed");
+			return box;
+		}
+		catch (Exception ex)
+		{
+			errors.Add("Guerrilla Mail: " + ex.Message);
+		}
+		foreach (string api in Apis)
 		{
 			try
 			{
 				JsonArray domains = Members(await Call(HttpMethod.Get, api + "/domains", null, null, ct));
 				string domain = domains.FirstOrDefault((JsonNode d) => d.Bool("isActive", def: true))?.Str("domain") ?? throw new ApiException("Нет доступных доменов");
 				string login = Convert.ToHexString(RandomNumberGenerator.GetBytes(5)).ToLowerInvariant();
-				MailBox box = new MailBox
+				MailBox box2 = new MailBox
 				{
 					Api = api,
 					Address = login + "@" + domain,
@@ -72,24 +137,24 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 				};
 				await Call(HttpMethod.Post, api + "/accounts", null, new
 				{
-					address = box.Address,
-					password = box.Password
+					address = box2.Address,
+					password = box2.Password
 				}, ct);
-				box.Token = (await Call(HttpMethod.Post, api + "/token", null, new
+				box2.Token = (await Call(HttpMethod.Post, api + "/token", null, new
 				{
-					address = box.Address,
-					password = box.Password
+					address = box2.Address,
+					password = box2.Password
 				}, ct)).Str("token") ?? throw new ApiException("Не получен токен");
-				store.PutAs("mailboxes", box.Id, box);
+				store.PutAs("mailboxes", box2.Id, box2);
 				hub.Publish("mail.changed");
-				return box;
+				return box2;
 			}
-			catch (Exception ex)
+			catch (Exception ex2)
 			{
-				last = ex;
+				errors.Add(api + ": " + ex2.Message);
 			}
 		}
-		throw new ApiException("Не удалось создать ящик: " + last?.Message, 502);
+		throw new ApiException("Не удалось создать ящик: " + string.Join("; ", errors), 502);
 	}
 
 	public List<object> Boxes()
@@ -107,38 +172,99 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 		return store.GetAs<MailBox>("mailboxes", id) ?? throw new ApiException("Ящик не найден", 404);
 	}
 
+	private static bool IsWelcome(JsonNode m)
+	{
+		return m.Str("mail_from") == "no-reply@guerrillamail.com" && m.Str("mail_subject") == "Welcome to Guerrilla Mail";
+	}
+
+	private async Task<List<JsonNode>> FetchList(MailBox b, CancellationToken ct)
+	{
+		if (IsGuerrilla(b))
+		{
+			JsonNode res = await Guerrilla("get_email_list", b.Token, "offset=0", ct);
+			JsonArray items = res["list"] as JsonArray ?? new JsonArray();
+			return items.OfType<JsonNode>().Where((JsonNode m) => !IsWelcome(m)).ToList();
+		}
+		return Members(await Call(HttpMethod.Get, b.Api + "/messages", b.Token, null, ct)).OfType<JsonNode>().ToList();
+	}
+
+	private static string? NodeId(MailBox b, JsonNode m)
+	{
+		if (!IsGuerrilla(b))
+		{
+			return m.Str("id");
+		}
+		return m.Long("mail_id")?.ToString() ?? m.Str("mail_id");
+	}
+
+	private static string? NodeSubject(MailBox b, JsonNode m)
+	{
+		return IsGuerrilla(b) ? m.Str("mail_subject") : m.Str("subject");
+	}
+
+	private static string? NodeIntro(MailBox b, JsonNode m)
+	{
+		return IsGuerrilla(b) ? m.Str("mail_excerpt") : m.Str("intro");
+	}
+
+	private static string? NodeFrom(MailBox b, JsonNode m)
+	{
+		if (!IsGuerrilla(b))
+		{
+			return m?["from"].Str("address");
+		}
+		return m.Str("mail_from");
+	}
+
 	public async Task<object> Messages(string id, CancellationToken ct)
 	{
 		MailBox b = Box(id);
-		JsonArray list = Members(await Call(HttpMethod.Get, b.Api + "/messages", b.Token, null, ct));
+		List<JsonNode> list = await FetchList(b, ct);
 		return list.Select((JsonNode m) => new
 		{
-			id = m.Str("id"),
-			from = m?["from"].Str("address"),
-			fromName = m?["from"].Str("name"),
-			subject = m.Str("subject"),
-			intro = m.Str("intro"),
-			seen = m.Bool("seen"),
-			createdAt = m.Str("createdAt"),
-			code = ExtractCode(m.Str("subject") + " " + m.Str("intro"))
+			id = NodeId(b, m),
+			from = NodeFrom(b, m),
+			fromName = (IsGuerrilla(b) ? null : m?["from"].Str("name")),
+			subject = NodeSubject(b, m),
+			intro = NodeIntro(b, m),
+			seen = (IsGuerrilla(b) ? ((m.Long("mail_read") ?? 0) != 0) : m.Bool("seen")),
+			createdAt = (IsGuerrilla(b) ? GuerrillaTime(m) : m.Str("createdAt")),
+			code = ExtractCode(NodeSubject(b, m) + " " + NodeIntro(b, m))
 		}).ToList();
 	}
 
 	public async Task<object> Message(string id, string msgId, CancellationToken ct)
 	{
 		MailBox b = Box(id);
+		if (IsGuerrilla(b))
+		{
+			JsonNode g = await Guerrilla("fetch_email", b.Token, "email_id=" + Uri.EscapeDataString(msgId), ct);
+			string subject = g.Str("mail_subject");
+			string body = g.Str("mail_body") ?? "";
+			string text = StripHtml(body);
+			return new
+			{
+				id = msgId,
+				from = g.Str("mail_from"),
+				subject = subject,
+				text = text,
+				html = body,
+				createdAt = GuerrillaTime(g),
+				code = ExtractCode(subject + " " + text)
+			};
+		}
 		JsonNode m = await Call(HttpMethod.Get, b.Api + "/messages/" + Uri.EscapeDataString(msgId), b.Token, null, ct);
 		string html = ((m["html"] is JsonArray arr) ? string.Join("", arr.Select((JsonNode x) => x?.GetValue<string>())) : m.Str("html"));
-		string text = m.Str("text");
+		string text2 = m.Str("text");
 		return new
 		{
 			id = msgId,
 			from = m["from"].Str("address"),
 			subject = m.Str("subject"),
-			text = text,
+			text = text2,
 			html = html,
 			createdAt = m.Str("createdAt"),
-			code = ExtractCode(m.Str("subject") + " " + text)
+			code = ExtractCode(m.Str("subject") + " " + text2)
 		};
 	}
 
@@ -167,10 +293,10 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 			{
 				try
 				{
-					JsonArray list = Members(await Call(HttpMethod.Get, b.Api + "/messages", b.Token, null, ct));
+					List<JsonNode> list = await FetchList(b, ct);
 					List<JsonNode> fresh = list.Where((JsonNode node) =>
 					{
-						string text = node.Str("id");
+						string text = NodeId(b, node);
 						return text != null && !b.Seen.Contains(text);
 					}).ToList();
 					if (fresh.Count == 0)
@@ -179,9 +305,9 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 					}
 					foreach (JsonNode m in fresh)
 					{
-						b.Seen.Add(m.Str("id"));
-						string code = ExtractCode(m.Str("subject") + " " + m.Str("intro"));
-						hub.Notify("✉ " + m.Str("subject"), (code != null) ? ("Код: " + code + " — от " + m?["from"].Str("address")) : (m.Str("intro") ?? ""), "mail", "info", new
+						b.Seen.Add(NodeId(b, m));
+						string code = ExtractCode(NodeSubject(b, m) + " " + NodeIntro(b, m));
+						hub.Notify("✉ " + NodeSubject(b, m), (code != null) ? ("Код: " + code + " — от " + NodeFrom(b, m)) : (NodeIntro(b, m) ?? ""), "mail", "info", new
 						{
 							mailbox = b.Id,
 							code = code
