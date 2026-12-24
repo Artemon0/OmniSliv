@@ -52,7 +52,30 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 		{
 			throw new ApiException($"Почтовый сервис: HTTP {(int)res.StatusCode} {Http.Trim(text, 160)}", 502);
 		}
-		return string.IsNullOrWhiteSpace(text) ? new JsonObject() : JsonNode.Parse(text);
+		return Parse(text, "Почтовый сервис");
+	}
+
+	private static JsonNode Parse(string text, string service)
+	{
+		if (string.IsNullOrWhiteSpace(text))
+		{
+			return new JsonObject();
+		}
+		JsonNode? node;
+		try
+		{
+			node = JsonNode.Parse(text);
+		}
+		catch (JsonException)
+		{
+			throw new ApiException($"{service}: неожиданный ответ {Http.Trim(text, 160)}", 502);
+		}
+		if (node is JsonObject obj && obj["error"] is JsonValue err)
+		{
+			string message = err.TryGetValue<string>(out string? value) ? value : err.ToJsonString();
+			throw new ApiException($"{service}: {message}", 502);
+		}
+		return node ?? new JsonObject();
 	}
 
 	private static async Task<JsonNode> Guerrilla(string function, string? token, string? extra, CancellationToken ct)
@@ -74,7 +97,7 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 		{
 			throw new ApiException($"Почтовый сервис: HTTP {(int)res.StatusCode} {Http.Trim(text, 160)}", 502);
 		}
-		return string.IsNullOrWhiteSpace(text) ? new JsonObject() : (JsonNode.Parse(text) ?? new JsonObject());
+		return Parse(text, "Guerrilla Mail");
 	}
 
 	private static JsonArray Members(JsonNode n)
@@ -118,6 +141,10 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 			hub.Publish("mail.changed");
 			return box;
 		}
+		catch (OperationCanceledException)
+		{
+			throw;
+		}
 		catch (Exception ex)
 		{
 			errors.Add("Guerrilla Mail: " + ex.Message);
@@ -149,6 +176,10 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 				hub.Publish("mail.changed");
 				return box2;
 			}
+			catch (OperationCanceledException)
+			{
+				throw;
+			}
 			catch (Exception ex2)
 			{
 				errors.Add(api + ": " + ex2.Message);
@@ -174,7 +205,8 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 
 	private static bool IsWelcome(JsonNode m)
 	{
-		return m.Str("mail_from") == "no-reply@guerrillamail.com" && m.Str("mail_subject") == "Welcome to Guerrilla Mail";
+		return string.Equals(m.Str("mail_from"), "no-reply@guerrillamail.com", StringComparison.OrdinalIgnoreCase)
+			&& (m.Str("mail_subject") ?? "").StartsWith("Welcome to Guerrilla Mail", StringComparison.OrdinalIgnoreCase);
 	}
 
 	private async Task<List<JsonNode>> FetchList(MailBox b, CancellationToken ct)
@@ -182,7 +214,12 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 		if (IsGuerrilla(b))
 		{
 			JsonNode res = await Guerrilla("get_email_list", b.Token, "offset=0", ct);
-			JsonArray items = res["list"] as JsonArray ?? new JsonArray();
+			// При истёкшем или неизвестном sid_token Guerrilla отвечает HTTP 200 без поля list,
+			// поэтому пустой список нельзя считать пустым ящиком — это потерянная сессия.
+			if (res["list"] is not JsonArray items)
+			{
+				throw new ApiException("Ящик Guerrilla Mail истёк (письма хранятся 1 час) — создайте новый адрес", 410);
+			}
 			return items.OfType<JsonNode>().Where((JsonNode m) => !IsWelcome(m)).ToList();
 		}
 		return Members(await Call(HttpMethod.Get, b.Api + "/messages", b.Token, null, ct)).OfType<JsonNode>().ToList();
@@ -239,6 +276,10 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 		if (IsGuerrilla(b))
 		{
 			JsonNode g = await Guerrilla("fetch_email", b.Token, "email_id=" + Uri.EscapeDataString(msgId), ct);
+			if (g is not JsonObject)
+			{
+				throw new ApiException("Письмо не найдено или уже удалено", 404);
+			}
 			string subject = g.Str("mail_subject");
 			string body = g.Str("mail_body") ?? "";
 			string text = StripHtml(body);
@@ -254,12 +295,12 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 			};
 		}
 		JsonNode m = await Call(HttpMethod.Get, b.Api + "/messages/" + Uri.EscapeDataString(msgId), b.Token, null, ct);
-		string html = ((m["html"] is JsonArray arr) ? string.Join("", arr.Select((JsonNode x) => x?.GetValue<string>())) : m.Str("html"));
+		string html = ((m["html"] is JsonArray arr) ? string.Join("", arr.Select((JsonNode? x) => x?.ToString())) : m.Str("html"));
 		string text2 = m.Str("text");
 		return new
 		{
 			id = msgId,
-			from = m["from"].Str("address"),
+			from = m?["from"].Str("address"),
 			subject = m.Str("subject"),
 			text = text2,
 			html = html,
@@ -287,6 +328,7 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 
 	protected override async Task ExecuteAsync(CancellationToken ct)
 	{
+		Dictionary<string, string> lastErrors = new Dictionary<string, string>();
 		while (!ct.IsCancellationRequested)
 		{
 			foreach (MailBox b in store.ListAs<MailBox>("mailboxes"))
@@ -294,6 +336,12 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 				try
 				{
 					List<JsonNode> list = await FetchList(b, ct);
+					// Ящик могли удалить, пока шёл сетевой запрос: иначе PutAs ниже воскресил бы его.
+					if (store.Get("mailboxes", b.Id) == null)
+					{
+						continue;
+					}
+					lastErrors.Remove(b.Id);
 					List<JsonNode> fresh = list.Where((JsonNode node) =>
 					{
 						string text = NodeId(b, node);
@@ -305,13 +353,22 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 					}
 					foreach (JsonNode m in fresh)
 					{
-						b.Seen.Add(NodeId(b, m));
+						string id = NodeId(b, m);
+						if (id == null)
+						{
+							continue;
+						}
+						b.Seen.Add(id);
 						string code = ExtractCode(NodeSubject(b, m) + " " + NodeIntro(b, m));
 						hub.Notify("✉ " + NodeSubject(b, m), (code != null) ? ("Код: " + code + " — от " + NodeFrom(b, m)) : (NodeIntro(b, m) ?? ""), "mail", "info", new
 						{
 							mailbox = b.Id,
 							code = code
 						});
+					}
+					if (store.Get("mailboxes", b.Id) == null)
+					{
+						continue;
 					}
 					store.PutAs("mailboxes", b.Id, b);
 					hub.Publish("mail.new", new
@@ -323,8 +380,13 @@ public sealed class MailService(DocStore store, EventHub hub) : BackgroundServic
 				{
 					throw;
 				}
-				catch
+				catch (Exception ex)
 				{
+					if (!lastErrors.TryGetValue(b.Id, out string? previous) || previous != ex.Message)
+					{
+						lastErrors[b.Id] = ex.Message;
+						Log.Error("Проверка почты " + b.Address, ex);
+					}
 				}
 			}
 			await Task.Delay(TimeSpan.FromSeconds(6L), ct);
